@@ -191,6 +191,12 @@
 ## 企業分析のやり方（非上場・中小企業）（how to analyze private small companies）
 - 文脈：企業
 - 手順・やり方：
+  - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ｜ザイマニ｜財務分析マニュアル」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「本シリーズでは、誰でも確認できる情報を使って、非上場企業の財務状況をスピーディーに分析する方法を解説します」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「その方法としてよく使われるのが官報、つまり国が発行する公的な機関紙であり、毎日のように発刊されています」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「Q3・Q4をより体系的に整理し、志望動機に直結させるより具体的な分析手順は、有料記事で公開しています」（https://note.com/restart_notes25/n/nf64264f912f9）
+  - 「有料note「SE-MAP」では、応募先を1社選び、これまでの経験や求人票の情報をExcelワークシートで整理しながら、志望動機と自己PRを作る手順を解説しています」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「なお、リサーチ方法については次章にて解説します」（https://campus.doda.jp/career/job/000292.html）
   - 「企業分析の情報取集方法3選【おすすめの企業分析を226社の企業に調査！】」（https://campus.doda.jp/career/job/000292.html）
   - 「地方新聞では地域密着型の中小企業の情報も収集可能」（https://campus.doda.jp/career/job/000292.html）
@@ -200,13 +206,8 @@
   - 「自己分析のやり方10選！就活生239人に調査したおすすめの方法を徹底解説」（https://campus.doda.jp/career/job/000292.html）
   - 「【11選】企業研究の情報収集方法」（https://www.onecareer.jp/articles/3345）
   - 「企業分析のやり方・目的を徹底解説【分析テンプレート付き】 | 新卒のスカウト型・オファー型就活ならdodaキャンパス」（https://campus.doda.jp/career/job/000292.html）
-  - 「企業分析のやり方・目的を徹底解説【分析テンプレート付き】」（https://campus.doda.jp/career/job/000292.html）
-  - 「企業分析のやり方や注意点について徹底的に解説」（https://campus.doda.jp/career/job/000292.html）
-  - 「この記事では、企業研究のやり方に応じて使い分けできる「Excel」「Word」の2種類の企業研究テンプレートを用意しました」（https://campus.doda.jp/career/job/000292.html）
-  - 「非上場・中小企業の株価算定とは？ M&Aでの考え方・算定方法と譲渡価格との関係などをわかりやすく解説｜M&Aキャピタルパートナーズ」（https://www.ma-cp.com/about-ma/unlisted-stock-valuation/）
-  - 「企業分析のやり方｜「会社について詳しくなること」が目的ではない｜アラサー人事の選考対策室」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「企業分析のやり方｜「会社について詳しくなること」が目的ではない」（https://note.com/restart_notes25/n/nf64264f912f9）
 - 突き合わせ・推定：
+  - 「面接での長所と短所の答え方｜矛盾しない組み合わせ方と例文10選」（https://hr.ababa.co.jp/article/preparation/how-to-analyze-companies/）
   - 「「なぜこの企業はこのような理念を掲げているのか」「この事業の強みはどこにあるのか」「3年後、5年後、この企業はどうなっているだろうか」といった問いを立て、自分なりの仮説や考えを構築していく知的作業」（https://crexgroup.com/ja/marketing/career-learning/company-analysis-how-to-guide/）
   - 「企業分析を通じて、事業のビジネスモデルを深く理解し、社員の働き方やキャリアに関するリアルな情報を収集し、企業が発信する理念やビジョンが現場にまで浸透しているのかを多角的に検証する」（https://crexgroup.com/ja/marketing/career-learning/company-analysis-how-to-guide/）
   - 「これらの機会は、事前に集めた情報や分析を通じて生まれた仮説を検証する絶好の場です」（https://crexgroup.com/ja/marketing/career-learning/company-analysis-how-to-guide/）
@@ -221,24 +222,25 @@
   - 「それぞれについて「なぜこの企業がそれを求めているのか」を1行で書く（仮説でよい）」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「自己分析で出てきた「自分が求めていること」と、Q4で調べた内容を照合する」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「IT系職種21選｜「目指したい自分像」からの逆算が適職発見のカギ」（https://careerpark-agent.jp/column/67587）
-  - 「上場類似企業の株価倍率（PER、PBR、EV/EBITDA）を用いて企業価値を推定します」（https://note.com/finanscope/n/n62d819db22c2）
 - 一次情報の探し方：
-  - 「Q3の出発点は、求人票や採用ページです」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「同じ採用メッセージでも、背景まで読み解くことで初めて「自分のどの経験や強みが当てはまるか」が見えてきます」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「採用メッセージは、企業の組織課題や文化を映した一次情報です」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「採用ページだけで情報が足りない場合は、社員インタビュー記事、OB/OG訪問、説明会での対話などを通じて補います」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「企業公式サイト（採用ページ、会社概要、事業紹介）」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「採用説明会・インターンシップでの社員との対話」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「採用ページを開き、「求める人材像」に関する記述をすべて書き出す」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「最近は日本でもジョブ型雇用の採用が増えてきました」（https://www.theport.jp/portcareer/article/64126/）
-  - 「職務経験のない新卒の採用はポテンシャル採用と言われていますが、採用の時点でどこの部署に配属になりたいかの希望を聞き、入社後の異動はなく、その分野でのスペシャリストを育成する採用もあります」（https://www.theport.jp/portcareer/article/64126/）
-  - 「調べ方：IR情報（中期経営計画や決算説明会資料）を確認する」（https://www.theport.jp/portcareer/article/64126/）
-  - 「とくに上場企業が公表している「中期経営計画」や「決算説明会資料」を活用するメリットは以下の通りです」（https://www.theport.jp/portcareer/article/64126/）
-  - 「採用担当者は、学生がどれだけ自社について理解しているかを通して、その志望度の高さや入社意欲、さらには情報収集能力や分析力といったビジネスパーソンとしての基礎能力を評価しています」（https://crexgroup.com/ja/shukatsu/company-research/company-analysis-how-to-steps/）
-  - 「採用選考、特に面接において、必ずと言っていいほど聞かれる質問が「志望動機」です」（https://crexgroup.com/ja/shukatsu/company-research/company-analysis-how-to-steps/）
-  - 「「なぜ他の企業ではなく、当社を志望するのですか？」という採用担当者の問いに、説得力のある答えを返すためには、徹底した企業分析が不可欠です」（https://crexgroup.com/ja/shukatsu/company-research/company-analysis-how-to-steps/）
-  - 「採用担当者は、志望動機を通して以下の点を確認しようとしています」（https://crexgroup.com/ja/shukatsu/company-research/company-analysis-how-to-steps/）
+  - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ｜ザイマニ｜財務分析マニュアル」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「上場企業の決算は決算短信や有価証券報告書を見れば確認できます」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「では、非上場企業の決算は、外部からどこまでわかるのでしょうか？」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「特に「非上場企業の決算も分析できるようになりたい」「取引先(非上場)の財務状況を効率的に把握したい」と感じている方はぜひご覧ください」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「さっそく結論から始めると、ザイマニでは、非上場企業の決算分析を次の」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「その方法としてよく使われるのが官報、つまり国が発行する公的な機関紙であり、毎日のように発刊されています」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「内閣府 官報 令和8年7月16日号外P.73」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「内閣府 官報 令和8年6月1日号外P.81」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「決算情報が手に入ったら、ザイマニでは」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「一方、余計な情報を入れずにBS・PL全体を図にすると、資産や負債の構成、利益の残り方など、その会社ならではの決算書の「形」が見えてくるのが面白いポイントです」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「もちろん、お気に入りの指標など、自分なりの基準で比較するのも非常に重要ですが、分析結果を誰かに説明して納得してもらいたい場合は統計を活用するのが有効です」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「公的な統計にはいろいろな種類がありますが、ザイマニがおすすめするのは」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「決算書が「もっとわかる」、図解で「もっと伝えられる」」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「決算書を自分なりの評価軸で読み解き、図解でわ…」（https://note.com/zaimani_com/n/n55c23417fd36）
 - 失敗・落とし穴：
+  - 「企業分析をする際に注意するべきポイントについて解説します」（https://careerticket.jp/media/article/1210/）
+  - 「また、「独立系企業」「系列系企業」「外資系企業」などの違いは、人事制度や福利厚生、給与形態に影響が出てきますので、注意が必要です」（https://careerticket.jp/media/article/1210/）
   - 「4. 企業分析におけるよくある失敗と対処法」（https://cheercareer.jp/ip_blogs/552）
   - 「ここでは、企業分析におけるよくある失敗と対処法を紹介します」（https://cheercareer.jp/ip_blogs/552）
   - 「よくある落とし穴は、情報収集そのものを目的にしてしまうことです」（https://note.com/restart_notes25/n/nf64264f912f9）
@@ -252,9 +254,12 @@
   - 「ファンダメンタル分析が行えるようになると、この企業の経営は安定しているか、業績は伸びているのかなど、企業の経営状況を正確に把握できるようになります」（https://note.com/billye/n/n1b91b3c986af）
   - 「では、ファンダメンタル分析を行う場合に必要な次の3つの項目を具体的に確認していきましょう」（https://note.com/billye/n/n1b91b3c986af）
   - 「企業の「決算書」は、ファンダメンタル分析を行う場合に最初にチェックすべきものです」（https://note.com/billye/n/n1b91b3c986af）
-  - 「決算書は、いくつかの資料で構成されていますが、ファンダメンタル分析の基本となる資料は大きく3種類です」（https://note.com/billye/n/n1b91b3c986af）
-  - 「そこで、実際にファンダメンタル分析を行う場合は、単に、1年分の売上高だけではなく、ここ10年分くらいの売上高の推移をチェックすることも大切です」（https://note.com/billye/n/n1b91b3c986af）
 - 実例：
+  - 「例えば、先ほど登場した株式会社ポケモンのBSとPLをサンキー図にしたものがこちらです▼」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「もちろん、お気に入りの指標など、自分なりの基準で比較するのも非常に重要ですが、分析結果を誰かに説明して納得してもらいたい場合は統計を活用するのが有効です」（https://note.com/zaimani_com/n/n55c23417fd36）
+  - 「2.自己分析の結果と照らし合わせる」（https://careerticket.jp/media/article/1210/）
+  - 「例えば、同じ食品を取り扱う事業であっても、飲食店と一般消費者のどちらを顧客にするかによって、商品の種類や価格、販売方法などが異なる点には注意が必要です」（https://p-chan-agent.jp/agent-column/company-analysis/）
+  - 「例えば、売上高や利益率からは、企業の活動がどれだけ市場から評価されているかがわかります」（https://p-chan-agent.jp/agent-column/company-analysis/）
   - 「短所で「周りの目を気にする」を伝える例文｜26卒内定者の実例」（https://careerpark-agent.jp/column/67587）
   - 「例えば、安定志向の企業もあれば、リスクを覚悟で新しいビジネスに着手する企業もあり、事業に対する向き合い方は、同業界の企業で合っても大きく異なります」（https://cheercareer.jp/ip_blogs/552）
   - 「例えば入社当初からスピード感を持って自分のスキルアップがしたいと考えている方が、安定志向の企業に入ってしまうと目的が叶えられません」（https://cheercareer.jp/ip_blogs/552）
@@ -265,12 +270,11 @@
   - 「Examples include WhatsApp, Instagram, and Tumblr before they were acquired.」（https://mergersandinquisitions.com/private-company-valuation/）
   - 「small businesses fall into this category. Examples include Ikea, SAS, Cargill, and Koch Industries.」（https://mergersandinquisitions.com/private-company-valuation/）
   - 「apply to private companies: one example is the」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「For example, if buyers have paid a 30% share-price premium for public sellers over the past five years, and your company’s share price is currently $10.00, then you might conclude that it’s worth $13.00 to a buyer.」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「有報の読み方 有報ガイド 有報が使えない非上場人気企業の調べ方を体系化し、サイトの構造的弱点を解消する 親子上場の有報活用テクニックなど、他の就活メディアにはない実践的な調査手法を提供 就活人気企業の中には非上場企業が多数あり、有報が使えないケースが実際に存在する 非上場でも決算公告・信用調査・上場子会社の有報など代替情報源は複数ある サントリーHDのように非上場でも上場子会社の有報から事業内容を読み取れるケースがある 情報源ごとに信頼性と入手しやすさが異なるため、複数を組み合わせるのが基本」（https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/）
-  - 「従業員の多様性データや環境関連の投資額など、面接での差別化に使える情報が見つかるケースもあります」（https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/）
-  - 「: ケーススタディ、採用情報、プレスリリースが主な情報源」（https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/）
-  - 「大学によってはオンラインで企業情報データベースにアクセスできるケースもあります」（https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/）
 - 検索結果の抜粋：
+  - 「企業分析のやり方【就活版】——投資家の5ステップを、同業3社で実際に... — Aug 11, 2026 · はじめに 「企業分析をしなさい」と言われて、採用サイトを読み込み、説明会に出て、口コミサイトを見る。 これは 情報収集 であって分析ではない。会社が見せたい姿と、他人の主観を集めているだけだからだ。 投資家は違うやり方をする。 自分の金を投じる相手を、公開データから自力で ...」（https://note.com/irshukatsu/n/n208897213bd4）
+  - 「企業分析のやり方｜就活のプロが見るべきポイントや注意点を解説 | PO... — Nov 16, 2026 · 企業分析のやり方2ステップ ①企業の情報を集める ②企業ごとの特徴を比較・分析する 企業分析で見るべき10項目と調べ方 ①会社概要 ②事業内容 ③ビジネスモデル ④商品・サービス ⑤取引先やターゲット顧客 ⑥業績 ⑦採用情報 ⑧環境・制度 ⑨経営者の考え ⑩今後の事業方針 企業分析に ...」（https://www.theport.jp/portcareer/article/64126/）
+  - 「就活の企業分析のやり方｜見るべき項目やフレームワーク、選考への活... — Oct 5, 2026 · 就活の企業分析のやり方を徹底解説。企業分析を行う目的から、ミッション・IR・求人情報などの調べ方、企業・業界・競合・自分の4つの視点で整理するフレームワーク、志望動機や面接に活かすポイントまで紹介します。」（https://corp.neo-m.jp/marketer-gate/career-column/company-analysis）
+  - 「企業分析とは？具体的なやり方やフレームワークの活用法を解説 | ピー... — Nov 12, 2026 · 企業分析のやり方は次の通りです。 気になる企業の基本情報からおおまかなイメージを掴む 各企業について知りたい情報を補足する 気になる企業を同じ切り口で比較して順位付けする インターンシップに参加して情報を補足する 合同説明会・企業説明会やOB訪問を通じて情報を補足する その ...」（https://p-chan-agent.jp/agent-column/company-analysis/）
   - 「企業分析のやり方｜「会社について詳しくなること」が目的ではない｜... — Jun 26, 2026 · この記事では、企業分析で本当に答えるべき2つの問いを整理し、正しい分析の入り口をお伝えします。 企業分析のやり方でありがちな落とし穴 就活・転職において、企業分析のやり方として多くの人が最初にやることはこうです。 企業の公式」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「【28卒】企業分析のやり方とは？4ステップで就活生に向けて解説 - 選... — Dec 27, 2025 · 企業分析の目的から具体的なやり方、比較ポイントまでを徹底解説。市場動向や競合比較など、分析を成功させる4つのステップと情報収集のコツを紹介します。自分に合う企業を見極め、選考を有利に進めるためのノウハウが満載です。」（https://cheercareer.jp/ip_blogs/552）
   - 「企業分析のやり方｜「会社について詳しくなること」が目的ではない｜... — Jun 26, 2026 · 面接で深掘りされると言葉が出てこない。 それは準備量の問題ではなく、分析の設計が間違っているサインです。 この記事では、企業分析で本当に答えるべき2つの問いを整理し、正しい分析の入り口をお伝えします。」（https://note.com/restart_notes25/n/nf64264f912f9）
@@ -282,10 +286,6 @@
   - 「企業分析のやり方｜就活のプロが見るべきポイントや注意点を解説 | PO... — Aug 24, 2026 · 企業分析のやり方2ステップ ①企業の情報を集める ②企業ごとの特徴を比較・分析する 企業分析で見るべき10項目と調べ方 ①会社概要 ②事業内容 ③ビジネスモデル ④商品・サービス ⑤取引先やターゲット顧客 ⑥業績 ⑦採用情報 ⑧環境・制度 ⑨経営者の考え ⑩今後の事業方針 企業分析に ...」（https://www.theport.jp/portcareer/article/64126/）
   - 「企業分析のやり方とは？就活で使える7つの基本ステップを解説 — Sep 30, 2025 · 企業分析のやり方とは？ 就活で使える7つの基本ステップを解説 更新日： 2025年9月30日 掲載内容にはプロモーションを含み、提携企業・広告主などから成果報酬を受け取る場合があります」（https://crexgroup.com/ja/marketing/career-learning/company-analysis-how-to-guide/）
   - 「企業分析のやり方7ステップ 就活で内定に繋がる方法を徹底解説 - 就活... — Nov 29, 2025 · この記事では、就職活動を成功に導くための企業分析について、その目的から具体的なやり方、役立つフレームワークまでを7つのステップで網羅的に解説します。 この記事を読めば、企業分析の本質を理解し、自信を持って選考に臨めるようになるでしょう。」（https://crexgroup.com/ja/shukatsu/company-research/company-analysis-how-to-steps/）
-  - 「企業分析のやり方・目的を徹底解説【分析テンプレート付き】 | 新卒の...就活の企業分析のやり方｜見るべき項目やフレームワーク、選考への活...企業分析のやり方完全ガイド｜項目・情報源・活かし方を採用のプロが...企業分析のやり方｜就活のプロが見るべきポイントや注意点を解説 | PO...【28卒】企業分析のやり方とは？4ステップで就活生に向けて解説 - 選... — 企業研究を行う目的は2つあります。 どんなに有名な企業でも、自分の経験や性格にマッチしない企業だと、活躍の幅も限られてしまいます。また、複数の企業から第一志望を絞り込むには「なぜ、その企業でなくてはならないのか？」など、選ぶ理由を明確にする必要があります。 企業研究で上記2つの要素を整理しておくと、ESの準備や面接対策もやりやすくなるでしょう。 See full list on campus.doda.jp 企業研究は、イン」（https://campus.doda.jp/career/job/000292.html）
-  - 「就活の企業分析のやり方｜見るべき項目やフレームワーク、選考への活... — 就活の企業分析のやり方を徹底解説。企業分析を行う目的から、ミッション・IR・求人情報などの調べ方、企業・業界・競合・自分の4つの視点で整理するフレームワーク、志望動機や面接に活かすポイントまで紹介します。」（https://corp.neo-m.jp/marketer-gate/career-column/company-analysis）
-  - 「企業分析のやり方とは？効果的な項目や注意点を紹介 | あばば大学 — Jul 27, 2026 · 企業分析のフレームワーク 効率よく企業分析をするには、フレームワークの活用がおすすめです。考え方の枠組みとなるフレームワークを使って分析することで、より効率的に企業理解を深められます。以下では、企業分析におすすめのフレームワークを3つ紹介します。 3C分析 3C分析とは ...」（https://hr.ababa.co.jp/article/preparation/how-to-analyze-companies/）
-  - 「企業分析のやり方完全ガイド｜項目・情報源・活かし方を採用のプロが... — Apr 16, 2026 · 企業分析ノートの作り方と競合比較 集めた情報は、頭の中に置いておくだけでは面接で引き出せません。 企業分析ノート として1社ごとに整理しておくことを強くおすすめします。ノートは前述の7項目（事業内容・ビジネスモデル・強み弱み・業績・将来性・社風・求める人物像）を見出しに ...」（https://sinmido-recruit.com/columns/企業分析のやり方｜有報・四季報・ir資料を使った/）
 
 ## 求人情報・採用ページから会社の実態を読む方法（infer company from job postings）
 - 文脈：企業
@@ -12084,11 +12084,11 @@
 
 ## 非上場の売上を物理の足跡（拠点・床面積・設備台数・車両台数）から推定する方法と、評価額・資金調達から逆算するときの限界（estimate private company revenue physical footprint square footage locations equipment funding valuation limits）
 - 文脈：推定
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ18頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 実例：記載なし（読んだ18頁・検索12回）
 
 ## 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）（record linkage data cleansing impossible values renamed companies former names matching）
 - 文脈：手法
@@ -13568,19 +13568,19 @@
 
 ## 仮説の形（主効果・調整・媒介）を事業・市場の調べ物の仮説に当てはめる書き方（規模で向きが変わる仮説を規模別の表で確かめる）（hypothesis forms moderation mediation business research segment analysis）
 - 文脈：手順
-- 手順・やり方：記載なし（読んだ28頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 手順・やり方：記載なし（読んだ29頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 実例：記載なし（読んだ29頁・検索12回）
 
 ## 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）（corporate number 13-digit vs company registration number 12-digit Japan entity matching same name different company）
 - 文脈：一次情報の探し方
-- 手順・やり方：記載なし（読んだ14頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ14頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ14頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ14頁・検索12回）
-- 実例：記載なし（読んだ14頁・検索12回）
+- 手順・やり方：記載なし（読んだ15頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
+- 実例：記載なし（読んだ15頁・検索12回）
 
 ## 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）（selection of results multiple results per study risk of bias vs quality PRISMA 2020 explanation）
 - 文脈：突き合わせ
@@ -13744,38 +13744,39 @@
 ## 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）（weighted response rate establishment survey nonresponse categories FCSM）
 - 文脈：検証
 - 手順・やり方：
-  - 「paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「data collection methods, whether participation was mandatory or voluntary.)」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「processing system called StEPS, which is being phased in」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「data collection methods, whether participation was mandatory or voluntary.)」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「processing system called StEPS, which is being phased in」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「– statistical collection procedures and methods」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「statistical methods (broadly defined)」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「process, survey methodology, and statistics」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「use the data and how the methods chosen」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「– Weighting methods may include poststratification, raking,」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Each method of studying nonresponse」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Multiple methods are needed」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「– statistical collection procedures and methods」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「statistical methods (broadly defined)」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「process, survey methodology, and statistics」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「use the data and how the methods chosen」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「– Weighting methods may include poststratification, raking,」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Each method of studying nonresponse」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Multiple methods are needed」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Federal Committee on Statistical Methodology」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「measurement, response rate trends, methods to」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「trends. In Section III, we examine methods that the BLS」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「In the 1980’s, BLS developed a framework for」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「BLS-wide framework. Using the response rates」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「This section presents BLS’s framework and definitions,」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「collection methods (Ferguson, et.al, 2003).」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「1985) recommended a framework of accountability」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
 - 突き合わせ・推定：
-  - 「Total estimated quanity for all eligible reporting units」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「the weighted rate is generally used to indicate the proportion of some estimated population total which is contributed by」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「(4) measure proportion of estimates based on imputation, (5) measure relationships between the sample and the sampling」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「be considered to assess the overall quality of sample survey estimates.」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「O/(n+NAT) Pending rates. Rates to measure proportion of population estimate」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「N cfsi ÷∑ti To see how estimates for useable」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「Total estimated quanity for all eligible reporting units」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「the weighted rate is generally used to indicate the proportion of some estimated population total which is contributed by」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「(4) measure proportion of estimates based on imputation, (5) measure relationships between the sample and the sampling」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「be considered to assess the overall quality of sample survey estimates.」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「O/(n+NAT) Pending rates. Rates to measure proportion of population estimate」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「N cfsi ÷∑ti To see how estimates for useable」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「• e = estimated proportion of sample units of unknown eligibility」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• e = estimated proportion of sample units of unknown eligibility」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• e = estimated proportion of sample units of unknown eligibility that」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• wi = the proportion of the key estimate for the ith sample unit.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• For a sample mean, an estimate of the bias of the」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「– Use information to estimate characteristics of」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「1. Comparison to other estimates」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「2. Nonresponse bias for estimates based on」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「Estimates -- Benchmarking」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Data or estimates from another source that are」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「closely related to respondent estimates used to」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「may contain estimates of variables similar to those」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Difference between estimates from survey and」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Characteristics are estimated for respondents by」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「estimate characteristics of nonrespondents」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「weights are correlated with the estimate.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
 - 一次情報の探し方：
+  - 「refiling survey for a few states and one national survey,」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
   - 「https://aapor.org/wp-content/uploads/2023/05/Standards -Definitions-10th-edition.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
   - 「https://www.bls.gov/osmr/research -papers/2016/pdf/st160020.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
   - 「https://www.fcsm.gov/assets/files/docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
@@ -13787,37 +13788,37 @@
   - 「standards-apr2022.pdf. Accessed 17 Sept. 2024.」（https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf）
   - 「gov/indicator/qss/qsstecdoc.pdf.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 失敗・落とし穴：
-  - 「Nonresponse Bias Analysis for」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Nonresponse rates and Nonresponse bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「risk of nonresponse bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「decisions. Nonresponse bias analyses must be」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「suggest the potential for bias to occur.」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Guideline 1.3.4: Plan for a nonresponse bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Guideline 1.3.5: Plan for a nonresponse bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「nonresponse bias with an assessment of」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• For a sample mean, an estimate of the bias of the」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Nonresponse bias analyses can include:」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「Overview of Nonresponse Bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「2. Nonresponse bias for estimates based on」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「evaluate bias due to nonresponse in the survey」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「other data source is an indicator of bias (both」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「indication of the bias」（http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「Nonresponse Bias Analysis for」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Nonresponse rates and Nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「risk of nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「decisions. Nonresponse bias analyses must be」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「suggest the potential for bias to occur.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Guideline 1.3.4: Plan for a nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Guideline 1.3.5: Plan for a nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「nonresponse bias with an assessment of」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• For a sample mean, an estimate of the bias of the」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Nonresponse bias analyses can include:」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「Overview of Nonresponse Bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「2. Nonresponse bias for estimates based on」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「evaluate bias due to nonresponse in the survey」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「other data source is an indicator of bias (both」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「indication of the bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
 - 実例：
-  - 「selected surveys and provide examples of how agencies calculate and present response rates. We also」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「7. Basic description of survey administration design (Examples of information include: Panel survey,」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「American Association for Public Opinion Research (1998) Standard Definitions: Final Dispositions for Case Codes and」（https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf）
-  - 「selected surveys and provide examples of how agencies calculate and present response rates. We also」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「7. Basic description of survey administration design (Examples of information include: Panel survey,」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
-  - 「response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital」（https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf）
+  - 「as the ratio of the number of completed cases (or sufficient partials)」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「(C) to the number of in-scope sample cases (AAPOR, 2004):」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• C = completed cases or sufficient partials;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Ci = 1 if the ith case is completed;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Ri = 1 if the ith case is a refusal;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• NCi = 1 if the ith case is a noncontacted sample unit;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• Ui = 1 if the ith case is a sample units of unknown eligibility;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• = the mean based on all sample cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• = the mean based only on respondent cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• = the mean based only on the nonrespondent cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• n = the number of cases in the sample;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「• nnr= the number of nonrespondent cases.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「rates, and provide examples of response rates and」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「cases that provide a response, where an attempted case」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
 
 ## ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）（stock vs flow estimation market sizing demand side supply side sanity check）
 - 文脈：推定
@@ -14530,11 +14531,11 @@
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方（headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison）
 - 文脈：手法・企業調査
-- 手順・やり方：記載なし（読んだ28頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 手順・やり方：記載なし（読んだ20頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## 県・市の統計年鑑の用語の説明（製造品出荷額等・付加価値額の規模の境目・従業者の定義・凡例の無い x と -・市町村別と産業別の合計の照合）（prefectural statistical yearbook definitions manufacturing shipments value added size threshold）
 - 文脈：手法・統計
@@ -14546,11 +14547,11 @@
 
 ## 市場調査が「追認」になっていないかの点検（決める問いを先に1つに絞る・熱の数字でなく払う側の採算・コンサル・業界アナリストの随筆）（market research confirmation bias rubber stamp strategy operator economics consultant essay）
 - 文脈：手法・推定
-- 手順・やり方：記載なし（読んだ19頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
-- 実例：記載なし（読んだ19頁・検索12回）
+- 手順・やり方：記載なし（読んだ20頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）（private company research source matrix confidence levels conflicting sources adoption judgment）
 - 文脈：手法・企業調査

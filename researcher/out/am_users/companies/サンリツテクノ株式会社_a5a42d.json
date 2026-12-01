@@ -1,0 +1,535 @@
+{
+ "name": "サンリツテクノ株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T06:15:05.587053+00:00",
+ "official_url": "http://www.sanritsutechno.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　石井昌典",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 石井 昌典",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒406-0045 山梨県笛吹市石和町井戸211-4 TEL. 055-263-7632 FAX. 055-263-7527",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場",
+    "value": "〒406-0045 山梨県笛吹市石和町井戸211-4 TEL. 055-263-7632 FAX. 055-263-7527",
+    "url": "http://www.sanritsutechno.co.jp/access.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "笛吹市石和町井戸211-4",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "23名（2019年10月現在）",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "セラミックス・ガラス・結晶材料の精密微細加工",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品化、事業化に必要な加工技術を開発し、素材の持つ新しい可能性を提供します",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "サンリツテクノ㈱ | セラミックス･ガラス･結晶材料の精密微細加工",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・ガラス・結晶材料の受託加工メーカです",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最大φ500mmのセラミックスに対して、精度3µmの凹面研削が可能です",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "φ300クラスのセラミックス基板に対する、多角形アライメント切断が可能です",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "(チタン酸バリウム)、SrTiO",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "(チタン酸ストロンチウム)、M",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "(フェライト)、YAG(イットリア･アルミニウム･ガーネット)、LTCC(低温同時焼成セラミックス)、マシナブルセラミックス(マコール、マセライト、シェイパルＭソフト等)",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "SOI基板、金属充填Si基板、樹脂充填Si基板",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型材料(STAVX材, NAK材等)、モールド樹脂、ニッケルスタンパ、CFRP、MMC",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス、セラミックス、結晶材料 の受託加工を開始",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス･ガラス･結晶材料の精密微細加工",
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス･ガラス･結晶材料の精密微細加工",
+    "url": "http://www.sanritsutechno.co.jp/service4.html",
+    "pass": 1
+   },
+   {
+    "quote": "モールド樹脂 研削t0.05",
+    "url": "http://www.sanritsutechno.co.jp/service4.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス･ガラス･結晶材料の精密微細加工",
+    "url": "http://www.sanritsutechno.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "φ500大口径セラミックス",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "セラミックス･ガラス･結晶材料 の 精密微細加工 切断 研削 研磨 マシンニング",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容：セラミックス・ガラス・結晶材料の精密微細加工",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちはセラミックス、ガラス、結晶材料の精密微細加工技術を提供する製造受託企業で、日本全国100社以上の企業と取引があります",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "不定期、多品種少量生産から量産化まで",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※本システムは「平成24年度 ものづくり中小企業･小規模事業者試作開発等支援補助金」により構築したものです",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "初期の試作開発向けに、形状の作り込みが容易で、少量多品種に幅広く対応したシステムとなっていま",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型材料(STAVX材, NAK材等)、モールド樹脂、ニッケルスタンパ、CFRP、MMC",
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連事業 (口径300mm)",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連事業（検査装置用プローブカード）",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連事業（口径450mm）",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス治具(1)",
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス治具(2)",
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス治具(3)",
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "Si治具(3)",
+    "url": "http://www.sanritsutechno.co.jp/service3.html",
+    "pass": 1
+   },
+   {
+    "quote": "Si治具(4)",
+    "url": "http://www.sanritsutechno.co.jp/service3.html",
+    "pass": 1
+   },
+   {
+    "quote": "中央自動車道 甲府南インターチェンジ より北へ5km",
+    "url": "http://www.sanritsutechno.co.jp/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置の大口径化(φ450)に対応した、ロータリ研削盤と、最大□500mmの平面度及び平行度が測",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その用途は多岐に渡り、電子部品、光学部品、半導体製造装置向けの製造工程の一部を担っています",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-MAIL info@sanritsutechno.co.jp",
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-MAIL info@sanritsutechno.co.jp",
+    "url": "http://www.sanritsutechno.co.jp/service4.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-MAIL info@sanritsutechno.co.jp",
+    "url": "http://www.sanritsutechno.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 055-263-7632 E-MAIL info＠sanritsutechno.co.jp",
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "加工技術／製品一覧 | サンリツテクノ㈱ — 加工対象 シリコン、水晶、サファイヤ、LN (ニオブ酸リチウム)、LT (タンタル酸リチウム)、SiC単結晶、CVD-SiC、フェライト単結晶、YAG (イットリア･アルミニウム･ガーネット)、ガーネット、Ge (ゲルマニウム)、CaF2 (フッ化カルシム)、シンチレータ SOI基板、金属充填Si基板、樹脂充填Si基板",
+    "url": "https://sanritsutechno.co.jp/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "サンリツテクノ㈱ | セラミックス･ガラス･結晶材料の精密微細加工 — 製品化、事業化に必要な加工技術を開発し、素材の持つ新しい可能性を提供します。 トピックス 大口径セラミックスの凹面研削加工 （平成24年度 ものづくり補助金） 最大φ500mmのセラミックスに対して、精度3µmの凹面研削が可能です。",
+    "url": "http://www.sanritsutechno.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要 | サンリツテクノ㈱ - sanritsutechno.co.jp — 社名 サンリツテクノ株式会社 代表者 代表取締役 石井昌典 本社所在地 〒406-0045 山梨県笛吹市石和町井戸211-4 TEL. 055-263-7632 FAX. 055-263-7527 資本金 1,500万円 設立 1970年 従業員数 23名（2019年10月現在） 取引銀行 三菱東京UFJ銀行 相模原支店 東日本銀行 相模原支店",
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "笛吹市／サンリツテクノ株式会社 — Jan 30, 2025 · サンリツテクノ株式会社 企業概要 所在地：笛吹市石和町井戸211-4 事業内容：セラミックス・ガラス・結晶材料の精密微細加工 従業員数：30名 代表者：代表取締役 石井 昌典 笛吹市で操業する理由 1970年に神奈川県相模原市で創業しました。",
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンリツテクノ㈱ — お問い合わせ 弊社の加工技術に関するお問い合わせは、こちらで受付しております。 電話・FAX・メール TEL 055-263-7632 FAX 055-263-7527 E-MAIL info@sanritsutechno.co.jp",
+    "url": "http://www.sanritsutechno.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sanritsutechno.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/service4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanritsutechno.co.jp/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.sanritsutechno.co.jp/img/file1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanritsutechno.co.jp/service.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanritz-corp.co.jp/company2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanritz.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanritsu-g.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンリツテクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://sanritsutechno.co.jp/service.html",
+    "http://www.sanritsutechno.co.jp/",
+    "https://www.srt.co.jp/lp/",
+    "https://sanritu.co.jp/information/",
+    "https://www.sanyu-k.co.jp/processing/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンリツテクノ 会社概要 事業内容",
+   "results": [
+    "http://www.sanritsutechno.co.jp/company.html",
+    "https://www.city.fuefuki.yamanashi.jp/kanko/sangyo/shushoku/kigyousyoukai51.html",
+    "https://www.sanritz-corp.co.jp/company2.html",
+    "http://www.sanritsutechno.co.jp/",
+    "https://www.san-g.com/cd/index.html",
+    "http://www.sanritsu.com/profile/",
+    "http://sanritz-corp.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンリツテクノ お問い合わせ メール",
+   "results": [
+    "http://www.sanritsutechno.co.jp/contact.html",
+    "https://www.sanritz.co.jp/contact/",
+    "https://www.sanritsu-g.com/contact/",
+    "https://www.sanritz-corp.co.jp/contact.html",
+    "https://www.srt-sales.jp/inquiry.html",
+    "https://sanritsu.work/contact/",
+    "https://www.srt.co.jp/form/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンリツテクノ",
+   "results": [
+    "https://note.com/sanritsudenki",
+    "https://note.com/sanritsudenki/n/n77dc56d9f18f?hl=en",
+    "https://note.com/sanritsudenki/n/n77dc56d9f18f",
+    "https://note.com/sinritu/n/n1cfc57711bb2",
+    "https://note.com/sanritsudenki/n/nde5ff91b81c8",
+    "https://note.com/sanritsudenki/n/n39a7cd35681f",
+    "https://note.com/just_sable6529/n/nd39e048add23"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンリツテクノ",
+   "results": [
+    "https://x.com/sanritsudenki",
+    "https://x.com/sanritsudenki/status/2056680111559360944",
+    "https://x.com/SanritsuCorp",
+    "https://x.com/sanritsu",
+    "https://x.com/SanritsuGakki",
+    "https://x.com/hashtag/サンリツ",
+    "https://x.com/senritsu_lab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンリツテクノ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com サンリツテクノ",
+   "results": [
+    "https://www.facebook.com/sanritz.fb/",
+    "https://www.facebook.com/SANRITSU.GROUP/",
+    "https://www.facebook.com/sanritsu.page/",
+    "https://www.facebook.com/sannritsu/",
+    "https://www.facebook.com/sanritsujp/",
+    "https://www.facebook.com/Sanritsu-Technology-Subic-Inc-163801537146793/",
+    "https://www.facebook.com/Sanritsu-Technology-Subic-259240237815231/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンリツテクノ note 社長",
+   "results": [
+    "https://shachojp.com/p/sanritsu",
+    "https://kigyo-scope.jp/company/9366/ceo/",
+    "https://www.srt.co.jp/company/message.html",
+    "https://shachomeikan.jp/industry_article/5026",
+    "https://the-shashi.com/tse/9366/executives/",
+    "https://the-shashi.com/tse/9366/ceo/",
+    "http://www.sanritsu.com/profile/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンリツテクノ X 投稿",
+   "results": [
+    "http://www.sanritsutechno.co.jp/",
+    "https://x.com/SanritsuCorp/status/1354604486778445828",
+    "https://x.com/SanritsuCorp/status/1364842253437526018",
+    "https://photo-tools.tech/",
+    "https://help.x.com/ja",
+    "http://www.sanritsu.com/",
+    "https://help.x.com/ja/using-x/create-a-thread"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

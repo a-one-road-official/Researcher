@@ -1,0 +1,620 @@
+{
+ "name": "Claitec",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜AI送信済み",
+ "researched_at": "2026-12-01T06:39:37.769290+00:00",
+ "official_url": "https://claitec.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Soluciones de seguridad industrial, prevención de accidentes",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TROAX ACTIVE SAFETY es una empresa tecnológica especializada en la implementación de",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "soluciones de seguridad industrial y de prevención de accidentes laborales y que forma parte del grupo TROAX",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Nuestra gama de productos se compone de varios",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "que se adaptan a las necesidades de cada empresa.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "· Aumento en sus niveles de prevención en zonas de alto riesgo.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "y los activos, previniendo accidentes por",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "· Mejorar el nivel de seguridad de la empresa.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solución para la prevención de riesgos laborales en accidentes ocasionados por caídas de personas a fosos o a...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sirve para digitalizar el control de la prevención de riesgos, minimizar los accidentes laborales y disminuir...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución VAS advierte a los peatones y/o a las carretillas ante situaciones de riesgo, proyectando señales...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Política de privacidad",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Invertir en sistemas de seguridad es una decisión clave para cualquier empresa....",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "He leído y acepto la política de privacidad",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Settings saved!",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Configuracion de Privacidad",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open Privacy settings",
+    "url": "https://claitec.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Soluciones de seguridad industrial, prevención de accidentes",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mismo equipo y experiencia, mayor capacidad global en seguridad industrial.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "soluciones de seguridad industrial y de prevención de accidentes laborales y que forma parte del grupo TROAX",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Copilot: Un Sistema Integral para el Control de vehículos industriales",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "En el ámbito industrial, garantizar la seguridad de los trabajadores y la...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Mismo equipo y experiencia, mayor capacidad global en seguridad industrial.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "El 16.7% de los accidentes laborales son causados por carretillas en la industria. El coste mínimo por día de baja por accidente asciende a 1.500 €.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución PAS minimiza los riesgos por atropello entre carretillas y peatones en zonas de trabajo comunes.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución LSA (Low Speed Area) permite limitar la velocidad en que circulan las carretillas en diferentes...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución CAS-G2 (Sistema Anticolisión) minimiza los riesgos por colisión entre carretillas.",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Detección inteligente en carretillas (CAMERA IA)",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución AISS minimiza los riesgos por atropello entre carretillas y peatones en zonas de trabajo comunes...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución VAS advierte a los peatones y/o a las carretillas ante situaciones de riesgo, proyectando señales...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La solución NAS (Seguridad para pasillo estrecho) minimiza los riesgos por colisión entre carretillas en zonas...",
+    "url": "https://claitec.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "claitec » Products — claitec » Products Claitec https://claitec.com > productos",
+    "url": "https://claitec.com/category/productos/",
+    "pass": 3
+   },
+   {
+    "quote": "Troax AB acquires Claitec Solutions SL — Troax AB acquires Claitec Solutions SL Troax https://www.troax.com > press-releases",
+    "url": "https://www.troax.com/investors/press-releases/troax-ab-acquires-claitec-solutions-s-l-c8b951f9/",
+    "pass": 3
+   },
+   {
+    "quote": "Resources - Claitec — Resources - Claitec Claitec https://claitec.com > resources",
+    "url": "https://claitec.com/en/resources/",
+    "pass": 3
+   },
+   {
+    "quote": "Claitec - LinkedIn — Claitec - LinkedIn LinkedIn https://es.linkedin.com > claitec",
+    "url": "https://es.linkedin.com/company/claitec",
+    "pass": 3
+   },
+   {
+    "quote": "claitec » Videos — claitec » Videos Claitec https://claitec.com > tag > videos",
+    "url": "https://claitec.com/tag/videos/",
+    "pass": 3
+   },
+   {
+    "quote": "Claitec technology — Claitec technology Claitec https://claitec.com > technology",
+    "url": "https://claitec.com/en/technology/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Claitec ha aportado la tecnología 3D para producir máscaras ... Claitec (@claitec). Claitec ha aportado la tecnología 3D para producir máscaras de protección para los centros de salud primaria y hospitales. https://t.co ...",
+    "url": "https://x.com/claitec/status/1244919887916609538",
+    "pass": 3
+   },
+   {
+    "quote": "Maria Pallàs (@mariapallas9) / Posts / X 📎 🔁 Reposted by Maria Pallàs Claitec claitec Aug 29 Find us and discover our safety solutions at @Troax / @Troax_GB stand (5B26) in @IMHX The Logistics Solutions Show 2022, @claitec team will join on 7th and 8th September 💬 0",
+    "url": "https://x.com/mariapallas9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Claitec - LinkedIn Claitec - LinkedIn LinkedIn https://www.linkedin.com > claitec",
+    "url": "https://www.linkedin.com/company/claitec",
+    "pass": 3
+   },
+   {
+    "quote": "Francesc Alegre Peregrina - Claitec - LinkedIn Francesc Alegre Peregrina - Claitec - LinkedIn LinkedIn https://es.linkedin.com > ...",
+    "url": "https://es.linkedin.com/in/francesc-alegre-peregrina-b71b0747",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Claitec - Part of Troax group | Girona - Facebook Claitec - Part of Troax group | Girona - Facebook Facebook https://www.facebook.com > claitec",
+    "url": "https://www.facebook.com/claitec/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://claitec.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.contec.com/jp/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/troax/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exida.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/invest/newsroom/2022/526086e0f8d3253a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=222385585664_1790294400114",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jcct.co.jp/manufacturer_cate/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://karatec.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamitsu.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.troax.com/investors/press-releases/troax-ab-acquires-claitec-solutions-s-l-c8b951f9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/company/claitec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.intenseye.com/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://safetychain.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eldmandate.biz/partner-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/12201-49",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-vc-monolith-pico/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claltech.com/news-and-blog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Joyson_Safety_Systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/claitec/status/1244919887916609538",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mariapallas9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/claitec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/francesc-alegre-peregrina-b71b0747",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/claitec/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Claitec 日本 導入",
+   "results": [
+    "https://www.contec.com/jp/case-studies/",
+    "https://pr.mono.ipros.com/troax/",
+    "https://www.exida.com/japan",
+    "https://www.jetro.go.jp/invest/newsroom/2022/526086e0f8d3253a.html",
+    "https://www.axelent.com/jp/warehouse-automation-safety/secure-material-flow-handling/material-handling",
+    "https://www.safetyplus.jp/basic-series/profile.php",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%95%E3%83%88%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E8%A1%9D%E7%AA%81%E9%98%B2%E6%AD%A2%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91-contour-catch-tfbgf",
+    "https://claroty-jp-newsroom.prezly.com/category/dao-ru-shi-li",
+    "https://jp.ctetechcorp.com/news/content?id=122",
+    "https://claitec.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Claitec 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=222385585664_1790294400114",
+    "https://www.jcct.co.jp/manufacturer_cate/distributor/",
+    "https://karatec.co.jp/agency/",
+    "https://www.kamitsu.co.jp/agency/",
+    "https://www.semitec.co.jp/corporate/sales/",
+    "https://logical-innovations.co.jp/sales-agent/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=482",
+    "https://www.taiyo-ltd.co.jp/kpl_jp/sales/dairiten_kplnet.html",
+    "https://bbguide.jp/shop/",
+    "https://claitec.com/en/category/products/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Claitec Japan",
+   "results": [
+    "https://claitec.com/category/productos/",
+    "https://www.troax.com/investors/press-releases/troax-ab-acquires-claitec-solutions-s-l-c8b951f9/",
+    "https://claitec.com/en/resources/",
+    "https://es.linkedin.com/company/claitec",
+    "https://www.hcltech.com/geo-presence/japan",
+    "https://www.celestica.com/about-us/locations/japan",
+    "https://www.clea-japan.com/en.html",
+    "https://www.axelent.com/jp",
+    "https://care-tec.jp/",
+    "https://ja.wikipedia.org/wiki/CEATEC_JAPAN"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Claitec manufacturing customer case study",
+   "results": [
+    "https://claitec.com/tag/videos/",
+    "https://www.intenseye.com/customers/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://safetychain.com/resources/case-studies",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963UG-Tf6NoHkIY7goSkk3SrImFl5J5pKzfI9x18Ahl3iUYrsqKt",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://c3.ai/customers",
+    "https://www.getmaintainx.com/case-studies",
+    "https://claitec.com/en/company-safety-solutions/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Claitec white label OR reseller OR partner program",
+   "results": [
+    "https://claitec.com/en/technology/",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.intermedia.com/resellers",
+    "https://wayfront.com/features/resellers",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Claitec founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/12201-49",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-vc-monolith-pico/",
+    "https://claltech.com/news-and-blog/",
+    "https://growjo.com/company/Joyson_Safety_Systems",
+    "https://getlatka.com/companies/clinch",
+    "https://gaps.com/finance/",
+    "https://tracxn.com/d/companies/clairco/__sJ0PrvP8sOM_2L5R2SHr-gt48g6-BuPMGnM4sWjHi0s",
+    "https://www.caplight.com/company/clair",
+    "https://light.inc/blog",
+    "https://compworth.com/company/claitec"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Claitec",
+   "results": [
+    "https://note.com/maechan136/n/n4542e46fad04",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/生徒会",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Claitec",
+   "results": [
+    "https://x.com/claitec/status/1244919887916609538",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/mariapallas9",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Claitec",
+   "results": [
+    "https://www.linkedin.com/company/claitec",
+    "https://www.linkedin.com/posts/recycling-equipment-inc_avoid-accidents-before-they-happen-the-activity-7160980574478721024-L1G-",
+    "https://es.linkedin.com/in/ricardchetrit",
+    "https://es.linkedin.com/in/francesc-alegre-peregrina-b71b0747",
+    "https://se.linkedin.com/in/anh-nguyen-38568852",
+    "https://se.linkedin.com/posts/troax-uk-ltd_claitec-warehouse-safety-solutions-activity-7031362992914989056-K2cb",
+    "https://www.linkedin.com/in/mike-east-b6292baa",
+    "https://es.linkedin.com/in/josep-surroca-altarriba-332922275",
+    "https://es.linkedin.com/in/mariapallas",
+    "https://www.linkedin.com/jobs/claitec-jobs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Claitec",
+   "results": [
+    "https://www.facebook.com/claitec/",
+    "https://www.facebook.com/mresimports/",
+    "https://www.facebook.com/FaincaGrouproCA/videos/seguridad-primero-con-el-sistema-de-alerta-de-peatones-pas-de-claitec-nuestro-si/983278739458921/",
+    "https://www.facebook.com/FaincaGrouproCA/videos/%EF%B8%8F-no-pierdas-de-vista-a-los-transe%C3%BAntes-con-el-sistema-de-alerta-de-peatones-pas/808294534249059/",
+    "https://www.facebook.com/apeximportab/",
+    "https://www.facebook.com/61573628171877/posts/hse-interview-55-electrical-hazard-you-find-a-damaged-electrical-cable-with-expo/122132920532787605/",
+    "https://www.facebook.com/p/Pepinos-Mexican-Restaurant-100029060635199/",
+    "https://www.facebook.com/61573628171877/posts/hse-interview-question-16-electrical-hazards-what-are-electrical-hazards-learn-c/122135701964787605/",
+    "https://www.facebook.com/100064389863892/posts/efter-en-helg-med-typ-storm-och-kallras-s%C3%A5-blev-micke-helgens-vinnare-p%C3%A5-356-cm/713717760784546/",
+    "https://www.facebook.com/claitec/posts/april-28th-marks-the-international-𝗗𝗮𝘆-𝗳𝗼𝗿-𝗦𝗮𝗳𝗲𝘁𝘆-𝗮𝗻𝗱-𝗛𝗲𝗮𝗹𝘁𝗵-𝗮𝘁-𝗪𝗼𝗿𝗸️️this-year-/1496311218443506/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Claitec note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/jtekt_kondou",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.youtube.com/watch?v=undEMR2N-yY",
+    "https://note.com/trex_ai",
+    "https://www.facebook.com/forkcorp/posts/note%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E8%A8%98%E5%BF%B5%E3%81%99%E3%81%B9%E3%81%8D%E7%AC%AC1%E5%9B%9E%E3%81%AF%E7%A4%BE%E9%95%B7%E4%BD%90%E8%97%A4%E3%81%B8%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%A7%E3%81%99note%E3%82%92%E9%96%8B%E8%A8%AD%E3%81%97%E3%81%9F%E7%90%86%E7%94%B1%E3%82%92%E3%81%AF%E3%81%98%E3%82%81ai%E6%99%82%E4%BB%A3%E3%81%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%8C%E7%9B%AE%E6%8C%87%E3%81%99%E9%80%B2%E5%8C%96%E3%82%84%E3%83%88%E3%83%83%E3%83%97%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%89%E3%81%97%E3%81%95%E3%81%9D/1686440980157176/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Claitec X 投稿",
+   "results": [
+    "https://x.com/claudeai",
+    "https://www.youtube.com/watch?v=wE-bI707baw",
+    "https://uravation.com/media/claude-code-x-auto-post-2026/",
+    "https://nexa-corp.jp/claude-code-tweet-auto-draft-x/",
+    "https://www.youtube.com/watch?v=4JzX-H7PSQk",
+    "https://note.com/yusuke77/n/n1aefe133be43",
+    "https://post-mesh.com/articles/claude-app-x-posting",
+    "https://zenn.dev/gappy/articles/claude-code-x-post",
+    "https://www.upload-post.com/ja/skills/claude-code/x/",
+    "https://claitec.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

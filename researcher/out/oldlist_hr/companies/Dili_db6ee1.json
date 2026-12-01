@@ -1,0 +1,1303 @@
+{
+ "name": "Dili",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T06:30:19.370486+00:00",
+ "official_url": "https://www.dili.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://www.tooljunction.io/ai-tools/dili/company",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$21.7M",
+    "url": "https://www.tooljunction.io/ai-tools/dili/company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The operating system for construction projects.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "payroll uploads. Dili replaces the 32-hoop compliance",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From prevailing wage tracking to apprenticeship",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "monitoring to project closeout, Dili integrates every",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "layer of project compliance through a unified",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Project Compliance Overview",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "flagged — Project 1089",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "apprentice cert — Project 998",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "— Project BR0603",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "batch #4021 processed",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every Stage of the Project",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end prevailing wage and apprenticeship monitoring backed by former DOL and EPC compliance experts. We handle everything so you can focus on building.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drag-and-drop payroll uploads, automated wage validation, and real-time dashboards. Five minutes a week per contractor.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized prevailing wage monitoring for A&R projects with unique classification and wage determination requirements.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous real-time compliance oversight with automated alerts, exception flagging, and weekly status reports across your entire project portfolio.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hands-on training for contractors and project teams on prevailing wage, apprenticeship requirements, and certified payroll, so compliance starts at the source.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevailing Wage Compliance",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship & Ratio Compliance",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomy Across the Project Lifecycle",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "cross-references them against prevailing wage",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct integration with SAM.gov provides current",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prevailing wage rates across all 50 states and counties.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to each project based on location, trade, and project",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship Compliance Tracking",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor apprentice-to-journeyman ratios, track",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dili | Case Study — $100K+ in Hidden Penalty Exposure Across 14 Solar Projects",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "1,393 Prevailing Wage Violations Exposed Across a 14-Project Solar Portfolio — in One Week",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How a top-10 U.S. solar developer replaced months of manual compliance work with real-time IRA prevailing wage monitoring.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Labor hours processed",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Every project is its own LLC. Every LLC has its own construction financing and tax equity partnership. And every tax equity closing requires clean prevailing wage documentation — or the deal doesn't close.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The client's prevailing wage compliance process was entirely manual. Their team had built a complex system of Excel templates that EPC contractors were required to fill out for each project. This data was then piped into a BI dashboard for tracking. The process was fragile, time-consuming, and error-prone:",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The client's project management team could confirm data was being entered, but lacked the capacity to verify wage rates, overtime calculations, or apprenticeship ratios in real time. Issues compounded silently until the end of a project.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Audit-stage surprises.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "An external consultant reviewed documentation only at the end of each project. By then, the volume of questions and discrepancies was overwhelming, with findings arriving too late to cure affordably.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Under IRA prevailing wage rules, a single underpayment — even by a dollar — that isn't corrected within the quarter triggers a $5,000 penalty. Apprenticeship violations escalate from $50/hour to $500/hour if the IRS determines \"intentional disregard.\" Across 100 projects a year, the portfolio-level exposure runs into the tens of millions.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "\"There's so much pain in this process. We're spending hundreds of hours chasing Excel files, and we still can't tell you if we're actually compliant on any given project.\"",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The client chose to pilot Dili on an initial batch of 14 projects spanning Illinois and Virginia — deliberately selecting projects that were close to or past mechanical completion. This was the hardest possible test: a lookback across completed work with data scattered across SharePoint, inconsistent contractor formats, and missing documentation.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Batch 1 work order (14 projects) executed",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Data ingestion and processing begins",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Priority project report delivered for tax equity transaction",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Processed 83,000+ Labor Hours in Days, Not Months",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Dili ingested and analyzed the entire portfolio in approximately one week — a process that had previously taken the client's team months of manual effort.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "One contractor provided two separate Excel files — one for daily hours worked, another for pay rates — with no certified payroll at all. Dili's team developed a workaround to combine and ingest these non-standard files, then built a repeatable template so the contractor could continue submitting in their preferred format while still flowing into the system.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Other contractors submitted Illinois CTP forms, WH-347s, payroll exports, and ad-hoc spreadsheets. Dili's platform read and normalized all of them. No contractor was asked to change their workflow — Dili met them where they were.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Managing prevailing wage across multiple contractors and formats?",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Across the 14-project portfolio, Dili identified",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "that the client's manual process had not caught:",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Workers paid below the applicable prevailing wage rate",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship violations",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing apprentices, ratio violations, missing program documentation",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "One compliance slip can put billions in tax credit funding at risk. Dili combines software with expert compliance teams to handle prevailing wage and Davis-Bacon requirements for America's largest infrastructure projects across energy, data centers, and advanced manufacturing. To date, we've protected more than $1B in funding.",
+    "url": "https://www.dili.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.dili.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Dili now serves over 700 projects and more than 70 of America's top EPCs and developers.",
+    "url": "https://www.dili.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Across energy, infrastructure, datacenters, advanced manufacturing, and construction, Dili has run prevailing wage, apprenticeship, & other labor compliance to help customers secure over $1 billion in federal funding.",
+    "url": "https://www.dili.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Now, we're hiring across engineering, customer success, and sales.",
+    "url": "https://www.dili.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Resistance to Indonesian rule faced violent repression, and a",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "led to international pressure culminating in an",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "occurred in 1516, returning with sandalwood. In 1521, sandalwood was left out of a list of products under royal monopoly, leaving most trade with Timor in the hands of private enterprises.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "In 1641, a number of kings in Timor converted to Catholicism while seeking Portuguese protection. This introduced a political dimension to Portuguese influence, which had previously been primarily economic.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "construction, and advanced manufacturing. Real numbers",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Inflation Reduction Act unlocked hundreds of billions for energy, infrastructure, and manufacturing. It also created a pattern we recognized: massive industries, complex compliance requirements, and no purpose-built software to handle them. Nobody was building for this.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Decades of experience across clean energy infrastructure, advanced manufacturing, and capital projects. They know the field because they've been in the field.",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Infrastructure · Clean Energy · Data Centers · Advanced Manufacturing",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dili | Case Study — $100K+ in Hidden Penalty Exposure Across 14 Solar Projects",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "One compliance slip can put billions in tax credit funding at risk. Dili combines software with expert compliance teams to handle prevailing wage and Davis-Bacon requirements for America's largest infrastructure projects across energy, data centers, and advanced manufacturing. To date, we've protected more than $1B in funding.",
+    "url": "https://www.dili.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Across energy, infrastructure, datacenters, advanced manufacturing, and construction, Dili has run prevailing wage, apprenticeship, & other labor compliance to help customers secure over $1 billion in federal funding.",
+    "url": "https://www.dili.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2004 18,331 people were working in the agricultural sector, 1,885 in resources and manufacturing, 5,027 in hospitality, 3,183 in finance, real estate, and logistics, 6,520 in government services and security, 879 in home industries, 6,354 for international diplomatic bodies, and 2,142 unknown.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Some tourism and industrial complexes are being developed within the metropolitan area.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Cooking remained carried out using firewood by 66.2% of households, with electricity being used by just 10.1%.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "water treatment plants",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The lack of manufacturing in the city is thought to have limited potential water pollution. However, pollution risks emerge from the common discharge of untreated household water,",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Hera and Tibar lack water treatment plants, with residents relying on boreholes and delivery by water trucks.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "As of 2010, only 30.3% of households had access to a sceptic tank. The most common sewage disposal system was pit latrines, which were used by 50.7% of households.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "\"Three Telecommunication Operators in TL attend 2023 BATIC conference\"",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Harris County, TX",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "employees, finances, and compliance requirements",
+    "url": "https://www.dili.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An external consultant reviewed documentation only at the end of each project. By then, the volume of questions and discrepancies was overwhelming, with findings arriving too late to cure affordably.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "that had accumulated undetected. Another project carried over",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "This was at the time part of the Motael kingdom, whose leader was friendly with the Portuguese authorities. The governor occupied an existing fortified structure, and with the assistance of the Motael leader began to construct a new settlement. The area surrounding the settlement was",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", which was resolved upon the arrival of a new governor. In response to Dutch provocations, a permanent military force was established in 1818.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", who arrived in 1834 and rebuilt the settlement along a grid. This saw expansion along the coast, but also southwards as the wetlands between the original city and Lahane were",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "As the administrative structures developed, Dili became part of the Dili municipality in 1940, the first municipal administration to be created. At the time the municipality was larger, including what is now the",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "In response, the Japanese invaded Dili as part of a two-pronged",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Portuguese Timor became a full part of Following the initial post-war reconstruction of Dili's immediately critical infrastructure, an urban plan was developed in 1951 covering urban layout, road development, zoning, and building regulations.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", as part of an",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Part of the internal migration was due to people fleeing the continuing conflict in rural areas.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "arrived on 20 September.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", north of Dili, which was formerly part of the municipality",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "often stretched along the main road running through the old part of the city, the",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The main government complex is located at the Largo Infante Dom Henrique, next to the seafront. This location was part of the 1951 urban plan.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Despite this lack of information, most in the city claim ownership of their homes, with 90% of homes considered owned by an individual or by a family.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The Dili district as a whole has a higher significantly higher living standard than any other part of the country,",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ". Within this, it is part of the smaller \"Dili-Tibar-Hera\" area in which the government plans to develop the service sector.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The city is also part of what is designated the central tourism zone. Sites related to important historical events are promoted, as well as eco-tourism.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Half of visitors arriving at Dili's airport come from three countries: Australia, Indonesia, and Portugal.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Cooking remained carried out using firewood by 66.2% of households, with electricity being used by just 10.1%.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "part of a ring surrounding the country.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "activity in the country is primarily carried out using mobile phones, with most of the country's 3000",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The roads heading into and out of Dili to the East and West carry over 1,000 non-motorbike vehicles daily.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", carrying 140 members of the",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Within the city, cultural differences exist not only between different ethnolinguistic groups, but between more established residents of the city, and recent immigrants who retain different cultural practices. Legal traditions reflecting Portuguese and Indonesian rule do not always align with customary practices, such as in the recognition of marriages.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "New arrivals often settle near those from the same area of origin, leading Dili's urban population to have formed into a patchwork of different communities.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Miller, Barry; Carroll, Michael (May 2002).",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Dili Funding, Revenue & Investors — $21.7M Raised (2026) | ToolJunction",
+    "url": "https://www.tooljunction.io/ai-tools/dili/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "世界No.1取締役会ソフトウェア | 98.8% 顧客維持率| Diligent — ディリジェント・ミニッツ（取締役会議事録ソフトウェア）は、取締役会の会議前、最中、そして会議後すべての工程において、議事録作成や、業務タスク管理等、取締役会事務局の業務効率化を全面的にサポートいたします",
+    "url": "https://learn.diligent.com/board-meeting-software-japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "Dili - Wikipedia — Centuries of Portuguese rule were interrupted in World War II, when Dili became the site of a battle between Allied and Japanese forces. The damaged city returned to Portuguese control following the war.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Presidente Nicolau Lobato International Airport - Wikipedia — Dili Airport (IATA: DIL, ICAO: WPDL), officially Presidente Nicolau Lobato International Airport (Portuguese: Aeroporto Internacional Presidente Nicolau Lobato, Tetun: Aeroportu Internasional Presidente Nicolau Lobato), and formerly Comoro Airport (Indonesian: Bandar Udara Komoro), is an international airport serving Dili, the capital c",
+    "url": "https://en.wikipedia.org/wiki/Presidente_Nicolau_Lobato_International_Airport",
+    "pass": 3
+   },
+   {
+    "quote": "Embassy of Japan in Timor-Leste — Japan Maritime Self-Defense Force JS MURASAME called at the port of Dili The Ambassador and the President visited the NGO project sites in Aileu and Maubisse Japan is Committed to the Improvement of 20 Maternal and Newborn Care Facilities in 12 Municipalities through the collaborations with UNFPA",
+    "url": "https://www.timor-leste.emb-japan.go.jp/itprtop_en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cheap flights from Dili to Japan from $886 | Skyscanner — Looking for a cheap last-minute deal or the best round-trip flight from Dili to Japan? Find the lowest prices on one-way and round-trip tickets right here.",
+    "url": "https://www.skyscanner.com/routes/dil/jp/dili-to-japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "Dili to Japan - 5 ways to travel via train, and plane - Rome2rio — There are 5 ways to get from Dili to Japan by plane or train Select an option below to see step-by-step directions and to compare ticket prices and travel times in Rome2Rio's travel planner.",
+    "url": "https://www.rome2rio.com/s/Dili/Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Dili | Case Study — $100K+ in Hidden Penalty Exposure Across ... — How a top-10 U.S. solar developer used Dili to uncover 1,393 prevailing wage violations across 14 projects in one week — replacing months of manual compliance work.",
+    "url": "https://www.dili.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Dili — Compliance Automation — Our customers caught the flags, fixed the problems, and protected over a billion dollars in funding from potential fines, clawbacks, and lost credits before auditors ever came knocking.",
+    "url": "https://www.dili.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dili 2026 Company Profile: Valuation, Funding & Investors ...Dili Funding, Revenue & Investors — $21.7M Raised (2026 ...Dili - 2026 Company Profile, Team, Funding & Competitors - TracxnDili (Financial Software) 2026 Company Profile: Valuation ...Dili Stock Price, Funding, Valuation, Revenue & Financial ...dili: Funding, Investors & Team (Nov 2026) | FundedIQDili - Products, Competitors, Financials",
+    "url": "https://pitchbook.com/profiles/company/529758-01",
+    "pass": 3
+   },
+   {
+    "quote": "Dili Funding, Revenue & Investors — $21.7M Raised (2026 ... — How much funding has Dili raised? Dili has raised $21.7M and is at the Series A stage. Investors include Khosla Ventures, Allianz, Rebel Fund, Brick and Mortar Ventures.",
+    "url": "https://www.tooljunction.io/ai-tools/dili/company",
+    "pass": 3
+   },
+   {
+    "quote": "Dili - 2026 Company Profile, Team, Funding & Competitors - Tracxn — Sep 6, 2026 · Dili is a seed company based in New York City (United States), founded in 2023 by Brian Fernandez and Stephanie Song. It operates as an AI-powered diligence platform for private equity and venture capital deal teams to make data-driven investment decisions.",
+    "url": "https://tracxn.com/d/companies/dili/__RmFf0cS7dfDnjNWXZW1NeuWTdq3bUsi0rC10UoZcQkU",
+    "pass": 3
+   },
+   {
+    "quote": "Dili (Financial Software) 2026 Company Profile: Valuation ...Dili Stock Price, Funding, Valuation, Revenue & Financial ...dili: Funding, Investors & Team (Nov 2026) | FundedIQDili - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, and executives for Dili (Financial Software). Use the PitchBook Platform to explore the full profile. Jul 1, ",
+    "url": "https://pitchbook.com/profiles/company/636077-44",
+    "pass": 3
+   },
+   {
+    "quote": "Dili Stock Price, Funding, Valuation, Revenue & Financial ... — Jul 1, 2023 · See Dili funding rounds, investors, investments, exits and more. Evaluate their financials based on Dili's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/dili/financials",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "rule followed, during which international agencies began the reconstruction of the city. Dili became the capital of an independent Timor-Leste in 2002. A",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "and Japanese forces. The damaged city returned to Portuguese control following the war. In 1975,",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "A Japanese ship off Dili in 1943",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "saw East Timor as a potential target for Japanese invasion. Upon the outbreak of the",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "In response, the Japanese invaded Dili as part of a two-pronged",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese left the Portuguese governor nominally in position, but took over administration. Much of Dili was destroyed during the war,",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "from the initial Japanese invasion and from later allied bombings.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese forces on the island of Timor surrendered to Australian forces at the end of the war.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ", Japan (2005)",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "\"Japan's reluctant decision to occupy Portuguese Timor, 1 January 1942 – 20 February 1942\"",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "\"Surrender of the Japanese in the Timor area, World War II\"",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ". Japan International Cooperation Agency. October 2016.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ". Japan International Cooperation Agency. February 2014.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": ". Japan International Cooperation Agency. November 2011.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "Project for Study on Dili Urban Master Plan (Report). Japan International Cooperation Agency (JICA). 2016.",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "\"Embassy of Japan in Timor-Leste\"",
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "pass": 3
+   },
+   {
+    "quote": "日本消化器病学会・日本肝臓学会ガイドライン、MSDマニュアル等",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「AST/ALT“読み解き”の最前線—薬剤師が見抜くDILI・肝疾患と服薬適正... Sep 17, 2025 · 1. AST・ALTの上昇パターンと疾患・薬剤の鑑別 ALT上昇：肝臓特異的で薬剤性肝障害（DILI）、脂肪肝、慢性肝炎の評価に有用。 ALT＞ASTは慢性かつ軽度障害を示唆。 chiba-u+2 AST＞ALT：アルコール性肝障害、重症肝疾患、肝外（心筋梗塞・筋疾患）も疑う。",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "抗結核薬による肝障害（DILI）｜Makisey Nov 16, 2023 · 要約： 抗結核薬による肝障害（抗結核DILI）は、治療中断を必要とする最も一般的な有害事象（AE）であるが、予防法はない。 本研究の目的は、抗結核薬物性肝障害を予防するためのハーブ／代替薬の有効性と安全性を検討することである。",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「AST/ALT“読み解き”の最前線—薬剤師が見抜くDILI・肝疾患と服薬適正化」｜元気なジイジ薬剤師",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "「AST/ALT“読み解き”の最前線—薬剤師が見抜くDILI・肝疾患と服薬適正化」",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "1. AST・ALTの上昇パターンと疾患・薬剤の鑑別",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "上昇：肝臓特異的で薬剤性肝障害（DILI）、脂肪肝、慢性肝炎の評価に有用。ALT＞ASTは慢性かつ軽度障害を示唆。",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "：アルコール性肝障害、重症肝疾患、肝外（心筋梗塞・筋疾患）も疑う。筋トレ後や高齢患者の多剤服用にも注意。",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "：2以上ならアルコール性肝障害強く示唆。薬剤起因性でも比が重要な手がかり。",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "【具体的な薬剤起因性肝障害（DILI）の例】",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "急性服薬→高度AST/ALT上昇（>500 IU/L）。重症時はAST優位＋T-Bil/PT延長も。",
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "pass": 3
+   },
+   {
+    "quote": "抗結核薬による肝障害（DILI）｜Makisey",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "抗結核薬の肝障害に関する話題が２つ立て続けて報告されている。",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "Lim, Wei Shen, Anthony Avery, Onn Min KonとMartin Dedicoat. 「Anti-tuberculosis drug-induced liver injury」. BMJ (Clinical research ed.) 383 (2023年10月27日): e074866.",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "https://doi.org/10.1136/bmj-2023-074866",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "抗結核薬による肝障害（DILI）の初期症状は非特異的であり、活動性結核に起因する症状と重複しているため、患者はその症状を認識したり報告したりしないことがある。",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "最初のDILIから回復した後、同じ抗結核薬を再投与しても80～90％の患者はDILIを再発しない。",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "Akkahadsee, Pattaraporn, Ratree Sawangjit, Panumart Phumart, Nathorn ChaiyakunaprukとDuangkamon Sakloetsakun. 「Systematic review and network meta-analysis of efficacy and safety of interventions for preventing anti-tuberculosis drug induced liver injury」. Scientific reports 13, no. 1 (2023年11月14日): 19880.",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   },
+   {
+    "quote": "https://doi.org/10.1038/s41598-023-46565-3",
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dili (@dili_ai) / X Dili is the AI platform to get projects built faster. Backed by @khoslaventures, @ycombinator and more.",
+    "url": "https://x.com/dili_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dili International Film Festival (@DiliFilmFest) / Posts / X #TimorLeste is buzzing with local film makers getting ready to submit for the first ever Dili International Film Fest. International film makers can upload their films via @FilmFreeway .",
+    "url": "https://x.com/DiliFilmFest",
+    "pass": 3
+   },
+   {
+    "quote": "DILI on X: \"@ilovepeaksouls2 @sacrificialdrea He saved that ... @ilovepeaksouls2 @sacrificialdrea He saved that dog from an incoming speeding car remember? He's the GOAT fr",
+    "url": "https://x.com/dili369_/status/2127344806841950255",
+    "pass": 3
+   },
+   {
+    "quote": "BA'DILI (@Mvtvri) / X BA'DILI 182.6K posts BA'DILI @Mvtvri || Tomorrow We Try Again. || 🌍 Joined October 2010",
+    "url": "https://x.com/Mvtvri",
+    "pass": 3
+   },
+   {
+    "quote": "Dili (@dili_ai) / X Feb 22, 2023 · Dili is the AI platform to get projects built faster. Backed by @khoslaventures, @ycombinator and more.",
+    "url": "https://x.com/dili_ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dili - LinkedIn Dili is the most reliable platform for high stakes compliance, monitoring and audit on capital projects. We embed with your delivery team and use intelligence to ensure the build moves faster.",
+    "url": "https://www.linkedin.com/company/dili-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dili | LinkedIn Dili is India’s first FinTech company focused on financing Self-enhancement - both personal and professional and Self-care for the young and the progressive. Be it academics, creative arts,...",
+    "url": "https://in.linkedin.com/company/dilinow",
+    "pass": 3
+   },
+   {
+    "quote": "Dili Institute of Technology - LinkedIn Rua-DIT Aimeti-Laran, Dili, Timor-Leste, Dili, Timor-Leste, Timor-Leste | The DIT was founded as a private, non-profit institute in 2002 with the aim of providing higher education for young...",
+    "url": "https://www.linkedin.com/company/dittimorleste",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Dili A S - Professor | LinkedInDili - LinkedInDili Town - LinkedInDeepak Dili - Reliability Engineer @ Siemens Energy | RCM ... About Dr. Dili A. S. is an Architect, acquired his B. Arch Degree from College of Engineering Thiruvananthapuram (University of Kerala), M. Tech Degree (Building Technology and Construction... Dili | 266 abonnés sur LinkedIn. Vendez votre bien immobilier quand vous vo",
+    "url": "https://in.linkedin.com/in/dr-dili-a-s-72957214",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pusat Budaya Indonesia di Dili, Timor-Leste - FacebookU.S. Embassy - Dili, Timor-Leste | Dili Timor-Leste - FacebookThe Dili Weekly - FacebookIndonesian Embassy Dili / KBRI Dili - FacebookWhat's Happening, Dili? - FacebookThis.is.DILI - FacebookDili International Film Festival - Facebook Pusat Budaya Indonesia di Dili, Timor-Leste. 34,735 followers · 53 talking about this. Akun Sosial Media dari P",
+    "url": "https://www.facebook.com/pbidili/",
+    "pass": 3
+   },
+   {
+    "quote": "U.S. Embassy - Dili, Timor-Leste | Dili Timor-Leste - Facebook Oct 22, 2026 · Join us on Thursday evening (October 15) for a special U.S. Film Night at the Dili International Film Festival, featuring the American classic Forrest Gump, at Platinum Cineplex in Timor Plaza.",
+    "url": "https://www.facebook.com/USEmbassyDili/",
+    "pass": 3
+   },
+   {
+    "quote": "The Dili Weekly - FacebookIndonesian Embassy Dili / KBRI Dili - FacebookWhat's Happening, Dili? - FacebookThis.is.DILI - FacebookDili International Film Festival - Facebook The Dili Weekly. 8,720 followers · 39 talking about this. The Dili Weekly is a Tetum Language Newspaper with an English Page, written and edited by Timorese. Nov 16, 2026 · A few weeks ago, the Embassy of the Republic of Indone",
+    "url": "https://www.facebook.com/thediliweekly/",
+    "pass": 3
+   },
+   {
+    "quote": "Indonesian Embassy Dili / KBRI Dili - FacebookWhat's Happening, Dili? - FacebookThis.is.DILI - FacebookDili International Film Festival - Facebook Nov 16, 2026 · A few weeks ago, the Embassy of the Republic of Indonesia in Dili hosted its annual Diplomatic Reception, bringing together members of the diplomatic corps, government officials, and the Indonesian community in Timor-Leste. Nov 19, 2026 ·",
+    "url": "https://www.facebook.com/IndonesianEmbassyDili/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dili.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dili.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dili.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dili.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dili.com/logos/dili-logo-white.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/DiDi%E3%83%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.diligent.com/board-meeting-software-japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jportc.co.jp/case/Port_of_dili",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skyscanner.jp/sttc/px/captcha-v2/index.html?url=L3JvdXRlcy9kaWwvanAvZGlsaS10by1qYXBhbi5odG1sPw==&uuid=bbebaad6-ed50-11f1-8831-d60fc63c272f&vid=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dili",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Presidente_Nicolau_Lobato_International_Airport",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timor-leste.emb-japan.go.jp/itprtop_en/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skyscanner.com/sttc/px/captcha-v2/index.html?url=L3JvdXRlcy9kaWwvanAvZGlsaS10by1qYXBhbi5odG1sPw==&uuid=fbe37b58-ed50-11f1-9187-d6d38c504e8a&vid=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/529758-01",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tooljunction.io/ai-tools/dili/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dili/__RmFf0cS7dfDnjNWXZW1NeuWTdq3bUsi0rC10UoZcQkU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/636077-44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/province/n/ne05fadf96b56",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dili_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DiliFilmFest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dili369_/status/2127344806841950255",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Mvtvri",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dili-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/dilinow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dittimorleste",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/dr-dili-a-s-72957214",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pbidili/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/USEmbassyDili/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thediliweekly/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IndonesianEmbassyDili/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dili_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dili 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/DiDiモビリティジャパン",
+    "https://learn.diligent.com/board-meeting-software-japan.html",
+    "https://www.jportc.co.jp/case/Port_of_dili",
+    "https://www.skyscanner.jp/routes/dil/jp/dili-to-japan.html",
+    "https://jbpress.ismedia.jp/articles/-/94896",
+    "https://didimobility.co.jp/",
+    "https://www.timor-leste.emb-japan.go.jp/g3.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://office-tree.jp/blog/legal-documents/sales-agency-agreement-writing/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Dili Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dili",
+    "https://en.wikipedia.org/wiki/Presidente_Nicolau_Lobato_International_Airport",
+    "https://www.timor-leste.emb-japan.go.jp/itprtop_en/index.html",
+    "https://www.skyscanner.com/routes/dil/jp/dili-to-japan.html",
+    "https://www.rome2rio.com/s/Dili/Japan",
+    "https://www.embassypages.com/japan-embassy-dili-timor-leste",
+    "https://embassies.info/JapaneseEmbassyinDiliEastTimor"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili manufacturing customer case study",
+   "results": [
+    "https://www.dili.com/case-studies/",
+    "https://www.dili.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.researchgate.net/publication/338784896_The_effect_of_service_quality_to_customer_satisfaction_A_case_study_from_Timor_Leste_Dili",
+    "https://www.solidworks.com/story/delmiaworks/erp-success/",
+    "https://onlinelibrary.wiley.com/doi/full/10.1002/ccr3.3348"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/529758-01",
+    "https://www.tooljunction.io/ai-tools/dili/company",
+    "https://tracxn.com/d/companies/dili/__RmFf0cS7dfDnjNWXZW1NeuWTdq3bUsi0rC10UoZcQkU",
+    "https://pitchbook.com/profiles/company/636077-44",
+    "https://www.cbinsights.com/company/dili/financials",
+    "https://fundediq.co/dili-dili-ai-funding/",
+    "https://www.cbinsights.com/company/dili"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dili",
+   "results": [
+    "https://note.com/noted_lynx5874/n/nedf2501ae496",
+    "https://note.com/province/n/ne05fadf96b56",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/takasi1007/n/nfc2a524f0c7a",
+    "https://note.com/yamato00/n/n9f3f6f30ecb1",
+    "https://note.com/nobby_chemist/n/n85be5d807fc5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dili",
+   "results": [
+    "https://x.com/dili_ai",
+    "https://x.com/DiliFilmFest",
+    "https://x.com/dili369_/status/2127344806841950255",
+    "https://x.com/Mvtvri",
+    "https://x.com/Medicalinfo111/status/2115822705135992948",
+    "https://x.com/Dili_nwachukwu/status/2115711719507214585",
+    "https://x.com/DILIDEAD/status/2127228992113827985"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dili",
+   "results": [
+    "https://www.linkedin.com/company/dili-ai",
+    "https://in.linkedin.com/company/dilinow",
+    "https://www.linkedin.com/company/dittimorleste",
+    "https://in.linkedin.com/in/dr-dili-a-s-72957214",
+    "https://fr.linkedin.com/company/dili-fr",
+    "https://am.linkedin.com/company/dilitown",
+    "https://kw.linkedin.com/in/deepakdiliv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dili",
+   "results": [
+    "https://www.facebook.com/pbidili/",
+    "https://www.facebook.com/USEmbassyDili/",
+    "https://www.facebook.com/thediliweekly/",
+    "https://www.facebook.com/IndonesianEmbassyDili/",
+    "https://www.facebook.com/groups/whatshappeningdili/",
+    "https://www.facebook.com/this.is.dili/",
+    "https://www.facebook.com/DiliFest/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://plus-note.jp/message.html",
+    "https://www.wantedly.com/companies/company_1284824/members",
+    "https://shachomeikan.jp/industry_article/5902"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dili X 投稿",
+   "results": [
+    "https://x.com/dili_ai",
+    "https://www.instagram.com/_dili._.x/",
+    "https://www.tiktok.com/@dili_x_",
+    "https://www.instagram.com/_.dili_x/",
+    "https://x.com/Diliii19",
+    "https://www.dilidili.club/",
+    "https://www.dili360.com/contribute"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部37頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部37頁・検索12回）"
+ }
+}

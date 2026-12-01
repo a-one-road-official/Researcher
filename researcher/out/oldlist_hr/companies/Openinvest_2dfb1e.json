@@ -1,0 +1,1219 @@
+{
+ "name": "Openinvest",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜未接触",
+ "researched_at": "2026-12-01T06:54:44.061866+00:00",
+ "official_url": "https://www.openinvest.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$61,000",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$10,500,000",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "11 Wilson St, South Yarra, Victoria 3141, AU",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "560 Mission St, 22nd floor, San Francisco, California 94105, US",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "GitHub - longsizhuo/openInvest: Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests with lookahead protection, published negative results · GitHub",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "user_profile.example.json",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "user_profile_sample.txt",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "A self-hosted investment decision engine built for modern AI agents. Multi-agent information isolation and cross-challenge protocol, providing an auditable decision trail (Audit Trail).",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "It provides a verifiable investment committee, evidence-based reasoning, long-horizon backtesting, and auditable decision records. Instead of replacing Claude Code, Codex, Hermes, or OpenClaw, OpenInvest is designed to power them.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Client-recorded account calculations, subject to source reconciliation and publication checks. Original records are preserved for audit; this chart does not establish forecasting performance. See the",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "not directional prediction",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "This project systematically attempts to falsify its own edge and publishes negative results as-is. The deterministic features the committee reads, and the timing signals around them, were tested against pre-registered statistical gates — none survived as tradable alpha.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Methodology: Newey-West HAC t-statistics, Deflated Sharpe Ratio (Bailey & López de Prado 2014, re-derived equation by equation), Holm correction, zero lookahead, and LLM training-cutoff probes.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Most AI investment assistants try to become better chatbots. OpenInvest instead builds a transparent, verifiable, and auditable decision engine that plugs into personal agents such as Claude Code, Codex, Hermes, and OpenClaw — every improvement in those agents automatically makes OpenInvest more capable.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest intentionally avoids \"owning\" the user. Most AI products try to own everything—memory, persona, chat history, and workspaces. OpenInvest takes a back seat. It exposes clean APIs, CLI commands, and agent skills (Claude Code / Codex / Hermes / OpenClaw), letting your primary agent manage the conversation and context while OpenInvest powers the underlying investment intelligence.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Prevents context contamination and role hallucination.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Built-in test harness with lookahead bias protections.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Nightly memory distillation to prevent context drift.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "5-dimensional profiling (Legal name, Risk capacity, Debt structure, Initial holdings, and optional keys).",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Fork must be set to Private",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": State files (holdings, verdicts) will be committed back to your fork. Public forks will leak your private financial information.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "folder, then commit and push it to your private fork:",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "layer, orchestrating 4 independent LLM processes in a directed acyclic graph (DAG):",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "│ Macro Strategist │ (VIX / Interest rate spread / Currency momentum)",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Assesses the global macro landscape (VIX, yield curve spread, core currency matrix) to establish the portfolio's risk threshold.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "rejected TA-style analyst agents after a pre-registered experiment.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Workers operate in isolated namespaces. Boundary constraints are hardcoded at the framework layer in Python to prevent attention contamination in large multi-role prompts.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "process file locks and temporary atomic file replacement, it provides a tamper-proof investment audit trail natively tracked by Git.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Deep Sleep) to consolidate long-term insights, preventing Large Language Model (LLM) context drift over long execution spans.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-registered out-of-sample acceptance (fit 2007–2017, test 2018–2026): 30/60/90-day P10–P90 coverage 76/73/70% → 81/80/76%, inside the [75%, 85%] target band; Brier improves at all three horizons.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TradingAgents-style analyst agents scored 50.3 / 57.4 / 64.7% on 30-day direction — all below the 70.7–73.1% naive baseline. 0 of 3 passed the pre-registered gate.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At effective n=1, probability-band coverage falls to 42%. Thin buckets are flagged low_confidence and shrunk (k=80) toward the asset’s unconditional distribution.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LLM self-reported confidence has a median of 0.60 (n≈2,100) and clusters on multiples of 0.05; it carries no probabilistic meaning (paper Fig. 7).",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Decision APIs and protocols that any agent can consume",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your Personal Agent Provides",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding of your preferences and risk tolerance",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest produces auditable decision evidence; your agent helps you make the choice.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "As agents become smarter, OpenInvest becomes more valuable. Every improvement in the agent ecosystem immediately benefits OpenInvest users without requiring OpenInvest to reinvent conversation, memory, or personalization.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest does not build another AI agent. It provides the decision engine that agents call.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Walk-forward replay on GC=F, 2022 (pre-training-cutoff, no look-ahead). n=251 trading days.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Fundamental, news and sentiment analysts all missed our pre-registered hit-rate gate — a naive “always-majority” baseline beat every one.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-registered out-of-sample acceptance (fit 2007–17, test 2018–26): coverage 81/80/76%, inside [75%, 85%]; Brier 0.236→0.233 / 0.237→0.230 / 0.215→0.209.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Spurious precision (90-day): band width barely changes with effective n (median ~9%), while coverage falls to 42% at effective n=1.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Five-stage pre-registered evaluation plan.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Starts at midnight. Reads all past verdicts and subsequent market price movements, tagging each with the true market regime on that decision day, generating short-term-recall files.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Probability Table Pathification",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Calibration: small-sample shrinkage (k=80) and band expansion (γ=1.1). Out-of-sample P10–P90 coverage 81/80/76%, inside the pre-registered [75%, 85%] band.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The same prompts run through two distinct implementations. Disagreements between Claude and DeepSeek are used as a model divergence validation signal rather than a bug.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Local sandboxed subprocesses on the user’s Claude subscription; no API charges.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sandbox: subprocess isolation · Model: Claude (user subscription)",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We optimize prompts and allocation rules programmatically. Rather than hiding failed assumptions, we document them to ensure scientific integrity.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Why calibration, not P&L: Sharpe-1 skill takes ~4 years to prove; calibration is testable now.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "v1 Prompt (Cash Opportunity)",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Across 30 Optuna trials, debate rounds (1 vs 3) had no significant effect. TradingAgents-style analysts scored below the naive baseline and failed the pre-registered gate.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "11-rl-training.md",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "15-path-probability.md",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "：Web GUI 已退役（等重做），Web API 标记 deprecated（存量端点服务 remote hub 模式）",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "—— REST 端点（deprecated，仅服务 remote hub 模式）",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "安装（plugin/MCP）→ onboarding → 日常自然语言用法 → 决策闭环 record_execution/decisions",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "三层情报架构 + 标准哨兵 prompt 模板 + 各平台接法 + 防注入纪律",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest’s technology allows you to serve an entirely new self-directed investor base in a cost-effective way and be paid for your intellectual property.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "This is the perfect investment delivery environment for the high proportion of Australians who can’t afford to or aren't yet ready to go down the personal advice route, especially Millennials and Gen Z investors.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Via OpenInvest tech, we are proud to be able to bring our active management capabilities and methodologies to a broader cohort of our investing community.\"",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "On your OpenInvest customised digital platform, the investor drives the journey and the platform does all the heavy-lifting; onboarding, reporting, administration and customer support.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": ": GitHub Actions workflow to run the committee and email reports daily.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Run the committee automatically via GitHub Actions and receive daily digest emails.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": ": Recipient email address.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "Implement and be live in as little as 4 weeks - full launch and marketing support provided including the creation of emails and social media.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "Phone: M-F 9A-5P PT; Email",
+    "url": "https://moneywise.com/investing/reviews/openinvest",
+    "pass": 3
+   },
+   {
+    "quote": "We prioritize confidentiality by using secure data encryption, access controls, and strict privacy policies. Apart from an email, we don't collect any information from the client. So there is almost zero risk of breach at our end. Our financial transactions are done by Paypal on their website so all your information is very secure.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "LLM self-reported confidence has a median of 0.60 (n≈2,100) and clusters on multiples of 0.05; it carries no probabilistic meaning (paper Fig. 7).",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "† 2024–26 bull carries LLM look-ahead (upper-bound only). * 2020 / 2022 are clean. Sharpe ratio, GC=F.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Serve your existing retail clients more efficiently and enjoy additional recurring revenues from a new client base. A great opportunity to scale up your business without increasing staffing levels.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": ", and customer acquisition.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "could provide OpenInvest with significant capital, it also carries significant risks and requires a strong track record of financial performance. Furthermore, the regulatory landscape for",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Define the key objectives and terms of the partnership, including ownership structure, governance, and financial arrangements.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At OpenInvest",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "11 Wilson St, South Yarra, Victoria 3141, AU",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of OpenInvest?",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does OpenInvest have?",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest, a J.P. Morgan company Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest, a J.P. Morgan company Revenue",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At OpenInvest, a J.P. Morgan company",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest is a fast-growing fintech with a mission to align capital with values. Formerly a Public Benefit Corporation backed by firms like Andreessen Horowitz and YCombinator, OpenInvest is now an independent subsidiary of J.P. Morgan Chase.",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of OpenInvest, a J.P. Morgan company?",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest, a J.P. Morgan company generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does OpenInvest, a J.P. Morgan company have?",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GitHub - longsizhuo/openInvest: Research-grade investment ... — May 6, 2026 · OpenInvest is a self-hosted investment decision engine built for modern AI agents. It provides a verifiable investment committee, evidence-based reasoning, long-horizon backtesting, and auditable decision records.",
+    "url": "https://github.com/longsizhuo/openInvest",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest — self-hosted AI investment committee — As agents become smarter, OpenInvest becomes more valuable. Every improvement in the agent ecosystem immediately benefits OpenInvest users without requiring OpenInvest to reinvent conversation, memory, or personalization.",
+    "url": "https://openinvest.involutionhell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "JPモルガン、ESG投資のフィンテックスタートアップOpenInvestを買収 — Jun 30, 2021 · JPモルガンは、サステナブル投資に特化したfintechスタートアップであるOpenInvest社を買収することで合意したことを発表した。 JPモルガンによると、今回の買収は、ウェルスマネジメントの顧客向けにESG投資の機能を加速させることを目的としている。",
+    "url": "https://esgjournaljapan.com/world-news/1678",
+    "pass": 3
+   },
+   {
+    "quote": "openInvest/docs/wiki at main · longsizhuo/openInvest · GitHub — 基于LLM的风险投资助手. Contribute to longsizhuo/openInvest development by creating an account on GitHub.",
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest / ESG投資をより身近で簡易にするプラットフォーム | eart... — Apr 1, 2019 · OpenInvestはユーザーの社会的価値観を測り、自動的にESG投資ポートフォリオを作成するサービスを提供している。 個人投資家として株主総会の決議に参加しやすいインターフェースが組み込まれており、個人も方針決定に影響を及ぼすことができる。",
+    "url": "https://earthkey.blog/global/openinvest/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label | OpenInvest — Bridge the advice gap with our White Label Online Investing Solution. Explore OpenInvest's solution for Partners. Request a demo to unlock new possibilities.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest review: A low-cost socially responsible robo-advisor株式会社ジャパンインベストメントアドバイザーグローバル経営コンサルティング・ファーム | オリバー・ワイマン・ジ...デル・テクノロジーズ株式会社 企業情報 | Dell 日本ブラックストーンについて - Blackstone本社・営業所 — Dec 29, 2023 · OpenInvest is one of a growing number of robo advisors focusing on socially responsible investing. Here's our review of this low-cost platform and its customizable portfolios. ジャパンインベストメントアドバイザー（JIA）グ",
+    "url": "https://moneywise.com/investing/reviews/openinvest",
+    "pass": 3
+   },
+   {
+    "quote": "White Label | OpenInvest — Confidently monetise your investment expertise via your Model Portfolios. OpenInvest’s technology allows you to serve an entirely new self-directed investor base in a cost-effective way and be paid for your intellectual property.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest, a J.P. Morgan company - LinkedIn — Formerly a Public Benefit Corporation backed by firms like Andreessen Horowitz and YCombinator, OpenInvest is now an independent subsidiary of J.P. Morgan Chase.",
+    "url": "https://www.linkedin.com/company/open-invest",
+    "pass": 3
+   },
+   {
+    "quote": "[8 Steps] OpenInvest Case Study Finance Solution — Nov 3, 2026 · Yes, you can order your custom case study solution for the Harvard business case - \"OpenInvest\" at Fern Fort University. You can get a comprehensive solution tailored to your requirements.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest - Case - Faculty & Research - Harvard Business School — In 2017, bolstered by $3.25 million in seed funding from Andreessen Horowitz, OpenInvest was preparing to launch an app targeted at millennial customers that would include a novel proxy voting feature that allowed clients to vote on shareholder resolutions with a simple swipe.",
+    "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=54155",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest | Harvard Business Impact Education — Feb 13, 2018 · However, getting to scale and profitability in the crowded robo-advisors space was a critical challenge. The case closes with the founders contemplating expanding or migrating their model from B2C to B2B in order to achieve scale and profitability faster.",
+    "url": "https://hbsp.harvard.edu/product/218064-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest - The Case Centre — However, getting to scale and profitability in the crowded robo-advisors space was a critical challenge. The case closes with the founders contemplating expanding or migrating their model from B2C to B2B in order to achieve scale and profitability faster.",
+    "url": "https://www.thecasecentre.org/products/view?id=151354",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest Case Study Solution Analysis - Calaméo — The case study analysis and solution, and OpenInvest case answers should be written down in the OpenInvest case memo, clearly identifying which part shows what.",
+    "url": "https://www.calameo.com/books/00716162330c64fb063ad",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest - White Label — Bridge the advice gap with our White Label Online Investing Solution. Explore OpenInvest's solution for Partners. Request a demo to unlock new possibilities.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest – Funding, Acquisitions & Key Rivals – 2026 — OpenInvest reportedly generates an annual revenue of $20.5M. OpenInvest’s operational efficiency results in $139.8K revenue per employee. OpenInvest has received total funding worth $24.3M. OpenInvest has scaled its team to over 100+ members. OpenInvest saw a 35% rise in total headcount last year.",
+    "url": "https://compworth.com/company/openinvest",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest Revenue, Funding & Valuation - prospeo.io — OpenInvest is a Melbourne-based managed accounts investment platform that configures and underpins engaging online investing solutions for wealth/asset managers, advice firms and stockbrokers.",
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest, a J.P. Morgan company Revenue, Funding & Valuation — OpenInvest, a J.P. Morgan company has raised a total of $10,500,000 across 1 funding rounds. This investment has helped the company grow and expand its operations.",
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest - 2026 Company Profile, Team, Funding ... - TracxnOpenInvest — Company Profile | The Company CheckOpenInvest 2026 Company Profile: Valuation, Funding ...OpenInvest - Overview, News & Similar companies | ZoomInfo.com — 3 days ago · OpenInvest is an acquired company based in San Francisco (United States), founded in 2015 by Phillip Wei, Josh Levin and Conor Murray. It operates as a Perfor",
+    "url": "https://tracxn.com/d/companies/openinvest/__1gw3YhTysgupW9IUCLWSAUB7MWVkJAFSfk3R1IwjMV8",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest — Company Profile | The Company Check — Oct 15, 2026 · OpenInvest is a company based in San Francisco (United States) founded in 2015 by Phillip Wei and Josh Levin was acquired by JPMorgan Chase in June 2021.. OpenInvest has raised $24.33 million across 4 funding rounds from investors including ABN AMRO, JPMorgan Chase and Resolute Investment Managers.",
+    "url": "https://www.thecompanycheck.com/company/b/openinvest/n5n1gragvq7d9o4wk",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White Label | OpenInvest",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "Content, Your Brand.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "Use your solution to deliver investment-relevant content directly to your investors to educate and build further confidence in your brand.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "And so, OpenInvest was born. We have designed and built a unique platform - one that allows firms to reach, nurture and serve new cohorts of clients, not via personal advice, but via their own online investing+content solution. We are proud to say we have now deployed such white label solutions for over 30 of Australia's most progressive and recognised firms.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "for news of our various white label deployments.",
+    "url": "https://openinvest.com.au/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "OpenInvest portfolios offer a selection of causes, whereby you can divest your portfolio of companies in specific areas such as heavy carbon polluters, fossil fuel producers or gun manufacturers, or focus your funds into companies that match specific criteria like pro-LGBTQ rights, ethical supply chains or companies with strong, positive woman-in-the-workplace policies.",
+    "url": "https://moneywise.com/investing/reviews/openinvest",
+    "pass": 3
+   },
+   {
+    "quote": "[8 Steps] OpenInvest Case Study Finance Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Free OpenInvest Case Study Solution | Assignment Help",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Harvard business case study is written by wn Cole, Boris Vallee, Nicole Tempest Keller. It deals with the challenges in the field of Finance. The case study is 16 page(s) long and it was first published on : Feb 13, 2018",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "industry by offering low-cost, automated investment solutions tailored to individual investor needs. The case study focuses on OpenInvest's founder, Paul, who is grappling with the decision of whether to pursue an",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "3. Analysis of the Case Study",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Hire an expert to write custom solution for HBR Finance case study - OpenInvest",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Freedom Financial Network Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Darden Capital Management Cavalier Fund Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Discover Capital Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Credit Suisse Building Impact Investing Business Asia Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Strategic Capital Management Llc Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Tad Omalley Investment Conundrum Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Cutting Fog Finding Future Fintech Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Yale Investments Office November Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Waite First Securities Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Cutlass Capital Lp Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Gobi Partners Raising Fund Ii Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Fidelity Labs Digital Transformation Fidelity Investments Case Study Solution",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Write my custom case study solution for Harvard HBR case - OpenInvest",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "What are the qualifications of the writers handling the \"OpenInvest\" case study?",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "'s process for quality control and proofreading in case study solutions?",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "The OpenInvest case study solution undergoes a rigorous quality control process, including multiple rounds of proofreading and editing by experts. We ensure that the content is accurate, well-structured, and free from errors before delivery.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "You can find the case study solution of the HBR case study \"OpenInvest\" at Fern Fort University.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Can I Buy Case Study Solution for OpenInvest & Seek Case Study Help at Fern Fort University?",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, you can order your custom case study solution for the Harvard business case - \"OpenInvest\" at Fern Fort University. You can get a comprehensive solution tailored to your requirements.",
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "OpenInvest (@open_invest) / Posts / X @Openinvest thrilled to partner with visionary firm @collinshouse90, industry trailblazer bringing managed diversified portfolios to a broader audience, otherwise priced out of #financialadvice.",
+    "url": "https://x.com/open_invest",
+    "pass": 3
+   },
+   {
+    "quote": "メロンパン (@openinvest) / Posts / X Location: Moscow Website: http://openinvest.livejournal.com Joined: Jun 9, 2009 179 Posts 104 Following",
+    "url": "https://x.com/openinvest",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest on X: \"@funder One of the best ways to take action ... OpenInvest on X: \"@funder One of the best ways to take action is to divest from the fossil fuel industry and defund their operation. https://t.co/75VLVhRq2x\"",
+    "url": "https://x.com/openinvestco/status/902626478491279360",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "OpenInvest - FacebookOpenInvest Innnovation Co., Ltd | Phnom Penh - FacebookOpen invest - FacebookOpenInvest - OpenInvest added a new photo. - FacebookOpenInvest - OpenInvest updated their profile picture. - FacebookOpenInvest - OpenInvest updated their cover photo. - FacebookOpeninvest.ar | Córdoba - Facebook Oct 29, 2023 · OpenInvest OpenInvest offers self-directed investors unprecedented access",
+    "url": "https://www.facebook.com/OpenInvest.com.au/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest Innnovation Co., Ltd | Phnom Penh - FacebookOpen invest - FacebookOpenInvest - OpenInvest added a new photo. - FacebookOpenInvest - OpenInvest updated their profile picture. - FacebookOpenInvest - OpenInvest updated their cover photo. - FacebookOpeninvest.ar | Córdoba - Facebook Sep 2, 2024 · OpenInvest Innnovation Co., Ltd Villa For Sale 👇 Sale Price : $2,680,000 Land Size : 768m2 Hous",
+    "url": "https://www.facebook.com/openinvestinnovationcambodia/",
+    "pass": 3
+   },
+   {
+    "quote": "Open invest - FacebookOpenInvest - OpenInvest added a new photo. - FacebookOpenInvest - OpenInvest updated their profile picture. - FacebookOpenInvest - OpenInvest updated their cover photo. - FacebookOpeninvest.ar | Córdoba - Facebook Open invest OPEN INVEST Sp. z o.o., Sp. k. APARTAMENTY PRZY JANA PAWŁA ul. Jana Pawła II, 59-300 Lubin KONTAKT W SPRAWIE SPRZEDAŻY biuro@openinvest.pl +48 724 462 7",
+    "url": "https://www.facebook.com/openinvestdeveloper/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenInvest - OpenInvest added a new photo. - Facebook Oct 29, 2023 · Looking at various factors, they're now thinking that 2023 will be a bit better than previously anticipated, but that growth will slow a bit more in 2024. #economy #globaleconomy #growth OPENINVEST.COM.AU Global growth forecasts: up for 2023 and down for 2024 - here’s why",
+    "url": "https://www.facebook.com/OpenInvest.com.au/photos/807545948037202/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.openinvest.com",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://github.com/longsizhuo/openInvest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openinvest.involutionhell.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esgjournaljapan.com/world-news/1678",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openinvest.com.au/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://moneywise.com/investing/reviews/openinvest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jia-ltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openinvest.involutionhell.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openinvest.com.au/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/open-invest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://github.com/longsizhuo/openInvest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=54155",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbsp.harvard.edu/product/218064-PDF-ENG",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecasecentre.org/products/view?id=151354",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://openinvest.com.au/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/openinvest",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/openinvest-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/openinvest/__1gw3YhTysgupW9IUCLWSAUB7MWVkJAFSfk3R1IwjMV8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/open_invest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/openinvest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/openinvestco/status/902626478491279360",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OpenInvest.com.au/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/openinvestinnovationcambodia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/openinvestdeveloper/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OpenInvest.com.au/photos/807545948037202/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/openinvest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/open_invest",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Openinvest 日本 導入",
+   "results": [
+    "https://github.com/longsizhuo/openInvest",
+    "https://openinvest.involutionhell.com/",
+    "https://esgjournaljapan.com/world-news/1678",
+    "https://github.com/longsizhuo/openInvest/tree/main/docs/wiki",
+    "https://earthkey.blog/global/openinvest/",
+    "https://www.jpmorganchase.com/newsroom/press-releases/2021/jpmorgan-agrees-to-acquire-openinvest",
+    "https://techblitz.com/startup-interview/openinvest/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://openinvest.com.au/",
+    "https://moneywise.com/investing/reviews/openinvest",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jia-ltd.com/",
+    "https://www.oliverwyman.com/jp.html",
+    "https://www.blackstone.com/jp/the-firm/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest Japan",
+   "results": [
+    "https://openinvest.involutionhell.com/",
+    "https://openinvest.com.au/",
+    "https://www.linkedin.com/company/open-invest",
+    "https://github.com/longsizhuo/openInvest",
+    "https://esgjournaljapan.com/world-news/1678",
+    "https://www.jpmorganchase.com/newsroom/press-releases/2021/jpmorgan-agrees-to-acquire-openinvest",
+    "https://openinvests.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest manufacturing customer case study",
+   "results": [
+    "https://fernfortuniversity.com/essay/finance_case/openinvest-2",
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=54155",
+    "https://hbsp.harvard.edu/product/218064-PDF-ENG",
+    "https://www.thecasecentre.org/products/view?id=151354",
+    "https://www.calameo.com/books/00716162330c64fb063ad",
+    "https://www.case48.com/case-analysis/22774-OpenInvest",
+    "https://www.essaypandas.com/case/22774-OpenInvest-Case-Solution"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest white label OR reseller OR partner program",
+   "results": [
+    "https://openinvest.com.au/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/openinvest",
+    "https://prospeo.io/c/openinvest-revenue",
+    "https://prospeo.io/c/openinvest-a-j-p-morgan-company-revenue",
+    "https://tracxn.com/d/companies/openinvest/__1gw3YhTysgupW9IUCLWSAUB7MWVkJAFSfk3R1IwjMV8",
+    "https://www.thecompanycheck.com/company/b/openinvest/n5n1gragvq7d9o4wk",
+    "https://pitchbook.com/profiles/company/521924-86",
+    "https://www.zoominfo.com/c/openinvest/406996170"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Openinvest",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/yudamasak1/n/n2a004d69fe6b",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Openinvest",
+   "results": [
+    "https://x.com/open_invest",
+    "https://x.com/openinvest",
+    "https://x.com/openinvestco/status/902626478491279360",
+    "https://x.com/",
+    "https://x.com/cmmurray",
+    "https://x.com/openfulcrum",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Openinvest",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Openinvest",
+   "results": [
+    "https://www.facebook.com/OpenInvest.com.au/",
+    "https://www.facebook.com/openinvestinnovationcambodia/",
+    "https://www.facebook.com/openinvestdeveloper/",
+    "https://www.facebook.com/OpenInvest.com.au/photos/807545948037202/",
+    "https://www.facebook.com/OpenInvest.com.au/photos/d41d8cd9/807606261364504/",
+    "https://www.facebook.com/OpenInvest.com.au/photos/d41d8cd9/807543411370789/",
+    "https://www.facebook.com/Openinvest.ar/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Openinvest note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Openinvest X 投稿",
+   "results": [
+    "https://x.com/openinvest",
+    "https://x.com/open_invest",
+    "https://openinvest.involutionhell.com/",
+    "https://github.com/longsizhuo/openInvest",
+    "https://openinvest.com.au/",
+    "https://inv.openinvest.com.au/login",
+    "https://open1nvest.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

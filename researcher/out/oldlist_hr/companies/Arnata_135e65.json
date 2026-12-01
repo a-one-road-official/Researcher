@@ -1,0 +1,765 @@
+{
+ "name": "Arnata",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:04:04.422360+00:00",
+ "official_url": "https://www.arnata.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$6,500,000",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "Sep 26, 2023 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "San Francisco, California, United States",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Analyzes market data to recommend competitive rates and improve pricing strategies.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "President and Co-founder,",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arnata’s AI Agents are handling 80-90% of repetitive tasks and already improved my profit margins by 9%.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supercharge your team and hire an AI agent today",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arnatar is reimagining RNA medicines to precisely silence disease drivers or restore what’s missing. Through our dual-modality DARGER™ platform, we develop best-in-class siRNA and first-in-class upregulating ASOs for cardiometabolic, liver, CNS, and kidney diseases.",
+    "url": "https://www.arnatar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded by pioneers in RNA therapeutics, Arnatar is advancing a new era of programmable medicine.",
+    "url": "https://www.arnatar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our mission is to deliver precision RNA therapies that go beyond gene silencing—restoring critical protein function and offering long-term disease control. With deep discovery expertise, differentiated delivery, and a commitment to translating innovation into impact, we aim to improve outcomes across diseases where current treatments fall short.",
+    "url": "https://www.arnatar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Charlie Cash Recruitment",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata has approximately",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata operates in Enterprise Software and is based in San Francisco, California. Its latest recorded funding round was a Seed round in September 2023.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata is a logistics software company that provides an AI-powered workforce automation platform featuring autonomous digital agents to handle core supply chain workflows.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Job posting indicates revenue generation from customers.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Arnata's valuation, stock price, and market status.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Is Arnata a public or private company?",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata is a private company.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "What is the current stock price of Arnata?",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata is a private company, so its shares have no public market price. Caplight tracks Arnata's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Autonomous AI Workers that run your operations end-to-end, 24/7. Built for the world’s essential industries: logistics, trucking, manufacturing, and beyond.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for the world’s essential industries: logistics, trucking, manufacturing, and beyond.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Vets carriers, verifies documents and insurance, and ensures compliance is always up to date.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carrier Sales Specialist",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finds capacity, requests quotes, and negotiates with carriers to help you secure the best carriers and at competitive rates.",
+    "url": "https://www.arnata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arnata Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Arnata",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Arnata?",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Arnata have?",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Job posting indicates revenue generation from customers.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Will Arnata IPO soon?",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Arnata.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arnata — In three months, we've completed 200,000 tasks with Arnata. It just works. Our team can finally focus on strategic decisions instead of repetitive tasks. I don't know how we worked before.",
+    "url": "https://www.arnata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnatar — Arnatar is reimagining RNA medicines to precisely silence disease drivers or restore what’s missing. Through our dual-modality DARGER™ platform, we develop best-in-class siRNA and first-in-class upregulating ASOs for cardiometabolic, liver, CNS, and kidney diseases.",
+    "url": "https://www.arnatar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata — Autonomous AI Workers that run your operations end-to-end, 24/7. Built for the world’s essential industries: logistics, trucking, manufacturing, and beyond. Select the right agents for your needs or build a custom one effortlessly. Set up the AI agent with the tools and SOPs it needs to follow.",
+    "url": "https://www.arnata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata — Bringing AI into logistics industry.",
+    "url": "https://www.arnata.com/blog/resource",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata Revenue, Funding & Valuation - prospeo.io — Arnata has revenue of $941,105, estimated valuation of $3,100,000, $6,500,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata 2026 Company Profile: Valuation, Funding & Investors ...arnata Funding History, Valuation and Investors - aVentureArnata Valuation & Funding History | Caplightarnata — Company Profile, Funding & Investorsarnata company details | SeedtableArnata - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, and executives for Arnata. Use the Pi",
+    "url": "https://pitchbook.com/profiles/company/732954-16",
+    "pass": 3
+   },
+   {
+    "quote": "arnata Funding History, Valuation and Investors - aVenture — Oct 15, 2026 · Funding rounds, valuation history, and investor coverage across 1 investors for arnata.",
+    "url": "https://aventure.vc/companies/arnata-san-francisco-ca-us/fundraising",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata Valuation & Funding History | Caplight — Explore Arnata valuation and funding history on Caplight. Research private-market stock with pricing context, where available.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "arnata — Company Profile, Funding & Investors — arnata company profile with $6.5M raised across 2 funding rounds, HQ in San Francisco, United States. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/arnata",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/arnata",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "arnata _ (@arnata26775162) / X 0 followers · 4 following. Joined Jun 2021. See the latest conversations with @arnata26775162",
+    "url": "https://x.com/arnata26775162",
+    "pass": 3
+   },
+   {
+    "quote": "diva arnata (@divaarnata) / X @divaarnata May 27, 2013 I can stay here for all day long because this is my #heaven. #goodtimes instagram.com/p/Z0OnoGx_qf/ diva arnata @divaarnata May 24, 2013 This suppose to be my today's attire!!! instagram.com/p/ZsOjgAR_gT/",
+    "url": "https://x.com/divaarnata",
+    "pass": 3
+   },
+   {
+    "quote": "budiarnata (@arnata) / X 77 followers · 0 following. Joined Apr 2009. See the latest conversations with @arnata",
+    "url": "https://x.com/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "arnata (@arnata_DW) / X 172 followers · 339 following. Joined Feb 2013. See the latest conversations with @arnata_DW",
+    "url": "https://x.com/arnata_DW",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Arnata - LinkedIn Arnata Software Development San Francisco, California 10,516 followers bringing AI into logistics industry. About us bringing AI into logistics industry.",
+    "url": "https://www.linkedin.com/company/arnata",
+    "pass": 3
+   },
+   {
+    "quote": "Georgy Melkonyan - Founder of Arnata (YC W21) - AI workers ...Arnata EXC - Fund and Investment Firm | LinkedInArnita Consultants Pvt. Ltd. | LinkedInMade Arnata - Digital Marketing | LinkedInClaudia A. - Arnata | LinkedIn2 \"Arnata Arnata\" profiles | LinkedIn Founder of Arnata (YC W21) - AI workers for the logistics industry · Building · Experience: arnata · Education: Y Combinator · Location: San ",
+    "url": "https://www.linkedin.com/in/georgy-melkonyan",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata EXC - Fund and Investment Firm | LinkedIn Fund and Investment Firm · Pengalaman: ExcellTrust International · Lokasi: 76114 · 69 koneksi di LinkedIn. Lihat profil Arnata EXC di LinkedIn, komunitas profesional yang terdiri dari 1 miliar...",
+    "url": "https://id.linkedin.com/in/arnata-exc-5b72b8398",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RNata - FacebookArnata - FacebookArnata | Dhaka - FacebookArnata - FacebookWayan Arnata on Reels - FacebookWayan Arnata - FacebookArnata Putri Berlian (@PtArnataPutriBerlian) - Facebook Oct 23, 2026 · RNata. 71,551 followers · 4,926 talking about this. Crochet is my big love, hobby and relax. Find my patterns on Etsy: Rnata.Etsy.com of on my... Apr 20, 2025 · Banten, Jawa Barat, Indonesia. Persona",
+    "url": "https://www.facebook.com/RNata6744/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata - Facebook Apr 20, 2025 · Banten, Jawa Barat, Indonesia. Personal details. Photos. See all. Posts. Arnata updated his cover photo. Apr 20, 2025. 2. Like",
+    "url": "https://www.facebook.com/p/Arnata-100088567994915/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata | Dhaka - Facebook Oct 24, 2026 · Arnata, Dhaka. 581 likes · 170 talking about this. 🌸 Arnata – Your Style, Your Story 🧶 Handcrafted crochet creations & unique jewelry. 🎀 Hair...",
+    "url": "https://www.facebook.com/Arnatacrochet/",
+    "pass": 3
+   },
+   {
+    "quote": "Arnata - Facebook Arnata is on Facebook. Join Facebook to connect with Arnata and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/arnata.arnata.186/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arnata.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.arnatar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2153280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000006.000174983.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arata-gr.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artner.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infomation.eterna.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harada.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arita,_Saga",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arita_ware",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanclassic.shop/collections/arita-ware",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/arnata-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/732954-16",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://aventure.vc/companies/arnata-san-francisco-ca-us/fundraising",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/arnata",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/arnata26775162",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/divaarnata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arnata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arnata_DW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/arnata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/georgy-melkonyan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://id.linkedin.com/in/arnata-exc-5b72b8398",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RNata6744/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Arnata-100088567994915/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Arnatacrochet/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arnata.arnata.186/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arnata26775162",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arnata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/divaarnata",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arnata 日本 導入",
+   "results": [
+    "https://www.arnata.com/",
+    "https://www.arnatar.com/",
+    "https://car.watch.impress.co.jp/docs/news/2153280.html",
+    "https://prtimes.jp/main/html/rd/p/000000006.000174983.html",
+    "https://carview.yahoo.co.jp/article/detail/83f297614d2079d200346a06cdf79c704db286a5/",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://bestcarweb.jp/news/entame/1669612"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.arata-gr.jp/en/",
+    "https://www.artner.co.jp/en/",
+    "https://infomation.eterna.co.jp/",
+    "https://www.harada.com/jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://ara-shoes.jp/",
+    "https://atrena.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Arita,_Saga",
+    "https://en.wikipedia.org/wiki/Arita_ware",
+    "https://www.japanclassic.shop/collections/arita-ware",
+    "https://www.arnata.com/",
+    "https://www.arnata.com/blog/resource",
+    "https://app.arnata.com/",
+    "https://aritaware.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Arnata white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.target.com/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/arnata-revenue",
+    "https://pitchbook.com/profiles/company/732954-16",
+    "https://aventure.vc/companies/arnata-san-francisco-ca-us/fundraising",
+    "https://www.caplight.com/company/arnata",
+    "https://acquirezy.com/organization/arnata",
+    "https://seedtable.com/companies/arnata/details",
+    "https://www.cbinsights.com/company/zerobroker"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Arnata",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/netaros3/n/n3e34820f01d6"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Arnata",
+   "results": [
+    "https://x.com/arnata26775162",
+    "https://x.com/divaarnata",
+    "https://x.com/arnata",
+    "https://x.com/arnata_DW",
+    "https://x.com/aboutkhalishah",
+    "https://x.com/CintaNata",
+    "https://x.com/midbiy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arnata",
+   "results": [
+    "https://www.linkedin.com/company/arnata",
+    "https://www.linkedin.com/in/georgy-melkonyan",
+    "https://id.linkedin.com/in/arnata-exc-5b72b8398",
+    "https://in.linkedin.com/company/arnita-consultants-pvt-ltd",
+    "https://id.linkedin.com/in/madearnata",
+    "https://co.linkedin.com/in/amayaclau/en",
+    "https://www.linkedin.com/pub/dir/Arnata/Arnata"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Arnata",
+   "results": [
+    "https://www.facebook.com/RNata6744/",
+    "https://www.facebook.com/p/Arnata-100088567994915/",
+    "https://www.facebook.com/Arnatacrochet/",
+    "https://www.facebook.com/arnata.arnata.186/",
+    "https://www.facebook.com/wayan.arnata/",
+    "https://www.facebook.com/PtArnataPutriBerlian/",
+    "https://www.facebook.com/wayan.arnata/videos/3570450279789708/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.arnata.com/",
+    "https://note.com/sadaaki",
+    "https://note.com/anote_hina/n/nb49f4d25f060"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arnata X 投稿",
+   "results": [
+    "https://x.com/arnata26775162",
+    "https://x.com/arnata",
+    "https://www.instagram.com/aarnata/",
+    "https://x.com/divaarnata",
+    "https://x.com/arnata26775162/reposts",
+    "https://www.instagram.com/arnata.ari/",
+    "https://x.com/aboutkhalishah"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

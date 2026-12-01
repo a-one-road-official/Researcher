@@ -1,0 +1,258 @@
+{
+ "name": "株式会社アール・ティー・シー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:05:05.360332+00:00",
+ "official_url": "http://www.rtc-corp.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.rtc-corp.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinko56.com/plastic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtc-bm.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtc-corp.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp284731/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtc-bm.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.go-etc.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtc-corp.com/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アール・ティー・シー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://shinko56.com/plastic.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://eht.co.jp/small-lot/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://arrow-sg.co.jp/prototype/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アール・ティー・シー 会社概要 事業内容",
+   "results": [
+    "https://rtc-bm.com/about.html",
+    "https://rtc-corp.com/company/",
+    "https://job.mynavi.jp/28/pc/search/corp284731/outline.html",
+    "https://www.rtcnet.co.jp/company/",
+    "https://rtc-management.com/company/",
+    "https://metoree.com/companies/30458/",
+    "https://www.rt-c.co.jp/profile/",
+    "https://compalyze.co.jp/company/3060001005378",
+    "https://www.rdcgroup.co.jp/company/profile/",
+    "https://www.r2-tc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アール・ティー・シー お問い合わせ メール",
+   "results": [
+    "https://rtc-bm.com/contact.html",
+    "https://www.go-etc.jp/contact",
+    "https://rtc-corp.com/contact",
+    "https://www.rt-c.co.jp/contact/",
+    "https://www.rtcgr.com/contact",
+    "https://tokyortc.com/contact/",
+    "https://www.smile-etc.jp/tel.html",
+    "https://www.rtcnet.co.jp/contact/",
+    "https://www.tis.jp/inq/cti/",
+    "http://rtc-bm.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com アール・ティー・シー",
+   "results": [
+    "https://note.com/ya_ikegami/n/n7a4db768b857",
+    "https://note.com/0403taro/n/n86871cb7137f",
+    "https://note.com/sky_tree/n/n806eaa1e308c",
+    "https://note.com/gourmet_yossy/n/neb201388ae28",
+    "https://note.com/mech_tanakatsu/n/n73a4cd3f3324",
+    "https://note.com/watao_xp/n/nefc326e06aed",
+    "https://note.com/bapsoftware_net/n/n92fca5cd8d3e",
+    "https://note.com/ndenki/n/nc3a150860a42",
+    "https://note.com/rtc_hd/n/na6eb2a324437"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com アール・ティー・シー",
+   "results": [
+    "https://x.com/RTCSNV",
+    "https://x.com/Roblox_RTC",
+    "https://x.com/RefTComputer_G",
+    "https://x.com/RTCWashoe",
+    "https://x.com/RTC_project",
+    "https://x.com/RTCQuebec",
+    "https://x.com/RTCSNV/status/2123098989750812851",
+    "https://x.com/stillyboys_/status/2125788091034304673/photo/1",
+    "https://x.com/Roblox_RTC/status/2056820595363549689",
+    "https://x.com/sea_____glass/status/2124492184728797295"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com アール・ティー・シー",
+   "results": [
+    "https://www.linkedin.com/company/rtc",
+    "https://jp.linkedin.com/pulse/rtc-north-centre-national-conversation-ai-social-mobility-rtc-north-nzyze?tl=ja",
+    "https://jp.linkedin.com/pulse/how-rtc-community-prepares-technical-interviews-rewriting-the-code-3hfzc?tl=ja",
+    "https://ie.linkedin.com/company/rtcsuite",
+    "https://www.linkedin.com/school/renton-technical-college/",
+    "https://www.linkedin.com/products/ivrpowers-video-rtc/",
+    "https://www.linkedin.com/company/rtc-consulting",
+    "https://jp.linkedin.com/company/tencentrtc",
+    "https://ca.linkedin.com/company/rail-transit-connect"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com アール・ティー・シー",
+   "results": [
+    "https://www.facebook.com/RTCWashoe/",
+    "https://www.facebook.com/jordanburroughswrestling/posts/rtc-joint-practice-today-great-way-to-head-into-the-weekend-feeling-strong-and-t/10111807070537963/",
+    "https://www.facebook.com/8NewsNOW/posts/the-family-of-a-30-year-old-man-murdered-on-an-rtc-bus-in-las-vegas-has-settled/1363238342504392/",
+    "https://www.facebook.com/rtcsnv/posts/waiting-for-the-bus-just-got-a-lot-cooler-rtc-is-bringing-more-shade-comfort-and/1576665924493984/",
+    "https://www.facebook.com/p/RTC-tea-house-100071526400852/",
+    "https://www.facebook.com/RTC89FM/",
+    "https://www.facebook.com/RoyalThimphuCollege/posts/%F0%9D%90%91%F0%9D%90%9E%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9D-%F0%9D%90%8C%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9A%F0%9D%90%A0%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD-%F0%9D%90%83%F0%9D%90%A2%F0%9D%90%A0%F0%9D%90%A2%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%A5-%F0%9D%90%83%F0%9D%90%A8%F0%9D%90%9C%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-%F0%9D%90%93%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%9A%F0%9D%90%AD-%F0%9D%90%91%F0%9D%90%93%F0%9D%90%82rtc-training-and-professi/942357111484169/",
+    "https://www.facebook.com/RestonTownCenter/videos/midnight-cravings-meet-midnightreats-now-open-at-rtc-this-new-late-night-sweet-s/4544154422578339/",
+    "https://www.facebook.com/RTCJewelry/",
+    "https://www.facebook.com/株式会社アールティーシーRTC-Co-Ltd-935665169836860/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アール・ティー・シー note 社長",
+   "results": [
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/rtc_hd/n/n558ef7d38293",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/usagidon/n/n2db26c35e37b",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://rtc-corp.com/company/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アール・ティー・シー X 投稿",
+   "results": [
+    "https://x.com/RTC_project",
+    "https://note.com/gas_lab/n/na48445c50082",
+    "https://rtc-bm.com/contact.html",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://rtc-fukushima.jp/component/1015/",
+    "https://help.social-dog.net/ja/posts/scheduled_posts/schedule_post/",
+    "http://rtc.io/",
+    "https://kuroco.app/ja/docs/tutorials/setting-up-twitter-integration/",
+    "https://gaiax-socialmedialab.jp/qa/twitter-technical-term/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

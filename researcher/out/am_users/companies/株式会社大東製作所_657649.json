@@ -1,0 +1,476 @@
+{
+ "name": "株式会社大東製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:28:48.218686+00:00",
+ "official_url": "http://kk-daito.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒392-0021 長野県諏訪市上川1丁目1544",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒399-0211 長野県諏訪郡富士見町243-6",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "【本社・諏訪工場】 〒392-0021 長野県諏訪市上川1丁目1544 TEL 0266-52-2041 0266-52-2041 FAX 0266-53-9153 【富士見工場】 〒399-0211 長野県諏訪郡富士見町243-6 TEL 0266-62-5543 0266-62-5543 FAX 0266-62-5548 【東京営業所】 〒112-0015 東京都文京区目白台3丁目15-12 TEL 03-6304-1993 03-6304-1993",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "宮下 直久",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "精密機器 通信機器 情報機器 電気機器 医療機器 光学機器",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "セイコーエプソン株式会社 オリンパス光学工業株式会社 キヤノン株式会社 マブチモーター株式会社 ミネベア株式会社 アマノ株式会社",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "諏訪信用金庫",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新製品の開発や対応依頼などあればお気軽に当社までご相談ください",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大東製作所は金属部分の精密加工とステンレス精密鋳造をとおして、社会インフラを支える製品を造り続けます",
+    "url": "https://daito-factory.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大東製作所は金属部品の精密加工とステンレス精密鋳造をとおして、社会インフラを支える製品を造り続けます",
+    "url": "https://daito-factory.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちDAITOの造り出す製品は、社会インフラの基礎の部分で人々の安全性をしっかり支え、豊かな社会造りへと貢献しています",
+    "url": "https://daito-factory.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品から量産品まで、お気軽にご相談ください",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和30年の創業以来、一貫して試作品から量産品の切削精密部品加工を専業とし、現在NC自動旋盤、自動旋盤、マシニングセンターなどの設備を使用し、医療機器、OA機器、自動車、航空機、各種研究機関の超精密を必要とする部品加工を得意として行っています",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "今後は、当社開発による工具（精振材使用）、リード・ウォームなどのピッチ測定器、金属材料（ASK-8000）、切削オイル添加剤（MYTH）、自社製NC（現在3機）の有効活用、新技術開発への協力、自社ブランドの商品開発、多様化するニーズに応え、提案型の営業を行い多品種少量を中心に、試作品を含め1個から量産品までコストパフォーマンスを追及しています",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "尚、当社は高度な専門技術を持つ協力工場10数社と特別契約をいたし、お客様先の多様なご要請にも、或いは多品種小ロット精密品の生産に充分対応できる即納体制を確立すべく、日々懸命の努力を全社・グループ一丸となって重ねております",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "高精度を必要とする部品加工のためにNNCP2553自動旋盤を購入し、高精度、多種中小量産性、試作品の製造を行う",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "株式会社大東製作所へのお問い合わせはこちら",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせフォームからは24時間受付しています",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "さらにスルフィード転造機とプラズマ溶射システムも完備し、転造によるスクリュー・ウォームの長尺加工からインサート成形・プラズマ溶射による複合材やセラミックスのコーティングまで対応しています",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "材質:ステンレスSUS303",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:快削鋼SUM24L",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:真鍮C2700",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:鉄S20C",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:鉄S48C",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:アルミA2017",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:アルミA2017（セレーション）",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:S45C（リング転造）",
+    "url": "https://www.kk-daito.jp/rolling",
+    "pass": 1
+   },
+   {
+    "quote": "材質:ステンレスSUS303",
+    "url": "https://www.kk-daito.jp/lathe",
+    "pass": 1
+   },
+   {
+    "quote": "材質:ステンレスSUS303と真鍮",
+    "url": "https://www.kk-daito.jp/lathe",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "昭和30年の創業以来、一貫して試作品から量産品の切削精密部品加工を専業とし、現在NC自動旋盤、自動旋盤、マシニングセンターなどの設備を使用し、医療機器、OA機器、自動車、航空機、各種研究機関の超精密を必要とする部品加工を得意として行っています",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "社会造りのキーワードは、地球のみならず、宇宙規模の環境の中で人が豊かに過ごせるための付加価値だと思います",
+    "url": "https://daito-factory.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内 - 株式会社大東製作所株式会社大東製作所 ｜ 金属部品精密加工・ステンレス製精密鋳造スピニング（へら絞り）加工・試作 - スピニング加工（へら絞り）・加...株式会社東開製作所の精密板金加工 / 試作板金から小ロット、量産まで...試作・小ロット・補給品 - kanto-seisakusyo.jp — 昭和30年の創業以来、一貫して試作品から量産品の切削精密部品加工を専業とし、現在NC自動旋盤、自動旋盤、マシニングセンターなどの設備を使用し、医療機器、OA機器、自動車、航空機、各種研究機関の超精密を必要とする部品加工を得意として行ってい ... 048-982-6341 お問い合わせはこちら 株式会社大東製作所 〒342-0005 埼玉県吉川市川藤721 MAP TEL: 048-982-6341 上海治励金属工貿有限公司 上海市浦東新区氾成路530号 トップページ 会社概要 業",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大東製作所 ｜ 金属部品精密加工・ステンレス製精密鋳造 — 048-982-6341 お問い合わせはこちら 株式会社大東製作所 〒342-0005 埼玉県吉川市川藤721 MAP TEL: 048-982-6341 上海治励金属工貿有限公司 上海市浦東新区氾成路530号 トップページ 会社概要 業務内容 設備紹介 大東製作所が選ばれる理由 採用情報 プライバシーポリシー",
+    "url": "https://daito-factory.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "HOME - 株式会社大東製作所 — 今後も豊富な設備と蓄積したノウハウを駆使し、精度と効率の両立を追求し、圧倒的なコストパフォーマンスを目指してまいります。 試作品から量産品まで、お気軽にご相談ください。",
+    "url": "https://www.kk-daito.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 金属部品精密加工・ステンレス製精密鋳造の大東製作所 — 大東製作所の会社概要のページです。 1970年創業から金属部品精密加工やステンレス製精密鋳造を通して、水道・電力・建設・産業機械など社会インフラを支えてきました。",
+    "url": "https://daito-factory.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大東製作所 ｜ 金属部品精密加工・ステンレス製精密鋳造 — お問い合わせはこちら 株式会社大東製作所 〒342-0005 埼玉県吉川市川藤721 MAP TEL: 048-982-6341 上海治励金属工貿有限公司 上海市浦東新区氾成路530号 トップページ 会社概要 業務内容 設備紹介 大東製作所が選ばれる理由 採用情報 プライバシーポリシー",
+    "url": "https://daito-factory.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社大東製作所会社概要 | 大東精密株式会社株式会社大東製作所 - 会社概要株式会社大東製作所 - 会社概要株式会社大東製作所 — 長野県諏訪市の株式会社大東製作所は高度な専門技術を持つ協力工場10数社と特別契約をし、お客様先の多様なご要請にも、或いは多品種小ロット精密品の生産に充分対応でき得る即納体制を確立すべく、日々懸命の努力を全社・グループ一丸となって重ね ... Company 会社概要 会社名 大東精密株式会社 本社 宮城県亘理郡亘理町逢隈十文字字竹ノ内5番地の1 TEL :0223-34-4401 FAX: 0223-34-9227 株式会社大東製作所の事業概要 ようこそ㈱大東製作所のホームページへ ㈱大東製作所は小型圧延機の専門メーカーです ロール直径最小φ50mmから、最大φ500mmまで対応 企業プロフィール 企業名 株式会社大東製作所 企業名かな だい",
+    "url": "https://www.kk-daito.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大東製作所 - 会社概要 — 株式会社大東製作所の事業概要 ようこそ㈱大東製作所のホームページへ ㈱大東製作所は小型圧延機の専門メーカーです ロール直径最小φ50mmから、最大φ500mmまで対応",
+    "url": "https://www.atengineer.com/pr/daitoss/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 大東製作所 - Facebook Jun 30, 2026 · 株式会社 大東製作所. 86 followers. 大東製作所は金属加工業を通し、社会インフラを支えている会社です。 私達の生活を豊かにするべく、安心・安全な品物を提供しています。 長年培ってきた知識や技術には自信があります。",
+    "url": "https://www.facebook.com/DaitoFactory/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大東製作所 | Facebook Sep 1, 2025 · Recent posts 株式会社 大東製作所 Jun 30 DAITO-FACTORY.CO.JP またx3発見！ 盛夏の候、皆さまにおかれましてはますますご健勝...",
+    "url": "https://www.facebook.com/DaitoFactory/posts/1284739090335117/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大東製作所 | Facebook Mar 2, 2025 · Recent posts 株式会社 大東製作所 19w · Public またx3発見！ Dai Takahashi and Alejandra Mayo 2 株式会社 大東製作所 36w · Public",
+    "url": "https://www.facebook.com/DaitoFactory/posts/1124772069665154/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大東製作所 | Facebook Feb 1, 2026 · 春の日差しが心地よい季節となりました。 https://daito-factory.co.jp/archives/872 株式会社 大東製作所 and Dai Takahashi 2",
+    "url": "https://www.facebook.com/DaitoFactory/posts/1424249306384094/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kk-daito.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-daito.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-daito.jp/rolling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-daito.jp/lathe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-daito.jp/equipment",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kk-daito.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-factory.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-factory.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-factory.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-daito.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/DaitoFactory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DaitoFactory/posts/1284739090335117/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DaitoFactory/posts/1124772069665154/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DaitoFactory/posts/1424249306384094/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大東製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kk-daito.jp/company",
+    "https://daito-factory.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.kk-daito.jp/",
+    "https://www.toukai-ss.co.jp/sheet-metal",
+    "https://daito-spinning.jp/service/prototype/",
+    "http://www.dai1-ss.com/category03/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東製作所 会社概要 事業内容",
+   "results": [
+    "https://daito-factory.co.jp/company/",
+    "https://daito-factory.co.jp/",
+    "https://www.kk-daito.jp/company",
+    "https://daito-japan.co.jp/company",
+    "https://www.atengineer.com/pr/daitoss/company",
+    "https://www.atengineer.com/pr/daitou-seisakusho/company",
+    "https://www.daito-works.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 大東製作所",
+   "results": [
+    "https://note.com/megmeg97",
+    "https://note.com/witty_tern776",
+    "https://note.com/pasoconnanabu/n/nc3d88d7a8465",
+    "https://note.com/mobio_osaka/n/n0824357b0036",
+    "https://note.com/mobio_osaka/n/nc4f9ff305295",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/tsugiyuki_toppa/n/n127175b67297"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大東製作所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2121959698559627640",
+    "https://jf.x.com/images/media-preview/2112816164716085386",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/maruto_1951",
+    "https://x.com/daitoseiki_PR",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/kyokutouseiki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大東製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大東製作所",
+   "results": [
+    "https://www.facebook.com/DaitoFactory/",
+    "https://www.facebook.com/DaitoFactory/posts/1284739090335117/",
+    "https://www.facebook.com/DaitoFactory/posts/1124772069665154/",
+    "https://www.facebook.com/DaitoFactory/posts/1424249306384094/",
+    "https://www.facebook.com/DaitoFactory/posts/1370612071747818/",
+    "https://www.facebook.com/people/大東産業-株式会社/100063656636792/",
+    "https://www.facebook.com/yamatomfg/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東製作所 X 投稿",
+   "results": [
+    "https://daito-factory.co.jp/",
+    "https://www.daito-works.co.jp/",
+    "https://www.kk-daito.jp/",
+    "https://x.com/wBOAo2sOde89161/status/2083686366656049655",
+    "https://x.com/wBOAo2sOde89161/status/2082167110516842579",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://search.yahoo.co.jp/realtime/search/吉田製作所/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部10頁・検索9回）"
+ }
+}

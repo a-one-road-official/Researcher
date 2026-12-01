@@ -1,0 +1,447 @@
+{
+ "name": "株式会社柳生田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:06:17.014057+00:00",
+ "official_url": "http://www.yagyuda.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "E-Mail yagyuda@rapid.ocn.ne.jp",
+    "url": "https://www.yagyuda.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail yagyuda@rapid.ocn.ne.jp",
+    "url": "https://www.yagyuda.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 柳生田製作所 株式会社柳生田製作所",
+    "url": "https://www.big-advance.site/c/193/1258/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 柳生田製作所 新潟県 南蒲原郡田上町",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "トラック部品/建築金物（雪止金具、配管支持金具など）/産業用金物（蝶番など）/インフラ関連部品（電力、ガス）/鋼製床下地材/農業・園芸用品/電装部品​/その他金属製品",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "加茂市内（芝野）製品倉庫（592m2）建設",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "製品倉庫（1,158m2）加茂市内（高須）建設移転",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "​トラックアオリ部品や電装部品など、多種多様な製品を生産しております",
+    "url": "https://www.yagyuda.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "金型部門では高水準の技術で、製品開発と金型の保守・改良の御依頼に素早く対応いたします",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "今まで蓄積された加工技術を活かし、自社製品も開発中です",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型部門併設、雪止金具製造開始",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "200tプレス（横移送式ロボット装備）設置",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットプレスライン（スカラロボット４台）",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 1
+   },
+   {
+    "quote": "付属設備/スカラロボット4台",
+    "url": "https://www.yagyuda.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "最適な金型設計・製作 安心の品質を保証 お客様のもとへ",
+    "url": "https://www.yagyuda.co.jp/_files/ugd/c28c7d_563579a2ab90496ea4a01bdcd4241b01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プレス加工部門では、多関節プレスロボットを導入し、より柔軟性の高い無人加工を実施しております",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "その他、各種プレスロボット、NCレベラーフィーダーなどで加工の省力化を推進しております",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "金型部門では高水準の技術で、製品開発と金型の保守・改良の御依頼に素早く対応いたします",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス加工用金型の製作や試作品、特注品の製作も承ります",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "MN SEP 計会 UERIBYEA en amomeapeonnep",
+    "url": "https://www.yagyuda.co.jp/_files/ugd/c28c7d_563579a2ab90496ea4a01bdcd4241b01.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "商品 開発 - 株式会社柳生田製作所 — 商品 開発 - 株式会社柳生田製作所 株式会社柳生田製作所 https://www.yagyuda.co.jp > 商品開発",
+    "url": "https://www.yagyuda.co.jp/%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式会社柳生田製作所 — 会社 案内 - 株式会社柳生田製作所 株式会社柳生田製作所 https://www.yagyuda.co.jp > about-3",
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "pass": 3
+   },
+   {
+    "quote": "柳生田製作所 | 企業情報 | イプロスものづくり — 柳生田製作所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柳生田製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 柳生田製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/21456/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社柳生田製作所 | 加工 会社 ナビ - 営業製作所 — 株式 会社柳生田製作所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 新潟県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/uZmwQOrWX44U",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社柳生田製作所 | 企業詳細情報 — 株式 会社柳生田製作所 | 企業詳細情報 燕三条ものづくり企業ナビ https://webdb.tsjiba.or.jp > main > company > show",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柳生田製作所 への お問い合わせ - NCネットワーク — 株式会社 柳生田製作所 への お問い合わせ - NCネットワーク エミダス https://ja.nc-net.or.jp > company > inquiry > input",
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー - 株式会社柳生田製作所 — プライバシーポリシー - 株式会社柳生田製作所 株式会社柳生田製作所 https://www.yagyuda.co.jp > プライバシーポリシー",
+    "url": "https://www.yagyuda.co.jp/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柳生田製作所 | 企業詳細情報 — 株式会社 柳生田製作所 | 企業詳細情報 燕三条ものづくり企業ナビ https://webdb.tsjiba.or.jp > main > company > show",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金属プレス加工用金型の製作や試作品、特注品の製作も承ります",
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yagyuda.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yagyuda.co.jp/about-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yagyuda.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yagyuda.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.yagyuda.co.jp/_files/ugd/c28c7d_563579a2ab90496ea4a01bdcd4241b01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/34905/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/21456/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.big-advance.site/c/193/1258/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "柳生田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.yagyuda.co.jp/%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://mono.ipros.com/company/detail/34905/",
+    "https://www.big-advance.site/c/193/1258",
+    "https://www.yagyuda.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "柳生田製作所 会社概要 事業内容",
+   "results": [
+    "https://www.yagyuda.co.jp/about-3",
+    "https://mono.ipros.com/company/detail/34905/",
+    "https://metoree.com/companies/21456/",
+    "https://eigyo-mfg.com/service/navi/company/uZmwQOrWX44U",
+    "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "https://www.big-advance.site/c/193/1258",
+    "https://www.atengineer.com/pr/yagyuda/company",
+    "https://www.ccnet21.ne.jp/database/database.cgi?cmd=j&DataNum=1790",
+    "https://www.buffett-code.com/company/eq2lnph5r2/",
+    "https://www.yagyuda.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "柳生田製作所 お問い合わせ メール",
+   "results": [
+    "https://www.big-advance.site/c/193/1258/contact",
+    "https://ja.nc-net.or.jp/company/73940/inquiry/input/",
+    "https://www.yagyuda.co.jp/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+    "https://mono.ipros.com/company/detail/34905/",
+    "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "https://www.suwada.co.jp/contact_ja",
+    "https://www.yanagida-ss.com/contact.html",
+    "https://yanasei.jp/contact/",
+    "https://yodoko-official-form.spiral-site.com/contact",
+    "https://www.yagyuda.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 柳生田製作所",
+   "results": [
+    "https://note.com/vivid_acacia8466/n/n6c42346929e8",
+    "https://note.com/negishi_nippori/n/n78da5d58b3dc",
+    "https://note.com/biz_leaders/n/nd907019e8db3",
+    "https://note.com/kousatsu_han/n/n8acb9cd31c7e",
+    "https://note.com/michael_mbp/n/n912aaebbeb71",
+    "https://note.com/matsurugi/n/n3a29377c7201",
+    "https://note.com/gifted_mango5951/n/n28e69fd84d29",
+    "https://note.com/kryuutai/n/n2ca10ab7b9f2",
+    "https://note.com/cogito1961/n/ne9b56899ec34",
+    "https://note.com/taotao_marudora/n/n5cd3163cc06a"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 柳生田製作所",
+   "results": [
+    "https://x.com/shimizu4310/status/2006999269665026097",
+    "https://x.com/k_yamada0208",
+    "https://x.com/you_nakahara",
+    "https://x.com/koshoshirota",
+    "https://x.com/KCN_family",
+    "https://x.com/Harukaze6735",
+    "https://x.com/Jukon_class",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/ikutaworks",
+    "https://x.com/teketek03653145/status/2046909874886595054"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 柳生田製作所",
+   "results": [
+    "https://jp.linkedin.com/directory/people/s-27"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:facebook.com 柳生田製作所",
+   "results": [
+    "https://www.facebook.com/100014543289682/videos/%E6%BA%80%E9%81%8D%E3%81%AA%E3%81%8F%E6%89%8B%E6%8F%89%E3%81%BF%E3%81%A7%E8%A7%A3%E3%81%97%E3%81%9F%E5%BE%8C%E6%9C%A8%E6%A7%8C%E3%81%A7%E7%B4%B0%E9%83%A8%E3%81%BE%E3%81%A7%E5%8F%A9%E3%81%8D%E3%82%92%E5%85%A5%E3%82%8C%E5%86%8D%E5%BA%A6%E6%89%8B%E6%8F%89%E3%81%BF%E3%81%A7%E9%A6%B4%E6%9F%93%E3%81%BE%E3%81%9B%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E6%89%80%E8%A6%81%E6%99%82%E9%96%9330%E5%88%8660%E5%88%86%E7%97%9B%E3%81%BF%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E4%B8%81%E5%AF%A7%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AFinstag/1088557460689124/",
+    "https://www.facebook.com/LETSKENDO/posts/%E6%97%A5%E6%9C%AC%E5%89%A3%E9%81%93%E5%85%B7%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%AD%A6%E5%B7%9E%E4%B8%80%E5%A4%A9%E7%85%A7%E7%9A%87%E5%A4%A7%E7%A5%9E-%E4%BC%9D%E7%B5%B1%E7%9A%84%E5%B7%A5%E8%8A%B8%E5%93%81-%E5%89%A3%E9%81%93%E9%98%B2%E5%85%B7%E3%81%AE%E6%9C%80%E9%AB%98%E5%82%91%E4%BD%9C%E6%97%A5%E6%9C%AC%E5%89%A3%E9%81%93%E5%85%B7%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%8C%E8%87%AA%E4%BF%A1%E3%82%92%E6%8C%81%E3%81%A3%E3%81%A6%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%9F%E6%96%B0%E4%BD%9C%E9%98%B2%E5%85%B7%E3%82%BB%E3%83%83%E3%83%88%E5%A4%A9%E7%85%A7%E7%9A%87%E5%A4%A7%E7%A5%9E%E3%81%8C%E7%99%BA%E5%A3%B2%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-80%E5%B9%B4%E4%BB%A5%E4%B8%8A%E3%81%AE/2475446082477587/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E7%9A%86%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80-100057458168722/",
+    "https://www.facebook.com/100014543289682/videos/%E6%BA%80%E9%81%8D%E3%81%AA%E3%81%8F%E6%89%8B%E6%8F%89%E3%81%BF%E3%81%A7%E8%A7%A3%E3%81%97%E3%81%9F%E5%BE%8C%E6%9C%A8%E6%A7%8C%E3%81%A7%E7%B4%B0%E9%83%A8%E3%81%BE%E3%81%A7%E5%8F%A9%E3%81%8D%E3%82%92%E5%85%A5%E3%82%8C%E5%86%8D%E5%BA%A6%E6%89%8B%E6%8F%89%E3%81%BF%E3%81%A7%E9%A6%B4%E6%9F%93%E3%81%BE%E3%81%9B%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E6%89%80%E8%A6%81%E6%99%82%E9%96%9330%E5%88%8660%E5%88%86%E7%97%9B%E3%81%BF%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E4%B8%81%E5%AF%A7%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AFinsta/1088557460689124/",
+    "https://www.facebook.com/100014543289682/videos/%E7%94%9F%E5%9C%B0%E8%83%B4%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E6%BC%86%E5%A1%97%E3%82%8A%E3%81%94%E8%A6%81%E6%9C%9B%E3%82%92%E3%81%8A%E4%BC%BA%E3%81%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%82%8B%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E5%88%B6%E3%81%8A%E5%A5%BD%E3%81%BF%E3%81%AE%E8%83%B4%E3%82%92%E5%88%B6%E4%BD%9C%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8A%E6%B0%97%E8%BB%BD%E3%81%AB%E3%81%94%E7%9B%B8%E8%AB%87%E4%B8%8B%E3%81%95%E3%81%84%E3%83%81%E3%83%BC%E3%83%A0%E8%83%B4%E3%81%AF510off%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AFinstagram%E3%83%A1/2355185918625466/",
+    "https://www.facebook.com/100014543289682/videos/%E5%88%A5%E6%B3%A8%E6%97%A5%E5%90%91-%E7%B7%8F%E7%B4%BA%E9%9D%A9%E3%82%B0%E3%83%8E%E3%83%A1%E5%88%BA%E3%81%97%E5%BD%93%E5%BA%97%E3%81%94%E8%B3%BC%E5%85%A5%E3%81%AE%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%98%B2%E5%85%B7%E3%81%AB%E9%99%90%E3%82%8A%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AB%E3%81%AF%E6%89%8B%E6%8F%89%E3%81%BF%E8%A7%A3%E3%81%97%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%EF%B8%8F%E3%82%BB%E3%83%83%E3%83%88%E3%81%A7%E6%89%80%E8%A6%81%E6%99%82%E9%96%931%E6%99%82%E9%96%93%E3%81%BB%E3%81%A9%E5%82%B7%E3%81%BF%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E4%B8%81%E5%AF%A7%E3%81%AB%E8%A1%8C%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E7%9A%86%E6%A7%98/1616473953086544/",
+    "https://www.facebook.com/100014543289682/videos/%E6%91%A9%E5%88%A9%E6%94%AF%E5%A4%A9%E4%B8%B9%E7%B2%BE%E8%BE%BC%E3%82%81%E3%81%A6%E5%82%B7%E3%81%BF%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E4%B8%81%E5%AF%A7%E3%81%AB%E8%A7%A3%E3%81%97%E3%82%92%E8%A1%8C%E3%81%84%E3%81%8A%E6%B8%A1%E3%81%97%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E7%9A%86%E6%A7%98%E3%81%AB%E3%81%AF%E3%81%94%E5%A5%BD%E8%A9%95%E9%A0%82%E3%81%84%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E6%96%B9%E3%81%AF%E3%81%94%E8%A6%81%E6%9C%9B%E4%B8%8B%E3%81%95%E3%81%84%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%98%B2%E5%85%B7%E3%81%AB%E9%99%90%E3%82%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%EF%B8%8F%E6%89%80%E5%9C%A8%E5%9C%B0%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7/797990056250530/",
+    "https://www.facebook.com/100014543289682/videos/%E5%88%A5%E6%B3%A8%E6%97%A5%E5%90%91-%E7%B7%8F%E7%B4%BA%E9%9D%A9%E3%82%B0%E3%83%8E%E3%83%A1%E5%88%BA%E3%81%97%E5%BD%93%E5%BA%97%E3%81%94%E8%B3%BC%E5%85%A5%E3%81%AE%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%98%B2%E5%85%B7%E3%81%AB%E9%99%90%E3%82%8A%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AB%E3%81%AF%E6%89%8B%E6%8F%89%E3%81%BF%E8%A7%A3%E3%81%97%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%EF%B8%8F%E3%82%BB%E3%83%83%E3%83%88%E3%81%A7%E6%89%80%E8%A6%81%E6%99%82%E9%96%931%E6%99%82%E9%96%93%E3%81%BB%E3%81%A9%E5%82%B7%E3%81%BF%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E4%B8%81%E5%AF%A7%E3%81%AB%E8%A1%8C%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E7%9A%86%E6%A7%98/965313828396958/",
+    "https://www.facebook.com/100057458168722/posts/%E7%87%95%E4%B8%89%E6%9D%A1%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%A1%E3%83%83%E3%82%BB2026-%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E7%9A%86%E6%A7%98%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%9A%86%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%81%99%E6%9D%A5%E9%80%B110%E6%9C%8822%E6%97%A5%E6%9C%A823%E6%97%A5%E9%87%91%E3%81%AE2%E6%97%A5%E9%96%93%E7%87%95%E4%B8%89%E6%9D%A1%E5%9C%B0%E5%A0%B4%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AB%E3%81%A6%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B%E7%87%95%E4%B8%89/1577597224165535/",
+    "https://www.facebook.com/yanagidaseisakusho/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "柳生田製作所 note 社長",
+   "results": [
+    "https://www.yagyuda.co.jp/%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E5%A3%B0-1",
+    "https://www.big-advance.site/c/193/1258",
+    "https://mono.ipros.com/company/detail/34905/",
+    "https://note.com/suzukou_/n/n14dd4c102ce2",
+    "https://www.ccnet21.ne.jp/database/database.cgi?cmd=j&DataNum=1790",
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1504007125561&kJKbn=1&jGSHNo=3aVxCI77%2Bx7m0MrzUcmMiA%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
+    "https://note.com/murata_pr/n/nfcba8aa8c8ea",
+    "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "https://www.yagyuda.co.jp/",
+    "https://www.yagyuda.co.jp/about-3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "柳生田製作所 X 投稿",
+   "results": [
+    "https://www.yagyuda.co.jp/",
+    "https://www.big-advance.site/c/193/1258",
+    "https://webdb.tsjiba.or.jp/main/company/00000474/show",
+    "https://mono.ipros.com/company/detail/34905/",
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1504007125561&kJKbn=1&jGSHNo=3aVxCI77%2Bx7m0MrzUcmMiA%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
+    "https://www.yagyuda.co.jp/%E5%8B%95%E7%94%BB",
+    "https://ja.nc-net.or.jp/company/73940/product/",
+    "https://metoree.com/companies/21456/",
+    "https://www.yagyuda.co.jp/従業員の声-1",
+    "https://x.com/ikutaworks"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部6頁・検索9回）"
+ }
+}

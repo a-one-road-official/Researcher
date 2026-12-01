@@ -1,0 +1,467 @@
+{
+ "name": "株式会社ダイワ工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:39:45.939815+00:00",
+ "official_url": "http://www.daiwa-kg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "吉村栄二",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒394-0004 長野県岡谷市神明町4-1-25",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "73名",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント配線板製造・開発・販売",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "部分的にセラミックスを使用する為、セラミックス基板より安価",
+    "url": "https://www.daiwa-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではセラミックス同等以上の放熱性を一般プリント基板に機能として持たせる、世界初の技術開発にも成功しています",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3- 小ロット・リピート柔軟対応",
+    "url": "https://www.daiwa-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚からの小ロット製作に対応し、リピートご依頼時には最小オーダーの価格を抑え、少量の注文もご依頼しやすい体制を整えております",
+    "url": "https://www.daiwa-kg.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "セミコンダクタ メーカー、自動車メーカー、LEDメーカー、産業機器メーカー等様々な業界での制作実績が豊富です",
+    "url": "https://www.daiwa-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "過去の半導体ショック時も遅延を最小限に抑えた供給実績がございます",
+    "url": "https://www.daiwa-kg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "基板は電気を使うあらゆる製品に組み込まれており、スマートフォンやパソコン、冷蔵庫、自動車など、私たちの身近な製品を支える欠かせないモノです",
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用部品の生産/加工、スイッチやキー部品の製造",
+    "url": "https://daiwainds.com/company",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "基板は電気を使うあらゆる製品に組み込まれており、スマートフォンやパソコン、冷蔵庫、自動車など、私たちの身近な製品を支える欠かせないモノです",
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "業界を問わず幅広い分野で使われるため、多様なお客様に製品を提供できることが当社の強みです",
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "生産設備を操作し、製品の品質と効率を守るオペレーション業務です",
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検査・不具合分析・改善提案を通じて、安心して使える品質を保証します",
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※上記メールアドレスにご連絡いただく際は、",
+    "url": "https://daiwainds.com/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社ダイワ工業 — 会社概要 - 株式会社ダイワ工業 株式会社ダイワ工業 https://www.daiwa-kg.co.jp > company",
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 水処理技術のプロバイダー「 ダイワ工業 」 — 会社概要 - 水処理技術のプロバイダー「 ダイワ工業 」 daiwa-water.jp https://www.daiwa-water.jp > 会社概要",
+    "url": "https://www.daiwa-water.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜株式 会社ダイワ工業 — 会社 案内｜株式 会社ダイワ工業 daiwainds.com https://daiwainds.com > company",
+    "url": "https://daiwainds.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - ダイワ工業 株式会社 — 会社情報 - ダイワ工業 株式会社 daiwaindustry.jp https://daiwaindustry.jp > company",
+    "url": "https://daiwaindustry.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトのご利用にあたって - ダイワ工業(株) — 当サイトのご利用にあたって - ダイワ工業(株) ダイワ工業(株) https://daiwa-kougyo.net > site-policy",
+    "url": "https://daiwa-kougyo.net/site-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ダイワ工業 — お問い合わせ - 株式会社ダイワ工業 株式会社ダイワ工業 https://www.daiwa-kg.co.jp > contact",
+    "url": "https://www.daiwa-kg.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "やまびこ「旧新 ダイワ工業 」の認定整備工場となっており ... - X やまびこ「旧新 ダイワ工業 」の認定整備工場となっており ... - X X https://x.com > @o_radi_775",
+    "url": "https://x.com/o_radi_775/status/2126534247318241672",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ダイワ工業 株式会社 (@DaiwaKougyo1969) - Facebook ダイワ工業 株式会社 (@DaiwaKougyo1969) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/DaiwaKougyo1969/",
+    "pass": 3
+   },
+   {
+    "quote": "本日を持って4年間お世話になった「 ダイワ工業 」の 役職を ... 本日を持って4年間お世話になった「 ダイワ工業 」の 役職を ... Facebook https://www.facebook.com > jyunetu.satou > posts > 本日...",
+    "url": "https://www.facebook.com/jyunetu.satou/posts/%E6%9C%AC%E6%97%A5%E3%82%92%E6%8C%81%E3%81%A3%E3%81%A64%E5%B9%B4%E9%96%93%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%81%AE%E5%BD%B9%E8%81%B7%E3%82%92%E5%AE%8C%E5%85%A8%E3%81%AB%E5%8D%92%E6%A5%AD%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%8B%A4%E5%8B%99%E5%85%88%E6%9C%80%E5%BE%8C%E3%81%AE%E5%9C%B0%E3%81%A8%E3%81%AE%E6%80%9D%E3%81%84%E3%81%A7%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%82%92%E5%8B%89%E5%BC%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%85%85%E5%AE%9F%E3%81%97%E3%81%9F4%E5%B9%B4%E9%96%93%E3%81%A7%E3%81%97%E3%81%9F%E3%82%B8%E3%82%A7%E3%83%88%E3%82%B3%E3%83%BC/26845165555134157/",
+    "pass": 3
+   },
+   {
+    "quote": "新 ダイワ工業 - Home | Facebook 新 ダイワ工業 - Home | Facebook Facebook https://www.facebook.com > pages > 新ダイワ工業",
+    "url": "https://www.facebook.com/pages/%E6%96%B0%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD/101660313209696",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.daiwa-kg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-kg.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-kg.co.jp/facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-kg.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.daiwa-kg.co.jp/wp-content/uploads/2026/04/heder_image.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-water.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiwainds.com/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yamatokogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwahouse.co.jp/qa/qa.asp?type=39",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwat.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/o_radi_775/status/2126534247318241672",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DaiwaKougyo1969/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jyunetu.satou/posts/%E6%9C%AC%E6%97%A5%E3%82%92%E6%8C%81%E3%81%A3%E3%81%A64%E5%B9%B4%E9%96%93%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%81%AE%E5%BD%B9%E8%81%B7%E3%82%92%E5%AE%8C%E5%85%A8%E3%81%AB%E5%8D%92%E6%A5%AD%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%8B%A4%E5%8B%99%E5%85%88%E6%9C%80%E5%BE%8C%E3%81%AE%E5%9C%B0%E3%81%A8%E3%81%AE%E6%80%9D%E3%81%84%E3%81%A7%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%82%92%E5%8B%89%E5%BC%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%85%85%E5%AE%9F%E3%81%97%E3%81%9F4%E5%B9%B4%E9%96%93%E3%81%A7%E3%81%97%E3%81%9F%E3%82%B8%E3%82%A7%E3%83%88%E3%82%B3%E3%83%BC/26845165555134157/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E6%96%B0%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD/101660313209696",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ダイワ工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.ai-suzuki.co.jp/prototype.html",
+    "https://www.yamabiko-corp.co.jp/shindaiwa/service/ys/",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "https://www.daiwa-kg.co.jp/pcb"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ダイワ工業 会社概要 事業内容",
+   "results": [
+    "https://www.daiwa-kg.co.jp/company",
+    "https://www.daiwa-water.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://daiwainds.com/company",
+    "https://daiwaindustry.jp/company/",
+    "https://daiwa-kougyo.net/site-policy/",
+    "http://www.kk-diw.com/diw/company_profile.html",
+    "https://metoree.com/companies/9033/",
+    "https://mono.ipros.com/company/detail/2093997/",
+    "https://www.ddk.co.jp/company_access.php",
+    "https://daiwainds.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ダイワ工業 お問い合わせ メール",
+   "results": [
+    "https://www.yamatokogyo.co.jp/contact/",
+    "https://www.daiwahouse.co.jp/qa/qa.asp?type=39",
+    "https://www.daiwat.co.jp/contact.html",
+    "https://www.daiwa-kg.co.jp/contact",
+    "https://support.globeride.co.jp/form/pub/grform_2020/form1_2?",
+    "https://www.daiwakougyou-fukui.com/contact.html",
+    "https://daiwa.motoro.co.jp/contact/",
+    "http://www.dw-prog.co.jp/contact/",
+    "https://daiwa-kougyo.net/newslist/%E9%9B%BB%E8%A9%B1%E4%B8%8D%E9%80%9A%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "https://daiwa-rope.co.jp/contact/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com ダイワ工業",
+   "results": [
+    "https://note.com/mikidaizo/n/n3ea811a15472",
+    "https://note.com/daiwahouse_saiyo",
+    "https://note.com/kabutabi2000/n/n61c06b49d349",
+    "https://note.com/open_azalea2045/n/n44bc852a364f",
+    "https://note.com/kabu_times/n/nd527d883455a",
+    "https://note.com/tag/%E5%A4%A7%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "https://note.com/daiwahouse_saiyo/n/ne7464f8526a1",
+    "https://note.com/sangyo_web/n/n6d102eea1f74",
+    "https://note.com/daiwahouse_saiyo/m/m56edcb00004d",
+    "https://note.com/invest_news_lab/n/n14aba87139e0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com ダイワ工業",
+   "results": [
+    "https://x.com/daiwaworks",
+    "https://x.com/d_sw_shore",
+    "https://x.com/daiwahouse_PR",
+    "https://x.com/o_radi_775/status/2126534247318241672",
+    "https://x.com/daiwagroup1968",
+    "https://x.com/JissoNews/status/1922076102639415649",
+    "https://x.com/Novelbright_jp/status/2110672108410093897",
+    "https://x.com/DaiwaexpRecruit",
+    "https://x.com/DaiwaAM",
+    "https://x.com/TEKKOSHIMBUN/status/2127160927279780348"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ダイワ工業",
+   "results": [
+    "https://www.linkedin.com/company/daiwa-house-industry-co-ltd",
+    "https://www.linkedin.com/company/daiwa-international-capital-partners",
+    "https://jp.linkedin.com/company/daiwa-capital-markets-singapore-limited",
+    "https://www.linkedin.com/in/kazuki-hayashi-82022b173",
+    "https://www.linkedin.com/company/dg-daiwa-ventures-inc",
+    "https://jp.linkedin.com/company/daiwa-capital-markets-america-inc?trk=public_profile_profile-section-card_subtitle-click",
+    "https://jp.linkedin.com/in/naoto-osugi-5581761a/ja",
+    "https://www.linkedin.com/in/kento-matsuura-13a12779",
+    "https://www.linkedin.com/in/stephen-kelly-a695b8b",
+    "https://www.linkedin.com/company/%E5%A4%A7%E5%92%8C%E3%83%8F%E3%82%A6%E3%82%B9%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com ダイワ工業",
+   "results": [
+    "https://www.facebook.com/DaiwaKougyo1969/",
+    "https://www.facebook.com/p/%E5%A4%A7%E5%92%8C%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063699650046/",
+    "https://www.facebook.com/jyunetu.satou/posts/%E6%9C%AC%E6%97%A5%E3%82%92%E6%8C%81%E3%81%A3%E3%81%A64%E5%B9%B4%E9%96%93%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%81%AE%E5%BD%B9%E8%81%B7%E3%82%92%E5%AE%8C%E5%85%A8%E3%81%AB%E5%8D%92%E6%A5%AD%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%8B%A4%E5%8B%99%E5%85%88%E6%9C%80%E5%BE%8C%E3%81%AE%E5%9C%B0%E3%81%A8%E3%81%AE%E6%80%9D%E3%81%84%E3%81%A7%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%82%92%E5%8B%89%E5%BC%B7%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%85%85%E5%AE%9F%E3%81%97%E3%81%9F4%E5%B9%B4%E9%96%93%E3%81%A7%E3%81%97%E3%81%9F%E3%82%B8%E3%82%A7%E3%83%88%E3%82%B3%E3%83%BC/26845165555134157/",
+    "https://www.facebook.com/pages/%E6%96%B0%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD/101660313209696",
+    "https://www.facebook.com/zin.inc/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AB%E6%99%B4%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AD-%E3%81%A7%E3%82%82%E4%BB%8A%E6%9C%9D%E3%81%AF%E5%AF%92%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%A7%E3%81%99-%E3%81%95%E3%81%A6%E6%9C%AC%E6%97%A5%E3%81%AF%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%81%AE%E7%89%A9%E7%BD%AE%E3%81%AE%E6%96%B0%E5%95%86%E5%93%81%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E5%90%8D%E5%89%8D%E3%81%AF%E3%82%A6%E3%83%83%E3%83%89%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%80%A7%E3%81%8C%E9%AB%98%E3%81%8F%E7%89%A9%E7%BD%AE%E3%81%AB%E3%81%AF/1352107572792437/",
+    "https://www.facebook.com/DaiwaKougyo1969/posts/%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%A8%E7%AE%A1%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84pr%E4%BA%8B%E6%A5%AD-11%E6%9C%8813%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%A8%E7%AE%A1%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84pr%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%82%82%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82%E3%81%AE%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8A%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD/122384838338069275/",
+    "https://www.facebook.com/DaiwaJapan/",
+    "https://m.facebook.com/JoyWood1998/photos/%E3%83%80%E3%82%A4%E3%83%AF%E5%B7%A5%E6%A5%AD%E3%81%95%E3%82%93%E3%81%AE%E7%89%A9%E7%BD%AE%E3%81%AF%E4%BB%96%E3%81%AB%E3%81%AF%E3%81%AA%E3%81%84%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%90%E3%83%AA%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%8C%E9%AD%85%E5%8A%9B/816938073614503/",
+    "https://www.facebook.com/DaiwaUSA/",
+    "https://www.facebook.com/DaiwaKougyo1969/posts/第57期株主総会-ダイワ工業株式会社の株主総会を執り行いました-本議題では佐藤社長の退任と新社長の就任齊藤常務の代表専務取締役への役職変更についても審議され代表/122281332806069275/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ダイワ工業 note 社長",
+   "results": [
+    "https://note.com/sangyo_web/n/n6d102eea1f74",
+    "https://note.com/sangyo_web/n/nf59a6ebf3d4f",
+    "https://note.com/daiwakogyo/all",
+    "https://note.com/open_azalea2045/n/n44bc852a364f",
+    "https://www.mrj.jp/20261109_5722/",
+    "https://www.instagram.com/p/DfWb81xJyh3/",
+    "https://www.nikkei.com/article/DGKKZO81640860V20C24A6L71000/",
+    "https://www.yamatokogyo.co.jp/company/officer/",
+    "https://daiwa-kougyo.net/blog/",
+    "https://note.com/daiwakogyo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ダイワ工業 X 投稿",
+   "results": [
+    "https://x.com/daiwaworks",
+    "https://www.daiwa.com/jp/sns/x",
+    "https://www.daiwa.com/jp/event_campaign/campaign/20260522",
+    "https://www.youtube.com/watch?v=QDwzhymNIoc",
+    "https://daiwachannel.gallery.video/detail/video/6355347844112",
+    "https://x.com/_mydaiwa",
+    "https://www.daiwa.com/jp/event_campaign/campaign/20251117",
+    "https://www.reddit.com/r/FishingAustralia/comments/1ucltob/daiwa_emeraldas_x_86ml_as_a_beginner_egi_rod/?tl=ja",
+    "https://x.com/hachi_daiwa",
+    "https://x.com/BLKDiamonds_HFL/status/1895089491519644021"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部12頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

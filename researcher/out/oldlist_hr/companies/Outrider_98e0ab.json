@@ -1,0 +1,1174 @@
+{
+ "name": "Outrider",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜AI送信済み",
+ "researched_at": "2026-12-01T06:50:17.226258+00:00",
+ "official_url": "https://www.outrider.ai/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Golden, Colorado",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "16163 W 45th Dr, Unit H, Golden, Colorado 80403, US",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$26,000",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$135,000,000",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Today’s yard tasks are manual and repetitive. Automated yards are more efficient — improving turn time, boosting space utilization, and improving asset tracking.",
+    "url": "https://www.outrider.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yards today depend on CO2 emitting diesel yard trucks. Automation enabled on electric yard trucks reduces your carbon footprint, making your operations more sustainable.",
+    "url": "https://www.outrider.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Outrider was founded on four key principles:",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Build exceptional products that work in the real world.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Outrider delivers autonomous zero-emission systems that positively impact people, profit, and planet.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminating repetitive manual tasks in the yard makes operations – up and down the supply chain – more efficient, resulting in lower operating costs and higher profit margins.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "By using electric trucks for yard automation, enterprises can systematically replace diesel with the Outrider System to improve their sustainability profile.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Like you, Outrider takes safety in and around the yard very seriously. Outrider developed its autonomy safety case using reference functional safety standards; customer best practices and site specifications; and third-party expertise.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At Outrider, everything starts with a shared vision to use autonomy to improve the lives of people, whether it’s the jobs we do or the environment in which we live. Each day, we collaborate to solve tough problems and then execute the solution.",
+    "url": "https://www.outrider.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises in logistics-heavy industries are embracing yard automation for more efficient, safe, and sustainable operations.",
+    "url": "https://www.outrider.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "And, in the process, we’re making the world a better place with safer working conditions and cleaner air. Join us!",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We take on the toughest problems to deliver ground-breaking innovations.",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re zealous about solving complex problems for our customers, making transportation more sustainable, and having fun while doing it.",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive healthcare coverage.",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Outrider’s core values represent what we stand for and how we act. The way we live our values are the key ingredients to our culture and, ultimately, our success.",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Irrepressible positivity",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Outrider creates a safe space to share ideas and speak your mind, making a huge difference when solving complex problems. There’s a real focus on professional and personal growth while having fun.\"",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "“I thrive on tackling tough, complex problems through collaboration—and I get to do that every day at Outrider. It’s incredibly rewarding to work alongside a talented, driven team focused on realizing a very tangible application of robotics technology.”",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"At Outrider, I get to do stuff I like with people I like – all while making the world a better place. Working at a growing company, I enjoy seeing processes evolve and people develop.”",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "直近では2024年10月に、Koch Disruptive Technologies（コーク・ディスラプティブ・テクノロジーズ：KDT）やNew Enterprise Associates（ニュー・エンタープライズ・アソシエイツ：NEA）がリード投資家を務めるシリーズDラウンドで6,200万ドルを調達しました",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "このラウンドには、NVIDIA（エヌビディア）の投資部門であるNVentures（エヌベンチャーズ）や、世界最大の物流不動産会社であるPrologis（プロロジス）のベンチャー部門、さらには日本の住友商事傘下のPresidio Ventures（プレシディオ・ベンチャーズ）も参加しています",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "Prologisとの提携では、将来の物流施設において自動運転トラックが最も効率的に動けるような物流拠点の設計（レイアウト）や、充電インフラの整備に関する共同研究が進められています",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "2億8,000万ドルを超える潤沢な資金と、NVIDIAやPrologisといった強力な戦略的パートナーシップを背景に、同社は単なる技術実証の段階を終え、2025年以降の本格的な商用スケールアップへと舵を切っています",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "MALICIOUS CONTENT INDICATORS",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Availability or unavailability of the flaggable/dangerous content on this website has not been fully explored by us, so you should rely on the following indicators with caution.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outriderjapan.jp most likely does not offer any malicious content.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ADULT CONTENT INDICATORS",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outriderjapan.jp most likely does not offer any adult content.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider’s autonomous yard trucks are designed to address a lack of efficiency, safety, and sustainability in distribution yards. With perception powered by Ouster’s digital lidar, Outrider recently released its next-generation autonomy kit for yard operations. In addition to Ouster, the system leverages NVIDIA DRIVE’s compute architecture for system processing.",
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "The REV7 OS0 provides a 35m range at 10% reflectivity and a 100m max range, making it the ideal solution for environments such as distribution centers which need both close and medium range sensing capabilities.",
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "The efforts have resulted in an impressive 40% reduction in traditional operating costs, a 50x improvement in cost efficiency compared to remote driving operations, and a 40% reduction in emissions, making meaningful adoption attractive from both a business and social responsibility perspective.",
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "At Outrider ingenuity doesn’t stop at the yard. The company is committed to on-going progress and growth throughout all facets of the business. This commitment starts with its people. That’s why Outrider teamed up with Cura as its HR consulting partner—not out of necessity, but a proactive desire to continually cultivate a thriving workforce and vibrant work culture.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Projects accomplished",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Company policies & programs",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Team & manager training",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "People-first best practices",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "One of Outrider’s primary goals in partnering with Cura was to upgrade its internal performance management approach. Outrider leadership saw this as an opportunity to lay the tracks for future company advancement and success. Outrider engaged Cura for its People Operations and performance management expertise to assist in developing the right strategy for their business.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "is the strategy organizations use to manage, measure, and improve employee performance.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "is the practice of regularly exchanging productive feedback between managers and employees as well as peer to peer.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Best Practices for People Managers",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Consider individual work preferences and appreciation languages",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Create growth and professional development plans",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "“Cura HR is fantastic. As soon as we engaged with them, they worked with us to establish a process first to review our existing HR functions, policies and procedures and establish new services to help our growing organization.”",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "After a thorough internal assessment, Cura identified continuous feedback as a key opportunity area for Outrider to create a performance management process that would deliver high value to its employees and business. Cura’s role was to equip Outrider with the tools needed to build a culture open to proactively giving and seeking feedback.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A recent Gallup survey found that only 26% of employees strongly agree that the feedback they get actually improves their work.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "To support the Outrider team in learning how to give and receive feedback, Cura trained their people managers on this concept using a 4-part formula for giving continuous feedback and best practices for effective management.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Ask if it's acceptable to provide feedback",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Provide information about how the data point(s) impacted you, the team, the customer, etc.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider has approximately",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider — company profile, headcount and funding | Inven",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider is a technology company specializing in yard automation solutions for logistics operations. They provide autonomous vehicles and management software to enhance the efficiency and safety of yard operations for businesses in logistics-heavy industries. Their focus on electric, zero-emission technology supports sustainable freight transportation.",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "13 Apr 2026",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Walz Tetrick Advertising",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "New Enterprise Associates (NEA)",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "New Enterprise Associates is an investment firm that specializes in venture capital funding and investment management. The company partners with entrepreneurs in the technology and healthcare sectors, providing them with the necessary resources and",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Yards are dangerous places. Automation keeps onsite employees and over-the-road truck drivers out of harm’s way and your safety record high.",
+    "url": "https://www.outrider.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "ターゲット顧客は、荷物配送、小売・eコマース、消費財、自動車製造などの分野で大規模な物流ネットワークを運営するFortune 500（フォーチュン500）企業です",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "is the practice of regularly exchanging productive feedback between managers and employees as well as peer to peer.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "After a thorough internal assessment, Cura identified continuous feedback as a key opportunity area for Outrider to create a performance management process that would deliver high value to its employees and business. Cura’s role was to equip Outrider with the tools needed to build a culture open to proactively giving and seeking feedback.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A recent Gallup survey found that only 26% of employees strongly agree that the feedback they get actually improves their work.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Outrider",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Outrider?",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Outrider have?",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock filed revenue history, with growth over every year.",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A critical link in the supply chain, yard operations transition goods between the warehouse and the open road.",
+    "url": "https://www.outrider.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Careers in Industrial Autonomy, Robotics & Software - Outrider",
+    "url": "https://www.outrider.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "It’s one thing to have a vehicle driving autonomously, it’s another thing to create a truly industrial system that can operate in a harsh environment over multiple years of time, 20 to 24 hours a day, 365 days a year.",
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Case Study | Cura HR",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA Corporation is a technology company that designs GPUs, CPUs, AI infrastructure and related software platforms. It serves cloud providers, automotive manufacturers, healthcare, enterprises, researchers and gamers with high‑performance",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "このラウンドには、NVIDIA（エヌビディア）の投資部門であるNVentures（エヌベンチャーズ）や、世界最大の物流不動産会社であるPrologis（プロロジス）のベンチャー部門、さらには日本の住友商事傘下のPresidio Ventures（プレシディオ・ベンチャーズ）も参加しています",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "バグやサーバーの問題を抜きにしても、ミッション目標への道筋を指し示す機能が間違った場所を指示するために混乱する、時折一部の効果音が遅れて聞こえてくる、UIのレスポンスが悪い、日本語字幕が一部未翻訳など、あらゆる面で粗いつくりが目立つ",
+    "url": "https://jp.ign.com/outriders/51426/review/outriders",
+    "pass": 3
+   },
+   {
+    "quote": "outriderjapan.jp - アウトライダー[Outrider Japan] - Outrider Japan",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アウトライダー[Outrider Japan]",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アウトライダー（Outrider Japan）の公式サイト",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本を中心としたアジアでのインターネット・マーケティングを提供するアウトライダーのコーポレートサイトです",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "outrider, アウトライダー, outrider japan, インターネット・マーケティング, サーチ・マーケティング, outrider ミリオン出版",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "http://outriderjapan.jp",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outriderjapan.jp most likely does not offer any malicious content.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outriderjapan.jp has not yet implemented SSL encryption.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Outriderjapan.jp most likely does not offer any adult content.",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アウトライダー (雑誌) - Wikipedia — アウトライダー (雑誌) アウトライダー （Out Rider）は 日本 の オートバイ雑誌。 ミリオン出版 より創刊され、 立風書房 より復刊された後に学習研究社（現： 学研ホールディングス）、 バイクブロス から発行されていた。",
+    "url": "https://ja.wikipedia.org/wiki/アウトライダー_(雑誌)",
+    "pass": 3
+   },
+   {
+    "quote": "物流拠点の搬送業務をAIで自動化するOutrider | 建設テックメディア C... — Jul 9, 2026 · Outriderのソリューションは、物流拠点内部における貨物搬送に関連するあらゆる手作業を自動化する統合システムです。 従来の物流拠点運用にはどのような課題があるのでしょうか。",
+    "url": "https://contech.jp/outrider/",
+    "pass": 3
+   },
+   {
+    "quote": "OUTRIDERS（アウトライダーズ）｜SQUARE ENIX — アウトライダーとして、人類の未来を切り拓け！最大3人のチームを結成し戦うCOOPシューティングゲーム『OUTRIDERS』公式サイト",
+    "url": "https://www.jp.square-enix.com/outriders/",
+    "pass": 3
+   },
+   {
+    "quote": "『OUTRIDERS』レビュー 特に目新しいものはなく、大雑把なバランスな...アウトライダー (雑誌) - WikipediaSteamで70% OFF：OUTRIDERSYMX、Outriderが5年契約の自律走行ヤードトラックパートナーシップに...よくある質問 - Outriders (アウトライダーズ) 日本語攻略 Wiki — それから約半世紀後、惑星エノクは人類の生存に適さない苛烈な環境によって、ならず者たちが蔓延り、アノーマリーによって変異したモンスターたちが跋扈する荒廃した星となってしまったというのが本編の導入場面となる。 アウトライダー (雑誌) アウトライダー （Out Rider）は 日本 の オートバイ雑誌。 ミリオン出版 より創刊され、 立風書房 より復刊された後に学習研究社（現： 学研ホールディングス）、 バイクブロス から発行されていた。 スクウェア・エニッ",
+    "url": "https://jp.ign.com/outriders/51426/review/outriders",
+    "pass": 3
+   },
+   {
+    "quote": "Steamで70% OFF：OUTRIDERSYMX、Outriderが5年契約の自律走行ヤードトラックパートナーシップに...よくある質問 - Outriders (アウトライダーズ) 日本語攻略 Wiki — スクウェア・エニックスとPeople Can Flyが送る、独自の世界観で繰り広げられる1～3人のCo-opシューター。チームに飛び込み、残酷で容赦ない惑星エノクで生き残れ。 Oct 1, 2026 · パートナーシップ下での初期導入は、2026年から食品・飲料、小売、消費財、そして自動車分野の顧客を対象とし、Outriderは2026年と2027年の導入注文を受け付けていると発表しました。 Mar 25, 2021 · 『アウトライダーズ』は4つの異なるクラスにそれぞれ備わったユニークなスキルを駆使して戦うCo-opシューターです。また、敵を倒す、ミッションをクリアするなどして",
+    "url": "https://store.steampowered.com/app/680420/OUTRIDERS/?l=japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Japan (@outrider_japan) • Instagram photos and videosOutrider Japan | Mombetsu-gun Hokkaido - Facebookアウトライダー (雑誌) - Wikipediaoutriderjapan.jp - アウトライダー [Outrider Japan] - Outrider Jap...Outrider Japan, 遠軽町白滝上支湧別235番地, Mombetsu-gun (2026)outrider-japan.square.siteDog Sled Expedition with Hidetaka Murabayashi and the ... — 454 Followers, 237 Following, 54 Posts - Outrider Japan (@outrider_",
+    "url": "https://www.instagram.com/outrider_japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Japan | Mombetsu-gun Hokkaido - Facebookアウトライダー (雑誌) - Wikipediaoutriderjapan.jp - アウトライダー [Outrider Japan] - Outrider Jap...Outrider Japan, 遠軽町白滝上支湧別235番地, Mombetsu-gun (2026)outrider-japan.square.siteDog Sled Expedition with Hidetaka Murabayashi and the ... — Mar 26, 2023 · Outrider Japan, Mombetsu-gun. 1,622 followers · 1 talking about this · 222 were here. 北海道にて本格的な犬ぞりツアーの企画、運営をしています。",
+    "url": "https://www.facebook.com/outriderjapan/",
+    "pass": 3
+   },
+   {
+    "quote": "outriderjapan.jp - アウトライダー [Outrider Japan] - Outrider Jap... — outriderjapan.jp. アウトライダー（Outrider Japan）の公式サイト。 日本を中心としたアジアでのインターネット・マーケティングを提供するアウトライダーのコーポレートサイトです。",
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "outrider-japan.square.site — outrider-japan.square.site",
+    "url": "https://outrider-japan.square.site/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - Customer Case Study — Outrider (Computer Software) partnered with Kickstand (Public Relations and Communications) to solve key challenges. \"Outrider - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/kickstand/case-study/outrider-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - Ouster — Outrider is tackling this problem by focusing on improving turnaround times, even by just 10 minutes per truck, which would result in over 1 million days of additional transport time and help ease supply chain bottlenecks while reducing emissions across distribution centers.",
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Outrider Uses Software & Services — Explore case studies featuring Outrider as the customer — learn how vendors and partners helped Outrider solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Case Study | Cura HR — To support the Outrider team in learning how to give and receive feedback, Cura trained their people managers on this concept using a 4-part formula for giving continuous feedback and best practices for effective management.",
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies — Outrider Digital — Case Studies Real clients. Real numbers. Every metric pulled from GA4 and Ahrefs. Not a pitch deck. 01eCommerce Wellness BrandeCommerce+783% 02Pet Breeder NetworkPet Services+2,000% 03EdTech PlatformEdTech+353% 04Business ConferenceEvents+101% 05Real Estate PlatformReal Estate+124% ← Back home",
+    "url": "https://outriderdigital.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Revenue, Funding & Valuation - prospeo.io — Outrider has raised a total of $135,000,000 across 2 funding rounds. This investment has helped the company grow and expand its operations. Outrider has revenue of $5,000,000, estimated valuation of $16,000,000, $135,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider – Industry Ranking & Company Valuation – 2026 — Discover Outrider's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/outrider",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider — company profile, headcount and funding | Inven — Outrider is a technology company specializing in yard automation solutions for logistics operations. They provide autonomous vehicles and management software to enhance the efficiency and safety of yard operations for businesses in logistics-heavy industries.",
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - 2026 Company Profile, Team, Funding & Competitors ...Outrider 2026 Company Profile: Valuation, Funding & Investors ...Outrider — Company Profile | The Company CheckOutride Revenue, Funding & Valuation — Sep 18, 2026 · Outrider is a series D company based in Golden (United States), founded in 2017 by Andrew Smith. It operates as a Provider of autonomous systems for automating yard operat",
+    "url": "https://tracxn.com/d/companies/outrider/__NY4lp8oRrOMcMXguscesnLmIyVWKl3a_Jh-vuxGAz1o",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider 2026 Company Profile: Valuation, Funding & Investors ...Outrider — Company Profile | The Company CheckOutride Revenue, Funding & Valuation — Information on valuation, funding, cap tables, investors, and executives for Outrider. Use the PitchBook Platform to explore the full profile. Outrider is a company based in Golden (United States) founded in 2017 by Andrew Smith. Outrider has raised ",
+    "url": "https://pitchbook.com/profiles/company/223069-15",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Outrider Mako ～露払いマコの見習帖～(1st インプレッション+) Jun 24, 2025 · LinkはSteamページ ジャンル：2Dアクションアドベンチャー プラットフォーム：Steam 発売日：2025年6月24日 開発：Asamado Games 販売：PLAYISM 本記事は少しプレイした状態でのゲーム概要紹介 及び投稿したインプレッション記事を多少肉付けしたものです。 Steamにて1st インプレッション投稿済 https ...",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Outrider Mako ～露払いマコの見習帖～(1st インプレッション+)｜夕凪メロン",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Mako ～露払いマコの見習帖～(1st インプレッション+)",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は少しプレイした状態でのゲーム概要紹介",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "及び投稿したインプレッション記事を多少肉付けしたものです。",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "Steamにて1st インプレッション投稿済",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "https://steamcommunity.com/id/yuunagi_m/recommended/1072400",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "異世界で運び屋として生きる少女が奔走する、探索型2Dアクションアドベンチャー。",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   },
+   {
+    "quote": "プレイヤーは見習いの運び屋「マコ」となり、依頼を通じて各地に荷物を届けたり、現地で鉱石を採集したりして物語を進めていく。",
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Outrider (@OutriderTech) / X Outrider, the pioneer in autonomous yard operations for logistics hubs, helps large enterprises improve safety and increase efficiency.",
+    "url": "https://x.com/OutriderTech",
+    "pass": 3
+   },
+   {
+    "quote": "Outriders (@Outriders) / X For a limited time only, loot some huge savings on Outriders and Outriders: Worldslayer! PlayStation: playstation.com/games/outrider… Steam: store.steampowered.com/app/680420/OUT…",
+    "url": "https://x.com/Outriders",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider (@outrider_fi) / X First lane on Outrider, live on mainnet. Real position, not a mockup. Pool: GREM / ETH, Uniswap v4 Preset: Buy the dip, ETH only Range: ticks 164200 → 165200 Tails: 1, from a second wallet Read it yourself: outrider.business/callout/1 Would you tail it?",
+    "url": "https://x.com/outrider_fi",
+    "pass": 3
+   },
+   {
+    "quote": "The Outrider Collective (@ProjectOutrider) / X 0 followers · 0 following. Joined Nov 2026. See the latest conversations with @ProjectOutrider",
+    "url": "https://x.com/ProjectOutrider",
+    "pass": 3
+   },
+   {
+    "quote": "Outriders (@Outriders) / X Didn't get the present you wanted for Christmas? Nevermind. You can still get Outriders, the Worldslayer Bundle or Upgrade for up to 55% less! PlayStation: playstation.com/games/outrider… Microsoft: xbox.com/games/store/ou… Steam: store.steampowered.com/app/680420/OUT… Epic: store.epicgames.com/p/outriders",
+    "url": "https://x.com/Outriders",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Outrider - LinkedIn Autonomous yard operations. | Outrider, the pioneer in autonomous yard operations for logistics hubs, helps large enterprises improve safety and increase efficiency.",
+    "url": "https://www.linkedin.com/company/outridertech",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - LinkedIn The expertise layer for digital assets. We help with investigations, compliance and training to operate confidently. | Outrider is your digital asset expertise team.",
+    "url": "https://www.linkedin.com/company/outriderco",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Steel Inc (APCO MG) - LinkedIn Outrider Steel Inc (APCO MG) | 162 followers on LinkedIn. APCO MG now called OUTRIDER STEEL INC.",
+    "url": "https://ca.linkedin.com/company/apco-mg-international-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider Tech Pvt. Ltd. | LinkedIn Outrider Tech Pvt. Ltd. | 729 followers on LinkedIn. Let's make you more secure | An ideal way for families and caregivers to keep track of the people they love, launching soon!",
+    "url": "https://in.linkedin.com/company/outrider-tech-pvt-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Outrider USA | Mars Hill NC - FacebookOutrider - FacebookOutrider - FacebookOutrider - FacebookOutrider - FacebookOutrider Foundation - FacebookOutrider Creative - Facebook Nov 11, 2026 · I have attached a few pictures if you want to share them with the Outrider Crew. Please let the Team know they are building an incredible machine that is changing lives!\" Oct 13, 2026 · OUTRIDER news! We're going",
+    "url": "https://www.facebook.com/OutriderUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - FacebookOutrider - FacebookOutrider - FacebookOutrider - FacebookOutrider Foundation - FacebookOutrider Creative - Facebook Oct 13, 2026 · OUTRIDER news! We're going Upstate to Orpheum in Saugerties, NY January 26th at 7 pm with a book signing for Anne Waldman's latest Mesopotopia, and a reception following the screening! Jan 3, 2022 · Outrider. 133 followers. Outrider, the pioneer in a",
+    "url": "https://www.facebook.com/outriderfilm/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - FacebookOutrider - FacebookOutrider - FacebookOutrider Foundation - FacebookOutrider Creative - Facebook Jan 3, 2022 · Outrider. 133 followers. Outrider, the pioneer in autonomous yard operations for logistics hubs, helps large enterprises improve safety and increase... Sep 29, 2025 · Outrider. 1,069 followers. Outrider Rocks the House every time!!! Aug 2, 2024 · On this day in 1988, th",
+    "url": "https://www.facebook.com/outridertech/",
+    "pass": 3
+   },
+   {
+    "quote": "Outrider - FacebookOutrider - FacebookOutrider Foundation - FacebookOutrider Creative - Facebook Sep 29, 2025 · Outrider. 1,069 followers. Outrider Rocks the House every time!!! Aug 2, 2024 · On this day in 1988, the Outrider tour passed through London at the Hammersmith Odeon. The building dates back to 1932 in the classic art deco style of that period for prominent cinema theatres; but now a fir",
+    "url": "https://www.facebook.com/OutriderBand/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.outrider.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.outrider.ai/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.outrider.ai/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.outrider.ai/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAANSURBVBhXYzh8+PB/AAffA0nNPuCLAAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC_(%E9%9B%91%E8%AA%8C)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://contech.jp/outrider/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp.square-enix.com/outriders/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.ign.com/outriders/51426/review/outriders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC_(%E9%9B%91%E8%AA%8C)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/outrider_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/outriderjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sur.ly/i/outriderjapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/kickstand/case-study/outrider-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ouster.com/insights/case-studies/outrider",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/outrider",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://curahr.com/case-studies/outrider-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/outrider-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/outrider",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inven.ai/data/companies/outrider-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/outrider/__NY4lp8oRrOMcMXguscesnLmIyVWKl3a_Jh-vuxGAz1o",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OutriderTech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Outriders",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/outrider_fi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ProjectOutrider",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/outridertech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/outriderco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/apco-mg-international-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/outrider-tech-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OutriderUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/outriderfilm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/outridertech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OutriderBand/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OutriderTech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Outriders",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Outrider 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アウトライダー_(雑誌)",
+    "https://contech.jp/outrider/",
+    "https://www.jp.square-enix.com/outriders/",
+    "https://jp.ign.com/outriders/51426/review/outriders",
+    "https://store.steampowered.com/app/680420/OUTRIDERS/?l=japanese",
+    "https://www.unite.ai/ja/ymx-outrider-sign-five-year-self-driving-yard-truck-partnership/",
+    "https://jpngamerswiki.com/Outriders/?2a72d4ff33"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://www.ural-jp.com/",
+    "https://www.roadbk.com/brand/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アウトライダー_(雑誌)",
+    "https://www.instagram.com/outrider_japan/",
+    "https://www.facebook.com/outriderjapan/",
+    "https://sur.ly/i/outriderjapan.jp/",
+    "https://outrider-japan.square.site/",
+    "https://www.findglocal.com/JP/Mombetsu-gun/455761614451452/Outrider-Japan",
+    "https://japantravel.navitime.com/en/area/jp/guide/NTJtrvsp0017-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/kickstand/case-study/outrider-customer-case-study",
+    "https://ouster.com/insights/case-studies/outrider",
+    "https://www.casestudies.com/customer/outrider",
+    "https://curahr.com/case-studies/outrider-case-study/",
+    "https://outriderdigital.com/case-studies/",
+    "https://teamoutriderdigital.github.io/outrider-case-studies/",
+    "https://www.outrider.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/outrider-revenue",
+    "https://compworth.com/company/outrider",
+    "https://www.inven.ai/data/companies/outrider-ai",
+    "https://tracxn.com/d/companies/outrider/__NY4lp8oRrOMcMXguscesnLmIyVWKl3a_Jh-vuxGAz1o",
+    "https://pitchbook.com/profiles/company/223069-15",
+    "https://www.thecompanycheck.com/company/b/outrider/zgb897op1s5z5rtnl",
+    "https://prospeo.io/c/outride-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Outrider",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/yuunagi_v/n/n77f13bbdc95a",
+    "https://note.com/dashboard",
+    "https://note.com/jake_kawaguchi/n/n385bd91b46e2",
+    "https://note.com/assolato25253/n/n8c42ab9df9a9",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taka_ando/n/n50de76e36acb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Outrider",
+   "results": [
+    "https://x.com/OutriderTech",
+    "https://x.com/Outriders",
+    "https://x.com/outrider_fi",
+    "https://x.com/ProjectOutrider",
+    "https://x.com/outridersapp",
+    "https://x.com/Outriders/with_replies",
+    "https://x.com/ProjectOutrider/status/2127191152189129172"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Outrider",
+   "results": [
+    "https://www.linkedin.com/company/outridertech",
+    "https://www.linkedin.com/company/outriderco",
+    "https://ca.linkedin.com/company/apco-mg-international-inc-",
+    "https://in.linkedin.com/company/outrider-tech-pvt-ltd",
+    "https://sg.linkedin.com/company/faction-studio",
+    "https://www.linkedin.com/company/outrider-app",
+    "https://www.linkedin.com/company/outrider"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Outrider",
+   "results": [
+    "https://www.facebook.com/OutriderUSA/",
+    "https://www.facebook.com/outriderfilm/",
+    "https://www.facebook.com/outridertech/",
+    "https://www.facebook.com/OutriderBand/",
+    "https://www.facebook.com/thebandoutrider/",
+    "https://www.facebook.com/outriderfdn/",
+    "https://www.facebook.com/outriderdesign/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/outrider",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Outrider X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アウトライダー_(雑誌)",
+    "https://x.com/OutriderTech",
+    "https://x.com/Outriders",
+    "https://www.instagram.com/outrider/",
+    "https://outrider.org/",
+    "https://forum.gamer.com.tw/B.php?bsn=36747",
+    "https://www.youtube.com/@outriderx473"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部39頁・検索12回）"
+ }
+}

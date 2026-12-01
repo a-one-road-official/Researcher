@@ -1,0 +1,1550 @@
+{
+ "name": "株式会社ニューテック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:00:30.795970+00:00",
+ "official_url": "http://www.newtech-plast-cast.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "宮寺 健",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒381-0101　長野県長野市若穂綿内1136-18 TEL：026-282-7231 FAX：026-282-7234",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒381-0101 長野県長野市若穂綿内1136-18",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "40名",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "40人 担当者 桑野  誉之",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "label": "社員数",
+    "value": "40人 担当者 桑野  誉之",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "アルミニウム合金､マグネシウム合金の精密鋳造 ６ナイロンの注形試作",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "約40社",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "仕入先",
+    "value": "約60社",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "大手自動車メーカー開発部門 大手2輪メーカー開発部門 産業機械メーカー試作部門 輸送機器メーカー開発部門 大手自動車部品メーカー",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "label": "主要取引先",
+    "value": "大手自動車メーカー開発部門 大手2輪メーカー開発部門 産業機械メーカー試作部門 輸送機器メーカー開発部門 大手自動車部品メーカー",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス入り樹脂（GF30まで）に対応しており、高耐熱、高強度の製品を短納期、高品質で製造します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90ct%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%80%8C%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%B8%8D%E8%89%AF%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%88%E3%82%8B%E5%8C%96%E3%81%97/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/ct%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E7%A0%B4%E5%A3%8A%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました 株式会社ニューテックの石膏鋳造技術 ― 高精度・高...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました ★試作から小ロット生産まで、形状・材質・用途に合わせ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "EMDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発のスピードアップと開発コスト低減に貢献できる企業として企業努力を重ねてまいりますので、何卒さらなるご指導、ご支援をお願い申し上げます",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E6%B6%88%E5%A4%B1%E9%8B%B3%E9%80%A0%E3%81%A710%E5%BC%8F%E6%88%A6%E8%BB%8A%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました",
+    "url": "https://www.newtech-plast-cast.com/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%9F%B3%E8%86%8F%E9%8B%B3%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品情報(453)",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックの6ナイロン注型はシリコンゴム型を真空注型器の真空槽の中にセットし、シリコンゴム型に液状の樹脂を流し込み、樹脂を硬化させて製品を作ります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンゴム型は収縮を考慮した製品と同形状のマスターモデルを反転して製作致します",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発におけるコストダウンとリードタイム短縮に貢献します",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(453)",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発におけるコストダウンとリードタイム短縮に貢献します",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "AMPCO METAL社の日本国内唯一の正規代理店として、同社製品の販売を開始",
+    "url": "https://nwt-global.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「カスタマーサポートへのお問い合わせ」、並びに「ディスク、電源故障交換依頼フォーム」への登録には製品のシリアル番号をご入力いただく必要がございます",
+    "url": "https://www.newtech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "シリアル番号がご不明の場合は、製品保証書か下記リンクを参考に実機をご確認ください",
+    "url": "https://www.newtech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、研究開発型のベンチャーであれば、製品が完成するまで収入がゼロという状態が続きます",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "製品を手に取ったときに感じるワクワク感や信頼感って、とても大切だと思うんです",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 https:...",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、マグネシウム、樹脂の試作品はお任せください",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "６ナイロン注形は、量産用樹脂素材（６ナイロン）を用いた金型を使用しない樹脂試作工法です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、試作型不要で、開発段階における樹脂試作品のコストダウン・リードタイム短縮が可能です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス入り樹脂（GF30まで）に対応しており、高耐熱、高強度の製品を短納期、高品質で製造します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 https:...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました ★試作から小ロット生産まで、形状・材質・用途に合わせ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【高強度樹脂部品試作 PA6注形】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【高強度樹脂部品試作 PA6注形】 当社の6ナイロ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、マグネシウムに対応",
+    "url": "https://www.newtech-plast-cast.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊製法によるアルミニウム合金、マグネシウム合金の鋳造部品の製作",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2.真空注形法による６ナイロン樹脂部品の製作",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造・樹脂関連の試作分野において「顧客の開発スピードを加速する企業」を目指します",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム合金､マグネシウム合金の精密鋳造",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "大型部品にも対応！PA6樹脂成型小ロット試作工法 - 株式会社 ニューテック",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "大型部品にも対応！PA6樹脂成型小ロット試作工法",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックではPA6樹脂成型小ロット試作工法として金型を使わず、シリコンゴムを使用した6ナイロン注型による製造を行っております",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックの6ナイロン注型はシリコンゴム型を真空注型器の真空槽の中にセットし、シリコンゴム型に液状の樹脂を流し込み、樹脂を硬化させて製品を作ります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "PA6樹脂成型試作の際はぜひご検討下さい",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ガラス入り樹脂対応可能！（ＧＦ３０まで）",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックの６ナイロン注形は、樹脂試作品製造における、金型（試作型、簡易型）レスで成形品を製造する工法です",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "量産材である６ナイロン樹脂で最も安価に試作品をつくることができます",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "ガラス入り樹脂対応可能！（ＧＦ３０まで）",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "特殊合金、鉄鋼材料、非鉄金属、樹脂材料等の調達・販売",
+    "url": "https://nwt-global.com/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場｜株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最新試作事例や、展示会出展情報など、様々な情報を発信しています",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造、消失鋳造、６ナイロン注形、卓越した３つの技術で、短納期、高品質、多品種少量生産というものづくりの課題を解決します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、マグネシウム、樹脂の試作品はお任せください",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト量産部品と同等品質の試作品製造を可能にする技術",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "5個から100個程度の少量品および少量量産品において、高いコストメリットの出る工法です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現在の試作工法に課題があれば、ニューテックの石膏鋳造を是非お試しください",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "少量の鋳造工法には砂型、フルモールド鋳造、ロストワックスなど、様々な鋳造工法があります",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "木型の製造が不要で、中空構造、複雑形状でも対応が可能なため、１個～５個の試作品製造において消失鋳造は大きなメリットがあります",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、木型レスの鋳造方法、ニューテックの消失鋳造で試作部品のコストダウンをご提案します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造同様、アルミダイカスト品の試作にも対応しています",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "６ナイロン注形は、量産用樹脂素材（６ナイロン）を用いた金型を使用しない樹脂試作工法です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、試作型不要で、開発段階における樹脂試作品のコストダウン・リードタイム短縮が可能です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90ct%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%80%8C%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%B8%8D%E8%89%AF%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%88%E3%82%8B%E5%8C%96%E3%81%97/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90ct%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%80%8C%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%B8%8D%E8%89%AF%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%88%E3%82%8B%E5%8C%96%E3%81%97/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90ct%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%80%8C%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%B8%8D%E8%89%AF%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%88%E3%82%8B%E5%8C%96%E3%81%97/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/ct%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E7%A0%B4%E5%A3%8A%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/ct%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E7%A0%B4%E5%A3%8A%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/ct%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E7%A0%B4%E5%A3%8A%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "事例紹介 石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場｜株式会社ニューテック | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【最小限の抜き勾配！ 砂型では困難な形状も対応可能 石膏鋳造試作事例】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "EMIDASに技術・製品ページをアップしました ★試作から小ロット生産まで、形状・材質・用途に合わせ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【石膏鋳造とは？ダイカスト試作で選ばれる理由を解説】 【設計現場の悩みを解決する「第三の選択肢」】 ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【高強度樹脂部品試作 PA6注形】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【高強度樹脂部品試作 PA6注形】 当社の6ナイロ...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "設備情報 石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場｜株式会社ニューテック | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報 石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場｜株式会社ニューテック | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作部品、少量部品について",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造・樹脂関連の試作分野において「顧客の開発スピードを加速する企業」を目指します",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "６ナイロンの注形試作",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場｜株式会社ニューテック | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "試作と言ってもいろいろな分野の試作がありますが、特に自動車部品を中心とした試作品を製造しています",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな時代背景の中、世界中の人が安心して自動車に乗れるように、試作という世界で、安全な試作部品をつくり続けます",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "【最小限の抜き勾配！ 砂型では困難な形状も対応可能 石膏鋳造試作事例】 | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "【最小限の抜き勾配！ 砂型では困難な形状も対応可能 石膏鋳造試作事例】",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E6%B6%88%E5%A4%B1%E9%8B%B3%E9%80%A0%E3%81%A710%E5%BC%8F%E6%88%A6%E8%BB%8A%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E6%B6%88%E5%A4%B1%E9%8B%B3%E9%80%A0%E3%81%A710%E5%BC%8F%E6%88%A6%E8%BB%8A%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E6%B6%88%E5%A4%B1%E9%8B%B3%E9%80%A0%E3%81%A710%E5%BC%8F%E6%88%A6%E8%BB%8A%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://www.newtech-plast-cast.com/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%9F%B3%E8%86%8F%E9%8B%B3%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形の試作工法提案で、開発・試作のリードタイム短縮、コストダウンを実現します",
+    "url": "https://www.newtech-plast-cast.com/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%9F%B3%E8%86%8F%E9%8B%B3%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でお困りの方は、試作専門工場ニューテックにご相談ください",
+    "url": "https://www.newtech-plast-cast.com/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%9F%B3%E8%86%8F%E9%8B%B3%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "大型部品にも対応！PA6樹脂成型小ロット試作工法 - 株式会社 ニューテック",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "大型部品にも対応！PA6樹脂成型小ロット試作工法",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックではPA6樹脂成型小ロット試作工法として金型を使わず、シリコンゴムを使用した6ナイロン注型による製造を行っております",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用しない為、小ロット試作では納期・コストのメリットがあります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "アイテムとしてはインテークマニホールドやカバー関係等の自動車関係の部品や、その他農機具部品の試作など、様々なアイテムの実績があります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "PA6樹脂成型試作の際はぜひご検討下さい",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型不要！金型レスで大幅なコストダウンが可能！",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "１個～２０個程度の試作品向き",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "最短2week！短納期試作に対応",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "石膏鋳造・消失鋳造・６ナイロン注形による試作専門工場",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質かつ短納期試作工法のご提案で、",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックの６ナイロン注形は、樹脂試作品製造における、金型（試作型、簡易型）レスで成形品を製造する工法です",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "量産材である６ナイロン樹脂で最も安価に試作品をつくることができます",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "EV向け部品や、ドローンなど先端分野の開発品、500mm以上の大物部品（鋳造）、納期が短い案件など、様々なニーズに応え続けた実績がニューテックの強みです",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "#薄肉 #一体化 #軽量化 #量産品同等品質 #同等特性 #CT #X線 #高品質 #高強度 #6ナイロン注形 #6ナイロン大物 #大物鋳物 #金型レス #コストダウン #短納期 #工法転換",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、木型レスの鋳造方法をご提案します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、木型レスの鋳造方法、ニューテックの消失鋳造で試作部品のコストダウンをご提案します",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "６ナイロン注形は、量産用樹脂素材（６ナイロン）を用いた金型を使用しない樹脂試作工法です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型、試作型不要で、開発段階における樹脂試作品のコストダウン・リードタイム短縮が可能です",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ニューテックは時代に先駆ける商品を作るため、自動車部品、オートバイ部品、機械部品等の差別化にご協力できる会社です",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス：JR長野駅から車で20分、上信越自動車道「須坂長野東I.C.」から車で5分",
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作と言ってもいろいろな分野の試作がありますが、特に自動車部品を中心とした試作品を製造しています",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "これから自動運転の技術が向上し、電気自動車がますます普及していきます",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな時代背景の中、世界中の人が安心して自動車に乗れるように、試作という世界で、安全な試作部品をつくり続けます",
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "ニューテックではPA6樹脂成型小ロット試作工法として金型を使わず、シリコンゴムを使用した6ナイロン注型による製造を行っております",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用しない為、小ロット試作では納期・コストのメリットがあります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "アイテムとしてはインテークマニホールドやカバー関係等の自動車関係の部品や、その他農機具部品の試作など、様々なアイテムの実績があります",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型不要！金型レスで大幅なコストダウンが可能！",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューテックの６ナイロン注形は、樹脂試作品製造における、金型（試作型、簡易型）レスで成形品を製造する工法です",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "また、金型製作が不要なため、大幅な納期短縮にも貢献しました",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型不要！金型レスで大幅なコストダウンが可能！",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "精密加工部品、金型部品、治具等の製作・供給",
+    "url": "https://nwt-global.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「誰もが『正しい選択』に出会える世の中に」CXDマネージャーが挑む、医療体験の変革",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "「時間と距離の壁を超える」オンライン診療が切り拓く平等な医療と医師の新しい働き方",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由｜株式会社Neautech（ニューテック）",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」をパーパスに掲げ、オンライン美肌治療サービス「ANS.（アンス）」を主軸に展開する、ヘルステックのスタートアップ企業です",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "異なるキャリアを歩んできた2人が口を揃えるのは、「医療×AIの可能性」です",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "医療が関わる分野はハードルが高く、懸念事項も多い",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "医療とテクノロジーで自分をもっと好きになれる社会へ」という企業理念を本気で体現しようとしていて、難しいからといってやめない",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "大谷さん：私が興味を持っているのは、AIによる医療機器の高度化ではなく、医療行為の外側でいかにAIを使って美容医療事業が爆速で成長できるか、というところです",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "医療×AIの可能性を体現するプロダクトの一つとして開発されたのが、「AIスキンちゃん」",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」をパーパスに掲げ、オンライン美肌治療サービス「ANS.（アンス）」を主軸に展開する、ヘルステックのスタートアップ企業です",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "外から見たNeautechの強みや、11.2億円のシリーズB資金調達の舞台裏、そしてテクノロジーで実現する未来の医療体験について語っていただきました",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "その後、医療系スタートアップでの事業責任者等を経て、Neautechへ参画",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "ここから医療・ヘルスケア領域に深く関わるようになりました",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "医療系スタートアップへの転職を経てイグジットを経験し、一旦コンサルに戻ったあと、もう一度VCの世界へ",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "もう1つが新規事業で、具体的には「医療プラットフォーム事業」の立ち上げです",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "また、保険診療は医療機関との連携が不可欠で、先生方とも深く向き合う事業です",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "私は、医療系スタートアップで、",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "「医療従事者を助けないことには患者さんは救われない」ということを実感しました",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "医療の分野でしっかりお金を稼いでいること、そしてそのスキームが確立されていることです",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "医療分野でビジネスを成立させるのは、本当に難しいことです",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "担当している「医療プラットフォーム事業」の立ち上げが、その１つだと思っています",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "美容・自由診療・オンライン診療というフィールドだと、正直なところ「そこまで厳密に医療エビデンスを確認してプロトコルを組んでいるのかな」と思われることも多い",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "国内未承認の薬を使っているサービスや、副作用への対処が不十分なサービスが混在する業界の中で、Neautechの医療に対する真摯な姿勢は、もっと外部に伝わってほしいなと思っています",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "投資家がNeautechの「医療変革」に期待した理由",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」を企業パーパスに、ANS.（ANS.）というオンライン美肌治療サービスを主軸として、化粧品開発事業、医療DX事業の3つの事業を運営しているスタートアップ企業です",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 https:...",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZE41A、EV31、AM60 など",
+    "url": "https://www.newtech-plast-cast.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 https:...【続きを読む】",
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】 | 株式会社ニューテック",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "【FDM 3Dプリンター 樹脂造型】",
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "pass": 1
+   },
+   {
+    "quote": "AMPCO METAL社の日本国内唯一の正規代理店として、同社製品の販売を開始",
+    "url": "https://nwt-global.com/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "樹脂成型品の小ロット試作。6ナイロン注型のご提案 - 株式会社 ニュー... — 量産材である6ナイロン樹脂で最も安価に試作品をつくることができます。 ニューテックの6ナイロン注形に工法転換することで、50％以上ものコストダウンを実現した実績がございます。 また、金型製作が不要なため、大幅な納期短縮にも貢献しました。",
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロット試作】ステアリング部品の製作 | 株式会社ニューテック — May 20, 2021 · EMIDASに技術・製品情報ページをアップしました。 【小ロット試作】ステアリング部品の製作 https://www.nc-net.or.jp/company/73417/product/detail/115671/",
+    "url": "https://www.newtech-plast-cast.com/【小ロット試作】ステアリング部品の製作/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ニューテック — 株式会社 ニューテック 所在地 〒581-0868 大阪府八尾市西山本町3丁目6-21 電話番号 TEL: 0729-97-7848 FAX:0729-99-3739 創業 1960年 設立 2000年 資本金 2,000万円 取引銀行 三井住友銀行 みずほ銀行 大阪シティ信用銀行 事業内容 特殊合金、鉄鋼材料、非鉄金属、樹脂材料等 ...",
+    "url": "https://nwt-global.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社ニューテック — 千葉銀行 主要事業内容 サーバーに接続するストレージ (外部記憶装置)本体及び周辺機器の開発、製造、販売及びサポート 主要株主 サクサ株式会社 連結子会社 株式会社ITストレージサービス 所属団体 一般社団法人日本コンピュータシステム販売店協会 (JCSSA)",
+    "url": "https://www.newtech.co.jp/profile/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社ニューテック（公式ホームページ） — 再生可能エネルギー関連工事 BUSINESS 事業内容 再生可能エネルギー事業で環境負荷の低減とエネルギーの安定供給に貢献します。 発電設備は設置場所や気象条件に応じた設計・施工が求められるため、高度な技術力と柔軟な対応力が必要です。",
+    "url": "https://www.new-tech.jp/pages/29/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社ニューテック — 製品情報 製品カテゴリから探す 分野別ソリューションから探す 目的から探す 取り扱いメーカーから探す 会社案内 代表挨拶 会社概要 お知らせ 採用情報 導入事例 ITコラム サポート ダウンロード プライバシーポリシー サイトポリシー サイトマップ © ...",
+    "url": "https://www.newtech.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ニューテック — 株式会社ニューテックの会社概要を紹介するページです。 ニューテックは、ビジネスフォン・複合機・サーバー・防犯カメラなどの工事の請負や、LAN工事やUTM構築、サーバーやVPNなどの設計・構築を行なっております。",
+    "url": "https://www.new-tech.ne.jp/company_profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ニューテック — 「カスタマーサポートへのお問い合わせ」、並びに「ディスク、電源故障交換依頼フォーム」への登録には製品のシリアル番号をご入力いただく必要がございます。 シリアル番号がご不明の場合は、製品保証書か下記リンクを参考に実機をご確認ください。",
+    "url": "https://www.newtech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ニューテック — 電話番号や携帯番号は、半角数字でハイフンは入れずにご記入ください。 メールアドレスは、半角英数字で正確にご記入ください。 お問合せ内容により、ご返事が出来ない場合やご返事が遅れる場合がございますので、ご了承ください。",
+    "url": "http://www.newtechgroup.jp/contact/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ニューテック — FAX 06-6358-6733 TEL 0968-78-0870 （平日 09:00～18:00） FAX 0968-78-1741 メールでのお問い合わせ 弊社についてのお問い合わせは下記の必要事項を記入し osaka@new-tec.netまでメールを送信してください。 会社名 担当者名 電話番号 お問い合わせ内容",
+    "url": "http://new-tec.net/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム（総合） ｜ ニューテック株式会社 — 以下の「個人情報の取扱いについて」をお読みいただき同意いただけましたら、 【同意して確認】ボタンを押して送信してください。 ※以下の内容に同意いただけない場合は、申し訳ございませんがお問い合わせいただけませんので、その旨ご了承ください。",
+    "url": "https://nutec-net.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社Neautech | ニューテック — お問い合わせはこちらより Contact 東京都新宿区新宿4丁目3番17号 ヒューリック新宿四丁目ビル6階 CROSSCOOP内 Menu About us News Company Member Recruit Contact Links ANS. Note プライバシーポリシー 情報セキュリティ基本方針 カスタマーハラスメントに対する方針 Neautech inc. All ...",
+    "url": "https://neautech.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「カスタマーサポートへのお問い合わせ」、並びに「ディスク、電源故障交換依頼フォーム」への登録には製品のシリアル番号をご入力いただく必要がございます",
+    "url": "https://www.newtech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスは、半角英数字で正確にご記入ください",
+    "url": "http://www.newtechgroup.jp/contact/company.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社Neautech（ニューテック）｜note 株式会社Neautech（ニューテック） Neautechはオンライン診療プラットフォーム「ANS.（アンス）」の開発・運営を行う美容医療スタートアップ企業です。",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成... Jun 10, 2026 · 株式会社Neautech（ニューテック）の広報の金城です。 Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」をパーパスに掲げ、オンライン美肌治療サービス「ANS.（アンス）」を主軸に展開する、ヘルステックのスタートアップ企業です。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "「最後の1ピースがハマればドンッと伸びる」VC・コンサル出身の取締役... Jun 23, 2026 · 「最後の1ピースがハマればドンッと伸びる」VC・コンサル出身の取締役が見たNeautechの可能性 14 株式会社Neautech（ニューテック） 2026年6月23日 05:40",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "デザインの力でブランドの成長をサポート。マーケター出身アートディ... Apr 1, 2025 · デザインの力でブランドの成長をサポート。 マーケター出身アートディレクターが貫くこだわりと情熱 株式会社Neautech（ニューテック） 2025年4月1日 17:24",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "株式会社Neautech（ニューテック）｜note",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "30年のキャリアを持つECのプロが選んだ場所。最新AIとロジックでビジネスを加速させる、Neautechの「強さ」",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "「Do the Right Things」から始まった──Neautechのバリューが、チームをひとつにする理由",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "医療の『当たり前』をひっくり返す。Neautechが挑む、オンライン診療の社会インフラ化という巨大な挑戦",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン診療ドクターとして働いてみた感想は？監修医・診療チームにインタビュー",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "「最後の1ピースがハマればドンッと伸びる」VC・コンサル出身の取締役が見たNeautechの可能性",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "「誰もが『正しい選択』に出会える世の中に」CXDマネージャーが挑む、医療体験の変革",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由",
+    "url": "https://note.com/neautech",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由｜株式会社Neautech（ニューテック）",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "【開発者対談】難題だらけの医療×AI開発で、「テック人材」が爆速で成長できる理由",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、こんにちは！株式会社Neautech（ニューテック）の広報の金城です。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」をパーパスに掲げ、オンライン美肌治療サービス「ANS.（アンス）」を主軸に展開する、ヘルステックのスタートアップ企業です。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、Neautechの開発を牽引するAIエンジニアの大谷さんと、開発PMのジンニンさんにインタビュー！大手企業でAI研究に25年以上携わってきた大谷さんと、スタートアップで開発PMとして腕を磨いてきたジンニンさん──",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "異なるキャリアを歩んできた2人が口を揃えるのは、「医療×AIの可能性」です。難しい領域に挑戦する二人の、開発にかける熱い想いをお届けします。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "大学時代からIT開発に携わり、エンジニアとしてのキャリアは約25年。ソニー、クックパッド、三菱重工という、業界の垣根を越えた多様な企業でAI・IT開発を牽引してきました。現在はパナソニックに在籍しながら、Neautechの開発にもコアメンバーとして参画しています。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "中国で大学を卒業後、日本に渡り大学院で情報科学を専攻。新卒でネオキャリアに入社し、開発PMとして6年間の経験を積む。2023年、水本明宏社長の声がけでNeautechに入社。ANS.事業の開発全般を担っています。",
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "pass": 3
+   },
+   {
+    "quote": "「最後の1ピースがハマればドンッと伸びる」VC・コンサル出身の取締役が見たNeautechの可能性｜株式会社Neautech（ニューテック）",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "「最後の1ピースがハマればドンッと伸びる」VC・コンサル出身の取締役が見たNeautechの可能性",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、こんにちは！株式会社Neautech（ニューテック）で広報を担当しております、金城です。",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」をパーパスに掲げ、オンライン美肌治療サービス「ANS.（アンス）」を主軸に展開する、ヘルステックのスタートアップ企業です。",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "今回お話を聞いたのは、今年の6月から取締役に就任した金澤祐子さんです。数多くの企業やビジネスモデルを評価してきた「ビジネスのプロ」である金澤さんが、なぜ次なる挑戦の舞台にNeautechを選んだのか。外から見たNeautechの強みや、11.2億円のシリーズB資金調達の舞台裏、そしてテクノロジーで実現する未来の医療体験について語っていただきました。",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "金澤 祐子（かなざわ ゆうこ） / 取締役",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "外資系経営コンサルティングファーム、銀行、MBA留学を経て、ベンチャーキャピタルにてヘルスケア系スタートアップ投資に従事 。その後、医療系スタートアップでの事業責任者等を経て、Neautechへ参画。現在は取締役として、コーポレートおよび新規事業を牽引しています。",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "多彩なキャリアの先に選んだ、Neautechというフィールド",
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "pass": 3
+   },
+   {
+    "quote": "デザインの力でブランドの成長をサポート。マーケター出身アートディレクターが貫くこだわりと情熱｜株式会社Neautech（ニューテック）",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "デザインの力でブランドの成長をサポート。マーケター出身アートディレクターが貫くこだわりと情熱",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、こんにちは！株式会社Neautech（ニューテック）で広報を担当しております、赤坂です。",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Neautechは「医療とテクノロジーで自分をもっと好きになれる社会へ」を企業パーパスに、ANS.（ANS.）というオンライン美肌治療サービスを主軸として、化粧品開発事業、医療DX事業の3つの事業を運営しているスタートアップ企業です。",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、Neautechで唯一のアートディレクターである工藤光さんにインタビュー！クリエイティブへの思いやアートディレクターとして大切にしていることについてお話を伺いました。",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "関西外国語大学卒業後、WEBマーケティングを経験。その後、社内外の新規事業開発に携わり、UIUXを中心としたクリエイティブ業務を行う。Neautechに入社後、オンライン美肌治療サービス「ANS.」のアートディレクターとして、デザイン制作、ブランド戦略など、幅広い領域でクリエイティブに携わっている。",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "マーケターからアートディレクターへ！キャリアの転機となった挑戦",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   },
+   {
+    "quote": "ーこれまでのキャリアについて教えてください！",
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ニューテック (@nwt_materials) / X 株式会社ニューテックは、日本国内および世界各国から特殊材料・加工品を調達・供給しています。 特殊銅合金｜工具鋼｜アルミニウム｜チタン｜Ni・Co合金｜エンジニアリングプラスチック 材料調達から加工、輸出入まで対応しています。",
+    "url": "https://x.com/nwt_materials",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニューテック (@NewtechStorage) / X データストレージの専業メーカー: 株式会社ニューテックの公式アカウントです。 RAID、HDD、SSD、Storage、NAS、Fibrechannel、InfiniBand、などに関することをつぶやきます。",
+    "url": "https://x.com/NewtechStorage",
+    "pass": 3
+   },
+   {
+    "quote": "2月15日 (木)14:00～ ニューテックWebセミナー「ハイエンド向け新スト... ニューテックWebセミナー「ハイエンド向け新ストレージ Magna F 機能のご紹介」を開催します。 2023年10月に販売開始した、スピード、信頼性、効率性に優れた #ハイエンドストレージ のご紹介です。 事前登録制となりますので、ぜひご登録ください！",
+    "url": "https://x.com/NewtechStorage/status/1750319095239860342",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "笠原 秀夫 - （株）ニューテック - 技術部長 | LinkedIn中澤 佳 - 有限会社ニューテック - 代表取締役 | LinkedInLinkedIn | LinkedInLinkedIn Login, Sign in | LinkedInCharis Hickey - Experienced Marketing Specialist | Strategic ...LinkedIn | LinkedInMadalina Feraru - BI Business Analyst | LinkedIn （株）ニューテック - 技術部長 · 職歴: （株）ニューテック · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで笠原 秀夫さんのプロフィールを閲覧しましょう。 有限会社ニューテック - 代表取締役 ",
+    "url": "https://jp.linkedin.com/in/秀夫-笠原-b06853190",
+    "pass": 3
+   },
+   {
+    "quote": "中澤 佳 - 有限会社ニューテック - 代表取締役 | LinkedInLinkedIn | LinkedInLinkedIn Login, Sign in | LinkedInCharis Hickey - Experienced Marketing Specialist | Strategic ...LinkedIn | LinkedInMadalina Feraru - BI Business Analyst | LinkedIn 有限会社ニューテック - 代表取締役 · 職歴: 有限会社ニューテック · 場所: 東京 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで中澤 佳さんのプロフィールを閲覧しましょう。 LinkedIn | 34,837,317 followers on LinkedIn. Founded",
+    "url": "https://jp.linkedin.com/in/佳-中澤-7b8343166",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ニューテック - Facebook 株式会社ニューテック. 95 talking about this. AMPCO METALの日本正規代理店 株式会社ニューテックは、日本国内および世界各国から特殊材料・加工品を調達・供給しています。 特殊銅合金｜工具鋼｜アルミニウム｜チタン｜Ni・Co合金｜エンジニアリング ...",
+    "url": "https://www.facebook.com/p/株式会社ニューテック-61592982624829/",
+    "pass": 3
+   },
+   {
+    "quote": "NUTEC | Yokohama Kanagawa - FacebookFacebook - log in or sign upLog Into Facebook株式会社ニューテック | Isesaki-shi Gunma - Facebookニューテック - Facebook三和ニューテック株式会社 | Miyazaki-shi Miyazaki 応援ありがとうございます、決勝の天候が心配ですが ひきつづきニューテックサポート2チームのチャレン ジにご注目ください！ bygh 予選ハイライト GT500 https://www.youtube.com/watch?v=CeqgdZtJkFA GT300 https://www.youtube.com/watch?v=4yF26N5mV1M Connect with friends and the world around you on F",
+    "url": "https://www.facebook.com/oil.nutec/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.newtech-plast-cast.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90ct%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%80%8C%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E4%B8%8D%E8%89%AF%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%88%E3%82%8B%E5%8C%96%E3%81%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/ct%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E9%9D%9E%E7%A0%B4%E5%A3%8A%E6%A4%9C%E6%9F%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90fdm-3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC-%E6%A8%B9%E8%84%82%E9%80%A0%E5%9E%8B%E3%80%91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E6%9C%80%E5%B0%8F%E9%99%90%E3%81%AE%E6%8A%9C%E3%81%8D%E5%8B%BE%E9%85%8D%EF%BC%81%E3%80%80%E7%A0%82%E5%9E%8B%E3%81%A7%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E5%AF%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E6%B6%88%E5%A4%B1%E9%8B%B3%E9%80%A0%E3%81%A710%E5%BC%8F%E6%88%A6%E8%BB%8A%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%9F%B3%E8%86%8F%E9%8B%B3%E9%80%A0/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.newtech-plast-cast.com/9c4QPkuiyA2m/wp-content/themes/newtech/assets/images/commons/com-post-thumb.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.newtech-plast-cast.com/9c4QPkuiyA2m/wp-content/themes/newtech/assets/images/commons/com-menu-company-photo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nwt-global.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech.co.jp/profile/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.new-tech.jp/pages/29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newtech.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.newtechgroup.jp/contact/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://new-tec.net/contact.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/neautech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/neautech/n/naaf0f180cff8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/neautech/n/n39a4e607867e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/neautech/n/nb9bb6279adf1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nwt_materials",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NewtechStorage",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NewtechStorage/status/1750319095239860342",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/秀夫-笠原-b06853190",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/佳-中澤-7b8343166",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社ニューテック-61592982624829/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/oil.nutec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NewtechStorage",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ニューテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/73417/product/detail/96565/",
+    "https://ja.nc-net.or.jp/company/73417/product/detail/92189/",
+    "https://www.newtech-plast-cast.com/大型部品にも対応！pa6樹脂成型小ロット試作工法/",
+    "https://www.newtech-plast-cast.com/【小ロット試作】ステアリング部品の製作/",
+    "https://ytc-eng.com/silicon_tsukuru2_try",
+    "https://www.newtec-inc.co.jp/index.html",
+    "https://www.tritek.co.jp/service_category/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューテック 会社概要 事業内容",
+   "results": [
+    "https://nwt-global.com/company/",
+    "https://www.newtech.co.jp/profile/profile/",
+    "https://www.new-tech.jp/pages/29/",
+    "https://www.newtech.co.jp/profile/",
+    "https://www.new-tech.ne.jp/company_profile/",
+    "https://www.ntechcc.co.jp/aboutus/",
+    "https://www.new-tech.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューテック お問い合わせ メール",
+   "results": [
+    "https://www.newtech.co.jp/inquiry/",
+    "http://www.newtechgroup.jp/contact/company.html",
+    "http://new-tec.net/contact.html",
+    "https://nutec-net.co.jp/contact/",
+    "https://neautech.jp/contact/",
+    "http://newtechgroup.jp/contact/",
+    "https://newtecjapan.com/?page_id=332"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ニューテック",
+   "results": [
+    "https://note.com/neautech",
+    "https://note.com/neautech/n/naaf0f180cff8",
+    "https://note.com/neautech/n/n39a4e607867e",
+    "https://note.com/neautech/n/nb9bb6279adf1",
+    "https://note.com/neautech/n/n15000a136217",
+    "https://note.com/neautech/n/n050f62feee64",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ニューテック",
+   "results": [
+    "https://x.com/nwt_materials",
+    "https://x.com/NewtechStorage",
+    "https://x.com/NewtechStorage/status/1750319095239860342",
+    "https://help.x.com/en",
+    "https://x.com/ceoonline_oa9/status/2115277381644521492",
+    "https://x.com/Mutech1916",
+    "https://x.com/NEWXCorp"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ニューテック",
+   "results": [
+    "https://jp.linkedin.com/in/秀夫-笠原-b06853190",
+    "https://jp.linkedin.com/in/佳-中澤-7b8343166",
+    "https://www.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/login/",
+    "https://in.linkedin.com/company/linkedin",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ニューテック",
+   "results": [
+    "https://www.facebook.com/p/株式会社ニューテック-61592982624829/",
+    "https://www.facebook.com/oil.nutec/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/株式会社ニューテック/100054521857620/",
+    "https://www.facebook.com/pages/ニューテック/175801682441624/",
+    "https://www.facebook.com/sanwanewtec/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューテック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.newtech.co.jp/profile/message/",
+    "https://note.com/jtekt_kondou",
+    "https://note.com/jtekt_kondou/n/n1d3446040935"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューテック X 投稿",
+   "results": [
+    "https://x.com/NewtechStorage",
+    "https://www.newtech.co.jp/",
+    "https://x.com/NewtakeJP/status/2125557392066879512",
+    "https://note.com/pocketstudio/n/n07a722c739c0",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://fitly.pics/blog/x-twitter-post-tips",
+    "https://help.x.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像2件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像2件／外部20頁・検索9回）"
+ }
+}

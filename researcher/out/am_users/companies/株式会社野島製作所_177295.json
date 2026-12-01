@@ -1,0 +1,584 @@
+{
+ "name": "株式会社野島製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:03:52.014979+00:00",
+ "official_url": "http://www.puppy-nojima.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒955-0015 新潟県三条市三柳13番1号",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　真島文男 代表取締役専務　新井田敏",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "野島嘉助",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "野島貞夫",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "坂井幸二 就任",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "柴澤敏行 就任",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "真島文男 就任",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "各工場",
+    "value": "本社工場 塚野目工場 藤岡工場 テクニカルセンター",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "関連会社",
+    "value": "ホンダカーズ新潟県央",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "全従業員数 (関連会社除く)",
+    "value": "214人 (2024年11月末現在)",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "設定から試作・金型治具製作・プレス・溶接 素材を問わず、あらゆる金属加工の全工程を一貫加工",
+    "url": "http://www.puppy-nojima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・治具製作、設計、試作を行う開発部門に",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の 試作→プレス→溶接→組立→検査までの全工程を社内一貫加工しております",
+    "url": "http://www.puppy-nojima.jp/Product.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作等の少量ロットから大規模量産ロットまで、ご相談に応じて承ります",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "設定から試作・金型治具製作・プレス・溶接 素材を問わず、あらゆる金属加工の全工程を一貫加工",
+    "url": "http://www.puppy-nojima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・治具製作、設計、試作を行う開発部門に",
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の見積･設計･手配、溶接治具･検査治具の見積･設計･手配",
+    "url": "http://www.puppy-nojima.jp/Recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産技術職(プレス金型や溶接治具、検査治具の見積、設計、手配)",
+    "url": "http://www.puppy-nojima.jp/Recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器や通信機器、半導体製造機器の部品など高精度な寸法を求められる部品の加工、曲げが多く複雑な形状をしている部品や、高精度な穴が必要な部品の精密板金加工を中心に行っています",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "また、アルミ管の曲げ加工や金型製作、その他プレス加工（板厚0.4mm～3.2mm程度）および各種溶接加工、組立加工の一貫した生産を行っております",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "レクトロニクスやＡＩの発展に伴い、高精度な工作機械や生産ロボットが開発され、難度の高い加工も容易に行えるようになってきました",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用",
+    "url": "http://www.nojima-ss.com/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "金属製品の 試作→プレス→溶接→組立→検査までの全工程を社内一貫加工しております",
+    "url": "http://www.puppy-nojima.jp/Product.html",
+    "pass": 1
+   },
+   {
+    "quote": "長い年月の中で培った技術とノウハウを活かし、技術提案、ニーズに合った高品質な製品を提供します",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちと一緒に良い製品を目指してモノづくりをしませんか",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "良い製品を目指して、是非一緒にモノづくりしてみませんか",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D CAM",
+    "url": "http://www.puppy-nojima.jp/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA 1240×4.5 1台",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMADA 1000×3.5T 1台",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMADA 300×1T 1台",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMADA 1台",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AMADA 2台",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ、見積依頼は下記フォームよりご連絡ください",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用",
+    "url": "http://www.nojima-ss.com/publics/index/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "http://www.nojima-ss.com/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社野島製作所 — 有限会社 野島製作所 所在地 本社・工場 〒235-0005 神奈川県横浜市磯子区東町5番11号 代表者 新井 利満 設立年月日 昭和36年5月7日 主要取引先（敬称略） キヤノン電子管デバイス株式会社 東芝マテリアル株式会社 東芝インフラシステムズ株式会社 東芝 ...",
+    "url": "https://nojima-mf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社野島製作所 — 製品の開発試作から製品図面・金型治具・プレス・溶接・組立・塗装・検査・梱包の完成品まで。主に自動車のシートフレームや建築部材、電力部品等を手がけています。",
+    "url": "http://www.puppy-nojima.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキ... — Jul 17, 2018 · お気軽にご連絡ください。 私たちと一緒に良い製品を目指してモノづくりをしませんか エレクトロニクスやAIの発展に伴い、高精度な工作機械や生産ロボットが開発され、難度の高い加工も容易に行えるようになってきました。",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - puppy-nojima.jp会社概要 - 株式会社野島製作所株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキ...有限会社野島製作所株式会社野島製作所（東京都武蔵村山市） 概要 - 企業情報会社概要 | 有限会社大島製作所会社概要｜株式会社野島製作所 — 野島製作所の会社概要および沿革のご紹介 大きな地図で見る 株式会社野島製作所 〒208-0023 東京都武蔵村山市伊奈平3-13-1 TEL.042-560-6268 FAX.042-560-0667 2サイクルエンジン用部品のプレス板金組立 Jul 17, 2018 · 株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用 株式会社 野島製作所 お問い合わせはこちら TEL.042-560-6268 トップページ 会社概要 主要設備 加工製",
+    "url": "https://www.puppy-nojima.jp/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社野島製作所株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキ...有限会社野島製作所株式会社野島製作所（東京都武蔵村山市） 概要 - 企業情報会社概要 | 有限会社大島製作所会社概要｜株式会社野島製作所 — 大きな地図で見る 株式会社野島製作所 〒208-0023 東京都武蔵村山市伊奈平3-13-1 TEL.042-560-6268 FAX.042-560-0667 2サイクルエンジン用部品のプレス板金組立 Jul 17, 2018 · 株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用 株式会社 野島製作所 お問い合わせはこちら TEL.042-560-6268 トップページ 会社概要 主要設備 加工製品 お問い合わせ 昭和36年、設立と同時に (株)東芝 堀川町工場 (現川崎事業所)",
+    "url": "http://www.nojima-ss.com/publics/index/17/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキ... — Jul 17, 2018 · 株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキゾーストマフラ｜プレス金型｜金属プレス｜板金溶接｜採用 株式会社 野島製作所 お問い合わせはこちら TEL.042-560-6268 トップページ 会社概要 主要設備 加工製品 お問い合わせ",
+    "url": "http://www.nojima-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社野島製作所（東京都武蔵村山市） 概要 - 企業情報 — この法人データが国税庁で更新されたのは2018年（平成30年）10月31日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/2012801003038",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社野島製作所 — 株式会社野島製作所 福岡県直方市大字感田2797-1 TEL：0949-26-1835",
+    "url": "https://www.kensetumap.com/company/462684/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武...株式会社野島製作所お問い合わせ｜ノジマホールディングス有限会社 野島製作所 - nojima-mf.comお問い合わせ｜株式会社野杁製作所お問い合わせ - 株式会社大島製作所株式会社野島製作所｜東京都｜多摩地区｜絞り加工｜武蔵村山市｜エキ... — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 生産量に応じて休日が変更される場合があります お問い合わせ CONTACT お問い合わせは、お電話・FAX・メールフォームにて受け付けています。 メールフォームにてご連絡いただいた場合、内容を確認後、担当より折り返しご連絡いたします。 事業所一覧 CONTACT FORM お問い合わせ・見積依頼 ERROR",
+    "url": "http://www.nojima-ss.com/publics/index/5/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 野島製作所 - nojima-mf.com — CONTACT FORM お問い合わせ・見積依頼 ERROR 入力にエラーがあります。 下記をご確認の上「戻る」ボタンにて修正をお願い致します。 【お名前】が未選択です。 【メールアドレス】が未選択です。 【電話番号】が未選択です。 【フリガナ】が未選択です。",
+    "url": "https://nojima-mf.com/mail.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社野島製作所 | Sanjo-shi Niigata - Facebook 株式会社野島製作所, Sanjo-shi. Local business",
+    "url": "https://www.facebook.com/株式会社野島製作所-299962003486055/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 野島製作所 - Facebook 株式会社 野島製作所",
+    "url": "https://www.facebook.com/株式会社-野島製作所-699613803420647/",
+    "pass": 3
+   },
+   {
+    "quote": "野島製作所 野島製作所 ... 野島製作所",
+    "url": "https://www.facebook.com/野島製作所-514325681985364/",
+    "pass": 3
+   },
+   {
+    "quote": "TNHH 株式会社野島製作所 - Facebook TNHH 株式会社野島製作所",
+    "url": "https://www.facebook.com/TNHH-株式会社野島製作所-110142448860167/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.puppy-nojima.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/Product.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/Recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/list.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.puppy-nojima.jp/img/header/nojima_logo_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/title/site-image03.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/profile/pro1.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/Product-title.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/Transport%20Equipment.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p18.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.puppy-nojima.jp/img/product/s-p07.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://nojima-mf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nojima-ss.com/publics/index/17/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nojima-ss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nojima-ss.com/publics/index/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nojima.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nojima-mf.com/mail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社野島製作所-299962003486055/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-野島製作所-699613803420647/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/野島製作所-514325681985364/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TNHH-株式会社野島製作所-110142448860167/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "野島製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://nojima-mf.com/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.puppy-nojima.jp/",
+    "http://www.nojima-ss.com/",
+    "https://kouno-ss.com/small-lot/",
+    "https://shimoworks.com/",
+    "https://noguchi-ss.co.jp/preparation/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "野島製作所 会社概要 事業内容",
+   "results": [
+    "https://www.puppy-nojima.jp/profile.html",
+    "http://www.nojima-ss.com/publics/index/17/",
+    "http://www.nojima-ss.com/",
+    "https://data-link-plus.com/jp/corporation/2012801003038",
+    "https://www.kensetumap.com/company/462684/profile.php",
+    "https://nojima-mf.com/",
+    "https://www.ohshimaindustry.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "野島製作所 お問い合わせ メール",
+   "results": [
+    "http://www.nojima-ss.com/publics/index/5/",
+    "https://www.nojima.jp/contact/",
+    "https://nojima-mf.com/mail.php",
+    "https://www.noiris.jp/contact/index.php",
+    "https://oshimass.com/contact/",
+    "http://www.puppy-nojima.jp/",
+    "http://www.nojima-ss.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 野島製作所",
+   "results": [
+    "https://note.com/tonynojima",
+    "https://note.com/kikkabo/n/n23e13d484cd9",
+    "https://note.com/kikkabo/n/nd499d9b90840",
+    "https://note.com/kikkabo/n/nf44f984cfc95",
+    "https://note.com/kikkabo/n/nafce88c69b68",
+    "https://note.com/kikkabo/n/n3578082748eb",
+    "https://note.com/kikkabo/n/n0a907eccb671"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 野島製作所",
+   "results": [
+    "https://x.com/tatsujinojima",
+    "https://x.com/konishi_models",
+    "https://x.com/emb_nojima",
+    "https://x.com/nojima1048",
+    "https://x.com/emb_nojima/status/2030292385104867830",
+    "https://x.com/nojimasanchi314",
+    "https://x.com/nojimaki1212"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 野島製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 野島製作所",
+   "results": [
+    "https://www.facebook.com/株式会社野島製作所-299962003486055/",
+    "https://www.facebook.com/株式会社-野島製作所-699613803420647/",
+    "https://www.facebook.com/野島製作所-514325681985364/",
+    "https://www.facebook.com/TNHH-株式会社野島製作所-110142448860167/",
+    "https://www.facebook.com/nogiseisaku/",
+    "https://www.facebook.com/tnojima3/",
+    "https://www.facebook.com/pages/Nojima-Engineering/346169145422307/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "野島製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://www.puppy-nojima.jp/",
+    "http://www.puppy-nojima.jp/profile.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "野島製作所 X 投稿",
+   "results": [
+    "https://x.com/TakahikoNojima/status/2126097403879260376",
+    "https://x.com/TakahikoNojima/status/2082599984239976608",
+    "https://x.com/seven_mos_se",
+    "https://search.yahoo.co.jp/realtime/search/野島/",
+    "https://x.com/nojimakyodai/status/2102292584639144168",
+    "https://x.com/osimov/status/2125937504775962685",
+    "https://x.com/netatank/status/2076614376598200699"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部11頁・検索9回）"
+ }
+}

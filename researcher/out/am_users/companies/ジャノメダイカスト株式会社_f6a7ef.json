@@ -1,0 +1,836 @@
+{
+ "name": "ジャノメダイカスト株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:43:07.947699+00:00",
+ "official_url": "https://www.janome.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "家庭用ミシンの軽量化を目的に、蛇の目ミシン工業がダイカストの内製化を開始したのが歴史の始まりです。 創業以来、その技術を発展・継承し、自動車、機械、精密機器、医療機器など様々な産業のお客さまのご要望にお応することを使命としてまいりました。 独自の斬新的発想にて誕生した短納期試作工法のジャノメの石膏鋳造は開発期間の短縮化、高精度化により開発段階での試作評価の無駄を減少させることを実現させ、またダイカストでは産業構造の変革に対応すべく、鋳造から機械加工・表面処理等、部品完成までの一貫生産・少中量ロット発注への対応・コスト低減を目的とした海外調達等、多様なご要望にお応えさせていただいております。 ジャノメダイカストでは、試作から量産まであるゆるダイカスト先端技術の限りない可能性を求めて、技術の革新・新技術の開発を重ね、お客様の多様なニーズにお応えするために日夜探求を続けてまいります。",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　舌間 聖一郎",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒402-0011 山梨県都留市井倉沢戸775",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "122名",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社及び当社製品を装った模倣品・不正サイトにご注意ください",
+    "url": "https://www.janome.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ジャノメのロボット・プレスは、身近な製品の生産現場で幅広く活用されており、自動車や通信機器、精密機器などの分野において、高度なものづくりを支えながら、人々の豊かな暮らしに貢献しています",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境負荷の低減や資源循環、製品の安全性・品質向上に取り組み、",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "【注意喚起】当社及び当社製品を装った模倣品・不正サイトにご注意ください - ニュース・トピックス | JANOME コーポレートサイト",
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "pass": 1
+   },
+   {
+    "quote": "【注意喚起】当社及び当社製品を装った模倣品・不正サイトにご注意ください",
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在、Facebook等のSNS上のアカウント及び広告で、株式会社ジャノメ（以下「当社」）が販売主体であるかのように装い、当社製品ではない家庭用ミシンが販売されていることが確認されております",
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品および販売サイトは、",
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、1964（昭和39）年に世界初のミシン総合研究所である「蛇の目ミシン技術研究所」（現：研究開発本部）を設立以来、高品質・高付加価値製品の開発を追求する家庭用ミシンのリーディングカンパニーです",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "「蛇の目ミシン技術研究所」は、現在、家庭用機器研究開発部、産業機器研究開発部、要素開発部、知的財産室を擁する研究開発本部として、急速に変化する現代社会で、お客様が求めているものを的確にキャッチし、ニーズを先取りした製品を生み出すため、開発・生産のスピードアップと高品質の両立を目標に掲げ、様々な取り組みを行っています",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、家庭用ミシンメーカーとして培った技術を応用・発展させた産業機器事業は、サーボプレスをはじめ卓上・直交ロボットやスカラロボットといった高性能な産業機器製品を開発・生産し、自動車関連やスマートフォン等の精密機器関連を中心に幅広い業界で使われています",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "市場のニーズを的確に捉えた魅力ある製品をスピーディーに提供する",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質で耐久性に優れた製品を開発・生産し「品質のジャノメ｣として、信頼あるものづくりを行う",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "機構、電装各分野における新規要素を開発しお客様の使い勝手を配慮した製品づくりに注力",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "静音性、省電力により環境に配慮した製品",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "高速・高精度・高可搬な製品で生産現場の生産力向上",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の駆動状況、エラー発生状況などをネットワークを通じて把握",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "「品質のジャノメ」として世界のお客様に高い評価をいただいている当社の製品は、東京都八王子市の本社敷地内にある東京工場と、台湾、タイの3工場で生産しています",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、当社は「技術」と「品質」を礎に、お客さまの豊かで創造的な暮らしの実現と産業の現場に寄り添う製品・サービスを提供してまいりました",
+    "url": "https://www.janome.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "」「技術力」「グローバル」「ブランド」を支えに、最高品質の製品とサービスをお届けすることで、ステークホルダーの皆様にとって豊かで創造的な価値を提供してきました",
+    "url": "https://www.janome.co.jp/company/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "提供、及び成長市場での新製品の投入によるシェアの拡大",
+    "url": "https://www.janome.co.jp/ir/pdf/move2027_jpn.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "e 産業機器事業における重要市場であるインド及び中国への注力と高付加価値製品の販売強化",
+    "url": "https://www.janome.co.jp/ir/pdf/move2027_jpn.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "比まえた新製品の投入など、積極的な事業運営に取り組んでまいりました",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ーズを捉えた新製品投入等により需要喚起を図りました",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ンド拠点の強化] を掲げており、 9月に産業機器製品の販",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "DY, 産業機器製品のデモンストレーションを行い、当社を初めて知る方にも親しみやすい",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作から量産までの一貫対応で金属製品開発をトータルサポート｜ジャノメダイカスト-Product Search（プロダクトサーチ）",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産までの一貫対応で金属製品開発をトータルサポート｜ジャノメダイカスト",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "石膏鋳造 製品紹介（janome.co.jp/）",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種少量生産のセル生産から自動化ラインまで、段取り替えがしやすく効率化に貢献しています",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産までの一貫対応で金属製品開発をトータルサポート｜ジャノメダイカスト-Product Search（プロダクトサーチ）",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産までの一貫対応で金属製品開発をトータルサポート｜ジャノメダイカスト",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカストの強みは、質の高い鋳造品を試作から量産まで一貫生産で提供できる点です",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "一貫して手掛けることにより、試作と量産の品質ギャップが解消できるとともに、管理工数とトータルコスト削減を実現します",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "石膏鋳造でダイカストの精度に近い試作を実現",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "この強みを支えているのが、ダイカストレベルの試作を実現する石膏鋳造の技術です",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、量産品と同等の鋳肌や寸法精度の試作品を、低コスト･短納期で提供することができます",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカストと同レベルの鋳肌・薄肉の鋳造品でありながら、小ロット・短納期（二次加工なしなら最短7日）で提供することが可能です",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "いずれも、試作品とダイカスト（射出成型）量産品とでは品質にギャップが生じ、結果的にトータルコスト（設計工数費用など）がかさむこととなります",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産までの一連の開発工程における、多くの工数と手間を省くことができます",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカストは、独自の技術や設備を用いることで試作から量産までの一貫対応を実現し、お客様の工程を最適化します",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "独自の斬新的発想にて誕生した短納期試作工法のジャノメの石膏鋳造は開発期間の短縮化、高精度化により開発段階での試作評価の無駄を減少させることを実現させ、またダイカストでは産業構造の変革に対応すべく、鋳造から機械加工・表面処理等、部品完成までの一貫生産・少中量ロット発注への対応・コスト低減を目的とした海外調達等、多様なご要望にお応えさせていただいております",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカストでは、試作から量産まであるゆるダイカスト先端技術の限りない可能性を求めて、技術の革新・新技術の開発を重ね、お客様の多様なニーズにお応えするために日夜探求を続けてまいります",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "独自技術を活かし、サーボプレス（1984年発売開始）や卓上ロボット（1993年発売開始）を展開",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンや自動車などの製造現場で使われ、私たちの暮らしを支えています",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品など、高精度な組立・加工の現場で活躍しています",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ねじ締め・塗布・基板分割など、様々な工程の自動化に適したロボット",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ジャノメのロボット・プレスは、身近な製品の生産現場で幅広く活用されており、自動車や通信機器、精密機器などの分野において、高度なものづくりを支えながら、人々の豊かな暮らしに貢献しています",
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、家庭用ミシンメーカーとして培った技術を応用・発展させた産業機器事業は、サーボプレスをはじめ卓上・直交ロボットやスカラロボットといった高性能な産業機器製品を開発・生産し、自動車関連やスマートフォン等の精密機器関連を中心に幅広い業界で使われています",
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "pass": 1
+   },
+   {
+    "quote": "1984年にサーボプレス、1993年には卓上ロボットを発売以来、常に生産現場の声に耳を傾けることで進化を遂げ、その高精度と使いやすさで世界中の生産現場から高い評価をいただいています",
+    "url": "https://www.janome.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機器(サーボプレス、卓上ロボット、直交ロボット、自動ねじ供給機他)の製造ならびに販売",
+    "url": "https://www.janome.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "卓上ロボット JR4303 カメラ搭載塗布 i",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロボット・プレス事業においては、 AZZ 0",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プネーは、 経済発展が進おむインドの中でも、自動車産 マー",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ダイカスト量産用の金型を別途製作し評価する管理工数が発生",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット (10)",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行搬送ロボット (11)",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "協働ロボット (13)",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "産業用ロボット (11)",
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来、その技術を発展・継承し、自動車、機械、精密機器、医療機器など様々な産業のお客さまのご要望にお応することを使命としてまいりました",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様におかれましては、このような「偽サイト」を利用された場合、お客様のメールアドレスや住所等の個人情報やクレジットカード情報を不正に詐取される、商品代金振込後も商品が届かない、偽の商品が送りつけられるなどの被害に遭う可能性がございます",
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "pass": 1
+   },
+   {
+    "quote": "株主・投資家の皆様向けIRメール配信サービス - IR情報 | JANOME コーポレートサイト",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "株主・投資家の皆様向けIRメール配信サービス",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "株主・投資家の皆様向けに最新のIR情報をご登録のメールアドレスにお知らするサービスです",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "メールアドレスの変更／ご登録の解除について",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご登録のメールアドレス等の情報を変更される場合は、配信されるメールに記載されているURLからお手続きください",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご登録の解除を希望される場合は、配信されるメールに記載されている配信解除用のリンクから解除をお願いいたします",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "本メール配信サービスの運営に必要な範囲でお預かりした個人情報は、株式会社ラクスへ委託しております",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "本メール配信サービスの内容については万全を期しておりますが、掲載された情報の誤り、通信環境やデータのダウンロード等に起因して生じた損害について、当社は責任を負いかねますので、あらかじめご了承ください",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "本メール配信サービスに掲載されている内容について、その一部または全部の転載、二次利用を禁じます",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "① 登録された電子メールアドレス宛に送信したメールが一定回数以上未達となった場合",
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "pass": 1
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "(et: 5a) 田中問期 | 通期 中間(当期)純利益 ems am",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "atv yY1- 90-383 128] ew: am",
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "石膏鋳造の 小ロット試作 なら ジャノメダイカスト 株式会社 — 石膏鋳造の 小ロット試作 なら ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast",
+    "url": "https://www.janome.co.jp/diecast/lp/",
+    "pass": 3
+   },
+   {
+    "quote": "石膏鋳造｜ ジャノメダイカスト 株式会社 — 石膏鋳造｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > sekko",
+    "url": "https://www.janome.co.jp/diecast/sekko/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ ジャノメダイカスト 株式会社 — 会社概要 ｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > company",
+    "url": "https://www.janome.co.jp/diecast/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカスト 株式会社の 会社概要 - マイナビ転職 — ジャノメダイカスト 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー｜ ジャノメダイカスト 株式 会社 — プライバシーポリシー｜ ジャノメダイカスト 株式 会社 JANOME https://www.janome.co.jp > diecast > contact > privacy",
+    "url": "https://www.janome.co.jp/diecast/contact/privacy.html",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカスト 株式会社の 会社概要 ・製品情報 - Metoree — ジャノメダイカスト 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/53440/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ ジャノメダイカスト 株式会社 — お問い合わせ ｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > inquiry",
+    "url": "https://www.janome.co.jp/diecast/inquiry/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ ジャノメダイカスト 株式会社 — お問い合わせ ｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > contact",
+    "url": "https://www.janome.co.jp/diecast/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ ジャノメダイカスト 株式会社 — 会社概要｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > company",
+    "url": "https://www.janome.co.jp/diecast/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャノメダイカスト 株式会社 — ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast",
+    "url": "https://www.janome.co.jp/diecast/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー｜ ジャノメダイカスト 株式会社 — プライバシーポリシー｜ ジャノメダイカスト 株式会社 JANOME https://www.janome.co.jp > diecast > contact > privacy",
+    "url": "https://www.janome.co.jp/diecast/contact/privacy.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "日刊工業新聞電子版 on X: \"インタビュー／ ジャノメダイカスト ... 日刊工業新聞電子版 on X: \"インタビュー／ ジャノメダイカスト ... X https://x.com > @Nikkan_BizLine",
+    "url": "https://x.com/Nikkan_BizLine/status/1973193748705149004",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "近江屋 光史郎 - ジャノメダイカスト （株） - LinkedIn 近江屋 光史郎 - ジャノメダイカスト （株） - LinkedIn LinkedIn https://jp.linkedin.com > 光史郎-近江屋-166503213",
+    "url": "https://jp.linkedin.com/in/%E5%85%89%E5%8F%B2%E9%83%8E-%E8%BF%91%E6%B1%9F%E5%B1%8B-166503213",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ジャノメダイカスト株式会社 - Facebook ジャノメダイカスト株式会社",
+    "url": "https://www.facebook.com/ジャノメダイカスト株式会社-358461550953586/",
+    "pass": 3
+   },
+   {
+    "quote": "ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ - Facebook ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ - Facebook ... ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ",
+    "url": "https://www.facebook.com/ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ-194981470665284/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.janome.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/glance/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/news/oshirase202601-5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/lab.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/news/oshirase062.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/ir/ir_mail.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www7.janome.co.jp/gakuhan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/ir/ir_regulations.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/process.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.janome.co.jp/ir/pdf/move2027_jpn.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.janome.co.jp/ir/pdf/report101m.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.janome.co.jp/ir/pdf/regulations02.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.janome.co.jp/ir/pdf/regulations01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/images/labo05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www7.janome.co.jp/gakuhan/wp-content/themes/gakuhan/img/btn-menu-product.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.janome.co.jp/company/images/outline01.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/405111/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Nikkan_BizLine/status/1973193748705149004",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%85%89%E5%8F%B2%E9%83%8E-%E8%BF%91%E6%B1%9F%E5%B1%8B-166503213",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ジャノメダイカスト株式会社-358461550953586/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ-194981470665284/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ジャノメダイカスト 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.janome.co.jp/diecast/lp/",
+    "https://www.takagi-c.com/product-search/2022/01/11/558",
+    "https://www.janome.co.jp/industrial/common/images/janome.pdf",
+    "https://mono.ipros.com/product/detail/2000198950/",
+    "https://www.janome.co.jp/diecast/sekko/",
+    "https://www.prism.co.jp/usercompany/886/",
+    "https://www.protech-japan.jp/products/casting/mould.html",
+    "https://www.janome.co.jp/diecast/company/",
+    "https://www.janome.co.jp/diecast/",
+    "https://mono.ipros.com/product/detail/2000179250/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ジャノメダイカスト 会社概要 事業内容",
+   "results": [
+    "https://www.janome.co.jp/diecast/company/",
+    "https://tenshoku.mynavi.jp/company/405111/",
+    "https://www.janome.co.jp/diecast/news/woman.html",
+    "https://www.janome.co.jp/diecast/contact/privacy.html",
+    "https://metoree.com/companies/53440/",
+    "https://fact-link.com/home/janomediecast",
+    "https://mono.ipros.com/company/detail/2001163/",
+    "https://www.janome.co.jp/diecast/news/recruit.html",
+    "https://www.atengineer.com/pr/janome-diecast/company",
+    "https://www.janome.co.jp/diecast/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ジャノメダイカスト お問い合わせ メール",
+   "results": [
+    "https://www.janome.co.jp/diecast/inquiry/default.aspx",
+    "https://www.janome.co.jp/diecast/contact/",
+    "https://www.janome.co.jp/diecast/company/",
+    "https://www.janome.co.jp/diecast/",
+    "https://www.janome.co.jp/diecast/contact/privacy.html",
+    "https://www.janome.co.jp/diecast/faq/",
+    "https://mono.ipros.com/company/detail/2001163/",
+    "https://www.janome.co.jp/contact.html",
+    "https://tsurukeieikyo.jp/company/328",
+    "https://www7.janome.co.jp/janome-service/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ジャノメダイカスト",
+   "results": [
+    "https://note.com/kabutabi2000/n/n413a1acd2a27",
+    "https://note.com/sewing_square/n/n03dff53f297b",
+    "https://note.com/tag/vm/investment_money/company-6445",
+    "https://note.com/shiny_agapan5685/n/n0efcb158c43e",
+    "https://note.com/mijincotv/n/n2199ede11564",
+    "https://note.com/tosho_datamatrix/n/n858ea65b564f",
+    "https://note.com/lucid_lotus6287/n/n9624138d30a5",
+    "https://note.com/investment_dojo/n/nb8b5a152b8b7",
+    "https://note.com/happy_hebe580/n/nc8bcbb594244",
+    "https://note.com/apako_news/n/ne26aafc72781"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ジャノメダイカスト",
+   "results": [
+    "https://x.com/Nikkan_BizLine/status/1973193748705149004",
+    "https://x.com/reasonshodou/status/2116022424294797482",
+    "https://x.com/masashi_i/status/2123619847284379830",
+    "https://x.com/tech_activator",
+    "https://x.com/atengineer_info",
+    "https://x.com/oganedc",
+    "https://x.com/AluminiumMania/status/2069163132925379014",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/jajanome",
+    "https://x.com/Jyanome_3"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com ジャノメダイカスト",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%85%89%E5%8F%B2%E9%83%8E-%E8%BF%91%E6%B1%9F%E5%B1%8B-166503213",
+    "https://www.linkedin.com/pub/dir/+/Koshiro",
+    "https://www.linkedin.com/pub/dir/Naoki/Kuroda",
+    "https://bo.linkedin.com/pub/dir/+/Omiya/jp-0-Japan",
+    "https://jp.linkedin.com/pub/dir/%E7%9B%B4%E6%A8%B9/%E9%BB%92%E7%94%B0/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Naoki/Kuroda",
+    "https://jp.linkedin.com/pub/dir/Naoki/Kuroda/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/+/Omiya/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/directory/companies/more",
+    "https://www.linkedin.com/company/ジャノメダイカスト（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ジャノメダイカスト",
+   "results": [
+    "https://www.facebook.com/public/%E5%BA%84%E5%8F%B8-%E9%A6%99%E4%BB%A3/",
+    "https://www.facebook.com/ジャノメダイカスト株式会社-358461550953586/",
+    "https://www.facebook.com/ｼﾞｬﾉﾒﾀﾞｲｶｽﾄ-194981470665284/",
+    "https://www.facebook.com/JANOME-DIECASTING-422020857934082/",
+    "https://www.facebook.com/Janome-Diecasting-Co-Ltd-269299556447627/",
+    "https://www.facebook.com/JANOME-DIECASTING-214321445262688/",
+    "https://www.facebook.com/atengineer/posts/ダイカストメーカーによる石膏鋳造-金型使わず低コストジャノメダイカストhttpwwwatengineercomprmag-library20171108001h/1521594284589959/",
+    "https://www.facebook.com/atengineer/posts/量産するための試作を簡単に速く安価に実現ジャノメダイカストhttpswwwatengineercomprmag-library20200619001htmlダイ/3062297610519611/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ジャノメダイカスト note 社長",
+   "results": [
+    "https://www.janome.co.jp/diecast/company/",
+    "https://www.janome.co.jp/diecast/news/movie.html",
+    "https://www.janome.co.jp/diecast/",
+    "https://www.janome.co.jp/diecast/company/feature.html",
+    "https://tsurukeieikyo.jp/company/328",
+    "https://www.janome.co.jp/diecast/example/",
+    "https://tenshoku.mynavi.jp/company/405111/",
+    "https://mono.ipros.com/company/detail/2001163/",
+    "https://ja.wikipedia.org/wiki/齋藤真",
+    "https://www.nikkan.co.jp/articles/view/762719"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ジャノメダイカスト X 投稿",
+   "results": [
+    "https://www.janome.co.jp/diecast/",
+    "https://www.janome.co.jp/diecast/news/movie.html",
+    "https://www.janome.co.jp/diecast/news/news001.html",
+    "https://www.janome.co.jp/diecast/company/",
+    "https://www.janome.co.jp/diecast/contact/",
+    "https://mono.ipros.com/company/detail/2001163/",
+    "https://tsurukeieikyo.jp/interview/1200",
+    "https://www.janome.co.jp/diecast/diecast/",
+    "https://x.com/janomebird9/status/2126723403176702449",
+    "https://x.com/jyanome29"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部6頁・検索9回）"
+ }
+}

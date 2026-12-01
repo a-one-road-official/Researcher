@@ -2075,6 +2075,11 @@
 - 「PINA, Kagoshima, Japan - Reviews, Ratings, Tips and Why You Should Go – Wanderlog」（https://wanderlog.com/place/details/3497395/pina）
 - 「Try one of the best pizzas in Japan」（https://wanderlog.com/place/details/3497395/pina）
 
+## Pickaxe（https://pickaxe.co）
+- 「日本語WordNet(英和)での「pickaxe」の意味」（https://ejje.weblio.jp/content/pickaxe）
+- 「The Tsuruhashi "Crane's Beak" (pickaxe) in Japanese Warfare | Monthly Samurai & Ninja Topics 05.2 - YouTube」（https://www.youtube.com/watch?v=9bXDrmCjdXg）
+- 「The Tsuruhashi "Crane's Beak" (pickaxe) in Japanese Warfare | Monthly Samurai & Ninja Topics 05.2」（https://www.youtube.com/watch?v=9bXDrmCjdXg）
+
 ## Percepto（https://www.percepto.co/）
 - 「Percepto、点検データを統合するフィジカルAI基盤「Axion」を発表 | 日本フィジカルAI新聞」（https://physicalainews.jp/news/percepto-tenken-deeta-wo-tougou-suru-fijikaru-ai-kiban-axion-12f412）
 - 「本記事の収集・日本語化・構成にはAIを使用しています」（https://physicalainews.jp/news/percepto-tenken-deeta-wo-tougou-suru-fijikaru-ai-kiban-axion-12f412）
@@ -2104,6 +2109,11 @@
 - 「日本語版保護的・代償的体験(PACEs)尺度の開発 : 日本における実態調査および信頼性と妥当性の検討」（https://cir.nii.ac.jp/crid/1520869544764445824）
 - 「Development of the Japanese version of the Protective and Compensatory Experiences (PACEs) Scale : Prevalence, reliability, and validity of the scale」（https://cir.nii.ac.jp/crid/1520869544764445824）
 
+## Outrider（https://www.outrider.ai/）
+- 「このラウンドには、NVIDIA（エヌビディア）の投資部門であるNVentures（エヌベンチャーズ）や、世界最大の物流不動産会社であるPrologis（プロロジス）のベンチャー部門、さらには日本の住友商事傘下のPresidio Ventures（プレシディオ・ベンチャーズ）も参加しています」（https://contech.jp/outrider/）
+- 「バグやサーバーの問題を抜きにしても、ミッション目標への道筋を指し示す機能が間違った場所を指示するために混乱する、時折一部の効果音が遅れて聞こえてくる、UIのレスポンスが悪い、日本語字幕が一部未翻訳など、あらゆる面で粗いつくりが目立つ」（https://jp.ign.com/outriders/51426/review/outriders）
+- 「outriderjapan.jp - アウトライダー[Outrider Japan] - Outrider Japan」（https://sur.ly/i/outriderjapan.jp/）
+
 ## Orum（https://www.orum.com）
 - 「Q5: 日本語には対応していますか？ A: Orumは160カ国以上でのグローバル展開を発表しており、多言語対応を進めています」（https://skywork.ai/skypage/ja/ai-sales-support-guide/1984159084661624832）
 - 「しかし、現時点（2025年10月）での日本語UIや日本語の音声認識・分析機能の正式な対応レベルについては、公式サイトからの最新情報を確認する必要があります」（https://skywork.ai/skypage/ja/ai-sales-support-guide/1984159084661624832）
@@ -2118,10 +2128,20 @@
 ## Nuvocargo（https://www.nuvocargo.com）
 - 「YC の会社ページに本人が掲載している情報（日本語訳は AI 翻訳」（https://ycpedia.com/companies/nuvocargo）
 
+## Numeral（https://www.numeral.com）
+- 「日本語WordNet(英和)での「numeral」の意味」（https://ejje.weblio.jp/content/numeral）
+- 「Numbers in Japanese: 1 to 100 Chart, Counters, Big Numbers」（https://numbersinjapanese.com/）
+- 「The complete English-language reference for the Japanese number system. 1 to 10 with audio, counters, big numbers, and the contexts that change how numbers are read.」（https://numbersinjapanese.com/）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/numeral-io/case-studies）
+
 ## Nsave（https://www.nsave.com/）
 - 「「Sushi rice」って書いてあるものが日本のお米に近いみたいですが、なかったため安いものを買いました」（https://note.com/lucky_hebe142/n/n91488c20e065）
 - 「「Sushi rice」「Medium grain」「Short grain」と書かれているものを選ぶと日本米に近いみたいです」（https://note.com/lucky_hebe142/n/n91488c20e065）
 - 「日本米より軽いけど、水加減と炊き方を工夫すれば近づける」（https://note.com/lucky_hebe142/n/n91488c20e065）
+
+## Nord Modules（https://nord-modules.com/）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=xQZI-101uIs）
+- 「At Nord Modules, we have unparalleled access to and expertise in industrial robotics. We are part of the Octagon Group, a」（https://www.nord-modules.com/about/）
 
 ## Nooks（https://www.nooks.ai）
 - 「なぜ今、日本市場に勝機があるのか ローランド・ベルガーが示す日本企業の新たな成長像」（https://forbesjapan.com/articles/detail/74675）
@@ -2362,6 +2382,10 @@
 - 「Forum is available only in Japanese.」（https://en.netkeiba.com/db/horse/000a01d9c3/）
 - 「only cards issued in Japan」（https://en.netkeiba.com/db/horse/000a01d9c3/）
 
+## Enline（https://www.enline.energy/）
+- 「Kuwait, Saudi Arabia, India, Malaysia, Japan, Taiwan, Indonesia, Philippines」（https://enline.energy/）
+- 「Kuwait, Saudi Arabia, India, Malaysia, Japan, Taiwan, Indonesia, Philippines」（https://enline.energy/company）
+
 ## Enerbrain（https://www.enerbrain.com/）
 - 「Since adopting Soracom, Enerbrain has grown from serving customers in Italy and France to operating across Europe, the Americas, India, the Emirates, and Japan, where it opened a subsidiary in 2018. With Soracom as a long-term partner, Enerbrain is confident in its ability to expand globally while c」（https://soracom.io/customer-story/enerbrain-case-study/）
 
@@ -2400,6 +2424,11 @@
 - 「Plamo Linux は，Slackware をベースに '97 年夏，こじまみつひろ氏によって開発が開始された，日本語 Linux ディストリビューションです．当初は，「初心者でも簡単に日本語環境を構築できる」ことを目指して開発されてきましたが，現在では初心者向けの部分は商用ディストリビューションに任せ，過度なブラックボックス化や自動化を施さず，極力シンプルで見通しの良い環境の保持に努め，あわせて，Linux の持つボビー性を大切に，という考えの基に開発が続いています．また Plamo Linux は古くから NEC PC-9801/9821 シリーズに対応しており，Plamo 2.2 以」（https://distrowatch.com/table.php?distribution=plamo）
 - 「Philip Bauer founded DistroKid in 2013 and runs it as CEO. DistroKid has 1,749 employees (November 2025, LinkedIn), up from 1,411 a year earlier.」（https://getlatka.com/companies/distrokid）
 
+## Dili（https://www.dili.com/）
+- 「and Japanese forces. The damaged city returned to Portuguese control following the war. In 1975,」（https://en.wikipedia.org/wiki/Dili）
+- 「A Japanese ship off Dili in 1943」（https://en.wikipedia.org/wiki/Dili）
+- 「saw East Timor as a potential target for Japanese invasion. Upon the outbreak of the」（https://en.wikipedia.org/wiki/Dili）
+
 ## Depict（https://depict.ai/）
 - 「日本語訳：1625〜35年に初めて記録された」（https://www.kodack.net/english-depict/）
 - 「日本語WordNet(英和)での「Depict」の意味」（https://ejje.weblio.jp/content/Depict）
@@ -2420,6 +2449,11 @@
 - 「Japan Deals & Coupons」（https://www.dealhub.sale/deals/japan）
 - 「DealHub.sale shows active deals relevant to Japan, including marketplace products and merchant promotions with prices and discount percentages.」（https://www.dealhub.sale/deals/japan）
 
+## Dabba（https://dabba.network/）
+- 「日本にも曲げわっぱというお弁当箱がありますが、その点は共通している気がします！」（https://mumbaijapan.com/journal/dabba/）
+- 「日本では、お弁当というと自分で持っていくのが一般的」（https://mumbaijapan.com/journal/dabba/）
+- 「ダッバーワラについて、日本にはないシステムなのでどんなものか教えてください」（https://mumbaijapan.com/journal/dabba/）
+
 ## Cynomi（https://cynomi.com）
 - 「バーチャル「最高情報セキュリティ責任者」を提供するCynomiが約4億円調達、中小企業のセキュリティ自動化を支援 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2022/02/06/2022-02-03-cynomi-virtual-ciso-cyber-talent/）
 
@@ -2434,6 +2468,12 @@
 - 「実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である」（https://note.com/x402inc/n/n832fe623f599?hl=en）
 - 「日本の居住者が使えるかは、2点を確認する必要がある」（https://note.com/x402inc/n/n832fe623f599?hl=en）
 
+## Coursedog（https://www.coursedog.com）
+- 「日本や中国の大学からもお問い合わせをいただいていますが、言葉の違いや、現地で使われているシステム上でCoursedogのプラットフォームが問題なく動作するかなど、課題があります」（https://techblitz.com/startup-interview/coursedog/）
+- 「当社が、日本で展開する場合も、米国版をそのまま導入するやり方ではなく、現地の文化をよく理解しているネイティブスタッフを採用し、現地のニーズに合わせ、場合によっては日本市場に合わせた製品開発を行うことも考えています」（https://techblitz.com/startup-interview/coursedog/）
+- 「バリュエーション・​財務​モデリング・​投資判断を、​日本語で​手を​動かして​学べる​実務​Excel​教材を​そろえています」（https://otemachiprep.com/vc-funds/phx-ventures/）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/coursedog）
+
 ## Corti（https://www.corti.ai）
 - 「全員ルールガン無視のOne Bite Challenge【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
 - 「気を抜くとパンツが消えるCORTIS宿舎集【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
@@ -2442,6 +2482,77 @@
 ## Chargerhelp（https://chargerhelp.com）
 - 「EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/）
 - 「レポートが示すデータの中身と、拡大が続く日本の充電網がこれから向き合うことになるであろう課題を、あわせて整理してみたい」（https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en）
+
+## Casetext（https://casetext.com/）
+- 「ただし、英米法体系に完全最適化されているため、日本のような大陸法体系では活用範囲が限られる可能性があります」（https://ainiche.net/ja/tools/casetext）
+- 「また、現在のシステムが米国の法律体系と英語データに最適化されているため、日本の法律システムへの適用や日本語文書の分析では、英語圏と同等の性能を期待することは難しい場合があります」（https://ainiche.net/ja/tools/casetext）
+
+## Cartesia（https://cartesia.ai）
+- 「Japanese Text to Speech: Free AI Voice Generator | Cartesia」（https://www.cartesia.ai/languages/japanese）
+- 「Free Japanese text to speech that sounds」（https://www.cartesia.ai/languages/japanese）
+- 「No sign-up. Type your own Japanese script and hear it read aloud, then stream the same voices through the API with first audio in under 90ms.」（https://www.cartesia.ai/languages/japanese）
+
+## Cartage（https://cartage.ai）
+- 「cartage 日本語 | Goong.com - 新世代の辞書」（https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/）
+
+## Buttercoin（http://buttercoin.com）
+- 「BUTTERCOIN (BUTTERCOIN) 価格, 時価総額, 図表およびファンダメンタルズ情報 - BeInCrypto Japan」（https://jp.beincrypto.com/prices/buttercoin/）
+- 「BUTTERCOIN/JPYチャート: BUTTERCOINの価格（Japanese Yen） | Coingecko」（https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy）
+- 「現在、1 BUTTERCOIN (BUTTERCOIN) のJapanese Yen (JPY) での価格は約¥0.002226です」（https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy）
+
+## Business（https://business.triply.co/）
+- 「Japan Business Federation — Grokipedia」（https://grokipedia.com/page/Japan_Business_Federation）
+- 「Japan Business Federation」（https://grokipedia.com/page/Japan_Business_Federation）
+- 「(Japanese: 日本経済団体連合会,」（https://grokipedia.com/page/Japan_Business_Federation）
+
+## Bretton（https://www.bretton.com/）
+- 「Bretton AIの公式サイトに日本語ページはありますか？」（https://www.chinouken.com/tools/bretton-ai）
+- 「公式サイトを取得しましたが、日本語ページは確認できていません」（https://www.chinouken.com/tools/bretton-ai）
+- 「画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください」（https://www.chinouken.com/tools/bretton-ai）
+- 「(海外子会社、企業株、PE投資など)」（https://note.com/0xyoshi/n/n875a79d5db7f）
+
+## Breadcrumbs（http://www.breadcrumbs.io）
+- 「Breadcrumbs｜MODX 日本公式サイト」（https://modx.jp/docs/extras/snippets/breadcrumbs.html）
+- 「Panko (Japanese Bread Crumbs) • Just One Cookbook」（https://www.justonecookbook.com/panko/）
+- 「Panko (Japanese Bread Crumbs)」（https://www.justonecookbook.com/panko/）
+
+## BotPenguin（https://botpenguin.com）
+- 「BotPenguin – Generative AI Chatbot with Live Chat & ChatGPT – WordPress プラグイン | WordPress.org 日本語」（https://ja.wordpress.org/plugins/botpenguinbot/）
+- 「Break language barriers by conducting conversations in over 20+ languages, including English, Spanish, Portuguese, Arabic, Chinese, Danish, Dutch, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Persian, Polish, Romanian, Russian, and Swedish, ensuring global accessibility and inclusivity.」（https://ja.wordpress.org/plugins/botpenguinbot/）
+
+## Bolsterbuilt（https://bolsterbuilt.com）
+- 「The hardest part of selling finishes is helping a customer choose from hundreds of options. The Lookbook does it with 24 designer looks, including Coastal, Craftsman, Modern farmhouse, English country, Japandi and Mid-century modern. Each look combines finishes from your estimate that go together, s」（https://www.bolsterbuilt.com/lookbook）
+
+## Boldvoice（https://boldvoice.com）
+- 「BoldVoiceは日本人の課題に沿った発音コースを作成しています」（https://apps.apple.com/jp/app/boldvoice-%E8%8B%B1%E8%AA%9E%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E7%B7%B4%E7%BF%92-%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E5%AD%A6%E7%BF%92/id1567841142）
+- 「レッスンプランは日本語を第一言語とする方にとっての課題を重点的に直していきます」（https://apps.apple.com/jp/app/boldvoice-%E8%8B%B1%E8%AA%9E%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E7%B7%B4%E7%BF%92-%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E5%AD%A6%E7%BF%92/id1567841142）
+- 「あなたの目標が日本語訛りの矯正であれ、自信を持って英語でプレゼンを行うことであれ、BoldVoiceはあなたの力になるはずです」（https://apps.apple.com/jp/app/boldvoice-%E8%8B%B1%E8%AA%9E%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E7%B7%B4%E7%BF%92-%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E5%AD%A6%E7%BF%92/id1567841142）
+
+## Boldmetrics（https://www.boldmetrics.com）
+- 「Travel Moments in Japan with Mastercard®」（https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html）
+
+## Blee（https://www.blee.com）
+- 「主に米国の金融・医療規制向けに最適化されているため、日本特有の金融広告審査基準を適用するには、追加のチューニングが不可欠です」（https://ainiche.net/ja/tools/blee）
+- 「BLEE Amusement Machines Land in Japan: Elevating Arcade Culture with Precision and Creativity - Bleegame」（https://bleegame.com/blee-amusement-machines-land-in-japan-elevating-arcade-culture-with-precision-and-creativity/）
+- 「BLEE Amusement Machines Land in Japan: Elevating Arcade Culture with Precision and Creativity」（https://bleegame.com/blee-amusement-machines-land-in-japan-elevating-arcade-culture-with-precision-and-creativity/）
+- 「(NASDAQ: MQ), helping the team move faster to market without compromising on oversight.」（https://www.blee.com/resources/case-study/blee-works-with-marqeta）
+
+## Bland（https://www.bland.ai）
+- 「[1. 架電・受電シナリオを日本語設定]」（https://director-life.com/ai-automation-tools/dl-012/）
+- 「Google Chrome標準のページ翻訳を使えば設定メニューの意味を日本語で把握できます」（https://director-life.com/ai-automation-tools/dl-012/）
+- 「また、プロンプトの指示やデータの入出力は日本語に完全対応しているため、英語力を問わず初日から実務に投入できます」（https://director-life.com/ai-automation-tools/dl-012/）
+
+## Beamery（https://beamery.com）
+- 「AIによる職務分解と自動化の定量化プラットフォーム「Beamery」｜HR Tech Roundup 海外のHRテクノロジー最新ニュース｜世界・日本の労働事情コラム｜リクルートワークス研究所」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
+- 「配置転換が頻繁に行われる日本のメンバーシップ型組織において、タスクインテリジェンスは極めて強力な武器となる」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
+- 「労働力不足が深刻化する日本において、人事が担うべき真のミッションは、データ活用による「ワークフォース・リデザイン（労働力の再設計）」を主導することである」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/beamery/case-studies）
+
+## Authy（http://authy.com）
+- 「検索の傾向を見ても、日本ではGoogle AuthenticatorやMicrosoft Authenticatorに比べてAuthyの検索はかなり少なく、」（https://passwordmanager.jp/2026/10/23/authy-guide/）
+- 「日本ではAuthyの知名度はまだ低いことがうかがえます」（https://passwordmanager.jp/2026/10/23/authy-guide/）
+- 「世界的にはAuthyも広く利用されていますが、日本語情報の少なさが普及の壁になっているようです」（https://passwordmanager.jp/2026/10/23/authy-guide/）
+- 「また、開発元であるTwilio Inc.（米国・サンフランシスコ）は、企業向けコミュニケーションAPIで知られる上場企業です」（https://passwordmanager.jp/2026/10/23/authy-guide/）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

@@ -1,0 +1,1061 @@
+{
+ "name": "Bluecargo",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:18:27.187921+00:00",
+ "official_url": "http://www.bluecargo.io/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://startupintros.com/orgs/bluecargo",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Los Angeles, CA, USA",
+    "url": "https://startupintros.com/orgs/bluecargo",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Freight Invoice Processing",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Logistics Service Providers (LSPs)",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent revenue leakage, accelerate AP/AR workflows, and improve customer invoicing accuracy",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize invoicing, disputes, and accessorial monitoring in a single system of record to improve cash flow and reduce payment friction",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy AI Across Your International Procure-to-Pay Freight Lifecycle",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent overcharges for ocean and drayage invoices before they happen by validating invoices against contracted rates, real-time port and terminal data.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Touchless Invoice Processing:",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrates with AP systems to streamline invoice approvals and payment workflows.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage real-time port & carrier data to optimize rates and prevent budget overruns.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Analytics:",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Track financial exposure to prevent unplanned costs from disrupting cash flow.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides shippers, LSPs, and vendors with a single source of truth to resolve disputes faster.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 10,000+ Logistics Professionals",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "BlueCargo is a game changer for our drayage business. It has improved our daily dispatch operations via better scheduling, providing us real-time information at our fingertips. Ultimately it has allowed us to provide detailed information to our customers to alleviate costs on their behalf.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Mark Darling - Senior Vice President @ STG Logistics",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We already have an auditor, and our process works",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From small to large drayage providers, freight forwarders, and BCOs, learn how our solutions help reduce cost of your import operations.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Freight costs should be accurate, clear and easy to act on. BlueCargo is a freight audit and spend management platform for ocean, drayage and accessorial charges. We verify invoices against contracts and shipment activity, so finance, procurement and logistics teams pay what they agreed to and bring better data to every negotiation.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Satisfied logistics professionals",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Laura studied computer science and machine learning at École Polytechnique and UC Berkeley, then worked as a data scientist in advertising. As CPO, she leads the product that checks freight invoices against contracts and shipment activity.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Alexandra Griffon and Laura Theveniau met at UC Berkeley while studying data science and entrepreneurship. They founded BlueCargo in 2018 to bring clarity to the cost of moving freight. Today BlueCargo helps importers and logistics teams audit freight invoices and manage spend, with teams in Los Angeles and New York.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From small to large drayage providers, freight forwarders, and BCOs, learn how our solutions help reduce cost of your import operations.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Capacity Is Back, Predictability Isn’t | Cargoccino 4.8.26",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "☕ Freight Is Spreading Out | Cargoccino 3.25.26",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "TPM26 Panel Recap: How Leading Importers Are Recovering Profits Hidden in Freight Invoices",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "☕ The Price of Doing Business | Cargoccino 2.10.26",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "BlueCargo at TPM26: Unlocking Profits Trapped in Your Supply Chain",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Alexandra Griffon on How AI Freight Auditing Is Redefining Accuracy for Shippers, Interview with SupplyChainBrain",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "IEEPA and Tariff Refunds: Preparing for Potential Reversals",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Supreme Court to Rule on U.S. Tariffs and Trade Authority",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Reciprocal Tariffs, Holiday Rates, Export fees | Cargoccino 8.12.25 Bond. Customs Bond",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Bond Collateral Pressure Is Rising: Contract Rate Accuracy Is Your Best Defense",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "CBP Implements New Reciprocal Tariffs August 7: What Importers Must File Under HTSUS 9903",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Peak Season Tariffs Squeeze: Stop Invoice Errors From Eroding Your Holiday Profits",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "August 1st Tariff Deadline: 3 Essential Tips for Shippers to Prepare Now",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Procurement Survey 2025: What CPOs and Supply Chain Leaders Need to Know Right Now",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "What the 2025 AI Moratorium Means for Freight, Procurement, and Supply Chain Teams",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Tariffs May Revert to Reciprocal If agreements are not reached: How shippers are preparing",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "AI in Supply Chain Finance: Empower Teams & Protect Margins",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Auto Tariffs Relief Offers Carmakers Short-Term Gains, Long-Term Pressure",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Blank Sailings Surge in April: How Transpacific Cuts Are Rewriting Shipping Plans | Q2 2025",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "U.S. Tariff Increases and Customs Bond Risks: What Importers Must Do Now | April 23, 2025 update",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "☕ Cargoccino 2025 Tariffs Edition: U.S. Vessel Policy, Panic in the Air, De minimis | April 8, 2025",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Tariffs & Vessel Policy: What’s Happening: The Current State as of Monday, April 7",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Cargoccino ☕ | March Madness meets unpredictable freight trends | March 25, 2025",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Is AI Really Solving Logistics Challenges? Practical Solutions for Efficiency and Compliance",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond Spreadsheets: AI as the Architect of Smarter Supply Chain Operations",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Capacity Is Back, Predictability Isn’t | Cargoccino 4.8.26",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "☕ Freight Is Spreading Out | Cargoccino 3.25.26",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "TPM26 Panel Recap: How Leading Importers Are Recovering Profits Hidden in Freight Invoices",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "☕ The Price of Doing Business | Cargoccino 2.10.26",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "BlueCargo at TPM26: Unlocking Profits Trapped in Your Supply Chain",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Alexandra Griffon on How AI Freight Auditing Is Redefining Accuracy for Shippers, Interview with SupplyChainBrain",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "IEEPA and Tariff Refunds: Preparing for Potential Reversals",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Supreme Court to Rule on U.S. Tariffs and Trade Authority",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Reciprocal Tariffs, Holiday Rates, Export fees | Cargoccino 8.12.25 Bond. Customs Bond",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Bond Collateral Pressure Is Rising: Contract Rate Accuracy Is Your Best Defense",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "CBP Implements New Reciprocal Tariffs August 7: What Importers Must File Under HTSUS 9903",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 10,000+ Logistics Professionals",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The 3 Hidden Tariff Traps Bleeding Manufacturers Dry | And the one effortless audit move that stops them all.",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "The 3 Hidden Tariff Traps Bleeding Manufacturers Dry | And the one effortless audit move that stops them all.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "The 3 Hidden Tariff Traps Bleeding Manufacturers Dry | And the one effortless audit move that stops them all.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "pass": 1
+   },
+   {
+    "quote": "This is the kind of decision that seems small to consumers but is highly instructive for operators: when a retailer built on a",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   },
+   {
+    "quote": "When categories dependent on China inputs wobble, some tenants seek temporary concessions or shorter pop‑up terms. Mall and strip‑center operators should expect more last‑minute space planning and co‑tenancy conversations.",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Prevent revenue leakage, accelerate AP/AR workflows, and improve customer invoicing accuracy",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Drayage Carriers & Brokers",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage real-time port & carrier data to optimize rates and prevent budget overruns.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Court Overturns FMC’s D&D Billing Limits: WSC Wins Right to Bill Motor Carriers (Sept. 23, 2025)",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Meet BlueCargo, a logistics startup focused on seaport terminals. The company was part of Y Combinator’s latest batch and recently raised a $3 million funding round from 1984 Ventures, Green Bay Ventures, Sound Ventures, Kima Ventures and others.",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Federal Motor Carrier Safety Administration (FMCSA)",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 1
+   },
+   {
+    "quote": "Court Overturns FMC’s D&D Billing Limits: WSC Wins Right to Bill Motor Carriers (Sept. 23, 2025)",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Meet BlueCargo, a logistics startup focused on seaport terminals. The company was part of Y Combinator’s latest batch and recently raised a $3 million funding round from 1984 Ventures, Green Bay Ventures, Sound Ventures, Kima Ventures and others.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Federal Motor Carrier Safety Administration (FMCSA)",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "pass": 1
+   },
+   {
+    "quote": "Court Overturns FMC’s D&D Billing Limits: WSC Wins Right to Bill Motor Carriers (Sept. 23, 2025)",
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "pass": 1
+   },
+   {
+    "quote": "Meet BlueCargo, a logistics startup focused on seaport terminals. The company was part of Y Combinator’s latest batch and recently raised a $3 million funding round from 1984 Ventures, Green Bay Ventures, Sound Ventures, Kima Ventures and others.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "pass": 1
+   },
+   {
+    "quote": "Federal Motor Carrier Safety Administration (FMCSA)",
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/company/career",
+    "pass": 1
+   },
+   {
+    "quote": "If Spirit trims fanfare to protect flow, other seasonal banners (harvest/holiday décor, party) will quietly adjust calendars, too. Watch for earlier in‑store resets and quicker sell‑through pushes on on‑time arrivals.",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   },
+   {
+    "quote": "multi‑port, multi‑carrier",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   },
+   {
+    "quote": "Spirit’s move is a pragmatic, operations‑first choice, and a reminder that in seasonal retail, grand openings don’t matter if the right boxes aren’t arriving as planned.",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "pass": 1
+   },
+   {
+    "quote": "The latest tariff deadline delay, pushing reciprocal trade measures to August 1, triggered an import spike that’s now forecasted to be the highest in over 18 months. Retailers rushed to get ahead of cost hikes. Ports braced. Carriers adjusted.",
+    "url": "https://www.bluecargo.io/post/freight-audit-urgency-what-the-july-import-surge-reveals-about-container-costs",
+    "pass": 1
+   },
+   {
+    "quote": "According to the latest Global Port Tracker, U.S. imports in July are expected to reach 2.36 million TEUs. But by October, that volume is expected to drop nearly 20% year-over-year. Carriers are already pulling capacity: a 6.2% reduction from Asia to the U.S. West Coast is scheduled for August.",
+    "url": "https://www.bluecargo.io/post/freight-audit-urgency-what-the-july-import-surge-reveals-about-container-costs",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/post/freight-audit-urgency-what-the-july-import-surge-reveals-about-container-costs",
+    "pass": 1
+   },
+   {
+    "quote": "Overcoming Barriers to AI Adoption",
+    "url": "https://www.bluecargo.io/post/is-ai-really-solving-logistics-challenges-practical-solutions-for-efficiency-and-compliance",
+    "pass": 1
+   },
+   {
+    "quote": "Topics for shippers, carriers and logistics providers about product & industry news.",
+    "url": "https://www.bluecargo.io/post/is-ai-really-solving-logistics-challenges-practical-solutions-for-efficiency-and-compliance",
+    "pass": 1
+   },
+   {
+    "quote": "BlueCargo Revenue 2024: $7.4M Est.",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo has not published its revenue. RocketReach puts it at about $7.4M a year (November 2024).",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo CEO & employees",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Alexandra Griffon is CEO of BlueCargo. BlueCargo had 37 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "What is BlueCargo's revenue?",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "RocketReach estimates BlueCargo's revenue at about",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BlueCargo have?",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "The platform serves a broad user base including trucking carriers, shippers, logistics providers, and finance teams, fostering multi-party financial transparency and collaboration across the supply chain[7].",
+    "url": "https://startupintros.com/orgs/bluecargo",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "1) Open an per diem invoice attached to any email..",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200006080",
+    "pass": 3
+   },
+   {
+    "quote": "3) Send your dispute email with BlueCargo's supporting evidence and pre-existing templates, to recoup those per diem fees.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200006080",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BlueCargo - Audit Your Freight Costs & Start Saving — BlueCargo is a freight audit and spend management platform for ocean, drayage and accessorial charges. Founded in 2018, we help shippers verify invoices against contracts and bring better data to every negotiation.",
+    "url": "https://www.bluecargo.io/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo | 港湾物流とD&Dコスト削減のためのAIプラットフォーム - T... — Aug 7, 2025 · 2018年にUCバークレー校出身の2人のデータサイエンスとAIの専門家によって設立されたBlueCargoは、港湾業務の「ブラックボックス」を解明するために作られました。",
+    "url": "https://www.toolmage.com/ja/tool/bluecargo/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo:AI活用による港湾コンテナ管理とデマレージ＆ディテンショ... — BlueCargoは、港湾ターミナルの業務効率化と可視化を実現する最先端のロジスティクスソフトウェアプラットフォームです。 独自のAI搭載予測アルゴリズムにより、コンテナ追跡、貨物請求書監査、デマレージ＆ディテンション費用の削減を自動化。",
+    "url": "https://moge.ai/ja/product/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo | Microsoft Marketplace — Recover as much as 75% of disputable per diem invoices, centralize all of your disputes in one tool, and reduce time spent processing your invoices by 95%. A purchase of a BlueCargo license is required to use this Add-in and can be purchased at BlueCargo.io",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200006080",
+    "pass": 3
+   },
+   {
+    "quote": "海外new things | 物流技术初创「BlueCargo」新一轮融资1100万美元，... — 据外媒TechCrunch报道，物流技术初创「BlueCargo」近期宣布完成1100万美元的新一轮融资，由Soma Capital和Left Lane Capital领投。",
+    "url": "https://www.36kr.com/p/2145114707003654",
+    "pass": 3
+   },
+   {
+    "quote": "Bluecargo — We use cookies and third-party analytics to monitor site traffic. They only load if you accept. To find out more, click here.",
+    "url": "https://erl.bluecargo.io/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo - Audit Your Freight Costs & Start Saving — BlueCargo is a freight audit and spend management platform for ocean, drayage and accessorial charges. We verify invoices against contracts and shipment activity, so finance, procurement and logistics teams pay what they agreed to and bring better data to every negotiation.",
+    "url": "https://www.bluecargo.io/company/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo - Audit Your Freight Costs & Start Saving — Founded in 2018, BlueCargo is the premier platform to monitor, forecast, and mitigate D&D charges at the port. We build software to help carriers, shippers, and logistics companies move equipment in and out of the port terminals faster.",
+    "url": "https://www.bluecargo.io/products/track",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo - Audit Your Freight Costs & Start Saving — BlueCargo was recognized for building a multi-scope transportation spend management platform for international shipping, grounded in freight audit and powered by AI.",
+    "url": "https://www.bluecargo.io/company/ressources",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo - Audit Your Freight Costs & Start Saving — We're constantly growing and looking for talented individuals to join our team in various fields. Currently, there are no job openings in this department. However, we encourage you to check back soon, as opportunities may arise in the future.",
+    "url": "https://www.bluecargo.io/company/career",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo 2026 Company Profile: Valuation, Funding ...BlueCargo Revenue 2024: $7.4M Est. - LATKABlueCargo: Funding, Team & Investors | Startup IntrosBlueCargo - 2025 Company Profile, Team, Funding & Competitors ...BlueCargo — Company Profile | The Company CheckBlueCargo (YC S18) – Company Insights & Financial Strength – 2026BlueCargo Stock Price, Funding, Valuation, Revenue ... — Information on va",
+    "url": "https://pitchbook.com/profiles/company/228746-44",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo Revenue 2024: $7.4M Est. - LATKA — Oct 30, 2026 · How many employees does BlueCargo have? BlueCargo had 37 employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with a workforce of 35 employees, the company generates approximately $7.4 million in annual revenue and has tracked over 15 million container events to date. The enterprise has raised $11 million in total funding from prominent venture capital firms including Soma Capital, Left Lane Capital, EXPA, and Cathexis Ventur",
+    "url": "https://startupintros.com/orgs/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo - 2025 Company Profile, Team, Funding & Competitors ...BlueCargo — Company Profile | The Company CheckBlueCargo (YC S18) – Company Insights & Financial Strength – 2026BlueCargo Stock Price, Funding, Valuation, Revenue ... — Sep 9, 2025 · BlueCargo has raised $15M in funding from investors like Y Combinator, Soma Capital and Left Lane. The company has 89 active competitors, including 11 f",
+    "url": "https://tracxn.com/d/companies/bluecargo/__fiXhWeMvFW1x0rRnY4oEEYMILuQzLLZNao1FB4j4baw",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo — Company Profile | The Company Check — Oct 17, 2026 · BlueCargo has raised $14.15 million across 3 funding rounds from investors including Soma Capital, Expa and Springtime Ventures. The company has 22 employees as of December 31, 2024.",
+    "url": "https://www.thecompanycheck.com/company/b/bluecargo/34lc2pgut318w95a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BlueCargo (@BlueCargo_) / Posts / X Innovative SaaS platform @BlueCargo_ crowned as SCV Solution Provider of the Year at the SupplyTech Breakthrough Awards. Their freight audit solution VOC hailed as a \"game-changer\".",
+    "url": "https://x.com/bluecargo_",
+    "pass": 3
+   },
+   {
+    "quote": "\"#bluecargo\" - Results on X | Live Posts & Updates Results for \"#bluecargo\" on X (Twitter). Find the latest posts, discussions, and updates about #bluecargo. 20 results found.",
+    "url": "https://x.com/hashtag/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to disrupt the supply chain game? BlueCargo's AI ... 🚀 Ready to disrupt the supply chain game? BlueCargo's AI-powered innovations are set to change the landscape. Akash Deshpande, Head of Engineering shares his insights: linkedin.com/pulse/unveilin… #SupplyChain #AIRevolution #BlueCargo #technology",
+    "url": "https://x.com/BlueCargo_/status/1691943741077241913",
+    "pass": 3
+   },
+   {
+    "quote": "IANA welcomes these Intermodal EXPO 2024 exhibitors ... IANA welcomes these Intermodal EXPO 2024 exhibitors BlackBerry Radar, @Blackberry, who will be at booth #535 BlueCargo, @BlueCargo_ who will be at booth #336 #ianaexpo #intermodal",
+    "url": "https://x.com/Intermodal/status/1788991894732828919",
+    "pass": 3
+   },
+   {
+    "quote": "BlueCargo (@BlueCargo_) / Posts / X Oct 25, 2021 · Innovative SaaS platform @BlueCargo_ crowned as SCV Solution Provider of the Year at the SupplyTech Breakthrough Awards. Their freight audit solution VOC hailed as a \"game-changer\".",
+    "url": "https://x.com/bluecargo_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BlueCargo - LinkedIn About us BlueCargo’s mission is to help people move goods from port to first-mile destination faster, more reliably, and more cost-effectively.",
+    "url": "https://www.linkedin.com/company/bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Alexandra Griffon - BlueCargo (YC S18) | LinkedInMarine Blue Cargo Pvt. Ltd | LinkedInAllys Ton - BlueCargo | LinkedInKim Andrews - BlueCargo | LinkedInLaura Theveniau - Co-Founder at BlueCargo (YC S18)- Building ...Head of GTM at BlueCargo — New York, NY | LinkedIn Jobs I am the co-founder and CEO of BlueCargo, a Y Combinator-backed company focused on… Marine Blue Cargo Pvt. Ltd | 704 followers o",
+    "url": "https://www.linkedin.com/in/alexandra-griffon-bluecargo",
+    "pass": 3
+   },
+   {
+    "quote": "Marine Blue Cargo Pvt. Ltd | LinkedIn Marine Blue Cargo Pvt. Ltd | 704 followers on LinkedIn. Delivering The Extra Mile ! | Formerly Known as Santafreight Logistic Solution",
+    "url": "https://in.linkedin.com/company/marine-blue-cargo",
+    "pass": 3
+   },
+   {
+    "quote": "Allys Ton - BlueCargo | LinkedInKim Andrews - BlueCargo | LinkedInLaura Theveniau - Co-Founder at BlueCargo (YC S18)- Building ...Head of GTM at BlueCargo — New York, NY | LinkedIn Jobs Experience: BlueCargo · Education: University of San Francisco · Location: United States · 500+ connections on LinkedIn. · Experience: BlueCargo · Location: Wharton · 500+ connections on LinkedIn. View Kim Andrews’",
+    "url": "https://www.linkedin.com/in/allyston",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bluecargo.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/company/ressources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/company/ressources?tab=success-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/company/ressources?tab=blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/pricing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bluecargo.io/company/career",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/post/when-the-countdown-gets-costly-what-spirit-halloweens-quiet-start-says-about-tariffs-and-timing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/post/freight-audit-urgency-what-the-july-import-surge-reveals-about-container-costs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluecargo.io/post/is-ai-really-solving-logistics-challenges-practical-solutions-for-efficiency-and-compliance",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.toolmage.com/ja/tool/bluecargo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/bluecargo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/wa200006080",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://erl.bluecargo.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bluerobotics.com/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jbl.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bluebridge.shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/228746-44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/bluecargo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/bluecargo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bluecargo/__fiXhWeMvFW1x0rRnY4oEEYMILuQzLLZNao1FB4j4baw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bluecargo_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/bluecargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BlueCargo_/status/1691943741077241913",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Intermodal/status/1788991894732828919",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bluecargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/alexandra-griffon-bluecargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/marine-blue-cargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/allyston",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bluecargo_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/bluecargo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bluecargo 日本 導入",
+   "results": [
+    "https://www.bluecargo.io/",
+    "https://www.toolmage.com/ja/tool/bluecargo/",
+    "https://moge.ai/ja/product/bluecargo",
+    "https://marketplace.microsoft.com/ja-jp/product/wa200006080",
+    "https://www.36kr.com/p/2145114707003654",
+    "https://bluecargo.jp/",
+    "https://president.jp/articles/-/122945"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bluecargo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://erl.bluecargo.io/",
+    "https://bluerobotics.com/distributors/",
+    "https://www.jbl.co.jp/",
+    "https://bluebridge.shop/",
+    "https://www.jal.co.jp/jp/ja/jalcargo/inter/",
+    "https://www.bluek.co.jp/",
+    "https://www.bluebluejapan.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bluecargo Japan",
+   "results": [
+    "https://www.bluecargo.io/",
+    "https://www.bluecargo.io/company/about-us",
+    "https://www.bluecargo.io/products/track",
+    "https://www.bluecargo.io/company/ressources",
+    "https://www.bluecargo.io/company/career",
+    "https://bluecargo.jp/",
+    "https://bluecargo.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bluecargo manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Bluecargo white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.teachable.com/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bluecargo founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/228746-44",
+    "https://getlatka.com/companies/bluecargo",
+    "https://startupintros.com/orgs/bluecargo",
+    "https://tracxn.com/d/companies/bluecargo/__fiXhWeMvFW1x0rRnY4oEEYMILuQzLLZNao1FB4j4baw",
+    "https://www.thecompanycheck.com/company/b/bluecargo/34lc2pgut318w95a7",
+    "https://compworth.com/company/bluecargo-yc-s18",
+    "https://www.cbinsights.com/company/bluecargo/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Bluecargo",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/akasakaakino",
+    "https://note.com/dashboard",
+    "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "https://note.com/sekhmet_games/n/nfd13c653dd14",
+    "https://note.com/suits_ceo/n/ne183d251323f",
+    "https://note.com/ochyai/n/n7a1dbd68c8fa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bluecargo",
+   "results": [
+    "https://x.com/bluecargo_",
+    "https://x.com/hashtag/bluecargo",
+    "https://x.com/BlueCargo_/status/1691943741077241913",
+    "https://x.com/Intermodal/status/1788991894732828919",
+    "https://x.com/BluewingsCargo",
+    "https://x.com/hashtag/demurrageanddetention",
+    "https://x.com/blueExofficial"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Bluecargo",
+   "results": [
+    "https://www.linkedin.com/company/bluecargo",
+    "https://www.linkedin.com/in/alexandra-griffon-bluecargo",
+    "https://in.linkedin.com/company/marine-blue-cargo",
+    "https://www.linkedin.com/in/allyston",
+    "https://www.linkedin.com/in/kimandrews",
+    "https://www.linkedin.com/in/laura-theveniau-bluecargo",
+    "https://www.linkedin.com/jobs/view/head-of-gtm-at-bluecargo-4483269890"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Bluecargo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Bluecargo note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.bluecargo.io/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.cbinsights.com/company/bluecargo/people",
+    "https://bluecargo.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bluecargo X 投稿",
+   "results": [
+    "https://x.com/bluecargo_",
+    "https://x.com/hashtag/bluecargo",
+    "https://www.bluecargo.io/",
+    "https://www.instagram.com/lebluecargo/",
+    "https://erl.bluecargo.io/",
+    "https://x.com/0x0blue3/status/2127341854991806529",
+    "https://bluecargo.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

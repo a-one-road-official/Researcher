@@ -1,0 +1,988 @@
+{
+ "name": "Culturebiosciences",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T06:51:20.469724+00:00",
+ "official_url": "https://www.culturebiosciences.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$20.6M",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Cell Culture Bioreactors | Bioprocess Development Solutions",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprocess development without the bottlenecks",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Culture’s cloud-connected bioreactors for cell culture experiments enable greater flexibility, removing obstacles that slow down your progress. With faster and more accurate answers to your most critical bioprocess questions, you can reduce time to market and stay ahead of the competition.",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Culture is a suite of products and services to",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprocess development in our lab, from your laptop. Design, monitor and analyze experiments from anywhere.",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The bioprocess management software in the cloud.",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Extending Bioprocess Development with Nexxys",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AAV9 Process Robustness Evaluation in Cloud-Native 250mL Bioreactors",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your bioprocess with Culture",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our newsletter and grow your insights with Culture. Smarter bioprocessing starts here.",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process characterization",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprocess modeling and simulation",
+    "url": "https://www.culturebiosciences.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplemental Bioreactor Capacity Accelerates Bioprocess Development",
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "No More “What Ifs” - How Nektar Takes the Guesswork Out of Scaling Bioprocesses",
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The Every Company™ Approaches Scaling Up By Scaling Down",
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "About Culture Biosciences | Bioprocessing Partner & Expert",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We’re innovating technology to eliminate the bottlenecks in bioprocessing.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Culture is revolutionizing upstream bioprocess development with cloud-native software that makes data accessible, contextualized, and actionable—unlocking the full potential of AI and machine learning in bioprocessing.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "With the goal of making bioprocess development as easy as possible, we designed ConsoleTM to be an intuitive way for scientists to design and analyze their experiments from the web.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our 250 mL bioreactor was designed for fed-batch microbial and fermentation processes. We manufactured and scaled out these reactors to accommodate a growing customer base of therapeutics and synthetic biology customers.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "After listening to our customers, we heard that their biggest need was material for process development. We launched our 5L reactors to enable large-batch material generation.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Building on the success of our 250mL and 5L bioreactors, Stratyx 250™ represents the next evolution in cloud-integrated bioprocessing, right in the hands of our users.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President, Finance",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Strategy & Corporate Development",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Principal at Northpond Ventures",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Investment Principal at Synthesis Capital",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Process Design Pioneer and former Senior Vice President, Technology and Innovation at KBI Pharma",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Vice President and Chief Technical Officer at Intellia Therapeutics, Inc.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our newsletter and grow your insights with Culture. Smarter bioprocessing starts here.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Process characterization",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprocess modeling and simulation",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We work across teams and with partners to combine expertise, share ideas, and drive innovation — delivering impactful solutions that improve lives.",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Everything we do at Culture is in the pursuit of excellence, but it doesn’t hurt to have fun along the way. Between bioreactor runs and product launches, we’re all about finding new ways to become closer as a team, whether that’s weekly themed happy hours, off-site company events, and catching up during meals at our communal cafeteria.",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your bioprocess with Culture",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our newsletter and grow your insights with Culture. Smarter bioprocessing starts here.",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Process characterization",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprocess modeling and simulation",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The Every Company™ Approaches Scaling Up By Scaling Down",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Ranjan Patnaik, PhD, the Chief Technology Officer at The EVERY Company, sat down with us to discuss his experience with scaling up fermentation processes.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Throughout all of these experiences, I came to fervently believe that the key to scaling up bioprocesses successfully is to approach scale-down work differently.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Using the “scale-down to scale-up” approach requires running a lot more bench-scale fermentations in the short term to ultimately shorten your speed to market by mitigating scale-up risks in the long term.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Culture: Is this a different approach to strain engineering, or to bioprocess development?",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "How far can you “scale-down” with this approach to scale-up? In other words, could you take this approach with a microtiter plate assay or microbioreactor?",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": ": In my experience, the only way you could use something of that scale is with an extremely well characterized process and a lot of knowledge about the specific production tank you plan to use. Even then, it is still difficult and would require a lot of internal resources and time to build the scale-down model.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Culture: What have been the biggest challenges for EVERY in terms of bioprocess development and scale-up?",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "On top of the baseline throughput needed to use this approach, our strain engineering platform has been incredible at generating new strains to test. We’ve produced so many more microbes than we have the ability to test in-house in bioreactors, which was historically a bottleneck that Culture has since alleviated.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": ": We continue to focus on our goal of replacing animal-derived proteins with sustainable, nature-identical, fermentation-derived proteins. Beyond egg proteins, we are leveraging our synthetic biology and fermentation expertise to make other proteins that cost less and function exactly the same as their animal-derived counterparts. Our work with Culture will help us do this even faster.",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "#1 Product of the Day",
+    "url": "https://moge.ai/ja/product/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Clara Foods™ Approaches Scaling Up by Scaling Down",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We specialise in automated process components and solutions to enable gripping, lifting and moving applications.",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Seven Bridges is the biomedical data analysis company accelerating breakthroughs in genomics research for cancer, drug development, and precision medicine. Thousands of researchers in government, biotech, pharmaceutical, and academic labs …",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2021",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Resources | Culture Biosciences | Case Study",
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Culture: In your years of experience with industrial biomanufacturing, what would you say is the greatest lesson that you have learned?",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "I edited a book on this topic based on my years of experience doing this work, with contributions from colleagues who also tackled this challenge in industrial biomanufacturing:",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering Complex Phenotypes in Industrial Strains",
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "pass": 1
+   },
+   {
+    "quote": "Tinctorium - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "What does it mean to be a part of the Culture Team?",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Think you’d fit right in? Check out our open positions and apply to become a part of our growing team.",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences Revenue 2024: $3M Est., $20.6M Raised",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences revenue",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences has not published its revenue. GetLatka estimates it at about $3M a year (October 2024).",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences CEO, founders & employees",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Will Patrick founded Culture Biosciences in 2016 and runs it as CEO. Culture Biosciences had 93 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "What is Culture Biosciences' revenue?",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Culture Biosciences' revenue at about",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Culture Biosciences have?",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/culture-biosciences/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/culture-biosciences/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "特にメディアやマーケティング代理店のユーザーが、データサイエンスの専門知識なしに、自然言語チャットを通じてデータを接続し、機械学習モデルを構築し、インサイトを生成することを可能にします",
+    "url": "https://www.toolmage.com/ja/tool/culture-biosciences/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Culture Biosciences | プロセス開発のためのAI駆動型クラウドバイオ... — Aug 14, 2025 · 料金プラン Culture Biosciencesはサービスベースのモデルで運営されています。 料金は、バイオリアクターの実行回数、実験期間、必要な分析サポートのレベルなど、プロジェクトの範囲と規模に基づいてカスタマイズされます。",
+    "url": "https://www.toolmage.com/ja/tool/culture-biosciences/",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences:バイオプロセス開発を加速するために、細胞培養... — Culture Biosciencesは、自動化されたバイオリアクターとクラウドベースのソフトウェアを統合し、遠隔実験制御とデータ分析を可能にするデジタルバイオ製造プラットフォームを提供しています。",
+    "url": "https://moge.ai/ja/product/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "「細胞培養の救世主」、クラウドで培養を受託する米企業Culture Biosc... — Jan 26, 2021 · つまり、Culture Biosciencesで実施した実験結果は、顧客が実施したものと一致し、同社のクラウドバイオリアクターを使うことによる再現性・スケーラビリティが実証されたことになる。",
+    "url": "https://foodtech-japan.com/2021/01/26/culture-biosciences/",
+    "pass": 3
+   },
+   {
+    "quote": "「バイオ業界のクラウド」、米Culture Biosciencesが15億円調達Culture Biosciencesの資金調達・投資家情報 | 海外スタートアップ | ...Culture Biosciences - Foovo -フードテックニュースの専門メディア- — Mar 12, 2020 · 米サンフランシスコに本拠を置くバイオテクノロジーベンチャー、カルチャー・バイオサイエンシズ（Culture Biosciences）が、シリーズAの資金調達ラウンドで1500万ドル（約15億円）を集めた。 会社概要 Culture Biosciencesは、クラウド接続型バイオリアクター（培養装置）とクラウドソフトウェアを統合し、バイオプロセスの研究開発・スケールアップをデジタル化・遠隔化・自動化する米国のバイオテクノロジー企業である。 Jan 26, 2021 · Culture Bio",
+    "url": "https://forbesjapan.com/articles/detail/32872",
+    "pass": 3
+   },
+   {
+    "quote": "Contact | Culture Biosciences — Get in touch with Culture’s sales team to begin your journey to optimized bioprocess development.",
+    "url": "https://www.culturebiosciences.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "About Culture Biosciences | Bioprocessing Partner & Expert — Culture Biosciences partners with companies as a bioreactor expert, advancing bio culture and upstream innovation with bioreactor systems.",
+    "url": "https://www.culturebiosciences.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Stratyx™ Laboratory Bioreactor System | Upstream Bioprocess — Stratyx is Culture Biosciences’ next-generation bioreactor platform, designed for flexibility, automation, and remote collaboration. It integrates modular hardware with cloud-native software to support scalable, data-driven bioprocess development.",
+    "url": "https://www.culturebiosciences.com/stratyx",
+    "pass": 3
+   },
+   {
+    "quote": "Careers | Culture Biosciences — Check out our open positions and apply to become a part of our growing team. Everything we do at Culture is in the pursuit of excellence, but it doesn’t hurt to have fun along the way.",
+    "url": "https://www.culturebiosciences.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "11 Culture Biosciences Case Studies, Success Stories ... — Narrow down 11 case studies by company size & industry to find out how Culture Biosciences works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences B2B Case Studies & Customer Successes — See how Culture Biosciences solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Resources | Culture Biosciences | Case Study — Dec 3, 2024 · Case Study | Check out company announcements, product updates, blog posts, and recent press from Culture.",
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences Case Study: The EVERY Company – The EVERY ... — The EVERY Company (Food and Beverage Manufacturing) partnered with Culture Biosciences (Biotechnology Research) to solve key challenges. \"The EVERY Company approach scaling up by scaling down\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/culture-biosciences/case-study/the-every-company-approach-scaling-up-by-scaling-down",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Supplemental Bioreactor Capacity at Culture ... — Bioreactor systems offer unparalleled control over parameters for process development and screenings. This level of control allows the results of high throughput reactors, like the proprietary Culture Biosciences 250 mL Cloud Bioreactor system, to be predictive of large reactor systems from 1L to 50,000 L. Downscaled experiments allow hi",
+    "url": "https://assets-global.website-files.com/656e05c38e093c7412f41973/65f30b7a70d6e2a6e05a80b0_Culture+Case+Study+Supplemental+Bioreactor+Capacity.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences – Revenue Estimate & Market Landscape – 2026 — Revenue, valuation, and funding figures for Culture Biosciences are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences Revenue 2024: $3M Est., $20.6M Raised - LATKA — Oct 17, 2024 · Culture Biosciences 2024 estimated revenue: $3M (up from $1.3M in 2023). Total funding: $20.6M across 3 rounds. 93 employees. Updated Oct 17, 2024.",
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences - 2026 Company Profile, Team, Funding ... — Apr 15, 2026 · Culture Biosciences is a series C company based in San Francisco (United States), founded in 2016 by Matt Ball and Will Patrick. It operates as a Provider of biomanufacturing hardware and software tools for research purposes. Culture Biosciences has raised $107M in funding from investors like Y Combinator, Cultivian San",
+    "url": "https://tracxn.com/d/companies/culturebiosciences/__NMQRCbBmJDn1jaT8FFzwLjhTrjtK-61v9rd07jRG1po",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences Stock Price, Funding, Valuation, Revenue ... — Dec 16, 2025 · See Culture Biosciences funding rounds, investors, investments, exits and more. Evaluate their financials based on Culture Biosciences's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/culture-biosciences/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences 2026 Company Profile: Valuation, Funding ...Culture Biosciences Revenue: Annual, Quarterly, and Historic ...Culture Biosciences: Revenue, Competitors, Alternatives — Information on valuation, funding, cap tables, investors, and executives for Culture Biosciences. Use the PitchBook Platform to explore the full profile. Zippia gives an in-depth look into the details of Culture Bi",
+    "url": "https://pitchbook.com/profiles/company/227460-97",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Satshabad Khalsa (@Satshabad) / Posts / X Find out why Satshabad Khalsa, after interviewing for 40 different software engineering roles, chose to join Culture Biosciences.",
+    "url": "https://x.com/Satshabad",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Culture Biosciences - LinkedIn Culture Biosciences | 12,464 followers on LinkedIn. Grow Smarter with Culture | Culture is your bioreactor lab, in the cloud.",
+    "url": "https://www.linkedin.com/company/culture-biosciences",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Williams - Culture Biosciences | LinkedInCulture Biosciences: Jobs | LinkedInBabu Sivaraman - Tanjore Holdings LLC | LinkedInWill Patrick - X, The Moonshot Factory | LinkedInChristopher H. - Culture Biosciences | LinkedInJean-Marc Guedon - Technical Product Lead for New ... - LinkedIn Experience: Culture Biosciences · Education: The University of Texas at Austin · Location: San Francisco Bay",
+    "url": "https://www.linkedin.com/in/chris-williams-400b0810",
+    "pass": 3
+   },
+   {
+    "quote": "Culture Biosciences: Jobs | LinkedIn Culture Biosciences | 12,469 followers on LinkedIn. Grow Smarter with Culture | Culture is your bioreactor lab, in the cloud.",
+    "url": "https://www.linkedin.com/company/culture-biosciences/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Babu Sivaraman - Tanjore Holdings LLC | LinkedInWill Patrick - X, The Moonshot Factory | LinkedInChristopher H. - Culture Biosciences | LinkedInJean-Marc Guedon - Technical Product Lead for New ... - LinkedIn · Experience: Tanjore Holdings LLC · Location: San Francisco Bay Area · 500+ connections on LinkedIn. View Babu Sivaraman’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/babusivaraman",
+    "pass": 3
+   },
+   {
+    "quote": "#culturebiosciences #bioprocessing #leadership | Culture ... With over 20 years of biotech leadership experience, including roles at Cytek Biosciences, Thermo Fisher Scientific, and Bayer, Chris is set to lead Culture Biosciences into our next phase of...",
+    "url": "https://www.linkedin.com/posts/culture-biosciences_culturebiosciences-bioprocessing-leadership-activity-7245124249705746433-bVtF",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Culture Biosciences | South San Francisco CA - FacebookFacebook\"Culture Biosciences is truly... - Culture Biosciences | FacebookAn interview with Culture's CTO and... - Culture Biosciences ...Introducing our new feature,... - Culture Biosciences | FacebookIn case you missed it, Culture was... - Culture BiosciencesHaven't had a chance to come tour our lab and see our ... Sep 28, 2022 · Watch this #",
+    "url": "https://www.facebook.com/culturebiosci/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing our new feature,... - Culture Biosciences | Facebook Introducing our new feature, Workspaces! With Workspaces, get faster insights from your bioprocess data and share them easily with your team. See how it works in this video. For a live demo, get in touch with our team: go.culturebiosciences.com/get-a-demo #biomanufacturing#bioprocessing",
+    "url": "https://www.facebook.com/culturebiosci/posts/929342310943100/",
+    "pass": 3
+   },
+   {
+    "quote": "Haven't had a chance to come tour our lab and see our ... Jun 19, 2019 · Check out this new video to learn more about what we're building. https://go.culturebiosciences.com/reactor-video | Haven't had a chance to come tour our lab and see our reactors in person?",
+    "url": "https://www.facebook.com/culturebiosci/videos/354833338511621/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.culturebiosciences.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/resources/tag/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/resources/the-every-company-tm-approaches-scaling-up-by-scaling-down",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.culturebiosciences.com/hubfs/2026_Culture%20Biosciences/Logos/Culture%20Logo%20black.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/hubfs/2026_Culture%20Biosciences/Logos/Culture%20Logo%20white.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/hubfs/2026_Culture%20Biosciences/Logos/Culture%20Logo%20black.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.culturebiosciences.com/hs-fs/hubfs/2026_Culture%20Biosciences/Logos/northpond-ventures.webp?width=452&height=254&name=northpond-ventures.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.toolmage.com/ja/tool/culture-biosciences/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/culture-biosciences",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://foodtech-japan.com/2021/01/26/culture-biosciences/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clea-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cusabio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/culture-biosciences",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/culture-biosciences/case-study/the-every-company-approach-scaling-up-by-scaling-down",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/culture-biosciences",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/culture-biosciences",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/culturebiosciences/__NMQRCbBmJDn1jaT8FFzwLjhTrjtK-61v9rd07jRG1po",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/culture-biosciences/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Satshabad",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/culture-biosciences",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chris-williams-400b0810",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/culture-biosciences/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/babusivaraman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/culturebiosci/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/culturebiosci/posts/929342310943100/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/culturebiosci/videos/354833338511621/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/culture-biosciences_culturebiosciences-bioprocessing-leadership-activity-7245124249705746433-bVtF",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Culturebiosciences 日本 導入",
+   "results": [
+    "https://www.culturebiosciences.com/",
+    "https://www.toolmage.com/ja/tool/culture-biosciences/",
+    "https://moge.ai/ja/product/culture-biosciences",
+    "https://foodtech-japan.com/2021/01/26/culture-biosciences/",
+    "https://forbesjapan.com/articles/detail/32872",
+    "https://www.firstcvc.jp/global/culturebiosciences.com",
+    "https://foodtech-japan.com/tag/culture-biosciences/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.culturebiosciences.com/",
+    "https://www.culturebiosciences.com/contact",
+    "https://www.clea-japan.com/",
+    "https://www.cusabio.com/",
+    "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "https://www.ventureradar.com/organisation/Culture+Biosciences/d77ad665-56d5-4538-ae26-335edbdc8a19",
+    "https://www.ucbjapan.com/about-ucb/summary"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences Japan",
+   "results": [
+    "https://www.culturebiosciences.com/",
+    "https://www.culturebiosciences.com/about",
+    "https://www.culturebiosciences.com/contact",
+    "https://www.culturebiosciences.com/stratyx",
+    "https://www.culturebiosciences.com/careers",
+    "https://jp.linkedin.com/company/culture-biosciences",
+    "https://www.culturebiosciences.com/applications/protein-therapeutics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences manufacturing customer case study",
+   "results": [
+    "https://www.featuredcustomers.com/vendor/culture-biosciences/case-studies",
+    "https://www.casestudies.com/company/culture-biosciences",
+    "https://www.culturebiosciences.com/resources/tag/case-study",
+    "https://www.casestudies.com/company/culture-biosciences/case-study/the-every-company-approach-scaling-up-by-scaling-down",
+    "https://assets-global.website-files.com/656e05c38e093c7412f41973/65f30b7a70d6e2a6e05a80b0_Culture+Case+Study+Supplemental+Bioreactor+Capacity.pdf",
+    "https://www.scispot.com/customers/culture-biosciences-story",
+    "https://www.culturebiosciences.com/resources?tag=Case+Study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.culturebiosciences.com/resources"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/culture-biosciences",
+    "https://getlatka.com/companies/culture-biosciences",
+    "https://tracxn.com/d/companies/culturebiosciences/__NMQRCbBmJDn1jaT8FFzwLjhTrjtK-61v9rd07jRG1po",
+    "https://www.cbinsights.com/company/culture-biosciences/financials",
+    "https://pitchbook.com/profiles/company/227460-97",
+    "https://www.zippia.com/culture-biosciences-careers-1414907/revenue/",
+    "https://growjo.com/company/Culture_Biosciences"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Culturebiosciences",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/ikedanob",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/jpreportocean/n/na9846adb2919?hl=en",
+    "https://note.com/srt_taka/n/nff6c2d40c11b",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Culturebiosciences",
+   "results": [
+    "https://x.com/akoyabio",
+    "https://x.com/ams_bio",
+    "https://x.com/lifebiosciences",
+    "https://x.com/Satshabad",
+    "https://x.com/colossal",
+    "https://x.com/sendabioscience/status/1383064729938227207",
+    "https://x.com/neurocrine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Culturebiosciences",
+   "results": [
+    "https://www.linkedin.com/company/culture-biosciences",
+    "https://www.linkedin.com/in/chris-williams-400b0810",
+    "https://www.linkedin.com/company/culture-biosciences/jobs",
+    "https://www.linkedin.com/in/babusivaraman",
+    "https://www.linkedin.com/in/wgpatrick",
+    "https://www.linkedin.com/in/christopher-horner-phd",
+    "https://www.linkedin.com/in/jean-marc-guedon-bb57068a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Culturebiosciences",
+   "results": [
+    "https://www.facebook.com/culturebiosci/",
+    "https://www.facebook.com/culturebiosci/posts/929342310943100/",
+    "https://www.facebook.com/culturebiosci/videos/354833338511621/",
+    "https://www.facebook.com/culturebiosciences/",
+    "https://www.facebook.com/culturebiosci/posts/culture-biosciences-is-truly-transforming-the-way-that-upstream-process-developm/593334001210601/",
+    "https://www.facebook.com/culturebiosci/posts/an-interview-with-cultures-cto-and-cofounder-matt-ball-about-how-we-built-our-cl/777213219489344/",
+    "https://www.facebook.com/culturebiosci/posts/911119492765382/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences note 社長",
+   "results": [
+    "https://www.linkedin.com/posts/culture-biosciences_culturebiosciences-bioprocessing-leadership-activity-7245124249705746433-bVtF",
+    "https://www.culturebiosciences.com/",
+    "https://www.culturebiosciences.com/about",
+    "https://www.theofficialboard.com/org-chart/culture-biosciences",
+    "https://www.cbinsights.com/company/culture-biosciences/people",
+    "https://investorshangout.com/culture-biosciences-welcomes-chris-williams-as-ceo-for-growth-42990-/",
+    "https://www.linkedin.com/in/chris-williams-400b0810"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Culturebiosciences X 投稿",
+   "results": [
+    "https://www.culturebiosciences.com/",
+    "https://x.com/culturebiosci",
+    "https://www.culturebiosciences.com/resources",
+    "https://help.culturebiosciences.com/",
+    "https://help.culturebiosciences.com/en/articles/14710590-chatdoe",
+    "https://console.culturebiosciences.com/",
+    "https://console.culturebiosciences.com/experiments"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

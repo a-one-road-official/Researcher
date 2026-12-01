@@ -1,0 +1,1530 @@
+{
+ "name": "Parallel",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T06:45:14.018116+00:00",
+ "official_url": "https://parallel.bio",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "More than 95% of drugs that pass animal testing fail in human trials. A single new drug takes about $2.6 billion and 12.5 years to develop, and most of that effort goes to drug candidates that were doomed from the start to fail in real human patients.",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "The result: 95% of drugs that work in animals fail in human trials, and the AI models built on those data will have the same rate of failure. Every year pharma places the same bets, drug prices rise another 10%, and countless diseases remain untreated.",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "Prospective validation in a clinical trial",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve re-written the entire process of drug discovery, using our maps of human biology to go from disease target discovery to IND in a fraction of the time and cost",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "Accurate maps of human biology unlock personalized insights and patient stratification in ways never previously possible",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "Drug development has a gambling problem",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Engineering at a stealth AI startup (evals, agent harnesses, model training) · Co-founder & CTO, MightySignal, acquired by Instacart · Apple",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Vice Chair of Research, Professor of Biological Data Science, Stanford",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor and Vice-Chair, Department of Immunology & Microbiology, Scripps Research",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor and CSO, La Jolla Institute for Allergy and Immunology",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Former Director of BARDA (U.S. HHS), former CEO of the Rockefeller Foundation’s Pandemic Prevention Institute",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "We’re hiring across the company: scientists to grow organoids and run experiments, engineers to automate them, and AI researchers to train models on the data.",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Skip to primary navigation",
+    "url": "https://jp.learn.corel.com/volume-licensing/parallels-ras-intro-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Skip to primary sidebar",
+    "url": "https://jp.learn.corel.com/volume-licensing/parallels-ras-intro-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "ゼロデータ保持などはEnterpriseで相談します",
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Search API・Contents API・Agent API・Monitors APIを備え、自然言語での検索、ページ本文やhighlightsの抽出、構造化出力つきのディープリサーチをAPIで提供する",
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arm Pro 版の Windows 11",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "および Enterprise を実行するソリューションとして Microsoft 社に",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Access、Visio、Project、Publisher などが含まれます",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "グラフィックスやリソースを大量に使用するアプリケーション、高負荷、複数の仮想マシンを実行する Pro Edition の真価をぜえひご自身でご体験ください",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.parallels.com/products/desktop/resources/",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallels Desktop Pro Edition とは？",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallels Desktop Pro Edition では、慣れ親しんだすべての人気機能に加え、追加機能をご利用いただけます",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに高性能 — Parallels Desktop Pro Edition では、仮想マシンの処理能力が強化されています",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallels Desktop Pro Edition の詳細についてはこちらをご覧ください",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallels Desktop for Mac を Windows 11 Pro および Enterprise エディションの Arm バージョンと併用する場合",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Apple シリコン搭載の Mac コンピューターで Windows 11 Pro または Enterprise を Parallels Desktop と併用する場合、制限や既知の問題はありますか？",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of Penguin's Parallel Text series, the book emphasizes practical language acquisition through authentic literary texts, complete with introductions, glossaries, and contextual notes to support comprehension and vocabulary building.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This collection serves as an ideal entry point for non-native speakers to engage with post-war Japanese prose, highlighting the richness of the language's literary tradition.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to the 2011 Japanese edition, the last major updates to the series occurred over 40 years earlier, with little expansion beyond European languages until the relaunch of the \"New Penguin Parallel Text\" line in the late 1990s, which refreshed content for existing languages before introducing non-European ones like Japanese.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "employs a bilingual parallel text layout designed to support language learners by presenting the original Japanese text in vertical format on the right-hand page and the corresponding English translation on the facing left-hand page.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This side-by-side arrangement enables readers to alternate between the source language and its rendition without flipping pages extensively, promoting direct comparison of linguistic structures and nuances.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "The volume spans 272 pages and features eight short stories of varying lengths, each followed by editorial notes that provide explanations for difficult vocabulary, cultural references, and idiomatic expressions to enhance understanding without requiring external dictionaries.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "An introduction by editor Michael Emmerich precedes the stories, offering context on contemporary Japanese literature and guidance for readers.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike some beginner-oriented texts, this edition does not include furigana readings over kanji or romaji romanization, positioning it as suitable for intermediate to advanced learners seeking immersive practice.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "No comprehensive glossary is provided, though the per-story annotations serve a similar function for key terms and concepts.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "The following table presents the complete table of contents in order of appearance, including brief synopses highlighting key plot elements, original Japanese publication details where available, and notes on first English appearances.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "A divorced mother and her young son form an unlikely bond with a group of mute street performers during a chance urban encounter, exploring quiet human connections. Previously translated but revised here.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "A reclusive teacher discovers a hidden community of anthropomorphic moles living beneath his house, leading to philosophical musings on isolation and coexistence in an absurd, speculative world. Previously translated.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Banana Yoshimoto, born Mahoko Yoshimoto in 1964, rose to prominence as a voice for Japan's post-bubble generation through her poignant depictions of youth, grief, and emotional healing.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Through widespread translations—Murakami's works alone have been rendered into over 50 languages—these established writers have profoundly shaped international views of Japanese literature, bridging cultural gaps and highlighting themes of modernity and introspection that resonate beyond Japan.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Their presence in this parallel text anthology amplifies this influence, making their voices accessible to language learners and global audiences alike.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "(1987), transitioning to prose and essays that blend introspective lyricism with everyday realism. She received the Gendaishi Hanatsubaki Prize in 1997 for her poetry volume",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "and the Kodansha Essay Prize in 2001 for",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "—winning the Gunzo New Writers' Prize—quickly rose through provocative works addressing societal fringes, culminating in the prestigious Akutagawa Prize in 2004 for",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "(Once Upon a Swing), gained acclaim for rural-inflected tales that evoke Kyoto's historic textures alongside contemporary ennui; he won the Joji Tsubota Literature Prize in 2003 for",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": ". Often published via regional or independent houses, Ishii's work emphasizes quiet introspection and local folklore, reflected in his story \"Where the Bowling Pins Stand,\" which focuses on fleeting human connections. As one of the anthology's younger contributors, he represents innovative blends of tradition and modernity, potentially broadening global interest in non-Tokyo-centric narratives.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Narrative perspectives vary significantly across the collection, enhancing its breadth; for instance, first-person introspection dominates in pieces like Yoshimoto's, fostering personal vulnerability, while third-person approaches in stories such as Yūko Tsushima's \"The Silent Traders\" allow for broader ensemble depictions of social dynamics and quiet alienation.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This stylistic heterogeneity serves language learners by accommodating varied reading proficiencies: simpler dialogues and direct prose in select stories facilitate intermediate access, while intricate symbolism and structural innovations in others challenge advanced readers to engage deeply with linguistic and literary subtleties.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Overall, the volume's deliberate blend of forms underscores the vitality of modern Japanese short fiction, offering a multifaceted entry point into its expressive possibilities.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Emmerich, then an assistant professor of East Asian languages and cultural studies at the University of California, Santa Barbara, served as the lead editor for",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": ", curating a selection of eight contemporary stories to balance genres such as fantasy and science fiction while providing educational insights into Japanese attitudes and culture for language learners at various levels.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Cost-Effective Manufacturing with Parallel Processing | Elfonze",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Implementing Parallel Processing in Manufacturing Operations",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Our client, a mid-sized manufacturing company, faced challenges in maintaining efficiency and productivity while scaling their operations. They required a solution that would streamline their processes, reduce costs, and be flexible enough to adapt to varying production demands.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "To address these challenges, we introduced a comprehensive solution focused on enabling parallel processing in their manufacturing operations.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "The new system was designed to enable the simultaneous processing of different manufacturing operations. This was achieved by integrating advanced scheduling and resource allocation tools that allowed multiple processes to run concurrently.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Outcome: By reducing cycle times and increasing throughput, the company experienced a significant boost in productivity. The streamlined process minimized downtime and optimized the use of resources, leading to enhanced operational efficiency.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "The solution was built with scalability in mind, allowing it to accommodate varying scales of operations. This involved incorporating modular components that could be easily scaled up or down based on production demands.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Outcome: The flexibility of the system made it suitable for the client's growing needs. As production demands fluctuated, the company could seamlessly adjust their operations without incurring significant additional costs or experiencing disruptions.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We're working with numerous companies at the forefront of AI and biology, including five Fortune 500 companies.",
+    "url": "https://www.parallel.bio/",
+    "pass": 1
+   },
+   {
+    "quote": "Trained in the lab that invented the first organoid · Commercialized organoids into a fully automated platform at System1 Biosciences, generating multimodal datasets for ML-driven target discovery that Genentech acquired",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Engineering at a stealth AI startup (evals, agent harnesses, model training) · Co-founder & CTO, MightySignal, acquired by Instacart · Apple",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "As part of Penguin's Parallel Text series, the book emphasizes practical language acquisition through authentic literary texts, complete with introductions, glossaries, and contextual notes to support comprehension and vocabulary building.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Spanning 272 pages in paperback format (ISBN 9780143118336), it balances readability with cultural depth, offering stories that range from introspective narratives to explorations of everyday life in Japan.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "in 1966, each featuring carefully selected narratives accompanied by glossaries and explanatory notes to support intermediate learners.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This side-by-side arrangement enables readers to alternate between the source language and its rendition without flipping pages extensively, promoting direct comparison of linguistic structures and nuances.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "The design emphasizes literary enjoyment alongside pedagogical value, with the parallel format accommodating a diversity of narrative styles across the selected works.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "A meta-fictional reflection where a narrator recounts a childhood anecdote of a boy explaining his love for a girl by comparing it to the distant, evocative sound of a nighttime train whistle, underscoring fiction's emotional resonance. This piece is a first English translation.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "A housewife encounters bizarre disruptions in her routine when reality begins to warp around her home, blending domestic life with surreal intrusions. First English translation.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": ", which sold over 10 million copies worldwide and marked his transition from experimental fiction to more accessible narratives, cementing his status in modern Japanese literature.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": ". Often published via regional or independent houses, Ishii's work emphasizes quiet introspection and local folklore, reflected in his story \"Where the Bowling Pins Stand,\" which focuses on fleeting human connections. As one of the anthology's younger contributors, he represents innovative blends of tradition and modernity, potentially broadening global interest in non-Tokyo-centric narratives.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Narrative perspectives vary significantly across the collection, enhancing its breadth; for instance, first-person introspection dominates in pieces like Yoshimoto's, fostering personal vulnerability, while third-person approaches in stories such as Yūko Tsushima's \"The Silent Traders\" allow for broader ensemble depictions of social dynamics and quiet alienation.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Annotations were developed as an integral part of the compilation, incorporating cultural explanations, vocabulary aids, and literary context to enhance comprehension without revealing plot spoilers, ensuring the notes support learners' engagement with the material.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Similarly, community college libraries, such as Waubonsee Community College's Japanese studies guide, recommend it for coursework, noting its role in building reading skills via contemporary narratives.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Our link acquisition team leverages our relationships with publishers to earn high DR backlinks while creating content customers love.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How we grew a partner agency with $1.2M/yr worth of New Recurring SEO Revenue",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With the right business model and our experts working as their backend support, the agency was able to transition from being a business consultancy to a full-service digital provider, achieving record-breaking revenue and profitability. Find out how we provided them with the arsenal to grow their business.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The perks of hiring a professional SEO firm are abundant. One, it’ll help you reach a wider audience via numerous SEO marketing strategies. Two, you’ll be able to establish and retain a long-term relationship with your customers for higher revenue. Three, the optimization is trackable, meaning the firm will make changes in response to major search engine updates.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "An excellent couplet incorporating names is the one sent by a guest when Xu Baichuan and Mao Furong were married:",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In youth, one does not care, fleeting time is like an arrow, drifting along without realizing the seasons have changed.",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Directed strategy for Stanford’s Institute for Immunity, Transplantation and Infection: 150+ faculty studying human immunology, a $100M+ research portfolio",
+    "url": "https://www.parallel.bio/about",
+    "pass": 1
+   },
+   {
+    "quote": "Cost-Effective Manufacturing with Parallel Processing | Elfonze",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Implementing Parallel Processing in Manufacturing Operations",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Our client, a mid-sized manufacturing company, faced challenges in maintaining efficiency and productivity while scaling their operations. They required a solution that would streamline their processes, reduce costs, and be flexible enough to adapt to varying production demands.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "To address these challenges, we introduced a comprehensive solution focused on enabling parallel processing in their manufacturing operations.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "The new system was designed to enable the simultaneous processing of different manufacturing operations. This was achieved by integrating advanced scheduling and resource allocation tools that allowed multiple processes to run concurrently.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Digitizing the Manufacturing Value Stream for End-to-End Order Visibility | Parallel Minds",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Case Study",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   },
+   {
+    "quote": "Digitizing the Manufacturing Value Stream for End-to-End Order Visibility",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   },
+   {
+    "quote": "A global manufacturer needed a single view of order execution across sales, finance, engineering, procurement, quality, production, inspection, packing and shipping. Parallel Minds built a governed workflow and dashboard layer over the full order-to-delivery process.",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "公式サイトは英語で、日本語対応は確認できていません",
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の情報源での検索品質は、自社の用途で試してから判断するのが安全です",
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Short Stories in Japanese: New Penguin Parallel Text — Grokipedia",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Short Stories in Japanese: New Penguin Parallel Text",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "is a bilingual anthology of contemporary Japanese fiction, edited by Michael Emmerich and first published by Penguin Books in the United States on May 31, 2011 (UK edition October 27, 2011).",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Spanning 272 pages in paperback format (ISBN 9780143118336), it balances readability with cultural depth, offering stories that range from introspective narratives to explorations of everyday life in Japan.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This collection serves as an ideal entry point for non-native speakers to engage with post-war Japanese prose, highlighting the richness of the language's literary tradition.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to the 2011 Japanese edition, the last major updates to the series occurred over 40 years earlier, with little expansion beyond European languages until the relaunch of the \"New Penguin Parallel Text\" line in the late 1990s, which refreshed content for existing languages before introducing non-European ones like Japanese.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "New Penguin Parallel Text: Short Stories in Japanese",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative was spearheaded by Penguin Classics, which commissioned the volume under the editorship of Michael Emmerich to address the surge in global interest in contemporary Japanese fiction among English-speaking audiences, particularly those studying the language.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "employs a bilingual parallel text layout designed to support language learners by presenting the original Japanese text in vertical format on the right-hand page and the corresponding English translation on the facing left-hand page.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "An introduction by editor Michael Emmerich precedes the stories, offering context on contemporary Japanese literature and guidance for readers.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "The following table presents the complete table of contents in order of appearance, including brief synopses highlighting key plot elements, original Japanese publication details where available, and notes on first English appearances.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 1995 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 1990 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 2007 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 1980 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 2002 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 2005 (standalone in literary magazine)",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "A young man grapples with guilt and redemption after a chaotic Christmas Eve incident involving a mysterious woman and a nativity scene gone awry in modern Tokyo. First English translation.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "First published in Japanese in 2008 (in the collection",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Haruki Murakami, born in Kyoto, Japan, in 1949, is a globally renowned author whose novels and short stories often explore themes of alienation, identity, and the surreal elements of everyday life.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": ", which sold over 10 million copies worldwide and marked his transition from experimental fiction to more accessible narratives, cementing his status in modern Japanese literature.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Banana Yoshimoto, born Mahoko Yoshimoto in 1964, rose to prominence as a voice for Japan's post-bubble generation through her poignant depictions of youth, grief, and emotional healing.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Tsushima's inclusion, with her story \"The Silent Traders,\" underscores the anthology's emphasis on enduring contributions to Japanese fiction.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "These authors' stories fit seamlessly into the volume by showcasing the depth and evolution of modern Japanese short fiction.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "Through widespread translations—Murakami's works alone have been rendered into over 50 languages—these established writers have profoundly shaped international views of Japanese literature, bridging cultural gaps and highlighting themes of modernity and introspection that resonate beyond Japan.",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "★村上美文が株式会社PARALLEL JAPAN",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社PARALLEL JAPAN（パラレル・ジャパン）",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "具体的にやりたいことは、NPO法人YELL JAPAN、社団法人BMS、参加している社団法人パラリンアート、殺処分ゼロの60家といったところ",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "皆さんが支援するテーマに合わせたビジネスモデルを作って、そこに思いのある人達に参加して頂くという形で支援を作ってきましたが、知識や情報やネットワークをひとつラボに集約して研究開発、総合的に色んなものをプロデュース、リリースできるようにPARALLEL JAPANという会社の中で各テーマに合わせた商品開発、システム開発、ビジネスアセスメントなどを遂行して行く方が効率が良いと考えました",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で社会貢献が進まない理由の１つがこの考え方に有ると思います",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "音楽の持つ力で、障がい者やLGBT、他のマイノリティーな人達を支援する仕組みを創りたい⇒株式会社PARALLEL JAPAN",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私達は「もうひとつの日本の研究開発と再発見」と",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "広島出身、東京在住の音楽ユニットparallelleap(パラレルリープ)",
+    "url": "https://note.com/parallelleap",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You’re on a mobile device. We will send you the download link to your email address so you can download Parallels Desktop directly to your computer.",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Check your email on your computer to download your free trial.",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Execution depended heavily on email, spreadsheets and manual follow-up.",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   },
+   {
+    "quote": "“I hope this email finds its way into your inbox because I wanted to personally thank each member who has helped with our SEO! We’re seeing the results since SEOReseller has been involved and we’re finally making some great progress with our online presence! Thanks to everyone who’s helped us get this way!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Parallel AIとは？AI受付・顧客対応エージェントの機能と11月改定の料... — Feb 17, 2026 · この記事は顧客対応に使う「Agents」とAI受付を中心に、2026年11月1日に改定された料金、対応モデル、API、セキュリティ、日本企業が導入前に確かめる点を、11月11日時点の公式情報と実測で整理します。 まとめ：Parallel AIの要点と導入判断",
+    "url": "https://www.issoh.co.jp/tech/details/11009/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallels RAS – 導入ガイド - コーレル ディスカバリー センター ジ... — Parallels RAS – 導入ガイド Parallels RAS – 導入ガイド ひとえに仮想デスクトップといっても様々な構成があります。 Parallels RAS の構成案をまとめてみました。",
+    "url": "https://jp.learn.corel.com/volume-licensing/parallels-ras-intro-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel（パラレル）とは？評判・料金・機能【無料あり】 | AI PICKS — Oct 1, 2026 · Parallelは、AIエージェントがWebを検索・抽出・監視・調査するためのAPI群です。 要約済みの抜粋を返すSearch API、ページ本文を取るExtract API、出典付きの深い調査を行うTask API、変化を通知するMonitor APIなどを従量課金で使えます。",
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "pass": 3
+   },
+   {
+    "quote": "仮想マシンを使って Mac 上で Windows を実行 | Parallels Desktop — Parallels Desktop for Mac をダウンロードして、仮想マシンで Windows を実行。再起動やパフォーマンス低下なしで、200,000 以上の Windows アプリやゲームを利用できます。",
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "pass": 3
+   },
+   {
+    "quote": "Insights｜AIを商用運用へつなぐ知識 | Parallel Core™ — 言い切れることと、 言い切れないことを分ける。 記事は株式会社パラレルコアの自社開発・実運用・導入設計の知見をもとに作成します。 一般論と自社製品の説明を区別し、法令、許認可、契約、外部サービスによって変わる事項は条件を明記します。",
+    "url": "https://parallel-core.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "Short Stories in Japanese: New Penguin Parallel Text — Short Stories in Japanese: New Penguin Parallel Text is a bilingual anthology of contemporary Japanese fiction, edited by Michael Emmerich and first published by Penguin Books in the United States on May 31, 2011 (UK edition October 27, 2011). The v…",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 PARALLEL JAPAN — PARALLEL（パラレル）というのは下半身不随の車椅子の人だけが参加する競技大会パラプレジアからの造語です。 ロンドンオリンピックの頃から、下半身不随の人だけが参加するパラプレジアだけでなく、もっと色んな障害ハンデのある人に広げて行こうということでパラリンピックという概念が生まれました。 それと同様の意味で、私達の世の中は普通にビジネスをしているけれど、同じことをハンデのある障がい者の人たちやLGBTの人たちが担うもう一つの世界＝パラレルワールドがあるというリアルな現実を見つめ直してパラレル・ジャパンという会社を作りました。",
+    "url": "https://www.parallel-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel, Japan’s answer to Discord, secures $11M series B ... — Jun 11, 2021 · Tokyo-based Parallel, the Japanese startup behind a voice chat app under the same name, announced today that it has secured 1.2 billion yen (about $11 million US) in a series B round.",
+    "url": "https://thebridge.jp/en/2021/06/parallel-series-b-round-funding",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Japan - YouTube — Parallel Japan explores worlds that never existed — and futures that still might.Through short speculative documentaries, we imagine alternate histories, fut...",
+    "url": "https://www.youtube.com/@ParallelJapanWorld",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Creative Case Study: Millboard – Millboard ... — Millboard partnered with Parallel Creative to solve key challenges. \"Millboard - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/parallel-creative/case-study/millboard-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Cost-Effective Manufacturing with Parallel Processing | Elfonze — Discover how Elfonze helped a manufacturer scale operations, cut costs by 25%, and boost productivity by 30% with parallel processing solutions.",
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Multinational - Customer Case Study — Parallel Multinational partnered with Arc Reactions to solve key challenges. \"Parallel Multinational - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/arc-reactions/case-study/parallel-multinational-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Digitizing the Manufacturing Value Stream for End-to-End ... — A global manufacturer needed a single view of order execution across sales, finance, engineering, procurement, quality, production, inspection, packing and shipping. Parallel Minds built a governed workflow and dashboard layer over the full order-to-delivery process.",
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "pass": 3
+   },
+   {
+    "quote": "Turning a Broad AI Ambition Into a Manufacturing Value-Chain ... — For a fast-growing valve manufacturer, Parallel Minds mapped the full value chain, identified high-friction work and converted a broad AI ambition into a prioritized, phased engineering roadmap.",
+    "url": "https://www.parallel-minds.com/case-studies/manufacturing-ai-discovery",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel – Company Profile & Market Insights – 2026 — Discover Parallel's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/parallel",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Wireless 2026 Company Profile: Valuation, Funding ...Parallel (San Francisco) 2026 Company Profile: Valuation ...Parallel - 2026 Company Profile, Team, Funding, Competitors ...Parallel Revenue, Funding & Valuation - prospeo.ioParallel Group Revenue, Funding & Valuation - prospeo.ioParallelDots Revenue 2025: $39.4M Est., $7.9M Raised - LATKA — Information on valuation, funding, cap tables,",
+    "url": "https://pitchbook.com/profiles/company/118542-07",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel (San Francisco) 2026 Company Profile: Valuation ...Parallel - 2026 Company Profile, Team, Funding, Competitors ...Parallel Revenue, Funding & Valuation - prospeo.ioParallel Group Revenue, Funding & Valuation - prospeo.ioParallelDots Revenue 2025: $39.4M Est., $7.9M Raised - LATKA — Jan 1, 2024 · Information on valuation, funding, cap tables, investors, and executives for Parallel (San Fra",
+    "url": "https://pitchbook.com/profiles/company/697228-84",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - 2026 Company Profile, Team, Funding, Competitors ...Parallel Revenue, Funding & Valuation - prospeo.ioParallel Group Revenue, Funding & Valuation - prospeo.ioParallelDots Revenue 2025: $39.4M Est., $7.9M Raised - LATKA — May 31, 2026 · Parallel is a seed company based in Bengaluru (India), founded in 2014 by Robin Dhanwani. It operates as a Provider of UI/UX development services. Parall",
+    "url": "https://tracxn.com/d/companies/parallel/__B39LiZzg_0Xqza5xWTfquai8rvS_NtVA-ze33gSK8iQ",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Revenue, Funding & Valuation - prospeo.io — What are the revenues of Parallel? Parallel generates an estimated annual revenue of $5,906,745. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/parallel-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "poetryinternational.com/en/poets-poems/poets/poet/102-8825_Koike",
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "pass": 3
+   },
+   {
+    "quote": "White Label SEO Agency for Resellers and Agencies | SEOReseller",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Facebook Ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Link Building",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SEO & PPC Reseller Program",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We staked our results in the SEO industry with unparalleled campaigns for our agency and reseller partners and now also offer PPC and Paid Social options so that we can continue generating amazing results for all of our campaigns.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label SEO packages are designed from the ground up to generate results for all of your client campaigns. We’re ready to help your clients!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label PPC reseller services will help your clients achieve positive ROI by leveraging our weekly optimizations and industry expertise.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Facebook ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook Ads and Instagram Ads have risen in popularity and as a result we built a custom program for our resellers that will get results.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White label Tiktok ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have clients asking you to run TikTok Ad campaigns? We have you covered with our white label TikTok Ads services that gets results!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Content is king in this modern age of SEO and our white label content creation services will make sure your clients have the edge in the market.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White label link building",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking to learn more about our white label services that can help your agency grow and scale faster? Just click below to view our pricing and packages and get in touch with us to start handling your fulfillment to free you up!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Solutions",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "for Agencies & Freelances",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Local SEO",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SEOReseller’s white label SEO programs and offerings are designed for optimal results for your clients. Our extensive years of experience in SEO and specifically white label will be sure to elevate the client results you see in your agency so you can be free to focus on growing and scaling.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label TikTok Ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clients asking for white label TikTok Ads campaigns but unsure what to do next? Our experienced team has a lot of experience and expertise with TikTok Ads and can help get your campaigns better results on one of the fastest growing social platforms.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label Facebook Ads services are second to none in the industry. Our team of white label Facebook Ads experts will make sure your client campaigns are being optimized weekly and within the industry best practices.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label PPC services offer some of the highest quality leads you can get in the paid ads spectrum. Because Google Ads is keyword based our team of experts can help craft the best strategy to achieve a positive ROI for your clients using paid search on Google.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are so impressed with SEOReseller! Your team really captured the essence of our company and what we do best! The way you executed our campaign exceeded all expectations, especially for an SEO agency – thank goodness there’s finally some good ones out there :)”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“With the help of SEOReseller, our team is able to provide better service and higher quality products for clients. They have allowed us to grow our business as it takes care of all aspects of SEO services!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“I hope this email finds its way into your inbox because I wanted to personally thank each member who has helped with our SEO! We’re seeing the results since SEOReseller has been involved and we’re finally making some great progress with our online presence! Thanks to everyone who’s helped us get this way!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, there are also good parallel phrases in poetry. I will introduce one from a famous poem by the great Tang poet Li Shangyin.",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The meaning is good, the rhythm is good, and the imagery is good. For reference, I have recorded the original poem.",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Building Production-Grade Multi-Agent Parallel Orchestration ... This article covers the procedure for building full-scale orchestration—'fan-out (parallel distribution) → verification → consensus'—using subagents on Claude Code, based on official specifications rather than guesswork. It is grounded solely in behaviors confirmed in the official documentation as of 2026-06-21.",
+    "url": "https://note.com/docsfirst/n/n75a4facf160a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "parallelleap (パラレルリープ)｜note parallelleap / パラレルリープ 〜あなたの細胞まで歌を届けます〜 🎼 友谷麻衣🎤(Vo)・田村孔一🎸(Gt) 🎼 広島⛩️⇆東京🗼 ⬇︎出演依頼 / 楽曲制作 の御依頼はこちら⬇︎ www.parallelleap.com",
+    "url": "https://note.com/parallelleap",
+    "pass": 3
+   },
+   {
+    "quote": "\"Parallel\" adds new mini-game \"Toy Jump\"｜パラレル -友達と遊べる... In \"Parallel,\" the social networking service where you can enjoy various content while talking with friends, you can now enjoy a new mini-game with your friends.The new game is called \"TOY JUMP.\" It is a mini-game where you repeat jumps to land as many times as possible.[How to play Toy Jump]Her",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(57) Various Couplets and Parallel Phrases (Coffee Break) Jun 5, 2026 · This time, I will introduce various couplets and parallel phrases. First, I will start with a couplet that I personally like. There is a Yongji Temple at Yanzi Ji (in the Qixia District of present-day Nanjing), and it is said that the following couplet is on its pillars: The sound of pines, t",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "parallelleap(パラレルリープ)｜note",
+    "url": "https://note.com/parallelleap",
+    "pass": 3
+   },
+   {
+    "quote": "【ライブレポ】のんまりカフェ~パンとコーヒーと欲~",
+    "url": "https://note.com/parallelleap",
+    "pass": 3
+   },
+   {
+    "quote": "parallelleap(パラレルリープ)",
+    "url": "https://note.com/parallelleap",
+    "pass": 3
+   },
+   {
+    "quote": "\"Parallel\" adds new mini-game \"Toy Jump\"｜パラレル -友達と遊べるたまり場アプリ-",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Parallel\" adds new mini-game \"Toy Jump\"",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In \"Parallel,\" the social networking service where you can enjoy various content while talking with friends, you can now enjoy a new mini-game with your friends.",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The new game is called \"TOY JUMP.\" It is a mini-game where you repeat jumps to land as many times as possible.",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[How to play Toy Jump]",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Here are some tweets from people who have already played Toy Jump. Since it allows for simultaneous play with multiple people, please enjoy the game while competing with your friends!",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "pic.twitter.com/OxXAivDr89",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "— あんどん。🐰 (@an_don_game)",
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(57) Various Couplets and Parallel Phrases (Coffee Break)｜天亮",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(57) Various Couplets and Parallel Phrases (Coffee Break)",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I will introduce various couplets and parallel phrases. First, I will start with a couplet that I personally like. There is a Yongji Temple at Yanzi Ji (in the Qixia District of present-day Nanjing), and it is said that the following couplet is on its pillars:",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The sound of pines, the sound of bamboo, the sound of bells and chimes, every sound is at ease;",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The color of mountains, the color of water, the color of mist and clouds, every color is empty.",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "And there is a couplet by Gu Yanwu that is similar to this:",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The sound of wind, the sound of rain, the sound of reading, every sound enters the ear;",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Family affairs, state affairs, world affairs, every affair concerns the heart.",
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Parallel (@Parallel) / X The official Twitter account for Parallel Studios, creators of @ParallelTCG, @ParallelColony, and @AIWayfinder.",
+    "url": "https://x.com/Parallel",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel (@p0) / X Parallel Web Systems develops infrastructure for AI to search, extract, monitor, and reason over the whole web. Free Web Search → parallel.ai/mcp",
+    "url": "https://x.com/p0",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel Employment Group (@Parallel_Group) / X 🌟 Celebrating Micro, Small, and Medium-Sized Enterprises Day! 🌟 At Parallel Employment Group, we understand the vital role these companies play in our economy. Together, we build stronger communities! 💼🤝 #TemporaryStaffing #TeamParallel #CommunityBuilding",
+    "url": "https://x.com/parallel_group",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel (@ParallelTCG) / X Parallel is a sci-fi TCG created by Parallel Studios. Download for free on all major gaming platforms today!",
+    "url": "https://x.com/ParallelTCG",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel on X: \"Introducing the Parallel Decisions API: the ... Oct 27, 2026 · Introducing the Parallel Decisions API: the first web-grounded decisions engine. Decision models like Jev can answer in an instant, but they lack the recency of current news.",
+    "url": "https://x.com/p0/status/2115111877558898931",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Parallel - LinkedIn Los Angeles, California 19,953 followers Powering autonomous rail. About us Parallel develops autonomous, battery-electric rail vehicles to convert freight from truck to rail.",
+    "url": "https://www.linkedin.com/company/parallelsystems/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - LinkedIn Technology, Information and Internet San Francisco, California 41,066 followers Parallel Web Systems develops infrastructure for AI to search, extract, monitor, and reason over the whole web....",
+    "url": "https://www.linkedin.com/company/parallel-web",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - LinkedIn Parallel is financial planning software built for early-stage startups. Connect your accounting and Parallel automatically builds a live three-statement model in minutes, then keeps it current as ...",
+    "url": "https://www.linkedin.com/company/getparallel",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - LinkedIn Parallel | 12,778 followers on LinkedIn. We are building the foundation for different learners and thinkers to thrive. | Parallel believes learning differences are parallel ways of thinking that ...",
+    "url": "https://www.linkedin.com/company/join-parallel",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Parallel | Anaheim CA - FacebookParallel - FacebookFacebook - log in or sign upParallel - FacebookParallel Ag - FacebookParallel - FacebookParallel - Facebook Parallel, Anaheim. 470 followers · 4 talking about this · 811 were here. Experience luxury apartment living at Parallel, in desirable Anaheim. View upscale apartments, remar Jul 13, 2026 · Parallel. 1,641 likes · 4 talking about this. Parall",
+    "url": "https://www.facebook.com/parallelapts/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - FacebookFacebook - log in or sign upParallel - FacebookParallel Ag - FacebookParallel - FacebookParallel - Facebook Jul 13, 2026 · Parallel. 1,641 likes · 4 talking about this. Parallel’s mission is to lay the foundation for different learners and thinkers to thrive. Connect with friends and the world around you on Facebook. Mar 26, 2026 · From California to Georgia, and all over the wo",
+    "url": "https://www.facebook.com/JoinParallel/",
+    "pass": 3
+   },
+   {
+    "quote": "Parallel - Facebook Mar 26, 2026 · From California to Georgia, and all over the world, we're cheering you on. Check out this opportunity in East Atlanta, GA! Community Life Guide's are critical supports that help young adults during their journey to adulthood. Interested applicants can send resumes to hello@parallelintl.com Transition.",
+    "url": "https://www.facebook.com/parallelintl/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.parallel.bio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallel.bio/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallel.bio/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.parallel.bio/site/logos/y-combinator.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.issoh.co.jp/tech/details/11009/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.learn.corel.com/volume-licensing/parallels-ras-intro-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aipicks.jp/tool/parallel-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallels.com/jp/products/desktop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Division_of_Korea",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallel-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thebridge.jp/en/2021/06/parallel-series-b-round-funding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/parallel-creative/case-study/millboard-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arc-reactions/case-study/parallel-multinational-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/parallel",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/118542-07",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/697228-84",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/parallel/__B39LiZzg_0Xqza5xWTfquai8rvS_NtVA-ze33gSK8iQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/docsfirst/n/n75a4facf160a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/parallelleap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Parallel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/p0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/parallel_group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ParallelTCG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/parallelsystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/parallel-web",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/getparallel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/join-parallel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/parallelapts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JoinParallel/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/parallelintl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/p0/status/2115111877558898931",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Parallel 日本 導入",
+   "results": [
+    "https://www.issoh.co.jp/tech/details/11009/",
+    "https://jp.learn.corel.com/volume-licensing/parallels-ras-intro-guide/",
+    "https://aipicks.jp/tool/parallel-ai",
+    "https://www.parallels.com/jp/products/desktop/",
+    "https://parallel-core.com/insights/",
+    "https://ai-work-lab-jp.com/palantir-technologies-japan-defense-sompo-2026/",
+    "https://research.nicoxz.com/articles/palantir-japan-defense-ai-stack"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Parallel 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://kotobank.jp/word/輸入総代理店制-158498",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://biz.moneyforward.com/contract/templates/990/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Parallel Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Division_of_Korea",
+    "https://grokipedia.com/page/short_stories_in_japanese_new_penguin_parallel_text",
+    "https://www.parallel-japan.co.jp/",
+    "https://thebridge.jp/en/2021/06/parallel-series-b-round-funding",
+    "https://www.youtube.com/@ParallelJapanWorld",
+    "https://www.parallels.com/jp/",
+    "https://www.youtube.com/@ParallelJapan-p9v",
+    "https://www.parallel-japan.co.jp/houjin_gaiyou"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Parallel manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/parallel-creative/case-study/millboard-customer-case-study",
+    "https://www.elfonze.com/success-stories/implementing-parallel-processing-in-manufacturing-operations/",
+    "https://www.casestudies.com/company/arc-reactions/case-study/parallel-multinational-customer-case-study",
+    "https://www.parallel-minds.com/case-studies/value-stream-management",
+    "https://www.parallel-minds.com/case-studies/manufacturing-ai-discovery",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0305048397000583",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Parallel white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Parallel founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/parallel",
+    "https://pitchbook.com/profiles/company/118542-07",
+    "https://pitchbook.com/profiles/company/697228-84",
+    "https://tracxn.com/d/companies/parallel/__B39LiZzg_0Xqza5xWTfquai8rvS_NtVA-ze33gSK8iQ",
+    "https://prospeo.io/c/parallel-revenue",
+    "https://prospeo.io/c/parallel-group-revenue",
+    "https://getlatka.com/companies/paralleldots.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Parallel",
+   "results": [
+    "https://note.com/docsfirst/n/n75a4facf160a?hl=en",
+    "https://note.com/parallelleap",
+    "https://note.com/parallel_jp/n/n4060f226c4e9?hl=en",
+    "https://note.com/leongfung1/n/nd46f0fb1a8c3?hl=en",
+    "https://note.com/madam8001",
+    "https://note.com/fortune_field_sw/n/nbc4d9b977ae6?hl=en",
+    "https://note.com/akadama_01/n/n3b7b10765128?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Parallel",
+   "results": [
+    "https://x.com/Parallel",
+    "https://x.com/p0",
+    "https://x.com/parallel_group",
+    "https://x.com/ParallelTCG",
+    "https://x.com/p0/status/2076690147144503390",
+    "https://x.com/paralleltech",
+    "https://x.com/team_parallel"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Parallel",
+   "results": [
+    "https://www.linkedin.com/company/parallelsystems/",
+    "https://www.linkedin.com/company/parallel-web",
+    "https://www.linkedin.com/company/getparallel",
+    "https://www.linkedin.com/company/join-parallel",
+    "https://www.linkedin.com/company/useparallel",
+    "https://www.linkedin.com/company/parallel-la",
+    "https://www.linkedin.com/company/live-parallel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Parallel",
+   "results": [
+    "https://www.facebook.com/parallelapts/",
+    "https://www.facebook.com/JoinParallel/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/parallelintl/",
+    "https://www.facebook.com/parallelag1/",
+    "https://www.facebook.com/parallelmusik/",
+    "https://www.facebook.com/gameparallel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Parallel note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/jgc_parallel",
+    "https://parallel.jgc.com/",
+    "https://note.com/jgc_parallel/n/n736f1a4826d0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Parallel X 投稿",
+   "results": [
+    "https://x.com/p0/status/2115111877558898931",
+    "https://www.instagram.com/parallel_x_/",
+    "https://parallelx.space/login",
+    "https://parallelxstore.com/",
+    "https://parallelrey.fanbox.cc/posts",
+    "https://parallel-fleet.fanbox.cc/posts?page=1&sort=newest",
+    "https://x.com/tadao_parallel/status/2052597785183375398"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部40頁・検索12回）"
+ }
+}

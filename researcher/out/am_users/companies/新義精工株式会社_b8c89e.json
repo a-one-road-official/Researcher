@@ -1,0 +1,645 @@
+{
+ "name": "新義精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:35:56.046713+00:00",
+ "official_url": "http://www.singi.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "■所在地",
+    "value": "〒409-0114 山梨県上野原市鶴島3030",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒409-0114 山梨県上野原市鶴島3030",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "■代表者",
+    "value": "代表取締役　岡本 芳則",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "岡本新一",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "■従業員",
+    "value": "11名",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■業務内容",
+    "value": "精密プレス金型設計､制作･プレス加工 半導体部品･家電部品･自動車部品･通信機部品 貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "抜き加工・曲げ加工はもちろんの事、絞り加工・コイニング加工・積層加工等お客様のニーズに合わせ製品の実現に向け、御手伝いを致します",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "難易度の高い製品につきましても、全社一丸となり、様々な加工方法を考慮し、最適な方法を提案させて頂きます",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の順送金型での絞り加工方法は、絞り加工を行い、製品を抜き落とす為、製品にフランジが付く形となります",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "フランジが付いていてはいけない製品の場合は、、2次加工として、単発金型でトリミング加工を行うようにしております",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "現在ではまだお客様に納めさせて頂く製品の量産化は出来ておりませんが、社内試作は完成に近付いております",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "経験や実績から一番製品に合った方法を選択する事になります",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "製品化するうえで、製造方法等検討し、最適な御提案をさせて頂きます",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品図面が出来上がっていれば、弊社にて金型設計・金型作成・素材料調達・プレス加工まで一貫して対応させて頂きます",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "基本は金型製作から製品プレス加工までの一貫生産ですが,",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品･小ロットの加工等,量産前の試作品でプレス製品でなくてはならない製品を",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 ～プレス加工、金型設計承ります～ 新義精工株式会社",
+    "url": "https://www.singi.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サンプルにつきましては、お客様の製品という事も有り、こちらに載せることは難しいですが、",
+    "url": "https://www.singi.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "2.製品形状",
+    "url": "https://www.singi.jp/relays/download/11/25/1//?file=/files/libs/10/201501161356009526.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作加工から順送金型による量産加工・単発金型による量産加工まで各種対応させて頂きます",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在ではまだお客様に納めさせて頂く製品の量産化は出来ておりませんが、社内試作は完成に近付いております",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに合わせ,プレスの部品の試作も承っております",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品･小ロットの加工等,量産前の試作品でプレス製品でなくてはならない製品を",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品金型設計･製作,プレス加工の事なら弊社にお任せ下さい",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工から順送金型による量産加工・単発金型による量産加工まで各種対応させて頂きます",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "交通アクセス｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/7/",
+    "pass": 1
+   },
+   {
+    "quote": "[交通機関] 中央自動車道上野原インター左折 お車にて約10分",
+    "url": "https://www.singi.jp/pages/7/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/7/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/7/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の順送金型での絞り加工方法は、絞り加工を行い、製品を抜き落とす為、製品にフランジが付く形となります",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "フランジが付いていてはいけない製品の場合は、、2次加工として、単発金型でトリミング加工を行うようにしております",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、少しでも加工費を抑える為、順送金型内にトリミング工程を取り込めるよう開発を進めております",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品図面が出来上がっていれば、弊社にて金型設計・金型作成・素材料調達・プレス加工まで一貫して対応させて頂きます",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等々",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "基本は金型製作から製品プレス加工までの一貫生産ですが,",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の希望により「金型製作販売」も行っております",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 ～プレス加工、金型設計承ります～ 新義精工株式会社",
+    "url": "https://www.singi.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/8/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/pages/8/",
+    "pass": 1
+   },
+   {
+    "quote": "貴金属装飾品部品･治工具部品･金型パーツ加工等",
+    "url": "https://www.singi.jp/pages/8/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体部品・家電部品・自動車部品・通信機部品の製造",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   },
+   {
+    "quote": "貴金属装飾品部品・治工具部品・金型パ-ツ等々、領域を広げSINGIファミリ-として社員一同暖かい雰囲気の中で精励しています",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家電部品|自動車部品|山梨県|上野原市",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "例：チタン1種での絞り加工等",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "抜いたり曲げたりするだけでも問題の出やすいチタン材も失敗を繰り返しながらですが、量産化に結び付ける事が出来ました",
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "pass": 1
+   },
+   {
+    "quote": "・φ1.00mm深さ3.5mm絞り加工(材質：モリブデン)",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMM-50",
+    "url": "https://www.singi.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家... — Nov 8, 2024 · 製品紹介 SDGs 採用情報 ISO9001:2015/JIS Q 9001:2015 新義精工株式会社 〒409-0114 山梨県上野原市鶴島3030 TEL.0554-63-3630 FAX.0554-63-2231 精密プレス金型設計､制作･プレス加工 半導体部品･家電部品･自動車部品･通信機部品 貴金属装飾品部品･治工具部品･金型パーツ ...",
+    "url": "https://www.singi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜新義精工株式会社|精密プレス金型設計､制作|プレス加工半... — 精密プレス金型設計､制作･プレス加工 半導体部品･家電部品･自動車部品･通信機部品 貴金属装飾品部品･治工具部品･金型パーツ加工等々 領域を広げSINGIファミリーとして社員一同 暖かい雰囲気の中で精励しています",
+    "url": "https://www.singi.jp/pages/10/",
+    "pass": 3
+   },
+   {
+    "quote": "新義精工株式会社|精密プレス金型設計､制作|プレス加工半導体部品|家... — Nov 8, 2024 · 事業内容 製品紹介 SDGs 採用情報 ISO9001:2015/JIS Q 9001:2015 新義精工株式会社 〒409-0114 山梨県上野原市鶴島3030 TEL.0554-63-3630 FAX.0554-63-2231 精密プレス金型設計､制作･プレス加工 半導体部品･家電部品･自動車部品･通信機部品",
+    "url": "https://www.singi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新義精工株式会社 - 会社概要 — 新義精工株式会社の事業概要 精密プレス金型設計・制作・プレス加工。半導体部品・家電部品・自動車部品・通信機部品の製造。貴金属装飾品部品・治工具部品・金型パ-ツ等々、領域を広げSINGIファミリ-として社員一同暖かい雰囲気の中で精励しています。",
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "pass": 3
+   },
+   {
+    "quote": "新義精工株式会社 | 加工会社ナビ — 新義精工株式会社の 概要 精密プレス金型設計、制作およびプレス加工を主力事業としています。金型製作から製品プレス加工まで一貫生産体制で、試作から量産まで幅広く対応しています。抜き、曲げ、絞り、積層、コイニングなどの各種プレス加工を手がけています。半導体部品、家電部品 ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/TFxScPm1nHfk",
+    "pass": 3
+   },
+   {
+    "quote": "新義精工株式会社（山梨県）の会社概要 | Compalyze — 〒409-0114 山梨県上野原市に本社を置く新義精工株式会社の企業情報。新義精工株式会社は、精密プレス金型設計、制作、および精密プレス加工を主要事業とする企業です。MFG (MFG-10)、1987年設立、従業員（被保険者）5名。",
+    "url": "https://compalyze.co.jp/company/5090001008120",
+    "pass": 3
+   },
+   {
+    "quote": "新義精工株式会社の会社概要・製品情報 | Metoree — 注目ランキング導出方法について 注目ランキングは、2026年9月の新義精工株式会社のMetoreeページ内でのクリックシェアを基に算出しています。クリックシェアは、対象期間内の各ページでの全企業の総クリック数を各企業のクリック数で割った値を指します。また、製品はMetoreeに登録されて ...",
+    "url": "https://metoree.com/companies/1044983/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜新義精工株式会社|精密プレス金型設計､制作|プレス加... — 新義精工株式会社のお問い合わせです 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 万一、こちらから返信がない場合は、大変お手数ですが再度ご連絡ください。",
+    "url": "https://www.singi.jp/pages/3/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "新義精工株式会社 - Facebook 新義精工株式会社. 1 like. 精密プレス金型設計・製作、プレス加工",
+    "url": "https://www.facebook.com/singiseikou/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.singi.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/1/detail=1/b_id=3/block3_limit=10/p3=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/11/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/pages/8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.singi.jp/relays/download/11/25/1//?file=/files/libs/10/201501161356009526.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snc2012.jp/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/singi/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/TFxScPm1nHfk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://shinwa-s.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/singiseikou/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新義精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.singi.jp/",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://www.snc2012.jp/metal",
+    "https://newji.ai/procurement-purchasing/small-batch-metal-parts-prototyping-service/",
+    "https://www.singi.jp/pages/10/",
+    "https://mono.ipros.com/company/detail/2090526/category/",
+    "https://mono.ipros.com/company/detail/2090526/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新義精工 会社概要 事業内容",
+   "results": [
+    "https://www.singi.jp/",
+    "https://www.atengineer.com/pr/singi/company",
+    "https://eigyo-mfg.com/service/navi/company/TFxScPm1nHfk",
+    "https://compalyze.co.jp/company/5090001008120",
+    "https://metoree.com/companies/1044983/",
+    "https://baseconnect.in/companies/37feab02-2608-4b3a-a1cb-61a1fb911af4",
+    "https://www.singi.jp/pages/2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新義精工 お問い合わせ メール",
+   "results": [
+    "https://www.singi.jp/pages/3/",
+    "https://www.singi.jp/",
+    "http://shinwa-s.jp/contact/",
+    "https://www.shingihou.com/ja/contact",
+    "https://shinwaseikou.jp/contact/",
+    "https://www.seikou-web.co.jp/contact/",
+    "https://www.f-sk.co.jp/pages/18/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新義精工",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/shingi/all",
+    "https://note.com/",
+    "https://note.com/genkaitoushi/n/na9edb7e1f802",
+    "https://note.com/news_knowledge/n/nf4298e88ca8c",
+    "https://note.com/notegogosanji/n/nd15f1b123494",
+    "https://note.com/paul1211/n/nffe9c9af75b7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新義精工",
+   "results": [
+    "https://x.com/Shingi/status/2119611258735562859",
+    "https://x.com/Shingi/status/1411648652766978053",
+    "https://x.com/Shingi/status/2044798591567626616",
+    "https://x.com/Shingi",
+    "https://x.com/Shingi/status/2044911830624272484",
+    "https://x.com/Shingi/status/2046856381060587765",
+    "https://x.com/Shingi/status/2044828137125769248"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新義精工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 新義精工",
+   "results": [
+    "https://www.facebook.com/singiseikou/",
+    "https://www.facebook.com/jin.x.yi/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/pages/新義盛機車行/164422540294818/",
+    "https://www.facebook.com/p/YSP-新義盛車業-100095001385582/",
+    "https://www.facebook.com/NEWYIMEICUSTOMSBROKER/about/",
+    "https://www.facebook.com/profile.php/?id=61575285225251"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新義精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.singi.jp/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.atengineer.com/pr/singi/company",
+    "https://www.singi.jp/pages/2/",
+    "https://note.com/daikiti3/n/n01441d525f68"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新義精工 X 投稿",
+   "results": [
+    "https://www.singi.jp/",
+    "https://x.com/villainsin/status/2127393718709911795",
+    "https://x.com/Shingi/status/2120008949982490878",
+    "https://x.com/Shingi/status/2113176211262435435",
+    "https://x.com/Shingi/status/2119611258735562859",
+    "https://x.com/Shingi/status/2120009249615126731",
+    "https://x.com/KASHIMA_KobetU/status/2127639557571297294"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "name": "有限会社西山工機",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T06:14:19.466311+00:00",
+ "official_url": "http://www9.ocn.ne.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "単品、試作に対応 必要な製品を形にします",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "この部品は、コンベアで流れてくるワーク（製品）を押して、整列させたり、次工程に送り出すための押し出しパーツです",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "常に技術を磨き、経験、信頼を積み重ね、お客様に満足していただけるサービス（施工製品）を提供する",
+    "url": "https://www.nishiyama-kouki.co.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "そこで私たちは、他社が敬遠しがちな「一品一様」の製品づくりに挑戦しています",
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単品、試作に対応 必要な製品を形にします",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "単品、試作に対応",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "包装機械、工作機械、産業機械などの機械部品製造を主力とし、主にフルオーダーの機械部品や特注ユニットの部品を製作しています",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "単品 / 小ロット加工 | 有限会社西山工機",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "むしろ、一品一様、単品や小ロットといった、よりオーダーメイド性の高い仕事が日常です",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からのご依頼の多くは、特注装置やカスタム機器向けの部品",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "単品の金属加工では、見た目にはわからないような微細な寸法差や、使用環境に合わせた設計変更が常に伴います",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち有限会社西山工機は、「単品・小ロット」「多様な材質対応」「短納期への柔軟な対応」を強みとし、お客様一人ひとりのご要望に応えるものづくりを行っております",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "量産を目的とした生産は行っておらず、一品一様のオーダーメイド製作を日常業務としております",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "ご依頼いただく品目の多くは、特注装置や専用機械に使われる一点モノや少数部品",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "量産工場では生産ラインの都合上、突発的なご依頼への対応が難しいことがありますが、弊社では小ロット生産を主軸としているため、工程の合間に緊急案件を差し込むなどのフレキシブルな対応が可能です",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・少量生産には、より高い技術力と経験、そして柔軟な発想が必要です",
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "「こういう形状のときは、この段取りが効率的だ」「この材質なら、この工具選定が良い」",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "ワークプッシャー（材質：A5083）",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "材質には耐食性と強度のバランスに優れたアルミ合金「A5083」を使用しています",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "ヒーター（材質：C1100・タフピッチ銅）",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "使用材質は高い熱伝導性を持つC1100（タフピッチ銅）",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち有限会社西山工機は、「単品・小ロット」「多様な材質対応」「短納期への柔軟な対応」を強みとし、お客様一人ひとりのご要望に応えるものづくりを行っております",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "鉄系全般をはじめ、アルミ（A2017、A5052、A5083、A6061、A7075）、ステンレス（SUS304、SUS416、SUS420）、銅系（C1100、真鍮、砲金）、鋳物、各種樹脂など、多様な材質に対応しています",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "形状が少し違うだけで、治具や固定方法、加工手順に影響が出るため、柔軟に段取りを考えながら対応しています",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "そのたびに加工条件や段取り、治具の設計まで一から考え直すことも珍しくありません",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "包装機械部品、工作機械用部品、産業用機械部品、半導体関連装置",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "包装機械、工作機械、産業機械、半導体関連装置",
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "北陸自動車道柏崎ICより車で10分",
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://nishiyamakouki.co.jp/",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "OKAMOTO/ PSG52EN",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "2.5 次元 CAD/CAM",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "3.0 次元 CAD/CAM",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社西山工機 | 新潟県柏崎市 機械部品製造に特化した町工場。単... — May 24, 2026 · 一点から対応。 必要な時に 必要な形を。 strengths 機械部品製造に特化した町工場 単品、試作に対応 必要な製品を形にします 単品 / 小ロット加工 ご依頼は1点〜お引き受けいたします。",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "単品 / 小ロット加工 | 有限会社西山工機 — 西山工機は単品。小ロット加工のスペシャリストです。切削加工を1点から対応。SUS、鋳物、アルミ、樹脂など幅広く材質 ...",
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 西山工機 - 柏崎ものづくり企業ガイド西山工機株式会社｜火力・水力発電所設備｜産業用各種機械｜据付｜メ...単品、小ロット加工のスペシャリストチョコレートのOEM製造・小ロット試作の実績｜株式会社Nishiyamary ｜...西山工機の製品・サービス一覧｜イプロスものづくり — 私たち有限会社西山工機は、「単品・小ロット」「多様な材質対応」「短納期への柔軟な対応」を強みとし、お客様一人ひとりのご要望に応えるものづくりを行っております。量産を目的とした生産は行っておらず、一品一様のオーダーメイド製作を日常業務としております。ご依頼いただく ... 兵庫県姫路市の火力・水力発電所設備・産業用各種機械の据付、メンテナンスおよび土木工事、配管工事、高圧低圧電動機 ... 点数1個から対応、必要な製品を形にします チョコレートのOEM製造・小ロット試作開発の過去の実績をご紹介。Bean ",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "pass": 3
+   },
+   {
+    "quote": "西山工機の製品・サービス一覧｜イプロスものづくり — Feb 14, 2013 · 西山工機 の製品・サービス一覧です。 フライス・マシニングセンターの加工を中心に部品加工・組立を行っている会社です。 有限会社西山工機は、 創業以来、フライス加工において鉄・ステンレス・チタン・アルミなど、あらゆる被削材での単品物・治具・試作品など少数品を中心に加工を ...",
+    "url": "https://mono.ipros.com/company/detail/2032251/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜西山工機株式会社｜火力・水力発電所設備｜産業用各種機械...会社概要 | 有限会社西山工機 - nishiyamakouki.co.jp会社概要｜西山工機株式会社有限会社西山工機 | 新潟県柏崎市 機械部品製造に特化した町工場。単...会社紹介 | 西山工業株式会社西山工機株式会社（兵庫県）の会社概要・役員 | Compalyze — 株式会社かんでんエンジニアリング 株式会社関電パワーテック 関西電力株式会社 J-POWERジェネレーションサービス株式会社 株式会社機電プラントメンテナンス 三菱重工パワーメンテナンスサービス株式会社 日本建設工業株式会社 Apr 1, 1991 · 会社名 有限会社西山工機 代表者 代表取締役 西山 孝行 所在地 〒949-3734 新潟県柏崎市大字南条3575-7 TEL 0257-25-3527 FAX 0257-25-3526 資本金 1",
+    "url": "https://www.nishiyama-kouki.co.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 有限会社西山工機 - nishiyamakouki.co.jp — Apr 1, 1991 · 会社名 有限会社西山工機 代表者 代表取締役 西山 孝行 所在地 〒949-3734 新潟県柏崎市大字南条3575-7 TEL 0257-25-3527 FAX 0257-25-3526 資本金 1000万円 設立 1991年4月1日 主要取引業種 包装機械、工作機械、産業機械、半導体関連装置 生産品目 機械構造用部品、ケーシング、フィルムローラー、ローダー ...",
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜西山工機株式会社有限会社西山工機 | 新潟県柏崎市 機械部品製造に特化した町工場。単...会社紹介 | 西山工業株式会社西山工機株式会社（兵庫県）の会社概要・役員 | Compalyze — 西山工機株式会社 兵庫県姫路市大津区天神町1-77 TEL：079-239-2270 May 24, 2026 · 〒949-3734 新潟県柏崎市大字南条3575-7 当社の特徴 単品/小ロット加工 アルミの加工/各種素材対応 短納期対応 会社概要 設備情報 製品事例 採用情報 業務紹介 先輩インタビュー 西山工機の1日 募集要項 お知らせ/コラム お問合せ ©有限会社西山工機 そのような機器やユニットを、設計から製造までトータル提案いたします。 お客様のご相談・ご依頼を、心よりお待ち申し上げます。 会社概要 ... 会社紹介動画 西山工業株式会社 （会社紹介動画） Made+in+Mt ",
+    "url": "https://www.kensetumap.com/company/391509/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社西山工機 | 新潟県柏崎市 機械部品製造に特化した町工場。単... — May 24, 2026 · 〒949-3734 新潟県柏崎市大字南条3575-7 当社の特徴 単品/小ロット加工 アルミの加工/各種素材対応 短納期対応 会社概要 設備情報 製品事例 採用情報 業務紹介 先輩インタビュー 西山工機の1日 募集要項 お知らせ/コラム お問合せ ©有限会社西山工機",
+    "url": "https://nishiyamakouki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "西山工機株式会社（兵庫県）の会社概要・役員 | Compalyze — 〒671-1131 兵庫県姫路市に本社を置く西山工機株式会社の企業情報。西山工機株式会社は、創業以来、技術と信頼を基盤に、火力・水力発電所設備の据付、メンテナンス。建設・土木 (設備工事)、1978年設立、社会保険被保険者数54名。代表者 西山敏昭。役員1名・登記1件。",
+    "url": "https://compalyze.co.jp/company/3140001060489",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜西山工機株式会社｜火力・水力発電所設備｜産業用各種... — お問い合わせいただくにあたり お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえお問い合わせください。 回答に時間がかかる場合があります。 お急ぎの方はお電話にてお問い合わせください。 西山工機株式会社 TEL：079-239-2270",
+    "url": "https://www.nishiyama-kouki.co.jp/pages/7/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社西山工機 — 〒949-3734 新潟県柏崎市大字南条3575-7 当社の特徴 単品/小ロット加工 アルミの加工/各種素材対応 短納期対応 会社概要 設備情報 製品事例 採用情報 業務紹介 先輩インタビュー 西山工機の1日 募集要項 お知らせ/コラム お問合せ ©有限会社西山工機",
+    "url": "https://nishiyamakouki.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜西山工機株式会社｜火力・水力発電所設備｜産業用各種機械｜据付｜メンテナンス｜土木工事｜配管工事｜兵庫県姫路市",
+    "url": "https://www.nishiyama-kouki.co.jp/pages/7/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "西山工機株式会社 - Facebook 西山工機株式会社",
+    "url": "https://www.facebook.com/pages/西山工機株式会社/1441617676128292/",
+    "pass": 3
+   },
+   {
+    "quote": "西山工業株式会社 | Fuji-shi Shizuoka - FacebookFacebook - log in or sign upLog Into Facebook今日は米山、見えないな〜⛰️ …あ、そうだ！米山、作ったんだった！ 柏...西山運輸機工 - 株 - FacebookNishiyama Syogo - Facebook 西山工業株式会社, Fuji-shi. 133 followers · 6 talking about this · 24 were here. 飲料食品に関わる機器のトータルプランニングでお客様の悩みを解決いた Connect with friends and the world around you on Facebook. Log into Facebook to start sharing and connecting with your frie",
+    "url": "https://www.facebook.com/nishiyama.fuji/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www9.ocn.ne.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nishiyamakouki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishiyamakouki.co.jp/s-unique/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishiyama-kouki.co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishiyamakouki.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensetumap.com/company/391509/profile.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishiyama-kouki.co.jp/pages/7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishiyamakouki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishi.co.jp/support/contact_s.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/西山工機株式会社/1441617676128292/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nishiyama.fuji/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "西山工機 取扱製品 試作 小ロット",
+   "results": [
+    "https://nishiyamakouki.co.jp/",
+    "https://nishiyamakouki.co.jp/s-unique/",
+    "https://www.mvc-kashiwazaki.jp/mono-guide/260",
+    "https://nishiyamary.com/business/oem/",
+    "https://mono.ipros.com/company/detail/2032251/category/",
+    "https://www.nishiyama-kouki.co.jp/",
+    "http://www.ks-kc.jp/member/pdf/02/202407_nisiyama.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西山工機 会社概要 事業内容",
+   "results": [
+    "https://www.nishiyama-kouki.co.jp/pages/2/",
+    "https://nishiyamakouki.co.jp/about/",
+    "https://www.kensetumap.com/company/391509/profile.php",
+    "https://nishiyamakouki.co.jp/",
+    "https://compalyze.co.jp/company/3140001060489",
+    "https://www.nishiyama-kouki.co.jp/",
+    "https://www.nishi.co.jp/module/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西山工機 お問い合わせ メール",
+   "results": [
+    "https://www.nishiyama-kouki.co.jp/pages/7/",
+    "https://nishiyamakouki.co.jp/contact/",
+    "https://www.nishi.co.jp/support/contact_s.html",
+    "http://www.ny-kogyo.com/contact",
+    "https://nishiyama-kogyo.com/contact",
+    "https://www.nishiyama-kouki.co.jp/",
+    "https://www.nishi.co.jp/support/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 西山工機",
+   "results": [
+    "https://note.com/hitominishiyama",
+    "https://note.com/0842/n/na09eaaec0912",
+    "https://note.com/decn_note/n/n9b67aa652d63",
+    "https://note.com/crecote_id/n/n91e8c40e1f78",
+    "https://tales.note.com/",
+    "https://note.com/sr_nishiyama",
+    "https://note.com/chinamed/n/n3a6ce51b7db2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 西山工機",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/nishiyama_group",
+    "https://x.com/yoshimatsukouki",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/sr_nishiyama",
+    "https://x.com/nishiyamakimita",
+    "https://x.com/24xEri"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 西山工機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 西山工機",
+   "results": [
+    "https://www.facebook.com/pages/西山工機株式会社/1441617676128292/",
+    "https://www.facebook.com/nishiyama.fuji/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/西山運輸機工-株-100063689851500/",
+    "https://www.facebook.com/bekiyama/",
+    "https://www.facebook.com/kashiwazakiyellmeshi/videos/今日は米山見えないな️あそうだ米山作ったんだった柏崎のものづくり企業西山工機さんが金属から削り出してつくった米山がガチャに登場します柏崎のシンボル米山を職人の削/1127655993113762/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西山工機 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "西山工機 X 投稿",
+   "results": [
+    "https://www.nishiyama-kouki.co.jp/pages/2/",
+    "https://nishiyamakouki.co.jp/",
+    "https://www.nishiyama-kouki.co.jp/",
+    "https://nishiyamakouki.co.jp/20260907-0600/",
+    "https://x.com/seiun0005",
+    "https://x.com/_sh1rokumakun/status/2126969137604026719",
+    "https://search.yahoo.co.jp/realtime/search/西山/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

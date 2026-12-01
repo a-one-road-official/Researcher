@@ -1,0 +1,425 @@
+{
+ "name": "Everestagi",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T06:10:13.669978+00:00",
+ "official_url": "https://everestagi.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Everest — Everest everestagi.com https://everestagi.com",
+    "url": "https://everestagi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Everest AI - LinkedIn — Everest AI - LinkedIn LinkedIn https://www.linkedin.com > everestagi",
+    "url": "https://www.linkedin.com/company/everestagi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Everest AI - LinkedIn Everest AI - LinkedIn LinkedIn https://www.linkedin.com > everestagi",
+    "url": "https://www.linkedin.com/company/everestagi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Everest Academy Manila | Taguig - FacebookEverestFacebook - log in or sign upLog Into FacebookMeta for Business (formerly Facebook for Business)Everest Spices - FacebookWoke Everest Agi - Facebook 6 days ago · Everest Academy Manila, Taguig. 6,385 followers · 127 talking about this · 6,894 were here. Everest International Academy, also known as Everest Academy Manila, is the first and only Catholi",
+    "url": "https://www.facebook.com/everestmanila/",
+    "pass": 3
+   },
+   {
+    "quote": "Woke Everest Agi - Facebook Woke Everest Agi is on Facebook. Join Facebook to connect with Woke Everest Agi and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/wokeeverest.agi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.everestagi.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jri.co.jp/page.jsp?id=114751",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokutenryoko.com/news/passage/18362",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.travelvoice.jp/20260219-159279",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://will-immigration.com/news/%E3%80%902028%E5%B9%B4%E5%B0%8E%E5%85%A5%E4%BA%88%E5%AE%9A%EF%BC%9F%E3%80%91%E3%83%8E%E3%83%BC%E3%83%93%E3%82%B6%E3%81%A7%E6%97%A5%E6%9C%AC%E3%81%AB%E8%A1%8C%E3%81%91%E3%81%AA%E3%81%8F%E3%81%AA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esrij.com/purchases/partners-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.everestglobal.com/us-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/everestagi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.japantravel.com/guide/jesta-what-travelers-need-to-know/72065",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Le8Z7yYQHUxc9qEkF02s4lOfAeVjRbrvjW66w7Eqy7r1o759v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/everest-group/__lsL6LhB_mpG4e3CKKktu_XB4i3klTzQa9829To93GAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://startupfortune.com/how-everest-business-funding-is-leading-the-way-with-revenue-based-financing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/everestgrp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://everestbusinessfunding.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/everestagi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/everestmanila/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wokeeverest.agi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/everestagi",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Everestagi 日本 導入",
+   "results": [
+    "https://www.jri.co.jp/page.jsp?id=114751",
+    "https://www.tokutenryoko.com/news/passage/18362",
+    "https://www.travelvoice.jp/20260219-159279",
+    "https://will-immigration.com/news/%E3%80%902028%E5%B9%B4%E5%B0%8E%E5%85%A5%E4%BA%88%E5%AE%9A%EF%BC%9F%E3%80%91%E3%83%8E%E3%83%BC%E3%83%93%E3%82%B6%E3%81%A7%E6%97%A5%E6%9C%AC%E3%81%AB%E8%A1%8C%E3%81%91%E3%81%AA%E3%81%8F%E3%81%AA/",
+    "https://www.youtube.com/watch?v=KsjKI2l0hN4",
+    "https://www.nikkei.com/article/DGXZQOUA061680W6A300C2000000/",
+    "https://globalvisa.jp/jesta-nihon/",
+    "https://linkasia.jp/blog/?p=2714",
+    "https://kintetsu.com/ja/news/%E6%97%A5%E6%9C%AC%E7%89%88esta%E5%B0%8E%E5%85%A5%E3%81%B8%EF%BC%812028%E5%B9%B4%E5%BA%A6%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8B%E6%96%B0%E3%83%BB%E9%9B%BB%E5%AD%90%E6%B8%A1%E8%88%AA%E8%AA%8D/",
+    "https://ueda-consult.com/what-is-jesta-japan-travel-authorization/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Everestagi 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://www.esrij.com/purchases/partners-list/",
+    "https://estage-grp.com/partners/",
+    "https://dairitenboshu.com/column/detail/seiki-dairiten",
+    "https://ecnomikata.com/blog/51120/",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://b-seeds.com/business/use/contract",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Everestagi Japan",
+   "results": [
+    "https://everestagi.com/",
+    "https://www.everestglobal.com/",
+    "https://www.linkedin.com/company/everestagi",
+    "https://en.japantravel.com/guide/jesta-what-travelers-need-to-know/72065",
+    "https://www.youtube.com/watch?v=8In2sL2BIt4",
+    "https://www.international-schools-database.com/in/tokyo/everest-international-school-japan-tokyo",
+    "https://www.facebook.com/EverestCorporation/photos/",
+    "https://www.facebook.com/natgeotravel/videos/when-considering-visiting-japan-many-prospective-travelers-worry-about-overtouri/1367747418123244/",
+    "https://everesthrgateway.com/",
+    "https://everestjapanese.edu.np/study-in-japan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Everestagi manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Le8Z7yYQHUxc9qEkF02s4lOfAeVjRbrvjW66w7Eqy7r1o759v",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://c3.ai/customers",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.everpuredata.com/customers.html",
+    "https://www.estesgrp.com/resources/successful-case-studies/",
+    "https://www.equinix.com/insights/case-studies",
+    "https://everesttech.com/case-studies",
+    "https://www.threekit.com/resources/case-studies",
+    "https://www.casestudies.com/customer/everest-industries"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Everestagi white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://www.emailvendorselection.com/best-white-label-saas-software-services/",
+    "https://everestagi.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Everestagi founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/everest-group/__lsL6LhB_mpG4e3CKKktu_XB4i3klTzQa9829To93GAI",
+    "https://startupfortune.com/how-everest-business-funding-is-leading-the-way-with-revenue-based-financing/",
+    "https://www.owler.com/company/everestgrp",
+    "https://everestbusinessfunding.com/",
+    "https://investors.everestglobal.com/news/news-details/2026/Everest-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+    "https://www.crunchbase.com/organization/everest",
+    "https://wikitia.com/wiki/Everest_Business_Funding",
+    "https://stockanalysis.com/stocks/eg/revenue/",
+    "https://growjo.com/company/Everest_Group",
+    "https://prospeo.io/c/everest-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Everestagi",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/fab_kanano",
+    "https://note.com/royal_vole835",
+    "https://note.com/hirokimiyano",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/note_engine/n/n9091a685197d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Everestagi",
+   "results": [
+    "https://x.com/yolandaaacao",
+    "https://jf.x.com/images/media-preview/2093845093136650545",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en",
+    "https://x.com/EverestToday",
+    "https://x.com/Agi_Spirakis/status/1681310624998109191",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Everestagi",
+   "results": [
+    "https://www.linkedin.com/company/everestagi",
+    "https://fr.linkedin.com/in/alexandra-tran-van-loc-66725aa2"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:facebook.com Everestagi",
+   "results": [
+    "https://www.facebook.com/everestmanila/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/wokeeverest.agi/",
+    "https://business.facebook.com/latest/home/",
+    "https://www.facebook.com/everestspices/",
+    "https://www.facebook.com/everestnig/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Everestagi note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://everestagi.com/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Everestagi X 投稿",
+   "results": [
+    "https://everestagi.com/",
+    "https://x.com/EverestGroup",
+    "https://www.linkedin.com/company/everestagi",
+    "https://www.instagram.com/everest_cos_/",
+    "https://x.com/EverestDotOrg",
+    "https://www.everestapp.org/",
+    "https://www.facebook.com/EverestAgs/",
+    "https://t.me/everestofficial/22633",
+    "https://www.everest.gr/en/privacy-policy/",
+    "https://docs.everestagi.com/sdk"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

@@ -1,0 +1,568 @@
+{
+ "name": "株式会社不二宮製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T06:07:52.956464+00:00",
+ "official_url": "http://www.fujimiya-s.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "松岡　徳康",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "松岡 徳康",
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒864-0025 荒尾市高浜字前1825-50",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "15名（男10名、女5名）",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "□精密機械加工品・治具パーツの製作・組立 □新規事業　世界初の技術開発商品化□一般製缶（産業機械設備フレーム・架台・部品）",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要お取引先",
+    "value": "�且O井三池製作所 �鰹ｬ林製作所 不二ライトメタル�� その他",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は1952年の創業以来70年以上の歴史を持つ金属製品加工業者です",
+    "url": "https://fujimiya-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "大型製缶業を中心に精密機械加工を加え、少量多品種の金属製品加工を行っています",
+    "url": "https://fujimiya-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "近年では金属製品加工とプラスチック技術を生かした新規事業に積極的に取り組んでいます",
+    "url": "https://fujimiya-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "・オリジナル製品の組み立て（当社製品を使ったオブジェ等の製作）",
+    "url": "https://fujimiya-s.jp/saiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の受け取り、検収等倉庫の在庫管理",
+    "url": "https://fujimiya-s.jp/saiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品（ArtoyModel)がテレビで紹介されます！ | 精密機械加工・製缶加工の株式会社不二宮製作所（熊本県荒尾市）",
+    "url": "https://fujimiya-s.jp/blog/2025/03/07/%E5%BD%93%E7%A4%BE%E8%A3%BD%E5%93%81%EF%BC%88artoymodel%E3%81%8C%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%EF%BC%81/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品（ArtoyModel)がテレビで紹介されます！",
+    "url": "https://fujimiya-s.jp/blog/2025/03/07/%E5%BD%93%E7%A4%BE%E8%A3%BD%E5%93%81%EF%BC%88artoymodel%E3%81%8C%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%EF%BC%81/",
+    "pass": 1
+   },
+   {
+    "quote": "○コンクリート二次製品製造用鋼製型枠、設計制作",
+    "url": "http://websp01.com/fujimiya/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "今日の仕事に感謝の真心を尽くし、常に喜ばれる製品をより早く、より確実に提供し、真に社会に存在価値ある企業たらんとす",
+    "url": "http://websp01.com/fujimiya/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "・コンクリート二次製品製造用鋼製型枠、設計制作",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "一般製缶、コンクリート二次製品鋼製型枠など 製缶加工部門",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "②産業設備・設備機器製作[環境・流体・建機製品等]",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "quote": "感謝の真心を尽くし、常に喜ばれる製品を！",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "大型製缶業を中心に精密機械加工を加え、少量多品種の金属製品加工を行っています",
+    "url": "https://fujimiya-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ふたつの部門が融合することで殆どの設備、装置類の加工・組立が自社内で可能！少数多品種の設計・加工・３次元測定をスピーディに対応致します",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "ふたつの部門が融合することで殆どの設備、装置類の加工・組立が自社内で可能！少数多品種の設計・加工・３次元測定をスピーディに対応致します",
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご希望の際はお問い合わせフォームよりご連絡ください",
+    "url": "https://fujimiya-s.jp/saiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 精密機械加工・製缶加工の株式会社不二宮製作所（熊本県荒尾市）",
+    "url": "https://fujimiya-s.jp/contact1/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社（不二宮製作所）へのご相談・ご質問などのお問い合わせは以下のフォームよりお送りください",
+    "url": "https://fujimiya-s.jp/contact1/",
+    "pass": 3
+   },
+   {
+    "quote": "皆様からのお問い合わせを心よりお待ちしております",
+    "url": "https://fujimiya-s.jp/contact1/",
+    "pass": 3
+   },
+   {
+    "quote": "このサイトでは、お客様より商品のご注文、アンケートまたはキャンペーンのご応募、各種お問い合わせの際に、お客様の個人情報をお伺いすることがあります",
+    "url": "https://fujimiya-s.jp/contact1/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密機械加工・製缶加工の株式会社 不二宮製作所 （熊本県荒尾 ... — 精密機械加工・製缶加工の株式会社 不二宮製作所 （熊本県荒尾 ... 株式会社不二宮製作所 https://fujimiya-s.jp",
+    "url": "https://fujimiya-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "商品 部紹介 | 精密機械加工・製缶加工の株式会社 不二宮製作所 ... — 商品 部紹介 | 精密機械加工・製缶加工の株式会社 不二宮製作所 ... 株式会社不二宮製作所 https://fujimiya-s.jp > shouhinnbu",
+    "url": "https://fujimiya-s.jp/shouhinnbu/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 | 精密機械加工・製缶加工の株式 会社不二宮製作所 ... — 会社 案内 | 精密機械加工・製缶加工の株式 会社不二宮製作所 ... 株式会社不二宮製作所 https://fujimiya-s.jp > about",
+    "url": "https://fujimiya-s.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社不二宮製作所 【熊本/荒尾/金型製作/機械加工/製缶加工 ... — 株式 会社不二宮製作所 【熊本/荒尾/金型製作/機械加工/製缶加工 ... websp01.com http://websp01.com > fujimiya > info",
+    "url": "http://websp01.com/fujimiya/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "不二宮製作所 | 企業 情報 | イプロスものづくり — 不二宮製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社不二宮製作所 の採用・求人 情報 -engage - エンゲージ — 株式 会社不二宮製作所 の採用・求人 情報 -engage - エンゲージ エンゲージ https://en-gage.net > fujimiya-s_saiyo",
+    "url": "https://en-gage.net/fujimiya-s_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 不二宮製作所 （熊本県）の 会社概要 ・役員 - Compalyze — 株式会社 不二宮製作所 （熊本県）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/2330001011671",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密機械加工・製缶加工の株式会社 不二宮 ... — お問い合わせ | 精密機械加工・製缶加工の株式会社 不二宮 ... 株式会社不二宮製作所 https://fujimiya-s.jp > contact1",
+    "url": "https://fujimiya-s.jp/contact1/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 不二宮製作所 - 熊本県ものづくり工業会 — 株式会社 不二宮製作所 - 熊本県ものづくり工業会 熊本県ものづくり工業会 http://jqkk.jp > member > fuzimiya",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 不二宮製作所 | KJCBiz | 企業のビジネスを応援する ... — 株式会社 不二宮製作所 | KJCBiz | 企業のビジネスを応援する ... KJCBiz https://kjcbiz.net > ... > 機械要素・部品・工具",
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "pass": 3
+   },
+   {
+    "quote": "不二宮製作所 | 企業情報 | イプロスものづくり — 不二宮製作所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "会社案内｜株式会社不二宮製作所【熊本/荒尾/金型製作/機械加工/製缶加工/コンクリート型枠】",
+    "url": "http://websp01.com/fujimiya/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "○治具パーツ精密機械加工品の設計、制作、組立",
+    "url": "http://websp01.com/fujimiya/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "熊本県荒尾市を拠点に、50年以上の歴史を持った精密機械加工などの金型製作や製缶加工を行う会社です",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "・治具パーツ精密機械加工品の設計、制作、組立",
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和60年 精密金型加工開始",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "quote": "①治具・工具精密部品機械加工 製作・組立まで",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "quote": "②プレス金型・プラスチック金型 設計・製作",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   },
+   {
+    "quote": "熊本県荒尾市を拠点に、長年の歴史を持った精密機械加工などの金型製作や製缶加工を行う会社です",
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CAD／CAM（1台）",
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 不二宮製作所 | Arao-shi Kumamoto - Facebook 株式会社 不二宮製作所 | Arao-shi Kumamoto - Facebook Facebook https://www.facebook.com > fujimiya",
+    "url": "https://www.facebook.com/fujimiya.s/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 不二宮製作所 added a new photo. - Facebook 株式会社 不二宮製作所 added a new photo. - Facebook Facebook https://www.facebook.com > fujimiya.s > photos",
+    "url": "https://www.facebook.com/fujimiya.s/photos/470102603028027/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fujimiya-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/saiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/blog/2025/03/07/%E5%BD%93%E7%A4%BE%E8%A3%BD%E5%93%81%EF%BC%88artoymodel%E3%81%8C%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%EF%BC%81/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://fujiseimitu.co.jp/feature/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/shouhinnbu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://websp01.com/fujimiya/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2007198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujimiya-s.jp/contact1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://jqkk.jp/member/fuzimiya.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kjcbiz.net/company/20220228fujimiya/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fujimiya.s/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujimiya.s/photos/470102603028027/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "不二宮製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://fujiseimitu.co.jp/feature/",
+    "https://fujimiya-s.jp/",
+    "https://fujimiya-s.jp/shouhinnbu/",
+    "https://newsdig.tbs.co.jp/articles/rkk/1796892?display=1",
+    "https://mono.ipros.com/product/detail/2001675128/",
+    "https://metoree.com/categories/8928/area/kumamoto/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://fujimiya-s.jp/about/",
+    "https://www.youtube.com/@%E4%B8%8D%E4%BA%8C%E5%AE%AE%E8%A3%BD%E4%BD%9C%E6%89%80"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "不二宮製作所 会社概要 事業内容",
+   "results": [
+    "https://fujimiya-s.jp/about/",
+    "http://websp01.com/fujimiya/info.html",
+    "https://mono.ipros.com/company/detail/2007198/",
+    "https://en-gage.net/fujimiya-s_saiyo/",
+    "https://compalyze.co.jp/company/2330001011671",
+    "http://jqkk.jp/member/fuzimiya.html",
+    "https://en-hyouban.com/company/10012875385/",
+    "https://kjcbiz.net/company/20220228fujimiya/",
+    "https://ja.nc-net.or.jp/company/66128/",
+    "https://fujimiya-s.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "不二宮製作所 お問い合わせ メール",
+   "results": [
+    "https://fujimiya-s.jp/contact1/",
+    "http://jqkk.jp/member/fuzimiya.html",
+    "https://kjcbiz.net/company/20220228fujimiya/",
+    "https://mono.ipros.com/company/detail/2007198/",
+    "https://www.fujimfg.co.jp/contact/confirm/",
+    "https://fujimiya-k.jp/contact/",
+    "https://www.city.arao.lg.jp/pdf/dlPq=57473_filelib_d0b72b587eec62aa74a601ed5b2b252d.pdf",
+    "https://ja.nc-net.or.jp/company/66128/",
+    "https://en-gage.net/fujimiya-s_saiyo/",
+    "https://www.fujimfg.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 不二宮製作所",
+   "results": [
+    "https://note.com/rocky2h/n/nbe91b1da1d85",
+    "https://note.com/pantocoffee/n/n89951e31ff2e",
+    "https://note.com/kwoodworks/n/n23686644be15?hl=en",
+    "https://note.com/jog_jp/n/n8538ae3d1e93",
+    "https://note.com/naoto_kanesaka/n/n0383ee01a471",
+    "https://note.com/pantocoffee/n/ne7e4431c35e0",
+    "https://note.com/rasen/n/n9bfe0e602277",
+    "https://note.com/tag/%E4%B8%AD%E7%AB%8B%E5%85%AC%E6%AD%A3",
+    "https://note.com/pocoa_420/n/n63f4e3b90420",
+    "https://note.com/tokuriki/n/nb584aa5e27d6?hl=zh-Hant"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 不二宮製作所",
+   "results": [
+    "https://x.com/graphicaljob/status/1465529832486289415",
+    "https://x.com/kozeni0505/status/2123734781045207167",
+    "https://x.com/TAIGA_KYOMO33",
+    "https://x.com/ssocj",
+    "https://x.com/RKB_EVENT",
+    "https://x.com/amaharu417/all",
+    "https://x.com/katsumohi21",
+    "https://x.com/fujikoogei",
+    "https://x.com/runn01/status/2120428044850700456"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 不二宮製作所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E7%91%9E%E7%A9%82/%E8%97%A4%E4%BA%95",
+    "https://www.linkedin.com/pub/dir/Mizuho/Fujii",
+    "https://jp.linkedin.com/pub/dir/mizuho/fujii",
+    "https://jp.linkedin.com/pub/dir/Mizuho/Fujii/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/tomomi-hanyu-a984a9117",
+    "https://jp.linkedin.com/in/taishi-matsumoto-ba3a1794",
+    "https://jp.linkedin.com/in/saki-endo-aa2324161",
+    "https://jp.linkedin.com/in/hiroka2hakko",
+    "https://jp.linkedin.com/in/%E5%B0%9A-%E5%B0%8F%E5%B3%B6-b199771a0",
+    "https://jp.linkedin.com/in/瑞穂-藤井-89641950"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 不二宮製作所",
+   "results": [
+    "https://www.facebook.com/fujimiya.s/",
+    "https://www.facebook.com/fujimiya.s/photos/470102603028027/",
+    "https://www.facebook.com/sekakyu/posts/7%E6%9C%8827%E6%97%A5%E6%94%BE%E9%80%81%E5%86%85%E5%AE%B9%E4%BC%B8%E7%B8%AE%E8%87%AA%E5%9C%A8%E5%B9%BE%E4%BD%95%E5%AD%A6%E7%8E%A9%E5%85%B7%E3%81%8A%E3%82%82%E3%81%A1%E3%82%83%E3%82%82%E9%81%8A%E3%81%B6%E3%81%A0%E3%81%91%E3%81%8B%E3%82%89%E9%81%8A%E3%81%B3%E3%81%AA%E3%81%8C%E3%82%89%E5%AD%A6%E3%81%B6%E7%9F%A5%E8%82%B2%E7%8E%A9%E5%85%B7%E3%81%B8%E3%81%AE%E3%83%8B%E3%83%BC%E3%82%BA%E3%81%8C%E5%B9%B4%E3%80%85%E5%A2%97%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E7%86%8A%E6%9C%AC%E7%9C%8C%E8%8D%92%E5%B0%BE%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E4%B8%8D%E4%BA%8C%E5%AE%AE%E8%A3%BD%E4%BD%9C%E6%89%80%E7%94%A3%E6%A5%AD%E6%A9%9F%E6%A2%B0%E3%81%AE%E9%83%A8%E5%93%81%E3%81%8B%E3%82%89%E5%A4%A7%E5%9E%8B/1360196036113828/",
+    "https://www.facebook.com/61583458945954/videos/%E3%82%A2%E3%83%BC%E3%83%88%E3%82%A4%E3%83%A2%E3%83%87%E3%83%AB-%E3%82%B0%E3%83%83%E3%83%89%E3%83%88%E3%82%A4-%E7%9F%A5%E8%82%B2%E7%8E%A9%E5%85%B7-%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7-%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%A2/2613149049154807/",
+    "https://www.facebook.com/DAICOMFG/posts/jasis%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E3%81%A7%E6%88%91%E3%81%8C%E7%A4%BE%E3%82%A4%E3%83%81%E6%8E%A8%E3%81%97%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E7%99%BB%E5%A0%B497%E6%9C%A8103013%E7%95%AA%E7%9B%AE%E3%81%AB%E7%99%BB%E5%A0%B4%E3%81%99%E3%82%8B%E3%81%AE%E3%81%A7%E8%A6%8B%E9%80%83%E3%81%95%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E8%81%B4%E8%AC%9B%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E8%81%B4%E8%AC%9B%E5%BE%8C%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E6%9D%A5%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0/779641953960599/",
+    "https://www.facebook.com/DAICOMFG/videos/%E7%9F%B3%E8%8B%B1%E3%82%AC%E3%83%A9%E3%82%B9%E7%AE%A1%E6%9B%B2%E3%81%92%E5%8A%A0%E5%B7%A5/1553079595131114/",
+    "https://www.facebook.com/groups/613613852565598/posts/1960360901224213/",
+    "https://www.facebook.com/NishiyamaCorp/posts/9%E6%9C%8820%E6%97%A5%E7%81%AB-23%E6%97%A5%E9%87%91%E3%81%BE%E3%81%A7%E3%83%89%E3%82%A4%E3%83%84%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8Binnotrans2022%E3%81%AB%E5%88%9D%E3%82%81%E3%81%A6%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E9%80%9F%E5%A0%B1%E3%81%A7%E7%8F%BE%E5%9C%B0%E3%81%AE%E5%86%99%E7%9C%9F%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99/156797717029509/",
+    "https://m.facebook.com/HAKATA.TSA/videos/2164975990407410/?locale=ne_NP&_rdr",
+    "https://www.facebook.com/fujimiya.s/posts/不二宮製作所では創業60年を支えてきた製缶加工精密機械加工部門にくわえ新製品開発にも力をいれています日々の業務や新製品情報について更新していきますhttpfuj/635291113175841/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "不二宮製作所 note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGXMZO63582090Y0A900C2LX0000/",
+    "https://hyoka.ofc.kyushu-u.ac.jp/html/100021079_ja.html",
+    "https://note.com/mac_helps_ucan/n/nab226f6349eb",
+    "http://websp01.com/fujimiya/info.html",
+    "https://www.instagram.com/p/DWf7DxejLoh/",
+    "https://cnavi.g-search.or.jp/detail/2330001011671.html",
+    "https://shinsotsushukatsu-real.com/toy-company-list/",
+    "https://www.instagram.com/reel/DAsYe4yyrqA/",
+    "https://fujimiya-s.jp/",
+    "https://fujimiya-s.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "不二宮製作所 X 投稿",
+   "results": [
+    "https://fujimiya-s.jp/",
+    "http://jqkk.jp/member/fuzimiya.html",
+    "https://en-hyouban.com/company/10012875385/",
+    "https://www.youtube.com/watch?v=bnzu3qlar4k",
+    "https://ja.nc-net.or.jp/company/66128/",
+    "https://www.facebook.com/fujimiya.s/?locale=ja_JP",
+    "https://mono.ipros.com/company/detail/2007198/",
+    "https://en-gage.net/fujimiya-s_saiyo/",
+    "https://www.instagram.com/fujimiyaseisakusho/",
+    "https://www.tiktok.com/@fujimiyaseisakusho"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "name": "Brickanta",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:03:36.286679+00:00",
+ "official_url": "https://www.brickanta.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Project Intelligence for Construction Teams",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Brickanta is an agentic AI platform for society builders that follow your projects from tender to handover. It keeps track of what was agreed, why, and what’s still open, so nobody starts from scratch when work changes hands. All knowledge stays with your company.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask Your Project Anything",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask about requirements, decisions or risks across your project files. Brickanta uses the shared project record to answer, with the context from previous tasks.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assess a Tender Before You Price It",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The whole project is already there, with no uploading and no re-explaining.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One shared project instead of a hundred private chats.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built by construction engineers and lawyers, so everyone gets expert results without writing perfect prompts.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It knows how your projects run, because they run on your structure.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It gets better in two ways: every new AI model makes it smarter, and every project teaches it more about how you work.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Brickanta connects AI models to project documents, company standards and construction workflows.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our own runtime: how agents plan, use tools, pause for approval and get measured. This is what turns model output into work you can build on.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bid review, contract review, procurement, control plans. Construction expertise written down, so the agents apply it the way your best people would.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We read the whole project, drawings and specifications included, and turn it into structured facts. Every finding links back to the page it came from.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Where the work happens. Chat, workflows and a project memory that holds every requirement, risk and decision across the project’s life.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SharePoint, Google Drive, Dropbox and the project systems you already run. We read from the source and keep up as it changes.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for the Whole Project Team",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From the first tender to the final inspection, everyone works from the same project. What one team decides is there for the next.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review requirements, contract deviations and risks before pricing a tender. Each finding links to its source and stays available when the project moves into delivery.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare work packages with contract requirements and flagged clauses, using suppliers and prices from your past projects.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review agreements, changes and decisions before project meetings, with supporting documents for each point.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep project lessons available across regions and business units, including when people move on.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your project material and company standards to Brickanta, so your team can build on the tools and workflows it already uses.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring project material from SharePoint and OneDrive into your construction workflows.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn company standards into rules that agents apply across projects.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continents with Rover projects",
+    "url": "https://www.brickanta.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Spentab: First with rubber in artificial turf, now first with AI in its projects",
+    "url": "https://www.brickanta.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Brickanta Partnership Program",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Brickanta Preferred Partners",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "As a Brickanta partner, you are a certified expert on Brickanta who can help construction companies with AI implementation. You gain access to new revenue streams, for example through Brickanta's referral program, and also get access to hands-on support from Brickanta's engineering team. Want to learn more? Fill out the contact form to get in touch with our partnership team.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Intended for construction lawyers and other domain specialists who provide human expertise that complements the capabilities of AI agents.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Product & Integration",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "As a product & integration partner, your solution becomes an integrated part of Brickanta, verified by Brickanta's engineers.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "and the other in IT. That makes it pretty clear to me which systems actually solve problems out in the real world, and Brickanta is one of them!\"",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "As a Brickanta partner, you are a certified expert in agentic AI for the construction industry and work side-by-side with Brickanta's engineering team. You get access to Brickanta's internal training (Brickanta Academy), a Sandbox environment in the platform, all integration documentation, and technical support from Brickanta's forward deployed engineering team.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Gain access to our team for joint content and co-marketing, joint webinars, exclusive invitations to the Brickanta AI summit, and sales support from Brickanta.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Help your customers implement Brickanta and deliver deeper value throughout the project cycle.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Through Brickanta Academy, you learn how the platform works from the ground up, and after completing the training, you become a certified Brickanta expert. Then you are ready to take the step into live client projects.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Brickanta is built for the long term. We work as a partner. No hidden fees, everything included from day one: unlimited AI usage, a dedicated implementation expert, user training, system integrations, and direct product influence.",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How is Brickanta priced?",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Per user per month. The price includes agents, model usage, integrations and support from our forward-deployed engineers, so there are no separate usage bills.",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Do you offer group or enterprise agreements?",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. For groups with several subsidiaries or business units, we set up agreements covering rollout, training and support across the organisation.",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Rover is an international infrastructure company building ports, railways, roads and bridges across four continents. Headquarters: Spain. Swedish office: Stockholm.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "What can a metro project in Madrid teach a railway team in Stockholm? At Rover, the answer arrives before the first shovel hits the ground. This is how they build with Brickanta.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "Continents with Rover projects",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "“An advantage of building in so many different countries is that a project in Madrid can just as well teach something to a team in Stockholm.”",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "One of Rover’s most valuable assets is all the knowledge it has gained from previous projects, and most of it is buried in old documents.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "Rover builds with Brickanta from tender through quality assurance, with finished projects feeding the next one.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "Rover’s Swedish team brings lessons from earlier projects into live bids and quality work.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "“When the knowledge stays within the Rover Group, then whoever starts a new project can get the experience of everyone who came before.”",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "H2 develops, builds and manages residential projects across Sweden. Headquarters: Ulricehamn.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "H2 has grown from a startup in Ulricehamn into a group worth billions of kronor by challenging how construction usually works. Now its project leaders and buyers work with Brickanta to take on more projects without adding the same amount of admin.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "Residential construction and property development",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "Active projects with thousands of apartments under construction",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "Project files read and searchable in a single project",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "H2 grows fast, and every new project brings thousands of documents, dozens of procurements and the same administrative load as the last one.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "H2 brought Brickanta into its real projects, starting with procurement, and has helped shape the platform around how a builder actually works.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "H2 uses Brickanta in live projects and has made its own way of working part of the platform.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "Sakofall takes projects from land acquisition through development and construction with a small team and a network of external contractors. Now, they read agreements, ground conditions and detailed plans faster, and sees risks earlier in every project.",
+    "url": "https://www.brickanta.com/customers/sakofall",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by ambitious society builders",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by ambitious society builders",
+    "url": "https://www.brickanta.com/pricing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When a change order arrives, see what was originally agreed, what changed, and the documents behind both. Assess the claim on facts.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "800+ employees",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, privacy and responsible AI are part of how Brickanta works. Review our compliance status, controls and policies in the Trust Center.",
+    "url": "https://www.brickanta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "800+ employees",
+    "url": "https://www.brickanta.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "As a Brickanta partner, you are a certified expert on Brickanta who can help construction companies with AI implementation. You gain access to new revenue streams, for example through Brickanta's referral program, and also get access to hands-on support from Brickanta's engineering team. Want to learn more? Fill out the contact form to get in touch with our partnership team.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "As a product & integration partner, your solution becomes an integrated part of Brickanta, verified by Brickanta's engineers.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "As a Brickanta partner, you can earn money by introducing new customers to Brickanta. You get paid for every new customer you introduce to the platform (referral fee), and also receive a share of the revenue.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "01 Revenue Streams",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "What can a metro project in Madrid teach a railway team in Stockholm? At Rover, the answer arrives before the first shovel hits the ground. This is how they build with Brickanta.",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "800+ employees",
+    "url": "https://www.brickanta.com/customers/rover",
+    "pass": 1
+   },
+   {
+    "quote": "Around 170 employees",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "H2 uses Brickanta in live projects and has made its own way of working part of the platform.",
+    "url": "https://www.brickanta.com/customers/h2",
+    "pass": 1
+   },
+   {
+    "quote": "Sakofall takes projects from land acquisition through development and construction with a small team and a network of external contractors. Now, they read agreements, ground conditions and detailed plans faster, and sees risks earlier in every project.",
+    "url": "https://www.brickanta.com/customers/sakofall",
+    "pass": 1
+   },
+   {
+    "quote": "A small team carries each project from land deal to handover, and the earliest decisions carry the biggest risks.",
+    "url": "https://www.brickanta.com/customers/sakofall",
+    "pass": 1
+   },
+   {
+    "quote": "Several tenders arrive every week, each with hundreds of pages to read before Spentab can decide whether to bid.",
+    "url": "https://www.brickanta.com/customers/spentab",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "As a Brickanta partner, you are a certified expert on Brickanta who can help construction companies with AI implementation. You gain access to new revenue streams, for example through Brickanta's referral program, and also get access to hands-on support from Brickanta's engineering team. Want to learn more? Fill out the contact form to get in touch with our partnership team.",
+    "url": "https://www.brickanta.com/partnership",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.brickanta.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/customers/rover",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/customers/h2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/customers/sakofall",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/customers/spentab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/resources/blog/klang-and-brickanta-partner-to-reduce-the-risk-of-important-decisions-being-lost-in-construction-projects",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/resources/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brickanta.com/resources/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Brickanta 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Brickanta",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Brickanta",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Brickanta",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Brickanta",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brickanta X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

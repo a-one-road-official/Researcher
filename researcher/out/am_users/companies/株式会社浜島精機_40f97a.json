@@ -1,0 +1,658 @@
+{
+ "name": "株式会社浜島精機",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T06:07:50.415581+00:00",
+ "official_url": "http://www.hamashima-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "浜島 保人",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "浜島　保人",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本　　社　〒395-0244 長野県飯田市山本4075 第２工場　〒395-0244 長野県飯田市山本4828",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "395-0244長野県飯田市山本４０７５",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業分野",
+    "value": "精密機械加工、円筒研磨、航空宇宙",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "精密機器部品加工 省力化機器・一般自動製造機器製造 半導体製造機器部品 航空機器部品 自動車関連部品",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "部品加工・円筒研磨/航空機器部品／半導体製造機器部品／医療機器部品/その他",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25人",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の品質保証とより良い製品づくりに取り組むため、",
+    "url": "https://hamashima-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益 機械品質管理",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空宇宙向け部品、半導体製造装置、医療機器の部品加工を製行う当社にて製品の品検査・仕上げをご担当頂きます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益 仕事の内容 ■航空宇宙向け部品、半導体製造装置、医療機器の部品加工を製行う当社にて製品の品検査・仕上げをご担当頂きます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・製品の手仕上げ（バリ取り・磨き） ・寸法検査 等 ※使用する器具：3次元測定器、画像測定器、顕微鏡 等 募集職種 航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【必須】宇宙向け製品に携わっていきたい方、長期でキャリアを築いていきたい方【尚可】工場での検査・仕上げ（器具を使って測定したことがある）の実務経験（加工経験のある方） 【当社の魅力】業容が拡大基調にあり、新しい素材や技術分野にもいろいろチャレンジできます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益 その他機械/電気/電子製品専門職",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製品検査の業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製品検査の業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【具体的な仕事内容】■製品の手仕上げ（バリ取り・磨き）■寸法検査 等【働き方】■家族手当や退職金制度が完備されているため、長期でのキャリア設計面で安心です",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益/地域未来牽引企業 その他機械/電気/電子製品専門職",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益/地域未来牽引企業 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製品検査の業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益/地域未来牽引企業",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【必須】■製品検査のご経験【尚可】■航空・宇宙業界への知見 【業績に関して】業容が拡大基調にあり、新しい素材や技術分野にも積極的にチャレンジできます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "単品試作品から量産まで、幅広いニーズに対応します",
+    "url": "https://hamashima-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "■製造部門:オペレーター実務（NC旋盤、マシニングセンター） ■生産技術部門：製造工程の設計開発/不具合の原因特定と改善 【競合優位性/特徴】 ■マシニングセンターからNC旋盤、円筒研磨と幅広く対応 ■小ロットから量産まで対応 ■航空宇宙産業への取り組みを強化",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空、宇宙及び防衛分野向けの金属部品及び治工具の機械加工",
+    "url": "https://hamashima-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空、宇宙及び防衛分野向けの金属部品及び治工具の機械加工",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機械加工、円筒研磨、航空宇宙",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "航空、宇宙及び防衛分野向けの金属部品及び治工具の機械加工",
+    "url": "https://hamashima-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "部品加工・円筒研磨/航空機器部品／半導体製造機器部品／医療機器部品/その他",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験可【飯田/生産管理】航空・宇宙分野/転勤無/11年連続増収増益 生産管理",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて生産管理業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 未経験可【飯田/生産管理】航空・宇宙分野/転勤無/11年連続増収増益 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて生産管理業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 未経験可【飯田/生産管理】航空・宇宙分野/転勤無/11年連続増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【必須】■卒業後15年以内の方【尚可】■航空・宇宙業界への知見【業績に関して】業容が拡大基調にあり、新素材や技術分野にも積極的にチャレンジできます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益 機械品質管理",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空宇宙向け部品、半導体製造装置、医療機器の部品加工を製行う当社にて製品の品検査・仕上げをご担当頂きます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益 仕事の内容 ■航空宇宙向け部品、半導体製造装置、医療機器の部品加工を製行う当社にて製品の品検査・仕上げをご担当頂きます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・製品の手仕上げ（バリ取り・磨き） ・寸法検査 等 ※使用する器具：3次元測定器、画像測定器、顕微鏡 等 募集職種 航空・宇宙向け製品高シェア【飯田/製品検査・仕上げ】転勤無/増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【必須】宇宙向け製品に携わっていきたい方、長期でキャリアを築いていきたい方【尚可】工場での検査・仕上げ（器具を使って測定したことがある）の実務経験（加工経験のある方） 【当社の魅力】業容が拡大基調にあり、新しい素材や技術分野にもいろいろチャレンジできます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■製造部門:オペレーター実務（NC旋盤、マシニングセンター） ■生産技術部門：製造工程の設計開発/不具合の原因特定と改善 【競合優位性/特徴】 ■マシニングセンターからNC旋盤、円筒研磨と幅広く対応 ■小ロットから量産まで対応 ■航空宇宙産業への取り組みを強化",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "2013年に航空宇宙分野の国際品質システム規格「JISQ9100」を取得 募集職種 【長野/飯田市】製造オペレーター/転勤無/増収増益で安定経営◎",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【飯田/製造オペレーター】航空宇宙/転勤無/11年連続増益/地域未来牽引企業 機械製造オペレーター/ラインマネージャー",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製造オペレーターの業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 【飯田/製造オペレーター】航空宇宙/転勤無/11年連続増益/地域未来牽引企業 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製造オペレーターの業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 【飯田/製造オペレーター】航空宇宙/転勤無/11年連続増益/地域未来牽引企業",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験可【飯田/製造オペレーター】航空・宇宙分野/転勤無/11年連続増収増益 機械製造オペレーター/ラインマネージャー",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 未経験可【飯田/製造オペレーター】航空・宇宙分野/転勤無/11年連続増収増益 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製造オペレーターの業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 未経験可【飯田/製造オペレーター】航空・宇宙分野/転勤無/11年連続増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益 その他機械/電気/電子製品専門職",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製品検査の業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社浜島精機 求人名 未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益 仕事の内容 ■旅客機などを含めた航空宇宙業界向けの部品や半導体製造装置・医療機器の部品加工を請け負う当社にて製品検査の業務をご担当いただきます",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 未経験可【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "【飯田/製品検査】航空・宇宙分野/転勤無/11年連続増収増益/地域未来牽引企業 その他機械/電気/電子製品専門職",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "航空、宇宙及び防衛分野向けの金属部品及び治工具の機械加工",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式 会社浜島精機 | 加工 会社 ナビ - 営業製作所 — 株式 会社浜島精機 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/1NDdFWYRxiF8",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業 ... — 会社 案内 - 浜島精機 - 精密機械加工・試作品・航空宇宙産業 ... 浜島精機 https://hamashima-ss.co.jp > company",
+    "url": "https://hamashima-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社浜島精機 の中途採用・転職・求人 情報 — 株式 会社浜島精機 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/e7069/",
+    "pass": 3
+   },
+   {
+    "quote": "浜島精機 | 企業 情報 - イプロス ものづくり — 浜島精機 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > 建材・資材・什器メーカー",
+    "url": "https://www.ipros.com/company/detail/390915/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社浜島精機 ｜エアロスペース飯田(飯田航空宇宙 ... — 株式 会社浜島精機 ｜エアロスペース飯田(飯田航空宇宙 ... エアロスペース飯田 http://www.aerospace-iida.com > エアロスペース飯田",
+    "url": "http://www.aerospace-iida.com/pj/post-9.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 浜島精機 - 精密機械加工・試作品・航空宇宙 ... — お問い合わせ - 浜島精機 - 精密機械加工・試作品・航空宇宙 ... 浜島精機 https://hamashima-ss.co.jp > contact",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "浜島精機 | 企業情報 - イプロス ものづくり — 浜島精機 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > 建材・資材・什器メーカー",
+    "url": "https://www.ipros.com/company/detail/390915/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 浜島精機 - 精密機械加工・試作品・航空宇宙産業《単品から量産品と幅広く対応》",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "あなたからのお問い合わせをお待ちしています",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせをご希望の方は、お手数ですが、一旦お問い合わせフォームより送信をお願いします",
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hamashima-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hamashima-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hamashima-ss.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/1NDdFWYRxiF8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hamashima-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/e7069/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hamashima-ss.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shimaseiki.co.jp/irj/inquiry.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamajima.co.jp/feedback/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "浜島精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://fukuiseikikogyo.co.jp/product/prototyping.php",
+    "https://kakounosusume.com/product/epomold/",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://www.zen.co.jp/",
+    "https://hamashima-ss.co.jp/point/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "浜島精機 会社概要 事業内容",
+   "results": [
+    "https://eigyo-mfg.com/service/navi/company/1NDdFWYRxiF8",
+    "https://hamashima-ss.co.jp/company/",
+    "https://www.r-agent.com/company/e7069/",
+    "https://www.ipros.com/company/detail/390915/",
+    "http://www.aerospace-iida.com/pj/post-9.html",
+    "https://portal.monodukuri-hojo.jp/pdf/20210055.pdf",
+    "https://compalyze.co.jp/company/5100001023332",
+    "https://acn-nagano.jp/acn_wp/wp-content/uploads/2021/10/1_3.pdf",
+    "https://rs-nagano.net/hero/201801_hamajimaseiki.html",
+    "https://nesuciida.com/company_details/cm/25/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "浜島精機 お問い合わせ メール",
+   "results": [
+    "https://hamashima-ss.co.jp/contact/",
+    "https://www.shimaseiki.co.jp/irj/inquiry.php",
+    "https://www.hamajima.co.jp/feedback/",
+    "https://www.r-agent.com/viewjob/jkf62b2a46b0e6f953/",
+    "https://www.ipros.com/company/detail/390915/",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://www.line.co.jp/inquiry/contact-product/",
+    "https://www.nippon-seiki.co.jp/contact/",
+    "https://eigyo-mfg.com/service/navi/company/1NDdFWYRxiF8",
+    "https://ja.nc-net.or.jp/company/90180/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 浜島精機",
+   "results": [
+    "https://note.com/sozoworks",
+    "https://note.com/sozoworks/n/n44d5af6be5e8",
+    "https://note.com/sozoworks/n/n6b3e9a42f077",
+    "https://note.com/sozoworks/n/nb5f41031aa41",
+    "https://note.com/sozoworks/n/n839e1eea3b83",
+    "https://note.com/sozoworks/n/n5e2bc3c5b0d4",
+    "https://note.com/sozoworks/n/na9ecb01490b7",
+    "https://note.com/sozoworks/all",
+    "https://note.com/sozoworks/n/nc36308bf527b",
+    "https://note.com/sozoworks/n/nd5c15f5feaed"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 浜島精機",
+   "results": [
+    "https://x.com/YOSHIKAZUcham",
+    "https://x.com/knight224521767",
+    "https://x.com/kazuyoshi_41",
+    "https://x.com/TamuraYosh",
+    "https://x.com/ENDURO_Yosshi",
+    "https://x.com/Yoshi_Shiihara",
+    "https://x.com/xPJ0z2DdbqWbegQ",
+    "https://x.com/hizumiyosikazu",
+    "https://x.com/cycomi/status/1130669808540737537",
+    "https://x.com/Hamachenko"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 浜島精機",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA/%E3%82%B5%E3%83%AF%E3%83%80",
+    "https://www.linkedin.com/pub/dir/%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA/%E3%82%B5%E3%82%AB%E3%82%A4",
+    "https://jp.linkedin.com/in/%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA-%E3%82%B5%E3%82%AB%E3%82%A4-950ab62a7",
+    "https://www.linkedin.com/pub/dir/Yoshikazu/Sakai",
+    "https://jp.linkedin.com/in/yoshikazu-hayashi-b2557369",
+    "https://jp.linkedin.com/pub/dir/%E3%82%AB%E3%82%BA/%E3%83%95%E3%82%B8/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%81%84%E3%81%AA%E3%81%92%E3%82%84",
+    "https://jp.linkedin.com/in/okazakiyoshikazu",
+    "https://jp.linkedin.com/in/%E7%BE%A9%E5%92%8C-%E4%B8%AD%E6%A1%90-4390102b6",
+    "https://jp.linkedin.com/in/%E9%80%B2-%E5%92%8C%E4%BB%81%E5%8E%9F-004351344"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 浜島精機",
+   "results": [
+    "https://www.facebook.com/Kazakoshi.kodomonomori/posts/1114%E5%9C%9F15%E6%97%A5%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%82%8B%E5%AD%90%E8%82%B2%E3%81%A6%E5%BF%9C%E6%8F%B4%E3%83%95%E3%82%A7%E3%82%B9ikuiku%E3%81%A7%E3%81%AF%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E4%BC%81%E6%A5%AD%E5%9B%A3%E4%BD%93%E3%81%AE%E5%8D%94%E8%B3%9B%E3%81%AE%E3%82%82%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%8D%94%E8%B3%9B%E4%BC%81%E6%A5%AD%E5%9B%A3%E4%BD%93%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%81%8B%E3%82%89%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E5%8D%94%E8%B3%9B%E9%87%91%E5%8D%94%E8%B3%9B%E5%93%81%E3%81%AF%E3%81%8A/1628754492596626/",
+    "https://www.facebook.com/espdara/posts/%E3%81%8A%E6%98%BC%E3%81%AF%E3%81%8A%E5%BC%81%E5%BD%93%E3%81%A8%E3%83%87%E3%82%B6%E3%83%BC%E3%83%88%E3%81%8A%E8%8C%B6%E3%81%AF%E3%81%AE%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A7%E3%81%97%E3%81%9F%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8A%E8%8C%B6%E3%81%AE%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0-%E4%B8%AD%E5%9B%BD%E8%8C%B6%E3%81%A8%E3%83%AB%E3%82%A4%E3%83%9C%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC-%E3%81%84%E3%81%84%E3%81%A0%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%95%E3%81%BE-%E6%B5%9C%E5%B3%B6%E7%B2%BE%E6%A9%9F%E3%81%95%E3%81%BE-da/2633401660022593/",
+    "https://www.facebook.com/p/%E3%82%B7%E3%82%AC%E3%83%8F%E3%83%A9-%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA-100004031957424/",
+    "https://ja-jp.facebook.com/public/%E6%BF%B1%E5%B3%B6-%E9%83%81",
+    "https://www.facebook.com/public/%E3%83%A0%E3%83%A9%E3%82%AB%E3%83%9F-%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA/?locale=ja_JP",
+    "https://www.facebook.com/p/%E3%83%9E%E3%83%84%E3%82%AA%E3%82%AB-%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA-100003354071761/",
+    "https://www.facebook.com/p/%E3%83%92%E3%83%AC%E3%83%B3%E3%82%B6%E3%82%AD-%E3%83%A8%E3%82%B7%E3%82%AB%E3%82%BA-100040937465600/",
+    "https://www.facebook.com/haimurubushi/posts/%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89%E5%8B%A2%E3%81%84%E3%82%88%E3%81%8F%E6%B5%B7%E3%81%B8%E8%88%B9%E3%81%A7%E3%81%97%E3%81%B0%E3%82%89%E3%81%8F%E9%80%B2%E3%82%80%E3%81%A8%E6%B5%B7%E3%81%AE%E7%9C%9F%E3%82%93%E4%B8%AD%E3%81%AB%E7%99%BD%E3%81%84%E7%A0%82%E3%81%AE%E5%B3%B6%E3%81%8C%E5%A7%BF%E3%82%92%E7%8F%BE%E3%81%97%E3%81%BE%E3%81%99%E5%B9%B2%E6%BD%AE%E3%81%AE%E3%81%A8%E3%81%8D%E3%81%AB%E3%81%97%E3%81%8B%E7%8F%BE%E3%82%8C%E3%81%AA%E3%81%84%E5%B9%BB%E3%81%AE%E5%B3%B6%E5%B0%8F%E6%B5%9C%E5%B3%B6%E3%81%AE%E6%B2%96%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E3%81%93%E3%81%AE%E7%A0%82%E3%81%AE%E5%B3%B6%E3%81%AB%E4%B8%8A%E9%99%B8%E3%81%99%E3%82%8B%E3%81%A8%E8%A6%8B%E6%B8%A1%E3%81%99%E3%81%8B%E3%81%8E%E3%82%8A3/1610824174411721/",
+    "https://www.facebook.com/yoshi.hiramatsu.artist/",
+    "https://www.facebook.com/株式会社浜島精機-678823722163110/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "浜島精機 note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGXMZO45964400R10C19A6L31000/",
+    "https://www.youtube.com/watch?v=ZbVQgckAZKc",
+    "https://hamashima-ss.co.jp/",
+    "https://rs-nagano.net/hero/201801_hamajimaseiki.html",
+    "https://minamishinshu.jp/enterprise_navi/064/",
+    "https://nagano-sdgs.com/company/1700/profile/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10101594854/",
+    "https://portal.monodukuri-hojo.jp/pdf/20210055.pdf",
+    "https://compalyze.co.jp/company/5100001023332",
+    "https://hamashima-ss.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "浜島精機 X 投稿",
+   "results": [
+    "https://hamashima-ss.co.jp/author/admin_hamashimass/",
+    "https://hamashima-ss.co.jp/",
+    "https://www.nikkei.com/article/DGXMZO45964400R10C19A6L31000/",
+    "https://i-port.biz/p/1713/",
+    "https://www.kittou.com/news/",
+    "https://mono-mado.techport.co.jp/dictionary/machining-processing",
+    "https://alumni.tut.jp/kaihou/kaihou26.pdf",
+    "https://www.chukei-news.co.jp/news/area/d000/page/84/",
+    "http://hamashima-ss.co.jp/",
+    "https://hamashima-ss.co.jp/point/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

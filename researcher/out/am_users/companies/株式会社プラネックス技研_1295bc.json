@@ -1,0 +1,807 @@
+{
+ "name": "株式会社プラネックス技研",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:06:50.434536+00:00",
+ "official_url": "https://www.planex-jp.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "内山 清昭",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "10億円",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "株式会社プラネックス技研（日本）／Planex Technology Inc.（Philippines）",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "簡易型による試作品製作、小ロット製品の製作、量産型・射出成形 各種治工具（振動溶着、熱板溶着、検査治具、測定治具、他）製作 CAD/CAMエンジニア派遣事業・CAD/CAM請負事業 ITエンジニア紹介事業",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちの手で生み出される製品は、社会に貢献し、人々の生活を豊かにする力を持っています",
+    "url": "https://planex-jp.com/ja",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型による試作品製作、小ロット製品の製作、量産型・射出成形",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "製品や部品の設計を行うため、設計者はCADソフトウェアを使用して、3Dモデルや2D図面を作成します",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具は、プラスチック製品の成型工程後の製品組立工程で使用されます",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "製品と製品の受けを作って接合させる「振動溶着機」と呼ばれる機械に、当社内製治具と製品をセットし、機械が製品に加圧をかけ、治具と製品を振動させます",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "一貫生産（一貫した品質管理）を行えることのメリットを最大限に活かして、安定した品質の製品提供をお約束致します",
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "pass": 1
+   },
+   {
+    "quote": "製品のデータを基に振動溶着機で溶着作業まで一貫して行っております",
+    "url": "https://planex-jp.com/ja/products/vibration-welded",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型による試作品製作、小ロット製品の製作、量産型・射出成形",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/2094592/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "の製品一覧｜プラネックス技研｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2094592/category/71378/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/2094592/category/71378/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型、射出成形、治工具、CAD/CAM人材派遣・設計請負など、グループ各社が担う事業をご案内します",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具・治工具（株式会社プラネックス）",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工機・成形エンジニア人材派遣（株式会社プラネックス技研）",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工・成形エンジニア 人材派遣 | 株式会社プラネックス",
+    "url": "https://planex-jp.com/ja/services/molding-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/molding-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具・治工具（株式会社プラネックス）",
+    "url": "https://planex-jp.com/ja/products",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工機・成形エンジニア人材派遣（株式会社プラネックス技研）",
+    "url": "https://planex-jp.com/ja/products",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー 株式会社プラネックス・株式会社プラネックス技研",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "各種治工具（振動溶着、熱板溶着、検査治具、測定治具、他）製作",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "CADは機械設計、電子機器・自動車樹脂部品などのさまざまな分野で使用されています",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品ならばインパネやバンパー、グローブボックスなどのプラスティック部品に限らず、ドアやボンネット、シャシーなどの金属部品およびプレス金型等のCAD/CAMデータの作成を行っております",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具・治工具 | 株式会社プラネックス",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "治具設計から試作・量産用振動溶着治具・治工具の製作、及び試作品は溶着作業も行っております",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具は、プラスチック製品の成型工程後の製品組立工程で使用されます",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "製品と製品の受けを作って接合させる「振動溶着機」と呼ばれる機械に、当社内製治具と製品をセットし、機械が製品に加圧をかけ、治具と製品を振動させます",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、その中でも主に「振動溶着治具」を設計・製造しています",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具は、プラスチック部品同士を効率的に接合するための重要なツールです",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、医療、家庭用品、家電、建築部品などで活用されています",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型(簡易金型) | 株式会社プラネックス",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型は、アルミニウムなどの加工しやすい材料で製作される金型です",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "量産用金型と比較して、初期費用を抑えることができます",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "耐久性は量産用金型に劣りますが、約10個から1,000個程度のロット数で十分なコストメリットを感じられることが多いです",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "当社は試作・簡易金型による射出成形を専門としています",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "金型内製率は100%で、3Dデータを送付いただければ金型製作から射出成形まで一貫して対応できます",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、産業機械、建築、ホビー、保安部品など、さまざまな業界との取引実績があります",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "金型から成形まで、一貫したものづくり",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/it-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "pass": 1
+   },
+   {
+    "quote": "プラネックスでは金型設計・金型製作・成形・検査の全ての工程を自社グループ企業内で一貫して行えることが最大の特徴であり強みとなっております",
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型設計の約半分を海外グループ会社（フィリピン）で行う事により、一層の低コストと短納期を実現しております",
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/vibration-welded",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着を必要とする自動車部品は増加傾向にあります",
+    "url": "https://planex-jp.com/ja/products/vibration-welded",
+    "pass": 1
+   },
+   {
+    "quote": "振動溶着治具・治工具 | 株式会社プラネックス",
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "pass": 1
+   },
+   {
+    "quote": "治具設計から試作・量産用振動溶着治具・治工具の製作、及び 試作品は溶着作業も行っております",
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "各種治工具（振動溶着、熱板溶着、検査治具、測定治具など）の製作",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型、射出成形、治工具、CAD/CAM人材派遣・設計請負など、グループ各社が担う事業をご案内します",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAM 設計請負 人材派遣（株式会社プラネックス技研）",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/molding-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAM 設計請負 人材派遣（株式会社プラネックス技研）",
+    "url": "https://planex-jp.com/ja/products",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー 株式会社プラネックス・株式会社プラネックス技研",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMエンジニア派遣事業・CAD/CAM請負事業",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAM 人材派遣 設計請負 | 株式会社プラネックス",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "CAMは、切削加工、穴あけなどの製造プロセスに適用されます",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "CADやCAMの専門知識を持つエンジニアを必要とするプロジェクトに対して、適切なスキルを持つ人材を派遣します",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品ならばインパネやバンパー、グローブボックスなどのプラスティック部品に限らず、ドアやボンネット、シャシーなどの金属部品およびプレス金型等のCAD/CAMデータの作成を行っております",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/services/it-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/vibration-welded",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "pass": 1
+   },
+   {
+    "quote": "アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMエンジニア派遣事業・CAD/CAM請負事業",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社プラネックス技研：CAD/CAMエンジニア派遣・請負",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "Planex Technology, Inc.（Philippines）：CAD/CAM設計支援、エンジニアの教育",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM部門を分社化し、「株式会社プラネックス技研」を設立しました",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   },
+   {
+    "quote": "【人材派遣】CADモデリング/CAMデータ作成",
+    "url": "https://mono.ipros.com/company/detail/2094592/catalog/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "簡易型による試作品製作、小ロット製品の製作、量産型・射出成形",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 1
+   },
+   {
+    "quote": "治具設計から試作・量産用振動溶着治具・治工具の製作、及び試作品は溶着作業も行っております",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "当社は試作・簡易金型による射出成形を専門としています",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   },
+   {
+    "quote": "治具設計から試作・量産用振動溶着治具・治工具の製作、及び 試作品は溶着作業も行っております",
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "pass": 1
+   },
+   {
+    "quote": "簡易型による試作品製作、小ロット製品の製作、量産型・射出成形",
+    "url": "https://planex-jp.com/ja/history",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "CADは機械設計、電子機器・自動車樹脂部品などのさまざまな分野で使用されています",
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "pass": 1
+   },
+   {
+    "quote": "これによって生じた摩擦熱が樹脂を溶かして接合する工法です",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "部品の3Dデータをもとに、形状・材質・仕様を考慮して設計します",
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "pass": 1
+   },
+   {
+    "quote": "成形サイズでは350トンまでに対応し、ABS、ポリカーボネート、ナイロンなどの各樹脂素材での射出成形に対応しています",
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "プラネックス技研のカタログ一覧 | イプロスものづくり — Jan 6, 2025 · プラネックス技研のカタログ一覧です。 無料でダウンロードできます。 プラネックス技研は、簡易金型製作からCAD/CAM派遣まで、商品開発なら当社にお任せください！ 1.試作金型の製作（35年の実積。 QCDのバランスが魅力。",
+    "url": "https://mono.ipros.com/company/detail/2094592/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形金型 (簡易金型) の製品一覧｜プラネックス技研｜イプロスも... — Jan 6, 2025 · プラネックス技研 の 射出成形金型 (簡易金型) の一覧情報。 簡易金型製作からCAD/CAM派遣まで、商品開発なら当社にお任せください！ 1.試作金型の製作（35年の実積。 QCDのバランスが魅力。",
+    "url": "https://mono.ipros.com/company/detail/2094592/category/71378/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社プラネックス — ホーム 金型製作・射出成型 / 会社概要 アプリ開発・派遣 CAD/CAM請負・派遣 簡易金型製作まで商品開発のベストパートナー 株式会社プラネックス・株式会社プラネックス技研",
+    "url": "https://planex-jp.com/ja/company",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社プラネックス — 01 CAD・CAM 設計請負 人材派遣（株式会社プラネックス技研） CAD・CAM 設計請負 人材派遣 ↗ 02 振動溶着治具・治工具（株式会社プラネックス） 振動溶着治具・治工具 ↗ 03 金型加工機・成形エンジニア人材派遣（株式会社プラネックス技研）",
+    "url": "https://planex-jp.com/ja/business",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社プラネックス会社案内｜PLANEXプラネックス技研 | 企業情報 | イプロスものづくり会社紹介 | Planex会社概要 | 株式会社プラネックス — 株式会社プラネックスは1990年の創業以来、「For the Customers」をコンセプトに、労働災害防止に役立つ安全教育映像の制作を行っております。 すべての人が、安全な環境で安心して働くことのできる職場づくりに寄与することが、弊社の存在意義です。 プラネックスの会社案内ページです。 TOP 製品情報 サポート FAQ情報 ダウンロード 法人様向け製品 プラネックスの取り組み 会社案内 採用情報 Jan 6, 2025 · プラネックス技研の企業情報や製品・サービス、関連カタログをご紹介。 簡易金型製作からCAD/CAM派遣まで、商品開発なら当社にお任せください！ イプロスものづくりでは、製造・加工受託など製造業向",
+    "url": "https://www.planex00.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜PLANEXプラネックス技研 | 企業情報 | イプロスものづくり会社紹介 | Planex会社概要 | 株式会社プラネックス — プラネックスの会社案内ページです。 TOP 製品情報 サポート FAQ情報 ダウンロード 法人様向け製品 プラネックスの取り組み 会社案内 採用情報 Jan 6, 2025 · プラネックス技研の企業情報や製品・サービス、関連カタログをご紹介。 簡易金型製作からCAD/CAM派遣まで、商品開発なら当社にお任せください！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 会社名 株式会社 プラネックス 英文社名 Planex Co. Ltd. 代表取締役 長島 和也所在地 〒297-0004 千葉県茂原市小轡1033番地2（本社・工場）連絡先TEL：0475-22-6654 FAX 0475-26-3171資本金200万円 従業員",
+    "url": "https://www.planex.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プラネックス技研 | 企業情報 | イプロスものづくり — Jan 6, 2025 · プラネックス技研の企業情報や製品・サービス、関連カタログをご紹介。 簡易金型製作からCAD/CAM派遣まで、商品開発なら当社にお任せください！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2094592/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kahrl - Facebook Luke 1:37 Digital creator · 株式会社プラネックス技研 · University of Santo Tomas-Legazpi · kahrlegaspi Follow All Reels Photos",
+    "url": "https://www.facebook.com/102718.jesuschrist4ver.1corinto13.4/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://planex-jp.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/services/molding-engineers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/services/cad-cam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/services/vibration-welding-jigs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/services/injection-mold",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/services/it-engineers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/products/injection-molded",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/products/vibration-welded",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/products/jigs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/history",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2094592/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094592/category/71378/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.planex00.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://planex-jp.com/ja/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.planex00.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.planex.co.jp/support/techform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/102718.jesuschrist4ver.1corinto13.4/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プラネックス技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2094592/catalog/",
+    "https://mono.ipros.com/company/detail/2094592/category/71378/",
+    "https://pronec-j.co.jp/blog/for-mp-from-sample-to-small-lots/",
+    "https://a-giken.jp/prototype/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://planex-jp.com/製品紹介",
+    "https://planex-jp.com/射出成形金型-株式会社プラネックス"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プラネックス技研 会社概要 事業内容",
+   "results": [
+    "https://planex-jp.com/ja/company",
+    "https://planex-jp.com/ja/business",
+    "https://www.planex00.com/company/",
+    "https://www.planex.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2094592/",
+    "http://www.plx.jp/company.html",
+    "https://planex247.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プラネックス技研 お問い合わせ メール",
+   "results": [
+    "https://planex-jp.com/contact-10",
+    "https://www.planex00.com/contact/",
+    "https://www.planex.co.jp/support/techform/",
+    "http://www.plx.jp/contact.html",
+    "https://www.goushou.com/contact/",
+    "https://www.planex-jp.com/複製-お問い合わせ",
+    "https://www.planex.co.jp/support/download/wireless/gw-usvalue-ez/v1103/html/contact.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com プラネックス技研",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-6784",
+    "https://note.com/mshima86/n/ne1f2a1d7607e",
+    "https://note.com/gad_get_/n/n0b8279bdbe6a",
+    "https://tales.note.com/",
+    "https://note.com/chic_borage6931/n/nc959b52453b1",
+    "https://note.com/holy_beetle811/n/nbe4348f4dad1",
+    "https://note.com/god_gad_get/n/nef46214fffc2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com プラネックス技研",
+   "results": [
+    "https://x.com/PLANEX_COMM",
+    "https://x.com/PLANEX_COMM/status/2019592380119433345",
+    "https://x.com/Planex_platform",
+    "https://x.com/PLANEX_CARS",
+    "https://x.com/PLANEX_COMM/status/2103315179211727177",
+    "https://x.com/terumo_jp/status/1813111684695007666",
+    "https://x.com/PlanexTechno"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com プラネックス技研",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com プラネックス技研",
+   "results": [
+    "https://www.facebook.com/100046776337973/",
+    "https://www.facebook.com/102718.jesuschrist4ver.1corinto13.4/",
+    "https://www.facebook.com/planex.jp/",
+    "https://www.facebook.com/planextechnology/",
+    "https://www.facebook.com/planex.co.jp/about/",
+    "https://www.facebook.com/planex.jp/about/",
+    "https://www.facebook.com/planex.co.jp/posts/全4モデルどれを選べばいいか迷ったらこの基準でチェックしてみてください-wi-fi-7やカメラに給電したいpoe対応24ポートsz2g-0424ixsp16ポー/1450732503419509/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プラネックス技研 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/久保田克昭",
+    "https://www.planex00.com/company/",
+    "https://note.com/shunkurosaki",
+    "https://planex-jp.com/会社概要",
+    "https://jobtalk.jp/companies/84069/answers?question_codes=president",
+    "https://planex-jp.com/沿革"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プラネックス技研 X 投稿",
+   "results": [
+    "https://mono.ipros.com/en/company/detail/2094592/",
+    "https://planex-jp.com/ja/careers/cad-cam",
+    "https://planex-jp.com/会社概要",
+    "https://x.com/PLANEX_COMM",
+    "https://x.com/nhk_giken/status/2127335582699503885",
+    "https://www.planex.co.jp/",
+    "https://www.planex00.com/news/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

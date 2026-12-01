@@ -1,0 +1,1177 @@
+{
+ "name": "Casetext",
+ "aliases": [],
+ "context": "旧営業リスト｜Legal Tech / AI｜未接触",
+ "researched_at": "2026-12-01T06:28:09.659353+00:00",
+ "official_url": "https://casetext.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$364,000",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$50,000,000",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "548 Market St, PMB 52855, San Francisco, California 94105, US",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2013",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CoCounsel: The industry-leading AI for professionals | Thomson Reuters",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Sign into your products",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Business practice & procedure",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Trial readiness, process & case guidance",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Justly Prudent achieves 5 times the ROI with CoCounsel",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Justly Prudent used CoCounsel and Westlaw AI to achieve exceptional return on investment (ROI) — increasing litigation capacity by 100%.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Tax & trade professionals",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Risk & fraud professionals",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding due diligence & fraud prevention",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Chief financial officers and heads of tax",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Professional development",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "About our Partnership program",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate research, analysis, and drafting with professional-grade AI grounded in trusted Westlaw and Practical Law content.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Move from research to strategy faster with agentic AI and comprehensive, verified Westlaw content.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Expedite complex legal research with AI tools that deliver precise, verified answers and strategic insights.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Meet our proprietary large language model (LLM), built for legal, tax, and regulatory work where accuracy and auditability matter.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Increase efficiency, mitigate risk, and provide premium client services with enhanced AI capabilities and expert insights.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Process high-volume transactions accurately with scalable tax software built for multi-entity corporate environments.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Scale tax capacity with AI that automates 1040 return preparation and eliminates manual data-entry tasks.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "ONESOURCE Tax Provision",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize duty savings and improve cash flow with software that centralizes supply-chain data and automates compliance.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Automate trade compliance with an AI software that delivers fast, accurate product classifications for import and export.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "ONESOURCE Global Trade Content",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Power global trade compliance with trusted content, rapid updates, and broad coverage.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Surface critical connections faster with AI-driven research workflows integrated with premium public-records data.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "#1 Product of the Day",
+    "url": "https://moge.ai/ja/product/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "ClioやPrioriなどの主要なリーガルソフトと連携し、音声検索やオフラインアクセスが可能なモバイルアプリも提供します",
+    "url": "https://moge.ai/ja/product/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Intellectは、デジタルワークフローを自動化し、生産性を向上させるAIエージェントです",
+    "url": "https://creati.ai/ja/ai-tools/casetext/",
+    "pass": 3
+   },
+   {
+    "quote": "Proferex：クラウドベースの広告トラッキングおよびキャンペーン最適化プラットフォーム",
+    "url": "https://aipure.ai/jp/products/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetextから始まり、Thomson Reuters CoCounsel Legalに統合されたリーガルAIで、WestlawおよびPractical Lawの根拠に基づいたリサーチ・分析・起案業務を支援します",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "現在のCoCounsel Legalは、Westlaw、Practical Law、および組織内のナレッジをベースに、法的リサーチ、ドキュメント分析、ドラフト作成、さらには複数段階の法的業務を支援するエージェント型AIプラットフォームです",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Westlaw Precision連携による信頼性の高いリーガルリサーチ",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "On Demand 月額$75/ユーザー、Basic Research 月額$220、CoCounsel Core 月額$225、Westlaw Precision with CoCounsel 月額$428、All Access 月額$500（2026年基準）",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Create Legal.io Professional Profile",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Find and hire top legal talent on-demand",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Hire top legal talent, manage outside counsel, benchmark rates, and more.",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Request Enterprise Demo",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Legal.io Enterprise Demo",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring flexible legal talent",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring for a permanent role",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Legal professional looking for work?",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "UniCourt Enterprise API",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Intellectual Property Counsel",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "in cash, pending regulatory approval.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "I had the pleasure of being interviewed by a member of the Thomson Reuters family, Krystal Hu of Reuters, at Collision Conference in Toronto the day after the deal was announced.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "You can watch the full interview here.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "3) A prepared mind leads to fortuitous meetings",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to GPT4 and the launch of CoCounsel, the company was on a path to profitability. By CoCounsel's launch, every large law firm already knew who Casetext was. The company had 10,000 paying customers—a constituency of law firms and companies that believed in them and were primed to want more.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "In the first 45 days of CoCounsel’s launch, Casetext added another 1,000 customers from their self-serve product alone. Suddenly Casetext’s enterprise contracts had another “zero” behind them. Fortune100 companies opened up. By midyear, they’d nearly doubled their revenue from the start of 2023. The growth-round term sheets came in.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "In the meantime, I’m off searching for my next deal. If you’re a company that’s building in an industry where AI can supercharge your product, please don’t hesitate to reach out!",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext is a legal technology company that provides a platform for legal research and analytics. The company's mission is to make legal research faster, more accurate, and more accessible for legal professionals.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Another company owns Casetext. The date and price of the deal are not on record.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Legal Practice Management Software",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Natural Language Processing (NLP) Software",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Casetext, the leaders of innovation in legal AI since 2013 and the developers of CoCounsel, the world's first AI legal assistant. CoCounsel completes document review, legal research memos, deposition preparation, and contract analysis in minutes—with results lawyers can trust.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our team of top litigators, reference attorneys, PhD data scientists, and leading AI engineers apply cutting-edge AI to the law to create solutions that enable attorneys to provide more efficient, higher-quality representation to more clients, gain a competitive advantage, and increase access to justice for everyone.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Today, over 10,000 law firms—from solos and small practices to more than 40 Am Law 200 firms—rely on Casetext to elevate the quality of their practice. For more visit www.casetext.com.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Work smarter with CoCounsel, already trusted by 1M users",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "A Case Study on Casetext: Six Insights Drawn from Six Years and a $650M Acquisition | Canvas Ventures",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "A Case Study on Casetext: Six Insights Drawn from Six Years and a $650M Acquisition",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Mergers & acquisitions law",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Harris, Hardy & Johnstone reduced hour-long reviews into minutes with CoCounsel.",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting Firm (0-29 Employees)",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting Firm (30-100 Employees)",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting Firm (101-1001+ Employees)",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "A Case Study on Casetext: Six Insights Drawn from Six Years and a $650M Acquisition | Canvas Ventures",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "A Case Study on Casetext: Six Insights Drawn from Six Years and a $650M Acquisition",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "We recently announced the acquisition of",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "In the first 45 days of CoCounsel’s launch, Casetext added another 1,000 customers from their self-serve product alone. Suddenly Casetext’s enterprise contracts had another “zero” behind them. Fortune100 companies opened up. By midyear, they’d nearly doubled their revenue from the start of 2023. The growth-round term sheets came in.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext Revenue 2024: $11.9M Est.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "revenue & acquisition",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext was acquired.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext has not published its revenue. GetLatka estimates it at about $11.9M a year (October 2024).",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext CEO, founders & employees",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Jake Heller founded Casetext in 2013 and led it as CEO. Casetext had 64 employees (October 2024, LinkedIn), down from 97 a year earlier.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "What was Casetext's revenue?",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Casetext's revenue at about",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Casetext have?",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters Revenue",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Casetext, Part of Thomson Reuters",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What is the address of Casetext, Part of Thomson Reuters?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters is located in San Francisco, California, US.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Casetext, Part of Thomson Reuters?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What is the valuation of Casetext, Part of Thomson Reuters?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters has an estimated valuation of",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "When was Casetext, Part of Thomson Reuters founded?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters was founded in",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Casetext, Part of Thomson Reuters have?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters has approximately",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How much funding has Casetext, Part of Thomson Reuters raised?",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters has raised a total of",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us about plans for law firms",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "Business email address",
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "pass": 1
+   },
+   {
+    "quote": "We will email you a magic link to sign-in password free. You can also choose to",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Please use your company email.",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ただし、英米法体系に完全最適化されているため、日本のような大陸法体系では活用範囲が限られる可能性があります",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "また、現在のシステムが米国の法律体系と英語データに最適化されているため、日本の法律システムへの適用や日本語文書の分析では、英語圏と同等の性能を期待することは難しい場合があります",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Casetext:AI搭載リーガルリサーチプラットフォーム。判例発見、文書作... — Casetextは先端AIを活用し、法的リサーチや文書作成を革新・加速するリーガルテックプラットフォームです。 Parallel Searchなどの革新的ツールにより、キーワードではなくコンセプトに基づいて関連判例を発見し、CoCounsel AIアシスタントがブリーフ作成・文書 ...",
+    "url": "https://moge.ai/ja/product/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext - AI駆動の法律研究とツール | Creati.ai — Jun 16, 2026 · 個人の弁護士からAm Law 100企業や社内法律部門まで、あらゆる規模の法律事務所にサービスを提供しています。 Casetextは、最先端技術を活用して数分で包括的な法律分析と研究を提供し、法律専門家の生産性と正確性を向上させます。",
+    "url": "https://creati.ai/ja/ai-tools/casetext/",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext: レビュー、機能、価格、ガイド、代替品 — Casetextの機能、ユーザーレビュー、代替品を発見してください。 Casetextは、弁護士が関連するケースをより迅速に見つけ、法的タスクを自動化するのを助けるAI駆動の法的調査およびテクノロジープラットフォームです。",
+    "url": "https://aipure.ai/jp/products/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext - AIツールレビュー | AIniche — また、現在のシステムが米国の法律体系と英語データに最適化されているため、日本の法律システムへの適用や日本語文書の分析では、英語圏と同等の性能を期待することは難しい場合があります。",
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "証言の作成や契約書の分析を効率化——ロイターに6.5億米ドルで買収され... — Jul 8, 2023 · 数年をかけて Casetext は AI 技術も徐々に導入し、2018年に「CARA AI」を発表した。 ユーザが法律文書をアップロードすると、CARA AI がそれに関連する他の文書を検索し、従来の法律文書データベース LexisNexis よりも20％速く検索できるようになった。",
+    "url": "https://thebridge.jp/2023/07/casetext-acquired-by-thomson-reuters",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext | Legal.io Legal Software — Using natural language understanding, Casetext scans the text of legal briefs to locate and analyze case citations, understanding research context and customizing results to help you find on-point authorities faster.",
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext:AI搭載リーガルリサーチプラットフォーム。判例発見、文書作... — Casetextは先端AIを活用し、法的リサーチや文書作成を革新・加速するリーガルテックプラットフォームです。 Parallel Searchなどの革新的ツールにより、キーワードではなくコンセプトに基づいて関連判例を発見し、CoCounsel AIアシスタントがブリーフ作成・文書分析・複雑な法律質問への回答を支援します。 弁護士、パラリーガル、あらゆる規模の法務チーム向けに設計されており、精度向上・リサーチ時間短縮・コンプライアンス対応を実現します。 ニューラル言語モデルを活用し、キーワードが異なっても事実や法的概念に基づく関連判例を見つけ、リサーチの深さと関連性を向上させます。",
+    "url": "https://moge.ai/ja/product/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext-オンラインの法律研究および文書作成プラットフォーム — Casetext.comは、オンラインの法律研究および文書作成プラットフォームです。 包括的な法律上の判例、法規、判例に関する検索および閲覧機能を提供しています。 ユーザーは本プラットフォームで法律研究、文書作成、法律関連資料の検索などが可能です。",
+    "url": "https://www.aibase.com/ja/tool/14265",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext - AI駆動の法律研究とツール | Creati.ai — Jun 16, 2026 · Casetextは2013年に設立された革新的な法律技術会社で、法律研究と自動化を革新するためにCoCounselなどのAI駆動のソリューションを提供しています。 個人の弁護士からAm Law 100企業や社内法律部門まで、あらゆる規模の法律事務所にサービスを提供しています。",
+    "url": "https://creati.ai/ja/ai-tools/casetext/",
+    "pass": 3
+   },
+   {
+    "quote": "A Case Study on Casetext: Six Insights Drawn from ... - Canvas — While GPT4 was released less than four months ago, Casetext has spent a decade gathering a unique dataset, understanding customer use cases, and building credibility in the highly skeptical legal market.",
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext Revenue 2024: $11.9M Est. - LATKA — Oct 30, 2026 · GetLatka estimates Casetext's revenue at about $11.9M a year (October 2024). The company hasn't published its own figure. How many employees does Casetext have? Casetext had 64 employees in October 2024, according to LinkedIn. Who founded Casetext? Jake Heller founded Casetext in 2013. 1 from public sources · 2 estimates.",
+    "url": "https://getlatka.com/companies/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext – Strategic Position & Company Metrics – 2026 — Casetext is currently estimating its annual revenue to be $21.2M. The revenue per employee estimate for Casetext is $150.5K. Cumulative funding for Casetext currently stands at $64.3M. As of now, Casetext employs over 100+ people. Casetext's workforce grew by approximately 18% year-over-year.",
+    "url": "https://compworth.com/company/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext 2026 Company Profile: Valuation, Investors ...Casetext, Part of Thomson Reuters Revenue, Funding & ValuationCasetext - 2025 Company Profile, Team, Funding & Competitors ...Casetext — Company Profile | The Company CheckCasetext Inc - $6.8 M Revenue, Employees & Growth | Kona Equity — Information on acquisition, funding, cap tables, investors, and executives for Casetext. Use the PitchBook ",
+    "url": "https://pitchbook.com/profiles/company/58411-00",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext, Part of Thomson Reuters Revenue, Funding & Valuation — Casetext, Part of Thomson Reuters has raised a total of $50,000,000 across 2 funding rounds. This investment has helped the company grow and expand its operations.",
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext - 2025 Company Profile, Team, Funding & Competitors ...Casetext — Company Profile | The Company CheckCasetext Inc - $6.8 M Revenue, Employees & Growth | Kona Equity — Dec 9, 2025 · Casetext - About the company Casetext is an acquired company based in San Francisco (United States), founded in 2013 by Jake Heller, Laura Safdie and Pablo Arredondo. It operates as an AI-based legal research a",
+    "url": "https://tracxn.com/d/companies/casetext/__xaS1z1eL2cvpAkds320cq9yEPGEbwgCDEKyETiKfDrs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "法律業界に革命をもたらしたAI：CaseTextとGPT-4が描いた未来 Sep 25, 2025 · GPT-4の登場により、法律業界でのAI活用が現実的かつ急務となった CaseTextはOpenAIと早期から連携し、GPT-4の初期バージョンにアクセス。 公開前の段階で社内全員（約120名）をプロジェクト「Co-Counsel」に投入し、AI法務アシスタントの開発に集中。",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "法律業界に革命をもたらしたAI：CaseTextとGPT-4が描いた未来｜takurot",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "法律業界に革命をもたらしたAI：CaseTextとGPT-4が描いた未来",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "CaseTextは10年以上の歳月をかけて法律業界向けのAIツールを開発してきた",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "創業者Jake Hellerは弁護士でありながらコンピュータサイエンスのバックグラウンドも持つ希少な存在。",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "初期はユーザー生成コンテンツ（UGC）を活用した法情報共有プラットフォームを目指したが、弁護士の時間的制約により失敗。",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "その後、自然言語処理（NLP）や機械学習に注力し、AIによる法的文書分析の道を模索。",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "GPT-4の登場により、法律業界でのAI活用が現実的かつ急務となった",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   },
+   {
+    "quote": "CaseTextはOpenAIと早期から連携し、GPT-4の初期バージョンにアクセス。",
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Lawyer.exe | Trial by AI on X: \"1/4 The complaint says ... 1/4 The complaint says Thomson Reuters agreed to buy Casetext for $650 million in June 2023, then retired the platform on April 1, 2025. The Complaint calls the deal a \"killer acquisition.\" A Thomson Reuters spokesperson told Bloomberg Law the company hadn't been served.",
+    "url": "https://x.com/litigationai/status/2112786472164294764",
+    "pass": 3
+   },
+   {
+    "quote": "@casetext | X The latest posts from @casetext",
+    "url": "https://x.com/casetext",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Casetext, Part of Thomson Reuters - LinkedIn AI for the law, done right. | Meet Casetext, the leaders of innovation in legal AI since 2013 and the developers of CoCounsel, the world's first AI legal assistant.",
+    "url": "https://www.linkedin.com/company/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "Casetext - LinkedIn Casetext | Leverage advanced research tools to find on-point authorities in your first search — not your tenth. Rely on Casetext to get you the results you need.",
+    "url": "https://www.linkedin.com/products/casetext",
+    "pass": 3
+   },
+   {
+    "quote": "So, I'm testing out CoCousel by CaseText. I'm curious what ... So, I'm testing out CoCousel by CaseText. I'm curious what other folks opinions are with it, if you've been using it for a while?",
+    "url": "https://ua.linkedin.com/posts/james-s-abrenio-4624127_so-im-testing-out-cocousel-by-casetext-activity-7059533910975594497-bUrK",
+    "pass": 3
+   },
+   {
+    "quote": "Jake Heller - Thomson Reuters | LinkedInSkyela Campbell - Account Executive at Casetext | LinkedInCasetext Jobs in United States (7,000+ Open Roles) | LinkedIn Putting the Researcher First: How Casetext's New Technology Empowers Attorneys to Research With Superpowers Account Executive at Casetext · Thank you for taking the time to get to know me better through my LinkedIn profile! Today’s top 7,00",
+    "url": "https://www.linkedin.com/in/jakeheller",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookOnly $45/month for Legal Research - FacebookFacebook - log in or sign upLog Into FacebookThomson Reuters - Thomson Reuters is pleased to share that ...ChatGPT and AI for Law Firms | Anyone tried Co-Counsel, the ...Starting this week, we’re partnering with Casetext to help ... When this happens, it's usually because the owner only shared it with a small group of people, changed who can see ",
+    "url": "https://www.facebook.com/casetext/",
+    "pass": 3
+   },
+   {
+    "quote": "Only $45/month for Legal Research - Facebook That's 30% off...saving you $2000+ per year! Get a Black Friday deal you'll use year-round. Sale ends Monday night. See why 4000+ law firms and 35% of the Am Law 100 switched to Casetext.",
+    "url": "https://www.facebook.com/casetext/videos/only-45month-for-legal-research/550632122383234/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.thomsonreuters.com/en/cocounsel",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://moge.ai/ja/product/casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/casetext/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aipure.ai/jp/products/casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ainiche.net/ja/tools/casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.legal.io/legal-software/198/Casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aibase.com/ja/tool/14265",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/casetext/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canvas.vc/blog/a-case-study-on-casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://customermanufacturing.com/resources/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.conveyormg.com/resources/blogs/creating-manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.livechat.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/casetext",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/casetext",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/58411-00",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takurot/n/n2718289011b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/litigationai/status/2112786472164294764",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/casetext",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/casetext",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ua.linkedin.com/posts/james-s-abrenio-4624127_so-im-testing-out-cocousel-by-casetext-activity-7059533910975594497-bUrK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jakeheller",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/casetext/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/casetext/videos/only-45month-for-legal-research/550632122383234/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/casetext",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Casetext 日本 導入",
+   "results": [
+    "https://moge.ai/ja/product/casetext",
+    "https://creati.ai/ja/ai-tools/casetext/",
+    "https://aipure.ai/jp/products/casetext",
+    "https://ainiche.net/ja/tools/casetext",
+    "https://thebridge.jp/2023/07/casetext-acquired-by-thomson-reuters",
+    "https://www.thomsonreuters.co.jp/ja/products/cocounsel.html",
+    "https://thebridge.jp/2024/07/thomson-reuters-demos-cocounsel-in-japan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://biz.moneyforward.com/contract/templates/990/",
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendo02.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext Japan",
+   "results": [
+    "https://www.legal.io/legal-software/198/Casetext",
+    "https://moge.ai/ja/product/casetext",
+    "https://www.aibase.com/ja/tool/14265",
+    "https://creati.ai/ja/ai-tools/casetext/",
+    "https://www.thomsonreuters.co.jp/ja/westlawjapan.html",
+    "https://ainiche.net/ja/tools/casetext",
+    "https://strongsuit.com/blog/casetext-shut-down"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext manufacturing customer case study",
+   "results": [
+    "https://canvas.vc/blog/a-case-study-on-casetext",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://customermanufacturing.com/resources/case-studies/",
+    "https://www.conveyormg.com/resources/blogs/creating-manufacturing-case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://gbgmarketing.com/labs/how-to-write-a-manufacturing-case-study-the-4-section-formula-for-turning-a-customer-win-into-a-sales-tool/",
+    "https://www.renascence.io/journal/customer-experience-cx-design-in-manufacturing-examples-case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.livechat.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/casetext",
+    "https://compworth.com/company/casetext",
+    "https://pitchbook.com/profiles/company/58411-00",
+    "https://prospeo.io/c/casetext-part-of-thomson-reuters-revenue",
+    "https://tracxn.com/d/companies/casetext/__xaS1z1eL2cvpAkds320cq9yEPGEbwgCDEKyETiKfDrs",
+    "https://www.thecompanycheck.com/company/b/casetext/0uwjbyn5ydl92phfa",
+    "https://www.konaequity.com/company/casetext-inc-4391275082/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Casetext",
+   "results": [
+    "https://note.com/takurot/n/n2718289011b4",
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/dashboard",
+    "https://note.com/gen_ai/n/n1462808ec7e6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Casetext",
+   "results": [
+    "https://x.com/litigationai/status/2112786472164294764",
+    "https://jf.x.com/images/media-preview/2124449069321929067",
+    "https://jf.x.com/images/media-preview/2099925682726002904",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/litigationai/status/2112786460248338716",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Casetext",
+   "results": [
+    "https://www.linkedin.com/company/casetext",
+    "https://www.linkedin.com/products/casetext",
+    "https://ua.linkedin.com/posts/james-s-abrenio-4624127_so-im-testing-out-cocousel-by-casetext-activity-7059533910975594497-bUrK",
+    "https://www.linkedin.com/in/jakeheller",
+    "https://www.linkedin.com/in/skyelacampbell",
+    "https://www.linkedin.com/jobs/casetext-jobs",
+    "https://pe.linkedin.com/posts/ckmccarthy_meet-cocounselthe-worlds-first-ai-legal-activity-7036712218486312961-u5KV"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Casetext",
+   "results": [
+    "https://www.facebook.com/casetext/",
+    "https://www.facebook.com/casetext/videos/only-45month-for-legal-research/550632122383234/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/SCOTUSblog/posts/starting-this-week-were-partnering-with-casetext-to-help-our-readers-access-the-/10161561698405258/",
+    "https://www.facebook.com/thomsonreuters/posts/thomson-reuters-is-pleased-to-share-that-it-has-closed-its-acquisition-of-casete/704480588392888/",
+    "https://www.facebook.com/groups/chatgptandaiforlawfirms/posts/3888629018030715/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casetext X 投稿",
+   "results": [
+    "https://x.com/casetext",
+    "https://aipure.ai/jp/products/casetext",
+    "https://github.com/casetext",
+    "https://moge.ai/ja/product/casetext",
+    "https://m.36kr.com/p/1641995845633",
+    "https://www.cxgn.cn/casetext",
+    "https://strongsuit.com/blog/casetext-shut-down"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

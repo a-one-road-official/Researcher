@@ -1,0 +1,2092 @@
+{
+ "name": "Breadcrumbs",
+ "aliases": [],
+ "context": "旧営業リスト｜1j3sjfnlr8rIJjrrdLyl_chTGe5Z719bX｜返信あり",
+ "researched_at": "2026-12-01T07:05:12.234128+00:00",
+ "official_url": "http://www.breadcrumbs.io",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email validation",
+    "value": "Syntax and format checks on an address Make sure an address looks like an email",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "label": "Email verification",
+    "value": "Validation plus domain, MX, mailbox, and risk checks Confirm an address is safe to send to",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "label": "Email hygiene",
+    "value": "Ongoing list maintenance: verification, engagement pruning, re-opt-in, suppression Keep a list healthy over time",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "575 Fifth Avenue, 14th Floor New York, NY 10017",
+    "url": "https://startupintros.com/orgs/breadcrumbs-inc",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "01-Sep-2021    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "pass": 3
+   },
+   {
+    "label": "Seed-3",
+    "value": "",
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "pass": 3
+   },
+   {
+    "label": "Seed-1",
+    "value": "1,601,036 $0.000010  $0.46 $0.46 1x $0.46 11.41%",
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Breadcrumbs | Enterprise-Grade Lead Scoring for Everyone",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Build models for Acquisition, Expansion, Retention, and more",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales and marketing alignment, finally",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Objective conversations replace the legacy of horse trading exercises between Marketing and Sales.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "identifies predictive attributes with ML",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Breadcrumbs will help unlock the growth hiding across your tech stack. Our no-code connectors allow you to bring data together without begging for developer resources. Use this superpower to build models that surface your best prospects, customers prime for an upgrade, or the ones at risk of churning.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Get marketing, sales, and product data from your existing stack piped into Breadcrumbs in no time.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gone are the days of begging, borrowing, and stealing data and resources to power your marketing engine.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Consolidating your GTM stack data with Breadcrumbs scoring intelligence allows you, the operator, a practical and actionable view of what is happening with your prospects, leads, and customers.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "provides a unified view across your GTM Stack",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trend analysis for marketing program optimization",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "There is no one-size-fits-all selling strategy! Whether you are sales-led, product-led, sales-assisted, or something in between, we’ve got you covered.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Access insights that improve funnel efficiency",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide operators with deep, meaningful insights—not vanity metrics—about the quality of leads entering and progressing through your funnel.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand which attributes are the best predictors of revenue today, while machine learning gets smarter over time as more data is introduced.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team’s mission is to drive successful outcomes for our customers. To do so, we act as an extension of your team to improve your data strategy, build objective-based models, and ensure that scores are being used to maximize revenue growth!",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Generation vs Demand Generation: Beyond Form Fills",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Product-Driven vs Customer-Driven: Which Strategy Wins in 2026?",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Scoring Best Practices: 12 Rules for Models That Actually Work",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to unlock the secret to growth? Read playbooks from Breadcrumbs clients showcasing how they’ve leveraged our lead scoring tool to improve their key revenue metrics. Discover their journey and get inspired by what Breadcrumbs can do for you.",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Marketing, Thinkific",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Generation vs Demand Generation: Beyond Form Fills",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Product-Driven vs Customer-Driven: Which Strategy Wins in 2026?",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Scoring Best Practices: 12 Rules for Models That Actually Work",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AdEspresso: Story of a Success (And Why We Couldn’t Stop)",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "(my co-founder in AdEspresso) and myself are successful beyond most people’s wildest dreams.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "With AdEspresso, we grew from 0 to 50 people in 3 years, achieved $6M in ARR, $300M+/yr in Facebook Ads’ budget processed – making AdEspresso one of the Top 5 Facebook AdTech partners globally by volume and *the* number one by the number of advertisers with more than 10,000 customers.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "If you search for ‘Facebook Updates’ on Google, to this day AdEspresso ranks higher than Facebook itself. These things are not supposed to happen… and yet, they do. It was a wild ride.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Well, not exactly. As I spent more and more time with more and more companies, both as an advisor, coach as well as investor, I realized that AdEspresso was the result of the intersection of a few things.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Our obsession for growth, speed, and efficiency. Our love for mid-market customers and online-first businesses. Our desire to help as many companies as possible to be the best possible version of themselves through delightful products.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "AdEspresso was the manifestation of that intersection applied to Marketing and specifically Paid, and specifically Facebook Ads… but what other high-potential underlooked areas could we bring our unique perspective and high-impact expertise to?",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration – At The Intersection Between Sales and Marketing",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Interestingly – one of the things we very intentionally avoided at AdEspresso was going upmarket and building a Sales function. Many reasons for it (a good topic for another post), but counterintuitively while this was at least partially the reason for the AdEspresso success, it was also something we got quite exposed to at Hootsuite.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "So why would we focus entirely on Marketing and dismiss Sales altogether when building AdEspresso? Did we miss out on additional revenue acceleration? And if so, was there something we could do about it?",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing measures things very quantitatively",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "(i.e. how many MQLs, or marketing qualified leads, did you generate this month?)",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "(i.e. leads were weak this month, what are we doing about it?).",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Equally intriguing, the best-in-class companies end up investing months and hundreds of thousands of dollars in a process that – most of the time – it’s spreadsheets’ driven.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "He invites me to record an episode of Profitwell podcast",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "He was in the process of transitioning out of Chargify to build a new flywheel engine for a third company.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "The idea behind Breadcrumbs is pretty simple: lead scoring should have been a solved problem by now, but it’s very much not. That’s because what’s out there is largely unsatisfying, it has been mindblowing to discover how painfully big a problem it is with so many operators in the industry.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "We think lead scoring shouldn’t be a black box – it’s your company and your leads. Your models should change as your strategy does, and black boxes just don’t cut it.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "We want to try and enable 2,000 companies -which at 500 free leads per month will be a cool 1,000,000 leads scored on a monthly basis- to take it to the next level and be the first early adopters of this new modern take of lead scoring.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Conduct a High-Value Case Study Interview (And 4 Mistakes To Avoid)",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Generation vs Demand Generation: Beyond Form Fills",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Product-Driven vs Customer-Driven: Which Strategy Wins in 2026?",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Scoring Best Practices: 12 Rules for Models That Actually Work",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Conduct a High-Value Case Study Interview (And 4 Mistakes To Avoid)",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s talk about case study interviews.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Case studies allow brands to demonstrate exactly how they can help resolve specific pain points, how customers are using their products or tools, and an exact example of what kind of results people can expect.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "This is important because plenty of businesses make big claims, trying to outshine their competition. There isn’t a marketing agency out there that",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "promise to get you more reach or a law firm that doesn’t like to appear confident in their ability to win cases.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Every brand will proclaim that they can best solve their customer’s needs, but those claims on their own rarely mean much. They want to know that you can live up to what you promise, and seeing case studies from existing clients can win them over.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "To create high-value case studies that can help you attract and convert customers, it only makes sense that you’ll need to start with a killer interview.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "In this post, we’re going to look at how to conduct a case study interview that will help you create high-value case studies to draw attention and",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "High-value case studies interviews",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Interviewing Clients Directly for Case Studies Is So Important",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by innovative companies like",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide operators with deep, meaningful insights—not vanity metrics—about the quality of leads entering and progressing through your funnel.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The idea behind Breadcrumbs is pretty simple: lead scoring should have been a solved problem by now, but it’s very much not. That’s because what’s out there is largely unsatisfying, it has been mindblowing to discover how painfully big a problem it is with so many operators in the industry.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Conduct a High-Value Case Study Interview (And 4 Mistakes To Avoid)",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Conduct a High-Value Case Study Interview (And 4 Mistakes To Avoid)",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s talk about case study interviews.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "In this post, we’re going to look at how to conduct a case study interview that will help you create high-value case studies to draw attention and",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Prepare for Case Study Interviews",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready Your Case Study Interview Questions",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "4 Case Study Interview Mistakes to Avoid",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study Interview Examples: What This May Look Like",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re all busy, so it can be tempting to put off case studies or relegate the case study interviews to a quick Google form that asks specific questions.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "There’s also a great chance that they’ll share more during an open conversation that can be a crucial component to the case study that they may not have thought to share on a form because you may not have thought to ask.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong case study interviews are an essential part of creating dynamic, engaging content that can actually convince your target audience that you’re the right business to purchase from.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Conducting a rocking case study interview all comes down to great preparation, so let’s take a look at how to do exactly this.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Before you start formulating your case study interview questions, you want to think about what you want your case studies to convey.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "case study from AdEspresso",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": ", break down your audience’s niches and different needs that they may have. You can ask your interviewee questions that can help you tap into the pain points for the case study. We’ll look at specific questions for how to tackle this in a moment.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "When you first reach out to a potential case study subject and start discussing the idea of featuring their brand, know that you may encounter objections from the subject themselves.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "A client may be okay with me talking about working with them or sharing samples but might be less than thrilled about me divulging information about their specific site pattern trends, the custom-for-them strategy we used, or their revenue. For example, the case study from SEMRush below is",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Be prepared for this before you reach out, and consider what you can do to accommodate requests. These objections may arise before the case study interview, but they may pop up during as well.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "After you’ve thought about potential objections and any key notes you really want to focus on with your case study, you can put together your case study interview questions.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll discuss specific case study interview questions and templates a bit later on, but prepare these in advance. Ideally, research each individual case study subject in advance and try to ask questions that will be relevant to them.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "When you’re putting together your questions and interviewing the case study subject, keep your eyes open for a “story.”",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "You can build an entire case study around a great story, and you can see exactly how effective this is with the headline of",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "this case study from Freshbooks",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "When you’re preparing for and conducting case study interviews, there are a few common mistakes that you’ll want to avoid. These can cause you to miss out on potential interviews or lessen the impact of the interviews themselves.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Using a single form that’s emailed to case study subjects.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Not being clear on what information you can use in the case study.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "17 Case Study Examples for B2B Marketers",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Write a Case Study and Increase YOY Revenue by 25%",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Voices.com saw a 25% increase in year-over-year revenue after publishing its case study. If you want to replicate its revenue growth in your company, you’re in the right place. This …",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "14 Best Case Study Questions to Ask Your Top Customers",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Conduct a High-Value Case Study Interview (And 4 Mistakes To Avoid)",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s talk about case study interviews. Case studies allow brands to demonstrate exactly how they can help resolve specific pain points, how customers are using their products or tools, and …",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "17 Case Study Examples for B2B Marketers",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Which Case Study Type Fits Your Goal?",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Case study format should follow the job. A long-form report and a one-pager both sell — just to different readers, at different points in the funnel. Use the table below to pick the format before you pick the story.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Before we look at the examples, a quick recap of what separates a case study that converts from a case study that reads like an outsourced puff piece.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Case Study Best Practices",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Want your case study to double as a lead magnet?",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The landing page teases additional results but keeps the full strategy inside the PDF. This works because the case study gives away enough tactical insight to feel like a blog post — not just a brag.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The story names the consultant, his firm type, his specific workflow change (time tracking), and the concrete business outcome (revenue doubled). That is the whole template for a persona-led B2B case study: one real customer, one specific change, one specific result.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "A blog post about \"how to calculate your target ROAS\" carries a worked case study with real client data. That’s more powerful than hypotheticals when you’re selling on the promise of data-driven PPC.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "RingCentral’s Ryder Systems case study",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Slack’s Shipt case study",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "is a good example of a humanized B2B case study — recognizable brand, named stakeholders, media-rich layout, quotes that sound like a human wrote them.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "is one of the best case-study landing experiences on this list. Every case study sits under a single \"Results\" tab, making the library readily findable.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The sorting filter is the standout move — prospects can sort by \"worth billions,\" \"got acquired,\" \"have small budgets,\" or \"have crazy complex offerings.\" That single UI choice lets every ICP segment find a case study that looks like them.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Signpost case study PDF",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "itself is a masterclass in paid-media case study design. A color-contrasting hero carries the core benefit, with granular results on the side.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Olo’s Ready case study",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Pepperi case study of Chex Finer Foods",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "DOTVOX multi-site case study",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick a flagship customer whose scale matches the ceiling of your market. That one case study will punch above every other one you publish.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The study reads like a hybrid of a blog post and a case study. Essential company details sit off to the side, but an entire H2 section explores the business in depth before the methodology kicks in.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Barker Mazda case study",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "How long should a case study be?",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "A case study should be as long as the story needs — no longer. A one-pager works when the buyer already knows the category and just wants proof. A full report works when the deal is complex, technical, or has multiple stakeholders. The right length covers challenge, solution, and result without padding.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "How do you write a good business case study?",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue opportunities out the wazoo",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Why limit yourself to one or two models with legacy solutions? Build, Test, and Iterate freely with Breadcrumbs and use Lead Scoring to optimize all your revenue levers.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Build models for Acquisition, Expansion, Retention, and more",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand which attributes are the best predictors of revenue today, while machine learning gets smarter over time as more data is introduced.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team’s mission is to drive successful outcomes for our customers. To do so, we act as an extension of your team to improve your data strategy, build objective-based models, and ensure that scores are being used to maximize revenue growth!",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Case studies of revenue growth:",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Breadcrumbs’ impact on revenue metrics",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to unlock the secret to growth? Read playbooks from Breadcrumbs clients showcasing how they’ve leveraged our lead scoring tool to improve their key revenue metrics. Discover their journey and get inspired by what Breadcrumbs can do for you.",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "– a Revenue Acceleration platform starting with Lead Scoring as it was meant to be.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "With AdEspresso, we grew from 0 to 50 people in 3 years, achieved $6M in ARR, $300M+/yr in Facebook Ads’ budget processed – making AdEspresso one of the Top 5 Facebook AdTech partners globally by volume and *the* number one by the number of advertisers with more than 10,000 customers.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration – At The Intersection Between Sales and Marketing",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "So why would we focus entirely on Marketing and dismiss Sales altogether when building AdEspresso? Did we miss out on additional revenue acceleration? And if so, was there something we could do about it?",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "You can guess his answer from where we’re today, and yeah – that company is Breadcrumbs: a Revenue Acceleration platform starting with Lead Scoring as it was meant to be.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Breadcrumbs – A Revenue Acceleration Platform Starting With Lead Scoring As It Was Meant To Be.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue acceleration.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "A 10X better, 10X faster, 10X cheaper lead scoring that doesn’t suck anymore. Welcome to the age of Revenue Acceleration. Can we help you grow faster and more efficiently? Let us know, we’re more than happy to.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Strong case study interviews are an essential part of creating dynamic, engaging content that can actually convince your target audience that you’re the right business to purchase from.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "allow you to go beyond sharing simple results (which are powerful enough on their own and should still be an important part of the content), allowing you to dive into more nuance to address the pain points of potential leads fully.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "As pain points can be a crucial part of",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "They may be alright with you using some part of their story, strategy, or results while still being concerned about protecting their own or their business’s privacy.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "As a content marketer, for example, I know exactly how many of my posts are performing across some of my client sites, how much they drive in revenue, how much traffic they’re getting, and what’s bringing them there.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "A client may be okay with me talking about working with them or sharing samples but might be less than thrilled about me divulging information about their specific site pattern trends, the custom-for-them strategy we used, or their revenue. For example, the case study from SEMRush below is",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of saying that my post for Bob’s Blog helped the site go from $100 in revenue to $200, I can say that it doubled the revenue or doubled conversion rates (whatever is accurate).",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Studies - Breadcrumbs - Revenue Acceleration",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Write a Case Study and Increase YOY Revenue by 25%",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Voices.com saw a 25% increase in year-over-year revenue after publishing its case study. If you want to replicate its revenue growth in your company, you’re in the right place. This …",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Statistics, tactical decisions, and quantifiable data carry the piece and give you a magnet headline.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "does this well. The Neil Chudgar story features a named consultant who used time tracking and the platform to double his revenue in a year — the exact relatable SMB persona FreshBooks sells to, not a Fortune 500 CFO.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The story names the consultant, his firm type, his specific workflow change (time tracking), and the concrete business outcome (revenue doubled). That is the whole template for a persona-led B2B case study: one real customer, one specific change, one specific result.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "A blog post about \"how to calculate your target ROAS\" carries a worked case study with real client data. That’s more powerful than hypotheticals when you’re selling on the promise of data-driven PPC.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The body follows the challenge / solution / results arc. A graph in bright colors carries the headline outcome, and a pull quote from a team member closes it out.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Ryder is a Fortune 500 logistics company with nearly 800 locations — exactly the kind of credibility logo that sells into the rest of the enterprise market. The study opens with the company context, moves into the transition from legacy phone systems, and lands on concrete operational outcomes.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The sorting filter is the standout move — prospects can sort by \"worth billions,\" \"got acquired,\" \"have small budgets,\" or \"have crazy complex offerings.\" That single UI choice lets every ICP segment find a case study that looks like them.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "itself is a masterclass in paid-media case study design. A color-contrasting hero carries the core benefit, with granular results on the side.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "The formatting is different from most on this list. Near the top, a \"How We Helped\" section introduces the point of contact, the client’s past pain points, and \"before and after\" bullets. Readers who only spend 20 seconds on the page still leave with the narrative.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "A Revenue Acceleration Platform based on a co-dynamic lead scoring and routing engine living at the intersection of marketing and sales.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manifesto",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Write a Case Study and Increase YOY Revenue by 25%",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Voices.com saw a 25% increase in year-over-year revenue after publishing its case study.",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "If you want to replicate its revenue growth in your company, you’re in the right place.",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the following questions to narrow down on the type of content you should create:",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "and tells you what attributes and actions are the best predictors of revenue. To get started:",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "to identify the attributes and actions that drive your revenue today.",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "If the client is sensitive about sharing results, instead of explicitly listing the exact figures in the case study, opt for a percentage format (e.g., “115% increase of revenue” rather than “…revenue increased to $593,938”).",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "8. “What is a feature or part of [Product] that you or your team use most frequently? Why?”",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "“Consolidating all the data allows you to leverage key takeaways and highlights when building your first-ever business case study, “ shares Gabrielle Carreiro, founder of",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Promote it in all employees’ email signatures",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": ": 25% increase of year-over-year revenue. This case study is read more than 2500 times every year. It also attracted new businesses and expanded Voice.com’s relationship with the client.",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue opportunities",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "model (e.g., CMO from a $10ARR company with 50 employees)",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "FYI we received the email notifying us of the company’s bank account being open on March 3rd, 2020. You might remember that date because, exactly six days later, the world ended. Italy going into lockdown triggered a chain reaction across the Western world due to COVID-19 related concerns which catapulted everyone into an upside-down alternate reality since then.",
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "pass": 1
+   },
+   {
+    "quote": "These interviews can take place by email, phone, Zoom, or in person, but the idea is that there is plenty of room for open discussion. Actual interviews can help you go beyond basic information so that you can get to the story and the pain points of how your clients have been impacted.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Using a single form that’s emailed to case study subjects.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Whenever possible, back-and-forth conversations can typically yield much more dynamic case studies. While some clients may firmly want to stick to email, try to opt for zoom calls or at least several emails if you can.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Make sure they know that you’ll publish it on your site, and get their permission in writing (email is fine!) to feature them and their results. It’s considered a good practice to let the client review the case study before you publish it if they’re concerned.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "A lead uses the same email domain as two accounts. One is the parent company;…",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Promote it in all employees’ email signatures",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": ": Connect your product analytics and email marketing platforms with Breadcrumbs to gain a holistic view of the",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Speed to lead is the time taken for a company to respond to a lead via a phone call or email.",
+    "url": "https://breadcrumbs.io/case-studies/how-to-reduce-your-sla-by-99-percent/",
+    "pass": 1
+   },
+   {
+    "quote": "These contacts have gotten in touch through a lead or subscription form. After interacting with your digital content, they’ve typically provided their name, email address, and/or phone number.",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "These marketing leads become “qualified” after indicating they’re interested in the product your business is selling. This might include booking a demo or subscribing to your email list.",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "has qualified them through phone conversations, video calls, or email exchanges. Your",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a big one. Generally, a lead is “ready” for handoff when their interactions with your website, emails, and content are happening",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "Perhaps once they click on links in two emails and visit a",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "Write down what fit traits (like job title, industry, and verticals) and what engagement activities (open emails, visit",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": ", request a demo, send an email) indicate that leads have moved from one stage to the next.",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": "6 No-Brainer Ways to Create Highly Clickable Email Blasts",
+    "url": "https://breadcrumbs.io/blog/pricing-analysis/",
+    "pass": 1
+   },
+   {
+    "quote": "Free Email Verification Tool",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Verification Tool",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Verify single emails or full lists for free. Spot invalid, risky, disposable, and catch-all addresses before they hit your CRM or sending platform.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Insert the email address of the contact you want verified to get an instant score. Breadcrumbs won’t store the data provided.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "How email verification works",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "An email verification tool runs layered checks on every address you submit. The first layer is syntax — the address must match the basic structure of a valid email. The second layer looks up the domain and its MX records, confirming the domain exists and can route mail.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "what email verification means",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Email verification vs validation vs hygiene",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Make sure an address looks like an email",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "email data hygiene best practices",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "What do your email verification results mean?",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "what email verification is",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "How often should you verify your email list?",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Best email verification tools in 2026",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "The free tool on this page handles single checks and one-off list cleaning without a signup. Once you’re verifying continuously, verifying at signup through an API, or working with lists in the hundreds of thousands, you’ll want a dedicated paid service. Below are seven that RevOps and email teams actually run, with what each one is good at and what it costs.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "$8 per 1,000 ($0.008/email)",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "is a deliverability suite that happens to include verification. Alongside list cleaning you get inbox placement tests, blacklist monitoring, an email finder, and a real-time validation API.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "($0.008 per email), with free test credits and a free list analysis before you buy.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "publishes its entire rate card, from 500 verifications up to a million, with no “contact us” gate until enterprise volume. In a category where most vendors hide pricing behind a signup, that alone makes budgeting easier.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "outbound teams that already run Hunter for email finding.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "How do you choose an email verification tool?",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "ZeroBounce, Kickbox, and Emailable don’t charge for inconclusive checks. On a list with a high catch-all share, that changes the final invoice by a visible amount.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "What is email verification?",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "Email verification checks whether an email address is formatted correctly, tied to a real domain, and likely able to receive mail. It usually combines syntax, domain, and mailbox-level checks so you can spot invalid, risky, disposable, or catch-all addresses before they hurt list quality and campaign performance.",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "How does an email verifier work?",
+    "url": "https://breadcrumbs.io/email-verification/",
+    "pass": 1
+   },
+   {
+    "quote": "A lead uses the same email domain as two accounts. One is the parent company;…",
+    "url": "https://breadcrumbs.io/blog/pricing-page-analysis/",
+    "pass": 1
+   },
+   {
+    "quote": "5 B2B Email Marketing Best Practices to Shorten the Sales Cycle and Attract Leads",
+    "url": "https://breadcrumbs.io/blog/pricing-page-analysis/",
+    "pass": 1
+   },
+   {
+    "quote": "Once you’ve selected a plan, you can then use a classic slider to determine how many users you’ll send emails to. This is the revenue booster. Most users in the standard plan will need more than 500 contacts, and their price will quickly scale up, generating more revenue for Mailchimp.",
+    "url": "https://breadcrumbs.io/blog/pricing-page-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "It also reduces fraud. You can create as many emails as you want, but you can’t create as many credit cards as you want.",
+    "url": "https://breadcrumbs.io/blog/pricing-page-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "In their pricing information and comparison with competitors, it’s tough to understand that in order to send emails with GroundHogg, you’ll need to connect a service like AWS or Sendgrid to send emails.",
+    "url": "https://breadcrumbs.io/blog/pricing-page-examples/",
+    "pass": 1
+   },
+   {
+    "quote": ", an email automation platform, suggests that companies should try to use multiple CTAs (call-to-action) for the same action instead of a single CTA.",
+    "url": "https://breadcrumbs.io/blog/data-driven-marketing-analytics/",
+    "pass": 1
+   },
+   {
+    "quote": "A lead uses the same email domain as two accounts. One is the parent company;…",
+    "url": "https://breadcrumbs.io/blog/what-does-revops-do-maximize-revenue-potential/",
+    "pass": 1
+   },
+   {
+    "quote": ", an interview or focus group, an email, or some other feedback mechanism. It can be brief or involved, quantitative or qualitative.",
+    "url": "https://breadcrumbs.io/blog/collect-manage-respond-to-customer-feedback/",
+    "pass": 1
+   },
+   {
+    "quote": ". It can take many formats, including survey questions, polls, interviews, focus groups, and emails. For example, pop-up questions might appear within a service, asking the user a single question. Or a client may be interviewed about their needs.",
+    "url": "https://breadcrumbs.io/blog/collect-manage-respond-to-customer-feedback/",
+    "pass": 1
+   },
+   {
+    "quote": "It includes customers reaching out to your business by email, phone, or social media. They may have a problem or a complaint, and this in itself is feedback. After all, if there is an issue for this customer, others may also face it. For example, a support ticket raised for one customer may indicate a broader problem to address.",
+    "url": "https://breadcrumbs.io/blog/collect-manage-respond-to-customer-feedback/",
+    "pass": 1
+   },
+   {
+    "quote": "email marketing campaign",
+    "url": "https://breadcrumbs.io/blog/collect-manage-respond-to-customer-feedback/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Measure the Performance of Sales Outreach Emails in 6 Ways",
+    "url": "https://breadcrumbs.io/blog/value-based-pricing-strategy-saas/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to get recipes via email:",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Stories don’t have to be long and complex; they should center your brand whenever possible.",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "“Can you tell me about your brand and what you do?”",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "“Is there anything you’d like us to make sure our readers know about your brand?”",
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "pass": 1
+   },
+   {
+    "quote": "Explain the client’s problem before they started working with your brand",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "by updating the client’s existing content. That framing matters — it highlights a service many agencies don’t offer and tells a client who’s hesitant to invest in refreshing old content exactly what the upside looks like.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "What most agencies won’t do: Codeless walks through the exact processes used to hit those results. That transparency builds more trust than any testimonial — the reader leaves the page with no doubt the result was earned, not lucked into.",
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-founder Kevin Yun explains his choice with Breadcrumbs, “They were running a great referral program and getting great results. The top five referrers had around 500 referrals collectively.”",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "(using referral software to build a custom referral program without coding skills).",
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Can you tell us a little bit about your brand?",
+    "url": "https://breadcrumbs.io/blog/best-case-study-questions/",
+    "pass": 1
+   },
+   {
+    "quote": ". Are you targeting the right ICPs? Is your lead funnel working for your brand (and, just as importantly, for your leads)? Are there ways to optimize or improve it?",
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "pass": 1
+   },
+   {
+    "quote": ", targeting and reaching out to your customers in such a way feels more authentic/organic and creates higher credibility for your brand, thus improving customer experience.",
+    "url": "https://breadcrumbs.io/blog/scale-saas-company-customer-experience/",
+    "pass": 1
+   },
+   {
+    "quote": "decisions for your brand, too!",
+    "url": "https://breadcrumbs.io/blog/data-driven-marketing-analytics/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Breadcrumbs｜MODX 日本公式サイト",
+    "url": "https://modx.jp/docs/extras/snippets/breadcrumbs.html",
+    "pass": 3
+   },
+   {
+    "quote": "Panko (Japanese Bread Crumbs) • Just One Cookbook",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Panko (Japanese Bread Crumbs)",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "(パン粉, pan = bread, ko = powder or flour), also known as Japanese breadcrumbs, are a type of breadcrumb with flaky, coarse, and light consistency made of Japanese white bread. It has a delicate crunch and is an excellent coating for Japanese fried foods like chicken and pork cutlets, shrimp, and other proteins.",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Panko is Japanese breadcrumbs made of crustless white bread ground into large flakes and dried. It contains wheat flour, yeast, oil, sugar, and salt.",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "In Japanese cooking, panko is used as a crunchy topping for baked casseroles like",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "You could also use it in non-Japanese dishes for a crispy topping for macaroni and cheese, pasta, meatloaf, and casserole dishes, breading for chicken nuggets, and binding for meatballs or crab cakes.",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "17 Best Katsu & Furai Recipes: The Crunchy Japanese Fried Foods You Want to Make Right Now",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Wish to learn more about Japanese cooking?",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Panko / Japanese Breadcrumbs | Glossary | Kikkoman Corporation",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   },
+   {
+    "quote": "Panko / Japanese Breadcrumbs",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   },
+   {
+    "quote": "Crumbs of crushed fresh bread. Popular internationally as Japanese breading for frying",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese-Style Salisbury Steak",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   },
+   {
+    "quote": "Short introductions to terminology, focusing on words related to Japanese food culture.",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "パンくずリストとは？作り方とCSSデザインサンプル12選 | サルワカangularでパンクズリストを実装する方法 - QiitaBreadcrumbs｜MODX 日本公式サイトパンくずリスト（Breadcrumb）とは？意味・SEO効果・実装ポイントを解...「Breadcrumb NavXT」でサイトの迷子を防止！訪問者の利便性を劇的に...パンくずリスト（BreadcrumbList）のマークアップを追加する方法 | Go... — まずはシンプルなデザインから。>は疑似要素を使って表示しています（一番最後のパンくずに対しては、非表示にするようにしています）。文字色は（color:~の部分）はサイトの雰囲気に合わせて変えて頂ければと思います。 また、フォントは太字にしていますが、font-weight: normalとすれば通常の太さになります。 See full list on s",
+    "url": "https://saruwakakun.com/html-css/basic/breadcrumb",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs｜MODX 日本公式サイト — Breadcrumbs MODX Japan ニュース ダウンロード MODX日本公式フォーラム MODXについて Revolution Evolution ドキュメント (Evo) 導入ガイド FAQ (よくある質問) MODXデモサイト MODXが稼働するレンタルサーバー MODX Japanについて このサイトについて 活動の目的と内容 運営への協力について 貢献・支援 ・ 寄付 協賛 ...",
+    "url": "https://modx.jp/docs/extras/snippets/breadcrumbs.html",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs - Wikipedia — Breadcrumbs are a culinary ingredient consisting of flour or crumbled bread of varying dryness, sometimes with seasonings added. They are used for a variety of purposes, including breading or crumbing foods before frying (such as breaded cutlets like tonkatsu and schnitzel), topping casseroles, stuffing poultry, thickening stews, and adding ...",
+    "url": "https://en.wikipedia.org/wiki/Breadcrumbs",
+    "pass": 3
+   },
+   {
+    "quote": "Panko (Japanese Bread Crumbs) - Just One Cookbook — Feb 26, 2025 · Panko is flaky and airy breadcrumbs used in Japanese cuisine. It's made of crustless white bread and has a characteristic crispy texture.",
+    "url": "https://www.justonecookbook.com/panko/",
+    "pass": 3
+   },
+   {
+    "quote": "Panko / Japanese Breadcrumbs - Glossary | Kikkoman Corporation — Panko (パン粉 in Japanese) is a Japanese style of breadcrumb made from \"shokupan\" (standard Japanese white bread) crushed into big crumbs, which adds a nice crunch to fried foods like \"tonkatsu\" (pork cutlets) or \"ebi fry\" (fried shrimp). It is also sold as \"panko\" overseas! There are two types of panko breadcrumbs: dry breadcrumbs cont",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "pass": 3
+   },
+   {
+    "quote": "What Are Panko Breadcrumbs, and How Should You Cook with Them? — May 19, 2020 · Panko, or Japanese-style breadcrumbs, are popular in breaded recipes. Here, we explore what makes them different than regular Italian breadcrumbs and how we like to use them in the kitchen.",
+    "url": "https://www.marthastewart.com/7838452/panko-breadcrumbs-japanese-style-explained",
+    "pass": 3
+   },
+   {
+    "quote": "Homemade Japanese Panko Breadcrumb 101: How to Make ... - SudachiAmazon.com: Japanese Bread CrumbsBread Crumbs | Whole Wheat Bread Crumbs | Japanese Bread ... — Mar 11, 2025 · Learn everything you need to know about Japanese light and crispy panko breadcrumbs. This post includes making panko at home using various techniques and types of bread and 10 delicious recipes to put your homemade panko to ",
+    "url": "https://sudachirecipes.com/panko-breadcrumbs-101/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Breadcrumbs - Revenue Acceleration — Apr 16, 2026 · All you need to know about writing case studies for your business, including tips on picking the right customer and asking which questions to ask.",
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - Breadcrumbs — Case Studies Case studies of revenue growth: Breadcrumbs’ impact on revenue metrics Ready to unlock the secret to growth? Read playbooks from Breadcrumbs clients showcasing how they’ve leveraged our lead scoring tool to improve their key revenue metrics. Discover their journey and get inspired by what Breadcrumbs can do for you.",
+    "url": "https://breadcrumbs.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Breadcrumbs as the Customer — Explore case studies featuring Breadcrumbs as the customer — learn how vendors and partners helped Breadcrumbs solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/breadcrumbs",
+    "pass": 3
+   },
+   {
+    "quote": "Bread Crumbs Case Study - spiroflow.com — The old site previously used a a Spiroflow Bulk Bag Unloader with integral Flexible Screw Conveyor to convey bread crumbs from Bulk Bags stored in the warehouse. Spiroflow Solution • The Spiroflow Bulk Bag Unloader supplied to this customer has stainless steel contact parts mounted in an epoxy coated carbon steel frame.",
+    "url": "https://www.spiroflow.com/wp-content/uploads/2023/08/1022-Bread-Crumbs.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "getbreadcrumbs.ai — BREADCRUMBS FULL SERVICE Stonehouse Grille & Hare's Hill Brewing How Stonehouse saved $28K in prime costs in 120 days. CUSTOMER CASE STUDY 2 units Full Service $28K+ Prime costs saved Caught before month-end THE PROBLEM 1 place Every KPI unified No more scattered numbers Sun AM Books closed A routine that ate a workweek WHAT THEY DID Stonehouse adopted Breadcrumbs' full reporti",
+    "url": "https://getbreadcrumbs.ai/case-studies/stonehouse-hares.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs – Company Profile & Market Insights – 2026 — About This Data Revenue, valuation, and funding figures for Breadcrumbs are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While ",
+    "url": "https://compworth.com/company/breadcrumbs",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs, inc: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Breadcrumbs.io was founded in 2020 in San Francisco by experts who had previously built lead scoring models for companies ranging from 100 to 20,000 employees and $10M to $20B in revenue.",
+    "url": "https://startupintros.com/orgs/breadcrumbs-inc",
+    "pass": 3
+   },
+   {
+    "quote": "BreadCrumbs - 2026 Company Profile, Team, Funding ... - TracxnBreadcrumbs 2026 Company Profile: Valuation, Investors ...bread-crumbs Revenue, Funding & ValuationBreadcrumbs (Financial Software) 2026 Company Profile ...Breadcrumbs - Products, Competitors, Financials, Employees ... — Feb 6, 2026 · BreadCrumbs is an acquired company based in San Francisco (United States), founded in 2020 by Gary Amar",
+    "url": "https://tracxn.com/d/companies/breadcrumbs/__z2r6tODO4PD8OGHnJx1__Ypbl56zF_sVOJwkFc76Y-s",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs 2026 Company Profile: Valuation, Investors ...bread-crumbs Revenue, Funding & ValuationBreadcrumbs (Financial Software) 2026 Company Profile ...Breadcrumbs - Products, Competitors, Financials, Employees ... — Breadcrumbs’s primary industry is Business/Productivity Software. Is Breadcrumbs a private or public company? Breadcrumbs is a Private company. What is Breadcrumbs’s current reven",
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "UI観察 - パンくずリスト（breadcrumbs）｜KAWAHARA｜Designer Sep 8, 2023 · パンくずリスト（breadcrumbs）とは フロントエンドの開発に携わっている方にはお馴染みかと思いますが、パンくずリストは、ユーザーが現在どのページにいるのかを示す道しるべとしての役割を果たすリストです。 パンくずリストとは？ パンくずリストという語源は、 童話「ヘンゼルと ...",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "[Prop Firm Wizards Series] Part 14: Filling Your Belly with ... You can fill your belly even with \"breadcrumbs\": For example, the profit he aims for in one account is a modest $400 or so per day. However, if you accumulate steadily in the same way across multiple prop firm accounts (for example, 20 accounts), even if each one is small, it becomes a huge result in the end.",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "UI観察 - パンくずリスト（breadcrumbs）｜KAWAHARA｜Designer",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "UI観察 - パンくずリスト（breadcrumbs）",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "今回のUI観察は、パンくずリスト（breadcrumbs）について深掘りしていきます。",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "（その他のUI観察記事はマガジンはこちら ↓）",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "パンくずリスト（breadcrumbs）とは",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "フロントエンドの開発に携わっている方にはお馴染みかと思いますが、パンくずリストは、ユーザーが現在どのページにいるのかを示す道しるべとしての役割を果たすリストです。",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "の話の中に主人公の兄弟が森に入るときに、迷子にならないように自分たちが通ってきた道にパンくずを置いていったエピソードが由来となっています。",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "ユーザ自身の現在位置と辿ってきたルートを示す役割を担っていることから「パンくずリスト」",
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "pass": 3
+   },
+   {
+    "quote": "[Prop Firm Wizards Series] Part 14: Filling Your Belly with \"Breadcrumbs\" 🍞🎯. Learning from Matthew Miller: The Thoroughness of \"One Asset, One Strategy\" and the Peace of Mind of Low Leverage｜オールマイティー｜Fintokei公認3冠の狩人",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Prop Firm Wizards Series] Part 14: Filling Your Belly with \"Breadcrumbs\" 🍞🎯. Learning from Matthew Miller: The Thoroughness of \"One Asset, One Strategy\" and the Peace of Mind of Low Leverage",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "オールマイティー｜Fintokei公認3冠の狩人",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To put it briefly, the biggest reason Matthew Miller, affectionately known as \"Trade by Matt,\" was able to receive $309,000 (over 45 million yen) in payouts from prop firms in just 35 trading days is that he \"narrowed his focus down to just one asset and one pattern, and consistently accumulated 'small profits' with ample capital and low leverage.\"",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although he appears in Chapter 14 as a star in the prop trading world, he is by no means a flashy gambler. Rather, because he knows the hardship of earning money firsthand, he practices a \"subtractive trading\" style that is more steady and disciplined than anyone else's.",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Knowing the weight of money: From arrogance to \"humility\"",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The background to Miller's very solid stance on risk management lies in his experiences from a young age.",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The value of a dollar learned through part-time work:",
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Breadcrumbs - LinkedIn Breadcrumbs is a blockchain and crypto intelligence platform that supports law enforcement and investigators with cryptocurrency-related cases. We combine easy-to-use investigative tools ...",
+    "url": "https://www.linkedin.com/company/breadcrumbsapp",
+    "pass": 3
+   },
+   {
+    "quote": "BreadcrumbsIO - LinkedIn BreadcrumbsIO Software Development San Francisco, CA 2,443 followers The lead scoring tool you always wanted. Build, validate, test, deploy, measure, tweak—all in just a few clicks.",
+    "url": "https://www.linkedin.com/company/breadcrumbsio/",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs | LinkedIn Breadcrumbs is a blockchain and crypto intelligence platform that supports law enforcement and investigators with cryptocurrency-related cases. We combine easy-to-use investigative tools, comprehensible training, and a collaborative global network to help investigators trace illicit activity, understand transaction flows, and turn on-chain data into actionable evidence.",
+    "url": "https://in.linkedin.com/company/breadcrumbsapp",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs | LinkedIn Breadcrumbs Education Management Los Angeles, California 123 followers A social network that matches people's careers with their passions by studying the journeys of others.",
+    "url": "https://si.linkedin.com/company/ourbreadcrumbs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Breadcrumbs - FacebookBreadcrumbs - FacebookLog Into FacebookBreadcrumbs - FacebookBreadcrumbs | Ashburnham MA - FacebookBreadCrumbs | New York NY - FacebookBreadcrumbs - Facebook Oct 11, 2024 · Breadcrumbs. 382 followers. The lead scoring tool you always wanted. Build, validate, deploy—all in just a few clicks. Oct 12, 2026 · Breadcrumbs. 134 followers. We love combining dark humor, quirky charac",
+    "url": "https://www.facebook.com/breadcrumbsIO/",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs - Facebook Oct 12, 2026 · Breadcrumbs. 134 followers. We love combining dark humor, quirky characters and charming art to create worlds that you can get lost in. Working on Monster Therapy. Transylvania, Romania.",
+    "url": "https://www.facebook.com/BreadcrumbsInteractive/",
+    "pass": 3
+   },
+   {
+    "quote": "Breadcrumbs - FacebookBreadcrumbs | Ashburnham MA - FacebookBreadCrumbs | New York NY - FacebookBreadcrumbs - Facebook Breadcrumbs. 5,277 likes · 3 talking about this · 15 were here. Breadcrumbs are motivational cards (a little larger than the size of business cards) with scriptures Breadcrumbs, Ashburnham. 1,307 followers · 15 talking about this · 4 were here. I have a residential kitchen license",
+    "url": "https://www.facebook.com/leaveabreadcrumb/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Fred Lagast (@breadcrumbs) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Fred Lagast @breadcrumbs Nov 23, 2018 I know you haven't heard from me in a while, so I wrote this tweet to keep you engaged 1",
+    "url": "https://x.com/breadcrumbs",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://breadcrumbs.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/breadcrumbs-revenue-acceleration-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/case-study-interview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/case-study-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/how-to-write-a-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/best-case-study-questions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/case-studies/how-to-reduce-your-sla-by-99-percent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/how-to-hand-off-leads/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/pricing-analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/reveal-your-ideal-customer-profile-icp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/email-verification/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/pricing-page-analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/pricing-page-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/scale-saas-company-customer-experience/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/data-driven-marketing-analytics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/what-does-revops-do-maximize-revenue-potential/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/collect-manage-respond-to-customer-feedback/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/value-based-pricing-strategy-saas/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://breadcrumbs.io/wp-content/uploads/2023/07/Breadcrumbs-Thinkific-Case-Study-How-to-Reduce-your-SLA-by-99.9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://breadcrumbs.io/wp-content/uploads/2023/06/image3-1-1024x808.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://breadcrumbs.io/wp-content/uploads/2023/02/Screenshot-2023-02-22-at-10.38.07-1024x626.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://breadcrumbs.io/wp-content/uploads/2023/07/image1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://saruwakakun.com/html-css/basic/breadcrumb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://modx.jp/docs/extras/snippets/breadcrumbs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ui-dictionary-japan.vercel.app/dictionary/breadcrumb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/oh-my-kkk/items/d421ea108f72e2387c8f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.curaden.co.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pmcjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baroque-global.com/jp/brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Breadcrumbs",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.justonecookbook.com/panko/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marthastewart.com/7838452/panko-breadcrumbs-japanese-style-explained",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/blog/c/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://breadcrumbs.io/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/breadcrumbs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.spiroflow.com/wp-content/uploads/2023/08/1022-Bread-Crumbs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/breadcrumbs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/breadcrumbs-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/breadcrumbs/__z2r6tODO4PD8OGHnJx1__Ypbl56zF_sVOJwkFc76Y-s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/442205-83",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/golferdayo/n/n12679b570216",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/breadcrumbsapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/breadcrumbsio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/breadcrumbsapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://si.linkedin.com/company/ourbreadcrumbs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/breadcrumbsIO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BreadcrumbsInteractive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/leaveabreadcrumb/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/breadcrumbs",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Breadcrumbs 日本 導入",
+   "results": [
+    "https://saruwakakun.com/html-css/basic/breadcrumb",
+    "https://modx.jp/docs/extras/snippets/breadcrumbs.html",
+    "https://ui-dictionary-japan.vercel.app/dictionary/breadcrumb",
+    "https://qiita.com/oh-my-kkk/items/d421ea108f72e2387c8f",
+    "https://www.collabotown.com/glossary/breadcrumb/",
+    "https://wpnyumon.com/archives/1917",
+    "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb?hl=ja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.curaden.co.jp/",
+    "https://pmcjapan.com/",
+    "https://www.baroque-global.com/jp/brand",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://bluebridge.shop/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Breadcrumbs",
+    "https://www.justonecookbook.com/panko/",
+    "https://www.kikkoman.com/en/cookbook/glossary/panko.html",
+    "https://www.marthastewart.com/7838452/panko-breadcrumbs-japanese-style-explained",
+    "https://sudachirecipes.com/panko-breadcrumbs-101/",
+    "https://www.amazon.com/japanese-bread-crumbs/s?k=japanese+bread+crumbs",
+    "https://www.pereg-gourmet.com/collections/bread-crumbs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs manufacturing customer case study",
+   "results": [
+    "https://breadcrumbs.io/blog/c/case-studies/",
+    "https://breadcrumbs.io/case-studies/",
+    "https://www.casestudies.com/customer/breadcrumbs",
+    "https://www.spiroflow.com/wp-content/uploads/2023/08/1022-Bread-Crumbs.pdf",
+    "https://getbreadcrumbs.ai/case-studies/stonehouse-hares.pdf",
+    "https://www.searchpilot.com/resources/case-studies/mobile-breadcrumbs-and-server-side-schema",
+    "https://www.casestudies.com/company/app-flow/case-study/crumbs-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.rubrik.com/partners",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/breadcrumbs",
+    "https://startupintros.com/orgs/breadcrumbs-inc",
+    "https://tracxn.com/d/companies/breadcrumbs/__z2r6tODO4PD8OGHnJx1__Ypbl56zF_sVOJwkFc76Y-s",
+    "https://pitchbook.com/profiles/company/442205-83",
+    "https://prospeo.io/c/bread-crumbs-revenue",
+    "https://pitchbook.com/profiles/company/489188-17",
+    "https://www.cbinsights.com/company/breadcrumbs-1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Breadcrumbs",
+   "results": [
+    "https://note.com/golferdayo/n/n12679b570216",
+    "https://note.com/fab_kanano",
+    "https://note.com/kentabright",
+    "https://note.com/oukanoakari/n/ne9336fdce664?hl=en",
+    "https://note.com/tndnkjp/n/n5cd2e4da6607?hl=en",
+    "https://note.com/right_miki/n/n80a83e6551e9?hl=en",
+    "https://note.com/rakuumacooking/n/n12bcdbd033b1?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Breadcrumbs",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Breadcrumbs",
+   "results": [
+    "https://www.linkedin.com/company/breadcrumbsapp",
+    "https://www.linkedin.com/company/breadcrumbsio/",
+    "https://in.linkedin.com/company/breadcrumbsapp",
+    "https://si.linkedin.com/company/ourbreadcrumbs",
+    "https://in.linkedin.com/company/tbcd2025",
+    "https://nl.linkedin.com/in/tom-van-doorn-80aa33113",
+    "https://ch.linkedin.com/in/melissa-mulholland"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Breadcrumbs",
+   "results": [
+    "https://www.facebook.com/breadcrumbsIO/",
+    "https://www.facebook.com/BreadcrumbsInteractive/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/leaveabreadcrumb/",
+    "https://www.facebook.com/ashburnhambreadcrumbs/",
+    "https://www.facebook.com/BreadCrumbsinc/",
+    "https://www.facebook.com/breadcrumbsnz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breadcrumbs X 投稿",
+   "results": [
+    "https://x.com/breadcrumbs",
+    "https://app.bcrumbs.com/",
+    "https://www.instagram.com/breadcrumbsx/",
+    "https://www.breadcrumbs.app/",
+    "https://www.instagram.com/breadcrumbs_x/",
+    "https://x.com/AppBreadcrumbs",
+    "https://landing.breadcrumbs.app/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索12回）"
+ }
+}

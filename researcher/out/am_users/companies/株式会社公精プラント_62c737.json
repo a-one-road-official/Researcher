@@ -1,0 +1,1302 @@
+{
+ "name": "株式会社公精プラント",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:10:57.048488+00:00",
+ "official_url": "http://www.koseiplant.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　坂本充宣",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒859-1415 長崎県島原市有明町大三東戊2757 TEL. 0957-68-2435 FAX. 0957-68-3506 Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "長崎県島原市有明町大三東戊2757",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "23名　2021年3月現在",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "20 人",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場規模",
+    "value": "敷地面積：1,700m2　建屋面積：1,000ｍ2",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "長年にわたって蓄積した技術と独自のノウハウを基に育成された技術者たちの力で、高品質の製品をつくります",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "当社の得意分野である半導体製造機械の部品加工においては、そのニーズの高まりに伴い、需要も拡大傾向にあり、当社においても今後の案件対応力の向上と共に、年々高まる精度をはじめとする製品品質の向上が求められています",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "より良い製品を安定して生産するという加工メーカーの基本を踏まえ、今後も弛まぬ努力を致す所存です",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "特に、同時加工による加工精度向上と特殊形状薄肉厚ワーク（加工物）の機械加工技術を生かした当社の製品は関係各位より高い評価を得ています",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "今後更に高精度な製品を安定的に生産しながら顧客満足度の向上を図るべく取組んでいます",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "高度な技術と独自のノウハウで精度の高い製品づくりに挑戦します",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "若い技術者たちの力で、高品質の製品をつくります",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "長崎県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステン・チタン材を中心に高精密加工",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステンレス・チタン材などを高精度・高精密加工で",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "長崎県島原市に本社を置く、樹脂成形、切削加工、ねじ製造の会社です",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   },
+   {
+    "quote": "扱う材料はチタン、ステンレス、アルミです",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品加工 ラビリンス、弁バルブ、射出成形機部品、 半導体・液晶パネル関連装置部品の製造 アルミ・ステン・チタン材などの高精密加工",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連、リクルート関連などのお問合せは",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "製作、製品試作、見積・納期関連のお問合せ",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "顧客のニーズを満たし、試作品から量産まで取り組んでおります",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社の得意分野である半導体製造機械の部品加工においては、そのニーズの高まりに伴い、需要も拡大傾向にあり、当社においても今後の案件対応力の向上と共に、年々高まる精度をはじめとする製品品質の向上が求められています",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械部品を高い精度で製作しています",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、1980年に創業し、主に半導体製造装置の部品加工など機械装置部品を中心に手掛けてきました",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・液晶関連設備部品を含む産業用機械部品の",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品加工 ラビリンス、弁バルブ、射出成形機部品、 半導体・液晶パネル関連装置部品の製造 アルミ・ステン・チタン材などの高精密加工",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科が約100件採択！省力化投資補助金・第７回の採択結果と長崎の９件｜ハッシュタグ代表 中小企業診断士 居戸 和由貴（長崎在住）",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "歯科が約100件採択！省力化投資補助金・第７回の採択結果と長崎の９件",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "今回の結果でいちばん目を引いたのは、歯科です",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "第７回から歯科の医療法人が補助の対象に加わり、歯科に関係する採択は全国でおよそ100件にのぼりました",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "1.歯科の採択がおよそ100件に",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "1-1. 第７回から、歯科の医療法人が対象に加わった",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金は、第６回まで医療法人を対象にしていませんでした",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "第７回の公募要領で、補助の対象に「歯科医業を営む医療法人」が新しく加わりました",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "医療法第44条に規定する都道府県知事の認可を受けて設立された法人であること",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "従業員が20人以下の医療法人は、補助率が３分の２になります",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "個人で開業している歯科医院や、会社として営んでいる歯科技工所は、以前から申請できました",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "そこに医療法人の歯科医院が加わり、歯科の分野全体でこの補助金を使えるようになったわけです",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "1-2. 医療法人は56件、歯科全体ではおよそ100件",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "採択者の一覧を数えると、第７回で採択された医療法人は56件でした",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人のほかにも、歯科に関係する採択があります",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/work",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームよりお気軽にお問合せください",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "Mail. info@koseiplant.com",
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "pass": 1
+   },
+   {
+    "quote": "https://hashtag-jp.com/contact/",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SolidWorks / SolidCAM",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.koseiplant.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM、ミリングマシン、3Dプリンタ（読み取ったデータから補綴物を設計し、削り出したり造形したりする機器）",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "ひとつは長崎市の医療法人光洋会で、事業計画名は「院内CAD/CAM内製化と高機能ユニット導入による補綴・診療の省力化計画」です",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/orito_hashtag_nagasaki/",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社公精プラント - 精密機械部品・各種省力機器 — 株式会社公精プラントは、長崎県島原市の企業です。アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種産業用機械 ...",
+    "url": "https://www.koseiplant.com/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品加工サービス 公精プラント | イプロスものづくり — 株式会社公精プラントは、複合旋盤加工に特化しております。 半導体・液晶関連設備部品を含む産業用機械部品の アルミ・ステンレス・チタン材などを高精度・高精密加工で 顧客のニーズを満たし、試作品から量産まで取り組んでおります。 ご要望の際はお気軽にお問い合わせください ...",
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "pass": 3
+   },
+   {
+    "quote": "公精プラントのカタログ一覧 | イプロスものづくり — Nov 14, 2018 · 公精プラントのカタログ一覧です。 無料でダウンロードできます。 公精プラントは、半導体や液晶製造装置の特殊精密部品製造なら当社におまかせください 株式会社公精プラントは、複合旋盤加工に特化しております。",
+    "url": "https://mono.ipros.com/company/detail/2073319/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社公精プラント株式会社公精プラント｜長崎県島原市の切削会社｜カコウバ株式会社公精プラントの企業情報・会社概要 (長崎県島原市) | プルミ...株式会社公精プラント | 加工会社ナビ株式会社公精プラント（長崎県）の会社概要・役員 | Compalyze株式会社 コウセイプランニング — ご挨拶 株式会社公精プラントは、長崎県島原市の企業です。 アルミニウム・ステンレス・チタンなどの金属を素材とした複合旋盤加工に特化し、ISO9001認証を取得した自社工場にて複合NC旋盤、CNC旋盤、立形マシニングセンター、各種精密機械などを用い、半導体・液晶関連部品をはじめ各種 ... 株式会社公精プラントの事業内容 精密部品加工 ラビリンス、弁バルブ、射出成形機部品、 半導体・液晶パネル関連装置部品の製造 アルミ・ステン・チタン材などの高精密加工 株式会社公精プラントの設備概要 マシ",
+    "url": "https://www.koseiplant.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社公精プラント｜長崎県島原市の切削会社｜カコウバ — 株式会社公精プラントの事業内容 精密部品加工 ラビリンス、弁バルブ、射出成形機部品、 半導体・液晶パネル関連装置部品の製造 アルミ・ステン・チタン材などの高精密加工 株式会社公精プラントの設備概要 マシニングセンタ、NC旋盤、射出成形機",
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社公精プラントの企業情報・会社概要 (長崎県島原市) | プルミ... — 株式会社公精プラント（法人番号：7310001010076）は、長崎県島原市に所在します。業種情報では「製造業」に分類されています。代表者は代表取締役 坂本充宣、資本金は1,000万円。",
+    "url": "https://prumium.jp/companies/7310001010076",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社公精プラント | 加工会社ナビ — 株式会社公精プラントの 概要 主にアルミニウム、ステンレス、チタンなどの金属を素材とした複合旋盤加工を手がけています。半導体・液晶パネル関連装置部品や射出成形機部品など、各種産業用機械部品の精密加工を提供しています。特に半導体製造装置の部品加工を中心に事業を展開し ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/yxRjPdQ3Kl1t",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "長崎県の主要な金属製品製造業関連企業一覧｜企業クリップ Jul 29, 2025 · 株式会社公精プラント ｜ 長崎県島原市有明町大三東戊2757番地 株式会社田中工業所 ｜ 長崎県長崎市光町2番18号 ともえ精工株式会社 ｜ 長崎県諫早市本明町2307番地2 株式会社マイスター ｜ 長崎県佐世保市船越町131番地8",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "歯科が約100件採択！省力化投資補助金・第7回の採択結果と長崎の9件｜... Nov 23, 2026 · 3-3. ものづくりの3件 株式会社公精プラント（島原市）の事業計画名は、「協働ロボットを活用した複合加工自動化セル構築による生産性向上事業」です。 協働ロボットは、人と同じ空間で作業できるロボットです。",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "長崎県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "滲透工業株式会社 ｜ 長崎県長崎市若葉町２番２３号",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社竹内マシン ｜ 長崎県長崎市三ツ山町８７番地１",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "林辰産業株式会社 ｜ 長崎県長崎市富士見町１８番１８号",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "ミカローム工業株式会社 ｜ 長崎県諫早市津久葉町５番地４７",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社田中製作所 ｜ 長崎県諫早市津久葉町９９番地４２",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社岩崎機工 ｜ 長崎県佐世保市下船越町１３２番地",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "有田工業株式会社 ｜ 長崎県諫早市貝津町１７６９番地の１",
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "pass": 3
+   },
+   {
+    "quote": "歯科が約100件採択！省力化投資補助金・第７回の採択結果と長崎の９件｜ハッシュタグ代表 中小企業診断士 居戸 和由貴（長崎在住）",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "歯科が約100件採択！省力化投資補助金・第７回の採択結果と長崎の９件",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "ハッシュタグ代表 中小企業診断士 居戸 和由貴（長崎在住）",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月20日、中小企業省力化投資補助金（一般型）の第７回の採択結果が公表されました。",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "今回の結果でいちばん目を引いたのは、歯科です。第７回から歯科の医療法人が補助の対象に加わり、歯科に関係する採択は全国でおよそ100件にのぼりました。長崎県でも２件が採択されています。",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "製造業や建設業の補助金という印象が強いかもしれませんが、使える業種は回を追うごとに広がっています。この記事では、第７回の全国の結果と長崎県の採択を見たうえで、第１回からの積み重ねもふまえて、長崎でこれから広がりそうな分野を考えてみます。",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "なお、この記事の数字は、特に断りのない限り、中小企業基盤整備機構が公表している採択結果および採択結果概要にもとづいています。",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   },
+   {
+    "quote": "出典：中小企業基盤整備機構「省力化投資補助金の採択結果（一般型）」",
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "[商願2025-55455] 商標: [画像] OCR: KOSEI FARM 出願人: 株式会社公... 商標速報bot (しばらくは遅報bot) (@trademark_bot). 227 views. [商願2025-55455] 商標: [画像] OCR: KOSEI FARM 出願人: 株式会社公精プラント (長崎県島原市) 出願日: 2025年5月20日 区分: 3類 (せっけん類,化粧品,…), 29類 (菓子,冷凍野菜,…), 30類 (菓子,茶,…), 31類 (野菜,茶の葉,…)",
+    "url": "https://x.com/trademark_bot/status/2047406458367525252",
+    "pass": 3
+   },
+   {
+    "quote": "渕上 桂樹 on X: \"社員募集CMの演技にも挑戦しました。地元の働く場所... 島原から世界基準を作る企業「公精プラント」さんの新TVCMがオンエア中です。私は今回、長崎の産業の未来を見据える役をいただき、挑戦しました。技術と努力で産業を支える会社の皆さんの想いが詰まったCMです。ぜひ観てください。 2 2 53 8.4K 1.5K 渕上 桂樹 @Keiju_Fuchikami Show translation",
+    "url": "https://x.com/Keiju_Fuchikami/status/1652868045755518977",
+    "pass": 3
+   },
+   {
+    "quote": "\"#加藤りゅうしょう\" - Results on X | Live Posts & Updates 今日は地元島原でお世話になっている、株式会社公精プラント 代表取締役 坂本充宜さんの初老祝賀会に参加し、私もお祝いの言葉を述べさせていただきました。 instagram.com/p/DKmZKphT0bE/… #加藤竜祥 #加藤りゅうしょう 💬5 🔄2 🤍11 📊443 📎",
+    "url": "https://x.com/hashtag/加藤りゅうしょう",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有)津野田ゴム加工所 - ゴムにちはー！ 凄い企業！公精プラントさんに... ゴムにちはー！ 凄い企業！公精プラントさんに訪問してきましたー！欄 12月のセミコンジャパンでお隣のブースだった公精プラントさんに訪問させていただきました！初めての大きな展示会で右往左往していた時、アドバイスやお手伝いをしてくれた縁で、展示会後に一緒にお食事。革新的な ...",
+    "url": "https://www.facebook.com/tsunodagom/posts/ゴムにちはー凄い企業公精プラントさんに訪問してきましたー12月のセミコンジャパンでお隣のブースだった公精プラントさんに訪問させていただきました初めての大きな展示/903446541791112/",
+    "pass": 3
+   },
+   {
+    "quote": "KOSEI FARM | Shimabara-shi Nagasaki - Facebook May 14, 2026 · KOSEI FARM is at 大三東駅. ＊今更ですが＊2025/12/3＊ 時は師走 今年も残す所、後わずか… 今更ですが、黄色いハンカチ 大三東駅 (おおみさきえき)に 弊社のコウセイプランニングと公精プラントの 看板が設置されたとの事で見にいきました。",
+    "url": "https://www.facebook.com/100090410011826/",
+    "pass": 3
+   },
+   {
+    "quote": "佐世保のハマックス株式会社様と一緒に、島原の公精プラント様を見学... Sep 30, 2022 · 佐世保のハマックス株式会社様と一緒に、島原の公精プラント様を見学させていただきました！ 公精プラント様の取り組みが、ハマックス様の課題とマッチすると思いセッティング。 AIを使った工程管理やロボットを活用したスマート工場といった先端技術はもちろん、作業効率化や改善活動 ...",
+    "url": "https://www.facebook.com/nagasaki.dx.support/posts/佐世保のハマックス株式会社様と一緒に島原の公精プラント様を見学させていただきました公精プラント様の取り組みがハマックス様の課題とマッチすると思いセッティングai/137386882370113/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.koseiplant.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/318",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/205",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/203",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/201",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/199",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/196",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/193",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/190",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/archives/products/187",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/products002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/work/koseifarmrecruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.koseiplant.com/archives/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/products002-800x533.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/products018-1-800x533.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product28-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product27-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product26-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product25-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product24-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product24-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product23-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product23-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.koseiplant.com/wp/wp-content/uploads/2021/03/product22-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000411486/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bane-shisaku.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/trademark_bot/status/2047406458367525252",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Keiju_Fuchikami/status/1652868045755518977",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/加藤りゅうしょう",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tsunodagom/posts/ゴムにちはー凄い企業公精プラントさんに訪問してきましたー12月のセミコンジャパンでお隣のブースだった公精プラントさんに訪問させていただきました初めての大きな展示/903446541791112/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100090410011826/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nagasaki.dx.support/posts/佐世保のハマックス株式会社様と一緒に島原の公精プラント様を見学させていただきました公精プラント様の取り組みがハマックス様の課題とマッチすると思いセッティングai/137386882370113/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "公精プラント 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.koseiplant.com/",
+    "https://mono.ipros.com/product/detail/2000411486/",
+    "https://www.bane-shisaku.com/products/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2073319/catalog/",
+    "https://www.koseiplant.com/archives/products",
+    "https://www.miyamaseiki.co.jp/lot/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "公精プラント 会社概要 事業内容",
+   "results": [
+    "https://www.koseiplant.com/",
+    "https://www.koseiplant.com/company",
+    "https://xtox.co.jp/kakouba/company/5ec0ec20f3/",
+    "https://prumium.jp/companies/7310001010076",
+    "https://eigyo-mfg.com/service/navi/company/yxRjPdQ3Kl1t",
+    "https://compalyze.co.jp/company/7310001010076",
+    "https://koseiplanning.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "公精プラント お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 公精プラント",
+   "results": [
+    "https://note.com/clipcorporation/n/n6eaefa2824ab",
+    "https://note.com/quiet_myrtle840/n/nae98f4d73bd2",
+    "https://tales.note.com/haruhisa2026/board/threads/t5fpu9dn9euvv",
+    "https://tales.note.com/pretend_dev/board/threads/tz2rnod2n3st8",
+    "https://note.com/planplusone/n/nb41561f391aa",
+    "https://note.com/planplusone/n/nf353c43e3b6e",
+    "https://note.com/nikkouhou/n/n5a8f160a2aaf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 公精プラント",
+   "results": [
+    "https://x.com/trademark_bot/status/2047406458367525252",
+    "https://x.com/Keiju_Fuchikami/status/1652868045755518977",
+    "https://x.com/hashtag/加藤りゅうしょう",
+    "https://x.com/kana___1216",
+    "https://x.com/horiken1216/status/2126595365763989958",
+    "https://x.com/Onasugijinnka/status/2068685626837500280",
+    "https://x.com/Dennischueh2/status/2069754783830081628"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 公精プラント",
+   "results": [
+    "https://jp.linkedin.com/in/精公-小峰-3749b9232",
+    "https://jp.linkedin.com/in/公作-吉本-810b2a395",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://in.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 公精プラント",
+   "results": [
+    "https://www.facebook.com/tsunodagom/posts/ゴムにちはー凄い企業公精プラントさんに訪問してきましたー12月のセミコンジャパンでお隣のブースだった公精プラントさんに訪問させていただきました初めての大きな展示/903446541791112/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/100090410011826/",
+    "https://www.facebook.com/nagasaki.dx.support/posts/佐世保のハマックス株式会社様と一緒に島原の公精プラント様を見学させていただきました公精プラント様の取り組みがハマックス様の課題とマッチすると思いセッティングai/137386882370113/",
+    "https://www.facebook.com/michelenarose/",
+    "https://www.facebook.com/groups/787504810634264/permalink/1201565902561484/",
+    "https://www.facebook.com/miraidiver/posts/企業紹介これからの日本を支える企業株式会社公精プラント島原市半導体液晶関連装置部品の製作や各種産業用機械部品の製作を行っています詳しくはこちらhttpswwwm/184802190124107/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "公精プラント note 社長",
+   "results": [
+    "https://www.koseiplant.com/",
+    "https://www.koseiplant.com/company",
+    "https://compalyze.co.jp/company/7310001010076",
+    "https://prumium.jp/companies/7310001010076",
+    "https://www.miraidiver.com/movie/1533",
+    "https://www.joho-nagasaki.or.jp/biz_directory/1723/",
+    "https://www.robot-digest.com/contents/?id=1741670344-714281"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "公精プラント X 投稿",
+   "results": [
+    "https://www.koseiplant.com/",
+    "https://www.koseiplant.com/company",
+    "https://www.b-mall.ne.jp/CompanyDetail-FYbqCQgrGUjt.html",
+    "https://www.instagram.com/reel/Crso36eA0Ps/",
+    "https://www.miraidiver.com/movie/1533",
+    "https://x.com/Keiju_Fuchikami/status/1652868045755518977",
+    "https://x.com/trademark_bot/status/2047406458367525252"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部11頁・検索9回）"
+ }
+}

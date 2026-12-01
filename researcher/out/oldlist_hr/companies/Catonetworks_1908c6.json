@@ -1,0 +1,1738 @@
+{
+ "name": "Catonetworks",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T06:50:18.533279+00:00",
+ "official_url": "https://www.catonetworks.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Massachusetts, USA",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI Security for Workforce",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Threat Prevention",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Private Backbone & PoPs",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SSE & Data Protection",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Loss Prevention (DLP)",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intrusion Prevention System (IPS)",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection Overview",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Endpoint Protection (EPP/EDR)",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, compliance & privacy",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upcoming live demo: Clientless Access to Private Apps",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Your Security Architecture Prevent Attacks at AI Speed?",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enable employees and AI agents to work securely with visibility into AI usage, protection for sensitive data, and control over what AI can access and do.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Private Backbone",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect every user, app and device, wherever they work",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Public & private cloud",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For me, Cato future proofs Swissport’s IT infrastructure. The platform constantly evolves, adapts to new technologies, and provides the visibility and security we need to support our business today and tomorrow.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We have improved the performance of every application on the network by rolling out Cato. We don’t hear about network slowness; we don’t hear complaints.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I would definitely recommend the Cato SASE platform to other companies. It makes our life really easy and helps us protect our business even further.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to Cato, I can stand by my promises and feel comfortable we can deliver on the company’s business needs quickly, efficiently, and securely.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We can set up new sites and VPN users in minutes or hours, and Cato’s agility is helping us adjust the network, bandwidth, and traffic prioritization easily as we migrate step-by-step to the cloud.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure every interaction across the enterprise, cloud, and AI with the only purpose-built AI Security and SASE platform.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "15–30 minute session with a product expert",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Live product demonstration where applicable",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Security for Workforce",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Threat Prevention",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Private Backbone & PoPs",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "SSE & Data Protection",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Loss Prevention (DLP)",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Intrusion Prevention System (IPS)",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection Overview",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Endpoint Protection (EPP/EDR)",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, compliance & privacy",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Upcoming live demo: Clientless Access to Private Apps",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of stackable incentives and promotions to boost your bottom line on registered opportunities and transactions.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain access to exclusive pricing and benefits that reward your continued investment in Cato.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Start generating revenue quickly with no-cost onboarding and fast time to value.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal registration protection",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Through-channel marketing automation (TCMA)",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Optional cloud marketplace transactions for streamlined procurement",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "High Customer Retention:",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Build predictable, long-term growth with a subscription-based offering.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "With Cato, we’ve been able to benefit from the disruptive cloud business. Offering a subscription service has made forecasting much, much easier. We’ve been able to accumulate reoccurring sales revenue that will lead to stable profits for years to come.”",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "SOC2 Approved",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Data and App Protection",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato Networks Privacy Policy",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, Compliance and Privacy",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Security for Workforce",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Threat Prevention",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Private Backbone & PoPs",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "SSE & Data Protection",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Loss Prevention (DLP)",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intrusion Prevention System (IPS)",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier AI Protection Overview",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Endpoint Protection (EPP/EDR)",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, compliance & privacy",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Upcoming live demo: Clientless Access to Private Apps",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Enable employees and AI agents to work securely with visibility into AI usage, protection for sensitive data, and control over what AI can access and do.",
+    "url": "https://www.catonetworks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grow revenue with high-margin, cloud-delivered services that are simple to sell, fast to deploy, and require no infrastructure ownership.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato empowers resellers to stand out with a differentiated offering that drives recurring revenue and customer loyalty.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Start generating revenue quickly with no-cost onboarding and fast time to value.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring Revenue Model:",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "With Cato, we’ve been able to benefit from the disruptive cloud business. Offering a subscription service has made forecasting much, much easier. We’ve been able to accumulate reoccurring sales revenue that will lead to stable profits for years to come.”",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Stand out with a converged, cloud-native platform offering and a program built for partner success through any route to market – accelerate deals, increase margins, and achieve long-term revenue growth. Ready to scale with Cato?",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide next-gen network and cybersecurity services to expand your audience, boost revenue, and meet customer requirements.",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Expand Revenue Opportunities:",
+    "url": "https://www.catonetworks.com/partners/partners-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Start generating revenue quickly with no-cost onboarding and fast time to value.",
+    "url": "https://www.catonetworks.com/partners/partners-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring Revenue Model:",
+    "url": "https://www.catonetworks.com/partners/partners-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Start generating revenue quickly with no-cost onboarding and fast time to value.",
+    "url": "https://www.catonetworks.com/partners/managed-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring Revenue Model:",
+    "url": "https://www.catonetworks.com/partners/managed-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Start generating revenue quickly with no-cost onboarding and fast time to value.",
+    "url": "https://www.catonetworks.com/partners/agent/",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring Revenue Model:",
+    "url": "https://www.catonetworks.com/partners/agent/",
+    "pass": 1
+   },
+   {
+    "quote": "No, Agentic CVE Mitigation focuses on newly disclosed vulnerabilities and associated exploit behavior, but it is part of a broader prevention strategy that also includes threat intelligence, inline security controls, Dynamic Prevention, AI/ML-driven detection, and investigation workflows for emerging and multi-stage threats.",
+    "url": "https://www.catonetworks.com/solutions/frontier-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Carry priority traffic according to policy and link health, and see where performance issues begin.",
+    "url": "https://www.catonetworks.com/solutions/next-gen-networking/",
+    "pass": 1
+   },
+   {
+    "quote": "Most SD-WAN improves local link choice at the branch. Cato can carry traffic across its private global backbone, where centralized policy, routing, and traffic priority help business-critical applications use more predictable paths.",
+    "url": "https://www.catonetworks.com/solutions/next-gen-networking/",
+    "pass": 1
+   },
+   {
+    "quote": "Different access rules per tool leave gaps across employees, contractors, and partners.",
+    "url": "https://www.catonetworks.com/solutions/universal-ztna/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply one consistent policy across employees, contractors, and partners — on any device, from any location — eliminating policy gaps while reducing operational burden.",
+    "url": "https://www.catonetworks.com/solutions/universal-ztna/",
+    "pass": 1
+   },
+   {
+    "quote": "The Industry’s First SASE-Based XDR Has Arrived",
+    "url": "https://www.catonetworks.com/solutions/cato-xops/",
+    "pass": 1
+   },
+   {
+    "quote": "I’m convinced Cato’s architecture is the future of the WAN. It’s great to be part of it.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With the Cato SASE Cloud from Cato Networks, we were able to connect locations and employees securely, easily and quickly. We now have the IT solution in-house and can adapt the infrastructure to our needs at any time with the desired flexibility.\"",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical Manufacturer ESI Reduces the Time to Integrate Acquired Companies by 80% with Cato",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato SASE Cloud secures networking of Bank Avera locations and its mobile employees",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Arlington Orthopedics Replaces Carrier-Managed SD-WAN Service",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote access told a similar story, a burden on both sides. The team maintained its own VPN gateways, and \"our ability to put those close to the users was limited,\" Bishop says. With only half a dozen locations, employees connected to whichever gateway was closest, which wasn't always close, and reaching a different network meant disconnecting and switching to another gateway or portal.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "For employees, remote access got simpler too. \"Client connectivity is better across the board,\" Vana says. \"Cato is always on,\" Bishop adds. \"Our team doesn't have to switch gateways or disconnect and reconnect anymore, whether they're home or in the office.\"",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The network Boeta built to meet a six-month deadline was tested again almost immediately, when Indorama acquired Oxiteno S.A., a global specialty ingredients company located in South America less than a year later, nearly doubling Indovinya overnight.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "That kind of scale is why Indovinya’s 31-person IT Operations and Cybersecurity team can manage its global network for roughly 3,000 employees without additional headcount.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "That efficiency shows up directly in security headcount: “If we did not have Cato on the team, I would need another 5 or 6 employees to do what I’m doing now, and I still don’t think I could do it to this level, at this speed, or with this level of polish,” says Chad House, Manager, IT Security &amp; Governance.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“If we did not have Cato on the team, I would need another 5 or 6 employees to do what I’m doing now, and I still don’t think I could do it to this level, at this speed, or with this level of polish.”Chad House, Manager, IT Security &amp; Governance, Indovinya",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“We were creating barriers for people to really innovate with new technologies,” said David.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "IT staff are among the first to arrive at every circuit. Their job is to establish the link to the Enstone factory (the team’s HQ in the United Kingdom) before the rest of the team walks in. Once that connection is live, engineers at the factory can begin working, even while hardware from the previous race is still in transit.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The value of data in Formula One is measured in the time it takes to act on it. Trackside connections carry live telemetry from both cars, real-time communication with Enstone, and data flowing through the third-party services that support race operations. Each one is a critical path. If a connection is slow, engineers wait. If it’s invisible, no one knows why.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Security Without Barriers",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“Formula One engineers are some of the most intelligent people in the world. If there is a barrier in their way, they will find a way around it,” said David. “Our job is to make sure there are no barriers, just performance.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Trackside environments are operational before the rest of the team arrives. Data reaches engineers as the car moves between corners. Security enables without restricting. The team’s infrastructure isn't a constraint on ambition. It's a foundation for it.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI use took off across MoonPay, the team needed a way to give employees room to move without losing control of security and compliance. With Cato AI Security in place, MoonPay could support AI adoption across the company while maintaining its compliance standards, keeping security scores above 99%, and avoiding the need to add security headcount.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Before setting policy, Innocenti deployed in discovery mode. What he found confirmed what he'd suspected: AI was already everywhere. \"It went from 0 to 100 in a moment,\" he says. Rather than blocking, the team worked alongside employees to understand how AI was being used and tune controls accordingly.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We’re now securing AI across our employees, our internal tools, and the AI features we ship to customers — with the same level of rigor throughout.\"Doug Innocenti, CIO/CSO, MoonPay",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The next chapter is agentic AI — autonomous systems that take actions, not just respond to prompts. As MoonPay builds into agentic AI, Cato AI Security is part of the architecture from the start. It’s the same discipline that has governed every layer before it.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How AKRF Orchestrated a Network Shift, Optimizing IT to Drive Expansion Summary: The consulting firm wanted a secure, reliable network to better manage resources for modern applications so employees could work more effectively. With the Cato SASE Platform, they got that and much more: centralized visibility, control, and the foundation for secure growth.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "That continuity is also critical to the bottom line. With work structured around billable hours and tightly coordinated schedules, any downtime can impact revenue. “Nobody cares how the technology works—they just need it to work,” Pascarello said. Ensuring that reliability meant rethinking AKRF’s underlying network, the backbone supporting every moment of original thinking.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The real value of AKRF’s new architectural agility became obvious when they acquired two companies within nine months. Pascarello’s team was able to make adjustments without complex, time-consuming integrations and installation of new networking hardware.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "With greater visibility and control over their network environment, IT can quickly address performance concerns before they affect users. AKRF employees now have fast, reliable access to the applications and data that drive their work and there’s no risk to revenue.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining Cato in 2017, Tomer was CFO at Juno (acquired by Gett). Prior to Juno, Tomer was CFO at Vizrt. Tomer’s earlier experience includes corporate finance roles at Attunity (acquired by Qlik) and Ernst & Young.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining Cato in 2019, Zehorit served as Director of HR at Imperva, overseeing HR activities for the company’s Israeli sites and global technology business units. With over 20 years of experience in the network security industry, Zehorit brings deep expertise in HR consulting, organizational development, and talent acquisition.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Chad Gardner is the chief revenue officer at Cato Networks.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining Cato, Chad was chief revenue officer at Blackfoot Communications, where he oversaw the wholesale, premier, and enterprise business units. He previously served as vice president of sales for North America at SambaNova Systems and held sales leadership roles at Palo Alto Networks, including vice president of global SASE sales and vice president of sales for West Majors.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Before Cato, Idan led the go-to-market strategy for Magic Software, Panaya (acquired by Infosys), and other SaaS products and platforms in the IT industry.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Idan is part of the academic faculty of the MBA programs at the Colman Business School and the Hebrew University.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Theresia has been fortunate to work with many successful companies through IPOs or acquisitions including: Forescout (FSCT), Imperva (IMPV), Trulia (TRLA), Hotel Tonight (Airbnb), Astro (Slack: WORK), LearnVest (Northwestern Mutual), Jasper Designs (CDNS) and Kosmix (WMT).",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Yoni Cheifetz, partner at Lightspeed Venture Partners, brings with him more than 15 years of operating experience. At heart he’s an entrepreneur, someone who’s served a variety of roles—co-founder, CEO, chairman, investor—for nearly a dozen software companies, including Demantra (acquired by Oracle), Agentics (acquired by Mercado), and Traiana (acquired by ICAP).",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Greylock Partners backs entrepreneurs who are building disruptive, market-transforming consumer and enterprise software companies. We invest in companies that define new markets, including Airbnb, AppDynamics, Cloudera, Docker, Dropbox, Facebook (Nasdaq: FB), LinkedIn (NYSE: LNKD), Medium, Nextdoor, Palo Alto Networks (NYSE: PANW) and Workday (NYSE: WDAY).",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Annual recurring revenue",
+    "url": "https://www.catonetworks.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Year-over-year ARR growth",
+    "url": "https://www.catonetworks.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Use solid forms selectively to give a single platform idea, priority, or key message more visual weight within a narrative.",
+    "url": "https://www.catonetworks.com/company/brand/",
+    "pass": 1
+   },
+   {
+    "quote": "richer technical narratives, not individual iconography.",
+    "url": "https://www.catonetworks.com/company/brand/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a Cato Reseller | Cato Networks",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato empowers resellers to stand out with a differentiated offering that drives recurring revenue and customer loyalty.",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Key Reseller Benefits:",
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Channel First Partner Program",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized for empowering partners with a true SASE platform and comprehensive support, Cato Networks receives CRN’s prestigious 5-Star Partner Program rating in 2025.",
+    "url": "https://www.catonetworks.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the MSASE Partner Platform to create a seamless, co-branded customer experience that differentiates your offering and strengthens your brand.",
+    "url": "https://www.catonetworks.com/partners/partners-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Strengthen Your Brand:",
+    "url": "https://www.catonetworks.com/partners/managed-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver a seamless, co-branded customer experience with the MSASE Partner Platform, reinforcing your brand identity at every touchpoint.",
+    "url": "https://www.catonetworks.com/partners/managed-services-provider/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato Advances Enterprise Defense, Joining the OpenAI Daybreak Cyber Partner Program",
+    "url": "https://www.catonetworks.com/solutions/frontier-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“When I told them that they needed to place the appliance alongside the firewall. Their response was ‘that’s complicated.’ One dude from Cato figured out the problem in five minutes you mean your entire team couldn’t get it to work?” he says. “After a month, the reseller still hadn’t given us the trial.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The company knew leaving MPLS was critical and the team began assessing SD-WAN solutions. “We looked at a bunch of SD-WAN suppliers, but they kept passing us off onto their resellers,” says the IT manager, “We already had the experience of one reseller not understanding the technology. Trying the same approach again was the last thing we wanted to do.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“We thought an appliance-based SD-WAN solution was the most promising approach, but the SD-WAN reseller was unable to get our POC started. There were cooperation issues with the SD-WAN vendor, and we were caught in the middle of everything,” he says.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Karl Soderlund is the global channel chief at Cato Networks. He is a globally recognized channel leader with a proven track record of driving strategic growth and scaling partner ecosystems in cybersecurity and networking. At Cato, Karl is leading worldwide channel sales, further expanding the partner program, and accelerating partner success in the SASE market.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Capitalize on the growing demand for SASE with a vendor trusted by agents and proven to deliver results. Cato helps you earn more, close faster, and expand your reach through a proven, high-conversion channel program.",
+    "url": "https://www.catonetworks.com/partners/agent/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Security Operations, CloudFactory",
+    "url": "https://www.catonetworks.com/solutions/zero-trust-security-sse/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce blind spots caused by siloed tools.",
+    "url": "https://www.catonetworks.com/solutions/cato-xops/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by SMBs like yours",
+    "url": "https://www.catonetworks.com/solutions/smb/",
+    "pass": 1
+   },
+   {
+    "quote": "“Cato’s biggest benefit from my point of view is that our network operators no longer need any specialized knowledge.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical Manufacturer ESI Reduces the Time to Integrate Acquired Companies by 80% with Cato",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato AI Security Case Study",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "CloudFactory Boosts Network Scalability, Agility, and Security with Cato",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer Replaces MPLS with Cato Cloud, Improves Performance and Security",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Each event generates up to 1.5TB of data over the course of the weekend, with live telemetry streaming at 8Mb per second per car. Real-time communication between trackside engineers and factory-based strategists is equally non-negotiable.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "IT staff are among the first to arrive at every circuit. Their job is to establish the link to the Enstone factory (the team’s HQ in the United Kingdom) before the rest of the team walks in. Once that connection is live, engineers at the factory can begin working, even while hardware from the previous race is still in transit.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "[boxlink link=\"https://go.catonetworks.com/rs/245-RJK-441/images/Alpine_Formula_One_Team_Case_Study.pdf\"] Download Case Study [/boxlink]",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Consistent enforcement everywhere: Identity-based ZTNA ensures every user, in the office, on the road, or on the plant floor, receives the same security controls.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "With a newly modernized network taking shape, Ulta Beauty can now begin to explore technology like real-time digital engagement strategies, automated nail technicians, and streaming surveillance to the cloud.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Read this case study to learn more about Forvis Mazars’ experience and lessons learned while deploying Cato and working with IPknowledge.&nbsp;",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical Manufacturer ESI Reduces the Time to Integrate Acquired Companies by 80% with Cato Speak with IT leaders about the challenges facing mergers and acquisitions (M&amp;As), and “beating the clock” is a common theme. When companies sign the papers to merge or be acquired, the clock is ticking for IT teams to integrate the two organizations.&nbsp;&nbsp;",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The $2.33 billion specialty chemical manufacturer operates 130 locations and 5,000+ remote users in 100+ countries worldwide. It opportunistically makes a few small acquisitions yearly and occasionally acquires a much larger entity. Integrating business operations and getting all entities operating together as quickly as possible is a key goal for the IT team.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "An international leader in intelligent and electrified drive systems for sustainable mobility, Vitesco had been spun out of Continental AG, the German automotive parts manufacturing company, into a separate company.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Trimark Consolidated Five Vendors, Cut Costs, and Advanced Zero Trust with Cato Summary: Trimark is the largest food service equipment dealer in the United States, serving major brands like Chick-fil-A, 7-eleven, and The Cheesecake Factory. Growth through acquisition had accelerated the company’s reach and, over time, the complexity of its IT environment.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "In an era of digital transformation, manufacturers need fast, secure WAN connections with datacenter applications, retailers, suppliers, partners, and the cloud. Retailers in turn need fast connectivity with manufacturers and their own datacenter and cloud applications.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "As both a Danish paint and related products manufacturer and retailer, the Flügger Group needed all of those things. With five manufacturing plants and more than 200 of its own retail locations and 200 franchise stores in Scandinavia, Eastern Europe and China, the Flügger Group was in the midst of a major expansion and digital transformation.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Flügger was also modernizing its manufacturing plants. “We were inviting more suppliers and partners directly into our network, including those who would help support and maintain plant IT,” says Skovsgaard. “They had to get into a very closed network to do their work. We needed an environment that was both more open than MPLS and as secure, and, of course, financially attractive.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Once Fiskars Group had to move a warehouse in Sydney to another location. “It took us four months just to get a new MPLS connection, delaying the move and worrying our management quite a bit,” says Hjørland.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "After that stressful move, Hjørland knew it was time to find a better, more simple, flexible WAN solution. “We knew we needed the same WAN and security solution in every location, whether it was a small shop or a large factory,” says Hjørland.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn now a leading manufacturer replaced its MPLS- and VPN-based network with Cato, while improving security with the Cato MDR service.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Redner’s problem was that its network wasn’t keeping up with growth.&nbsp; The business has grown from its founding with two stores in 1970 to 64 U.S. warehouse markets and convenience stores today.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Hidalgo and his team found that the network problems were largely caused by their security architecture. For the company’s previous firewall to gain sufficient insight, all the company’s traffic had to be first backhauled across the internet to Redner’s Markets’ datacenter. The additional latency imposed by that backhaul was disrupting Redner’s applications and processes.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Cato AI Security Case Study Summary",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“Some of our manufacturing plants are in remote locations where connectivity wasn’t always great,” says Brian Cappie. “That is what made Cato’s SASE, SD-WAN solution so appealing. Once we saw what Cato could do for us in terms of SD-WAN, remote access, and security, we started discussing those capabilities with competing vendors.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Jerry received a Bachelor of Science in Industrial Engineering from Stanford University and an MBA from the Harvard Business School where he was a George F. Baker Scholar.",
+    "url": "https://www.catonetworks.com/company/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Supporting users and locations in China: One of the most critical topics Jacobson faced was the Great Wall of China. “We needed to get our Office 365 traffic out of China without breaking any laws. With Cato, we were able to steer our traffic in through a PoP in Tokyo and Office 365 works just as well in China as in any other location.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“Seventy-seven percent of our sales come from overseas and nearly 80% of our employees are not Japanese,” says Takashi Nakajima, Head of the Digital Transformation (DX) Promotion Division and Chief of Business Operations.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Tokyo, Waseda University is one of top institutions of academic research and higher learning. Prior to Cato, Waseda relied on VPN hardware to enable its approximately 3,000 students, professors, and administrators to work or learn remotely.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Lion Corporation, Japan’s top manufacturer of beauty care products--and one of its oldest--faced just such challenges. With 7,100 employees, 23 Japanese offices, and 11 global locations, Lion Corporation was looking at a future with an increasingly mobile remote workforce and more network usage in general.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Prefecture, Japan",
+    "url": "https://www.catonetworks.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "急成長するSASE市場、日本国内で選ぶべきシングルベンダーSASEは？",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "Catoクラウドのパートナーセールス（代理店販売）について",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "急増するトラフィックに対応：日本のゴールデンウィーク後のトラフィック急増をどう乗り切ったか",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "SASEエキスパート認定トレーニング日本語版の提供開始",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "That speed showed up under real pressure, too. When a phishing email was clicked at a remote site, the security operations center flagged it, the monitoring partner contained it, and House’s team used Cato AI Assist to locate the affected machine, call the site, and pull it offline, all within minutes.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“If we run into any questions, Cato is there to help us. It's easy to know what policies we have applied, and we know they’re consistent across our locations. Our security team is pleased to know that Cato maintains the platform and as we need to add capacity, it's a simple phone call or email to get it resolved.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Most of the company was on Cato within a week. “We sent out emails to the staff with a few screenshots and the VPN client installers and tweaked as we went along.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Inherited security practices from previous ownership at moveero were outdated. “Our firewalls had almost 800 rules to manage,” says Jaffri. “That’s two rules for every person with an email account. We really needed to rationalize that rule set, but I didn’t see that happening with the other providers. Only Cato would manage the firewalls for us and let us start with a clean slate.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“Our firewalls had almost 800 rules to manage,” says Jaffri. “That’s two rules for every person with an email account. We really needed to rationalize that rule set, but I didn’t see that happening with the other providers. Only Cato would manage the firewalls for us and let us start with a clean slate.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "He was also very pleased with Cato support. “Cato usually answered our emails within 10 minutes, and we were able to get someone on the phone quickly when something was important,” says Bleazard. “The general feeling was that support was there when we needed it.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Overall Bleazard is very pleased with the Cato experience and plans to expand remote access using Cato and deployment to future locations. He adds, “The past eight weeks is one of the few times I’ve ever received emails from users saying thank you.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "\"My team and I received many emails from employees saying this is the best experience they have had out of all the VPN clients,\" Nakdimon says. \"They email me. They're thrilled. And if users are happy, management is happy.\"",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“With Cato, I was able to identify the user watching Netflix and on which device — his cell phone. This way I was able to send him an email to hold off on movie time during company time. And if he keeps doing it without permission? I’m going to turn off Netflix for just that phone during work hours,” he says.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Ultimately, Burns abandoned the SD-WAN appliance architecture. “It was just the maintenance of it. We would get an e-mail every time there was some SD-WAN-related error. You expect e-mails at 4 am with a telco when it’s doing network maintenance and things go down. I don’t expect thousands of early morning e-mails from an SD-WAN appliance.”",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Catoクライアントのダウンロード — 2 days ago · WindowsクライアントMSI: https://clientdownload.catonetworks.com/public/clients/setup.msi 注: MSIを使用してCatoクライアントをインストールする場合は、ファイル名 setup.msi を使用しなければなりません iOSおよびAndroidクライアントのダウンロード",
+    "url": "https://knowledge.catonetworks.com/docs/ja/downloading-the-cato-client",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networksが日本法人を設立 | Cato Networks — Nov 25, 2020 · アジア太平洋地域における重要市場である日本での事業体制を刷新し、国内市場への展開を加速することにより、クラウドサービス需要の拡大に対応していく戦略を発表しました。",
+    "url": "https://www.catonetworks.com/ja/news/sase-press-release/",
+    "pass": 3
+   },
+   {
+    "quote": "SASEとは？仕組み・構成要素・導入メリットを解説 | Cato Networks — SASE（Secure Access Service Edge）の仕組み、SD-WAN・SSE・ZTNAとの違い、主な構成要素、導入メリット、選定時の確認点をわかりやすく解説します。",
+    "url": "https://www.catonetworks.com/ja/sase/",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networksが日本法人を設立 | Cato Networks — Nov 25, 2020 · SASE (サシー)プラットフォームのリーディングベンダー、Cato (ケイト) Networks (ネットワークス) 日本法人を設立し、国内市場への攻勢を加速 拡大するクラウドサービス需要に対応し、マーケティングとチャネル開拓を強化 PoP接続拠点を東京・大阪の2ヵ所体制に",
+    "url": "https://www.catonetworks.com/ja/news/sase-press-release/",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks世界で最も先進的なシングルベンダーSASEプラットフォー... — Catoの次世代ネットワーキングは、単一のクラウドネイティブプラットフォームを通じて、あらゆるユーザー、拠点、アプリケーションを接続し、最適化されたグローバル接続を提供するとともに、既存のセキュリティおよびアクセスインフラストラクチャとシームレスに共存します。 脅威防御、アプリケーションおよびデータセキュリティ、AI駆動のインシデント検出・対応を統合した、包括的なゼロトラスト保護を提供します。 Cato SSEは、ユーザー、拠点、クラウド、アプリケーション全体にわたるコンテキスト認識型の保護とシームレスなスケーラビリティを提供し、既存のネットワークインフラとは独立して展開できます。",
+    "url": "https://www.catonetworks.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 | Cato Networks — ガートナーのセキュアアクセスサービスエッジ（SASE）フレームワークに沿ったCatoのビジョンは、分断されたポイントソリューションに基づく従来のITアプローチに伴う複雑性、コスト、リスクを排除する次世代のITセキュリティプラットフォームを提供することです。 Catoを利用することで、企業は世界各地のあらゆるユーザーをあらゆるアプリケーションに安全かつ最適に接続することができます。 Catoのクラウドネイティブなアーキテクチャは、ITチームに負担をかけることなく、新機能を迅速にデプロイし、最適なセキュリティ体制を維持することを可能にします。 Catoは、IT組織とビジネスの未来をサポートします。 Shlomo氏は、Cato Networksの共同創業者兼CEOです。",
+    "url": "https://www.catonetworks.com/ja/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networksへようこそ — Jul 29, 2026 · Cato管理画面 (CMA) - アカウント内の全てを管理、モニタし、設定できる集中型のクラウドベースコンソールです。 これにより、IT管理者はセキュリティポリシーを定義し、ネットワークルールを設定し、ユーザーとデバイスを管理し、接続された全てのサイト、クライアント、サービス全体で問題をトラブルシューティングするための統合インターフェースが提供されます。 CMAはトラフィックフロー、脅威活動、システム健全性、およびポリシー実施のリアルタイム可視化を提供します。 役割ベースのアクセス制御、監査ログ、自動化機能を備えたCMAは、規模に応じた効率的で安全な運用を保証します。",
+    "url": "https://knowledge.catonetworks.com/docs/ja/welcome-to-cato-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Cato サポートのコミュニケーション手段と連絡先情報 — Sep 24, 2026 · セキュリティは Cato Networks における活動の中心であり、顧客情報を保護することに対する取り組みを真剣に考えています。 特に、フィッシングや個人識別情報 (PII) の完全性など、お客様やパートナーにとって重要な懸念事項を理解しています。 明確かつ透明性を確保するために、顧客は Cato サポートが利用する正確なコミュニケーション チャネルを十分に把握する必要があります。 お客様には、Cato サポートが特定の通信経路を介してのみコミュニケーションを行うことを理解していただきたいです。 Catoサポートは、電話、Catoサポートポータル、電子メールなどのさまざまなコミュニケーション方法でお客様に連絡します。 重要！ 電子メールでサポートチケットを開くことはできません。",
+    "url": "https://knowledge.catonetworks.com/docs/ja/cato-support-communication-methods-and-contact-information",
+    "pass": 3
+   },
+   {
+    "quote": "MPLS Alternative case study - manufacturing | Cato NetworksCato Networks B2B Case Studies & Customer SuccessesB2B Case Studies Featuring Cato Networks as the CustomerCase Studies - knowledge.catonetworks.comCato Networks - Case Study | PDF - SlideShareCato Networks - Case Study - NETPOLEON SOLUTIONS — As companies embrace the cloud, the classical hub-and-spoke configurations of MPLS often prove to",
+    "url": "https://www.catonetworks.com/customers/manufacturer-replaces-mpls-with-cato-cloud-improves-performance-and-security/",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks B2B Case Studies & Customer Successes — See how Cato Networks solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/cato-networks",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Cato Networks as the Customer — Explore case studies featuring Cato Networks as the customer — learn how vendors and partners helped Cato Networks solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/cato-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks - Case Study | PDF - SlideShare — Cato Networks - Case Study Idan Hershkovich, Cato Networks Marketing Read more 1 / 58",
+    "url": "https://www.slideshare.net/slideshow/cato-networks-case-study/60604204",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Cato Networks — Building a Global Zero Trust Foundation: How Indovinya Accelerated Secure Growth with Cato Networks Summary: Indovinya, a specialty chemicals division of Indorama Ventures, produces ingredients found in roughly 90% of consumer households.",
+    "url": "https://www.catonetworks.com/customers/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Evolution of Cato SASE: Welcome to the Era of the New ... The 'Platform Economy' advocated by Cato Networks is not just about product integration. It is a philosophy of integrating networking and security into a single foundation, enabling continuous evolution while suppressing complexity.",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks / Catoクラウド｜IMHO｜note 今回は、2024年7月3日にアメリカ調査会社ガートナー（Gartner）のシングルベンダーSASEのマジック・クアドラント（Magic Quadrant for Single-Vendor SASE）が発行され、真のSASEである Cato Networks 社の Catoクラウドがリーダーに選出されたことについてです。",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "「#CatoNetworks」の人気タグ記事一覧｜note ――つくる、つながる、と... Cato Networksとのパートナーシップがリセラービジネスを推進する理由～革新的なCato SASE Cloud Platformで差別化し、ユーザー企業に競争力をもたらす～ Cato Networks 1年前",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "Defense in the Era of AI Agents: The Key is 'Context' Cato Networks' integrated inspection engine utilizes various information obtained from across the enterprise—such as user identity, devices, applications, network behavior, security events, and threat intelligence—as a common context.",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The Evolution of Cato SASE: Welcome to the Era of the New 'Platform Economy'｜Cato Networks",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Evolution of Cato SASE: Welcome to the Era of the New 'Platform Economy'",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate IT environments have become more complex than ever before. With the expansion of cloud usage, the spread of AI, and the diversification of work styles, the speed of change is accelerating, yet many companies continue to operate by combining multiple products.",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, this complexity is not just a matter of operational burden. It is becoming a factor that dictates the very speed of corporate transformation, leading to delays in implementation, increased integration work, and the expansion of security risks. Cato Networks now views this change through the new perspective of a 'Platform Economy'.",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is 'structure,' not 'features,' that determines IT competitiveness",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For many years, corporate IT investment has been driven by the idea of 'adding necessary features.' Networks, security, remote access, and cloud connectivity—environments have been built by selecting and combining the optimal products for each challenge. However, this approach belongs to an era when systems were relatively simple. Now that we have entered the AI era, companies require more speed a",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'Collections of products' and 'platforms' are similar but fundamentally different",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At first glance, suite products that offer multiple products together might look the same as an integrated platform. However, there is a significant difference in reality. Many suite products are simply combinations of independent products. As a result, individual configuration and integration tasks arise in the field of implementation and operation, making management complex. On the other hand, a",
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks / Catoクラウド",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "SASEのパイオニア、Cato Networks社の Catoクラウド（Cato Cloud/Cato SASE Cloud）についての記事をまとめています。",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "Catoクラウドが、ガートナーのシングルベンダーSASEでリーダーに選出",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "Forrester が最新SASEレポートを公開。Cisco、HPE、Broadcomが行方不明へ",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "Cato がAIセキュリティプラットフォーム Aim Security を買収",
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "pass": 3
+   },
+   {
+    "quote": "「#CatoNetworks」の人気タグ記事一覧｜note",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "VPN は本当に廃止すべきなのか？ ZTNA との違いから考える、これからのリモートアクセス",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェント時代の防御、その鍵は「コンテキスト」",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "DuneSlide：Cursor IDEのゼロクリック・プロンプトインジェクションを介した2件の重大なRCE脆弱性",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "業界初、GPUを搭載したSASEプラットフォームとネイティブAIセキュリティ",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "Mythosの転換点：なぜサイバー防御において「構造設計」と高度なモデルが重要なのか",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "フロンティアAIとハードウェアセキュリティの終焉",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "防御までの時間を短縮するCatoの自己進化型脆弱性保護エージェント",
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "Defense in the Era of AI Agents: The Key is 'Context'｜Cato Networks",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Defense in the Era of AI Agents: The Key is 'Context'",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In cyberattacks, it is not uncommon for attackers to gain an advantage by identifying and exploiting weaknesses that the defenders are unaware of. Attackers investigate the target organization's systems, networks, and vulnerabilities to find an entry point. However, the defenders should inherently possess more information about their own IT environment. Why, then, do defenders often find themselve",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting fragmented information to grasp the full picture of an attack",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In traditional security measures, it was common to evaluate individual events separately. However, even if each individual action seems benign, suspicious activity may emerge when multiple pieces of information are combined. For example, the fact that a user downloaded an administrative tool cannot be judged as dangerous on its own. But if you combine information such as who the user is, what thei",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Not just detecting attacks, but predicting the next move",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The value of shared context is not limited to detecting attacks that have already occurred. It also plays a major role in predicting what an attacker will try to do next. Cato's 'Agentic Threat Prevention' leverages AI agents to continuously monitor and analyze various events occurring within the organization. It is a mechanism that correlates individual events to predict how an attack might progr",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From prediction to defense: automatic response as the attack progresses",
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cato Networks (@CatoNetworks) / X Cato Networks is now part of the @wef 's Innovator Communities as a WEF Unicorn. WEF is one of the few places where business, technology, and government leaders can tackle the challenges of the frontier AI era together.",
+    "url": "https://x.com/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "\"#CatoNetworks\" - Results on X | Live Posts & Updates Results for \"#CatoNetworks\" on X (Twitter). Find the latest posts, discussions, and updates about #CatoNetworks. 20 results found.",
+    "url": "https://x.com/hashtag/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks on X: \"The network carries some of the most ... The network carries some of the most sensitive competitive data, while the entire on-track setup travels from circuit to circuit roughly 25 times a year, often under intense time pressure.",
+    "url": "https://x.com/CatoNetworks/status/2100285668958363855",
+    "pass": 3
+   },
+   {
+    "quote": "AI is reshaping the enterprise, creating new opportunities ... Cato Networks (@CatoNetworks). 97 views. AI is reshaping the enterprise, creating new opportunities and risks at the same time. For IT and security leaders, the challenge is how to enable AI, control it, and reduce risk without slowing the business. At #SASEfy2026, Cato CEO Shlomo Kramer will share where AI and AI security are headed.",
+    "url": "https://x.com/CatoNetworks/status/2049126929953853948",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks (@CatoNetworks) / X Can you get an AI agent to leak test data just by changing what it reads? Try it in the AgentSense Challenge. Beat both sandbox levels with AgentSense on and submit your results for a chance to win $10,000. Take the challenge → catonetworks.com/lp/2026/agents…",
+    "url": "https://x.com/CatoNetworks",
+    "pass": 3
+   },
+   {
+    "quote": "channelpostmea on X: \"@CatoNetworks https://t.co/k7v1rAFqZS\" Nov 23, 2026 · Conversation channelpostmea @channelpost_mea @CatoNetworks Cato Networks Unveils AgentSense to Stop Harmful AI Agent Behavior in Real-Time - Channel Post MEA From channelpostmea.com 7:27 AM · Nov 23, 2026 · 17 Views",
+    "url": "https://x.com/channelpost_mea/status/2124766670426403182",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cato Networks - LinkedIn Cato Networks Computer and Network Security Delivering the only converged network and security cloud for the AI era. About us Cato delivers the only converged network and security cloud for the...",
+    "url": "https://www.linkedin.com/company/cato-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks: Jobs | LinkedIn Cato Networks Computer and Network Security Delivering the only converged network and security cloud for the AI era. Jobs at Cato Networks Area Sales Director Cato Networks Singapore 4...",
+    "url": "https://www.linkedin.com/company/cato-networks/jobs/",
+    "pass": 3
+   },
+   {
+    "quote": "Tal T. - Cato Networks | LinkedInAlon Alter - Chief Business Officer at Cato Networks ...Global Alliance Director at Cato Networks - LinkedInGlobal Alliance Director at Cato Networks - LinkedInGwen C. - Cato Networks | LinkedIn ניסיון: Cato Networks · חינוך: Ben-Gurion University of the Negev · מיקום: Israel · 500+ חיבורים על LinkedIn. הצג Tal T. פרופיל ב-LinkedIn, קהילה מקצועית של מיליארד חברים. ",
+    "url": "https://il.linkedin.com/in/tal-tsror",
+    "pass": 3
+   },
+   {
+    "quote": "Alon Alter - Chief Business Officer at Cato Networks ...Global Alliance Director at Cato Networks - LinkedInGlobal Alliance Director at Cato Networks - LinkedInGwen C. - Cato Networks | LinkedIn Cato Networks was founded to make network security work for the distributed, mobile and Cloud-enabled enterprise. We are building a revolutionary platform that will change the way network... The Global All",
+    "url": "https://il.linkedin.com/in/alonalter",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cato Networks - FacebookCato Networks - An important moment for the Cato team ...“It works kind of like magic.” Cato’s AgentSense had a 16x ...Meet Cato Agentic Threat Prevention. ️ Autonomous AI agents ...Catonians stand out because we pair bold ambition with real ...Cybersecurity pros, your SASE learning just got more ...Cato Networks - At Cato Networks, we take immense pride in ... Oct 13, 2026",
+    "url": "https://www.facebook.com/CatoNetworks/",
+    "pass": 3
+   },
+   {
+    "quote": "Cato Networks - An important moment for the Cato team ... Oct 6, 2026 · “It works kind of like magic.” Cato’s AgentSense had a 16x lower prompt injection attack success rate than the next-best defense tested (0.05% vs. 0.81%), according to our AgentDojo benchmark evaluation for LLM agents. 📺 See AgentSense in action in our launch video below. 📄 Explore AgentSense: https://www.catonetworks. com/pla",
+    "url": "https://www.facebook.com/CatoNetworks/posts/an-important-moment-for-the-cato-team-weve-achieved-aws-security-competency-in-a/1758334396293402/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Cato Agentic Threat Prevention. ️ Autonomous AI agents ... Aug 3, 2026 · Science, Technology & Engineering Information Technology Company Internet company Cato Networks Videos",
+    "url": "https://www.facebook.com/CatoNetworks/videos/meet-cato-agentic-threat-prevention-autonomous-ai-agents-that-use-our-network-an/26715415351468390/",
+    "pass": 3
+   },
+   {
+    "quote": "Catonians stand out because we pair bold ambition with real ... Feb 19, 2026 · Check out our careers page: https://www.catonetworks. com/careers/?utm_campaign=SKO2026&utm_source =facebook&utm_medium=social Catonians stand out because we pair bold ambition with real ownership, and we deliver as one team.",
+    "url": "https://www.facebook.com/CatoNetworks/videos/catonians-stand-out-because-we-pair-bold-ambition-with-real-ownership-and-we-del/2194851857921884/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.catonetworks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partners/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partners/partners-services-provider/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partners/managed-services-provider/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partners/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/frontier-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/next-gen-networking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/universal-ztna/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/zero-trust-security-sse/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/cato-xops/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/ai-security/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/sase-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/solutions/smb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/partner-onboarding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catonetworks.com/company/brand/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.catonetworks.com/wp-content/themes/airfleet/dist/images/partners-hero-floating-image.c1b274cad6.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.catonetworks.com/wp-content/uploads/2026/09/cbh-industry-manufacturing.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.catonetworks.com/wp-content/uploads/2026/09/cbh-image50.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.catonetworks.com/wp-content/uploads/2026/09/cbh-image52.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://knowledge.catonetworks.com/docs/ja/downloading-the-cato-client",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.catonetworks.com/docs/ja/summary-of-cato-client-releases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.catonetworks.com/docs/ja/welcome-to-cato-networks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge.catonetworks.com/docs/ja/cato-support-communication-methods-and-contact-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cato-networks",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cato-networks",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/cato-networks-case-study/60604204",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hashtag/CatoNetworks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CatoNetworks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/CatoNetworks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CatoNetworks/status/2100285668958363855",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CatoNetworks/status/2049126929953853948",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cato-networks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cato-networks/jobs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/tal-tsror",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/alonalter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CatoNetworks/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CatoNetworks/posts/an-important-moment-for-the-cato-team-weve-achieved-aws-security-competency-in-a/1758334396293402/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CatoNetworks/videos/meet-cato-agentic-threat-prevention-autonomous-ai-agents-that-use-our-network-an/26715415351468390/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CatoNetworks/videos/catonians-stand-out-because-we-pair-bold-ambition-with-real-ownership-and-we-del/2194851857921884/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CatoNetworks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/CatoNetworks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/channelpost_mea/status/2124766670426403182",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Catonetworks 日本 導入",
+   "results": [
+    "https://knowledge.catonetworks.com/docs/ja/downloading-the-cato-client",
+    "https://www.catonetworks.com/ja/news/sase-press-release/",
+    "https://www.catonetworks.com/ja/sase/",
+    "https://knowledge.catonetworks.com/docs/ja/summary-of-cato-client-releases",
+    "https://www.catnetwork.co.jp/ja/",
+    "https://israeru.jp/business/cato-networks-01/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000068773.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.catonetworks.com/ja/news/sase-press-release/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.catonetworks.com/",
+    "https://knowledge.catonetworks.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks Japan",
+   "results": [
+    "https://www.catonetworks.com/ja/",
+    "https://www.catonetworks.com/ja/company/",
+    "https://knowledge.catonetworks.com/docs/ja/welcome-to-cato-networks",
+    "https://knowledge.catonetworks.com/docs/ja/cato-support-communication-methods-and-contact-information",
+    "https://cat.net/",
+    "https://biz.kddi.com/service/cato-cloud/",
+    "https://status.catonetworks.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks manufacturing customer case study",
+   "results": [
+    "https://www.catonetworks.com/customers/manufacturer-replaces-mpls-with-cato-cloud-improves-performance-and-security/",
+    "https://www.casestudies.com/company/cato-networks",
+    "https://www.casestudies.com/customer/cato-networks",
+    "https://www.slideshare.net/slideshow/cato-networks-case-study/60604204",
+    "https://www.catonetworks.com/customers/",
+    "https://knowledge.catonetworks.com/docs/bn/case-studies",
+    "https://www.netpoleons.com/cato-networks---case-study.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://nextcloud.com/channel-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Catonetworks",
+   "results": [
+    "https://note.com/cato_networks/n/n28ef062d6885?hl=en",
+    "https://note.com/no_cato_no_sase/m/m5b9dda4829d6",
+    "https://note.com/hashtag/CatoNetworks",
+    "https://note.com/cato_networks/n/ncfe71fc83f85?hl=en",
+    "https://note.com/cato_networks/n/n36b233e0cd4a?hl=en",
+    "https://note.com/cato_networks/n/n51a824674308?hl=en",
+    "https://note.com/cato_networks/n/n50acd49333bc?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Catonetworks",
+   "results": [
+    "https://x.com/CatoNetworks",
+    "https://x.com/hashtag/CatoNetworks",
+    "https://x.com/CatoNetworks/status/2100285668958363855",
+    "https://x.com/CatoNetworks/status/2049126929953853948",
+    "https://x.com/CatoNetworks/status/2067298788318863791",
+    "https://x.com/CatoNetworks/status/2082143266590412844",
+    "https://x.com/CatoNetworks/status/2118392669588304221"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Catonetworks",
+   "results": [
+    "https://www.linkedin.com/company/cato-networks",
+    "https://www.linkedin.com/company/cato-networks/jobs/",
+    "https://il.linkedin.com/in/tal-tsror",
+    "https://il.linkedin.com/in/alonalter",
+    "https://uk.linkedin.com/jobs/view/global-alliance-director-at-cato-networks-4474497122",
+    "https://sg.linkedin.com/in/gwenchuawx",
+    "https://uk.linkedin.com/jobs/view/global-alliance-director-at-cato-networks-4487177805"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Catonetworks",
+   "results": [
+    "https://www.facebook.com/CatoNetworks/",
+    "https://www.facebook.com/CatoNetworks/posts/an-important-moment-for-the-cato-team-weve-achieved-aws-security-competency-in-a/1758334396293402/",
+    "https://www.facebook.com/CatoNetworks/videos/meet-cato-agentic-threat-prevention-autonomous-ai-agents-that-use-our-network-an/26715415351468390/",
+    "https://www.facebook.com/CatoNetworks/videos/catonians-stand-out-because-we-pair-bold-ambition-with-real-ownership-and-we-del/2194851857921884/",
+    "https://www.facebook.com/CatoNetworks/videos/cybersecurity-pros-your-sase-learning-just-got-more-rewarding-catos-sase-certifi/4312913245643201/",
+    "https://www.facebook.com/CatoNetworks/videos/how-cato-agentsense-blocks-indirect-prompt-injection/1742692144116882/",
+    "https://www.facebook.com/CatoNetworks/posts/at-cato-networks-we-take-immense-pride-in-seeing-our-employees-grow-thrive-and-r/5799692953395906/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.catonetworks.com/ja/company/",
+    "https://bunshun.jp/list/author/5f223a15776561773d000000"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Catonetworks X 投稿",
+   "results": [
+    "https://x.com/CatoNetworks",
+    "https://x.com/hashtag/CatoNetworks",
+    "https://x.com/channelpost_mea/status/2124766670426403182",
+    "https://knowledge.catonetworks.com/docs/ja/cato-networks-scanners-or-penetration-testing",
+    "https://knowledge.catonetworks.com/docs/ja/information-to-collect-when-submitting-tickets-to-cato-networks-support",
+    "https://www.catonetworks.com/",
+    "https://www.catonetworks.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}

@@ -8,7 +8,7 @@
  ],
  "context": "一次情報の探し方",
  "kind": "market",
- "researched_at": "2026-11-09T17:48:23.320903+00:00",
+ "researched_at": "2026-12-01T06:04:35.937421+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -19,22 +19,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://vs-group.jp/startup/accounting/15356.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ssl-store.jp/houjin-bangou/",
     "status": "ok",
     "method": "http"
    },
@@ -44,12 +29,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
+    "url": "https://www.ssl-store.jp/houjin-bangou/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "url": "https://www.machida-legal.com/qa011/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://shiodome.co.jp/js/blog/8947",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.sherpaz.jp/corporate-number/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
     "status": "ok",
     "method": "http"
    },
@@ -66,10 +71,10 @@
    {
     "url": "https://regbase.jp/en/guides/japanese-corporate-number-lookup",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
+    "url": "https://didit.me/blog/japan-business-verification-kyb/",
     "status": "ok",
     "method": "http"
    },
@@ -79,7 +84,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.lookuptax.com/validate/japan/corporate-number",
+    "url": "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
     "status": "ok",
     "method": "http"
    }
@@ -90,18 +95,18 @@
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） site:note.com",
    "results": [
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/",
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.machida-legal.com/qa011/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
     "https://note.com/geeky_banker/n/n0e619bab49c5"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -110,14 +115,14 @@
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） note",
    "results": [
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://www.machida-legal.com/qa011/",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
    ],
    "engines": [
     "yahoo_jp"
@@ -128,14 +133,14 @@
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） やり方",
    "results": [
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://www.machida-legal.com/qa011/",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
    ],
    "engines": [
     "yahoo_jp"
@@ -146,14 +151,14 @@
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） 事例",
    "results": [
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.machida-legal.com/qa011/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
    ],
    "engines": [
     "yahoo_jp"
@@ -166,19 +171,19 @@
     "https://www.digital.go.jp/en/policies/mynumber_faq_08",
     "https://stripe.com/resources/more/corporate-number-japan",
     "https://regbase.jp/en/guides/japanese-corporate-number-lookup",
-    "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
+    "https://didit.me/blog/japan-business-verification-kyb/",
     "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "https://lookuptax.com/validate/japan/corporate-number",
+    "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
     "https://en.wikipedia.org/wiki/Corporate_Number",
     "https://www.aqpartners.jp/blog/company-incorporation-japan",
-    "https://www.smejapan.com/japan-business-guides/company-incorporation-summary/corporate-number-summary/",
-    "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/"
+    "https://www.prometiam.com/reference/company-identifiers/japan",
+    "https://www.houjin-bangou.nta.go.jp/en/setsumei/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 13
   },
   {
    "query": "site:note.com 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）",
@@ -187,8 +192,8 @@
     "https://note.com/shigezoo/n/n1981a14e8de5",
     "https://note.com/data_hojosen/n/ndd94114269ca",
     "https://note.com/alarmbox/n/n6ad3ae076ade",
-    "https://note.com/kirigaya/n/n990b181f5542",
-    "https://note.com/ai_income_work/n/n03396eba4ff5"
+    "https://note.com/onamae_business/n/n868187a675c9",
+    "https://note.com/joshima_s/n/nf7b375482338"
    ],
    "engines": [
     "ddgs:google"
@@ -198,16 +203,16 @@
   {
    "query": "site:x.com 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）",
    "results": [
-    "https://x.com/AandS_KSB1983/status/2057446158847676645",
     "https://x.com/okaguchik/status/2057235124182548599",
+    "https://x.com/AandS_KSB1983/status/2057446158847676645",
+    "https://jf.x.com/images/media-preview/2103467409294135360",
+    "https://jf.x.com/images/media-preview/2118725811528425853",
     "https://x.com/keiarima/status/2058844788280176888",
     "https://x.com/IZUJIN2/status/2064100539483488737",
-    "https://x.com/2amnhrrr/status/2074722675881390579",
-    "https://x.com/kst17729728/status/2057274955478528462",
-    "https://x.com/hitori_seido/status/2097933533700600261"
+    "https://x.com/2amnhrrr/status/2074722675881390579"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -217,13 +222,13 @@
     "https://jp.linkedin.com/pulse/日本における企業コード-shinichiro-yamashita",
     "https://jp.linkedin.com/in/hironobu-yoshida",
     "https://jp.linkedin.com/pulse/法人番号検索ツール作ってみたら便利だった件-shinichiro-yamashita-ijknc",
-    "https://www.linkedin.com/pulse/understanding-japanese-corporate-tax-documentation-comprehensive-abyve",
+    "https://jp.linkedin.com/pulse/branch-vs-subsidiary-companies-understanding-uzzkf?tl=ja",
+    "https://www.linkedin.com/posts/hiroaki-ogawa-5a51003a_apk-android-malware-activity-7503381487405154317-UX6J",
     "https://jp.linkedin.com/posts/陽生-山口-77253a3b9_9月下旬から変わります領収済通知書の様式変更もう確認しましたか-経理業務-activity-7505815529291456512-W32k",
-    "https://www.linkedin.com/posts/勝利-安藤-3251a987_第10回-法務イノベーションフォーラム-詳細参加登録はこちら-activity-7428289408388337664-PqOg",
-    "https://jp.linkedin.com/in/hisakatsu-cho-3489954a"
+    "https://jp.linkedin.com/pulse/総務から見た公益社団法人と一般企業の違い-hayato-tanaka-sefvc"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -231,12 +236,12 @@
    "query": "site:facebook.com 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）",
    "results": [
     "https://www.facebook.com/aozoracafe123/posts/法人番号と会社法人番号等について-株式会社や合同会社や各種法人の設立登記をすると法務局で12桁の会社法人等番号が付されます-そして登記が完了してから一週間程度で/1166911173435178/",
-    "https://www.facebook.com/naru.hagiwara/",
-    "https://www.facebook.com/catsb.project/photos/トラスと桁の違いを実験/808884715948265/",
+    "https://www.facebook.com/akitasouzokuogiwara/posts/1972285649700717/",
     "https://www.facebook.com/groups/358586826319960/posts/1350273663817933/",
-    "https://www.facebook.com/officialkddi/posts/電話番号090080070の違いとは5g-時代の到来で注目を浴びる020電話番号の最初の3桁にはどんな違いがあるのでしょう090-080-070の歴史を踏まえな/1012510193999418/",
-    "https://www.facebook.com/signsystemsoart/posts/会社の電話に0426から始まる-12桁-の怪しい電話番号から着信ntt西日本と告げたので応答頭の悪そうな口調の輩が当方の個人情報を聞き出そうとあの手この手のらり/1444900264303275/",
-    "https://www.facebook.com/100057204230039/posts/貴重な国内物のcbx550fなのでエンジンフルohしましたフレーム番号とエンジン番号4番違い/756280576288743/"
+    "https://www.facebook.com/ZurichJapan/photos/ナンバープレート300と500の違いとはナンバープレートの上部分地域名の横に記載されている数字である分類番号乗用車は3から始まる3ナンバーと5から始まる5ナンバ/1709225702483256/",
+    "https://www.facebook.com/KojiroWA2/posts/續魔法科高中的劣等生-魔法人聯社最終12集完結-情報統整-達也與深雪於-2102-年-3-月-25-日正式舉行婚禮並搭乘白雪丸展開蜜月旅行婚後一年兩人迎來了第一/1653023089728817/",
+    "https://www.facebook.com/fukusyokudo/posts/福食堂はインボイス登録事業者ですレジ印刷のレシート領収書手書きの領収書にそれぞれtから始まる13桁の登録番号が記載されています/819663676521182/",
+    "https://www.facebook.com/aijewelries.staff/videos/-ai-jewelries-商品比較-この2本何が違う今回はk18喜平ネックレス2種類を比較①k18-12面カットトリプル品番k12t-15063②-k18-m/1488288126734439/"
    ],
    "engines": [
     "ddgs:google"
@@ -246,15 +251,15 @@
   {
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） note 社長",
    "results": [
-    "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.machida-legal.com/qa011/",
+    "https://hupro-job.com/articles/3507",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/",
+    "https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/hoken/kakikata/dl/ikkatu-15.pdf",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://kirilog.com/archives/17490"
    ],
    "engines": [
     "yahoo_jp"
@@ -265,14 +270,14 @@
    "query": "法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手） X 投稿",
    "results": [
     "https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf",
-    "https://sovagroup.co.jp/media_article/corporate-number-difference/",
-    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
     "https://vs-group.jp/startup/accounting/15356.html",
-    "https://www.ssl-store.jp/houjin-bangou/",
     "https://corporate.ai-con.lawyer/articles/copy-of-register/15",
-    "https://www.youtube.com/watch?v=CLP8UVWNVfA",
-    "https://www.pright-si.com/2022/06/02/%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%A8%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84/",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.ssl-store.jp/houjin-bangou/",
+    "https://houmukyoku.moj.go.jp/saitama/page000141_00002.pdf",
+    "https://www.machida-legal.com/qa011/",
+    "https://shiodome.co.jp/js/blog/8947",
+    "https://media.sherpaz.jp/corporate-number/",
+    "https://tokyo-smile-seturitu.jp/%E6%B3%95%E4%BA%BA%E7%AD%89%E7%95%AA%E5%8F%B7%E3%81%A8%E6%B3%95%E4%BA%BA%E7%95%AA%E5%8F%B7%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E8%AA%BF%E3%81%B9%E6%96%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B/"
    ],
    "engines": [
     "yahoo_jp"
@@ -283,31 +288,31 @@
    "query": "corporate number 13-digit vs company registration number 12-digit Japan entity matching same name different company site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/why-tin-verification-matters-businesses-how-do-efficiently-l0eyc",
-    "https://www.linkedin.com/posts/nazmus-sawlehin_vat-bangladesh-nbr-activity-7517913846381023232-oyiK",
-    "https://www.linkedin.com/company/insight",
-    "https://www.linkedin.com/posts/seb-amazonexpert_amazonseller-amazonuk-amazoneu-activity-7518642548052070400-moQv",
-    "https://www.linkedin.com/posts/md-ahsanullah-miajee-9b3145a5_to-be-direct-this-inquiry-has-all-the-activity-7504938757872332800-GHNi",
-    "https://www.linkedin.com/posts/neenu-n-a-wahid-mba-750a3951_kyc-cdd-edd-pep-screening-in-the-insurance-activity-7379443013590323200-Fwjc",
     "https://www.linkedin.com/pulse/5-best-tools-verify-ein-number-free-paid-2026-teamsignzy-h7rrc",
-    "https://www.linkedin.com/in/davidgassusa",
-    "https://www.linkedin.com/in/huzefaneemuchwala",
-    "https://www.linkedin.com/in/john-h-bishop-cpa-a4094a10"
+    "https://gh.linkedin.com/in/hacki-lamptey-28551ba0",
+    "https://www.linkedin.com/in/timrains",
+    "https://www.linkedin.com/in/storminwalker",
+    "https://www.linkedin.com/in/cameronackbury",
+    "https://in.linkedin.com/in/ghazal-alagh-9755a0128",
+    "https://www.linkedin.com/in/juliocasal",
+    "https://de.linkedin.com/in/bouchernicolas",
+    "https://www.linkedin.com/in/william-starace-mba-cgma-27963212"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ14頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ14頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ14頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ14頁・検索12回）",
-  "実例": "記載なし（読んだ14頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ15頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ15頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ15頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ15頁・検索12回）",
+  "実例": "記載なし（読んだ15頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T05:00:46.298815+00:00"
 }

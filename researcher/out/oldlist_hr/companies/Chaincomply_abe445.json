@@ -1,0 +1,904 @@
+{
+ "name": "Chaincomply",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜状態なし",
+ "researched_at": "2026-12-01T06:25:42.928439+00:00",
+ "official_url": "https://chaincomply.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "On-exchange and wallet data finally unified to calculate capital gains and provide a holistic risk assessment.",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce bank-grade, audit-ready files",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated calculation of Capital Gains and P&L, including on-chain activity to prove the Source of Wealth.",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated by integrating with your preferred blockchain analysis tools.",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Crypto EDD is not a data problem. It is a workflow problem. Blockchain analysis tools tell you if money has criminal links. They do not tell you if the wealth is legitimate.",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "another blockchain analysis tool providing raw intelligence (the \"what\"):",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": ", providing the auditable \"yes / no / why\":",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how ChainComply can simplify your crypto-related EDD processes.",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe the case that prompted the question and ChainComply will tell you which review it needs.",
+    "url": "https://www.chaincomply.io:443/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Our SaaS platform helps bank AML and onboarding teams collect the right data, reconstruct the client's wealth story, assess risk, and produce an audit-ready Source-of-Wealth file.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Second-line teams' blockchain analysis tools cannot produce a defensible conclusion.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "High-net-worth onboarding",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "High-value clients present wealth with a crypto origin as they rebalance their portfolios. The AML team needs a credible Source-of-Wealth view: exchange history first, wallet activity where relevant.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Take one step further to prevent money laundering, and shield your organisation from negative publicity and fines.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Confidently serve existing customers and welcome new crypto-holding customers without compromising on compliance standards.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Save days of manual work by digitalising the process. Only truly difficult cases are escalated.",
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/solutions/vasps/",
+    "pass": 1
+   },
+   {
+    "quote": "Work with risk scores from your preferred blockchain analysis tools, integrated by us.",
+    "url": "https://www.chaincomply.io:443/solutions/vasps/",
+    "pass": 1
+   },
+   {
+    "quote": "Make onboarding and EDD faster and more pleasant for your VIP clients.",
+    "url": "https://www.chaincomply.io:443/solutions/vasps/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Do not let your clients look elsewhere when they rebalance their crypto exposure. With ChainComply, take a holistic approach to crypto-holding clients while demonstrating top-tier compliance.",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Help private-wealth clients diversify and strengthen their portfolios.",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Update AML procedures",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of regulatory clarity and update your onboarding procedures to include crypto holders.",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Retain your clients. Attract new ones. Build a future-ready practice.",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Start small and think big - whether you are taking the first step towards offering crypto-based products or gaining a deeper understanding of your clients' digital wealth, ChainComply is your trusted partner.",
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "We propose you as preferred partner for your country and language. The client chooses.",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred partner terms, both directions",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "A capped first cohort, a two-hour onboarding, a named contact at our desk, and a say in what the review screens show. Tell us the country and language you cover, and we will come back within one business day.",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Rely on slow, fragmented manual review - evidence scattered across spreadsheets, emails and disconnected tools.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Not consultants, not accountants: a product team that turned the Source-of-Wealth method of private banks into software.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ChainComply is a team of 7 product builders. Since 2023 we have built the crypto Source-of-Wealth platform rather than a consulting practice, because wealth spread across exchanges, wallets and protocols needs technology to handle it, supervised by humans.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The method comes from private banks",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "There is no published standard for crypto Source of Wealth. We built our methodology with numerous European private banks, which have run Source-of-Wealth reviews on fiat wealth for decades, translated it to crypto and tested it on dozens of cases.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We collect, augment, analyse, aggregate and visualise a client's own data into one document. No licence is required for that activity, which we have confirmed in dialogue with the relevant regulators. The closest EU proposal, the Financial Data Access regulation (FiDA), has stalled and the Commission has signalled its withdrawal.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Be the unified data layer that turns AML from reactive box-ticking into a reliable, proactive engine of trust for the emerging, hybrid Crypto-TradFi economy.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Built by a team focused on one problem",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "- the global standard for information security. This certification reinforces our commitment to protecting sensitive data, meeting the highest compliance standards, and giving financial institutions the confidence they need in a secure compliance automation partner.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the privacy policy",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "On-exchange and wallet data finally unified to calculate capital gains and provide a holistic risk assessment.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Produce bank-grade, audit-ready files",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated calculation of Capital Gains and P&L, including on-chain activity to prove the Source of Wealth.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated by integrating with your preferred blockchain analysis tools.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Crypto EDD is not a data problem. It is a workflow problem. Blockchain analysis tools tell you if money has criminal links. They do not tell you if the wealth is legitimate.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "another blockchain analysis tool providing raw intelligence (the \"what\"):",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": ", providing the auditable \"yes / no / why\":",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how ChainComply can simplify your crypto-related EDD processes.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise-grade blockchain infrastructure for secure payments, asset management,",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "for fintech, SaaS, and enterprise clients. Our mission is to simplify digital finance",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "We combine blockchain precision with enterprise compliance to create solutions that",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s modular, compliant, and ready for enterprise deployment",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Our engineering and DevOps teams provide proactive monitoring and continuous",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "performance improvements",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "E-commerce & Enterprises",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Combine exchange histories, wallet flows and DeFi positions into a single wealth narrative that answers the real question: 'Is this client legitimate?' - not just 'Is this transaction suspicious?'",
+    "url": "https://www.chaincomply.io:443/",
+    "pass": 1
+   },
+   {
+    "quote": "Arrived here from \"Become a partner\" on cashoutready.io? This is the page.",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "Lean too heavily on automated alerts - plenty of signals, but no narrative a regulator can actually read.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ChainComply is part of Europe's leading blockchain and fintech networks.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine exchange histories, wallet flows and DeFi positions into a single wealth narrative that answers the real question: 'Is this client legitimate?' - not just 'Is this transaction suspicious?'",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "channels materially increased revenue outcomes.",
+    "url": "https://static1.squarespace.com/static/672e103f55e54c1f5f502b0c/t/69f9cbf0da4b8e080a766be7/1777978352784/ChainComply+Case+Study+Apr+16.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/chainco",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Arrived here from \"Become a partner\" on cashoutready.io? This is the page.",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to partner",
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "pass": 1
+   },
+   {
+    "quote": "Rely on slow, fragmented manual review - evidence scattered across spreadsheets, emails and disconnected tools.",
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ChainComply - Defensible Crypto Source-of-Wealth Decisions — ChainComply unifies exchange and wallet data to calculate capital gains and produce audit-ready crypto EDD reports for banks, VASPs and wealth managers.",
+    "url": "https://www.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Chaincomply — Chaincomply provides the technical backbone and expert support needed to keep financial infrastructure stable, compliant, and optimized — every day.",
+    "url": "https://chaincomply.net/",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply — ChainComply identity Sign in to continue. Login",
+    "url": "https://auth.chaincomply.io/",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - LinkedIn — ChainComply Data Infrastructure and Analytics Enhanced Due Diligence solution to reveal the source of funds of incoming value transfers from crypto exchanges.",
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "pass": 3
+   },
+   {
+    "quote": "Product - ChainComply — A system for a signed-off crypto Source-of-Wealth decision: review client crypto and fiat flows, orchestrate risk signals, generate audit-ready reports.",
+    "url": "https://www.chaincomply.io/product/",
+    "pass": 3
+   },
+   {
+    "quote": "For VASPs - ChainComply — ChainComply helps VASP compliance teams review high-value crypto Source-of-Wealth cases beyond on-chain analysis, with stronger documentation.",
+    "url": "https://www.chaincomply.io/solutions/vasps/",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - LinkedIn — ChainComply | 793 followers on LinkedIn. Enhanced Due Diligence solution to reveal the source of funds of incoming value transfers from crypto exchanges. | We digitalize and simplify crypto ...",
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "pass": 3
+   },
+   {
+    "quote": "chaincomply.com — chaincomply.com",
+    "url": "http://chaincomply.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How K3C Helped ChainComply Validate and Scale Its Go-To ... — ChainComply Validate and Scale Its Go-To-Market Without Premature Sales Hiring EXECUTIVE SUMMARY ABOUT CHAINCOMPLY",
+    "url": "https://goose-mackerel-bkxb.squarespace.com/s/ChainComply-Case-Study-Apr-16.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply 2026 Company Profile: Valuation, Funding ...ChainComply - Crunchbase Company Profile & FundingChainComply - 2025 Company Profile, Team, Funding ... - TracxnChainComply - Products, Competitors, Financials, Employees ...ChainComply Valuation & Funding History | CaplightChainComply Stock Price, Funding, Valuation, Revenue ...ChainComply - Defensible Crypto Source-of-Wealth Decisions — Cha",
+    "url": "https://pitchbook.com/profiles/company/595816-03",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - Crunchbase Company Profile & FundingChainComply - 2025 Company Profile, Team, Funding ... - TracxnChainComply - Products, Competitors, Financials, Employees ...ChainComply Valuation & Funding History | CaplightChainComply Stock Price, Funding, Valuation, Revenue ...ChainComply - Defensible Crypto Source-of-Wealth Decisions — Lists Featuring This Company Europe Software Female Founded",
+    "url": "https://www.crunchbase.com/organization/chainco",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - 2025 Company Profile, Team, Funding ... - TracxnChainComply - Products, Competitors, Financials, Employees ...ChainComply Valuation & Funding History | CaplightChainComply Stock Price, Funding, Valuation, Revenue ...ChainComply - Defensible Crypto Source-of-Wealth Decisions — Sep 4, 2025 · ChainComply is a seed company based in Brussels (Belgium), founded in 2020 by Lukasz Lukaszewsk",
+    "url": "https://tracxn.com/d/companies/chaincomply/__dm_z8On2DPA2PadtN97GU9Ug3FYeQmKV0Ccrytu3Cp8",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply - Products, Competitors, Financials, Employees ... — About ChainComply ChainComply provides solutions for traditional lending institutions within the financial technology sector. The company offers a blockchain orchestrator that allows banks and lenders to collateralise tokenised assets. ChainComply connects traditional finance's responsible lending practices with the market of blockch",
+    "url": "https://www.cbinsights.com/company/chainco",
+    "pass": 3
+   },
+   {
+    "quote": "ChainComply Valuation & Funding History | Caplight — Mar 29, 2024 · ChainComply has raised $270,000. Last round: Seed (Mar 2024). Based in Brussels. Founded in 2022. Sector: Crypto & Web3. Funding history on Caplight.",
+    "url": "https://www.caplight.com/company/chaincomply",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CashoutReady (@CashoutReady) / X Prepare your crypto wealth before the bank asks. Organize your wallet and exchange history into one clear financial story. Powered by ChainComply",
+    "url": "https://x.com/CashoutReady",
+    "pass": 3
+   },
+   {
+    "quote": "Datai Network on X: \"Banks need to know where a client's ... ChainComply runs that due diligence, using Datai in its Source of Wealth / Source of Funds checks. \"Datai gives us additional visibility into what is actually happening inside a client wallet.\"",
+    "url": "https://x.com/datainetwork/status/2112793757783306280",
+    "pass": 3
+   },
+   {
+    "quote": "@ChainComply | X The latest posts from @ChainComply",
+    "url": "https://x.com/ChainComply",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ChainComply - LinkedIn ChainComply | 793 followers on LinkedIn. Enhanced Due Diligence solution to reveal the source of funds of incoming value transfers from crypto exchanges. | We digitalize and simplify crypto ...",
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "pass": 3
+   },
+   {
+    "quote": "Pavlina Pavlova - CEO & Co-founder @ ChainComply // Turning ... CEO & Co-founder @ ChainComply // Turning fragmented crypto data into defensible Source-of-Wealth decisions · Location: Brussels · 500+ connections on LinkedIn. View Pavlina Pavlova’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://be.linkedin.com/in/pavlina-pavlova",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Frank - 7 Questions with ChainComply’s Pavlina Pavlova on ... 7 Questions with ChainComply’s Pavlina Pavlova on Building Audit‑Ready Crypto Compliance 🌍 Drawing on deep expertise spanning 6 continents and 20 countries, Pavlina Pavlova and her 2 co- founders launched ChainComply to bridge the gap between crypto assets and traditional banking compliance. Their 1 unified platform combines on-chain in",
+    "url": "https://www.facebook.com/frankjschwab/photos/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855357834669/",
+    "pass": 3
+   },
+   {
+    "quote": "Frank Schwab - 7 Questions with ChainComply’s Pavlina ... 7 Questions with ChainComply’s Pavlina Pavlova on Building Audit‑Ready Crypto Compliance 🌍 Drawing on deep expertise spanning 6 continents and 20 countries, Pavlina Pavlova and her 2 co- founders launched ChainComply to bridge the gap between crypto assets and traditional banking compliance. Their 1 unified platform combines on-chain intell",
+    "url": "https://www.facebook.com/frankjschwab/posts/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855360544669/",
+    "pass": 3
+   },
+   {
+    "quote": "ActiveComply - FacebookMissed the Webinar? Catch the Replay Now! Thank you to ...FiveComply | Limassol - Facebook Jul 24, 2026 · ActiveComply. 257 followers. Social media compliance for lenders Jul 4, 2025 · Thank you to everyone who joined our recent webinar on Crypto AML with ChainComply. If you couldn’t attend or want to revisit the insightful discussions, the full recording is now available to",
+    "url": "https://www.facebook.com/activecomply/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chaincomply.io:443/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/solutions/banks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/solutions/vasps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/solutions/wealth-managers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/solutions/crypto-tax-advisers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.chaincomply.io:443/logos/fintech-belgium.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/logos/inatba.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/logos/blockchain-founders-group.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chaincomply.io:443/logos/fct50.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.chaincomply.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chaincomply.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auth.chaincomply.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.chaincomply.io/solutions/vasps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compliancechain.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/CMSMessages/Error.aspx?aspxerrorpath=/CMSPages/PortalTemplate.aspx",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.chaincomply.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chaincomply.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auth.chaincomply.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://static1.squarespace.com/static/672e103f55e54c1f5f502b0c/t/69f9cbf0da4b8e080a766be7/1777978352784/ChainComply+Case+Study+Apr+16.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://waypostadvisors.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/595816-03",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/chainco",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/chaincomply/__dm_z8On2DPA2PadtN97GU9Ug3FYeQmKV0Ccrytu3Cp8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/chainco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CashoutReady",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/datainetwork/status/2112793757783306280",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chaincomply",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/pavlina-pavlova",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankjschwab/photos/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855357834669/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frankjschwab/posts/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855360544669/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activecomply/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ChainComply",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chaincomply 日本 導入",
+   "results": [
+    "https://www.chaincomply.io/",
+    "https://chaincomply.net/",
+    "https://auth.chaincomply.io/",
+    "https://www.linkedin.com/company/chaincomply",
+    "https://www.chaincomply.io/product/",
+    "https://seikeifocus.jp/politics/article/63385/",
+    "https://www.jetro.go.jp/world/reports/2026/01/35a7f36d5712f4be.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chaincomply.io/solutions/vasps/",
+    "https://www.toshin-dental.com/",
+    "https://compliancechain.com/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://topchain.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply Japan",
+   "results": [
+    "https://www.chaincomply.io/",
+    "https://chaincomply.net/",
+    "https://auth.chaincomply.io/",
+    "https://www.linkedin.com/company/chaincomply",
+    "http://chaincomply.com/",
+    "https://chaincomply.net/src/service.html",
+    "https://www.chaincomply.io/product/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply manufacturing customer case study",
+   "results": [
+    "https://goose-mackerel-bkxb.squarespace.com/s/ChainComply-Case-Study-Apr-16.pdf",
+    "https://waypostadvisors.com/case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.chaincomply.io/",
+    "https://www.chaincomply.io/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/595816-03",
+    "https://www.crunchbase.com/organization/chainco",
+    "https://tracxn.com/d/companies/chaincomply/__dm_z8On2DPA2PadtN97GU9Ug3FYeQmKV0Ccrytu3Cp8",
+    "https://www.cbinsights.com/company/chainco",
+    "https://www.caplight.com/company/chaincomply",
+    "https://www.cbinsights.com/company/chainco/financials",
+    "https://www.chaincomply.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Chaincomply",
+   "results": [
+    "https://note.com/steffi/n/n532265290bab?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/qy_research/n/n890c835e8d24?hl=en",
+    "https://note.com/bright_eel4462/n/n2b4fbdd45701?hl=en",
+    "https://note.com/hirokimiyano/n/n1b86077e4022?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/sekhmet_games/n/nfd13c653dd14"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Chaincomply",
+   "results": [
+    "https://x.com/complychain",
+    "https://x.com/Comply365",
+    "https://x.com/CashoutReady",
+    "https://x.com/datainetwork/status/2112793757783306280",
+    "https://x.com/CashoutReady/status/2096629337873092968",
+    "https://x.com/datainetwork",
+    "https://x.com/elliptic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chaincomply",
+   "results": [
+    "https://www.linkedin.com/company/chaincomply",
+    "https://www.linkedin.com/company/complychain-finance",
+    "https://be.linkedin.com/in/pavlina-pavlova",
+    "https://ca.linkedin.com/company/complychain-solutions",
+    "https://be.linkedin.com/in/lukaszlukaszewski",
+    "https://bg.linkedin.com/in/nikolaystanev",
+    "https://pk.linkedin.com/in/complychain"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Chaincomply",
+   "results": [
+    "https://www.facebook.com/frankjschwab/photos/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855357834669/",
+    "https://www.facebook.com/frankjschwab/posts/7-questions-with-chaincomplys-pavlina-pavlova-on-building-auditready-crypto-comp/10164855360544669/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/activecomply/",
+    "https://www.facebook.com/fivecomply/",
+    "https://business.facebook.com/groups/USAFVeterans/",
+    "https://www.facebook.com/o2ktech/videos/-missed-the-webinar-catch-the-replay-nowthank-you-to-everyone-who-joined-our-rec/1239095987610886/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chaincomply note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chaincomply X 投稿",
+   "results": [
+    "https://www.chaincomply.io/",
+    "https://x.com/ChainComply",
+    "https://chaincomply.net/",
+    "https://auth.chaincomply.io/",
+    "https://www.linkedin.com/company/chaincomply",
+    "https://chaincomply.net/src/service.html",
+    "https://www.chaincomply.io/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

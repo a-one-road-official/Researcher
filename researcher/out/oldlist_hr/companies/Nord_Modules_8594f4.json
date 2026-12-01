@@ -1,0 +1,1204 @@
+{
+ "name": "Nord Modules",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜AI送信済み",
+ "researched_at": "2026-12-01T07:10:33.278071+00:00",
+ "official_url": "https://nord-modules.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Nord Products",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Nord Modules at OMRON Robotics Roadshow",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Presentations and live demonstrations covering material movement, palletizing, and cart transport. Talk with our robotics specialists about your workflows and explore how these applications could fit your operation.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure that all our products are designed and tested to the highest industrial quality requirements. They are durable, long-lasting, and capable of high performance even in a tough factory environment.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We transform production and logistics with our innovative, quality-assured One-System-Fits-All. Our fully compatible products allow one top module to handle diverse tasks and integrate various robot solutions.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are focused on constantly optimizing our products so they have the smallest footprint possible to optimize your valuable floor space.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "reliable robotic applications that provide superior ROI",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "solution allows for unparalleled versatility and adaptability in a variety of production and logistics settings, making us the go-to choice for businesses looking to streamline their operations with cutting-edge technology.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "solutions, we extend the capabilities of mobile robots, elevating automation and streamlining heavy payload transport between production lines and storage.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by a growing global distribution network, our ready-to-use products and local support help drive efficient automation.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ensure every product meets the highest standards—whether it’s a custom solution or a pre-configured option, you can rely on us to deliver the right fit for your business.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Also, all our applications are safe and ready to use and enhance heavy payload transportation between production lines and storage systems.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our main focus is to create applications that can reduce monotonous repetitive work and increase productivity.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At the same time, we innovate and deliver reliable robotic applications for load transfer that provide superior ROI through optimal speed, space, and flexibility.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We streamline automated work processes with standard modules for specialized productions – expanding the functionality of mobile robots with standardized modules securing effective automation in factories all over the world.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Experts in robotic welding, Smooth Robotics helps you deliver your best work by putting you in charge of the automated welding process.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Located in Odense, Denmark, which is widely recognized as a global hub for industrial robotics and the home of MiR and Universal Robots, Nord Modules benefits from exclusive access to the extensive knowledge and talent pool of the “Odense Robotic Tech Cluster,” which comprises more than 100 robotic companies.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering Product Lead",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Development Project Lead",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Real Projects. Proven Results.",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "See how automation integrators and industry leaders deploy Nord Modules solutions to move more, faster — without compromise.",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How SKF transformed their production floor",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "After a year of significant growth, the Nordborg team faced a clear constraint: the building couldn’t expand, but production had to. The answer wasn’t more storage. It was a smarter warehouse.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "A growth problem that couldn’t be solved by building bigger",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "“The challenge was that we experienced significant growth over the past year, which resulted in a lack of physical space on our factory floor. Expanding the building wasn’t an option, so we had to come up with a smarter and more creative solution.” — Martin Ole Madsen, Manager Operations Excellence, Danfoss Power Solutions",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "The traditional warehouse footprint had to go. What replaced it needed to handle every step of storage and retrieval without a human hand on a box.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "— fully robot-operated storage, replacing the conventional warehouse footprint",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "— reads box codes on incoming items so the AutoStore system can identify and place them correctly",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": ": 860 m² of production space repurposed by replacing traditional warehousing",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": ": production can ramp up or down with order volume, with no manual rebalancing",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "“This is a solution that could easily be applied in other manufacturing environments. The combination of the different robot technologies has proven to be incredibly strong, and to me, it’s a good example of how you can develop new and forward-thinking solutions by combining known technologies.” — Niels Hansen, Sales Manager, RoboTool A/S",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "For manufacturers running into the same wall Danfoss did — growing demand, fixed floor area, ergonomics pressure on the workforce — the Nordborg system is a template worth studying.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "How SKF transformed their production floor",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Products - Nord Modules",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Get the Product Catalog",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "After a year of significant growth, the Nordborg team faced a clear constraint: the building couldn’t expand, but production had to. The answer wasn’t more storage. It was a smarter warehouse.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "A growth problem that couldn’t be solved by building bigger",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "“The challenge was that we experienced significant growth over the past year, which resulted in a lack of physical space on our factory floor. Expanding the building wasn’t an option, so we had to come up with a smarter and more creative solution.” — Martin Ole Madsen, Manager Operations Excellence, Danfoss Power Solutions",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The traditional warehouse footprint had to go. What replaced it needed to handle every step of storage and retrieval without a human hand on a box.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "— fully robot-operated storage, replacing the conventional warehouse footprint",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "— reads box codes on incoming items so the AutoStore system can identify and place them correctly",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": ": 860 m² of production space repurposed by replacing traditional warehousing",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": ": production can ramp up or down with order volume, with no manual rebalancing",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "“This is a solution that could easily be applied in other manufacturing environments. The combination of the different robot technologies has proven to be incredibly strong, and to me, it’s a good example of how you can develop new and forward-thinking solutions by combining known technologies.” — Niels Hansen, Sales Manager, RoboTool A/S",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "For manufacturers running into the same wall Danfoss did — growing demand, fixed floor area, ergonomics pressure on the workforce — the Nordborg system is a template worth studying.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "At its branch in Pilsen in the Czech Republic, Fujitrans runs warehousing and forwarding operations that connect production sites and supply chains across Europe. As part of a global logistics network with offices around the world, the Pilsen team is under constant pressure to keep material moving — accurately, predictably, and without surprises.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The site had already taken its first step into automation: an AMR was handling material transport between two warehouses, replacing what used to be one operator running three forklifts. The principle was right. The first-generation lift sitting on top of the AMR wasn’t.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "— and turned a promising-but-fragile setup into a workhorse that now completes around 40,000 cycles a year.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The case for automation had been clear from the start. One forklift operator moving material on three forklifts between two warehouses was an obvious candidate for an AMR, and Fujitrans had made that move. But the top module sitting on the AMR turned out to be the weak link in the system.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The previous lift needed to be restarted several times a day. On some shifts, operators had to step in and control it remotely from a computer just to keep the route running. For an internal logistics process that runs constantly, that level of intervention adds up — costing time, attention, and trust in the automation that was supposed to free both up.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Two practical features stood out on the floor:",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The previous lift had neither. With the new platform, the safety story and the operator experience both got simpler.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "“Thanks to the new lift from Nord Modules, our efficiency improved. With the old lift, we had to restart it several times a day and sometimes control it remotely from the computer. After installing the new lift, everything is fully automated and we can rely on it much more.” — Jiří Jagla, Fujitrans",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Fujitrans’ upgrade is a useful reminder that AMRs are systems, not single products. The robot platform sets the foundation, but the top module determines whether the system actually runs unattended day after day. When the lift is the limiting factor, every other efficiency gain stops short.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Together with our integration partner DREAMland, Flexcon deployed a fleet of MiR250 autonomous mobile robots, several of them fitted with MiR Go Approved top modules from Nord Modules. The result is an orchestrated, multi-floor material flow where operators and robots work side by side, and the error rate sits below 0.5%.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Nord Modules - Connecting mobile robots with factories",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore by AMR Manufacturer",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure that all our products are designed and tested to the highest industrial quality requirements. They are durable, long-lasting, and capable of high performance even in a tough factory environment.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting mobile robots with factories",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "solutions, we extend the capabilities of mobile robots, elevating automation and streamlining heavy payload transport between production lines and storage.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "experienced engineers and technicians",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nord Modules are connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Also, all our applications are safe and ready to use and enhance heavy payload transportation between production lines and storage systems.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Nord Modules develops module solutions in industrial and robust quality that extend the functionality of mobile robots, taking automation to a higher level.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We streamline automated work processes with standard modules for specialized productions – expanding the functionality of mobile robots with standardized modules securing effective automation in factories all over the world.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At Nord Modules, we have unparalleled access to and expertise in industrial robotics. We are part of the Octagon Group, a",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "collaborative space where exciting new industrial robotics companies in Odense, Denmark are housed and share resources to foster innovation and growth.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Graphic Robotics specializes in developing and manufacturing robotic solutions for the graphics industry.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "They developed software to make it as easy as possible for welders to use cobots for automated welding.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Located in Odense, Denmark, which is widely recognized as a global hub for industrial robotics and the home of MiR and Universal Robots, Nord Modules benefits from exclusive access to the extensive knowledge and talent pool of the “Odense Robotic Tech Cluster,” which comprises more than 100 robotic companies.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "How Danfoss Power Solutions Rebuilt Its Nordborg Warehouse",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile Hydraulics Manufacturing",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How Fujitrans Upgraded Inter-Warehouse Transport with Nord Modules and MiR",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Electromechanical Manufacturing",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Appliance Manufacturing",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How Danfoss Power Solutions Rebuilt Its Nordborg Warehouse",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "At its global headquarters in Nordborg, Denmark, Danfoss Power Solutions designs and manufactures mobile hydraulics, electrification solutions, fluid conveyance, electronic controls, and software for the construction and agricultural industries — among others. It’s a central hub for Danfoss manufacturing, and like most central hubs, it’s been running up against the limits of its own floor space.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile Hydraulics Manufacturing",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "After a year of significant growth, the Nordborg team faced a clear constraint: the building couldn’t expand, but production had to. The answer wasn’t more storage. It was a smarter warehouse.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "“The challenge was that we experienced significant growth over the past year, which resulted in a lack of physical space on our factory floor. Expanding the building wasn’t an option, so we had to come up with a smarter and more creative solution.” — Martin Ole Madsen, Manager Operations Excellence, Danfoss Power Solutions",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "The traditional warehouse footprint had to go. What replaced it needed to handle every step of storage and retrieval without a human hand on a box.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "— fully robot-operated storage, replacing the conventional warehouse footprint",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial robot in a transfer cell",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Parts now move in and out of the warehouse without being touched by human hands. Nord Modules’ role was developing the top module solution that allows the LD robots to interface with the transfer cell and the industrial robot — the mechanical bridge that makes the hand-off between mobile and stationary robotics work.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": ": three robot layers — mobile, industrial, and warehouse — operating as one system",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "A scalable model for other manufacturing environments",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "The strongest signal from the Nordborg deployment isn’t the headline metric — it’s the repeatability. According to RoboTool, the combination of mobile, industrial, and warehouse robotics translates well beyond Danfoss.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "“This is a solution that could easily be applied in other manufacturing environments. The combination of the different robot technologies has proven to be incredibly strong, and to me, it’s a good example of how you can develop new and forward-thinking solutions by combining known technologies.” — Niels Hansen, Sales Manager, RoboTool A/S",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "For manufacturers running into the same wall Danfoss did — growing demand, fixed floor area, ergonomics pressure on the workforce — the Nordborg system is a template worth studying.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "How Fujitrans Upgraded Inter-Warehouse Transport with Nord Modules and MiR",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore by AMR Manufacturer",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting mobile robots with factories.",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "How Danfoss Power Solutions Rebuilt Its Nordborg Warehouse",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "At its global headquarters in Nordborg, Denmark, Danfoss Power Solutions designs and manufactures mobile hydraulics, electrification solutions, fluid conveyance, electronic controls, and software for the construction and agricultural industries — among others. It’s a central hub for Danfoss manufacturing, and like most central hubs, it’s been running up against the limits of its own floor space.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile Hydraulics Manufacturing",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "After a year of significant growth, the Nordborg team faced a clear constraint: the building couldn’t expand, but production had to. The answer wasn’t more storage. It was a smarter warehouse.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "“The challenge was that we experienced significant growth over the past year, which resulted in a lack of physical space on our factory floor. Expanding the building wasn’t an option, so we had to come up with a smarter and more creative solution.” — Martin Ole Madsen, Manager Operations Excellence, Danfoss Power Solutions",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The traditional warehouse footprint had to go. What replaced it needed to handle every step of storage and retrieval without a human hand on a box.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "— fully robot-operated storage, replacing the conventional warehouse footprint",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial robot in a transfer cell",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Parts now move in and out of the warehouse without being touched by human hands. Nord Modules’ role was developing the top module solution that allows the LD robots to interface with the transfer cell and the industrial robot — the mechanical bridge that makes the hand-off between mobile and stationary robotics work.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": ": three robot layers — mobile, industrial, and warehouse — operating as one system",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "A scalable model for other manufacturing environments",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The strongest signal from the Nordborg deployment isn’t the headline metric — it’s the repeatability. According to RoboTool, the combination of mobile, industrial, and warehouse robotics translates well beyond Danfoss.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "“This is a solution that could easily be applied in other manufacturing environments. The combination of the different robot technologies has proven to be incredibly strong, and to me, it’s a good example of how you can develop new and forward-thinking solutions by combining known technologies.” — Niels Hansen, Sales Manager, RoboTool A/S",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "For manufacturers running into the same wall Danfoss did — growing demand, fixed floor area, ergonomics pressure on the workforce — the Nordborg system is a template worth studying.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales@nord-modules.com",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Furthermore, our standard modules help reducing repetitive work and freeing employees for more value-adding tasks.",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At Nord Modules, we have unparalleled access to and expertise in industrial robotics. We are part of the Octagon Group, a",
+    "url": "https://www.nord-modules.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Nord QM220 Quick Mover + Nord SC200-480 Shelf Carrier + MiR250",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "At its branch in Pilsen in the Czech Republic, Fujitrans runs warehousing and forwarding operations that connect production sites and supply chains across Europe. As part of a global logistics network with offices around the world, the Pilsen team is under constant pressure to keep material moving — accurately, predictably, and without surprises.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Nord QM220 Quick Mover + Nord SC200-480 Shelf Carrier + MiR250",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Pick up and deliver the SC200-480 Shelf Carrier",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Alongside the Quick Mover and Shelf Carriers, custom top modules engineered specifically for Flexcon handle hands-free transfers to and from a Modula vertical lift system — five towers, 392 trays, around 1,260 plastic boxes — all tracked via QR codes. Flexcon’s ERP issues commands to a higher-level system that generates missions in MiR Fleet and synchronises them with the Modula WMS.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "thanks to the combination of AMRs, VLMs, Put-to-Light, and ERP-driven mission planning. Walk time and manual touches have been replaced with scanning and supervision. Trays are staged before MiR250s arrive, removing dwell and wait time from the cycle.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "The system operates autonomously from 6 am to 10 pm, five days a week, moving pallets through production and packaging without human intervention. The Dock Target ensures each pallet arrives correctly aligned on the strapping unit — eliminating the misplacements that plagued the old AGV setup.",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nord Modules - Connecting mobile robots with factories — Connecting mobile robots with factories. Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 3
+   },
+   {
+    "quote": "| NORD購入 NORD ギヤユニット、ギヤードモーター、周波数インバータ、分散...Nord Modules A/Sのすべてのカタログと技術パンフレットProducts - Nord ModulesNord | ユサキオートメーション / 日本 | ユサキ・オートメーション合...Ultimation Industriesは、Nord-Modulesから倉庫ロボットを紹介します — Nov 24, 2026 · NORD は世界 36 カ国に 48 の子会社と、50 カ国以上にその他の販売パートナーを有しています。 これにより、現地でのコンサルティング、組立センター、技術サポート、カスタマーサービスをお客様に提供します。 NORD は世界 36 カ国に 48 の子会社と、50 カ国以上にその他の販売パートナーを有しています。 これにより、現地でのコンサルティング、組立センター、技術サポ",
+    "url": "https://www.nord.com/jp/home.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "購入 NORD ギヤユニット、ギヤードモーター、周波数インバータ、分散...Nord Modules A/Sのすべてのカタログと技術パンフレットProducts - Nord ModulesNord | ユサキオートメーション / 日本 | ユサキ・オートメーション合...Ultimation Industriesは、Nord-Modulesから倉庫ロボットを紹介します — NORD は世界 36 カ国に 48 の子会社と、50 カ国以上にその他の販売パートナーを有しています。 これにより、現地でのコンサルティング、組立センター、技術サポート、カスタマーサービスをお客様に提供します。 Nord Modules A/Sのカタログと技術パンフレット内を検索する Explore by AMR Manufacturer Connecting mobile robots with factories",
+    "url": "https://www.nord.com/jp/home-jp.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/Sのすべてのカタログと技術パンフレット — Nord Modules A/Sのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/nord-modules-a-s-4597608.html",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Nord Modules — Explore by AMR Manufacturer Connecting mobile robots with factories. Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules - Connecting mobile robots with factories — At Nord Modules, we are committed to driving the robotics and automation industry forward through our innovative and reliable mobile robot applications. Our focus is internal load transfer and delivering standard reliable robotic applications that provide superior ROI.",
+    "url": "https://www.nord-modules.com/",
+    "pass": 3
+   },
+   {
+    "quote": "購入 NORD ギヤユニット、ギヤードモーター、周波数インバータ、分散...製品 | NORDProducts - Nord ModulesNord Modules A/S | LinkedInNord | ユサキオートメーション / 日本 | ユサキ・オートメーション合...Nord Keyboards | 国内公式サイト — NORD は世界 36 カ国に 48 の子会社と、50 カ国以上にその他の販売パートナーを有しています。 これにより、現地でのコンサルティング、組立センター、技術サポート、カスタマーサービスをお客様に提供します。 当社の製品ポートフォリオ 日本限定 NORDのモジュール型製品システムによって、ギヤユニット、モーター、駆動エレクトロニクスの3つのコン ポーネントから、最適でカスタマイズされた駆動ソリューションが生まれます。 Connecting mobile rob",
+    "url": "https://www.nord.com/jp/home-jp.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "製品 | NORDProducts - Nord ModulesNord Modules A/S | LinkedInNord | ユサキオートメーション / 日本 | ユサキ・オートメーション合...Nord Keyboards | 国内公式サイト — 当社の製品ポートフォリオ 日本限定 NORDのモジュール型製品システムによって、ギヤユニット、モーター、駆動エレクトロニクスの3つのコン ポーネントから、最適でカスタマイズされた駆動ソリューションが生まれます。 Connecting mobile robots with factories. Our ready-to-use standard modules enhance your industrial automation. We produce flexible modules developed and designed for ",
+    "url": "https://www.nord.com/jp/製品/cp_products.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Nord Modules — Connecting mobile robots with factories. Our ready-to-use standard modules enhance your industrial automation.",
+    "url": "https://www.nord-modules.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/S | LinkedIn — We produce flexible modules developed and designed for Autonomous Mobile Robots. Connecting mobile robots with factories. With our robust solutions in industrial quality we extend the...",
+    "url": "https://jp.linkedin.com/company/nord-modules.com",
+    "pass": 3
+   },
+   {
+    "quote": "Case Stories - Nord Modules — See how automation integrators and industry leaders deploy Nord Modules solutions to move more, faster — without compromise.",
+    "url": "https://www.nord-modules.com/case-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Cases - Nord Modules — Three Layers of Robotics, Zero Manual Handling At its global headquarters in Nordborg, Denmark, Danfoss Power Solutions designs and manufactures mobile hydraulics, electrification solutions, fluid conveyance, electronic controls, and software for the construction and agricultural industries — among others. It’s a central hub for Danfoss manufacturing, and like most central h",
+    "url": "https://www.nord-modules.com/category/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Story: SKF - YouTubeCase Study from Nord - A Heavy Lift | ManufacturingTomorrowCase Stories | Nord Modules A/S - LinkedInUse Case: Nord Modules & MiR Transform Warehouse ... - YouTubeCase Study from NORD - Perfectly MESHed - ManufacturingTomorrow — Feb 29, 2024 · Embark on SKF's transformative journey as they upgraded their operations with Nord Modules and Mobile Industrial Robots",
+    "url": "https://www.youtube.com/watch?v=xQZI-101uIs",
+    "pass": 3
+   },
+   {
+    "quote": "Case Stories | Nord Modules A/S - LinkedIn — We've gathered our case stories in one place, and the pattern is hard to miss: Nord Modules top modules moving material on real factory floors, deployed by the integrators who know each...",
+    "url": "https://www.linkedin.com/posts/nord-modules.com_case-stories-activity-7483054713501007872-LBPz",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/S – Overview – Funding, Revenue & Growth – 2026 — Discover Nord Modules A/S's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/nord-modules-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules 2026 Company Profile: Valuation, Funding ...Nord 2026 Company Profile: Valuation, Funding & Investors ...Nord Modules - Crunchbase Company Profile & FundingNord Revenue, Funding & ValuationNord Modules - Overview, News & Similar companies - ZoomInfoNord Modules A/S: 2025 financial statements, key figures and ... — Information on valuation, funding, cap tables, investors, and executive",
+    "url": "https://pitchbook.com/profiles/company/537495-31",
+    "pass": 3
+   },
+   {
+    "quote": "Nord 2026 Company Profile: Valuation, Funding & Investors ...Nord Modules - Crunchbase Company Profile & FundingNord Revenue, Funding & ValuationNord Modules - Overview, News & Similar companies - ZoomInfoNord Modules A/S: 2025 financial statements, key figures and ... — Information on valuation, funding, cap tables, investors, and executives for Nord. Use the PitchBook Platform to explore the ful",
+    "url": "https://pitchbook.com/profiles/company/225631-99",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules - Crunchbase Company Profile & Funding — Nord Modules creates modular add-ons for AMRs, supporting industrial automation and material handling in factories and warehouses.",
+    "url": "https://www.crunchbase.com/organization/nord-modules",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=xQZI-101uIs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nord Modules (@NordModules) / X Nord Modules and @ OTTOMotors are partnering up to enhance autonomous material handling workflows and provide comprehensive solutions to our customers! 🔥 Stay tuned for more updates.",
+    "url": "https://x.com/NordModules",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nord Modules A/S - LinkedIn Nord Modules makes mobile robots perform for a maximum factory ROI - connecting robots with factories 🤖 | We produce flexible modules developed and designed for Autonomous Mobile Robots.",
+    "url": "https://www.linkedin.com/company/nord-modules.com",
+    "pass": 3
+   },
+   {
+    "quote": "MiR Go Approved Products | Nord Modules A/S - LinkedIn 8 of our products are now officially MiR Go Approved, a testament to our commitment to delivering top-tier automation solutions! 🎉 The certified products include: Quick Mover 220 Shelf Cart 200 ...",
+    "url": "https://www.linkedin.com/posts/nord-modules.com_mir-go-approved-products-activity-7267137047805513729-MZN3",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/S - LinkedIn Since 2017 we at Nord Modules have had a goal to make a difference in the robotics and automation business with our innovative and quality assured applications for mobile robots.",
+    "url": "https://www.linkedin.com/posts/nord-modules.com_nord-modules-linkedin-activity-6724631143519408129-GKBd",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules: Connecting mobile robots with factories | Nord ... Discover the various top modules that Nord Modules offers and how these, combined with a MiR robot, can be the right solution for you!",
+    "url": "https://www.linkedin.com/posts/nord-modules.com_nord-modules-connecting-mobile-robots-with-activity-7155893813905960960-ixMk",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/S | LinkedIn 概要 We produce flexible modules developed and designed for Autonomous Mobile Robots. Connecting mobile robots with factories. With our robust solutions in industrial quality we extend the...",
+    "url": "https://jp.linkedin.com/company/nord-modules.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nord-Modules - Facebook Nord-Modules - Facebook ... Nord-Modules",
+    "url": "https://www.facebook.com/Nord-Modules-121832267685895/",
+    "pass": 3
+   },
+   {
+    "quote": "Nord Modules A/S - Facebook Nord Modules A/S",
+    "url": "https://www.facebook.com/Nord-Modules-AS-346400452790334/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nord-modules.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/case-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/how-danfoss-rebuilt-its-nordborg-warehouse/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nord-modules.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord.com/jp/home.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord.com/jp/home-jp.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/nord-modules-a-s-4597608.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nord-modules.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord.com/jp/home-jp.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord.com/jp/%E8%A3%BD%E5%93%81/cp_products.jsp",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/case-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nord-modules.com/category/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xQZI-101uIs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manufacturingtomorrow.com/article/2025/10/case-study-from-nord-a-heavy-lift/26339",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/nord-modules-a-s",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/537495-31",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/225631-99",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/nord-modules",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/NordModules",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nord-modules.com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nord-modules.com_mir-go-approved-products-activity-7267137047805513729-MZN3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nord-modules.com_nord-modules-linkedin-activity-6724631143519408129-GKBd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nord-modules.com_nord-modules-connecting-mobile-robots-with-activity-7155893813905960960-ixMk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nord-Modules-121832267685895/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nord-Modules-AS-346400452790334/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/nord-modules.com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NordModules",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nord Modules 日本 導入",
+   "results": [
+    "https://www.nord-modules.com/",
+    "https://www.nord.com/jp/home.jsp",
+    "https://www.nord.com/jp/home-jp.jsp",
+    "https://pdf.directindustry.com/ja/pdf/nord-modules-a-s-4597608.html",
+    "https://www.nord-modules.com/product/",
+    "https://www.yusaki-japan.com/nord",
+    "https://ja.mfgrobots.com/mfg/acs/1007019753.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nord Modules Japan",
+   "results": [
+    "https://www.nord-modules.com/",
+    "https://www.nord.com/jp/home-jp.jsp",
+    "https://www.nord.com/jp/製品/cp_products.jsp",
+    "https://www.nord-modules.com/product/",
+    "https://jp.linkedin.com/company/nord-modules.com",
+    "https://www.yusaki-japan.com/nord",
+    "https://www.nordkeyboards.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules manufacturing customer case study",
+   "results": [
+    "https://www.nord-modules.com/case-stories/",
+    "https://www.nord-modules.com/category/cases/",
+    "https://www.youtube.com/watch?v=xQZI-101uIs",
+    "https://www.manufacturingtomorrow.com/article/2025/10/case-study-from-nord-a-heavy-lift/26339",
+    "https://www.linkedin.com/posts/nord-modules.com_case-stories-activity-7483054713501007872-LBPz",
+    "https://www.youtube.com/watch?v=6PGRHEYZxMc",
+    "https://www.manufacturingtomorrow.com/article/2025/10/case-study-from-nord-perfectly-meshed/26250"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.elastic.co/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nord-modules-a-s",
+    "https://pitchbook.com/profiles/company/537495-31",
+    "https://pitchbook.com/profiles/company/225631-99",
+    "https://www.crunchbase.com/organization/nord-modules",
+    "https://prospeo.io/c/nord-revenue",
+    "https://www.zoominfo.com/c/nord-modules-as/446217359",
+    "https://companydata.dk/en/virksomhed/38616196-nord-modules-a-s/regnskab/2025"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nord Modules",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/bxjp/n/nc2e25930f167",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/nosuke0607/n/n09d02c47e173"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nord Modules",
+   "results": [
+    "https://x.com/NordModules",
+    "https://x.com/NORDEsports",
+    "https://x.com/Nord_Space",
+    "https://x.com/dhaveedsc3/status/2126172602905612789",
+    "https://x.com/JASolarOfficial/status/2047214824212545604",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nord Modules",
+   "results": [
+    "https://www.linkedin.com/company/nord-modules.com",
+    "https://www.linkedin.com/posts/nord-modules.com_mir-go-approved-products-activity-7267137047805513729-MZN3",
+    "https://www.linkedin.com/posts/nord-modules.com_nord-modules-linkedin-activity-6724631143519408129-GKBd",
+    "https://www.linkedin.com/posts/nord-modules.com_nord-modules-connecting-mobile-robots-with-activity-7155893813905960960-ixMk",
+    "https://www.linkedin.com/posts/nord-modules.com_????-????-????-???????-activity-6998226386976993280-N6xI",
+    "https://in.linkedin.com/posts/nord-modules.com_nordmodules-mobileindustrialrobots-amr-activity-7055109822186180608-hZpQ",
+    "https://www.linkedin.com/posts/nord-modules.com_understanding-top-modules-a-comprehensive-activity-7206245827676168192-T5fE"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nord Modules",
+   "results": [
+    "https://www.facebook.com/Nord-Modules-121832267685895/",
+    "https://www.facebook.com/Nord-Modules-AS-346400452790334/",
+    "https://www.facebook.com/groups/218654441592104/posts/1221478841309654/",
+    "https://www.facebook.com/groups/218654441592104/posts/24250469131317299/",
+    "https://www.facebook.com/groups/218654441592104/permalink/27177112351986281/",
+    "https://www.facebook.com/Industry4.0Resourcing/posts/nord-modules-is-a-small-danish-firm-that-builds-modules-for-use-with-mobile-indu/1278562862304135/",
+    "https://www.facebook.com/Nord-Modules-100491782103378/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nord-modules.com/",
+    "https://www.nord-modules.com/product/",
+    "https://jp.linkedin.com/company/nord-modules.com",
+    "https://www.cbinsights.com/company/nord-modules/people",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nord Modules X 投稿",
+   "results": [
+    "https://x.com/NordModules",
+    "https://www.nord-modules.com/",
+    "https://www.nord-modules.com/product/",
+    "https://vimeo.com/1071348258",
+    "http://www.nord-modul.de/",
+    "https://www.nord-modules.com/lift-modules/",
+    "https://x.com/nDcraft1580/status/2126635212159517131"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

@@ -1,0 +1,822 @@
+{
+ "name": "株式会社WELCON 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:18:39.049591+00:00",
+ "official_url": "http://www.welcon.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社　　： 〒956-0113 新潟県新潟市秋葉区矢代田3640番地 MAP 矢代田第二工場： 〒956-0113 新潟県新潟市秋葉区矢代田15-1 MAP",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒956-0113 新潟県新潟市秋葉区矢代田3640 MAP",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "鈴木　裕",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "鈴木　裕",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業",
+    "value": "①拡散接合に関する技術開発 ②自社開発製品の製造・販売 ③拡散接合受託加工",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "SEMICON JAPAN 2026 技術紹介パネル、製品展示のお知らせ",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "従来技術とは異なった切り口で、製品やシステムに新機能を付加し、価値を創造することに挑戦し続けています",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "標準品ラインナップの提供および、試作・開発、評価から将来の量産に至るまで、",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONの製品にはノウハウが詰め込まれています",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新機能により、製品に新たな価値を吹き込む、技術と原動力を紹介します",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発から量産自動化まで、挑戦できることはたくさんあります",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜WELCON Inc.｜拡散接合のWELCON",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONの熱対策製品は「マイクロチャンネル」という微細流路構造を有しています",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "従来に無かった新たな性能を、さらには新たな機能を製品に持たせることを追求しています",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONは、拡散接合で微細構造を製品に実装します",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "拡散接合によって、通常の機械加工では製作困難な、立体的な中空構造をもつ製品を製作することができます",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "微細構造により従来製品に無い新たな性能を付与",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は現在熱やエネルギーに関する課題に貢献できるよう冷却や均熱、熱交換、反応などの要素開発・製品開発と製品の提供により持続可能な社会の実現に取り組んでいます",
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "特に拡散接合技術による微細三次元構造により、製品の高性能化、小型化、省エネ、多機能、高耐圧を、実現してきました",
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "拡散接合を活用したM3熱対策ソリューション、M3製品提供のトップメーカーに",
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "：製品、システムの省エネルギー化を追求する",
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のサイズ、性能はもちろん、製作においてもできるだけ小さいエネルギーで実現できないだろうか、という開発思想\"M3\"を考え方の土台に据え、お客様が抱える課題に応えます",
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "M３思想（ミニマムサイズ、ミニマムエネルギー、ミニチュアリゼーション）を反映する熱対策製品を世界に提供し、ブランドを確立する",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "環境関連法規に積極的な関心を持ち、高い品質の製品を提供し、環境の維持、向上のために努力する",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "取り組む事業活動、提供する製品、サービスにおいて、持続可能な社会の発展を目指す",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは性能を試したい、ということでしたら標準ラインナップを準備しております",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=0",
+    "pass": 1
+   },
+   {
+    "quote": "H2C プレクーラー 製品情報",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "pass": 1
+   },
+   {
+    "quote": "に基づいた製品認証や工場認証を取得、保有しております",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロチャンネル熱交換器の一種で、効率的にヒーターの熱を流体に与えて加温することができる製品です",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=6",
+    "pass": 1
+   },
+   {
+    "quote": "ベーパーチャンバーは、シート型ヒートパイプとも呼ばれ、熱を移動・拡散させることができる製品です",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=3",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートパイプは熱を効率的に移動させるための製品です",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=3",
+    "pass": 1
+   },
+   {
+    "quote": "SEMICON JAPAN 2026 技術紹介パネル、製品展示のお知らせ｜WELCON Inc.｜拡散接合のWELCON",
+    "url": "https://www.welcon.co.jp/news/?id=107",
+    "pass": 1
+   },
+   {
+    "quote": "SEMICON JAPAN 2026 技術紹介パネル、製品展示のお知らせ",
+    "url": "https://www.welcon.co.jp/news/?id=107",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社WELCONは、東京ビッグサイトで開催される「SEMICON JAPAN 2026」において、量子コンピューティングパビリオン内のblueqat株式会社様のブースにて、当社の技術紹介パネル、製品現物を展示いたします",
+    "url": "https://www.welcon.co.jp/news/?id=107",
+    "pass": 1
+   },
+   {
+    "quote": "特許製品など製品の写真ギャラリー - WELCON Inc.｜リクルート・採用サイト｜拡散接合のWELCON｜拡散接合のWELCON",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロチャンネルにより、流路を微細化し流路本数を増やすことで、熱交換面積を広げ、製品の小型化を実現します",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ろう材を使用せず、材料を溶かさず個体のまま接合する拡散接合で製作することで、製品は高強度と軽量化を実現します",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "「マイクロチャンネル」により、流路を微細化し、熱交換面積を広げ、製品の小型化と、流路の多並列化を同時に実現できます",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "高圧ガス保安協会指定の耐水素脆化材料である、ニッケル高含有316Lステンレス鋼を使用し、また弊社独自のマイクロチャンネル流路を用い、高い熱交換性能と製品の小型化を実現しました",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、2019年3月には、欧州にて水素ステーション向け高圧機器製品に適用される規定「欧州圧力機器指令, PED:Puressure Equipment Directive」を所管する審査機関より、認証を獲得しました",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は現在熱やエネルギーに関する課題に貢献できるよう冷却や均熱、熱交換、反応などの要素開発・製品開発と製品の提供により持続可能な社会の実現に取り組んでいます",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "特に拡散接合技術による微細三次元構造により、製品の高性能化、小型化、省エネ、多機能、高耐圧を、実現してきました",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "M３思想（ミニマムサイズ、ミニマムエネルギー、ミニチュアリゼーション）を反映する熱対策製品を世界に提供し、ブランドを確立する",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "環境関連法規に積極的な関心を持ち、高い品質の製品を提供し、環境の維持、向上のために努力する",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "取り組む事業活動、提供する製品、サービスにおいて、持続可能な社会の発展を目指す",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "拡散接合を活用したM3熱対策ソリューション、M3製品提供のトップメーカーに！",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "：製品、システムの省エネルギー化を追求する",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のサイズ、性能はもちろん、製作においても、できるだけ小さいエネルギーで実現できないだろうか、という開発思想\"M3\"を考え方の土台に据え、お客様が抱える課題に応えます",
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "既成の製品を販売するだけの仕事ではなく、お客様が本当に必要としていることを理解して提案する必要があります",
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "pass": 1
+   },
+   {
+    "quote": "材料の物性や、設計、シミュレーション、評価を行い、視野を広げつつ、新しい製品や商品の開発に携わっています",
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質の製品を提供できる生産体制を目指して、製品の生産はもちろん、部品の調達から生産計画、生産ラインの構築まで一貫して行います",
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品開発においても製造部門の各担当が参画し、最適なものづくりの在り方を追求しています",
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "pass": 1
+   },
+   {
+    "quote": "品質保証部製品の企画の段階から設計、製造、お客様への出荷、納品後までを保証するため、「決められた品質」であるかを確認します",
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "標準品ラインナップの提供および、試作・開発、評価から将来の量産に至るまで、",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONは、試作・開発から量産まで、「Thermal One-stop」で承ります",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONは「構造・熱制御」に係る設計・開発技術と、「拡散接合」という製造・設備設計技術を車の両輪に、試作開発から量産に至る実績を積上げてきました",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "標準品仕様ではサイズや形状が異なる、求めている性能が異なる、という場合は「標準品のカスタマイズ」のほか、お客様の仕様に合わせた「ゼロからの試作開発」が可能です",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロチャンネル水冷ヒートシンク開発事例(試作品について",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=1",
+    "pass": 1
+   },
+   {
+    "quote": "要求仕様に合わせ、形状検討～解析～試作～量産まで対応",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=1",
+    "pass": 1
+   },
+   {
+    "quote": "要求仕様に合わせ、形状検討～解析～試作～量産まで対応",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=0",
+    "pass": 1
+   },
+   {
+    "quote": "試作品について｜WELCON Inc.｜拡散接合のWELCON",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の開発初期段階から当社がかかわることで、お客様の開発、データ収集に必要な試作品の設計製作、量産を見据えた試作品の評価を行います",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望により、試作開発のパターンは2通りございます",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "標準品のカスタマイズでも対応が難しい場合は、1から試作開発を行います",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "性能、納期、予算のバランスを考慮して、試作開発方針を決定いたします",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発のご依頼時には、ご要望条件の優先順位をお知らせください",
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレクーラ以外の水素流体向け熱交換器も試作から承ります",
+    "url": "https://www.welcon.co.jp/products/detail.html?id=3",
+    "pass": 1
+   },
+   {
+    "quote": "「\"WEL-Cool®H2C\"のカスタマイズ」のほか、お客様の仕様に合わせた「特注試作開発」も可能です",
+    "url": "https://www.welcon.co.jp/products/detail.html?id=3",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の仕様に合わせた「特注試作開発」も可能です",
+    "url": "https://www.welcon.co.jp/products/detail.html?id=15",
+    "pass": 1
+   },
+   {
+    "quote": "工場向け、冷凍機、エアコン、燃料電池、モビリティ等、お客様の環境、仕様に合わせた特注対応もいたしております",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "「拡散接合」という製法は、かつて、航空宇宙や原子力といった、",
+    "url": "https://www.welcon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "磐越自動車道新津ICより 車で20分",
+    "url": "https://www.welcon.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "関越自動車道三条燕ICより 車で45分",
+    "url": "https://www.welcon.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "磐越自動車道新津ICより 車で25分",
+    "url": "https://www.welcon.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "関越自動車道三条燕ICより 車で40分",
+    "url": "https://www.welcon.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社WELCON（以下「当社」といいます）は、企業としての社会的責任、コンプライアンスおよび企業防衛の観点から、ここに、反社会的勢力を排除することを宣言します",
+    "url": "https://www.welcon.co.jp/company/exclusion_antisocial.html",
+    "pass": 1
+   },
+   {
+    "quote": "他、半導体製造装置等の産業機器、試験装置に多数実績がございます",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=1",
+    "pass": 1
+   },
+   {
+    "quote": "工場、半導体製造装置、冷凍機、エアコン、燃料電池、自動車、エネルギー分野向け等、用途は問いません",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=0",
+    "pass": 1
+   },
+   {
+    "quote": "燃料電池車（FCV）は、水素を燃料に走行し、排出物は水のみの環境にやさしい自動車です",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "pass": 1
+   },
+   {
+    "quote": "このように圧縮・冷却された水素を、自動車の限られた空間に十分に充填するため、水素貯蔵タンクには、一般的に最大82 MPaの高圧で水素を充填します",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "pass": 1
+   },
+   {
+    "quote": "各種金型部品、異種金属の接合など、ご相談ください",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=4",
+    "pass": 1
+   },
+   {
+    "quote": "走行時に排出するのは水だけという、環境にやさしいクリーンな自動車です",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご希望の場合は、「お問い合わせ」ページより、ご連絡ください",
+    "url": "https://www.welcon.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "応募書類を下記連絡先まで送付ください（Ｅメール可）",
+    "url": "https://www.welcon.co.jp/recruit/guideline/career.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "4. ASME(American Society of Mechanical Engineers) U stamp",
+    "url": "https://www.welcon.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・米国機械学会工場認証, ASME:The American Society of Mechanical Engineers",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "銅(C1020)、ステンレス(SUS316L、SUS304)、アルミニウム(A1050、A5052、A6061)等、様々な材質の実績あり",
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=1",
+    "pass": 1
+   },
+   {
+    "quote": "WELCONは様々な大きさの流路、材質の熱交換器を製作しています",
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Yutaka Suzuki - 株式会社WELCON - 代表取締役社長 | LinkedIn株式会社WELCON（新潟県）の会社概要・役員 | CompalyzeCompany｜WELCON Inc.｜diffusion bonding technology会社情報｜WELCON Inc.｜拡散接合のWELCON株式会社WELCONの会社情報・決算公告 | 官報決算データベース加藤貞顕 - Wikipedia株式会社WELCON 株式会社WELCON - 代表取締役社長 · 職歴: 株式会社WELCON · 場所: 日本 · LinkedInのつながり4人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでYutaka Suzukiさんのプロフィールを閲覧しましょう。 〒956-0113 新潟県新潟市秋葉区に本社を置く株式会社WELCONの企業情報。 株式",
+    "url": "https://jp.linkedin.com/in/yutaka-suzuki-43590052",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.welcon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/company/exclusion_antisocial.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/category_top.html?cat=5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/news/?id=107",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/core/prototype.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/detail.html?id=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/products/detail.html?id=15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/about/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/guideline/graduates.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/guideline/career.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.welcon.co.jp/pdf/book_jp.pdf?v=20241225",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.welcon.co.jp/resources/images/products/products_lineup_image.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/resources/images/home/about1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.welcon.co.jp/recruit/resources/images/home/about4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.welcon.co.jp/resources/images/header/logo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.welconsystems.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcon.dk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://mail.welcon.co.jp/jp/product/3d/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp210460/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.well-com.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welcome.jp/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yutaka-suzuki-43590052",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WELCON 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.welconsystems.com/",
+    "https://www.welcon.dk/",
+    "http://mail.welcon.co.jp/jp/product/3d/",
+    "https://www.welcon.co.jp/",
+    "https://www.welcon.co.jp/core/prototype.html",
+    "https://mono.ipros.com/company/detail/347239/category/52936/",
+    "https://mono.ipros.com/company/detail/347239/category/52937/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WELCON 本社 会社概要 事業内容",
+   "results": [
+    "https://www.welcon.co.jp/company/",
+    "https://www.welcon.co.jp/",
+    "https://job.mynavi.jp/28/pc/search/corp210460/outline.html",
+    "https://compalyze.co.jp/company/8110001009195",
+    "https://www.welcon.dk/",
+    "https://mono.ipros.com/company/detail/347239/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/04073-00.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WELCON 本社 お問い合わせ メール",
+   "results": [
+    "https://www.welcon.co.jp/",
+    "https://www.well-com.co.jp/inquiry/",
+    "https://www.welcome.jp/inquiry",
+    "https://www.welcome.jp/inquiry/corporate",
+    "https://www.welconsystems.com/edu/content.php?co_id=contact",
+    "https://wlcm.co.jp/contact/",
+    "https://www.welcon.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WELCON 本社",
+   "results": [
+    "https://note.com/wits_jp/n/n9bafccd281b2",
+    "https://note.com/fine_holly2167/n/n11a298246655",
+    "https://note.com/",
+    "https://note.com/ine_pr/n/nd42cabf45a38",
+    "https://note.com/zeal_recruit/n/n377521f43307",
+    "https://note.com/tosaka50/n/n39116a51e1d9",
+    "https://note.com/syotyo_builmen/n/n4052216c7d96"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WELCON 本社",
+   "results": [
+    "https://x.com/Welcon",
+    "https://x.com/",
+    "https://x.com/ushangul/status/2126125590592000425",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/AppWelcome59200/status/2122875214942105876",
+    "https://x.com/Emzyl_/status/2119735910480613715",
+    "https://x.com/gmogshd3788"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WELCON 本社",
+   "results": [
+    "https://jp.linkedin.com/company/welcon-inc-",
+    "https://jp.linkedin.com/company/welcon-a-s",
+    "https://www.linkedin.com/company/welcon-towers-ltd",
+    "https://www.linkedin.com/company/welconcorp",
+    "https://ke.linkedin.com/company/weld-con-limited",
+    "https://in.linkedin.com/company/welco-infotech",
+    "https://kr.linkedin.com/in/jongho-baek-617831b2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WELCON 本社",
+   "results": [
+    "https://www.facebook.com/welconhk/",
+    "https://www.facebook.com/welcon.welcon/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/welconpvtltd/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/welconconsultants/",
+    "https://www.facebook.com/people/Welcon-Construction/100063648094899/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WELCON 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/yutaka-suzuki-43590052",
+    "https://compalyze.co.jp/company/8110001009195",
+    "https://www.welcon.co.jp/en/company/",
+    "https://www.welcon.co.jp/company/",
+    "https://catr.jp/companies/58050/129408",
+    "https://chiiki-kenin-kigyou.meti.go.jp/pdf/150066.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WELCON 本社 X 投稿",
+   "results": [
+    "https://x.com/welcon__",
+    "https://www.welcon.co.jp/",
+    "https://www.welcon.co.jp/company/",
+    "https://www.welcon.dk/",
+    "https://www.welconsystems.com/",
+    "https://x.com/098evo098/status/2127071059874844899",
+    "https://www.welcome.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式24頁／PDF・画像5件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像5件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式24頁／PDF・画像5件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式24頁／PDF・画像5件／外部7頁・検索9回）"
+ }
+}

@@ -1,0 +1,612 @@
+{
+ "name": "株式会社カナガタベース",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T06:15:57.744604+00:00",
+ "official_url": "https://kanagata-base.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "・ 事業所名",
+    "value": "株式会社カナガタベース",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "・取扱品目",
+    "value": "鍛造金型(自動車、建機部品) ダイキャスト金型(PC内蔵、照明器具、農機具部品) アルミ鍛造金型(自動車部品) GDC鋳造金型(自動車、バイク、エンジンピストン部品) 各種精密部品加工(一般鋼、金型特殊鋼、アルミニウム、ステンレス)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "・従業員数",
+    "value": "7名(男性6名、女性1名)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "・所在地",
+    "value": "〒955-0092 新潟県三条市須頃3丁目75番地",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/information/techservices2024/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工製品",
+    "url": "https://kanagata-base.co.jp/information/monodukuri-tokyo-big-site/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2074284/catalog/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/information/techservices2024/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : info@kanagata-base.co.jp",
+    "url": "https://kanagata-base.co.jp/information/monodukuri-tokyo-big-site/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業より長年製作していた金型は当社にとって最も大切な土台です",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "父である創業社長の金型への思いと意思を土台とし、更なる成長を目指す事が私の使命と考えています",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新しいロゴマークは三つの四角と三つの〇で構成されいますが、三つの四角は「金型は複数のプレートの重ね合わせでできているもの」を表し、更に奥から「過去・現在・未来の積み重ね」という意味も兼ねています",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造金型(自動車、建機部品)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイキャスト金型(PC内蔵、照明器具、農機具部品)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "GDC鋳造金型(自動車、バイク、エンジンピストン部品)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種精密部品加工(一般鋼、金型特殊鋼、アルミニウム、ステンレス)",
+    "url": "https://kanagata-base.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "旧称は株式会社野水金型製作所、法人番号は3110001035411、住所は新潟県三条市須頃3丁目75番地です",
+    "url": "https://data-link-plus.com/jp/corporation/3110001035411",
+    "pass": 3
+   },
+   {
+    "quote": "810社・団体 が644小間（ブース）を展開し、DXやIoT、機器や装置、ロボット、研究開発や加工技術などが集まった、神奈川県下最大級の展示会です",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "▶岡谷精密工業さんのプレス技術を支える緻密な金型製作や対応力がすごい！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "それらのプレス技術を支えるのは緻密な金型製作にあります",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "金型から切削部品まで手掛けるカナガタベースさんのブースに行ってきました！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "それら加工技術を活かして、省力化装置や組立て治具など、設計から製作までできるゼンさん",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "こちらのブースでは横浜に本社がある、多くの半導体事業を手がけるマクニカさんが実際に走らせている自動運転EVバスが展示されてました",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2.5D CAD/CAM",
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸 CAD/CAM",
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホーム - 株式会社カナガタベース — 株式会社カナガタベース 〒955-0092 新潟県三条市須頃3-75 Tel : 0256-34-8936 / Fax : 0256-34-8900 Mail : info@kanagata-base.co.jp 営業日カレンダー ... 定休日",
+    "url": "https://kanagata-base.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 株式会社カナガタベース — 株式会社カナガタベース 〒955-0092 新潟県三条市須頃3-75 Tel : 0256-34-8936 / Fax : 0256-34-8900 Mail : info@kanagata-base.co.jp 営業日カレンダー ... 定休日",
+    "url": "https://kanagata-base.co.jp/mold/",
+    "pass": 3
+   },
+   {
+    "quote": "カナガタベースのカタログ一覧 | イプロスものづくり — カナガタベースは、金型製造・金型部品製作・試作品製作・単品、小ロット品など 鉄・非鉄の角材切削を得意としております金型製造が本業なので単品部品は苦にしません近年では金型一式製作のみでなく、金型部品や鉄・非鉄問わずの単品・小ロット切削 ...",
+    "url": "https://mono.ipros.com/company/detail/2074284/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社カナガタベース 新潟県 三条市 — Sep 12, 2024 · 株式会社カナガタベース 最終更新日: 2024-09-12 基本情報 設 備 技術・製品 沿革・理念・品質規格 地図・拠点 技術・製品情報 (1) 全て (1) 自動車関連 (1) 機械・生産財 (1) : 動画有",
+    "url": "https://ja.nc-net.or.jp/company/88816/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベースの会社概要・製品情報 | Metoree株式会社カナガタベース 新潟県 三条市 - NCNetwork株式会社カナガタベース（新潟県三条市） 概要 - 企業情報株式会社カナガタベース（新潟県）の会社概要・役員 | Compalyze株式会社カナガタベースの会社概要とプレスリリース — 株式会社カナガタベースは1976年に設立された新潟県三条市須頃3丁目75番地に本社が所在する会社です。 放電加工等を取り扱っています。 株式会社カナガタベースの基本情報や取り扱い製品などの情報を掲載中です Sep 12, 2024 · 鍛造金型の設計製作から創業し、ロストワックス金型・プラスチック金型・ダイカスト金型の設計製作、昨今ではアルミ鍛造金型・アルミ鋳造金型・エンジンピストンのGDC金型の製作を行ってお... この法人データが国税庁で更新されたのは2022年（令和4年）9月28日",
+    "url": "https://metoree.com/companies/67740/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース（新潟県三条市） 概要 - 企業情報 — この法人データが国税庁で更新されたのは2022年（令和4年）9月28日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/3110001035411",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース（新潟県）の会社概要・役員 | Compalyze — 〒955-0092 新潟県三条市に本社を置く株式会社カナガタベースの企業情報。 株式会社カナガタベースは、1976年の創業以来、金型製作を基盤とした精密部品加工を手掛ける「ものづくり」企業です。 製造業 (機械・設備)、2021年設立、社会保険被保険者数6名。",
+    "url": "https://compalyze.co.jp/company/3110001035411",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベースの会社概要とプレスリリース — 法人概要 株式会社カナガタベース（カナガタベース）は、2021年設立の新潟県三条市須頃3丁目75番地に所在する法人です（法人番号: 3110001035411）。 最終登記更新は2022/09/28で、商号又は名称の変更を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/3110001035411/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社カナガタベース — 株式会社カナガタベース 〒955-0092 新潟県三条市須頃3-75 Tel : 0256-34-8936 / Fax : 0256-34-8900 Mail : info@kanagata-base.co.jp 営業日カレンダー ... 定休日",
+    "url": "https://kanagata-base.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "工業見本市テクニカルショウヨコハマ2025のレポート｜切削加工の技術... Feb 6, 2025 · 「難しい課題であるほど燃える」というカナガタベースさんの課題解決能力に感動！ #テクニカルショウヨコハマ2025 『難しいものほどうちのチームは燃えてきます 』 金型から切削部品まで手掛けるカナガタベースさんのブースに行ってきました！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属加工部品や樹脂部品の製作に加え3Dプリンティングなどにも対応",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種少量生産でNCプログラミングに時間がかかっている方は朗報！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "▶ゼンさんの図面の無い状態から相談しても、構想設計から試作、小ロット量産まで行える対応力がすごい！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "工業見本市テクニカルショウヨコハマ2025のレポート｜切削加工の技術広場 キンタン",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "工業見本市テクニカルショウヨコハマ2025のレポート",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "【第４６回工業技術見本市 テクニカルショウヨコハマ2025】は",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "2025年2月5日（水）～7日（金）の3日間、パシフィコ横浜展示ホールで開催され、３日間の来場者数は17,602名。",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "810社・団体 が644小間（ブース）を展開し、DXやIoT、機器や装置、ロボット、研究開発や加工技術などが集まった、神奈川県下最大級の展示会です。",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "前回の記事では、昨年のテクニカルショウヨコハマ2024の報告書を基に、【出展成功の秘訣：AIでデータ分析してみた！】という記事を書きました。今回の記事と合わせて読んでいただくと、テクニカルショウヨコハマをより深く楽しめるかと思います。",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "テクニカルショウヨコハマは毎年足を運ぶほど楽しみにしている展示会なんです！",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   },
+   {
+    "quote": "開催期間中にＸ(旧Twitter)にてブースレポートしていますので、ぜひ気になるものからでも見てください！そのときの活気が伝われば嬉しいです。",
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社カナガタベースのヨメ (@kanagata_base_2) / X Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社カナガタベースのヨメ @kanagata_base_2 Mar 15, 2024",
+    "url": "https://x.com/kanagata_base_2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース on X: \"@sakumaseimitsu ダイカストの一体ス... 株式会社カナガタベース on X: \"@sakumaseimitsu ダイカストの一体スリーブ型ですね💡 早くお客様皆さん一体スリーブになってくれると有難いですね～。",
+    "url": "https://x.com/kanagata_base/status/1755774509368725576",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース on X: \"アルミブラケット 削り出しのサンプル... 株式会社カナガタベース on X: \"アルミブラケット 削り出しのサンプル品☺ 螺旋溝が地味にアンダーになっていて5軸じゃないと加工できない形 こんな溝でもCAMTOOLではパス出しが大変です…。",
+    "url": "https://x.com/kanagata_base/status/1726386425208488241",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース (@kanagata_base) / X 新潟県三条市の金型屋です。最近金型屋なんか？ウチは？と思う何でも加工屋。 6年前に導入した5軸加工機を使って金型や精密加工品作りに精を出しています。単品ものと小ロットに対応致します。鉄も非鉄も対応可能です。 ワークサイズは 角物 15 30〜1200 800まで 丸物 Φ25〜500まで",
+    "url": "https://x.com/kanagata_base",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by 株式会社カナガタベース (@kanagata_base) / X Jan 9, 2025 · 966posts 株式会社カナガタベース @kanagata_base 新潟県三条市の金型屋です。 最近金型屋なんか？ ウチは？ と思う何でも加工屋。 6年前に導入した5軸加工機を使って金型や精密加工品作りに精を出しています。 単品ものと小ロットに対応致します。",
+    "url": "https://x.com/kanagata_base/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベースのヨメ (@kanagata_base_2) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社カナガタベースのヨメ @kanagata_base_2 Mar 15, 2024",
+    "url": "https://x.com/kanagata_base_2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社カナガタベース on X: \"アルミブラケット 削り出しのサンプル... Nov 19, 2023 · 株式会社カナガタベース on X: \"アルミブラケット 削り出しのサンプル品☺ 螺旋溝が地味にアンダーになっていて5軸じゃないと加工できない形 こんな溝でもCAMTOOLではパス出しが大変です…。",
+    "url": "https://x.com/kanagata_base/status/1726386425208488241",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kanagata-base.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-base.co.jp/information/techservices2024/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-base.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-base.co.jp/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-base.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-base.co.jp/information/monodukuri-tokyo-big-site/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kanagata-base.co.jp/wp-content/uploads/2022/11/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B-3-1.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2074284/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/67740/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/3110001035411",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanadevia.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kintan_website/n/na16ad066b1cc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kanagata_base_2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base/status/1755774509368725576",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base/status/1726386425208488241",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base_2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base/status/1726386425208488241",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kanagata_base",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "カナガタベース 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanagata-base.co.jp/",
+    "https://kanagata-base.co.jp/mold/",
+    "https://mono.ipros.com/company/detail/2074284/catalog/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/88816/product/",
+    "https://x.com/kanagata_base",
+    "https://mono.ipros.com/company/detail/2074284/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "カナガタベース 会社概要 事業内容",
+   "results": [
+    "https://kanagata-base.co.jp/",
+    "https://metoree.com/companies/67740/",
+    "https://data-link-plus.com/jp/corporation/3110001035411",
+    "https://compalyze.co.jp/company/3110001035411",
+    "https://companydata.tsujigawa.com/company2/3110001035411/",
+    "https://kanagata-base.co.jp/company/",
+    "https://ja.nc-net.or.jp/company/88816/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "カナガタベース お問い合わせ メール",
+   "results": [
+    "https://kanagata-base.co.jp/contact/",
+    "https://kanagata-base.co.jp/",
+    "https://www.kanadevia.com/contact/",
+    "https://www.basenet.co.jp/contact/",
+    "https://binc.jp/contacts",
+    "https://kanagataya.jp/contact/",
+    "https://kanata-official.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com カナガタベース",
+   "results": [
+    "https://note.com/tanarad",
+    "https://note.com/kintan_website/n/na16ad066b1cc",
+    "https://note.com/kanekoai/m/m0261518e273d",
+    "https://note.com/akih/n/n7dc5ac919e8a",
+    "https://note.com/kanekoai/n/n53f1dfe7f690",
+    "https://note.com/octstrategic/n/nb6fb5680767a",
+    "https://note.com/bassscoremasspro/n/n6c0a8b42bed0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com カナガタベース",
+   "results": [
+    "https://x.com/kanagata_base_2",
+    "https://x.com/kanagata_base/status/1755774509368725576",
+    "https://x.com/kanagata_base/status/1726386425208488241",
+    "https://x.com/kanagata_base",
+    "https://x.com/kanagata_base/with_replies",
+    "https://x.com/kanagata_base/status/1887866903206719948",
+    "https://x.com/kanagata_base/status/1802849287262318773"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com カナガタベース",
+   "results": [
+    "https://ca.linkedin.com/in/basel-al-kana-41b2301",
+    "https://www.linkedin.com/pub/dir/Kana/Nakachi",
+    "https://jp.linkedin.com/in/kana-tsunashima-1631bb163",
+    "https://www.linkedin.com/pub/dir/kana/tanaka",
+    "https://in.linkedin.com/in/deepakkanakaraju",
+    "https://ca.linkedin.com/",
+    "https://jp.linkedin.com/in/kana-morishima-60981035b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com カナガタベース",
+   "results": [
+    "https://www.facebook.com/base.kanazawa/",
+    "https://www.facebook.com/managata.base/",
+    "https://business.facebook.com/groups/GunplaKnights/",
+    "https://www.facebook.com/bristNO1/",
+    "https://business.facebook.com/groups/137631560127757/",
+    "https://www.facebook.com/managata.base/posts/マナガタベースの新しい取り組み少しずつ形になっていきます乞うご期待/340804450934195/",
+    "https://www.facebook.com/cskaga/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "カナガタベース note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kanagata-base.co.jp/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://compalyze.co.jp/company/3110001035411",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://kanagata-base.co.jp/company/",
+    "https://note.com/kanata_group"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "カナガタベース X 投稿",
+   "results": [
+    "https://x.com/kanagata_base/with_replies",
+    "https://x.com/kanagata_base_2",
+    "https://x.com/kanagata_base/status/1726386425208488241",
+    "https://x.com/kanagata_base",
+    "https://x.com/kanagata_base/status/1741765780780486744",
+    "https://ngntipkolamrenang.twstalker.com/kanagata_base",
+    "https://x.com/hashtag/なかサポさん?f=live"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部13頁・検索9回）"
+ }
+}

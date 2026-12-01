@@ -1,0 +1,2077 @@
+{
+ "name": "Omnisend",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:59:42.091828+00:00",
+ "official_url": "https://www.omnisend.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Contacts",
+    "value": "Omnisend Standard plan Klaviyo Marketing plan Mailchimp Essentials plan Drip — Moosend Pro plan ActiveCampaign Starter plan GetResponse Starter plan MailerLite Comfort plan",
+    "url": "https://www.omnisend.com/pricing-comparison/",
+    "pass": 1
+   }
+  ],
+  "料金": [
+   {
+    "label": "料金",
+    "value": "0ドル/月",
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "月16ドル（月払い）",
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "月59ドル（月払い）",
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "ARR",
+    "value": "$50M",
+    "url": "https://getlatka.com/companies/omnisend",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$1.6M",
+    "url": "https://getlatka.com/companies/omnisend",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Official Email Marketing Software for Ecommerce | Omnisend",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 365+ pre-built integrations and flexible APIs, you can easily centralize data from across your tech stack",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make the most out of your data and unlock powerful growth marketing possibilities with these other top marketing tools.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Latest feature releases, product improvements, and bug fixes.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DOWNLOADS AND GOODIES",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & SMS marketing",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our live webinars to explore new ideas, gain practical insights, and get your questions answered.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prices don’t creep up on you as they do with other platforms.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let AI write copy, pick send times, and segment your audience. You just hit approve.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM/Digital Marketing Specialist at Salomon Japan",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Omnisend makes my campaigns easy and delivers real result - it's my go-to for email marketing and engagement”",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 365+ pre-built integrations and flexible APIs, you can easily centralize data from across your tech stack",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Make the most out of your data and unlock powerful growth marketing possibilities with these other top marketing tools.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Latest feature releases, product improvements, and bug fixes.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DOWNLOADS AND GOODIES",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Product training and certification opportunities",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Free priority migration services for your clients",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Partners are celebrated for their growth with Omnisend through exclusive opportunities.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Partner badge to showcase your expertise",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Priority across support, opportunities, and collaboration",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast track to Pro Partner",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partnerships are tailored for marketing agencies and freelance specialists looking to expand their offerings with email and SMS marketing automation through Omnisend.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved agencies are featured in our directory, connecting them with potential clients searching for expert ecommerce marketing services.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, you can invite team members to the Partner Portal, giving them access to manage client accounts and track progress.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies gain revenue sharing, referrals, co-marketing opportunities, early access to new features, and expert training resources.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 365+ pre-built integrations and flexible APIs, you can easily centralize data from across your tech stack",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Make the most out of your data and unlock powerful growth marketing possibilities with these other top marketing tools.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Latest feature releases, product improvements, and bug fixes.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "DOWNLOADS AND GOODIES",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Navigating the nuances of ecommerce marketing can be a handful, but for these brands and agency partners, Omnisend cut out the unnecessary chaos with powerful solutions that just work. See firsthand what their experience with Omnisend was really like.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Empress Athleticus: Five years on one platform and 165% email revenue growth in a year",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "E-commerce Specialist and Marketing Specialist",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "EditStudio: Building retention ecosystems that feel like the brand",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "From Yotpo to Omnisend: How Enflow Digital rebuilt Lone Wolf Paintball's lifecycle marketing",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How CoinGate Gift Cards built a leaner, sharper email program after leaving Klaviyo",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 365+ pre-built integrations and flexible APIs, you can easily centralize data from across your tech stack",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Make the most out of your data and unlock powerful growth marketing possibilities with these other top marketing tools.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Latest feature releases, product improvements, and bug fixes.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "DOWNLOADS AND GOODIES",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Omnisend Affiliate Partner Program and earn monthly commissions on every new paying customer for up to 24 months.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Average Retention (months) — Optional",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "We have been partners with Omnisend for many years. They offer fair rewards and a top-performing product that converts very well – and their team is also very responsive.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Our collaboration with Omnisend has proven to be exceptionally gratifying. This partnership has flourished across all of Ziff Davis’ brands, specifically on PCMag.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Work directly with our affiliate team for tailored advice, content ideas, and promotional support that fits your audience.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Omnisend Affiliate Program and how does it work?",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "The Omnisend Affiliate Program lets you earn recurring commissions by referring new customers to Omnisend. You’ll get a unique tracking link to share on your blog, website, or social media. When someone signs up through your link and becomes a paying customer within 60 days, you earn a commission — every month, for as long as they stay with us, but not longer than 24 months.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Anyone can apply to join the affiliate program. It’s ideal for creators, marketers, and entrepreneurs who:",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Have an audience interested in ecommerce or email marketing",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Full access. Trusted by 150K+ ecommerce brands.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top platforms",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Full access. Trusted by 150K+ brands.",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "Full access. Trusted by 150K+ brands.",
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "Full access. Trusted by 150K+ brands.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Mailgun is the leading developer-focused email delivery platform trusted by over 150,000",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Omnisend_Case_Study_Final__1_.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Send email and SMS campaigns — together or separately. Upload your brand assets once, and create on-brand campaigns every time.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partners - Omnisend",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Why should you become an agency partner?",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "What is an agency partnership?",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partnerships are tailored for marketing agencies and freelance specialists looking to expand their offerings with email and SMS marketing automation through Omnisend.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved agencies are featured in our directory, connecting them with potential clients searching for expert ecommerce marketing services.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "What benefits do agencies receive?",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies gain revenue sharing, referrals, co-marketing opportunities, early access to new features, and expert training resources.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Navigating the nuances of ecommerce marketing can be a handful, but for these brands and agency partners, Omnisend cut out the unnecessary chaos with powerful solutions that just work. See firsthand what their experience with Omnisend was really like.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partner stories",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How agencies are using Omnisend MCP to find missed opportunities faster",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Omnisend Affiliate Partner Program and earn monthly commissions on every new paying customer for up to 24 months.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency Partner Program",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-designed and ecommerce focused email templates will help you start faster — just add your branding and content.",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "Make notifications look like your brand by adding your logo, colors, and custom actions that drive clicks.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program - Omnisend",
+    "url": "https://www.omnisend.com/hire-a-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us know more about your business and the help you're looking for. We'll share your job with our vetted freelance and agency partners. Once there's a right fit, they'll reach out to you.",
+    "url": "https://www.omnisend.com/hire-a-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Ownership flows that match how agencies work",
+    "url": "https://www.omnisend.com/partner-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "The ownership transfer flow is built around how agencies actually sell: create the account, transfer ownership early to keep attribution clean, then finish the setup and convert. Clear statuses and email reminders help you avoid “who actually owns this?” moments.",
+    "url": "https://www.omnisend.com/partner-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Alongside the rebuild, we’ve refreshed key Knowledge Base articles so they reflect Partner Portal 2.0 — new flows, new layouts, and new best practices for agencies.",
+    "url": "https://www.omnisend.com/partner-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "You’ve been driving an old reliable on a race track. It took you from point A to point B. We rebuilt it so you can actually race. Join us at the Agency Partner Portal 2.0 launch event with our Director of Sales and Agency Partnerships — Marty.",
+    "url": "https://www.omnisend.com/partner-portal/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partner stories",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "Navigating the nuances of ecommerce marketing can be a handful, but for these brands and agency partners, Omnisend cut out the unnecessary chaos with powerful solutions that just work. See firsthand what their experience with Omnisend was really like.",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partner stories",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How agencies are using Omnisend MCP to find missed opportunities faster",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "Navigating the nuances of ecommerce marketing can be a handful, but for these brands and agency partners, Omnisend cut out the unnecessary chaos with powerful solutions that just work. See firsthand what their experience with Omnisend was really like.",
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partner stories",
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How agencies are using Omnisend MCP to find missed opportunities faster",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partner stories",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "We talked to Omnisend agency partners already using it with their clients to see how it’s changing their day-to-day.",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "If you want a nudge to get going, here’s what our three agencies would type first.",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s intuitive, the testing options are great, and the support has been fantastic. If you want to grow your brand, you won’t find better.”",
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "pass": 1
+   },
+   {
+    "quote": "Constant Contact specializes in digital marketing solutions for small businesses across various sectors. It offers tools designed to support sales, customer base growth, and audience engagement. It primarily serves small businesses, nonprofits, franchises, agencies, and other organizations. It was formerly known as Roving Software. It was founded in 1995 and is based in Waltham, Massachusetts.",
+    "url": "https://www.cbinsights.com/company/omnisend/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CRM/Digital Marketing Specialist at Salomon Japan",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Omnisendとは？Shopifyでの使い方と料金、日本語設定を解説",
+    "url": "https://plus-shipping.com/blogs/shopify-omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend（オムニセンド）とは？料金・機能・日本語対応まとめ | SaaSナビ",
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Q. Omnisend（オムニセンド）は日本語に対応していますか？",
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "一部日本語に対応していますが、完全ではありません",
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法｜ZEROアフィリ研究会",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは日本市場にも対応しており、特にECサイトやオンラインショップ向けに非常に有効です",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、メールマーケティングやSMSマーケティングを駆使したキャンペーンが近年注目されていますが、Omnisendはその中で非常に優れたオプションの一つと言えます",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "特に、メールだけでなくSMSやプッシュ通知を組み合わせたマルチチャネルでのアプローチが可能な点が、日本市場の特性にもフィットしています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、日本のオンラインショップや小売業者は、特定の顧客層に向けたプロモーション活動を強化するために、Omnisendを活用しています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "3. 日本市場での位置づけと利用例",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは、日本市場でもその有効性を発揮するツールですが、特にECサイトや小売業において強い影響力を持つマーケティングツールとなっています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、ユーザーの行動データや購買履歴をもとに、ターゲットを絞ったマーケティングが重要視されており、Omnisendはそのニーズに応える形で進化しています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本の消費者は、細やかなサービスや個別のニーズに応じた提案を求める傾向が強いです",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本の消費者は、メール、LINE、SMSなど、複数のメディアを通じて情報を受け取ることが多いです",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本においては、スマートフォンユーザーが圧倒的に増加しており、メールだけでなく、SMSやプッシュ通知を活用することが重要です",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、日本のECサイトでは、Omnisendを使用してカート放棄を防止するためのリマインダーメールを自動送信したり、特定の商品のセールや新商品の情報をSMSで即座に届けたりする活用がされています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "また、Omnisendは日本語対応しており、日本の消費者に対しても使いやすいインターフェースを提供しています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "この点は、特に日本市場における強みとなります",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本の消費者は、モバイル端末での情報受信を積極的に行うため、SMSを活用することは非常に効果的です",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "7. 日本企業での活用事例",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは日本国内でも徐々に利用が広がりつつあり、特にECサイトや小売業の企業にとっては、顧客との関係を強化し、売上を向上させるツールとして注目されています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "ある日本の小売業者A社では、Omnisendを導入し、主にセールやキャンペーンの告知に活用しています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "このような手法は、日本のECサイトでも有効であることが証明されており、Omnisendの活用事例として注目されています",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "8. 日本市場における競合ツールとの比較",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "OmnisendはメールマーケティングやSMSマーケティングのオートメーションツールとして日本市場に登場しましたが、日本国内には他にも多くの競合ツールがあります",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "自動化の精度や柔軟性、そして高度なターゲティング機能を重視する日本の企業にとって、Omnisendは強力な選択肢となるでしょう",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "9. Omnisendを日本で使うメリットとデメリット",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは日本市場でも利用可能な強力なマーケティングオートメーションツールですが、日本企業にとってのメリットとデメリットをしっかり理解しておくことが重要です",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アパレルウェブでは、Shopifyのサイト制作から日々の運用のサポートまで、皆様のパートナーとしてお手伝いさせていただきます",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Build workflows for welcome, abandoned cart, post-purchase, and more. Let them bring in revenue on autopilot.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "20% lifetime revenue",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "20% revenue share on successful referrals",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“Some teams underuse what Omnisend can do,” says JP Charles. “Our job with all the brands that we work with is to unlock Omnisend’s full power: smarter email automations, sharper design, and a strategy that turned potential into revenue.”",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Is the revenue share a one-time payment or recurring?",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies gain revenue sharing, referrals, co-marketing opportunities, early access to new features, and expert training resources.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Empress Athleticus: Five years on one platform and 165% email revenue growth in a year",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Shoelace agency: How one layout change drove 40% more email revenue",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Enflow Digital drove record-breaking BFCM revenue with one VIP email",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Ecom2Win migrated a client to Omnisend weeks before Black Friday and hit $113K in email revenue",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "All tracking, reporting, and payments are handled through Impact — simple setup, full transparency, and payouts that arrive on time.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Design emails visually. Just drag in text, images, buttons, or products and arrange them how you like, without ever touching the code.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Always know how much revenue each campaign, channel or automated workflow is generating.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze your campaigns performance with open, click, deliverability rates and revenue data.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze open, click, deliverability rates and revenue data for each message in your workflows.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive more revenue with email marketing automation software",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "to help you track the performance of your email marketing campaigns. You can monitor open rates, click-throughs, sales conversions, and even see revenue attribution per campaign. Real-time analytics allow you to optimize your strategy using data-driven insights.",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "See the revenue roll in",
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "Reach thousands of contacts in seconds with carrier-optimized deliverability and auto-load balancing for fast, reliable sending at scale.",
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "View open rates, click rates, revenue, unsubscribes, and more in a centralized, real-time dashboard built for marketers.",
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "SMS marketing software lets businesses send promotional or transactional text messages to customers. For the best best sms marketing software, look at tools like Omnisend that include segmentation, automation, compliance features, and performance tracking. This helps you grow revenue through personalized, timely text communication.",
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "A silent revenue driver",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "of overall revenue from push notifications",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Push messages achieve twice the click-through rate of emails and allow us to reach customers instantly. They’ve become an integral part of all our automations.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Push brings in 20% of Ovoko's revenue. It's already in your plan. Switch it on.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Send notifications automatically based on what customers do — like viewing a product, leaving a cart, or placing an order. Each message arrives right when it makes sense.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "In Omnisend, enable web push in your Store Settings, customize your opt-in prompt, and create messages manually or as part of an automation workflow. No coding required.",
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "pass": 1
+   },
+   {
+    "quote": "Grew the Omnisend team to 250 employees",
+    "url": "https://www.omnisend.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "3rd pillar pension investment option (Lithuanian employees)",
+    "url": "https://www.omnisend.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Company-organized camps for employees’ children during school breaks",
+    "url": "https://www.omnisend.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Military service pay of €2,300 per month to employees who voluntarily choose initial military service",
+    "url": "https://www.omnisend.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Omnisend rewards employees for meaningful AI adoption",
+    "url": "https://www.omnisend.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "were barely touched. A lot of potential revenue was left sitting on the table.",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue jumped +25%",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "“Omnisend gave us great tools,” Tushar says. “And Ecommerce Boost helped us learn how to use them. Their expertise sped things up and increased our revenue by 25%.”",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "“Some teams underuse what Omnisend can do,” says Jean Pascal. “Our job with all the brands that we work with is to unlock Omnisend’s full power: smarter email automations, sharper design, and a strategy that turned potential into revenue.”",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "Ecommerce Boost helps ecommerce brands get 20-30% incremental revenue through email and SMS marketing. Over 300+ brands trust them as their ecommerce growth agency.",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "How 123Presets improved their deliverability & doubled their revenue",
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "pass": 1
+   },
+   {
+    "quote": "How Enflow Digital drove record-breaking BFCM revenue with one VIP email",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Ecom2Win migrated a client to Omnisend weeks before Black Friday and hit $113K in email revenue",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Byte Digital helped turn email into a real revenue channel in Turkey",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "From fewer sends to $1.5M more revenue: How BMO Media scaled Grez Way",
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "Empress Athleticus: Five years on one platform and 165% email revenue growth in a year",
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Dukier grew its revenue from Omnisend by 525%",
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Bowy Made turned pre-purchase automations into a five-figure revenue engine",
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "pass": 1
+   },
+   {
+    "quote": "Now they just ask. Which campaigns performed best. Which segments drove the most revenue. Where engagement is dropping. What to test next.",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "“Pull a full automation performance audit — every active automation with attributed revenue, open rate, click rate, and conversion count for the year to date. Most people have automations running that they set up once and never looked at again. That one query shows you exactly where your account is healthy, where it’s broken, and where the money is hiding.”",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "“Analyze the last 90 days of email performance and tell me the biggest opportunities to increase revenue from campaigns, automations, and segmentation.”",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "How 123Presets improved their deliverability & doubled their revenue",
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "pass": 1
+   },
+   {
+    "quote": "But for Jake Hughes, Co-founder at Vagari Bags, selling a good product wasn’t enough. He wanted customers to feel part of something bigger.",
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "pass": 1
+   },
+   {
+    "quote": "“I like to understand how people use our bags — what problems they solve, where they’ve traveled, how they improve the experience. Sharing those stories helps customers feel like part of a community. Plus, it gives us great content.”",
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "pass": 1
+   },
+   {
+    "quote": "With click rates of 6-7% and a return on ad spend of 5.18 on the best-performing campaign, SMS became a key part of his strategy. When email and SMS work together, the results speak volumes: for every £1 spent on Omnisend, Vagari Bags sees a return of £121.38.",
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "pass": 1
+   },
+   {
+    "quote": "How 123Presets improved their deliverability & doubled their revenue",
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "pass": 1
+   },
+   {
+    "quote": "email marketing revenue generated by automations",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "overall revenue driven by push notifications",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue growth from 2023 to 2024 with Omnisend",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "Ovoko turned to Omnisend’s automation tools to create highly effective workflows. “Cart abandonment and product abandonment automations have been game-changers,” Mindaugas highlights. These workflows now generate 60% of Ovoko’s email marketing revenue.",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "Push notifications have also become a cornerstone of its strategy, contributing to 20% of overall revenue. “Push messages achieve twice the click-through rate of emails and allow us to reach customers instantly,” Mindaugas shares. “They’ve become an integral part of all our automations.”",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "The results of Ovoko’s partnership with Omnisend speak for themselves. Comparing 2023 to 2024, the company saw a 3.5x increase in the number of messages sent and a 1.9x growth in revenue. These achievements were driven by editorial content, push notifications, and the launch of product abandonment automation.",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   },
+   {
+    "quote": "How 123Presets improved their deliverability & doubled their revenue",
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Official Email Marketing Software for Ecommerce | Omnisend",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & SMS marketing",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Send email and SMS campaigns — together or separately. Upload your brand assets once, and create on-brand campaigns every time.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Collect emails and phone numbers with branded, high-converting forms. No coding required.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email, SMS, and push — all in one platform. One message, multiple touchpoints, so you can reach customers wherever they are.",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Omnisend makes my campaigns easy and delivers real result - it's my go-to for email marketing and engagement”",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why pay more for the same emails?",
+    "url": "https://www.omnisend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“Some teams underuse what Omnisend can do,” says JP Charles. “Our job with all the brands that we work with is to unlock Omnisend’s full power: smarter email automations, sharper design, and a strategy that turned potential into revenue.”",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency partnerships are tailored for marketing agencies and freelance specialists looking to expand their offerings with email and SMS marketing automation through Omnisend.",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Feel free to contact us at",
+    "url": "https://www.omnisend.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Empress Athleticus: Five years on one platform and 165% email revenue growth in a year",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Shoelace agency: How one layout change drove 40% more email revenue",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Enflow Digital drove record-breaking BFCM revenue with one VIP email",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Ecom2Win migrated a client to Omnisend weeks before Black Friday and hit $113K in email revenue",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How a travel deals engine turned two emails a day into $247 for every $1 spent",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How CoinGate Gift Cards built a leaner, sharper email program after leaving Klaviyo",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Have an audience interested in ecommerce or email marketing",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re an email marketing agency, check out our",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Omnisend is an email and SMS marketing platform built for ecommerce brands. As an affiliate, you’ll get access to your own tracking links, banners, and creative assets to help promote it. The most effective ways to share Omnisend include:",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": ". Applications are reviewed within two business days. You’ll receive an approval or decline notification by email. Occasionally, the review process can take a bit longer if we need to verify details.",
+    "url": "https://www.omnisend.com/affiliates/",
+    "pass": 1
+   },
+   {
+    "quote": "Official Omnisend Email & SMS Pricing Plans",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-led sessions covering email, SMS, and ecommerce marketing strategies.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for businesses with custom needs, large amount of contacts or email volume",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI analyzes your audience’s browsing and purchase behavior to insert the right products into each email, automatically.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited monthly emails",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "unlimited amount of emails per month",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "We’d love to mention how we have brand-new 24/7 live chat and email support for all — but we’ve had it the entire time, for all customers, on any plan (including free).",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Remove the \"Powered by Omnisend\" badge from your emails and forms.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Track aggregate performance data, compare email & SMS results and identify your best performing campaigns & workflows in a single view.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Perfect for getting started and testing out email marketing",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "500 monthly emails",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "500 emails per month",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for growing and medium-sized businesses focused on email marketing",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Easily design, target and send personalized emails",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email sends per month",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email sending limits by plan: Free up to 500/mo; Standard 12× your list size; Pro unlimited (fair use up to 60× list on Pro).",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Create automated email workflows for cart abandonment, order & shipping confirmation, welcome series and more.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tailor your messages to specific audiences with dynamic content blocks available for automated emails.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Easily send promotional email campaigns.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS Campaigns",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Award your visitors with a prize in exchange for their email address.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tooltip: Automatically turn Instagram comments and DMs into email subscribers.",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Subject Line and AI Assistant in Emails",
+    "url": "https://www.omnisend.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Campaign Software for Ecommerce Growth - Omnisend",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade your email and SMS marketing",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and SMS marketing insights, ecommerce resources, and the latest Omnisend news",
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Omnisendとは？Shopifyでの使い方と料金、日本語設定を解説 — Apr 28, 2026 · 本記事では、Omnisendの基本概要から特徴・機能、料金体系、Shopifyでの導入方法、さらに注意点までを体系的に解説します。 導入を検討している方が、自社のマーケティング施策に適しているかを判断できるよう、実務視点で分かりやすくまとめています。",
+    "url": "https://plus-shipping.com/blogs/shopify-omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend（オムニセンド）とは？料金・機能・日本語対応まとめ | SaaS... — Sep 26, 2026 · Omnisend（オムニセンド）は、アメリカ発のマーケティングオートメーションツールです。 eコマース特化のメール・SMS・プッシュ通知を統合したマーケティング自動化プラットフォーム。",
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法 — Jul 31, 2025 · 1. Omnisendとは？ Omnisendは、特にECサイトやオンラインショップを運営している企業向けに設計された、マーケティングオートメーションプラットフォームです。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend レビュー 2026: 料金, 機能, メリット・デメリット — Nov 2, 2026 · Customプランは問い合わせで利用できます。 Omnisendの料金は月額0〜59ドルで、プランは4つです。 Freeは0ドル、Standardは月16ドル、Proは月59ドル、Customはニーズに合わせた見積もりになります。 各プランの中身と、どんな人に向いているかを見ていきましょう。",
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend の始め方｜Shopify連携からメール配信までの手順 | AI Biz T... — Feb 8, 2026 · 具体的な使い方・操作手順 実際にOmnisendを導入してメール配信を開始するまでの手順を、システム構築者の視点で解説します。 1. アカウント作成手順 Omnisend公式サイト にアクセスし、右上の「Get Started Free」をクリック。",
+    "url": "https://ai-biz-tools.com/blog/omnisend-setup/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend | Ecommerce Marketing Automation — Omnisend is a powerful omnichannel marketing automation platform built for growing ecommerce businesses.",
+    "url": "https://app.omnisend.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Official Email Marketing Software for Ecommerce | Omnisend — Omnisend helps ecommerce brands grow with Email & SMS marketing for Shopify, WooCommerce, and more—returning $79 for every $1 spent.",
+    "url": "https://www.omnisend.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Career - Omnisend — At Omnisend, we believe the best work happens when things run smoothly — no chaos or drama — we’re smart people doing great work together. If that sounds like your kind of environment, you’ll fit right in.",
+    "url": "https://www.omnisend.com/careers/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend レビュー 2026: 料金, 機能, メリット・デメリット — Nov 2, 2026 · Omnisendのサイトは、自分で試して判断する形に整っています。 インタラクティブな製品デモをクリックで体験でき、解説動画も見られます。 すぐに答えが欲しいときはチャットを開けます。 じっくり見たいならデモ予約も用意されています。",
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend（オムニセンド）とは？料金・機能・日本語対応まとめ | SaaS... — Sep 26, 2026 · Omnisend（オムニセンド）の料金・機能・日本語対応状況を中立にまとめて紹介。 マーケティングオートメーションの代替候補や比較ページもあわせて確認できる。",
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend | Ecommerce Marketing Automation — Omnisend is a powerful omnichannel marketing automation platform built for growing ecommerce businesses.",
+    "url": "https://app.omnisend.com/registrationv2/",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories - Omnisend — Want to put Omnisend to the test? Find out how Omnisend has helped business around the world. Read our customer success stories and book at trial with Omnisend today.",
+    "url": "https://www.omnisend.com/resources/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend B2B Case Studies & Customer Successes — See how Omnisend solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Omnisend Uses Software & Services — Explore case studies featuring Omnisend as the customer — learn how vendors and partners helped Omnisend solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "OMNISEND CASE STUDY Embracing Growth - The Omnisend Story — nd its customers continue to see a deliv-ery rate of 99%. Omnisend has been able to support a growth rate of 2.4X in 2018 alone. Omnisend chose to embrace the discomfort of growth and saw Mailgun is the leading developer-focused email delivery platform trusted by over 150,000",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Omnisend_Case_Study_Final__1_.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "72 Omnisend Case Studies, Success Stories, & Customer Stories — Discover how other companies use Omnisend, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/omnisend/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend Revenue 2024: $50M ARR, $1.6M Raised - LATKA — Nov 23, 2026 · Omnisend 2024 revenue: $50M ARR (up from $19.1M in 2020). Total funding: $1.6M across 1 round. 100K customers, 216 employees. Updated Nov 23, 2026.",
+    "url": "https://getlatka.com/companies/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend 2026 Company Profile: Valuation, Funding & Investors ...Omnisend - 2026 Company Profile, Team, Funding, Competitors ...Omnisend Stock Price, Funding, Valuation, Revenue & Financial ...Omnisend - Crunchbase Company Profile & FundingHow Much Money Omnisend Makes - Starter StoryOmnisend revenue, results and funding - alion.io — Information on valuation, funding, cap tables, investors, and ex",
+    "url": "https://pitchbook.com/profiles/company/399083-05",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend - 2026 Company Profile, Team, Funding, Competitors ...Omnisend Stock Price, Funding, Valuation, Revenue & Financial ...Omnisend - Crunchbase Company Profile & FundingHow Much Money Omnisend Makes - Starter StoryOmnisend revenue, results and funding - alion.io — Feb 18, 2026 · Omnisend is a seed company based in London (United Kingdom), founded in 2014 by Rytis Lauris and Justas Kriukas. I",
+    "url": "https://tracxn.com/d/companies/omnisend/__ZANNT9vQ1TJg_ivJHHnC_tiyz6Dm6nuyqODZD_cEPzI",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend Stock Price, Funding, Valuation, Revenue & Financial ... — Jan 2, 2020 · See Omnisend funding rounds, investors, investments, exits and more. Evaluate their financials based on Omnisend's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/omnisend/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend - Crunchbase Company Profile & Funding — Omnisend is an ecommerce-tailored email & SMS marketing automation platform built to help nimble teams drive more revenue without increasing their workload. One-click ecommerce stack integrations, pre-built workflows, and intuitive drag & drop editing make it easy to get up & running without diving into the smallest details, unless you",
+    "url": "https://www.crunchbase.com/organization/omnisend",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法 Jul 31, 2025 · Omnisendは、従来のメールマーケティングだけでなく、SMS（ショートメッセージサービス）を活用したマーケティングにも対応しています。 近年、SMSマーケティングは高い開封率を誇り、顧客との即時のコミュニケーション手段として注目されています。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "EC運営に欠かせないメルマガ運用アプリ3つを説明＆分析 Dec 16, 2024 · 3. Omnisend（オムニセンド） 2014年に提供開始された、Shopify連携に優れたメールマーケティングサービスです。 その名のとおり、メールに加え「Web通知」や「SMS」など、多様な手段でマーケティングを行える点が特徴です。",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法｜ZEROアフィリ研究会",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも使える！Omnisendで効率的なマーケティング戦略を作る方法",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは、特にECサイトやオンラインショップを運営している企業向けに設計された、マーケティングオートメーションプラットフォームです。メール、SMS、ウェブプッシュ通知、さらにはソーシャルメディアなど、複数のチャネルを活用して顧客との接点を管理し、効果的にコンバージョンを促進することができます。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendの特徴的な点は、「オムニチャネルマーケティング」に強みを持ち、すべてのマーケティング活動を1つのプラットフォームで一元管理できるところです。これにより、マーケティング担当者は効率的に時間を使いながら、個々の顧客に対してパーソナライズされたメッセージを届けることができます。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは、顧客データを元にセグメント化されたターゲティングを行い、最適なタイミングでマーケティングメッセージを送信します。特に、以下の3つのポイントが他のツールと比べて優れています。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendでは、メール、SMS、ウェブプッシュ通知、さらには広告キャンペーンの管理を一元化できます。これにより、異なるチャネルごとの管理や運用にかかる手間を省き、顧客への一貫したメッセージ配信が可能となります。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "顧客の行動をトリガーとして、自動でマーケティングメッセージを送ることができるオートメーション機能が豊富です。例えば、カート放棄の通知や、定期的なプロモーションの配信が自動化されるため、人的リソースを削減しつつ効果的なキャンペーンを実行できます。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisendは、顧客ごとの行動履歴に基づいてパーソナライズされたコンテンツを提供できます。これにより、例えば「特定の商品を見たけど購入しなかった」ユーザーに対して、その商品を再度提案するようなマーケティングが可能です。",
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "pass": 3
+   },
+   {
+    "quote": "EC運営に欠かせないメルマガ運用アプリ３つを説明＆分析｜ApparelWeb Shopify Insight Lab.",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "EC運営に欠かせないメルマガ運用アプリ３つを説明＆分析",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "ApparelWeb Shopify Insight Lab.",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは！アパレルウェブオペレーションチームの白です。",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "日々、ECサイトの運営サポートや制作に携わっています。",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "EC運営において、売上を伸ばし顧客との関係性を強化するうえで、重要な役割を担うのが",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、Shopifyのデフォルト設定ではメルマガ配信機能がなく、専用アプリを導入する必要があります。",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   },
+   {
+    "quote": "では、数多くあるアプリの中からどれを選ぶべきなのでしょうか？",
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Omnisend (@omnisend) / X If you're using Figma, at least you won't have to download it and upload it to Omnisend anymore, it'll sync automatically. The Figma integration is officially here!",
+    "url": "https://x.com/omnisend",
+    "pass": 3
+   },
+   {
+    "quote": "Soundest (Omnisend) (@soundest) / Posts / X Soundest (Omnisend) (@soundest) - Posts - Soundest is now Omnisend. Find us at twitter.com/omnisend | X (formerly Twitter)",
+    "url": "https://x.com/soundest",
+    "pass": 3
+   },
+   {
+    "quote": "Oliver Kenyon | CRO and Landing Pages on X: \"Ecom brands ... Omnisend’s built-in email countdown timer lets you highlight genuine deadlines without another third-party tool. 5️⃣ Measure the second order. Track how many BFCM customers come back, how quickly, and what they spend.",
+    "url": "https://x.com/oliverkenyon/status/2127407831087235157",
+    "pass": 3
+   },
+   {
+    "quote": "Gavin Hewitson || Email Marketing Agency Founder on X ... Capture Instagram followers in Omnisend in 4 steps: Social Capture, create a keyword reply, and anyone who types it is asked for their email. Comment EMAIL and I'll send it over.",
+    "url": "https://x.com/emaildeepdive/status/2126677804154540280",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend (@omnisend) / X Join our partner Fearless Orange for a live 90-minute BFCM prep workshop on 23 September: a real store audit, landing page teardown, offer math, and the full email + SMS sequence built in Omnisend.",
+    "url": "https://x.com/omnisend",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Omnisend - LinkedIn Omnisend | 20,132 followers on LinkedIn. As a business owner, you have enough “exciting” stuff happening. Why add more? Choose stable & effective instead. | Let’s be real.",
+    "url": "https://www.linkedin.com/company/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend Email Marketing & SMS - LinkedIn Omnisend Email Marketing & SMS | Let’s be real. Email marketing is not the most exciting member of the marketing family. And that’s okay.",
+    "url": "https://www.linkedin.com/products/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Rytis Lauris - Omnisend | LinkedInBernard Meyer - Omnisend | LinkedInRicardo Ontiveros - HubSpot CRM Manager at Omnisend | LinkedInMarty Bauer - Building and Growing Omnisend | LinkedInDewey Thompson - Omnisend | LinkedIn Ecommerce builder. Committed to making marketing automation easier for the people growing… · Experience: Omnisend · Education: Vilniaus Universitetas · Location: Vilnius · 500+ c",
+    "url": "https://lt.linkedin.com/in/rytisl",
+    "pass": 3
+   },
+   {
+    "quote": "Bernard Meyer - Omnisend | LinkedInRicardo Ontiveros - HubSpot CRM Manager at Omnisend | LinkedInMarty Bauer - Building and Growing Omnisend | LinkedInDewey Thompson - Omnisend | LinkedIn I've done the silly thing of making another big career change, from 12+ years in… · Experience: Omnisend · Education: Wabash College · Location: Vilnius · 500+ connections on LinkedIn. View... HubSpot CRM Manager",
+    "url": "https://lt.linkedin.com/in/bernardgmeyer",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Omnisend - FacebookOmnisend Email Marketing Community | FacebookOmnisend on Reels - FacebookOmnisend looks even better when someone walks you through it ...Omnisend - We thought this was a genius idea. Until we ...Top-rated? Check. 30% off? Yep. If you were waiting for a ...We promise, setting up replenishment flow is easier than ... Oct 15, 2026 · Join our partner Fearless Orange for a live 90-mi",
+    "url": "https://www.facebook.com/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend Email Marketing Community | Facebook Has anyone had any issues signing up to Omnisend? confirmation email, but it never came. I signed up another 2 times, but still no confirmation email and its nearly been 24 hours. I cant call support as im not signed up yet, so ive sent them a message through their website and I still haven't heard anything back. Digital Marketing Hub",
+    "url": "https://www.facebook.com/groups/omnisend/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend on Reels - Facebook Jun 16, 2025 · Log in Video Omnisend Jun 16, 2025· Last viewed on: Aug 24, 2026 More videos you may like",
+    "url": "https://www.facebook.com/omnisend/videos/1703938056900395/",
+    "pass": 3
+   },
+   {
+    "quote": "Omnisend looks even better when someone walks you through it ... Feb 6, 2026 · Omnisend looks even better when someone walks you through it. (We promise not to say \"synergy,\" \"omnichannel orchestration,\" or \"growth hacking.\")",
+    "url": "https://www.facebook.com/omnisend/videos/book-a-demo/2042615616305458/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.omnisend.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/agency-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/affiliates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/features/campaigns/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/features/automation/sms-marketing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/features/automation/push-notifications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/hire-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/pricing-comparison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/partner-portal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/pasignias-journey-with-ecommerce-boost-and-omnisend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/?category=Agency%20partner%20stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/?category=Customer%20stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/how-agencies-use-omnisend-mcp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/vagari-bags/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omnisend.com/resources/customers/ovoko/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.omnisend.com/wp-content/uploads/2026/02/logos.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://plus-shipping.com/blogs/shopify-omnisend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.omnisend.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ciroapp.com/ja/software/omnisend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saasnavi.net/tools/omnisend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/omnisend",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/omnisend",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Omnisend_Case_Study_Final__1_.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/omnisend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/399083-05",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/omnisend/__ZANNT9vQ1TJg_ivJHHnC_tiyz6Dm6nuyqODZD_cEPzI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/omnisend/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/willaugh/n/n21d3925c28bc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/awsil/n/nca78297143f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/omnisend",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/soundest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/oliverkenyon/status/2127407831087235157",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/emaildeepdive/status/2126677804154540280",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/omnisend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/omnisend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lt.linkedin.com/in/rytisl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lt.linkedin.com/in/bernardgmeyer",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/omnisend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/omnisend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/omnisend/videos/1703938056900395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/omnisend/videos/book-a-demo/2042615616305458/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/omnisend",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Omnisend 日本 導入",
+   "results": [
+    "https://plus-shipping.com/blogs/shopify-omnisend",
+    "https://saasnavi.net/tools/omnisend/",
+    "https://note.com/willaugh/n/n21d3925c28bc",
+    "https://ciroapp.com/ja/software/omnisend",
+    "https://ai-biz-tools.com/blog/omnisend-setup/",
+    "https://www.capterra.jp/software/153508/omnisend",
+    "https://college-sales.com/archives/6135"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://app.omnisend.com/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend Japan",
+   "results": [
+    "https://www.omnisend.com/",
+    "https://www.omnisend.com/careers/",
+    "https://ciroapp.com/ja/software/omnisend",
+    "https://saasnavi.net/tools/omnisend/",
+    "https://app.omnisend.com/registrationv2/",
+    "https://jobs.lever.co/omnisend?location=Japan",
+    "https://www.capterra.jp/software/153508/omnisend"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend manufacturing customer case study",
+   "results": [
+    "https://www.omnisend.com/resources/customers/",
+    "https://www.casestudies.com/company/omnisend",
+    "https://www.casestudies.com/customer/omnisend",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Omnisend_Case_Study_Final__1_.pdf",
+    "https://www.featuredcustomers.com/vendor/omnisend/case-studies",
+    "https://www.mailgun.com/resources/case-studies/embracing-growth-the-omnisend-story/",
+    "https://www.omnisend.com/landing-5-ecommerce-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/omnisend",
+    "https://pitchbook.com/profiles/company/399083-05",
+    "https://tracxn.com/d/companies/omnisend/__ZANNT9vQ1TJg_ivJHHnC_tiyz6Dm6nuyqODZD_cEPzI",
+    "https://www.cbinsights.com/company/omnisend/financials",
+    "https://www.crunchbase.com/organization/omnisend",
+    "https://www.starterstory.com/businesses/omnisend/revenue",
+    "https://alion.io/company/omnisend/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Omnisend",
+   "results": [
+    "https://note.com/willaugh/n/n21d3925c28bc",
+    "https://note.com/awsil/n/nca78297143f2",
+    "https://note.com/basebowyer/n/nea46cf874b40",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Omnisend",
+   "results": [
+    "https://x.com/omnisend",
+    "https://x.com/soundest",
+    "https://x.com/oliverkenyon/status/2127407831087235157",
+    "https://x.com/emaildeepdive/status/2126677804154540280",
+    "https://x.com/emaildeepdive/status/2126390966164615601",
+    "https://x.com/emaildeepdive/status/2126126419830833567",
+    "https://x.com/imakeBADads/status/2123106780792185337"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Omnisend",
+   "results": [
+    "https://www.linkedin.com/company/omnisend/",
+    "https://www.linkedin.com/products/omnisend/",
+    "https://lt.linkedin.com/in/rytisl",
+    "https://lt.linkedin.com/in/bernardgmeyer",
+    "https://uk.linkedin.com/in/ricardoontiveros",
+    "https://www.linkedin.com/in/martybauer",
+    "https://www.linkedin.com/in/dewey-thompson"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Omnisend",
+   "results": [
+    "https://www.facebook.com/omnisend/",
+    "https://www.facebook.com/groups/omnisend/",
+    "https://www.facebook.com/omnisend/videos/1703938056900395/",
+    "https://www.facebook.com/omnisend/videos/book-a-demo/2042615616305458/",
+    "https://www.facebook.com/omnisend/posts/we-thought-this-was-a-genius-idea-until-we-didnt-sometimes-people-ghost-us-why-w/122165142758046046/",
+    "https://www.facebook.com/omnisend/videos/your-sign-to-switch/1809437203437466/",
+    "https://www.facebook.com/omnisend/videos/we-promise-setting-up-replenishment-flow-is-easier-than-pronouncing-it/2242608032831987/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.com/sanshita_note/n/n06e080c63da4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Omnisend X 投稿",
+   "results": [
+    "https://x.com/omnisend",
+    "https://www.omnisend.com/",
+    "https://app.omnisend.com/dashboard/overview",
+    "https://www.omnisend.com/welcome-to-omnisend/",
+    "https://apps.shopify.com/omnisend",
+    "https://support.omnisend.com/zh-CN/",
+    "https://support.omnisend.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部36頁・検索12回）"
+ }
+}

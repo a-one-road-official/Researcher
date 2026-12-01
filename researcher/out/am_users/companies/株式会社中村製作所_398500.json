@@ -1,0 +1,891 @@
+{
+ "name": "株式会社中村製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T06:54:40.497797+00:00",
+ "official_url": "http://www.nakamura-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業者名",
+    "value": "株式会社 中村製作所",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "各種製造装置部品製造（半導体製造装置、液晶製造装置、医療機器製造装置）精密部品製造（高真空機器等）",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T2090001001581",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　中村 健太",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒400-0064 山梨県甲府市下飯田一丁目6番2号",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "総数80名（ 有資格者39名 ）",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.nakamura-ss.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://www.nakamura-ss.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/recruit/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Nakamura Mhg. Co., Ltd",
+    "url": "https://www.nakamura-ss.co.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "eigyou@nakamura-mfg.com",
+    "url": "https://www.nakamura-mfg.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.nakamura-seisakusyo.co.jp/",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.nakamura-seisakusyo.co.jp/",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "各種製造装置部品製造（半導体製造装置、液晶製造装置、医療機器製造装置）精密部品製造（高真空機器等）",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や医療といった高品質な製品の製造に必要な、トレーサビリティー・品質マネージメントにも対応し、高い次元でのものづくりを追及しています",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "回転治具測定可、",
+    "url": "https://www.nakamura-ss.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たち株式会社中村製作所は、1945年に創立された山梨県甲府市を拠点とする企業で、半導体製造装置の部品を中心とした各種産業用精密部品を、金属の切削加工および物性加工によって製作しています",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "とりわけ半導体市場ならびに半導体製造装置市場は急速に変化しており、それに合わせてお客様に最適なソリューションを提供するために努力しています",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、半導体製造装置の部品を金属の切削加工によって製作する企業です",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道 須坂長野東ICから15分",
+    "url": "https://nakamura-seisakusyo.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "伝統工芸である高岡銅器の美術工芸品をはじめ、エクステリア用品、インテリア雑貨、航空機部品などを取り扱っています",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "2021年、取引先から「とある航空機器の会社が、特殊金属で航空機部品を製作できる会社を探している」という話が飛び込んできた",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "緻密で繊細な美術工芸品を作れる職人が在籍し、自動車用電気機器や通信機器に使われるベリリウム銅合金を加工できる自社であればきっとできる",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "まさに、起死回生のプロジェクトになると感じ、顧客を通じて航空機器の会社のオファーを引き受けることに",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "航空機部品に求められる精度は作り慣れている機械部品よりも格段に高く、寸分の狂いも許されない",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "航空機器の会社が求めるレベルのものに仕上げるため、シリコンゴム型で簡易試作を繰り返し、金型試作に入れたのは1年後だった",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "まもなく生産計画に出せる予定の航空機部品の金型も灰に消えた",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、火事のあった日から4日後、現場を訪れた航空機器の会社の担当者の言葉に、薮中さんの胸は震えた",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "高品質な製品はもとより、納期・価格・その他ご要望にお応えできるよう全力で対応させていただきます",
+    "url": "https://www.nakamura-ss.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品 - 株式会社中村製作所│切削・物性テクノロジー",
+    "url": "https://www.nakamura-ss.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "特定の製品をスピーディーかつ正確に計測するための専用装置です",
+    "url": "https://www.nakamura-ss.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品性能に直結する平面制度を社内的に保障させていただくために開発した検査装置です",
+    "url": "https://www.nakamura-ss.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密機械加工と電子ビーム溶接を主軸に、高品質な製品製造に係わるほぼ全てをワンストップで対応できる工場・サプライチェーンを保有しています",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や医療といった高品質な製品の製造に必要な、トレーサビリティー・品質マネージメントにも対応し、高い次元でのものづくりを追及しています",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "1mを超える大型製品の加工から、手のひらサイズの製品までを",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子ビーム溶接は製品を真空状態に置き高いエネルギーで溶接することで",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "TIG溶接やレーザー溶接など様々な溶接を素材・製品・形状によって使い分けることで、他社では再現の難しい形状でも弊社の技術により対応が可能です",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客要求事項を理解し要求どおりの製品を出荷する",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "要求を満たさない製品は、確実にブロックすると同時に、",
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを理解し、厳格な品質管理のもとで製品を製造することに誇りを持っています",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たち株式会社中村製作所は、常に努力を怠ることなく先進技術の提供と信頼性のある製品で、お客様の要求に応えることをお約束します",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様に高品質な製品を提供するために、技術力と品質へのこだわりを大切にしています",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "もし、技術への情熱を持ち、精密な製品づくりに携わりたいと思っているなら、ぜひ私たちと一緒に仕事をしましょう",
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはパブリックスペースにおける製品開発に取り組み、「腰掛ける」という小さな空間からスタートしました",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、ベンチでより快適に過ごすためのシェルター、パーゴラ、四阿をはじめ縁台、野外卓などをラインナップ",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "環境問題やユニバーサルデザインに取り組みながら、私たちは一人ひとりのために、様々なコミュニティのために、人間生活をとりまく総ての快適環境の創造に貢献する製品をお届けしています",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "時代が変化しても変わらない人の思いに寄り添う製品",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "ベーシックな遊具をはじめ複合遊具、インクルーシブな遊具のほか、ランドマークとなるような大型遊具、屋内遊具、水遊びなどをラインナップ",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "涼しさと輝きのなかで大人には癒しを、子どもには遊びとなる水を利用した製品構築を図り、ウォータースライドをはじめ、噴水デッキやミストポールなどをラインナップ",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "社会課題の暑熱対策、夏の子どもの外遊びに貢献すべく、様々な製品展開を進めています",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "現場を見つめ、使う人の声に耳を澄ませながら、見えている課題だけでなく、これからの社会に必要なものを探り、「どのような人へ」「どのような価値を」「どのようなオリジナルの強みで」届けるかを考え、製品開発の方向性を定めています",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "自社ブランドからオーダーメイドまで、提案力と製品力でお応えし、",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "地域の環境や製品の役割、設置後のストーリーを想像",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "多様なデザイン、サイズ、素材の部品や製品を経験豊富な物流スタッフが丁寧に梱包し",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "予防から事後まで充実した保全内容で製品をサポートします",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "人と人、人と環境との調和を図る製品を創造し、",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の部位や材料の違い、設置する地域の気候特性など、環境によっても修繕時期は変わるため、小まめな日常点検やメンテナンスをオススメしています",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の企業理念「誠意と技術で製品を生みだし、お客様から信頼される企業を目指す",
+    "url": "https://nakamura-seisakusyo.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ロストワックス鋳造とは、蝋（ワックス）で原型を作り、それを鋳型として精密な金属製品を生み出す技法だ",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "鋳造神棚、うさぎの置物、鳥獣戯画や伊藤若冲をモチーフにした置物、箸置き、お香立てなど、ラインナップは多岐にわたる",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "翌2022年（令和4年）には、蝋型原型で作られた龍製品に特化した専門ブランド「GARYU」を始動",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "コロナ禍で展示会が軒並み中止になるなか、自社の新製品を発表するため、富山県総合デザインセンター内にあるバーチャルスタジオからライブ配信を行なった",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "町工場の活性を目的とした事業「町工場プロダクツ」のメンバーと一緒に自社製品を出展していた「東京インターナショナルギフト・ショー」最終日の朝のことだった",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "自社の技術を求めてくれる会社がある、私たちの製品を心待ちにしている人がいる",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "細かいパーツは職人たちが用意しているので、完成度の高い製品が作れるのだ",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質・形状に係わらず、まずはお気軽にお問合せ下さい",
+    "url": "https://www.nakamura-ss.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "例えば私たちが作る鋳物部品と樹脂加工の部品を組み合わせる",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自社ブランドからオーダーメイドまで、提案力と製品力でお応えし、",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機器の会社が求めるレベルのものに仕上げるため、シリコンゴム型で簡易試作を繰り返し、金型試作に入れたのは1年後だった",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "苦労を重ねてようやく試作品が公的機関の検査承認の最終段階に入り、販売に向けた生産計画を出そうとしていたタイミングで事件は起こる",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業情報 | 中村製作所 — 事業内容 ニュース 企業情報 代表あいさつ 会社概要 中村製作所の歩み 私たちについて カタログ閲覧・請求 お問い合わせ eigyou@nakamura-mfg.com 利用規約 個人情報保護法 サイトマップ",
+    "url": "https://www.nakamura-mfg.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 中村製作所 — HOME事業内容だれもが使いやすいものづくりを追求しより多くの憩いや賑わいをオープンスペースにもたらします私たちはパブリックスペースにおける製品開発…",
+    "url": "https://www.nakamura-mfg.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社中村製作所 — 会社概要 社名 株式会社中村製作所 所在地 〒382-0825 長野県上高井郡高山村大字高井5376-1 TEL（026）245-2912 FAX（026）245-0519 代表取締役社長 中村 智彰 創業 1968年（昭和43年）",
+    "url": "https://nakamura-seisakusyo.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 中村製作所 ｜ 総合線材加工 — 会社概要 1948年の創業以来、中村製作所は線材加工の専門メーカーとして、 自動車部品をはじめとする幅広い分野の製品づくりに携わってまいりました。 お客様のご要望に寄り添い、 試作から量産まで柔軟に対応し、",
+    "url": "https://www.nakamurass.co.jp/companyprofile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社中村製作所│切削・物性テクノロジー — 中村製作所は山梨県甲府市を拠点とする切削加工と溶接技術を複合的に組み合わせた高精度・高品質の金属加工製品を提供する会社です。 本ページでは中村製作所代表取締役社長の挨拶や経営理念、沿革、組織構成などについて記載しております。",
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "国内メーカーのクリーン電源！ 中村製作所のアイソレーショントランス... Jun 25, 2025 · 今回は中村製作所のアイソレーショントランス NSIT-2000Plus MK2を紹介します！ 中村製作所は国内のオーディオ機器メーカーです。 アモルメットコアが特に有名で、簡単に試すことができることから、ユーザーがたくさんいますね。",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "鍋をつくる技術が、なぜ「龍」の美術品になったのか——富山・高岡の中... Jul 21, 2026 · その一角に、終戦直後から続く小さな精密鋳造メーカーがある。 有限会社中村製作所。 従業員13名の有限会社が、近年は「龍の専門ブランド」や「お香立て」を次々と世に出し、静かに注目を集めている。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】「伝統工芸を支える技術を守りたい」繰り返す試練の中で見つ... Mar 15, 2025 · 中村製作所は美術工芸品のほかに、さまざまな機械部品の製作も担っている。 専門にしているのは「ロストワックス精密鋳造」、低温で溶けるワックス（ろう）の性質を生かし、複雑な形状や高度な寸法精度が求められる工程だ。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "国内メーカーのクリーン電源！ 中村製作所のアイソレーショントランス NSIT-2000Plus MK2を紹介します！｜#シロサメ #オーディオ初心者 #イヤホン #ヘッドホン #オーディオ #ガジェット #レビュー",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "国内メーカーのクリーン電源！ 中村製作所のアイソレーショントランス NSIT-2000Plus MK2を紹介します！",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "#シロサメ #オーディオ初心者 #イヤホン #ヘッドホン #オーディオ #ガジェット #レビュー",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "今回は中村製作所のアイソレーショントランス NSIT-2000Plus MK2を紹介します！",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "中村製作所は国内のオーディオ機器メーカーです。アモルメットコアが特に有名で、簡単に試すことができることから、ユーザーがたくさんいますね。",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "電源機材は多数あり、これまでも気になった機材を試したことがあります。アモルメットコアは効果が感じられるという方も多かったため、以前より気になっていました。",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "今回はアイソレーショントランスのNSIT-2000Plus MK2を紹介します！",
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "pass": 3
+   },
+   {
+    "quote": "鍋をつくる技術が、なぜ「龍」の美術品になったのか——富山・高岡の中村製作所、鋳造80年｜made in Japan編集部",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "鍋をつくる技術が、なぜ「龍」の美術品になったのか——富山・高岡の中村製作所、鋳造80年",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "富山県高岡市といえば、国内有数の銅器産地として知られる町だ。その一角に、終戦直後から続く小さな精密鋳造メーカーがある。有限会社中村製作所。従業員13名の有限会社が、近年は「龍の専門ブランド」や「お香立て」を次々と世に出し、静かに注目を集めている。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ鍋から精密部品へ、そして美術工芸品へ——80年の変身譜",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "中村製作所の創業は1945年（昭和20年）10月。終戦の年に、創業者・中村秀吉氏が高岡市横田町で鋳物のアルミ鍋釜を作ることから始めた。その後、時代の流れとともに事業の軸を大きく動かし続ける。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "1978年（昭和53年）には「ロストワックス精密鋳造」の設備を導入し、光学機械部品や通信機器部品の製造へ踏み込んだ。ロストワックス鋳造とは、蝋（ワックス）で原型を作り、それを鋳型として精密な金属製品を生み出す技法だ。複雑な形状や細かい意匠を金属に写し取ることができるため、部品製造だけでなく美術工芸品との相性も高い。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "そして1985年（昭和60年）、高岡が銅器産地であることを背景に美術工芸品の製造を開始。翌年には精密鋳造部門に一本化された。アルミ鍋に始まり、精密部品を経て、工芸品へ——約40年をかけた転換の軌跡は、時代の要請を読みながら技術を積み重ねてきた中小企業の姿そのものだ。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "長らくBtoBの受注製造を主軸としてきた同社が、2021年（令和3年）に初めて自社オリジナルブランド「ifuki（イフキ）」を立ち上げた。鋳造神棚、うさぎの置物、鳥獣戯画や伊藤若冲をモチーフにした置物、箸置き、お香立てなど、ラインナップは多岐にわたる。金・銀・銅・真鍮・洋白・青銅といった非鉄金属素材の色味や質感をそのまま活かしたデザインが特徴だ。",
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】「伝統工芸を支える技術を守りたい」繰り返す試練の中で見つけた手作りでこそ伝わる温かさ｜有限会社中村製作所 薮中映子｜町プロタウン",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】「伝統工芸を支える技術を守りたい」繰り返す試練の中で見つけた手作りでこそ伝わる温かさ｜有限会社中村製作所 薮中映子",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "町プロタウンのBiz.会員のみなさんにお話をお伺いして、事業活動を通して実現したい想いにスポットライトをあてていく特集記事をお届けします。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "今回、舞台に登場していただいたのは、有限会社中村製作所・代表取締役の薮中映子（やぶなかえいこ）さんです。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社中村製作所は、富山県高岡市にある老舗鋳物メーカー。伝統工芸である高岡銅器の美術工芸品をはじめ、エクステリア用品、インテリア雑貨、航空機部品などを取り扱っています。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "「会社、ひいては高岡銅器の未来のために私ができることはなんでも挑戦したい」と話す薮中さんは、どのような人物なのか。物語の扉を開いてみましょう。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "薮中映子（やぶなかえいこ）｜有限会社中村製作所",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   },
+   {
+    "quote": "1945年に創業した高岡銅器の鋳物メーカー3代目。",
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社中村製作所 (@nakamurans) / X 3 株式会社中村製作所 @nakamurans Nov 2, 2022 新製品発売のお知らせ 近年の電源環境の変化に合わせた、新製品「NSIT-300D」と「NSIT-1000S」の二機種を新しく発売させていただきます😀 ns-t.com/news/221102",
+    "url": "https://x.com/nakamurans",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 中村製作所 (@nakamuraseisaku) / X 本日より「大日本市」始まります！ 富山・高岡の町工場から、giga projectの小さな鋳物たちを連れてきました😊 オリジナルノベルティもご用意しています。 ブースNo.9でお待ちしております！ #大日本市 #高岡銅器 #鋳物 #中村製作所",
+    "url": "https://x.com/nakamuraseisaku",
+    "pass": 3
+   },
+   {
+    "quote": "中村製作所 (@ns_factory_100) / X 泳ぐカピバラフィギュア、現時点でのお品書き pause01:水と戯れるカピバラ pause02:正に泳いでいるカピバラ pause03:泳ぐと言いつつ歩いてしまうカピバラ pause04:溺れている、のではなく水中でローリングしつつ脚ピーンのカピバラ 露天風呂編も制作予定です #カピバラ #Capybara #中村製作所作品集",
+    "url": "https://x.com/ns_factory_100",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 中村製作所 on X: \"私たちは富山県高岡市で、創業81年。伝統... 私たちは富山県高岡市で、創業81年。伝統工芸「高岡銅器」の鋳物をつくる町工場です。 次の世代へ、伝統の技と人をどう繋いでいけるか、日々考えながら、新しい鋳物づくりにも挑戦しています。 動画は「龍の文鎮」ができるまで🐉ロストワックス鋳造の製造工程です。 工場見学見て行って ...",
+    "url": "https://x.com/nakamuraseisaku/status/2075923728907772306",
+    "pass": 3
+   },
+   {
+    "quote": "山添卓也 on X: \"本日㈱中村製作所第58期スタート 1914年に曾祖父が漁... Jul 1, 2026 · 1969年に部品製造業として祖父が㈱中村製作所を設立。 2001年に父が病死し24歳で僕が社長に就任。 社長歴が自分の人生の半分に達する事で鋼のハートになった（ドキドキの連続） 今期も頑張る♪",
+    "url": "https://x.com/yamazoe_t/status/2072217569348710787",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社中村製作所／機械加工 | Yokkaichi-shi Mie中村製作所 | Takaoka-shi Toyama - Facebook株式会社 中村製作所 | Facebook九州・福岡の焼肉ダクトフード製造・ 販売なら中村製作所中村製作所ランドセルの中村鞄製作所 | Adachi-ku Tokyo - Facebook中村製作所 - ⭕中村製作所「giga project」⭕ 鳥獣戯画の置物 全五種..... Oct 20, 2025 · 株式会社中村製作所／機械加工, Yokkaichi-shi. 248 followers · 519 were here. 空気以外なら何でも削れる！ 「加工のコンビニ」を目指す匠の集団、株式会社中村製作所です。 こちらで皆様と交流が持てればと思います。 中村製作所からは、ロストワックス精密鋳造で製作し た、小さなロボットや忍者、お香立て、箸置",
+    "url": "https://www.facebook.com/nakamuraseisakusyo/",
+    "pass": 3
+   },
+   {
+    "quote": "中村製作所 | Takaoka-shi Toyama - Facebook株式会社 中村製作所 | Facebook九州・福岡の焼肉ダクトフード製造・ 販売なら中村製作所中村製作所ランドセルの中村鞄製作所 | Adachi-ku Tokyo - Facebook中村製作所 - ⭕中村製作所「giga project」⭕ 鳥獣戯画の置物 全五種..... 中村製作所からは、ロストワックス精密鋳造で製作し た、小さなロボットや忍者、お香立て、箸置きなどを 展示・販売しています。 手のひらに収まる小さな作品の中にも、鋳物ならでは の重みや質感、職人の技術が詰まっています。 株式会社 中村製作所. 8 likes. 創業昭和35年、機械に関する部品加工を始めてから現在では精密部品の加工も幅広く行っております。 常にお客様のご意見を真剣に受け止め、考え、挑戦し、安全で安心してお使いいただける製品とサ",
+    "url": "https://www.facebook.com/nakamura.ifuki/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 中村製作所 | Facebook 株式会社 中村製作所. 8 likes. 創業昭和35年、機械に関する部品加工を始めてから現在では精密部品の加工も幅広く行っております。 常にお客様のご意見を真剣に受け止め、考え、挑戦し、安全で安心してお使いいただける製品とサービスを高め、顧客満足度の最大化を目指しております。...",
+    "url": "https://www.facebook.com/ZhuShiHuiSheZhongCunZhiZuoSuo/",
+    "pass": 3
+   },
+   {
+    "quote": "九州・福岡の焼肉ダクトフード製造・ 販売なら中村製作所中村製作所ランドセルの中村鞄製作所 | Adachi-ku Tokyo - Facebook中村製作所 - ⭕中村製作所「giga project」⭕ 鳥獣戯画の置物 全五種..... Sep 26, 2017 · ミートフードEXPO～焼肉ビジネスフェア参加模様 九州・福岡の焼肉排気ダクトフード製造・販売・工事 ： AQD 焼肉フード スミクロン 炭火おこし炉（サイクロン式炭火おこし炉） きれいな空気をコンサルティングするダクト専門施工 会社 （有）中村製作所 ... Sep 18, 2023 · 10月23日（金）～11月5日（木）に開催される「KOUG EI WALK 2026」。 中村製作所は木の香さんにて、商品の展示販売のほか 、ワークショップや実演を行います。 木の温もりを感じる店内には、可愛い木の雑貨がたく さん。 ランド",
+    "url": "https://www.facebook.com/nakamura.industries/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nakamura-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/technology.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/recruit/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/recruit/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-ss.co.jp/img/QMSI.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nakamura-ss.co.jp/pdf/pamphlet01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nakamura-mfg.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-mfg.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakamura-seisakusyo.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/whsh225/n/n34a6e31a0410",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/machipro_town/n/n61f23937b628",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nakamurans",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakamuraseisaku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ns_factory_100",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakamuraseisaku/status/2075923728907772306",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakamuraseisakusyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakamura.ifuki/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZhuShiHuiSheZhongCunZhiZuoSuo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakamura.industries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yamazoe_t/status/2072217569348710787",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakamurans",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakamuraseisaku",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中村製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中村製作所 会社概要 事業内容",
+   "results": [
+    "https://www.nakamura-mfg.com/about/",
+    "https://www.nakamura-mfg.com/service/",
+    "https://nakamura-seisakusyo.jp/company/",
+    "https://www.nakamurass.co.jp/companyprofile/",
+    "https://www.nakamura-ss.co.jp/company.html",
+    "https://www.nakamura-ss.co.jp/business.html",
+    "https://nakamura-mfg.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 中村製作所",
+   "results": [
+    "https://note.com/whsh225/n/n34a6e31a0410",
+    "https://note.com/nakano_senjoh",
+    "https://note.com/madeinjpeditor/n/nd8c1e1b6d702",
+    "https://note.com/machipro_town/n/n61f23937b628",
+    "https://note.com/kitamoriya_craft/n/n7046e9eea78c",
+    "https://note.com/persol_group/n/n10056dd71a64",
+    "https://note.com/spabeppi/n/nf4b7269658dd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中村製作所",
+   "results": [
+    "https://x.com/nakamurans",
+    "https://x.com/nakamuraseisaku",
+    "https://x.com/ns_factory_100",
+    "https://x.com/nakamuraseisaku/status/2075923728907772306",
+    "https://x.com/nakamuraseisaku/status/2067162175647735949",
+    "https://x.com/nakamuraseisaku/status/2125372059245224162",
+    "https://x.com/yamazoe_t"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中村製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 中村製作所",
+   "results": [
+    "https://www.facebook.com/nakamuraseisakusyo/",
+    "https://www.facebook.com/nakamura.ifuki/",
+    "https://www.facebook.com/ZhuShiHuiSheZhongCunZhiZuoSuo/",
+    "https://www.facebook.com/nakamura.industries/",
+    "https://www.facebook.com/nakamura.ifuki/posts/弊社工場に関する重要なお知らせ9月8日弊社工場にて火災が発生し工場が全焼いたしました近隣の皆様お客様取引先関係の皆様に多大なご迷惑とご心配をおかけしたことを深く/692785909561189/",
+    "https://www.facebook.com/nakamura.ifuki/posts/中村製作所giga-project鳥獣戯画の置物全五種各17600円税込ブロンズ製ロストワックス精密鋳造の技術を生かした精密な造形の置物です巻物から飛び出してき/867612678745177/",
+    "https://www.facebook.com/nakamurakaban/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村製作所 note 社長",
+   "results": [
+    "https://shachomeikan.jp/industry_article/3481",
+    "https://www.nakamura-ss.co.jp/recruit/message.html",
+    "https://www.nakamura-mfg.com/about/overview/",
+    "https://x.com/yamazoe_t/status/2072217569348710787",
+    "https://www.nakamura-mfg.com/about/message/",
+    "https://note.com/machipro_town/n/n61f23937b628",
+    "https://nakaprin.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村製作所 X 投稿",
+   "results": [
+    "https://x.com/nakamurans",
+    "https://x.com/nakamuraseisaku",
+    "https://www.instagram.com/nakamuraseisakusyo/",
+    "https://www.instagram.com/nakamura_seisakusyo/",
+    "https://linktr.ee/nakamura9311",
+    "https://www.nakamura-mfg.com/",
+    "http://blog.nakamuraseisaku.sub.jp/?eid=1056265"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部17頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部17頁・検索9回）"
+ }
+}

@@ -1,0 +1,1598 @@
+{
+ "name": "Falkonry",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T06:07:09.477463+00:00",
+ "official_url": "https://falkonry.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "本件に関するお問い合わせ先",
+    "value": "【製品・サービスに関するお問い合わせ先】 SCSK株式会社 製造エンジニアリング事業本部 営業推進部  夏目、落藤 電話：03-5859-3003 【報道関係お問い合わせ先】 SCSK株式会社 広報部　栗岡 TEL：03-5166-1150",
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "pass": 3
+   },
+   {
+    "label": "Email:",
+    "value": "Log in to view email",
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Address:",
+    "value": "20286, Vista Ct, Cupertino, CA, 95014",
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "3. Seed Round",
+    "value": "07-Feb-2017 $5.32M $6.66M  Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "12,487,708 $0.000100 $0.04 $0.52 $0.52  $0.52 28.93%",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Most Likely Cause: Air-path or compressor-side disturbance",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MGT1/Combustion_Chamber_Pressure",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anomaly - MGT1/Combustion_Chamber_Pressure",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compressor noise #178544",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(2) Ensure fire suppression readiness - GT anomalies often involve heat or fuel issues.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you stuck with a system that promises autonomy but delivers noise?",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you waiting months for manual data science projects",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conventional approaches rely on individual use cases and",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "data science projects, which makes it nearly impossible",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "no-code/low-code tools, we empower your process and",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A global, digital transformation project will prescribe",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "in disconnected or tactical environments - delivering proven,",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverages a private, deep neural network to economically learn multi-timescale embeddings",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "as well as improve their systems and operations.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry is a great partner to exploit operational data for both operational readiness and design improvements. Their user interface and unique approach to pattern discovery and recognition both at an individual component- and entire system-level enables scaled CBM+ implementations to further the Navy’s sustainment goals.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We could improve the productivity of our cold mill by 1% due to Falkonry’s accurate ability to automatically find the root cause of strip and weld breaks that would provide a $1M benefit to the plant’s production. Falkonry’s AI finds the parameters and patterns that are most relevant to our incidents and no new sensors or new code was required for improving our operations.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry’s highly automated digital system raises analyst productivity by pre-analyzing data. It makes more complex analytical decisions on its own and surfaces new kinds of insights, including issues with data. This approach is sensor- and domain-agnostic. The Falkonry team has been the best so far in our experience with operational and automation data.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See How AI Can Improve Resilience With Your Operations Data.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven $5 - 20M EBIT Lift From Mission-Critical Assets in Heavy Industries",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "2-10% Improvement in Asset Availability and Productivity",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manual Telemetry Interpretation",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate analytics into standard operating procedures",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "causing production loss and requiring root cause",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "$3-$4M per year of lost plant production and",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Frequent production disruptions due to stoppages of",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "the wet grinding process in the mining plant caused",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "$30K per hour lost in production and massive",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "clean up and recovery effort to restore the process",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "entering the process so they can take action",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "quickly to prevent stoppages.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Production & Yield Improvement",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "and lower production throughput due to non-productive time.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Time Series AI Platform provides component behavior",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "in process and machine data, so you can get",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "higher-level alerts and improve your analytics",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "pre-labeling required.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "providing any labels or supervision",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Learn the normal range of behaviors from prior history to",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We could improve the productivity of our cold mill by 1% due to Falkonry’s accurate ability to automatically find the root cause of strip and weld breaks that would provide a $1M benefit to the plant’s production. Falkonry’s AI finds the parameters and patterns that are most relevant to our incidents and no new sensors or new code was required for improving our operations.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry’s highly automated digital system raises analyst productivity by pre-analyzing data. It makes more complex analytical decisions on its own and surfaces new kinds of insights, including issues with data. This approach is sensor- and domain-agnostic. The Falkonry team has been the best so far in our experience with operational and automation data.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See How AI Can Improve Resilience With Your Operations Data.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Capture correct data through early identification of data generation problems",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "station produces nearly half a Trillion sensor data points.",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry Aligned with Navy 2025 Technology Priorities",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Run predictive models on remote platforms with low/no code AI/ML",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized machine learning to minimize prep, labeling and",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "platforms for improving availability and efficiency",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "from HBM Genesis point-on-wave and proprietary phasor sensor data",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "discovery of design problems and component",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Teams face unprecedented challenges due to the sheer volume",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Rapidly complete analysis projects",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Automate much of the machine learning process, allowing",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "No programming or machine learning knowledge needed",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Explanations, confidence scores, and version tracking provide full provenance and deeper understanding of results",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "providing any labels or supervision",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Learn the normal range of behaviors from prior history to",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry is an established Federal contractor with a proven track",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "record of innovation and program success.",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Air-gapped, C2E and on-prem deployment available along with IL4 and IL5 Cloud options",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry is a great partner to exploit operational data for both operational readiness and design improvements. Their user interface and unique approach to pattern discovery and recognition both at an individual component- and entire system-level enables scaled CBM+ implementations to further the Navy’s sustainment goals.",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Energy, Manufacturing, Facilities, Vehicles and Software.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest High-Speed data from PLCs, industrial buses and physics sensors",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Assets Hierarchy",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Power Generation Plant",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used across defense, energy, IT and manufacturing",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "fatigue and blinding operators to subtle, emerging anomalies.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "of thousands) in a modern plant. Falkonry removes the",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world's leading engineering teams.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We could improve the productivity of our cold mill by 1% due to Falkonry’s accurate ability to automatically find the root cause of strip and weld breaks that would provide a $1M benefit to the plant’s production. Falkonry’s AI finds the parameters and patterns that are most relevant to our incidents and no new sensors or new code was required for improving our operations.",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and Industry 4.0",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Iron & Steel",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "$3-$4M per year of lost plant production and",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "the wet grinding process in the mining plant caused",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted across the manufacturing sectors to power digital transformation",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We could improve the productivity of our cold mill by 1% due to Falkonry’s accurate ability to automatically find the root cause of strip and weld breaks that would provide a $1M benefit to the plant’s production. Falkonry’s AI finds the parameters and patterns that are most relevant to our incidents and no new sensors or new code was required for improving our operations.",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "ship requires industrial automation data from",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/industries/observability",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Work side-by-side with industry pioneers on heavy-industrial AI and sophisticated agentic software frameworks.",
+    "url": "https://www.falkonry.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Plant / Site Location Name",
+    "url": "https://www.falkonry.com/industries/lift-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-department & multi-site plant expansion.",
+    "url": "https://www.falkonry.com/industries/lift-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Parquet data. No discussions on plant design or",
+    "url": "https://www.falkonry.com/resources/papers/time-series-ai-for-naval-power-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Falkonry Inc. founded on December 17, 2012, is a profitable Silicon Valley company recognized by Forbes AI 100 and CBInsights AI 50. It sells AI-native time series intelligence tools for situational awareness. These tools, used by both US military and blue chip companies, are built around Falkonry’s patented PatternIQ™ technology.",
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "5 Industrial Way, Suite 2A",
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "IFS Acquires Falkonry To Capitalize On Manufacturing Demands For Greater Automation And Sustainability",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Analytics & Data Management",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Transformation Leaders",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": ", which targets North American and European manufacturers. The third and most recent was of Falkonry on 31",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "It doesn’t hurt that Falkonry’s solution emphasizes prevailing marketing terminology in the industrial asset management solution space, tapping into the dominance of ‘AI-based’, ‘AI-assisted’ and similar language.",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "The Falkonry acquisition, alongside the Ultimo and Poka deals, will allow IFS to help manufacturing firms achieve sustainable plant operations with its comprehensive suite of solutions for enhanced asset performance and production efficiency.",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "For more information on industrial AI analytics, read our report",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Market Overview: Industrial AI Analytics Solutions",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Modern factories and machinery plants are awash in data produced by increasingly complex arrays of sensors that monitor machinery health, efficiency, and more. The average factory produces 1TB of data a day, but only 1% of this data is analyzed and acted upon in real time",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". This limitation results in lost productivity and production yield due to undetected equipment conditions and failures. Unplanned downtime costs industrial manufacturers $50 billion per year",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". Falkonry aims to be a key player in the fourth industrial revolution by helping companies bridge the gaps in their digital transformation.",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "AI and Steel Manufacturing",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Steel casting and milling equipment are long-term, high-capital investments for manufacturers. Because of this, steel manufacturers seek to get as much capacity out of their machines as possible to remain cost competitive. Downtime due to either planned maintenance or equipment failure can cost manufacturers millions of dollars per day",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". Combined, this can save manufacturers millions.",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Source: https://falkonry.com/blog/ai-based-operational-excellence-in-steel-manufacturing/",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "As companies increasingly integrate industrial IoT devices with AI and push towards greater digitization, the PdM market is set to grow rapidly over the coming years. The PdM market is projected to grow from $6.3 billion today to $45.5 billion in 2032 at a 21.9% CAGR",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "As the value of industrial data becomes clearer, customers may gain greater bargaining power over AI/ML providers. Falkonry was able to leverage insights from data collected in the steel industry to develop more sophisticated AI models that predict not only a time to failure but a “time to anything” for equipment ranging from jet engines to generators",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Innovate Manufacturing Processes with cloud and ai",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". https://www.ibm.com/industries/industrial/resources/business-transformation-interactive/scenes/smart-factory/select/details/production-optimization. (n.d.). Retrieved November 30, 2022, from https://www.ibm.com/industries/industrial/resources/business-transformation-interactive/scenes/smart-factory/select/details/production-optimization/",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Council post: Manufacturing without unplanned downtime could become a reality sooner than you think",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". Forbes. Retrieved November 30, 2022, from https://www.forbes.com/sites/forbestechcouncil/2021/02/26/manufacturing-without-unplanned-downtime-could-become-a-reality-sooner-than-you-think/?sh=1d18622d70d1",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "AI-based operational excellence in Steel Manufacturing",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ". Falkonry. Retrieved November 30, 2022, from https://falkonry.com/blog/ai-based-operational-excellence-in-steel-manufacturing/",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "A product reseller acts as a strategic bridge, sourcing goods from manufacturers to deliver them directly to the end-user.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Inventory Acquisition: They purchase at scale from manufacturers, wholesalers, or authorized distributors.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a time-series artificial intelligence platform designed to optimize operational productivity, reliability, and security across industrial and cyber-physical infrastructure.",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Falkonry is Air Force SBIR Phase II awardee and sole-source justified for all Federal agencies",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Software Reseller Model: Guide, Pros & Challenges | CloudEagle.ai",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "A software reseller model allows businesses to purchase software licenses from vendors and sell them to end customers, earning a profit without developing the product.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Resellers earn a profit and often add value through setup, support, and expert guidance. However, they’ll also need to handle customer service and help clients use the software effectively.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Now, you’ll learn more about software reseller models and how to get started the right way to become a reseller.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "A software reseller buys licenses from vendors and sells them to end users, earning profit while adding value through setup, training, and support.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Resellers purchase software (often in bulk), sell it at a markup, and offer post-sale services. Creators benefit by extending reach without building sales teams.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Common models include Direct, Indirect, Tiered, and White Label, each offering different levels of control, branding, and profit-sharing.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "CloudEagle.ai streamlines vendor research, contract negotiation, compliance, and procurement workflows, helping resellers close deals faster and smarter",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "1. What Is a Software Reseller and How Is It Different from a Distributor?",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "software reseller business model",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Value-Added Resellers (VARs)",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": ", on the other hand, operates earlier in the channel. Distributors buy licenses in bulk from software creators and supply them to multiple resellers.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "2. How Does the Software Reseller Business Model Actually Work?",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Resellers buy licenses in bulk or at discounted rates to help vendors expand their market reach.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the sale, a software reseller provides implementation, customization, and system integration.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Resellers earn a margin by selling software at a higher price point than the initial purchase cost.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding the differences between a reseller and a distributor helps clarify roles, revenue models, and customer ownership in the software supply chain.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Acts as an intermediary between the software creator and resellers or retailers.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Buys software in large quantities and sells to resellers or retailers at a discounted rate.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Sells at a fixed rate to resellers, who then mark up for end customers.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Reaches multiple resellers and retailers across the supply chain.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "A large firm supplying software to resellers and retailers.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "3. What’s the Difference Between a Software Reseller, Distributor, and VAR?",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "A product reseller acts as a strategic bridge, sourcing goods from manufacturers to deliver them directly to the end-user.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Here is what actually defines a product reseller:",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "and complexity of data generated by an ever-growing array of",
+    "url": "https://www.falkonry.com/industries/defense",
+    "pass": 1
+   },
+   {
+    "quote": "We only consume white-listed data so you don't have to worry about leakage",
+    "url": "https://www.falkonry.com/industries/observability",
+    "pass": 1
+   },
+   {
+    "quote": "While IFS announced an acquisition of Falkonry, the merger was ultimately not completed.",
+    "url": "https://www.falkonry.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Since July 2022, IFS has completed three high profile acquisitions. The first and largest was the absorption of Europe-focused EAM and CMMS solution provider",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "The Falkonry acquisition, alongside the Ultimo and Poka deals, will allow IFS to help manufacturing firms achieve sustainable plant operations with its comprehensive suite of solutions for enhanced asset performance and production efficiency.",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Modern factories and machinery plants are awash in data produced by increasingly complex arrays of sensors that monitor machinery health, efficiency, and more. The average factory produces 1TB of data a day, but only 1% of this data is analyzed and acted upon in real time",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ", revenue comes from license markups, vendor commissions, and recurring renewals.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding the differences between a reseller and a distributor helps clarify roles, revenue models, and customer ownership in the software supply chain.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Inventory Acquisition: They purchase at scale from manufacturers, wholesalers, or authorized distributors.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Profitability: Revenue is generated through a calculated markup over the initial procurement cost.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": ": Instead of selling software directly to every customer, creators often collaborate with resellers. This approach helps overcome challenges such as language or regional barriers. Resellers are skilled in selling and supporting software, making the process more efficient and effective.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue-share on renewals:",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Bundle implementation, onboarding, and tiered support into priced SKUs. Turn one-time sales into recurring revenue relationships.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Software reselling creates new revenue streams without requiring teams to build or maintain the software themselves.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Each reseller can target a different industry or region. This opens up new revenue streams and broader market access.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "share the cost and risk of customer acquisition",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Employees don’t want to log in to yet another platform just to request software. That’s why CloudEagle.ai",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Employees can request tools or licenses directly in Slack. No need to log into a portal or fill out long forms. Just type a simple command or select from pre-configured options to initiate a request.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "CloudEagle.ai gives employees one place to browse all pre-approved apps by category, team, or use case. They can request access or purchases with a single click and track request status easily. If an app isn’t available, recommended alternatives are shown—no confusion or delays.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Software access delays hurt productivity. CloudEagle.ai removes the wait by giving employees instant access to approved tools based on company policies. Tools like Zoom or Asana are just a click away—no more bottlenecks.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Access levels are pre-configured by role and department, ensuring that employees get the right tools with the right permissions—no more manual provisioning errors.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "With a clear, accessible catalog, employees no longer install rogue tools or bypass IT. This dramatically reduces",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Software resellers earn revenue through vendor commissions, license markups, and value-added services like implementation, support, or renewal management.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, the commission rates can be, especially with recurring revenue from renewals and managed services. Profitability improves when resellers specialize in niche industries or offer consulting.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Software reselling involves partnering with vendors, obtaining licenses, setting pricing, and selling to end customers. You may offer support, billing, or value-added services to improve adoption and increase recurring revenue.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry has 20 total employees.",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   },
+   {
+    "quote": "What is Falkonry’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Falkonry is",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語対応 ×（Hack Osaka 2022商談会では逐次通訳対応）",
+    "url": "https://www.innovation-osaka.jp/hackosaka2022/assets/doc/2022-participants/jp/falkonry-inc-jp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業と連携して、AI主導型のスマートマニュファクチャリングや業務上の意思決定を通じて 、生産稼働",
+    "url": "https://www.innovation-osaka.jp/hackosaka2022/assets/doc/2022-participants/jp/falkonry-inc-jp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事株式会社（本社：東京都中央区、社長執行役員 CEO：兵頭誠之、以下「住友商事」）は、米州住友商事会社傘下のベンチャーキャピタルであるPresidio Ventures, Inc.（本社：米国カリフォルニア州）を通じて、人工知能（以下「AI」）を用いて製造現場を高度化するサービスを提供するFalkonry, Inc.（本社：米国カリフォルニア州、以下「ファルコンリー社」）の第三者割当増資を引き受けました",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/release/2018/group/10330",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事株式会社 広報部 マーケティングコミュニケーションチーム",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/release/2018/group/10330",
+    "pass": 3
+   },
+   {
+    "quote": "SCSK、AIを用いた時系列データ解析ソフトウェア「Falkonry LRS」の販売代理店契約を締結 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社(本社:東京都江東区、代表取締役 社長執行役員 最高執行責任者:谷原 徹、以下SCSK)は、Falkonry社（ファルコンリー社、本社:米国カリフォルニア州、社長:Nikunj Mehta、以下 Falkonry社）と販売代理店契約を締結し、AI（機械学習、Deep Learning）を用いた時系列データの解析ソフトウェア「Falkonry LRS（ファルコンリー エルアールエス）」を10月23日から提供開始します",
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が恋した日本の広告 「SATO 2531」（2025年）",
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "pass": 3
+   },
+   {
+    "quote": "故障予兆検知および品質・生産性向上を目的とした「Falkonry LRS」の販売代理店契約を締結 （2018年10月23日） ｜ SCSK株式会社",
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "pass": 3
+   },
+   {
+    "quote": "故障予兆検知および品質・生産性向上を目的とした「Falkonry LRS」の販売代理店契約を締結",
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "pass": 3
+   },
+   {
+    "quote": "SCSK株式会社 （本社：東京都江東区、代表取締役 社長執行役員 最高執行責任者：谷原 徹、以下SCSK）は、Falkonry社（ファルコンリー社、本社：米国カリフォルニア州、社長：Nikunj Mehta、以下Falkonry社）と販売代理店契約を締結し、AI（機械学習、Deep Learning）を用いた時系列データの解析ソフトウェア「Falkonry LRS（ファルコンリー エルアールエス）」を10月23日から提供開始します",
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "pass": 3
+   },
+   {
+    "quote": "SCSKは、この予知保全を可能とする米国のFalkonry社の時系列データ解析ソリューションを春のITイベント「第28回 Japan IT Week 春 前期」に出展している",
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "「第28回 Japan IT Week 春 前期」のSCSKブースより",
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "SCSKが展示しているのは、同社が昨年10月に販売代理店契約を締結を",
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "NTTデータ東北、西日本新聞社の販売管理システムを刷新",
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "米国におけるベンチャー企業Falkonry, Inc.への出資について | 住友商事株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "pass": 3
+   },
+   {
+    "quote": "住友商事株式会社（本社：東京都中央区、社長執行役員 CEO：兵頭誠之、以下「住友商事」）は、米州住友商事会社傘下のベンチャーキャピタルであるPresidio Ventures, Inc.（本社：米国カリフォルニア州）を通じて、人工知能（以下「AI」）を用いて製造現場を高度化するサービスを提供するFalkonry, Inc.（本社：米国カリフォルニア州、以下「ファルコンリー社」）の第三者割当増資を引き受けました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区大手町2-3-2",
+    "url": "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Time Series AI Platform | Falkonry | Resilient Mission-Critical ... — Time Series AI Platform | Falkonry | Resilient Mission-Critical ... Falkonry https://falkonry.com",
+    "url": "https://falkonry.com/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry Inc. - Osaka Innovation Hub — Falkonry Inc. - Osaka Innovation Hub Osaka Innovation Hub PDF https://www.innovation-osaka.jp > falkonry-inc-jp",
+    "url": "https://www.innovation-osaka.jp/hackosaka2022/assets/doc/2022-participants/jp/falkonry-inc-jp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "米国におけるベンチャー企業 Falkonry , Inc.への出資について — 米国におけるベンチャー企業 Falkonry , Inc.への出資について Sumitomo Corporation https://www.sumitomocorp.com > ... > 2018年",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/release/2018/group/10330",
+    "pass": 3
+   },
+   {
+    "quote": "AIを用いた時系列データ解析ソフトウェア「 Falkonry LRS」の ... — AIを用いた時系列データ解析ソフトウェア「 Falkonry LRS」の ... 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "pass": 3
+   },
+   {
+    "quote": "故障予兆検知および品質・生産性向上を目的とした「 Falkonry ... — 故障予兆検知および品質・生産性向上を目的とした「 Falkonry ... SCSK株式会社 https://www.scsk.jp > news > press > product",
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "pass": 3
+   },
+   {
+    "quote": "時系列データの変化から機械の故障や不良品の発生を察知する ... — 時系列データの変化から機械の故障や不良品の発生を察知する ... マイナビニュース https://news.mynavi.jp > article > 20190412-scskfalkonry",
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "米国におけるベンチャー企業 Falkonry , Inc.への出資について — 米国におけるベンチャー企業 Falkonry , Inc.への出資について PR TIMES https://prtimes.jp > その他",
+    "url": "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry - LinkedIn — Falkonry - LinkedIn LinkedIn https://www.linkedin.com > falkonry",
+    "url": "https://www.linkedin.com/company/falkonry",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry , Inc. - SOSSEC, Inc. — Falkonry , Inc. - SOSSEC, Inc. SOSSEC, Inc. https://sossecinc.com > falkonry-inc",
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry Seller Profile | AWS Marketplace — Falkonry Seller Profile | AWS Marketplace Amazon Web Services https://aws.amazon.com > seller-profile",
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=7075a7c0-da2c-48cf-b194-4815acec925e",
+    "pass": 3
+   },
+   {
+    "quote": "IFS to acquire California-based Falkonry AI — IFS to acquire California-based Falkonry AI Aerospace Manufacturing and Design https://www.aerospacemanufacturinganddesign.com > ...",
+    "url": "https://www.aerospacemanufacturinganddesign.com/news/ifs-acquire-california-based-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and Industry 4.0 - Falkonry — Manufacturing and Industry 4.0 - Falkonry Falkonry https://falkonry.com > manufacturing",
+    "url": "https://falkonry.com/industries/manufacturing.html",
+    "pass": 3
+   },
+   {
+    "quote": "IFS Acquires Falkonry To Capitalize On Manufacturing ... — IFS Acquires Falkonry To Capitalize On Manufacturing ... Verdantix https://www.verdantix.com > blog > i...",
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "pass": 3
+   },
+   {
+    "quote": "Helping Heavy Industry Soar with Falkonry AI — Helping Heavy Industry Soar with Falkonry AI Harvard Business School AI Institute https://aiinstitute.hbs.edu > submission",
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry - 2026 Company Profile, Team, Funding & Competitors — Falkonry - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/falkonry/__We6kvczhzzGNpX3xukuUdThi6lj_Al2TNJLiQLWf74o",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry - Overview, News & Similar companies | ZoomInfo.com — Falkonry - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > falkonr...",
+    "url": "https://www.zoominfo.com/c/falkonry-inc/358644755",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry 2026 Company Profile: Valuation, Funding & Investors — Falkonry 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry - Crunchbase Company Profile & Funding — Falkonry - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > falkonry",
+    "url": "https://www.crunchbase.com/organization/falkonry",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "begins with Google or review websites. That’s slow, fragmented, and doesn’t give you context. CloudEagle.ai solves this by letting you type your business problem in plain English—like \"need a GDPR-compliant email marketing tool\"—and instantly surfacing a shortlist of relevant vendors.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Reach out to peers for input. CloudEagle.ai lets you email your shortlist to internal teams or trusted contacts for validation before making final purchase decisions.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional SaaS procurement is slow and scattered—requests get lost in email chains, approvals are delayed, and compliance checks are skipped. CloudEagle.ai fixes all that by automating and",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "No more scattered email requests. Users can submit SaaS purchase requests via a single intake portal, ensuring every request starts in the right place and follows a standardized process.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": ". Users can raise requests, receive alerts, and tag approvers right in Slack, eliminating email delays and moving procurement forward faster.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Approvals and reminders are sent via Slack notifications. Approvers receive real-time alerts and reminders inside Slack, helping them take timely action without needing to dig through emails.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "The 2023 SaaS report has been sent to your email. Check your promotional or spam folder.",
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Falkonry (@falkonry) / Posts / X IFS has signed a definitive agreement to acquire @Falkonry, an #IndustrialAI software company, focusing on the specialization of automated, high-speed data analysis.",
+    "url": "https://x.com/falkonry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Falkonry - LinkedIn Falkonry - LinkedIn LinkedIn https://www.linkedin.com > falkonry",
+    "url": "https://www.linkedin.com/company/falkonry",
+    "pass": 3
+   },
+   {
+    "quote": "Nikunj Mehta - Founder & CEO at Falkonry | Edge AI for ... Nikunj Mehta - Founder & CEO at Falkonry | Edge AI for ... LinkedIn https://www.linkedin.com > nrmehta",
+    "url": "https://www.linkedin.com/in/nrmehta",
+    "pass": 3
+   },
+   {
+    "quote": "Phagun Baya - Time Series AI Cloud @ Falkonry - LinkedIn Phagun Baya - Time Series AI Cloud @ Falkonry - LinkedIn LinkedIn https://www.linkedin.com > phagunb...",
+    "url": "https://www.linkedin.com/in/phagunbaya",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry | LinkedIn Falkonry | LinkedIn LinkedIn https://jp.linkedin.com > company > falkonry",
+    "url": "https://jp.linkedin.com/company/falkonry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Falkonry | Sunnyvale CA - Facebook Falkonry | Sunnyvale CA - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/falkonry/",
+    "pass": 3
+   },
+   {
+    "quote": "Falkonry and OSIsoft for Wind Turbine Management - Facebook Falkonry and OSIsoft for Wind Turbine Management - Facebook Facebook https://www.facebook.com > ... > Falkonry > Videos",
+    "url": "https://www.facebook.com/falkonry/videos/falkonry-and-osisoft-for-wind-turbine-management/463569750650319/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.falkonry.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/industries/defense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/industries/observability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/industries/lift-calculator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falkonry.com/resources/papers/time-series-ai-for-naval-power-systems",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.falkonry.com/_astro/manufacturing.DipInhnN.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.innovation-osaka.jp/hackosaka2022/assets/doc/2022-participants/jp/falkonry-inc-jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sumitomocorp.com/ja/jp/news/release/2018/group/10330",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/falkonry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sossecinc.com/company/falkonry-inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=7075a7c0-da2c-48cf-b194-4815acec925e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=7075a7c0-da2c-48cf-b194-4815acec925e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aquila360.ai/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/falkonry/__We6kvczhzzGNpX3xukuUdThi6lj_Al2TNJLiQLWf74o",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/falkonry-inc/358644755",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/168367-33",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/falkonry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/falkonry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/falkonry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nrmehta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/phagunbaya",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/falkonry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/falkonry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/falkonry/videos/falkonry-and-osisoft-for-wind-turbine-management/463569750650319/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/falkonry/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Falkonry 日本 導入",
+   "results": [
+    "https://falkonry.com/index.html",
+    "https://www.innovation-osaka.jp/hackosaka2022/assets/doc/2022-participants/jp/falkonry-inc-jp.pdf",
+    "https://www.sumitomocorp.com/ja/jp/news/release/2018/group/10330",
+    "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "https://www.tenjikai.biz/31957",
+    "https://group.nec/global/ja/",
+    "https://www.itmedia.co.jp/enterprise/articles/2310/06/news036.html",
+    "https://www.snowflake.com/accelerate/japan/",
+    "https://www.falkonry.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Falkonry 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.scsk.jp/news/2018/press/product/20181023.html",
+    "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "https://news.mynavi.jp/techplus/article/20190412-scskfalkonry/",
+    "https://prtimes.jp/main/html/rd/p/000000517.000000726.html",
+    "https://aismiley.co.jp/ai_news/smart-factory-japan-2019-report/",
+    "https://www.sumitomocorp.com/ja/jp/news/release/2018",
+    "https://global-startup-expo.com/speakers/",
+    "https://www.scsk.jp/news/2018/index.html",
+    "https://baseconnect.in/companies/d302b684-fe3f-4a3f-a14b-fb5212a3c6cd",
+    "https://www.koaglobal.com/corporate/offices/distributors1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Falkonry Japan",
+   "results": [
+    "https://falkonry.com/index.html",
+    "https://www.linkedin.com/company/falkonry",
+    "https://sossecinc.com/company/falkonry-inc/",
+    "https://aws.amazon.com/marketplace/seller-profile?id=7075a7c0-da2c-48cf-b194-4815acec925e",
+    "https://www.aerospacemanufacturinganddesign.com/news/ifs-acquire-california-based-falkonry-ai/",
+    "https://vimeo.com/falkonry",
+    "https://www.facebook.com/falkonry/",
+    "https://falkonry.com/about-us.html",
+    "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "https://en.wikipedia.org/wiki/Takagari"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Falkonry manufacturing customer case study",
+   "results": [
+    "https://falkonry.com/industries/manufacturing.html",
+    "https://www.verdantix.com/client-portal/blog/ifs-acquires-falkonry-to-capitalize-on-manufacturing-demands-for-greater-automation-and-sustainability",
+    "https://c3.ai/customers",
+    "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "https://www.halcyon.ai/resources/case-studies",
+    "https://info.falkonry.com/blog/interview-with-falkonry-founder-and-ceo-dr-nikunj-mehta",
+    "https://blogs.oracle.com/cloud-infrastructure/falkonry-oracle",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.crunchbase.com/organization/falkonry",
+    "https://www.casestudies.com/company/falkonry"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Falkonry white label OR reseller OR partner program",
+   "results": [
+    "https://falkonry.com/index.html",
+    "https://aws.amazon.com/marketplace/seller-profile?id=7075a7c0-da2c-48cf-b194-4815acec925e",
+    "https://aquila360.ai/reseller-program/",
+    "https://www.cloudeagle.ai/blogs/software-reseller-model",
+    "https://external-mp-channel-partners.s3-us-west-2.amazonaws.com/CPPO+PartnerList+ISVs.pdf",
+    "https://www.fatbit.com/partner-program-engagement-models.html",
+    "https://www.linkedin.com/in/kelly-karr-4a31657",
+    "https://www.softeq.com/forging-the-future-podcast",
+    "https://mms.latinocorporatedirectors.org/members/directory/search_LCDA.php?twocol&org_id=LCDA&B1=X",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Falkonry founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/falkonry/__We6kvczhzzGNpX3xukuUdThi6lj_Al2TNJLiQLWf74o",
+    "https://www.zoominfo.com/c/falkonry-inc/358644755",
+    "https://pitchbook.com/profiles/company/168367-33",
+    "https://www.crunchbase.com/organization/falkonry",
+    "https://www.linkedin.com/company/falkonry",
+    "https://www.enterprisetimes.co.uk/2023/09/01/ifs-acquires-falkonry-for-its-ai-based-time-series-analytics-suite/",
+    "https://falkonry.com/newsroom.html",
+    "https://www.facebook.com/marketwatch/posts/this-ai-startup-has-only-14-employees-and-a-fresh-10-billion-valuation/1459544309379219/",
+    "https://dealroom.co/companies/falkonry/",
+    "https://prospeo.io/c/falkonry-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Falkonry",
+   "results": [
+    "https://note.com/izuku_idea/n/n815eafa9eb87",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/large_egret5093/n/n9c9f15931b02",
+    "https://note.com/suwa1700goshawk/n/nc33ac323b566?hl=en",
+    "https://note.com/falconer/n/nd62b30aaaa77"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Falkonry",
+   "results": [
+    "https://x.com/crick",
+    "https://x.com/darrenroos",
+    "https://x.com/EnriqueOchoaR",
+    "https://x.com/falkonry",
+    "https://x.com/TAFalconry",
+    "https://x.com/FalconryFinance",
+    "https://x.com/FalconryFinance/status/2028339602822692876",
+    "https://x.com/FalconryFinance/status/2121687739494248482",
+    "https://x.com/FalconryFinance/status/2121887970206646298",
+    "https://x.com/FalconryFinance/status/2114433267512557593"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Falkonry",
+   "results": [
+    "https://www.linkedin.com/company/falkonry",
+    "https://www.linkedin.com/in/nrmehta",
+    "https://www.linkedin.com/in/phagunbaya",
+    "https://jp.linkedin.com/company/falkonry",
+    "https://www.linkedin.com/in/dankearns",
+    "https://www.linkedin.com/in/namratakudva",
+    "https://www.linkedin.com/posts/ifs_ifs-to-acquire-falkonry-ai-activity-7103031482838831105-COTq",
+    "https://www.linkedin.com/in/suhasmehta",
+    "https://in.linkedin.com/in/drmayurdoshi",
+    "https://www.linkedin.com/company/falconry"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Falkonry",
+   "results": [
+    "https://www.facebook.com/falkonry/",
+    "https://www.facebook.com/falkonry/videos/falkonry-and-osisoft-for-wind-turbine-management/463569750650319/",
+    "https://www.facebook.com/media/set/?set=a.586740081418258.1073741844.515149425243991&type=1",
+    "https://www.facebook.com/pasadena.now/posts/pasadena-ai-firm-virtualitics-opens-virginia-office-near-its-defense-customers-a/1676397730522318/",
+    "https://www.facebook.com/TheNationalNews/posts/investments-through-alpha-wave-iii-fund-to-target-high-growth-ai-companies/1572594008230351/",
+    "https://www.facebook.com/techcrunch/posts/bag-ventures-announces-close-of-a-113m-fund-i-to-invest-in-all-things-ai/1441873524473177/",
+    "https://www.facebook.com/forbes/posts/former-google-ceo-eric-schmidt-has-spent-the-last-few-months-working-on-an-artif/985586830097974/",
+    "https://www.facebook.com/onlyinbos/posts/boston-based-ai-company-asi-has-raised-325-million-at-a-3-billion-valuation-its/2008920976710872/",
+    "https://www.facebook.com/theceo.in/posts/physical-ai-startup-humyn-labs-has-raised-47-million-in-a-series-a-comprising-26/1617936837028534/",
+    "https://www.facebook.com/AmericanFalconry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Falkonry note 社長",
+   "results": [
+    "https://note.jp/n/n99e8b7430004?hl=en",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://note.com/hacosco/n/n28777c546afb",
+    "https://www.nikkei.com/article/DGXLRSP493787_T21C18A0000000/",
+    "https://www.youtube.com/watch?v=6cz4NR5yvwU",
+    "https://note.com/efalcon_ceo",
+    "https://hello.shiro-shiro.jp/fukunaga-note/",
+    "https://note.com/namakemonoceo",
+    "https://x.com/fladdict/status/1994269133257441397",
+    "https://www.falkonry.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Falkonry X 投稿",
+   "results": [
+    "https://falkonry.com/index.html",
+    "https://www.facebook.com/falkonry/",
+    "https://aiinstitute.hbs.edu/platform-digit/submission/helping-heavy-industry-soar-with-falkonry-ai/",
+    "https://vimeo.com/falkonry",
+    "https://falkonry.com/resources/webinars.html",
+    "https://www.youtube.com/@falkonry8187",
+    "https://www.newsprint.com/companies/falkonry/",
+    "https://x.com/PalantirTech",
+    "https://www.automaticaeinstrumentacion.com/tag/falkonry-ai",
+    "https://x.com/falkonry"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部28頁・検索12回）"
+ }
+}

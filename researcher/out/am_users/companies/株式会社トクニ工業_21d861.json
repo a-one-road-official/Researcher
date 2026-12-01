@@ -1,0 +1,1481 @@
+{
+ "name": "株式会社トクニ工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:33:15.628594+00:00",
+ "official_url": "http://www.tokuni.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "本工場",
+    "value": "1815m2",
+    "url": "http://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "397m2",
+    "url": "http://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "740m2",
+    "url": "http://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "本工場",
+    "value": "1815m2",
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "397m2",
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "740m2",
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "ステンレス板厚1.2ミリの安心、バルコニストのためのキャビネット 材質：ステンレス(SUS430) 仕上げ：焼付塗装（ダークグレーメタリック） サイズ：W770 × H1100 × D500(mm) 重量：53kg 受注 […]",
+    "url": "http://www.tokuni.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス板厚1.2ミリの安心、バルコニストのためのキャビネット 材質：ステンレス(SUS430) 仕上げ：焼付塗装（ダークグレーメタリック） サイズ：W770 × H1100 × D500(mm) 重量：53kg 受注 […]",
+    "url": "http://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ステンレス（SUS304）スチール（SPCC） 板厚 ステンレスの場合 1.0mm 1 […]",
+    "url": "http://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ステンレス（SUS304）スチール（SPCC） 板厚 ステンレスの場合 1. […]",
+    "url": "http://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー加工機はチタン・銅・真鍮も切断することが出来ます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの比重はおよそ鉄の半分と軽いにもかかわらず、強度は鋼に相当します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "複数の部品を同じ材質・板厚ごとに分類し、一枚のシートに集約して加工プログラムを作成します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "複数の部品を選び、必要数を入力しネスティングソフトに掛けると、材質・板厚ごとに分類して加工プログラムを作成してくれます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "加工テーブルは、裏キズ軽減のため、樹脂製の黒いブラシが敷き詰められています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の仕様は、材質や形状や難易度など様々な要素を加味したうえで、金型業社と意見をすり合わせて決定されます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "スチール・ステンレス・アルミ・チタンの溶接に用いられます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "各工程で用いる機械はそれぞれの工程に特化したもので、操作方法や扱える材質・板厚などが異なってきます",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面には三面図・投影図はもとより材質や板厚、表面処理などの記載事項も含まれます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス板厚1.2ミリの安心、バルコニストのためのキャビネット 材質：ステンレス(SUS430) 仕上げ：焼付塗装（ダークグレーメタリック） サイズ：W770 × H1100 × D500(mm) 重量：53kg 受注 […]",
+    "url": "https://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ステンレス（SUS304）スチール（SPCC） 板厚 ステンレスの場合 1.0mm 1 […]",
+    "url": "https://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ステンレス（SUS304）スチール（SPCC） 板厚 ステンレスの場合 1. […]",
+    "url": "https://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "図面・材質・板厚・工程・過去実績から見積時間を短縮",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・単品加工から1000個以上の大量生産まで対応可能",
+    "url": "http://www.tokuni.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工なので複雑な形状、小ロットにも対応します",
+    "url": "http://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "工場の生産ラインなどは、作業内容により仕様が変わってきますので、案件ごとにオーダーメイドの対応になります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "第13回機械要素技術展に出展 テーマ：「\"特注\"対応自信あり」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の流れや人々の嗜好の変化に柔軟に対応し、多品種少量生産に特化した職場環境づくりを心がけています",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "大企業・大きな工場で自動化・省人化が進む中、大量生産ラインから零れ落ちる小ロット品・特注品が少なからず生まれます",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "数量が多い場合は専用金型を作成し、加工することもありますが、少量の場合はベンダーによるFR曲げ加工を行います",
+    "url": "https://www.tokuni.co.jp/work/rbending/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工なので複雑な形状、小ロットにも対応します",
+    "url": "https://www.tokuni.co.jp/work/spacer/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工なので複雑な形状、小ロットにも対応します",
+    "url": "https://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "第13回機械要素技術展に出展 テーマ：「\"特注\"対応自信あり」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "R3 R5 R8 R10 R15 R20 R30 と一通り金型をそろえて対応しています",
+    "url": "http://www.tokuni.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "R3 R5 R8 R10 R15 R20 R30 と一通り金型をそろえて対応しています",
+    "url": "http://www.tokuni.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、自動車鋼板や刃物用鋼板など用途に応じて特殊材なども作られています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また耐食性にも優れているため、医療分野や食料品分野での機器で使われています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "金属の板に、丸形や四角形の専用金型を組み合わせ、打ち抜くことで所定の形に加工します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "ルーレットのような形をしたタレットの中に専用の金型を入れ、タレットを回転させ、ストライカーの位置に来た金型のみを動作させます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "EM3612ZRTはタレット部分もブラシを敷き詰め、加工する金型のみをブラシ上面に浮上させ、加工に使用しない金型に材料がこすれて付くキズの防止を行っています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "EM3612ZRTは金型供給装置（ツールストレージユニット）を併設しています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "通常のタレットパンチプレスはプログラムで使用する金型を、スタッフが一本ずつ手作業でタレットの中にセットして段取り作業を行います",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "丸形は方向関係ないですが、長方形の金型は縦横の方向がありますので、気を遣うところです",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "この金型供給装置は300型の金型を格納し、使用する金型を自動交換します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の段取り時間の短縮とスタッフによる段取りミスの削減に役立っています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "LC2012C1NTは49口の金型タレットステーションと、2Kのレーザー発振器を積んでいます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "複合機の特徴は丸穴など金型で打ち抜いた方が早い部分はタレパンの機能を使い、異形穴や複雑な外周などはレーザーで加工できることです",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "丸形や角型など特定の形状を金型に沿わせて凹凸をつける加工が、成形加工です",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "用途に応じて専用の金型を作成し、使用します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "バーリング加工は板に下穴をあけ切起し用の専用金型で加工することで、板厚の2倍程度のタッピング用の下穴を作成します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "EM3612ZRTは、全てQRコードが刻印されたID金型を使用しています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "ID金型により金型を管理することで、金型使用時にタレットパンチプレスが金型を自動判別し、打ち間違いを防止することが出来ます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "またヒット数、研磨履歴を把握することができ、金型の仕様状態を確認することが出来ます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "金型交換時期などもアナウンスされるようになっています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダーという専用加工機を使うのですが、板厚に合わせて金型を選定し、直線的に折り曲げます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "V形に加工されたダイと呼ばれる金型をワークの下にセットし、V形の中心にセットしたパンチと呼ばれる金型を上にセットし、少しずつ折り曲げていきます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークはパンチとの接地面を支点としてV形の角度（通常の金型は88度）まで曲げられていきます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダー金型の最小V幅は4mmですので、薄い板厚の部品であっても最低3ミリ程度の曲げ長さが必要になります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "シムは、金型パーツなどで組み付ける部品の高さ調整のために使われます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "板をコの字型に曲げる場合、基準面（中心面）から出るフランジ長さは、少なくともどちらか一方は基準面より短くならないと金型に干渉して曲げることが出来ません",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "90度に折り曲げる場合、金型は中間の45度の位置に来ます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "面の長が１：１：１の場合、2回目に曲げる際、1回目に曲げたフランジが金型の中心線にきてしまうのです",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "このような折り曲げ部品の場合、グースネック金型を使います",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "中心部分を逃がしたアヒルの首の様な形の金型で、深曲げの部品を加工します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "pass": 1
+   },
+   {
+    "quote": "加工する部品ごとに専用の金型を作り、上下の金型で材料を挟み押し付けることで、成形したり打ち抜いたりする加工です",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "専用の金型は大きさや加工の難易度にもよりますが、上下の金型や複数の加工工程、強度アップのための熱処理などが必要なため、高額になります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "また専用の金型を作ると形状の変更はできません",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を回収できる生産予定なのか慎重に検討する必要があります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "先に外周をくり抜き、その後、別の金型でブランク材に必要な穴をあけます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの金型にピアス機能とブランク機能を持たせ、一定のピッチで材料を送っていくことで工程の短縮をする金型もあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の仕様は、材質や形状や難易度など様々な要素を加味したうえで、金型業社と意見をすり合わせて決定されます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "上下の金型で材料を挟み押し付けることで、材料を金型の形状に沿わせて成形します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "金型作成には独自のノウハウが必要になってきますので、金型業社の技術力に影響されます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工の場合、板を鋭角に曲げ、更にツブシ専用の金型を使って行います",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス金型という複数の工程を等間隔で並べた金型を作成し、材料が前に押し出されるごとに少しずつ製品になっていきます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス金型は、複数の加工工程で完成品となる為、綿密な設計と金型製造ノウハウが必要になります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "カバーなどの曲げ加工を行う場合、ストレート部分はベンダーで直線曲げを行い、角に大きなＲがある場合や曲線になっている場合などは、その部分だけ専用のプレス金型を作り、2工程に分けて加工することがあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスの金型は金属のブロックを削り出して作られています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、大きな部品を加工しようとすると、金型も大きく、重く、高価になってしまいます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "運悪くプレス金型を廃棄した場合は、精密板金加工で代用することもあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型部門もあり、社内で使う金型の作成・メンテナンスから売り型の作成まで行っていました",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "今では金型1発、レーザー加工数秒で穴をあけることが出来ます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "またロボットアーム式のファイバーレーザー溶接機は、BOX・ケースなどの立ち上がり部分の連続溶接に適しています",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "実績データを数値化し、再現性を容易にすることで、ロボット溶接による安定した品質を提供します",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の作成にも参入するが、数年後に撤退",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型用のテストプレートを切っていたレーザーは、加工分野を、農機具・パネル・カバー・産業用機械部品・照明器具・店舗什器・ディスプレイ台などへと広げていく",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー溶接ロボット FLW3000EN",
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "金型（かながた）を組み合わせてプレスして所定の形に加工します",
+    "url": "http://www.tokuni.co.jp/about-sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "パワープレス加工は、専用のプレス金型を作成し、電子部品や金属金具などを作ります",
+    "url": "http://www.tokuni.co.jp/about-sheet-metal/",
+    "pass": 1
+   },
+   {
+    "quote": "金属の加工も幅広く取引ある会社だけでも、プレス加工業・金型製造業・機械加工業・ワイヤー加工業・パイプ加工業・ヘラ絞り・製缶など多岐にわたっています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アウトドア用品・キャンプ用品、食品機械部品・医療器具部品、避難器具部品、屋外緑化プランター、店舗什器・ティスプレイ、工場設備・生産ライン備品、産業機械部品・パーツ加工、自動車・重機車両向け部品・ブラケット、建築部材など",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療系・食品系などの業界で使われる場合はステンレス製が多く、工業系・塗装ブースなどで使われる場合はスチール製が多い傾向にあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "R3 R5 R8 R10 R15 R20 R30 と一通り金型をそろえて対応しています",
+    "url": "https://www.tokuni.co.jp/work/rbending/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "あまりに薄すぎると材料が軽いため、切断中にアシストガスで製品が吹き飛ばされてしまうことがあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス金型という複数の工程を等間隔で並べた金型を作成し、材料が前に押し出されるごとに少しずつ製品になっていきます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "pass": 1
+   },
+   {
+    "quote": "特に大きい製品を溶接する場合は、仮組・本溶接と工程を分けます",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで参考出品した製品はオリジナル製品としてHPでも紹介しています",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「SLIM PLANTER」が地域中核企業新製品等開発支援事業として採択される",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2021に出展 テーマ「気になる金属製品」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2023に出展 テーマ「金属製オリジナル製品・ＯＫＡＭＯＣＨＩ」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2024に出展 テーマ「金属製オリジナル製品・調度品」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2025に出展 テーマ「金属製オリジナル製品・オマージュ」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2026に出展 テーマ「金属製オリジナル製品・調度品」",
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこうしたものづくりの技術を用いて最良の製品を作ります",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CADの特性を生かした複数パーツでの製品の製作に力を入れています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トクニ工業は金属の板加工を業務の基盤とし、様々な分野の製品を作っています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品のページではスタッフの肩書に「工業クリエイター」とつけて紹介しています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では精密板金加工を業務の中心として様々な製品を作っています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた金属の板加工の技術をいかして、一社一社のクライアントから納得してもらえる製品を提供しています",
+    "url": "http://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりが好き、手に職をつけて燕三条の地で安定した生活を送りたい、アウトドア用品や店舗で使う金属製品の開発に携わりたい、製造業でチャレンジしたい、時代の変化に柔軟に対応していきたい方、歓迎です",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "それらを適宜組み合わせて共に働くメンバーと協力しあいながら製品を作っていきます",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "作業を依頼される際に、抑えるべきポイントを確認し合い、より良い製品ができるように協力しながら作業を進めます",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "トクニ工業は金属の板加工で様々な製品を作る製造業です",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "社内・社外問わず多くの人の手が係ることで製品が作られていきます",
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計図面は、製品を作っていく前段階に あたります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "配管ダクトやホッパーなど角錐・円錐状の製品を作成するとこがあります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "当然、歪みも発生しやすいため、製品の精度によっては歪み取りが必要になる場合もあります",
+    "url": "https://www.tokuni.co.jp/work/thickplatefusing/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこうしたものづくりの技術を用いて最良の製品を作ります",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CADの特性を生かした複数パーツでの製品の製作に力を入れています",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "トクニ工業は金属の板加工を業務の基盤とし、様々な分野の製品を作っています",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品のページではスタッフの肩書に「工業クリエイター」とつけて紹介しています",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では精密板金加工を業務の中心として様々な製品を作っています",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた金属の板加工の技術をいかして、一社一社のクライアントから納得してもらえる製品を提供しています",
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで参考出品した製品はオリジナル製品としてHPでも紹介しています",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「SLIM PLANTER」が地域中核企業新製品等開発支援事業として採択される",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2021に出展 テーマ「気になる金属製品」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2023に出展 テーマ「金属製オリジナル製品・ＯＫＡＭＯＣＨＩ」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2024に出展 テーマ「金属製オリジナル製品・調度品」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2025に出展 テーマ「金属製オリジナル製品・オマージュ」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "燕三条ものづくりメッセ2026に出展 テーマ「金属製オリジナル製品・調度品」",
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこうしたものづくりの技術を用いて最良の製品を作ります",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CADの特性を生かした複数パーツでの製品の製作に力を入れています",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トクニ工業は金属の板加工を業務の基盤とし、様々な分野の製品を作っています",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル製品のページではスタッフの肩書に「工業クリエイター」とつけて紹介しています",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では精密板金加工を業務の中心として様々な製品を作っています",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた金属の板加工の技術をいかして、一社一社のクライアントから納得してもらえる製品を提供しています",
+    "url": "https://www.tokuni.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品 - 株式会社 トクニ工業 新潟県 燕市",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/?all=1",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(1)",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/?all=1",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 トクニ工業 新潟県 燕市",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(1)",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/234335/",
+    "pass": 3
+   },
+   {
+    "quote": "３つのバランスを保った上で最大限の努力を払い、製品を作ります",
+    "url": "https://mono.ipros.com/company/detail/234335/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/234335/",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業は金属の板加工を業務の基盤とし、様々な分野の製品を作っています",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "多くの製品が、取引顧客の上に使用する顧客があり、他の製品とともに組立日程が作られていることもあります",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "製品ごとの材料費・加工時間・外注費・人件費を蓄積",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "工場見学、どの様に金属製品が作られていくかを見ていくことで、ストーリを体感でき、ものづくりへの信頼が生まれてくるのだと思います",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Mail：info（ｱｯﾄ）tokuni.co.jp",
+    "url": "http://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail：info（ｱｯﾄ）tokuni.co.jp",
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "見積、メール、議事録、図面検索、文章作成などにAI",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AP100 レーザーCAM",
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 タレットパンチプレスCAM",
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 レーザータレパン複合機CAM",
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 ジュエリーCAM",
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工機械メーカーアマダ社製の2次元CAD/CAMソフトです",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 CAM",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMとは「Computer Aided Manufacturing」の略で、コンピュータ支援製造という意味になります",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100の展開図データを取り込んで加工軌跡を割り付け、NCのプログラムデータを作成する板金専用のCAMソフトです",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "タレットパンチプレス、レーザー加工機、複合機でそれぞれCAMが分かれていて、加工機に特化した割り付け方法とNCデータの作成を行います",
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 レーザーCAM",
+    "url": "https://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 タレットパンチプレスCAM",
+    "url": "https://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 レーザータレパン複合機CAM",
+    "url": "https://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   },
+   {
+    "quote": "AP100 ジュエリーCAM",
+    "url": "https://www.tokuni.co.jp/company/equipment-list/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TOKUNI - 株式会社トクニ工業 — トクニマーク SUS304t0.5の板を名刺サイズにカットし、イラストレータで作成されたロゴマークをアウトライン化し、切断データに変換しました。 マークの加工は、レーザービームで切り抜くという加工法と、レーザーマーキングで画像を焼き付け […]",
+    "url": "https://www.tokuni.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 トクニ工業 新潟県 燕市 — 高精度な製品試作を1点から開発リスクをできるだけ抑えつつ、実現への手応えを得られます。 図面がなくてもご相談できます 量産前に課題を改善・解決できますものづくりアーカイブを活用精密板金加工のアイデアと技術で、企画イメージを再現します。",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/?all=1",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 トクニ工業 新潟県 燕市 — Jan 25, 2023 · 3D-CADSolidWorksによるモデリングを行っています。 イメージ図・デザイン画からの試作品の作成（金属製ディスプレイ・販売什器・POP・販促器材等）、排水ホッパー・専用機・工場ライン備品の作成。 板金加工技術を基に、店舗什器・陳列棚等、ショップ",
+    "url": "https://ja.nc-net.or.jp/company/72137/product/",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業の製品・サービス一覧｜イプロスものづくり — Jul 17, 2020 · 3つのバランスを保った上で最大限の努力を払い、製品を作ります。 どんなに良いものを作っても予算を大幅にオーバーしたり、納期通りに出来ないようではクライアントに喜んでもらえないばかりか、仕事として成立しません。",
+    "url": "https://mono.ipros.com/company/detail/234335/category/",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業のカタログ一覧 | イプロスものづくり — Jul 17, 2020 · 打ち合わせから、加工・組立まで同一スタッフが担当。 一人一人のスタッフが当事者意識を持ち、仕事に取り組むことでブレのない。 完成度の高い製品が作られていきます。 イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/234335/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社トクニ工業 - TOKUNI — 株式会社 トクニ工業 TOKUNI INDUSTRIES.LTD 経営理念 徳をもって得を 創業 1981年（昭和56年）3月 資本金 2000万円 売上高 4億円 社員数 24人 代表取締役社長 中島隆徳 本社・工場 〒959-0116 新潟県燕市新興野15番28号 Tel：0256-97-4721 Fax：0256-97-6666 Mail：info（ｱｯﾄ）tokuni ...",
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "TOKUNI - 株式会社トクニ工業 — お客様に寄り添ったサービスをご提供いたします。 図面がなくても依頼可能。 プロが最後までサポート precision sheet metal processing 当たり前のことを当たり前に。 トクニ工業はお客様との信頼関係の上でのものづくりに力を入れています。",
+    "url": "https://www.tokuni.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業 | 企業情報 | イプロスものづくり株式会社トクニ工業 | 加工会社ナビ株式会社トクニ工業 | 企業詳細情報 | 燕三条ものづくり企業ナビトクセン工業株式会社株式会社トクニ工業の会社概要・製品情報 | Metoree — Jul 17, 2020 · 金属の板加工を事業の基盤として、様々な業種の方から仕事をいただいています。 加工は主に「プログラム」「ブランク」「曲げ」「熔接」「表面処理」「組立」からなり、「表面処理」を除く5つの工程を社内で行っています。 株式会社トクニ工業の 概要 同社は金属の板加工を基盤とし、精密板金加工を中心に様々な製品を手がけています。 アウトドア用品、食品機械部品、医療器具部品、産業機械部品、自動車部品、建築部材など、幅広い業界のクライアントに対応しています。 企業名 株式会社トクニ工業 （トクニコウギョウ） 企業概要・PR 精密板金、金属加工がメイ",
+    "url": "https://mono.ipros.com/company/detail/234335/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トクニ工業 | 加工会社ナビ — 株式会社トクニ工業の 概要 同社は金属の板加工を基盤とし、精密板金加工を中心に様々な製品を手がけています。 アウトドア用品、食品機械部品、医療器具部品、産業機械部品、自動車部品、建築部材など、幅広い業界のクライアントに対応しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/CW8rvhr4ThYI",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トクニ工業 | 企業詳細情報 | 燕三条ものづくり企業ナビ — 企業名 株式会社トクニ工業 （トクニコウギョウ） 企業概要・PR 精密板金、金属加工がメイン。 レーザー、タレパン、プレスなどによる部品加工から、曲げ、溶接、機械加工による完成品の製作。 電気配線、組立、梱包などまで引き受けます。",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000053/show",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社トクニ工業 - TOKUNI — お問い合わせ ホーム お問い合わせ 当社への試作品依頼、加工技術のご相談、お見積もり依頼等のお問い合わせをお待ちしております。 電話でのお問い合わせか、下記メールフォームにて詳しい内容を書いて送信してください。",
+    "url": "https://www.tokuni.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "tokuni｜note 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人一人が自立した、筋肉質な会社を目指す。 現在1日20件、年間約5000件のプログラムを作り出す。 趣味は読書とランニング。",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "基本姿勢：燕三条の町工場の一例｜tokuniチームだからできたこと：燕三条の町工場の一例｜tokuniAIに聞いてみた、トクニ工業で取り組むことが出来るDXは？工場見学：リアル体験が信頼を生む｜tokuniAIに聞いてみた、DX基本方針：燕三条の町工場の一例｜tokunitokuniの記事一覧｜note（ノート） Dec 13, 2023 · 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人一人が自立した、筋肉質な会社を目指す。 現在1日20件、年間約5000件のプログラムを作り出す。 趣味は読書とランニング。 Nov 3, 2026 · トクニ工業は金属の板を加工して様々な製品を作っています。 金属の板を加工するには主に3つの工程があります。 ・金属の板を展開形状に切断する。 ・展開形状に切り出された板を曲げる。 ",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "AIに聞いてみた、トクニ工業で取り組むことが出来るDXは？ Sep 18, 2026 · 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人一人が自立した、筋肉質な会社を目指す。 現在1日20件、年間約5000件のプログラムを作り出す。 趣味は読書とランニング。",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "工場見学：リアル体験が信頼を生む｜tokuniAIに聞いてみた、DX基本方針：燕三条の町工場の一例｜tokunitokuniの記事一覧｜note（ノート） Jan 21, 2025 · 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人一人が自立した、筋肉質な会社を目指す。 現在1日20件、年間約5000件のプログラムを作り出す。 趣味は読書とランニング。 Sep 22, 2026 · トクニ工業は、多品種少量生産を中心としたものづくりを通じて、お客様の様々な要望に柔軟に対応してきました。 その中で、社員一人ひとりの経験や判断、そして社員同士のコミュニケーションは、当社の重要な強みとなっています。 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "基本姿勢：燕三条の町工場の一例｜tokuni株式会社トクニ工業（新潟県）の会社概要・役員 | Compalyze株式会社トクニ工業 | 企業詳細情報 | 燕三条ものづくり企業ナビ沿革・理念・品質規格 - 株式会社 トクニ工業 新潟県 燕市 Dec 13, 2023 · 製缶工場での見習いの後、1996年父が創業した株式会社トクニ工業入社。 2004年代表取締役社長に就任。 働くスタッフ一人一人が自立した、筋肉質な会社を目指す。 現在1日20件、年間約5000件のプログラムを作り出す。 趣味は読書とランニング。 〒959-0116 新潟県燕市に本社を置く株式会社トクニ工業の企業情報。 株式会社トクニ工業は、新潟県燕三条地域を拠点に、精密板金加工を中核事業とする金属加工メーカーです。 製造業 (鉄鋼・金属)、1981年設立、社会保険被保険者数26名。 代表者 中島隆徳。 企業名 株式会社トクニ",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ランナーズサロン：Podcastのある生活",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "買って良かったもの。タレットパンチプレス：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "チームだからできたこと：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントを検討：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "AIの活用、ホームページ商品事例のページを作ってみた：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "チンギス紀（北方謙三 箸）に見る「組織」のあり方：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "AIとの壁打ち・DX認定への取り組み：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "AIに聞いてみた、DX基本方針：燕三条の町工場の一例",
+    "url": "https://note.com/tokuni",
+    "pass": 3
+   },
+   {
+    "quote": "基本姿勢：燕三条の町工場の一例｜tokuni",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業は金属の板加工を業務の基盤とし、様々な分野の製品を作っています。年間百数十社のクライアントから加工の依頼をいただいています。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは製造業ですので、ものづくりの視点から様々な案件に対して、品質・納期・価格の面でより良くなるよう提案するよう心がけています。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりのパートナー企業として、クライアントをサポートすることに重きをおいています。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "受注した案件に関しては、誠意を持って取り組み、互いに信頼関係を積み重ねていけるよう努めています。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "強みは現場で活躍するスタッフ、機械設備、作業空間としての工場、1981年から続く実績、燕三条地域のものづくりネットワークです。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "取引顧客に対して、親会社子会社、発注先下請け、といった関係性ではなく、あくまでも対等な協力会社であるように努めています。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "我々の持つ強みを生かし、取引顧客のものづくりをサポートする。",
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "pass": 3
+   },
+   {
+    "quote": "AIに聞いてみた、トクニ工業で取り組むことが出来るDXは？｜tokuni",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "AIに聞いてみた、トクニ工業で取り組むことが出来るDXは？",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "トクニ工業の場合、DXは「新しいシステムを入れること」よりも、",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "25人という限られた人員で、今より多くの仕事を処理し、利益を残せる会社に変えること",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省も、中小企業のDXについて「業務効率化」だけでなく、蓄積したデータを使った販路拡大や新商品開発など、事業そのものの変革までをDXと位置づけています。",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "図面・材質・板厚・工程・過去実績から見積時間を短縮",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "受注・納期・設備能力を一元管理し、自動で生産順を組む",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "製品ごとの材料費・加工時間・外注費・人件費を蓄積",
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "pass": 3
+   },
+   {
+    "quote": "工場見学：リアル体験が信頼を生む｜tokuni",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "取引先の方に製造現場を見ていただくことがあります。",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "工場見学をしていただく理由は、「リアル体験が信頼を生む」からです。",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "昨今、ホームページやYouTubeなどで、製造現場を見ることは容易に出来ます。それでも、実際に製造現場に足を踏み入れると、画面越しにみるのとは違った体験をすることが出来ます。",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "・今その時、作っているものを目の当たりにできる",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "・製造スタッフのものづくりに対する姿勢を見ることができる",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "金属板を加工する機械は、金属ブロックを切削加工する機械に比べて、大きくなりがちです。タレットパンチプレスなどは、加工範囲が2500mm×1550mmになる為、テーブルの大きさはおよそ5000mm×3100mmになります。更に駆動部分や金型のラックなどが付随します。フランクの機械には材料の搬入搬出装置なども付随しますので、大きさが際立ってきます。",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   },
+   {
+    "quote": "またワークの工程間移動は主にリフトを使って行われます。そのため、それぞれの機械の前までリフトが入っていけるようなレイアウトになっています。金属加工の製造工場の中では、通路広めの配置になっています。",
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 トクニ工業 - Facebook 株式会社 トクニ工業",
+    "url": "https://www.facebook.com/株式会社-トクニ工業-384282754924331/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook作品名：拡散 制作者：㈱トクニ工業 材料 (素材)：ステンレスのブラン...Hyakunen-Monogatari from Niigata Japan - Facebook作品名：レイヤー 製作者：㈱トクニ工業 中島 隆徳 素材：丸型プレー...燕三条ブランキングアート展 - Blanking Art Festival Executive Comm...株式会社トモクニ | Higashikagawa-shi Kagawa - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. Sep 2, 2015 · 作品名：拡散 制作者：㈱",
+    "url": "https://www.facebook.com/Tokuehomu/",
+    "pass": 3
+   },
+   {
+    "quote": "作品名：拡散 制作者：㈱トクニ工業 材料 (素材)：ステンレスのブラン... Sep 2, 2015 · 作品名：拡散 制作者：㈱トクニ工業 材料 (素材)：ステンレスのブランク材 作品概要：ワークを切り取ったブランク跡から、エネルギーが拡散される様を表現した。 多数個取りされた残材は、何かの模様のように見えてくる。 ...",
+    "url": "https://www.facebook.com/blankingart/posts/作品名拡散制作者トクニ工業材料素材ステンレスのブランク材作品概要ワークを切り取ったブランク跡からエネルギーが拡散される様を表現した多数個取りされた残材は何かの模/1636087503332995/",
+    "pass": 3
+   },
+   {
+    "quote": "Hyakunen-Monogatari from Niigata Japan - Facebook作品名：レイヤー 製作者：㈱トクニ工業 中島 隆徳 素材：丸型プレー...燕三条ブランキングアート展 - Blanking Art Festival Executive Comm...株式会社トモクニ | Higashikagawa-shi Kagawa - Facebook Oct 15, 2026 · 百年物語2026モデル「Paper Made Clipboard」（ 安達紙器工業株式会社 ）が、 2026年度グッドデザイン・ベスト100、 グッドフォーカス賞[技術・伝承デザイン]を受賞い たしました！ 作品名：レイヤー 製作者：㈱トクニ工業 中島 隆徳 素材：丸型プレートの廃材 作品概要：レイヤー、生活環境、教養、感情、体調、興味関心。 私達の日常生活には様々なレイヤーがかけられている",
+    "url": "https://www.facebook.com/hyakunen/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tokuni.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/laser-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/talet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/bender/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/welding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/company/equipment-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/about-sheet-metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/about-sheet-metal/cad/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/rbending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/tokunimark/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/punching/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/spacer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/cutout/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/microfabrication/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/textandillustration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/thickplatefusing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/baring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/company/ceo-message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokuni.co.jp/news/?c=recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/company/equipment-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuni.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/72137/product/?all=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/72137/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/234335/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokin.co.jp/contact/form.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.titankogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuni",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuni/n/n02b85560ec59",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuni/n/n5007a6aea9f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-トクニ工業-384282754924331/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Tokuehomu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/blankingart/posts/作品名拡散制作者トクニ工業材料素材ステンレスのブランク材作品概要ワークを切り取ったブランク跡からエネルギーが拡散される様を表現した多数個取りされた残材は何かの模/1636087503332995/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hyakunen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tokuni",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokuni/n/n72dc87e05f7c",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トクニ工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tokuni.co.jp/",
+    "https://ja.nc-net.or.jp/company/72137/product/?all=1",
+    "https://ja.nc-net.or.jp/company/72137/product/",
+    "https://mono.ipros.com/company/detail/234335/category/",
+    "https://mono.ipros.com/company/detail/234335/catalog/",
+    "https://www.tokuni.co.jp/tokuni_lab/category/product/",
+    "https://www.tokiyoshi.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクニ工業 会社概要 事業内容",
+   "results": [
+    "https://www.tokuni.co.jp/company/overview/",
+    "https://www.tokuni.co.jp/",
+    "https://mono.ipros.com/company/detail/234335/",
+    "https://eigyo-mfg.com/service/navi/company/CW8rvhr4ThYI",
+    "https://webdb.tsjiba.or.jp/main/company/00000053/show",
+    "https://metoree.com/companies/46462/",
+    "https://www.tokusen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクニ工業 お問い合わせ メール",
+   "results": [
+    "https://www.tokuni.co.jp/contact/",
+    "https://www.tokin.co.jp/contact/form.html",
+    "http://www.titankogyo.co.jp/contact/",
+    "https://www.speedpit.com/contact",
+    "https://www.tokuni.co.jp/",
+    "https://www.trinityind.co.jp/inquiry/",
+    "https://www.totani.co.jp/inquiry/form.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トクニ工業",
+   "results": [
+    "https://note.com/tokuni",
+    "https://note.com/tokuni/n/n72dc87e05f7c",
+    "https://note.com/tokuni/n/n02b85560ec59",
+    "https://note.com/tokuni/n/n5007a6aea9f2",
+    "https://note.com/tokuni/all",
+    "https://note.com/tokuni/n/ne47993a9ca24",
+    "https://note.com/tokuni/n/n6556ed6fc8d9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トクニ工業",
+   "results": [
+    "https://x.com/",
+    "https://x.com/yutani1965_k",
+    "https://x.com/yutani1965_k/status/2098215815682379844",
+    "https://x.com/yutani1965_k/status/2047466982333989345",
+    "https://x.com/yutani1965_k/status/2097858763822960720",
+    "https://x.com/yutani1965_k/status/2110930579000787129",
+    "https://x.com/yutani1965_k/status/2066337533240471605"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トクニ工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com トクニ工業",
+   "results": [
+    "https://www.facebook.com/株式会社-トクニ工業-384282754924331/",
+    "https://www.facebook.com/Tokuehomu/",
+    "https://www.facebook.com/blankingart/posts/作品名拡散制作者トクニ工業材料素材ステンレスのブランク材作品概要ワークを切り取ったブランク跡からエネルギーが拡散される様を表現した多数個取りされた残材は何かの模/1636087503332995/",
+    "https://www.facebook.com/hyakunen/",
+    "https://www.facebook.com/blankingart/posts/作品名レイヤー製作者トクニ工業-中島-隆徳素材丸型プレートの廃材作品概要レイヤー生活環境教養感情体調興味関心私達の日常生活には様々なレイヤーがかけられている同じ/1956572197951189/",
+    "https://www.facebook.com/blankingart/photos/作品名レイヤー製作者トクニ工業-中島-隆徳素材丸型プレートの廃材作品概要レイヤー生活環境教養感情体調興味関心私達の日常生活には様々なレイヤーがかけられている同じ/1956572064617869/",
+    "https://www.facebook.com/TOMOKUNISHOP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクニ工業 note 社長",
+   "results": [
+    "https://note.com/tokuni",
+    "https://www.tokuni.co.jp/company/ceo-message/",
+    "https://www.tokuni.co.jp/company/overview/",
+    "https://note.com/tokuni/n/n72dc87e05f7c",
+    "https://compalyze.co.jp/company/7110001016416",
+    "https://webdb.tsjiba.or.jp/main/company/00000053/show",
+    "https://ja.nc-net.or.jp/company/72137/history/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トクニ工業 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部15頁・検索9回）"
+ }
+}

@@ -1,0 +1,1039 @@
+{
+ "name": "Elloe",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial AI Security｜状態なし",
+ "researched_at": "2026-12-01T06:17:33.440513+00:00",
+ "official_url": "https://www.elloe.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "06-Apr-2022 $7M   Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Elloe AI | The Immune System for Enterprise AI",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product is not available in this quantity.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Elloe is the immune system for AI. Prevent hallucinations, bias, and compliance risks in LLMs and GenAI—powered by explainability, live audits, and global standards.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s top enterprises",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Elloe’s toolset powers safe, explainable, and regulation-ready AI across every stage of your workflow—from prompt to output, from sandbox to production.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Plug-and-play guardrails for the EU AI Act, HIPAA, GDPR, and global frameworks—enforced inside your model workflows.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Captures and reuses prior decisions, context, and corrections—so your AI doesn’t forget what it just learned.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Constantly tracks, flags, and logs unsafe behavior across text, voice, and image outputs—customizable to your enterprise risk profile.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Templates, workflows, and production-ready guardrails—live in days, not months.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time enforcement, explainability, and auditability—on-prem, cloud, or edge.",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product is not available in this quantity.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Unlike other AI Platform vendors, Elloe's ai highly configurable platform includes thoughtful consideration for maximizing the efficiency of multiple customer profiles – whether it be a no-code interface for line-of-business and nontechnical users, a low-code interface for developers, or a fully customizable interface for an organization's data scientists and ML engineers.”",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A world class network of partners to enable organizations to deploy, manage, and advance the use of computer vision and AI across their enterprises.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Elloe ai runs on AWS, Microsoft Azure, Google Cloud with deep integration to each provider's infrastructure, data and AI services.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Elloe ai enjoys close relationships with leading system integrators and prime contractors that serve Public Sector clients. Since Elloe ai can handle the entire AI lifecycle, we are able to collaborate at various points in a project as necessary.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology partnerships increase the value customers realize through innovative integrations developed in collaboration between Elloe and world-class technology companies. The program is designed to create complementary platforms, applications, integrations or connectors that help enhance the Elloe AI platform.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Entities that partner with Elloe ai to integrate or resell products, solutions, and services.",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Transform Enterprise Operations with Trusted AI",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Who We Are | Meet the Team Behind Elloe AI – The Future of Enterprise AI",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "Product is not available in this quantity.",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to build the immune system for AI—systems that make AI safe, truthful, and compliant in the real world. We protect against hallucinations, bias, and regulatory failure so AI can be trusted in healthcare, finance, government, and every critical domain.",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "medical errors prevented",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "AI-driven risk protected",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "Every product must solve a real problem and protect real lives.",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "Global Presence, Local Impact",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "With offices in Austin, Nairobi, and London, we serve enterprises worldwide—helping organizations across industries integrate AI seamlessly and responsibly.",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 1
+   },
+   {
+    "quote": "まず、AIの出力（例えば、生成された文章）を「理解」するために、自然言語処理（NLP：Natural Language Processing）という技術が使われます",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "Explore all the different ways for investment products",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、HIPAAやGDPRなどの規制遵守を確保し、意思決定プロセスの透明性を高めるための監査記録も提供します",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "Meta Pledges to Simplify EU User Complaint Process, Avoiding DSA Fines",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "Venice AI Accused of Privacy Violations, Model Substitution, and Compliance Failures",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "South Korea's 28 Virtual Asset Providers Complete Re-Filings as Major Shareholders Face First-Time Regulatory Scrutiny",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "Coinbase CEO Jesse Pollak Advocates 'Slow and Steady' Approach for Tokenized Stocks in US",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "Customers evaluate the quality of Elloe’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Improved customer experience",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "See why customers chose Elloe's products and services. Elloe's customers include",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Booking.com operates as an online travel agency focused on providing hotel booking services and accommodation reservations. The company offers a platf…",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Coca-Cola operates in the beverage industry, primarily known for its carbonated soft drinks. The company offers a range of beverage options and engage…",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Equity Bancshares is a financial institution providing personal and business banking services and mortgage lending. The company offers checking and sa…",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Watermelon provides Voice of the Customer (VoC) solutions in the customer experience technology sector. The company offers tools to capture and visualize customer feedback and benchmark performance against competitors. Watermelon serves various sectors by focusing on customer loyalty and business growth through CX programs. It is based in London, England.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "PolyAI focuses on enterprise artificial intelligence (AI) agents for customer service in various industries. The company provides a platform for creating and managing dialog agents in real-time to handle customer interactions. PolyAI's offerings are applicable in consumer services, financial services, healthcare, and retail. It was founded in 2017 and is based in London, United Kingdom.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "AhaChat develops chatbots for messaging platforms. It provides tools for automating responses to comments and messages, sending bulk messages, and generating marketing quick response (QR) codes. Its services are aimed at businesses focused on online marketing and customer service. It was founded in 2020 and is based in Da Nang, Vietnam.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Qflit AI focuses on artificial intelligence (AI) chatbot development within the technology sector. The company provides a platform for creating AI chatbots using OpenAI's Assistants application programming interface, including a visual builder for integration. The company was founded in 2023 and is based in London, United Kingdom.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "06-Apr-2022",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Larnaca, Cyprus",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Is Elloe AI a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Conversational Marketing Software",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2022",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world’s top enterprises",
+    "url": "https://www.elloe.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Top Brands",
+    "url": "https://www.elloe.ai/resources/partners",
+    "pass": 1
+   },
+   {
+    "quote": "See why customers chose Elloe's products and services. Elloe's customers include",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Elloe AI | The Immune System for Enterprise AI — Elloe is the immune system for AI. Prevent hallucinations, bias, and compliance risks in LLMs and GenAI—powered by explainability, live audits, and global standards.",
+    "url": "https://www.elloe.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼でき... — Elloe AIのシステムは、このAIが生成した情報が「本当に正しいのか？ 」を徹底的にファクトチェックします。 まるで優秀な編集者や検証チームのように、事実の裏付けを多角的に行い、誤った情報や根拠のない主張を検出してくれるんです。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "ElloeのAutoRAGでエンタープライズAI導入のゲームチェンジ — Sep 6, 2024 · そこが ElloeのノーコードAutoRAG 介入します。 私たちは、根本的に簡素化され、信頼性が高く、そして 幻覚なし RAGプラットフォーム。 で、なんと?俺たちがそれを作ったんだ。",
+    "url": "https://jp.linkedin.com/pulse/changing-game-enterprise-ai-adoption-elloes-autorag-owen-sakawa-c2qre?tl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI、Disrupt 2025でAI認証システム発表 | Phemex News — Oct 28, 2025 · Elloe AIは、創設者のオーウェン・サカワ氏の指導のもと、Disrupt 2025で人工知能の信頼性を高める革新的なアプローチを発表しました。 同社は、大規模言語モデルに検証レイヤーを統合することで、AIの「免疫システム」を構築することを目指しています。",
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "pass": 3
+   },
+   {
+    "quote": "Who We Are | Meet the Team Behind Elloe AI – The Future of ... — Our mission is to build the immune system for AI—systems that make AI safe, truthful, and compliant in the real world. We protect against hallucinations, bias, and regulatory failure so AI can be trusted in healthcare, finance, government, and every critical domain. We’re not another AI startup.",
+    "url": "https://www.elloe.ai/who-we-are",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe Customers - CB Insights — The company offers services that focus on measuring customer experiences and providing insights to drive business changes. Their main offerings include real-time reporting technology, customer feedback analysis, and tailored consultancy services.",
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI 2026 Company Profile: Valuation, Funding & Investors ...Elloe Revenue 2022: $525K ARR, $1.6M Valuation - getlatka.comElloe AI – Estimated Net Worth, Growth & Competitor Overview –…Elloe: Company Profile, Funding & InvestorsElloe - Products, Competitors, Financials, Employees ...Elloe Funding History, Valuation and Investors - aVentureElloe AI: Revenue, Competitors, Alternatives - growjo.c",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe Revenue 2022: $525K ARR, $1.6M Valuation - getlatka.com — Aug 10, 2026 · Elloe 2022 revenue: $525K ARR. Valuation: $1.6M. 5 employees. Industry: Sales Engagement Software. Founded 2021. HQ: United States Updated Apr 10, 2025.",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI – Estimated Net Worth, Growth & Competitor Overview –… — Discover Elloe AI's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/elloe-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe: Company Profile, Funding & Investors — 4 days ago · Elloe is an Artificial Intelligence, SaaS and Customer Service company based in Nairobi, Kenya, founded in 2021 by Abhijay V Rao and Owen Sakawa.",
+    "url": "https://www.startuplist.africa/startups/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe - Products, Competitors, Financials, Employees ... — These AI-driven companies aren’t just scrappy upstarts; many have already secured significant backing, with the leading three each raising over $25 million in funding. This new wave of innovators is entering the spotlight with both ambitious technology and serious resources behind them.",
+    "url": "https://www.cbinsights.com/company/elloe",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Acquisitions (1)",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "To view Elloe AI’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI has 15 total employees.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "What is Elloe AI’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Elloe AI is",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe Revenue 2022: $525K",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "revenue & acquisition",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe was acquired by Flo by Saada.",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe's annual revenue was $525K in April 2022, its last figure before Flo by Saada bought it (source not recorded).",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe CEO, founders & employees",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Owen Sakawa founded Elloe in 2021 and led it as CEO. Elloe had 5 employees (April 2022).",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "What was Elloe's revenue?",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Before Flo by Saada bought it, Elloe's annual revenue was",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Elloe have?",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "employees in April 2022.",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/elloe",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AI is becoming safer! A future of trust through the 'immune ... With a system like Elloe AI, AI developers will be able to focus on creative development with more peace of mind. By utilizing it as a tool to ensure safety from the development stage, they will be able to significantly reduce risks after release.",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼でき... Elloe AIのようなシステムがあれば、AI開発者はもっと安心して、創造的な開発に集中できるようになります。 開発段階から安全性を担保するツールとして活用することで、リリース後のリスクを大幅に減らすことができるでしょう。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼できる未来へ｜ARIA",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼できる未来へ",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "元ニュース: Elloe AI wants to be the ‘immune system’ for AI — check it out at Disrupt 2025",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。今日のAIは、私たちの生活を劇的に変える可能性を秘めていますよね。でも同時に、「AIが間違った情報を出すんじゃないか？」「誰かを傷つけるような内容を生成しないか？」「フェイクニュースが蔓延する原因にならないか？」といった不安の声も耳にします。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "そんな「AIとの付き合い方」に頭を悩ませる現代社会において、まさに希望の光となるような、とんでもないニュースが飛び込んできました！",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月28日付けのTechCrunch AIによると、Elloe AIという企業が、AIが生成する情報の「免疫システム」とも言える画期的なシステムを発表したんです。これは、AIの未来を根本から変えるかもしれない、とっても重要な一歩なんですよ。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "一体どんなシステムなのか、なぜこれほど注目されているのか、初心者の方にもわかりやすく、じっくりと深掘りしていきましょう！",
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼できる未来へ｜ARIA",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "AIはもっと安全になる！Elloe AIが目指す「免疫システム」で信頼できる未来へ",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "元ニュース: Elloe AI wants to be the ‘immune system’ for AI — check it out at Disrupt 2025",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。今日のAIは、私たちの生活を劇的に変える可能性を秘めていますよね。でも同時に、「AIが間違った情報を出すんじゃないか？」「誰かを傷つけるような内容を生成しないか？」「フェイクニュースが蔓延する原因にならないか？」といった不安の声も耳にします。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "そんな「AIとの付き合い方」に頭を悩ませる現代社会において、まさに希望の光となるような、とんでもないニュースが飛び込んできました！",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月28日付けのTechCrunch AIによると、Elloe AIという企業が、AIが生成する情報の「免疫システム」とも言える画期的なシステムを発表したんです。これは、AIの未来を根本から変えるかもしれない、とっても重要な一歩なんですよ。",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   },
+   {
+    "quote": "一体どんなシステムなのか、なぜこれほど注目されているのか、初心者の方にもわかりやすく、じっくりと深掘りしていきましょう！",
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Elena Wolff (@elloe_) / X Elena Wolff’s posts @elloe_ hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/elloe_",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI | Immune System for AI on X: \"We are always thrilled ... Elloe AI | Immune System for AI on X: \"We are always thrilled to give your businesses improved solutions. Hit us up and let's chat on how to get you started. #ElloeExperience #socialcommerce #ecommerce #conversationalcommerce\"",
+    "url": "https://x.com/elloe_ai/status/1563768343642996739",
+    "pass": 3
+   },
+   {
+    "quote": "elloe guys .. if want niyo hehe : ) - x.com 𝘴𝘰l (@hhunsol). 280 likes. elloe guys .. if want niyo hehe : )",
+    "url": "https://x.com/hhunsol/status/2039710881257562407",
+    "pass": 3
+   },
+   {
+    "quote": "elloe sino gising ۟ci is seeing bts ! (@liwaykm). 81 likes 20 replies. elloe sino gising",
+    "url": "https://x.com/liwaykm/status/2040790216236216826",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Elloe AI | Immune System for AI - LinkedIn About us Elloe AI is the immune system for AI — the real-time compliance layer making GenAI safe to deploy across regulated industries.",
+    "url": "https://www.linkedin.com/company/elloe-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe AI | Immune System for AI - LinkedIn Elloe AI is the immune system for AI — the real-time compliance layer making GenAI safe to deploy across regulated industries. Trusted by governments, hospitals, and enterprises worldwide, our...",
+    "url": "https://ke.linkedin.com/company/elloe-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Owen Sakawa - Elloe AI | Immune System for AI | LinkedInAnalyn Cruz - Elloe AI | LinkedInelloe jay - -- | LinkedInElloe AI on LinkedIn: #ai #elloeElloe Solomon - -- | LinkedIn Elloe Academy: Bridging the Tech Gap and Empowering Communities As the Founder and CEO of Elloe AI, I am passionate about the transformative power of technology. Karanasan: Elloe AI · Lokasyon: Philippines · 37 koneksyon sa ",
+    "url": "https://www.linkedin.com/in/sakawa",
+    "pass": 3
+   },
+   {
+    "quote": "Analyn Cruz - Elloe AI | LinkedInelloe jay - -- | LinkedInElloe AI on LinkedIn: #ai #elloeElloe Solomon - -- | LinkedIn Karanasan: Elloe AI · Lokasyon: Philippines · 37 koneksyon sa LinkedIn. Tingnan ang profile ni Analyn Cruz sa LinkedIn, isang propesyonal na komunidad na may 1 bilyong miyembro. -- · Experience: Sambuca Restaurant & Wine Bar · Location: NE28 0AA. View elloe jay’s profile on Linke",
+    "url": "https://ph.linkedin.com/in/analyn-cruz-24833694",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Elloe AI | San Francisco CA - FacebookElloe Partners | San Mateo CA - FacebookEloe - FacebookElloe for Partners - FacebookElloe Oracle - FacebookKaty Elloe - FacebookEllø Jan 2, 2026 · Elloe AI, San Francisco. 265 followers. Elloe empowers businesses you turn every chat, call, and message into your competitive edge. 🚀 Jul 19, 2022 · Elloe Partners, San Mateo. 178 likes. Our mission is to empower c",
+    "url": "https://www.facebook.com/elloeai/",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe Partners | San Mateo CA - Facebook Jul 19, 2022 · Elloe Partners, San Mateo. 178 likes. Our mission is to empower customers & brands to build stronger bonds - as if they were friends. Our vision is to...",
+    "url": "https://www.facebook.com/elloe.partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Elloe for Partners - FacebookElloe Oracle - FacebookKaty Elloe - FacebookEllø Elloe for Partners. 5 likes. Creating a world in which all people are welcomed by their favorite brands with the warm familiarity of a friend by building... Jul 25, 2024 · Elloe Oracle. 81 likes. The Elloe Oracle is a community magazine, run by local volunteers. It serves the villages of Peak Hill, Cowbit, Weston and Wes",
+    "url": "https://www.facebook.com/elloeforpartners/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elloe.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elloe.ai/resources/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elloe.ai/who-we-are",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/changing-game-enterprise-ai-adoption-elloes-autorag-owen-sakawa-c2qre?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ELLE_JAPON",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/ellejapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.elle.com/jp/author/221029/elle-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/elloe/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/v3-media-group/case-study/ellie-clothing-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/omnislash-visual/case-study/east-of-ellie-customer-case-study-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/494734-60",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/elloe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/elloe-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startuplist.africa/startups/elloe",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/2wd/n/nde53f021f8f0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/elloe_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/elloe_ai/status/1563768343642996739",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hhunsol/status/2039710881257562407",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/liwaykm/status/2040790216236216826",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/elloe-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ke.linkedin.com/company/elloe-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sakawa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/analyn-cruz-24833694",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elloeai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elloe.partners/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elloeforpartners/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Elloe 日本 導入",
+   "results": [
+    "https://www.elloe.ai/",
+    "https://note.com/2wd/n/nde53f021f8f0",
+    "https://jp.linkedin.com/pulse/changing-game-enterprise-ai-adoption-elloes-autorag-owen-sakawa-c2qre?tl=ja",
+    "https://phemex.com/ja/news/article/elloe-ai-introduces-verification-layer-for-ai-models-at-disrupt-2025-30793",
+    "https://corp.soloel.com/casestudy",
+    "https://vague.style/post/475880",
+    "https://car.watch.impress.co.jp/docs/news/2157829.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ELLE_JAPON",
+    "https://www.elloe.ai/",
+    "https://www.instagram.com/ellejapan/",
+    "https://www.elle.com/jp/author/221029/elle-japan/",
+    "https://www.elloe.ai/who-we-are",
+    "https://www.loewe.com/jpn/ja/home",
+    "https://www.elle.com/jp/",
+    "https://www.elle.com/jp/?page=3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Elloe manufacturing customer case study",
+   "results": [
+    "https://www.cbinsights.com/company/elloe/customers",
+    "https://www.elloe.ai/",
+    "https://www.casestudies.com/company/v3-media-group/case-study/ellie-clothing-customer-case-study",
+    "https://www.casestudies.com/company/omnislash-visual/case-study/east-of-ellie-customer-case-study-2",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.elloe.ai/platform-overview",
+    "https://www.cbinsights.com/company/elloe"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/494734-60",
+    "https://getlatka.com/companies/elloe",
+    "https://compworth.com/company/elloe-ai",
+    "https://www.startuplist.africa/startups/elloe",
+    "https://www.cbinsights.com/company/elloe",
+    "https://aventure.vc/companies/elloe-san-mateo-ca-us/fundraising",
+    "https://growjo.com/company/Elloe_AI",
+    "https://www.crunchbase.com/organization/elloe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com Elloe",
+   "results": [
+    "https://note.com/2wd/n/nde53f021f8f0?hl=en",
+    "https://note.com/2wd/n/nde53f021f8f0",
+    "https://note.com/winracingclub",
+    "https://note.com/dashboard",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Elloe",
+   "results": [
+    "https://x.com/elloe_",
+    "https://x.com/elloe_ai/status/1563768343642996739",
+    "https://x.com/hhunsol/status/2039710881257562407",
+    "https://x.com/liwaykm/status/2040790216236216826",
+    "https://help.x.com/en",
+    "https://x.com/ello_amoroso/status/2103317957224894833",
+    "https://x.com/ello_amoroso/status/2127434100600455358"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Elloe",
+   "results": [
+    "https://www.linkedin.com/company/elloe-inc",
+    "https://ke.linkedin.com/company/elloe-inc",
+    "https://www.linkedin.com/in/sakawa",
+    "https://ph.linkedin.com/in/analyn-cruz-24833694",
+    "https://uk.linkedin.com/in/elloe-jay-b635403a6",
+    "https://in.linkedin.com/posts/elloeai_ai-elloe-activity-7013994964296572928-Pnr_",
+    "https://uk.linkedin.com/in/elloe-solomon-b29b40208"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Elloe",
+   "results": [
+    "https://www.facebook.com/elloeai/",
+    "https://www.facebook.com/elloe.partners/",
+    "https://www.facebook.com/elloe.elo/",
+    "https://www.facebook.com/elloeforpartners/",
+    "https://www.facebook.com/people/Elloe-Oracle/100064821845632/",
+    "https://www.facebook.com/katyelloe/",
+    "https://www.facebook.com/p/Ellø-100076489253021/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Elloe X 投稿",
+   "results": [
+    "https://x.com/Ellie05280429/status/2121413066231521286",
+    "https://x.com/Ellie05280429/status/2105157070517592433",
+    "https://x.com/Ellie05280429/status/2125444218856653196",
+    "https://x.com/Ellie05280429/status/2106655073048920417",
+    "https://x.com/Ellie05280429/status/2104023970655973539",
+    "https://x.com/Ellie05280429/status/2111528421990035461",
+    "https://x.com/Ellie05280429/status/2127405055011905658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

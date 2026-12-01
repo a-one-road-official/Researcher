@@ -1,0 +1,1605 @@
+{
+ "name": "Cartesia",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:47:30.795556+00:00",
+ "official_url": "https://cartesia.ai",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "free plan, TTS, STT, and voice agents | Cartesia",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Addresses",
+    "value": "1234 Market St, Suite 5B → no hallucinations",
+    "url": "https://www.cartesia.ai/customers/retell",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "United States",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$108,000,000",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Staff Product Manager, EliseAI",
+    "url": "https://www.cartesia.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The fastest, most customizable platform for building and shipping enterprise voice agents, powered by our models.",
+    "url": "https://www.cartesia.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The same models and agents across cloud, on-premise, and on-device. Inference runs in-region — keeping you within your latency envelope, data residency obligations, and compliance frameworks.",
+    "url": "https://www.cartesia.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy via regional API endpoints across the globe — ensuring in-region processing, high availability, and the uptime your production systems demand.",
+    "url": "https://www.cartesia.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our founding team met as PhDs at Stanford AI Lab, where we invented State Space Models (SSMs) — a fundamental new primitive for training large-scale foundation models that are higher quality and more efficient.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past four years, we've built the theory behind SSMs and scaled it up to achieve state-of-the-art results in modalities as diverse as text, audio, video, images, and time-series data.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "The biggest wins come from foundational advancements and long-term thinking. We solve problems at the root, articulate the tradeoffs from shortcuts, and invest in infrastructure and process. Progress in AI models is fundamental to progress in AI.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Build to solve problems",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "We're accountable not just for how well we do our work, but for whether we're working on the right problems in the first place. We actively seek out the biggest bottlenecks and solve them. We build with our users in mind, and we work to understand our users and the reality they inhabit.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "We admit what we don't know, and we actively question our assumptions to try to do things better. We're always curious about how we can improve, and we're curious rather than defensive when we disagree. We're honest with others and say what we mean plainly and directly.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "We partner with leading investors in our field. Our backers include top venture capital firms and innovative entrepreneurs with strong product expertise.",
+    "url": "https://www.cartesia.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier research in production with Sonic and Ink.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How India's leading voice AI platform for lending and insurance brings 42% of dropped-off loan applicants back to finish with Cartesia's speed and reliability.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Together AI Chooses Cartesia as Dedicated Model Partner for Enterprise Voice AI",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Cartesia is the Default Voice Provider for Thoughtly’s GTM Agents",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How enterprise sales teams achieve 15x ROI with faster responses and production-ready voice clones on every AI call.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Blue Machines AI and Cartesia Partner to Bring India-Resident, Low-Latency Voice AI Solutions to Indian Enterprises",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Blue Machines partners with Cartesia to deliver India-resident, multilingual voice agents for enterprises in regulated sectors.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bolna Scales Production-Grade Voice AI Across India with Cartesia’s Low-Latency Infrastructure",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bolna handles 500,000+ daily voice calls across Indian languages with Cartesia's low-latency infrastructure. See how they scaled production-grade voice AI.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Retell reports 2-3x faster time to first audio with Cartesia than the next best provider on its platform, with <0.1% error rate at scale.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Replicant Keeps Enterprise Conversations Effortless With Cartesia",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Replicant runs millions of enterprise contact-center conversations on Cartesia's Sonic with 99.99% uptime.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceNow powers secure, real-time enterprise voice agents with Cartesia.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Maven AGI builds real-time enterprise voice agents on Cartesia's platform.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Regal and Cartesia team up to power the future of enterprise customer communication",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Regal brings Cartesia's ringing low-latency, ultra-realistic voices to their enterprise customer communication platform.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Cartesia partners with Rasa to deliver enterprise-grade voice agents",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Rasa has chosen Cartesia as its voice partner, as we meet their enterprise-grade requirements and commitment to excellence.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Tavus launches world's fastest conversational video interface powered by Cartesia",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Arini partners with Cartesia to empower dental practices and bolster revenue",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Arini partner with Cartesia to innovate in the dental practice management space, with plans to expand their AI receptionist technology into new healthcare sectors.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Former Google text‑to-speech product lead partners with Cartesia for business AI phone agents",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Daily launches Daily Bots with Cartesia as Primary Voice Provider",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Daily Bots launches with Cartesia as its primary voice provider.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Vapi chooses Cartesia as their default provider for voice agents",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing: free plan, TTS, STT, and voice agents | Cartesia",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$1 prepaid agents / month",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$5 prepaid agents / month",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$49 prepaid agents / month",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Everything in Pro, plus",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$299 prepaid agents / month",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pick the products you plan to use and the volume you expect — we'll recommend the plan that fits.",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Feature-by-feature across Free, Pro, Startup, and Scale.",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Professional voice cloning",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cartesia-provisioned phone numbers",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Previously $0.06 per minute",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$0.014 per minute when using a Cartesia-provided phone number",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For example, Scale costs $299/month and includes 8M credits plus $299 for voice agents. Free includes $1 for voice agents. Enterprise pricing is custom.",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "At the standard $0.03/minute rate, each plan's prepaid agent dollars cover about:",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How many credits do I need for Pro Voice Cloning?",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Training a Professional Voice Clone is free. Speech from a clone costs 1 credit per character, unless your Enterprise plan says otherwise.",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How many Professional Voice Clones can I have?",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Voice Cloning FAQ",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What happens to my rollover credits if I change my pricing tier?",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every month on your purchase date. A plan bought on March 31 renews on April 30, May 31 and so on.",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What happens if I use more prepaid voice agent dollars than I have in my account?",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can I deploy the models on-premise or in a virtual private cloud?",
+    "url": "https://www.cartesia.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The biggest wins come from foundational advancements and long-term thinking. We solve problems at the root, articulate the tradeoffs from shortcuts, and invest in infrastructure and process. Progress in AI models is fundamental to progress in AI.",
+    "url": "https://www.cartesia.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build to solve problems",
+    "url": "https://www.cartesia.ai/careers",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Arini partners with Cartesia to empower dental practices and bolster revenue",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "toby partners with Cartesia to eliminate language barriers in the workforce",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "toby partners with Cartesia to eliminate language barriers in the workforce, toby is developing cutting-edge technology, starting with an application that provides real time translation on video calls.",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "At Cartesia, we’re committed to advancing voice AI for the enterprise. That’s why we’re proud to integrate Cartesia’s state-of-the-art voice AI technology with new ServiceNow AI Voice Agents, part of the company’s recently announced",
+    "url": "https://www.cartesia.ai/customers/servicenow",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceNow, the AI platform for business transformation, introduced AI Experience, a platform-native, multimodal, and multilingual interface that unites people, data, and workflows. AI Experience allows instant access to voice, text, image, web, and build agents that are deeply connected to any part of the business, delivering content-aware, personalized, and proactive interactions. With",
+    "url": "https://www.cartesia.ai/customers/servicenow",
+    "pass": 1
+   },
+   {
+    "quote": "critical part of that future. Cartesia’s state-space models bring",
+    "url": "https://www.cartesia.ai/customers/servicenow",
+    "pass": 1
+   },
+   {
+    "quote": "For Shriram Finance, Fundamento’s voice agents handle outbound lead engagement campaigns to convert interested customers into fixed deposit holders. Through natural, low-latency conversations powered by Cartesia, the agents have directly facilitated $1.7M+ in fixed deposit conversions — revenue that would have otherwise been lost to funnel abandonment.",
+    "url": "https://www.cartesia.ai/customers/fundamento",
+    "pass": 1
+   },
+   {
+    "quote": "demand. It has become a crucial part of how we bring intelligence and speed to",
+    "url": "https://www.cartesia.ai/customers/maven-agi",
+    "pass": 1
+   },
+   {
+    "quote": "By integrating Cartesia, Forethought ensures its AI agents sound natural and drive meaningful conversations—enhancing engagement, trust, and revenue generation at scale.",
+    "url": "https://www.cartesia.ai/customers/forethought",
+    "pass": 1
+   },
+   {
+    "quote": "By integrating Cartesia, 11x ensures that its digital workers communicate naturally and create meaningful conversations—enhancing engagement, trust, and revenue generation at scale.",
+    "url": "https://www.cartesia.ai/customers/11x",
+    "pass": 1
+   },
+   {
+    "quote": "Rasa is the leading open generative conversational AI platform to build and deliver next-level AI assistants. We work with some of the world’s largest brands to automate conversational experiences. Trusted by startups to Fortune 500 companies, Rasa ensures data privacy, security, and scalability for enterprises of all sizes.",
+    "url": "https://www.cartesia.ai/customers/rasa",
+    "pass": 1
+   },
+   {
+    "quote": "Arini partners with Cartesia to empower dental practices and bolster revenue | Cartesia",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": "Arini partners with Cartesia to empower dental practices and bolster revenue",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": "Developing a reliable system that could recover thousands in revenue per patient call",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": ": Sonic’s lifelike speech, combined with low latency, maintains patient engagement and directly contributes to recovering more revenue for dental practices.",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": "upwards of $5,000 in potential revenue for our practices. We knew we had to",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": "direct part in helping their practices recover thousands in revenue per call.",
+    "url": "https://www.cartesia.ai/customers/arini",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese text to speech converts a written script into spoken audio. You can use it for narration, accessibility, product interfaces, and the spoken responses of a voice agent. Speech generation does not translate the script or decide what an agent should say.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Can I use Japanese text to speech for narration?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Use Sonic to read Japanese scripts for product tutorials, spoken articles, and other narration. Preview a short passage first to check pacing and pronunciation. For longer recordings, continue in Cartesia Playground or generate audio through the API.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Sonic supports streaming speech generation. Set the language code and voice ID in your request. Streaming lets your application begin playback as audio arrives. Check the",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "72 employees",
+    "url": "https://valuerepo.onrender.com/solutions/cartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia is used by Cresta, Daily, Ego, Hello Patient, Quora, Replicant, Retell AI, Thoughtly, Together AI, Accenture. Value: Revenue, Cost, Speed, Productivity, Experience, Risk and compliance, Scale, Capability. Drag nodes, filter types, or expand a node to follow more commonalities.",
+    "url": "https://valuerepo.onrender.com/solutions/cartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cartesia",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cartesia?",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cartesia have?",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The ranking gap shown in Figure 1 at the beginning is by no means a narrow update. A 43-point difference falls into a fairly large category for an Elo rating.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 4. While the top spot in Provider Voices could be confirmed, Sonic-3.6 is not yet listed in Controlled Voice. Source: Artificial Analysis Controlled Voice Leaderboard",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\\begin{array}{|l|l|l|l|}",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Rasa is the leading open generative conversational AI platform to build and deliver next-level AI assistants. We work with some of the world’s largest brands to automate conversational experiences. Trusted by startups to Fortune 500 companies, Rasa ensures data privacy, security, and scalability for enterprises of all sizes.",
+    "url": "https://www.cartesia.ai/customers/rasa",
+    "pass": 1
+   },
+   {
+    "quote": "Rasa’s AI assistants have demonstrated remarkable success, delivering 181% ROI for enterprises and achieving a 60% containment rate - resolving customer issues without human intervention. Trusted by industry leaders like American Express, Adobe, and T-Mobile, Rasa needed a voice partner that could match their enterprise-grade requirements and commitment to excellence.",
+    "url": "https://www.cartesia.ai/customers/rasa",
+    "pass": 1
+   },
+   {
+    "quote": "Cartesia is used by Cresta, Daily, Ego, Hello Patient, Quora, Replicant, Retell AI, Thoughtly, Together AI, Accenture. Value: Revenue, Cost, Speed, Productivity, Experience, Risk and compliance, Scale, Capability. Drag nodes, filter types, or expand a node to follow more commonalities.",
+    "url": "https://valuerepo.onrender.com/solutions/cartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "🔧 IoT Contract Development × Subsidy Utilization to Support Manufacturing",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Labor-saving subsidies, manufacturing subsidies, etc.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "参加投資家: Index Ventures、Lightspeed、A*、Factory、Greycroft、Dell Technologies Capital、Samsung Ventures",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "導入事例 | Cartesia — 注目の導入事例 EliseAI、月間500万件以上の音声通話でパーソナライズと言語の壁のない対応を実現 住宅と医療の分野で月間500万件以上の通話を担うEliseAIが、地域と言語に合わせてCartesiaの声を調整する方法をご紹介します。",
+    "url": "https://www.cartesia.ai/ja/customers",
+    "pass": 3
+   },
+   {
+    "quote": "リアルタイムAIモデルと音声エージェント | Cartesia — Cartesiaはリアルタイム音声AIを開発しています。本番向けの音声エージェント、自然な音声合成、正確な音声認識を44言語で ...",
+    "url": "https://www.cartesia.ai/ja",
+    "pass": 3
+   },
+   {
+    "quote": "音声AIのオンプレミス・オンデバイス導入 | Cartesia — Cartesiaのモデルを自社データセンターや独自のハードウェアで実行。オンプレミスやデバイス上で、データを守りながら高速なオフライン推論を実現します。",
+    "url": "https://www.cartesia.ai/ja/deployments",
+    "pass": 3
+   },
+   {
+    "quote": "Sonic-3.6とInk-2のご紹介 | Cartesia — 導入事例を見る お客様の声（日本語訳） “Cartesiaの状態空間モデルは、企業向けの速度と品質を当社のAI Voice Agentsにもたらします。 企業は、リアルタイムに理解し、行動し、適応する、安全で拡張性のある音声エージェントを導入できるようになります。 ”",
+    "url": "https://www.cartesia.ai/ja/launch",
+    "pass": 3
+   },
+   {
+    "quote": "ブログ | Cartesia — Sep 23, 2026 · Cartesiaで音声AIエージェントをつくる方法 Cartesiaの音声合成Sonicで自然で低レイテンシな音声AIエージェントを開発する手順を、構成から本番導入まで紹介します。",
+    "url": "https://www.cartesia.ai/ja/blog",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Text to Speech: Free AI Voice Generator | Cartesia — Test Japanese pronunciation, concurrent traffic, failure handling, and your target response times. Review data handling, deployment options, and contractual requirements with your team and Cartesia. Validate the complete integration before expanding from a pilot to production. Can I use Japanese text to speech for narration? Yes.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese — Voice Library | Cartesia — Browse Japanese voices in the Cartesia voice library.",
+    "url": "https://play.cartesia.ai/voices?language=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesiaへようこそ - Cartesia Docs — Cartesia のモデルは、音声の自然さと文字起こしの精度で第 1 位にランクされており、精度、レイテンシ、自動的な音声・ターン検出がミッションクリティカルとなる、エンタープライズグレードの会話型音声 AI のために設計されています。",
+    "url": "https://docs.cartesia.ai/ja-jp/get-started/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - NOSIGNER — We developed “CARTESIA,” by turning over concepts of box furniture to make their advanced techniques held by carpenters in Tokushima known, by differentiating them from other production areas. As the brand name means an “orthogonal coordinate system,” CARTESIA is a drawer that can be pulled both vertically and horizontally, in multiple ways at the same time. The first product",
+    "url": "https://nosigner.com/projects/cartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "Customers - Cartesia — Regal and Cartesia team up to power the future of enterprise customer communication Regal brings Cartesia's ringing low-latency, ultra-realistic voices to their enterprise customer communication platform Read story",
+    "url": "https://www.cartesia.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - Customer Case Study — Cartesia partnered with Together AI (Computer Software) to solve key challenges. \"Cartesia - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/together-ai/case-study/cartesia-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia B2B Case Studies & Customer Successes — See how Cartesia solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/cartesia",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - Customer Success Stories & Case Studies | Valuerepo — Discover software solution case studies and value stories from Cartesia on Valuerepo, the only customer value success repository across 1000+ stories and 100+ software solutions.",
+    "url": "https://valuerepo.onrender.com/solutions/cartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "31 Cartesia Case Studies, Success Stories, & Customer Stories — Discover how other companies use Cartesia, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/cartesia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia Revenue, Funding & Valuation - prospeo.ioCartesia - 2026 Company Profile, Funding & Investors | The ...Cartesia 2026 Company Profile: Valuation, Funding & Investors ...Cartesia - 2026 Company Profile, Team, Funding & Competitors ...Cartesia – Performance Metrics & Competitor Intelligence – 2026Cartesia Revenue 2024: $17M - getlatka.comCartesia — company profile, headcount and funding | In",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - 2026 Company Profile, Funding & Investors | The ... — Oct 17, 2026 · Cartesia is a Technology company based in San Francisco (United States) founded in 2023 by Albert Gu, Brandon Yang, Arjun Desai, Karan Goel, and Chris Re. Subquadratic architectures are leveraged to develop AI foundation models. Cartesia has raised $86 million across 2 funding rounds from investors including Kleiner Pe",
+    "url": "https://www.thecompanycheck.com/company/b/cartesia/vukz1rnu638euu56d",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia 2026 Company Profile: Valuation, Funding & Investors ...Cartesia - 2026 Company Profile, Team, Funding & Competitors ...Cartesia – Performance Metrics & Competitor Intelligence – 2026Cartesia Revenue 2024: $17M - getlatka.comCartesia — company profile, headcount and funding | Inven — Cartesia is a Private company. What is Cartesia’s current revenue? The current revenue for Cartesia is . H",
+    "url": "https://pitchbook.com/profiles/company/568890-82",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - 2026 Company Profile, Team, Funding & Competitors ...Cartesia – Performance Metrics & Competitor Intelligence – 2026Cartesia Revenue 2024: $17M - getlatka.comCartesia — company profile, headcount and funding | Inven — Aug 18, 2026 · Cartesia is a series A company based in San Francisco (United States), founded in 2023 by Karan Goel, Albert Gu, Arjun Desai, Brandon Yang and Chris Re. It ",
+    "url": "https://tracxn.com/d/companies/cartesia/__ViCPaxy5xjTcNRZb2Njd3bZbE5VNNFrxFvBA3r6pavM",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia – Performance Metrics & Competitor Intelligence – 2026 — Discover Cartesia's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/cartesia",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese Text to Speech: Free AI Voice Generator | Cartesia",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Free Japanese text to speech that sounds",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "No sign-up. Type your own Japanese script and hear it read aloud, then stream the same voices through the API with first audio in under 90ms.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Hear Japanese in context",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "What to listen for in Japanese speech",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese gallery contrasts a story about Pip with a personal reflection and a software offer. Test the level of formality your application needs using your own Japanese script. Have a fluent reviewer check names and the wording of requests.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Listen to the recorded Japanese examples and select a voice before editing. Choosing another example replaces the script.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Write your Japanese script",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Bring Japanese speech into your product",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Send a script and a voice ID to the API and stream Japanese audio back to your player.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Which voices can I try for Japanese text to speech?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "What is Japanese text to speech?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese text to speech converts a written script into spoken audio. You can use it for narration, accessibility, product interfaces, and the spoken responses of a voice agent. Speech generation does not translate the script or decide what an agent should say.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How do I choose a text-to-speech API for Japanese voice agents?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Compare pronunciation, response time, streaming support, and output formats using the same scripts and playback setup. Include interruptions, short replies, and longer passages from your actual workflow. Have fluent Japanese speakers review the voices before choosing one.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How do I build a voice agent that speaks Japanese?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "What affects latency for Japanese text to speech?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How should I handle numbers, dates, and addresses in Japanese?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How do I integrate Japanese speech into my application?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "What audio format should I use for Japanese speech?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Can I use Japanese speech in IVR and phone systems?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Test Japanese pronunciation, concurrent traffic, failure handling, and your target response times. Review data handling, deployment options, and contractual requirements with your team and Cartesia. Validate the complete integration before expanding from a pilot to production.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Can I use Japanese text to speech for narration?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Use Sonic to read Japanese scripts for product tutorials, spoken articles, and other narration. Preview a short passage first to check pacing and pronunciation. For longer recordings, continue in Cartesia Playground or generate audio through the API.",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How can I try Japanese text to speech?",
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "How should Japanese users approach this?",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(3) Those considering using it in Japanese",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、Cartesiaは15もの言語に対応しており、日本語はもちろんのこと、英語、中国語、スペイン語、フランス語、ドイツ語など、幅広い言語での音声生成が可能です",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、日本語で作成したプレゼンテーション資料のテキストをCartesiaに入力すれば、それを英語の自然な音声で読み上げさせることができ、「日本語で作成したコンテンツを、英語や中国語など、様々な言語の自然な音声で世界中の視聴者に届けられる」ようになります",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "また、多言語対応機能を利用すれば、海外の動画コンテンツを日本語に吹き替えたり、逆に日本語のコンテンツを他の言語に吹き替えたりすることも容易に行えます",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "Name, Description(説明), Language(日本語)の箇所を埋める",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "中国語、日本語、韓国語、ロシア語",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": ".Aiエージェントを手掛けるカスタマークラウドは、日本初となる企業AI脳「LBAI」やAIがAIを進化させる「AI2AI」の概念を提唱し、 数百社におよぶレガシー産業のDX化・AI導入を成功に導いてきました",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "✅ 日本初のLLMO特化サービス「.Ai SEO」でPRを革新",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Verifying Cartesia's new TTS 'Sonic-3.6' through primary ... Aug 28, 2026 · Cartesia 'Sonic-3.6' is an improved version released just three months after Sonic-3.5. It claims support for 44 languages and has reclaimed the top spot on the Artificial Analysis Provider Voices leaderboard, leading the second-place entry by 43 points.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI初心者でもわかる！音声合成AI「Cartesia」で広がる可能性：具体的... Mar 20, 2025 · はじめに：音声合成AIとは？Cartesiaとは何かをわかりやすく解説 音声合成AI、またはText-to-Speech（TTS）と呼ばれる技術は、私たちが普段目にする文字のテキストを、まるで人間が話しているかのような自然な音声に変換する画期的なテクノロジーです 。初期の音声合成は、機械的でどこか ...",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "音声AIのCartesiaでクローン音声を作る方法と感想 Mar 15, 2025 · Cartesiaで作成した音声 先に結論を言うと、作成したクローン音声はものすごく精度が高いというわけではありません。 ただ、5秒ほどの音源でこれくらいの精度が出るというのはすごいと思いました。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "【音声AI革命】Cartesia AI徹底ガイド - State Space Model技術で実現... Cartesia AIは、2023年にスタンフォード大学のAI研究所から生まれた革新的な音声AI企業です。世界最速かつ超リアルな音声生成技術を開発し、リアルタイムの対話AI体験を実現しています。 Karan Goel（カラン・ゴエル）: CEO ...",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Verifying Cartesia's new TTS 'Sonic-3.6' through primary sources: 44-language support, reclaiming the top spot after 3 months, and unverified claims｜アイドリ | AI-Driven Lab",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Verifying Cartesia's new TTS 'Sonic-3.6' through primary sources: 44-language support, reclaiming the top spot after 3 months, and unverified claims",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Target audience for this article",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Primary audience: Readers who are considering implementing or comparing voice AI and TTS (Text-to-Speech) models.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Technical level: Primarily intended for beginners to intermediate users.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Prerequisites: Assumes an understanding of basic TTS (Text-to-Speech) terminology and the general concept of generating audio using APIs.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What you will gain from this article: You will understand what improvements the Cartesia 'Sonic-3.6' model offers and gain the information needed to decide whether to implement it in your product, based on benchmarks and pricing.",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In August 2026, Cartesia released its 'Sonic-3.6' TTS model in beta. This article directly verifies primary sources, including official X posts and the Artificial Analysis leaderboard, to examine the details behind its 44-language support and its reclamation of the top spot in quality. Additionally, we will transparently report on points where the official website has not yet caught up, as well as",
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI初心者でもわかる！音声合成AI「Cartesia」で広がる可能性：具体的な活用事例を紹介｜薬剤師医学生のしょーちゃん",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "AI初心者でもわかる！音声合成AI「Cartesia」で広がる可能性：具体的な活用事例を紹介",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：音声合成AIとは？Cartesiaとは何かをわかりやすく解説",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "音声合成AI、またはText-to-Speech（TTS）と呼ばれる技術は、私たちが普段目にする文字のテキストを、まるで人間が話しているかのような自然な音声に変換する画期的なテクノロジーです 。初期の音声合成は、機械的でどこかぎこちない印象がありましたが、近年の人工知能（AI）と深層学習の進化により、その品質は飛躍的に向上しました。現代の音声合成AIは、言葉の抑揚、感情のニュアンス、そして個々の声の特徴までをも再現することが可能になり、私たちのデジタルライフに新たな可能性をもたらしています。",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも、特に注目を集めているのが「Cartesia」というAIプラットフォームです。Cartesiaは、リアルタイムでの音声生成に特化した最先端のAI技術を提供しており、開発者はこのプラットフォームを利用することで、非常に高速かつ高品質な音声合成機能を様々なアプリケーションに組み込むことができます。特に、Cartesiaが提供する「Sonic」という高性能な音声モデルは、その自然さと応答速度において業界をリードしており、すでに5万人以上の顧客に信頼され、活用されています。",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesiaの魅力は、単にテキストを読み上げるだけでなく、多言語対応、まるで本人の声のようなクローニング機能、そして感情や速度などを細かく調整できるカスタマイズ性にあります。これらの機能によって、AI初心者の方でも、プロフェッショナルな音声コンテンツを驚くほど簡単に作成できるようになるのです。この記事では、Cartesiaの主な機能と、それが私たちの生活や仕事の様々な場面でどのように活用できるのかを、具体的な事例を交えながらわかりやすく解説していきます。",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesiaの主な機能：AI初心者にも理解しやすいように、主要な機能を具体的な例を交えて説明",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesiaは、AI初心者の方でもその高度な機能を容易に活用できるよう、洗練されたインターフェースと分かりやすい操作性を提供しています。ここでは、Cartesiaの主要な機能について、具体的な例を交えながらご紹介します。",
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "pass": 3
+   },
+   {
+    "quote": "音声AIのCartesiaでクローン音声を作る方法と感想｜矢野 哲平@耳で学ぶAI",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "音声AIのCartesiaでクローン音声を作る方法と感想",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": ")です。この記事ではCartesiaという音声AIで自分のクローン音声を作る方法について解説します。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "主にTTSのAIツールです。Text to speechということでテキストから音声を作成できます。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "この後、解説しますが5秒ほどのサンプル音源を提出することで自分の声に似せたAI音声を作成することができます。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "海外の動画を見るとCartesia→カーティジア、と発音しているようです。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "今回はクローン音声の作り方を解説しますが、その他にもいろいろできます。Cartesia CEOの動画で概要が分かります。",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "左サイドバーから\"Instant Clone\"を選択",
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "pass": 3
+   },
+   {
+    "quote": "【音声AI革命】Cartesia AI徹底ガイド - State Space Model技術で実現する超高速リアルタイム音声生成ーーGensparkの解｜木下寛士",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "【音声AI革命】Cartesia AI徹底ガイド - State Space Model技術で実現する超高速リアルタイム音声生成ーーGensparkの解",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia AIは、2023年にスタンフォード大学のAI研究所から生まれた革新的な音声AI企業です。世界最速かつ超リアルな音声生成技術を開発し、リアルタイムの対話AI体験を実現しています。",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": ": CEO・共同創設者（スタンフォード大学博士）",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": ": スタンフォード大学教授・共同創設者（MacArthur \"Genius\"受賞者）",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "リード投資家: Kleiner Perkins",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "参加投資家: Index Ventures、Lightspeed、A*、Factory、Greycroft、Dell Technologies Capital、Samsung Ventures",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   },
+   {
+    "quote": "主要技術：State Space Model（SSM）",
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cartesia (@cartesia) / X Cartesia's Sonic-3.6 ranks #1 among real-time models in Customer Support on both the Voice Arena French 🇫🇷 and German 🇩🇪 TTS Leaderboards. Sonic-3.6 from @cartesia is a real-time TTS model built for enterprise workloads at scale.",
+    "url": "https://x.com/cartesia",
+    "pass": 3
+   },
+   {
+    "quote": "Artesia (@Cartesia_) / X 5 13 Artesia @Cartesia_ Oct 5, 2021 Having a blast with the solo animation mode! (except when I fail to use the note tool properly lol) GIF",
+    "url": "https://x.com/Cartesia_",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia on X: \"Introducing Cartesia Managed Agents: our end ... Introducing Cartesia Managed Agents: our end-to-end voice agent platform for enterprise. #1 on @ArtificialAnlys Speech Agent Arena and @ServiceNow EVA-Bench, built by co-designing our voice models and harness as one system.",
+    "url": "https://x.com/cartesia/status/2115848186950791665",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia (@cartesia_agents) / Posts / X Cartesia (@cartesia_agents) - Posts - The fastest, ultra-realistic voice AI platform. | X (formerly Twitter)",
+    "url": "https://x.com/cartesia_agents",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia (@cartesia) / X Sep 23, 2023 · Cartesia's Sonic-3.6 ranks #1 among real-time models in Customer Support on both the Voice Arena French 🇫🇷 and German 🇩🇪 TTS Leaderboards. Sonic-3.6 from @cartesia is a real-time TTS model built for enterprise workloads at scale.",
+    "url": "https://x.com/cartesia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cartesia - LinkedIn Cartesia | 33,026 followers on LinkedIn. Architecting AI that learns and interacts like humans | Our mission is to architect AI that learns and interacts like humans. Try Sonic and Ink at https ...",
+    "url": "https://www.linkedin.com/company/cartesia-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - LinkedIn Cartesia | 399 followers on LinkedIn. Established in Paris in 2009 and regulated by the AMF (AIFM license GP-13000019), Cartesia stands out as a pure player in European CLO investments. The firm ...",
+    "url": "https://www.linkedin.com/company/cartesia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Conférence Cartesia | Paris - FacebookCartesia - FacebookCartesia - FacebookCartesia Capital | São Paulo SP - FacebookCorrection EDN 2025 :... - Conférence Cartesia - FacebookCartesia Jones - FacebookCartesia Conseil - Facebook Nov 14, 2026 · Conférence Cartesia, Paris. 20,509 followers · 19 talking about this. Conférence Cartesia 易 Préparation aux EDN - ECOS Cours en ligne et en replay Conférenci",
+    "url": "https://www.facebook.com/conferencecartesia/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - Facebook Jul 31, 2026 · With Cartesia, 11x is setting a new standard for AI- driven sales, and together, we’re proving what’s possible when cutting-edge voice technology meets bold innovation.\" Karan Goel, CEO, Cartesia 🚀 Excited to share that Thoughtly Partners with Cartesia to Transform Real-Time Enterprise Communications What sets us apart?",
+    "url": "https://www.facebook.com/p/Cartesia-61570470266623/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia - Facebook Aug 27, 2017 · Cartesia. 262 likes. Classical Electronica Very exciting news! This Sunday I am conducting a very special closing performance at TEDxStKilda! tedxstkilda.com I will be accompanied by a talented vocalist featured on my debut album Joy & Sparks, a brilliant string section consisting of Annabelle Plahuta, Bridgitte Dias & Lewis Reed alongside a moving visual represe",
+    "url": "https://www.facebook.com/cartesianspheres/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartesia Capital | São Paulo SP - Facebook Sep 20, 2025 · Cartesia Capital, São Paulo. 31 followers · 1 was here. A Cartesia Capital é uma gestora independente de Investimentos que oferece oportunidades de investimentos em fundos imobiliários com segurança,...",
+    "url": "https://www.facebook.com/cartesia.capital/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cartesia.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/servicenow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/blue-machines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/retell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/fundamento",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/quora",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/elise-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/captions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/maven-agi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/forethought",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/11x",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/rasa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/arini",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers/goodcall",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cartesia.ai/ja/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja/deployments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja/launch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nokia.com/ja_jp/about-us/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/languages/japanese",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://play.cartesia.ai/voices?language=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://docs.cartesia.ai/ja-jp/get-started/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cartesia.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/together-ai/case-study/cartesia-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cartesia",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://valuerepo.onrender.com/solutions/cartesia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cartesia-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/cartesia/vukz1rnu638euu56d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/568890-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cartesia/__ViCPaxy5xjTcNRZb2Njd3bZbE5VNNFrxFvBA3r6pavM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robothink/n/n023553b99e04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cartesia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Cartesia_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cartesia/status/2115848186950791665",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cartesia_agents",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cartesia-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cartesia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/conferencecartesia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Cartesia-61570470266623/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cartesianspheres/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cartesia.capital/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cartesia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Cartesia_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cartesia 日本 導入",
+   "results": [
+    "https://www.cartesia.ai/ja/customers",
+    "https://www.cartesia.ai/ja",
+    "https://www.cartesia.ai/ja/deployments",
+    "https://www.cartesia.ai/ja/launch",
+    "https://www.cartesia.ai/ja/blog",
+    "https://www.cartesia.ai/ja/languages",
+    "https://www.cartesia.ai/ja/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia Japan",
+   "results": [
+    "https://www.cartesia.ai/ja",
+    "https://www.cartesia.ai/languages/japanese",
+    "https://play.cartesia.ai/voices?language=ja",
+    "https://docs.cartesia.ai/ja-jp/get-started/overview",
+    "https://nosigner.com/projects/cartesia/",
+    "https://yugipedia.com/wiki/Blazing_Cartesia,_the_Virtuous",
+    "https://creati.ai/ja/ai-tools/cartesia-ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia manufacturing customer case study",
+   "results": [
+    "https://www.cartesia.ai/customers",
+    "https://www.casestudies.com/company/together-ai/case-study/cartesia-customer-case-study",
+    "https://www.casestudies.com/company/cartesia",
+    "https://valuerepo.onrender.com/solutions/cartesia/",
+    "https://www.featuredcustomers.com/vendor/cartesia/case-studies",
+    "https://www.cartesian.com/about/client-case-studies/",
+    "https://www.industrialautomationindia.in/articles/cartesian-kinetics-rockwell-automation-warehousing-automation"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.nutanix.com/partners/resellers",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cartesia-revenue",
+    "https://www.thecompanycheck.com/company/b/cartesia/vukz1rnu638euu56d",
+    "https://pitchbook.com/profiles/company/568890-82",
+    "https://tracxn.com/d/companies/cartesia/__ViCPaxy5xjTcNRZb2Njd3bZbE5VNNFrxFvBA3r6pavM",
+    "https://compworth.com/company/cartesia",
+    "https://getlatka.com/companies/cartesia.ai",
+    "https://www.inven.ai/data/companies/cartesia-ai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cartesia",
+   "results": [
+    "https://note.com/ai_driven/n/n0dde10036db5?hl=en",
+    "https://note.com/tommy_0104/n/n7f4b81ba6a58",
+    "https://note.com/robothink/n/n023553b99e04",
+    "https://note.com/hiroshikinoshita/n/nda5c138a0dfb",
+    "https://note.com/robothink/n/n023553b99e04?hl=en",
+    "https://note.com/ai_driven/n/n0dde10036db5",
+    "https://note.com/brave_dahlia938/n/nd558df167cbc?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cartesia",
+   "results": [
+    "https://x.com/cartesia",
+    "https://x.com/Cartesia_",
+    "https://x.com/cartesia/status/2115848186950791665",
+    "https://x.com/cartesia_agents",
+    "https://x.com/Ccc_aaF",
+    "https://x.com/cartesia/status/2115848190474027265",
+    "https://x.com/cartesia/status/2089401199967559932"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cartesia",
+   "results": [
+    "https://www.linkedin.com/company/cartesia-ai",
+    "https://www.linkedin.com/company/cartesia",
+    "https://be.linkedin.com/company/kartesia",
+    "https://uk.linkedin.com/company/kartesia",
+    "https://br.linkedin.com/company/cartesia-capital",
+    "https://it.linkedin.com/company/cartesia-srl",
+    "https://fr.linkedin.com/company/conférence-cartesia"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cartesia",
+   "results": [
+    "https://www.facebook.com/conferencecartesia/",
+    "https://www.facebook.com/p/Cartesia-61570470266623/",
+    "https://www.facebook.com/cartesianspheres/",
+    "https://www.facebook.com/cartesia.capital/",
+    "https://www.facebook.com/conferencecartesia/posts/-correction-edn-2025-préparez-vous-efficacement-pour-les-épreuves-à-venir-téléch/876545541403357/",
+    "https://www.facebook.com/cartesia.jones/",
+    "https://www.facebook.com/Cartesiaconseil/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cartesia.ai/ja/company",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://siliconvalleyinvestclub.com/companies/cartesia/",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartesia X 投稿",
+   "results": [
+    "https://x.com/cartesia",
+    "https://x.com/Cartesia_",
+    "https://www.cartesia.ai/",
+    "https://www.bostonscientific.com/us/en/healthcare-professionals/products/deep-brain-stimulation-dbs-systems/vercise-cartesia-x-and-vercise-cartesia-hx-directional-leads/fp00000495.html",
+    "https://www.cartesia.ai/ja",
+    "https://www.bostonscientific.com/en-EU/medical-specialties/neurological-surgery/deep-brain-stimulation/vercise-cartesia-x-and-hx-directional-leads.html",
+    "https://x-sou.com/ja/u/Fuj1k0_1/2103494525784330570"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部40頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部40頁・検索12回）"
+ }
+}

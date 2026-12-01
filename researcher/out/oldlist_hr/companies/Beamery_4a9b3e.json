@@ -1,0 +1,993 @@
+{
+ "name": "Beamery",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-01T06:50:01.954971+00:00",
+ "official_url": "https://beamery.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue (turnover)",
+    "value": "£31.1M $41.3M",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$173M",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "AIによる職務分解と自動化の定量化プラットフォーム「Beamery」｜HR Tech Roundup 海外のHRテクノロジー最新ニュース｜世界・日本の労働事情コラム｜リクルートワークス研究所",
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "pass": 3
+   },
+   {
+    "quote": "配置転換が頻繁に行われる日本のメンバーシップ型組織において、タスクインテリジェンスは極めて強力な武器となる",
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "pass": 3
+   },
+   {
+    "quote": "労働力不足が深刻化する日本において、人事が担うべき真のミッションは、データ活用による「ワークフォース・リデザイン（労働力の再設計）」を主導することである",
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "pass": 3
+   },
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Operating System）｜Ichiro Shoda @HERP ,inc.",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Operating System）",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "海外サービスと日本のサービスの差分を明確に理解していくこと、そして逆にそこからアイデア・着想を得て日本でも同様のサービスが生まれたらいいなと思っています",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "・日本のTalent Relationship Managementサービスの状況",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本のサービスでもよく見かけるIntercomだったりで実施できるような10段階、5段階様々なFBをリアルタイムにLPだったりイベントページ上で得られる機能",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本と比べて海外のHRTechマーケットは数十倍の大きさ",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "ただSmartHRさんの実例等も含め日本でもこれくらいのサイズになれるポテンシャルは今後期待が十分できると思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではまだまだ技術的な協働も含めたHRTechサービスへの投資は多くはないと思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本のTalent Relationship Managementサービスの状況",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "現状日本においては、潜在候補者との関係性をマネジメントすることで候補者数を最大化しようという考え方がまだまだ一般的ではありません",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "このような状況下だからこそ日本のTRMサービスもまだまだ盛り上がっているとは言い難い状況です",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "背景となる採用や転職への国民の考え方や通念をベースにしたサービスとのしての思想の違いとは別に、Beameryと日本の同様のサービスを比較した上での差分は以下のポイントかと思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "このような機械学習の応用は日本のHRTechサービスではまだまだ実現できているところが少ないと思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本のサービスと欧米のサービスの大きな差分でもある",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "HRTechサービスの活用レベルを考えると欧米ではなくてはならないものであり、日本ではHRTechサービスが普及している段階なのでその差分はある意味当たり前かもしれませんが、連携の豊富さは日本サービスと大きく違うポイントです",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "Beameryを直接日本で展開するにはという視点ではなく、Beameryに学び、日本で同様のサービスを展開する上で重要になってくるであろうポイントをまとめます",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "そのマインドチェンジを起こすにはという視点で記載すると成功事例を創出することを通じたマーケティングをベースに日本で求められる機能開発を進めるという正攻法になっていくかと思いますが、マーケットメイクの手法を記載するのではなくTRMビジネスを展開する上でサービスとして大事にすべきポイントをまとめてみます",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "基本的にSaaSサービスは効率化もしくは独自の成果創出をすることを求められると思いますが、TRMサービスは日本においては新規の労働に当たると思っているので、ここでは採用成果創出をするためのポイントを考えていきます",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本では特にバックオフィスと現場の労働がしっかり区分けされている傾向があると思うので、現場社員にとって採用活動は日常的に意識するものではないかもしれません",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "カレンダーのイベント参加情報等を読み込み、そのタイミングでの通知とか、日本で言うと転職ボリュームが出る4.10月の転職を検討し始める年始、お盆休みの通知とかもあると思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "TRMサービスは潜在層へのアプローチがメインであるため成果が出るまでのリードタイムが長く、日本においてはまだまだ有効な手法だと広く考えられているわけではない",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "自社サービスも含めですがまだまだ日本のHRTechサービスの分析機能のレベルは欧米のそれに匹敵するレベルにはなっていない印象があります",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本での運用を考えるとここはサービスレベルの工夫だけでなく全社会での成果共有や、表彰等に組み込んでいくことも考えてみてもいいかもしれません",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "日本でどのようにサービス開発を進めていくかを考える上でこんなにも学びがあるものはないので、今後も継続的にレポートしていきたいと思います",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "3. Pricing",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "HERP Profession（事業・業務）",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "Broadcast Media Production and Distribution",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise (1001+)",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A&D Company drives 123 event attendees and 7 hires with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Entrepreneur First boosts email reply rates 133% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Shop Direct builds a 13,000+ candidate tech talent community with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Grab boosts candidate engagement 40% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Delphic Digital cuts time to hire by 64% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Global Ecommerce Retailer boosts candidate pipeline 58% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Circles.Life boosts candidate satisfaction 288% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Jabil modernizes talent acquisition with Beamery to improve sourcing and candidate engagement",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Salesforce reduces time to hire by 11 days with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery is privately held, so there is no Beamery stock to buy. Investors valued it at $1B.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2017",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "No. Beamery is a private company, so its shares aren't traded on a stock exchange.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Candidate Relationship Management Software",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Talent Acquisition Suites Software",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SAP と Beamery で AI を活用してスキルギャップをすばやく解消 — Oct 13, 2025 · SAP SuccessFactors と Beamery 社は、AI を活用した人材インテリジェンスソフトウェアと労働市場に関するインサイトを活用して、タレントマネジメント戦略を強化しています。 その方法をご覧ください。",
+    "url": "https://www.sap.com/japan/blogs/sap-successfactors-beamery",
+    "pass": 3
+   },
+   {
+    "quote": "AIによる職務分解と自動化の定量化プラットフォーム「Beamery」｜HR T... — Feb 27, 2026 · 余剰リソースをどの職務へ再配置すべきか。 Beameryは、個々の従業員のスキルセットと各職務との親和性を解析し、客観的な「フィットスコア」として可視化する。 特徴的なのは、新しい職務に必要なトレーニング期間までを定量化する点である。",
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "pass": 3
+   },
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Oper... — Aug 26, 2021 · 日本で展開する上でのポイント Beameryを直接日本で展開するにはという視点ではなく、Beameryに学び、日本で同様のサービスを展開する上で重要になってくるであろうポイントをまとめます。",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Powered Workforce Transformation Platform | Beamery — Since we’ve adopted Beamery, it’s been a real game changer. We’ve seen a 700% increase in military job seekers from before using Beamery to now. We are seeing an increase in communications and interest, and Beamery is helping us to scale and communicate effectively.",
+    "url": "https://beamery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年版 Beamery代替ツール12選：タレントCRMと採用マーケティングプ... — Sep 9, 2026 · \"2026年のBeamery代替ツール12製品を比較。 Phenom、Eightfold、iCIMS、Reworkを含め、確認済みの料金と規模別の適合性を率直に解説します。 \"",
+    "url": "https://resources.rework.com/ja/tools/recruiting-ats/best-beamery-alternatives",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Powered Workforce Transformation Platform | Beamery — Discover Beamery’s AI-powered Workforce Transformation Platform. Align talent strategy, boost development, and unlock smarter workforce planning.",
+    "url": "https://beamery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Beamery — We are fortunate to have some of the brightest minds working at Beamery – committed to our mission to create equal access to work, and putting skills at the heart of talent management.",
+    "url": "https://beamery.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery Ltd | Beamery AI Workforce Transformation - sap.com — Beamery uses AI to connect roles, tasks, and skills – helping enterprise companies supercharge hiring, mobility, and workforce transformation. Find the talent you need to close skills gaps. Make faster, smarter talent decisions.",
+    "url": "https://www.sap.com/japan/products/hcm/partners/beamery-ltd-beamery-ai-workforce-transformation.html",
+    "pass": 3
+   },
+   {
+    "quote": "AIによる職務分解と自動化の定量化プラットフォーム「Beamery」 — Feb 27, 2026 · Beameryの強みは、個人単位の「数時間の余力」をチームや部署、さらには全社規模で合算し、AI導入のインパクトを全社的視点でシミュレーションできる点にある。 「組織全体で特定の共通タスクの60％を自動化することで、年間1400時間の創出と5万ドルのコスト削減が見込める」といった、投資対効果（ROI）の具体的な予測値を提示する。 余剰リソースをどの職務へ再配置すべきか。 Beameryは、個々の従業員のスキルセットと各職務との親和性を解析し、客観的な「フィットスコア」として可視化する。 特徴的なのは、新しい職務に必要なトレーニング期間までを定量化する点である。",
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery | LinkedIn — By connecting skills and task intelligence to real-time workforce data, Beamery’s agentic talent advisor enables businesses to hire, redeploy, and reskill talent – and adapt to change with...",
+    "url": "https://jp.linkedin.com/company/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Beamery — Discover how Beamery can help you solve your talent challenges. Book a demo request now.",
+    "url": "https://beamery.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Beamery — We've significantly increased the number of candidates within our Beamery talent pools globally and we are working towards reducing our time to hire by 30%. This reduction translates for us here at Hilti to an estimated savings of 240 million Swiss francs.",
+    "url": "https://beamery.com/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - Customer Case Study — Beamery (Computer Software) partnered with CloudMasonry (Information Technology and Services) to solve key challenges. \"Beamery - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/cloudmasonry/case-study/beamery-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "48 Beamery Case Studies, Success Stories, & Customer StoriesBeamery Beamery AI talent platform: sourced case studiesCase Study: Large Technology Company achieves a 91% increase ...Beamery Case Studies & Customer Success | Cuspera — Beamery has a 4.8/5 star rating. Learn what their customers think, get 48 free case studies and more. Customer case studies that used Beamery Beamery AI talent platform",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery Beamery AI talent platform: sourced case studies — Customer case studies that used Beamery Beamery AI talent platform, documented from their original published sources.",
+    "url": "https://www.casestudydesk.com/product/beamery-beamery-ai-talent-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - Wikipedia — In June 2016, Beamery raised US$2 million in seed funding from Edenred Capital Partners and Grupa Pracuj. The company said the funding would be used for product development and expansion in the United States.",
+    "url": "https://en.wikipedia.org/wiki/Beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery Revenue 2026: $41.3M, $1B Valuation - LATKA — Nov 20, 2026 · Beamery 2026 revenue: $41.3M (down from $44.5M in 2025). Valuation: $1B. Total funding: $173M across 4 rounds. 241 employees. Updated Nov 20, 2026.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - 2026 Company Profile, Team, Funding & Competitors ...Beamery 2026 Company Profile: Valuation, Funding & Investors ...Beamery – Performance Metrics & Competitor Intelligence – 2026Beamery - Overview, News & Similar companies | ZoomInfo.comBeamery Information - RocketReachBeamery - Wikipedia — Feb 7, 2026 · Beamery has raised $223M in funding from investors like Ontario Teachers' Pension P",
+    "url": "https://tracxn.com/d/companies/beamery/__RbEJXSPbX-x6tzTrs94g87K8ALw3_j2M_xp3GdSxVfE",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery 2026 Company Profile: Valuation, Funding & Investors ...Beamery – Performance Metrics & Competitor Intelligence – 2026Beamery - Overview, News & Similar companies | ZoomInfo.comBeamery Information - RocketReachBeamery - Wikipedia — Information on valuation, funding, cap tables, investors, and executives for Beamery. Use the PitchBook Platform to explore the full profile. Beamery has comple",
+    "url": "https://pitchbook.com/profiles/company/87979-15",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery – Performance Metrics & Competitor Intelligence – 2026 — Beamery has completed 3 funding rounds, raising $223.1M in total. With 204 employees generating $432.4K in revenue per person, the company shows strong productivity metrics.",
+    "url": "https://compworth.com/company/beamery",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Appliances, Electrical, and Electronics Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Equipment Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Jabil modernizes talent acquisition with Beamery to improve sourcing and candidate engagement",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery Revenue 2026: $41.3M, $1B Valuation",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery's annual revenue was $41.3M in January 2026 (UK Companies House; converted from pounds).",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "All 9 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Filed revenue, fiscal year ending Jan 2026: $41.3M (source:",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "). Beamery's group accounts for that year report revenue of £31.1M, down 11% from £34.9M the year before; they were filed in November 2026.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery competes most directly with Greenhouse and SmartRecruiters. It is the smallest of the three by revenue.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery CEO, founders & employees",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Abakar Saidov founded Beamery in 2014 and runs it as CEO. Beamery has 241 employees (November 2025, LinkedIn), down from 332 a year earlier.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "What is Beamery's revenue?",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery's annual revenue was",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Beamery have?",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Talent Acquisition Suites Software",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/beamery",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Entrepreneur First boosts email reply rates 133% with Beamery",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Oper... Aug 26, 2021 · 日本と比べて海外のHRTechマーケットは数十倍の大きさ。 Beameryの評価額も800~900億円とHRTech単体サービスの会社としてはとても高い評価です。 ただSmartHRさんの実例等も含め日本でもこれくらいのサイズになれるポテンシャルは今後期待が十分できると思います。",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Operating System）｜Ichiro Shoda @HERP ,inc.",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "海外HRTechサービスから日本での機会を考える - Beamery（Talent Operating System）",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "Ichiro Shoda @HERP ,inc.",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "個人的に記事を流し読むだけになっていた海外のHRTechサービスについてブログで書き綴っていこうと思います。海外サービスと日本のサービスの差分を明確に理解していくこと、そして逆にそこからアイデア・着想を得て日本でも同様のサービスが生まれたらいいなと思っています。第一回はいわゆるタレントプールであり、直近コロナ禍で爆伸びしていると言われる、ロンドンをベースに世界展開する",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "※文中に出てくる潜在候補者とは、喫緊転職を検討しているわけではないが、当該企業にとっては将来魅力的な候補者になり得る、採用したいと考えている人のこと、タレントも同義で扱っています。対して顕在候補者とは転職活動を行なっている候補者のことを指しています。",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "<想定している読者（こんな方に読んで欲しい）>",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "・HRTechサービスの提供をしている会社で働いている、働きたいと思っている",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   },
+   {
+    "quote": "<アジェンダ（今後同じアジェンダを想定）>",
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "In our latest #TalentIndex report, we asked 7,504 office ... Beamery (@BeameryHQ). In our latest #TalentIndex report, we asked 7,504 office-based workers from the UK, USA, and Australia about their feelings towards their workplace, employer, and work in general.",
+    "url": "https://x.com/BeameryHQ/status/1554814437017657347",
+    "pass": 3
+   },
+   {
+    "quote": "The Seventh Edition of our #TalentIndex report is here! We ... Beamery (@BeameryHQ). 158 views. The Seventh Edition of our #TalentIndex report is here! 🎉 We spoke to over 6,000 workers about their employers, the job market, and the world of work in general.",
+    "url": "https://x.com/BeameryHQ/status/1625472450342404098",
+    "pass": 3
+   },
+   {
+    "quote": "Kevin Harrison (@talentologist) / Posts / X Kevin Harrison (@talentologist) - Posts - Global Account Executive at Beamery, software for companies that put talent first | X (formerly Twitter)",
+    "url": "https://x.com/talentologist",
+    "pass": 3
+   },
+   {
+    "quote": "@BeameryHQ | X The latest posts from @BeameryHQ",
+    "url": "https://x.com/BeameryHQ",
+    "pass": 3
+   },
+   {
+    "quote": "Katie Alexandria (@Katie_Beamery) / X Change is the only constant in life; be a game changer! Proud member of the #beamteam Check out how we’re changing recruiting @ beamery.com",
+    "url": "https://x.com/Katie_Beamery",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Beamery - LinkedIn By connecting skills and task intelligence to real-time workforce data, Beamery’s agentic talent advisor enables businesses to hire, redeploy, and reskill talent – and adapt to change with ...",
+    "url": "https://www.linkedin.com/company/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - LinkedIn By connecting skills and task intelligence to real-time workforce data, Beamery’s agentic talent advisor enables businesses to hire, redeploy, and reskill talent – and adapt to change with...",
+    "url": "https://uk.linkedin.com/company/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - LinkedIn With Beamery you have access to a single platform that delivers AI-driven business insights to unlock better human experiences, skills and potential across every department within a global...",
+    "url": "https://sg.linkedin.com/products/beamery",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery | LinkedIn By connecting skills and task intelligence to real-time workforce data, Beamery’s agentic talent advisor enables businesses to hire, redeploy, and reskill talent – and adapt to change with...",
+    "url": "https://de.linkedin.com/company/beamery",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Beamery - FacebookThe Beamery | Zionsville IN - FacebookFacebook#TimberFraming#ReclaimedWoodProjects#EcoFriendlyBuilding# ...Beamery - What happens when Beamery goes full old-school ...Beamery - BIG NEWS! We are launching a ... - FacebookWhat makes Beamery a great place to work?... - Facebook Jul 31, 2025 · At Beamery, I can leverage my problem-solving and sales skills while also growing as a lead",
+    "url": "https://www.facebook.com/beameryhq/",
+    "pass": 3
+   },
+   {
+    "quote": "The Beamery | Zionsville IN - Facebook Aug 26, 2011 · The Beamery, Zionsville. 234 likes · 14 were here. Home Improvement",
+    "url": "https://www.facebook.com/people/The-Beamery/100068011300731/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook#TimberFraming#ReclaimedWoodProjects#EcoFriendlyBuilding# ...Beamery - What happens when Beamery goes full old-school ...Beamery - BIG NEWS! We are launching a ... - FacebookWhat makes Beamery a great place to work?... - Facebook Facebook ... Facebook Feb 24, 2024 · #TimberFraming#ReclaimedWoodProjects#EcoFriendlyBuilding#SustainableConstruction#WoodworkingEducation#GreenBuilding#Historica",
+    "url": "https://www.facebook.com/TheBeamery/",
+    "pass": 3
+   },
+   {
+    "quote": "Beamery - What happens when Beamery goes full old-school ... Sep 27, 2024 · 🏅 What happens when Beamery goes full old-school sports day? Laughter, tumbles, and plenty of fun! 🚀 Our latest team day was filled with friendly...",
+    "url": "https://www.facebook.com/beameryhq/posts/-what-happens-when-beamery-goes-full-old-school-sports-day-laughter-tumbles-and-/958084963003937/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://beamery.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sap.com/japan/blogs/sap-successfactors-beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/japan/products/hcm/partners/beamery-ltd-beamery-ai-workforce-transformation.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cloudmasonry/case-study/beamery-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Beamery",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/beamery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/beamery/__RbEJXSPbX-x6tzTrs94g87K8ALw3_j2M_xp3GdSxVfE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/87979-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BeameryHQ/status/1554814437017657347",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BeameryHQ/status/1625472450342404098",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/talentologist",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/products/beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/beameryhq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/The-Beamery/100068011300731/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheBeamery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/beameryhq/posts/-what-happens-when-beamery-goes-full-old-school-sports-day-laughter-tumbles-and-/958084963003937/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BeameryHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Katie_Beamery",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Beamery 日本 導入",
+   "results": [
+    "https://www.sap.com/japan/blogs/sap-successfactors-beamery",
+    "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "https://beamery.com/",
+    "https://resources.rework.com/ja/tools/recruiting-ats/best-beamery-alternatives",
+    "https://www.sap.com/japan/products/hcm/partners/beamery-ltd-beamery-ai-workforce-transformation.html",
+    "https://casecenter.jp/case/CCJB-HBS-424004.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://beamery.com/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery Japan",
+   "results": [
+    "https://beamery.com/",
+    "https://beamery.com/about-us/",
+    "https://www.sap.com/japan/products/hcm/partners/beamery-ltd-beamery-ai-workforce-transformation.html",
+    "https://www.works-i.com/research/labour/column/roundup/detail057.html",
+    "https://jp.linkedin.com/company/beamery",
+    "https://www.findmoreai.com/ja/ai-tools/beamery-com/features/",
+    "https://careers.beamery.com/about-us/what-we-do/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery manufacturing customer case study",
+   "results": [
+    "https://beamery.com/resources/case-studies",
+    "https://beamery.com/customers/",
+    "https://www.casestudies.com/company/cloudmasonry/case-study/beamery-customer-case-study",
+    "https://www.featuredcustomers.com/vendor/beamery/case-studies",
+    "https://www.casestudydesk.com/product/beamery-beamery-ai-talent-platform",
+    "https://www.casestudies.com/company/beamery/case-study/large-technology-company-customer-case-study",
+    "https://www.cuspera.com/products/beamery-x-5063/customer-story"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Beamery founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Beamery",
+    "https://getlatka.com/companies/beamery",
+    "https://tracxn.com/d/companies/beamery/__RbEJXSPbX-x6tzTrs94g87K8ALw3_j2M_xp3GdSxVfE",
+    "https://pitchbook.com/profiles/company/87979-15",
+    "https://compworth.com/company/beamery",
+    "https://www.zoominfo.com/c/beamery-inc/405949721",
+    "https://rocketreach.co/beamery-profile_b55ec488f7190f2d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Beamery",
+   "results": [
+    "https://note.com/fabichirox/n/n15d2dd87b4cd",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/y_tatsu/n/nbff88f505804?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Beamery",
+   "results": [
+    "https://x.com/BeameryHQ/status/1554814437017657347",
+    "https://x.com/BeameryHQ/status/1625472450342404098",
+    "https://help.x.com/en",
+    "https://x.com/talentologist",
+    "https://x.com/hashtag/PleaseJASPER",
+    "https://x.com/TheArchivistLC/status/2124685679187939650",
+    "https://x.com/RachelMcXe/status/2124981341225893903"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Beamery",
+   "results": [
+    "https://www.linkedin.com/company/beamery",
+    "https://uk.linkedin.com/company/beamery",
+    "https://sg.linkedin.com/products/beamery",
+    "https://de.linkedin.com/company/beamery",
+    "https://www.linkedin.com/jobs/beamery-jobs",
+    "https://uk.linkedin.com/in/lizzy-chuter-née-gagan-648b77148",
+    "https://business.linkedin.com/hire/hiring-integrations/beamery"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Beamery",
+   "results": [
+    "https://www.facebook.com/beameryhq/",
+    "https://www.facebook.com/people/The-Beamery/100068011300731/",
+    "https://www.facebook.com/TheBeamery/",
+    "https://www.facebook.com/beameryhq/posts/-what-happens-when-beamery-goes-full-old-school-sports-day-laughter-tumbles-and-/958084963003937/",
+    "https://www.facebook.com/beameryhq/posts/-big-news-we-are-launching-a-brand-new-integration-with-workday-skills-cloud-as-/720788826733553/",
+    "https://www.facebook.com/beameryhq/posts/-what-makes-beamery-a-great-place-to-workdiscover-why-ali-calder-account-directo/925120492967051/",
+    "https://www.facebook.com/The+Beamery/videos/379810531469601/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.theofficialboard.com/org-chart/beamery",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://beamery.com/resources/authors/sultan-saidov",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://beamery.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Beamery X 投稿",
+   "results": [
+    "https://beamery.com/",
+    "https://x.com/BeameryHQ",
+    "https://x.com/Katie_Beamery",
+    "https://beamery.com/platform/",
+    "https://pages.beamery.com/private/panel/page/builder/a90a0e26-ebde-4fc4-8441-827153cbc7f6",
+    "https://x.com/Beamery",
+    "https://www.instagram.com/ibeamery/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

@@ -1,0 +1,1325 @@
+{
+ "name": "Bretton",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:40:06.483753+00:00",
+ "official_url": "https://www.bretton.com/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金の概要",
+    "value": "利用料金は未確認です。リンク先の製品窓口で確かめてください。",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Banking has a math problem.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-built skills and agents you deploy in minutes, 30+ skill templates, 180+ data sources.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every decision logged with reasoning, evidence, model version. Production traces become eval sets.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get day 1 savings with Bretton's analysts and forward deployed engineering team. Working alongside Bretton agents, your capacity is no longer capped by headcount. Grow into new markets, products, and customers without adding operational load.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven where it is hardest.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Bretton has been a force multiplier for our financial crime team. We’ve meaningfully reduced L1 investigation times, improved consistency across decisions, and strengthened our overall risk posture as we scale.\"",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "President at Coastal Community Bank",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Bretton AI is a model for how financial institutions can better protect the financial system by using tools that are better and less expensive than just hiring more people.\"",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Bretton AI truly delivers on the promise of AI for compliance. By automating data-intensive tasks, it frees our investigators to focus on analysis, significantly improving efficiency, and scalability.\"",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual private clouds",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise deployment infrastructure",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to help the $30T financial services market move faster while protecting against financial crimes, those seeking to commit fraud, instititutional risk, and many other vital back-office operational tasks.",
+    "url": "https://www.bretton.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding in minutes, for 10,000 customers a month.",
+    "url": "https://www.bretton.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "This leading instant bank transfer provider leverages Bretton AI advanced agentic platform to automate front-line reviews of AML alerts and scale its financial crime program efficiently.",
+    "url": "https://www.bretton.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Product updates and release notes.",
+    "url": "https://www.bretton.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Practical answers for bank compliance and operations teams.",
+    "url": "https://www.bretton.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Check SBA eligibility and documentation against program requirements.",
+    "url": "https://www.bretton.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re a team of builders reimagining how money moves, creating an AI workforce that makes finance smarter, faster, and more secure. Every team member is mission-critical.",
+    "url": "https://www.bretton.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The problem: manual compliance spanning 190 jurisdictions",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "“A lot of our programs and processing of information were based upon manual inputs — we had a lot of humans doing a lot of work.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "After evaluating a number of compliance technology vendors, Payward chose to partner with Bretton to automate its compliance operations. What distinguished Bretton was its vision for compliance built on regulatory technology; it had the proven infrastructure capable of meeting the demands of a program as globally complex as Payward’s.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "The implementation included a two to three week quality validation period, during which Bretton worked directly with Payward’s compliance team, ingesting live compliance data and mapping precise requirements across all seven entities. After intensive validation, Payward had a fully integrated solution that could seamlessly and accurately handle the complexities outsourcing was unable to.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "\"It felt like an extension of our control environment rather than imposing an external system that was simply layered on top of our existing program. And they're also doing this on the back of regulatory technology which is really the backbone for an effective and efficient compliance program.\"",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Bretton automated the investigative and verification work across four areas of Payward’s compliance operations where manual processes had been most burdensome:",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": ": Before Bretton, analysts worked from large spreadsheets to identify which documents a customer needed to provide for a given entity and jurisdiction, then checked each document individually to confirm it was present. Bretton’s agents identified the requirements automatically based on entity and jurisdiction, checked which documents were provided, and flagged what was missing.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": ": Tracing ownership chains, running adverse media checks, and verifying addresses across every associated party consumed hours of manual research per case. Bretton enabled targeted address verification and adverse media searches across every beneficial owner and associated party, completing in minutes the research that previously required twenty to thirty manual searches per customer.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Bretton now processes approximately 2,000 cases a month for Payward across seven entities. Every case runs within defined policy constraints with a complete audit trail, and a dedicated analyst monitors output quality full time.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "In the first 90 days after launch, case volume grew 2.5 times, and Payward successfully handled the increase without adding headcount or compromising on investigation quality. Since full integration, Bretton's agents have reviewed more than 21,000 cases and recovered over 52,000 hours of manual work.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Case handling time is down 2.5 hours per review, allowing Payward to reduce its contractor workforce by 33%, from approximately 300 to 200. Analysts are now focused on the complex investigations and risk decisions that actually require human expertise.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Payward continues to grow, having recently added a new Brazilian entity to the program. It no longer has to contend with compliance complexity that slows its expansion. It finally has the operational power to support its global, multi-entity exchange at scale.",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "“Bretton meets the client where the client is. They don't seem to be worried about failing. They're trying to really solve client problems — which for me is exactly the type of collaboration that I want.”",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Online research into the business' activities, public profiles and media mentions",
+    "url": "https://www.bretton.com/case-studies/grasshopper-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"Bretton AI's pioneering AI-based automation will significantly bolster our capabilities in discerning client risk, offering our team accurate and comprehensive compliance insights. This will allow us to scale more efficiently and better serve our client base, all under the umbrella of top-tier compliance technology.\"",
+    "url": "https://www.bretton.com/case-studies/grasshopper-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Increased confidence in scaling client intake without compromising on due diligence quality",
+    "url": "https://www.bretton.com/case-studies/grasshopper-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/grasshopper-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "This customer runs a banking-as-a-service platform, the infrastructure that lets fintech companies launch regulated financial products without becoming a bank themselves. Every program it sponsors inherits its compliance obligations, so its financial-crime team runs the due diligence, high-risk reviews, and suspicious activity reporting for all of them. Growth is measured in programs onboarded.",
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Each new program arrived with a fixed block of manual review work. High-risk reviews ran about six hours each and suspicious activity reports about two hours apiece, all by hand. The pipeline was healthy, but the compliance team's capacity limited how many partners it could bring live.",
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The platform moved its high-risk reviews and suspicious activity reporting onto the Bretton AI Platform. Reviews that ran about six hours now clear in about fifteen minutes, and reports that took about two hours draft in thirty minutes. Bretton AI gathers the evidence, applies the platform's own policy to each case, and drafts the full report for an analyst to approve.",
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding, including sanctions screening, now completes in under 5 minutes.",
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "That clears the roughly 7-minute window past which prospects were about 50% more likely to churn.",
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The brokerage moved onboarding onto the Bretton AI Platform. Identity, sanctions, watchlist, and politically-exposed-person checks now run in a single pass at signup, clearing new traders in under five minutes to a funded, ready-to-trade state with no manual queue behind them.",
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "This customer is a fast-growing fintech that moves money for its customers at scale, which puts a real financial-crime program at the center of its operations: transaction monitoring, alerts, and the case reviews that follow, run by an experienced in-house team.",
+    "url": "https://www.bretton.com/case-studies/financial-crime-team-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/financial-crime-team-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“When I check the queues in the morning, Bretton AI has already completed alert reviews in line with our unique internal policies. The reviews are comprehensive, well-documented, and accurate. They save us so much time, and it's great to be able to count on such a high level of quality. It's been a fantastic experience.”",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"We were at a critical juncture in our growth. Our alert volume was increasing exponentially, and we needed a solution that could scale with us without compromising on our high compliance standards\" says Molly Sterns, Head of Compliance at Meso.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "To tackle this challenge, Meso implemented Bretton AI's agentic platform to automate their L1 alert reviews in-line with their internal standard operating procedures (SOPs) and Customer Risk Rating (CRR).",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“Setup took under two weeks and required zero engineering resources. All we needed to do was share how we wanted alerts reviewed, provide some feedback on a test batch, and connect our systems in a no-code way. It was painless.”",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "This helped Meso scale their alert handling processes while improving investigation quality, documentation and quality of human reviews.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The implementation of Bretton AI's solution led to remarkable improvements in Meso's alert handling process:",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ": The automated system processed routine alerts significantly faster than manual methods.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ": Bretton AI's AI dramatically reduced the number of false positives that needed a human review, allowing the team to focus on proactive compliance risks.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Improved accuracy and consistency",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ": The AI-driven system ensured a standardized approach to alert assessment, reducing human error.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"The impact of Bretton AI's solution was immediate and profound. We've not only kept pace with our growth but have actually enhanced our compliance capabilities. It's like having a tireless, ultra-efficient team member working 24/7.\"",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"With routine alerts handled automatically, our team can now focus on nuanced cases that truly require human expertise. This has elevated the overall quality of our compliance program,\" says Sterns.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For fintech platforms looking to balance rapid growth with stringent compliance requirements, Bretton AI's solution offers a powerful, scalable approach to alert handling and risk management.",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Get a practical framework for evaluating agentic AI solutions purpose-built for regulated financial institutions",
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by OCC, FDIC and Fed regulated institutions",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Alerts AI has saved our compliance team huge amounts of time and is part of why we believe we can build Sling into a product used by billions while keeping our core team relatively small.\"",
+    "url": "https://www.bretton.com/case-studies/sling-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Managing Director, ASEAN industrial group",
+    "url": "http://www.bretton-group.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Table 3. The Foreign Capital Import of Various Industrial Sector",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Native connectors for document reviews, alert handling, customer reviews, due diligence, case narratives, and core systems. SOPs become configuration.",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500",
+    "url": "https://www.bretton.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each new program arrived with a fixed block of manual review work. High-risk reviews ran about six hours each and suspicious activity reports about two hours apiece, all by hand. The pipeline was healthy, but the compliance team's capacity limited how many partners it could bring live.",
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The first minutes decide whether a trader stays: the brokerage's own data showed anyone not onboarded within about seven minutes was far more likely to abandon the account. Sanctions and identity checks sat right in that window, so every delay cost accounts and lifetime revenue.",
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"Alerts AI has saved our compliance team huge amounts of time and is part of why we believe we can build Sling into a product used by billions while keeping our core team relatively small.\"",
+    "url": "https://www.bretton.com/case-studies/sling-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage innovative go-to-market (GTM) approaches to drive revenue, improve profitability, and align with regional market dynamics (e.g., China's evolving VBP, or the U.S.'s IDN-driven purchasing).",
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "pass": 3
+   },
+   {
+    "quote": "We partner with clients to design and execute end-to-end commercial strategies that accelerate revenue and establish a strong, credible presence in new markets. From marketing and sales to channel partnerships and service infrastructure, we help you build what it takes to win commercially.",
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "pass": 3
+   },
+   {
+    "quote": "In my view, the growth strategy, originally the third arrow of Abenomics, needs to be pursued faster and more ambitiously. Its necessity has not diminished in the slightest, and it remains central to Japan’s transition toward sustained growth and prosperity.",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "reviews the role of the international monetary arrangements on the Japanese economy which showed the",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(海外子会社、企業株、PE投資など)",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Bretton AIの公式サイトに日本語ページはありますか？",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトを取得しましたが、日本語ページは確認できていません",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "実際の性能、使い勝手、日本からの契約可否は未検証です",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "掲載・記事制作の案内（English / 日本語）",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AIとは 料金・日本語対応 — 知能圏",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "ブレトンウッズIII – 世界銀行のCPLC支援を要請 – 市民気候ロビー・ジャパン（CCL Japan）",
+    "url": "https://japan.citizensclimatelobby.org/2024/10/09/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%82%A6%E3%83%83%E3%82%BAiii-%E4%B8%96%E7%95%8C%E9%8A%80%E8%A1%8C%E3%81%AEcplc%E6%94%AF%E6%8F%B4%E3%82%92%E8%A6%81%E8%AB%8B/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では新首相が決まり、衆院選が10月27日に執り行われますが、気候変動対策の国際的な大きなスケジュールに従い、CCIでは以下のアクションを継続します",
+    "url": "https://japan.citizensclimatelobby.org/2024/10/09/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%82%A6%E3%83%83%E3%82%BAiii-%E4%B8%96%E7%95%8C%E9%8A%80%E8%A1%8C%E3%81%AEcplc%E6%94%AF%E6%8F%B4%E3%82%92%E8%A6%81%E8%AB%8B/",
+    "pass": 3
+   },
+   {
+    "quote": "International Emission Trading Associationが主導するキャップアンドトレードとオフセットの制度だけでなく、より包括的なカーボンプライシングの制度を制定して導入することを世界銀行に求めるべく、CCL Japanも世界銀行の日本代表に求めて参ります",
+    "url": "https://japan.citizensclimatelobby.org/2024/10/09/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%82%A6%E3%83%83%E3%82%BAiii-%E4%B8%96%E7%95%8C%E9%8A%80%E8%A1%8C%E3%81%AEcplc%E6%94%AF%E6%8F%B4%E3%82%92%E8%A6%81%E8%AB%8B/",
+    "pass": 3
+   },
+   {
+    "quote": "Episode 14 | Has Japan Entered a New Era of Economic Transition? - The Bretton Woods Committee",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Episode 14 | Has Japan Entered a New Era of Economic Transition?",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "You also mentioned coordinated U.S.-Japan intervention. I think it has strong announcement effects and may therefore buy more time than unilateral intervention. However, I think it is better to assume that its effects will not be permanent or sustainable.",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, it was quite an experience. In retrospect, I think there were many things we could have done better in addressing Japan’s homegrown banking crisis in the late 1990s.",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan is back on the global stage for the first time in decades after overcoming its economic hardship. I think Japan should use the experience and knowledge it gained during those years to contribute actively to regional stability. Only then can we say, with a little pride, that not everything was lost during the last three decades.",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "In my view, the growth strategy, originally the third arrow of Abenomics, needs to be pursued faster and more ambitiously. Its necessity has not diminished in the slightest, and it remains central to Japan’s transition toward sustained growth and prosperity.",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Makoto Kasai is General Manager for the Americas of the Bank of Japan, where he assesses the economies and analyzes policy development in the region. He is also in charge of promoting better understanding of Japanese economy and the Bank of Japan’s policies.",
+    "url": "https://brettonwoods.org/meet-our-members-29/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan’s Experiences under the Bretton Woods System:",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The University of Tokyo",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Experiences under the Bretton Woods System:",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "( The University of Tokyo )",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2. The External Framework of Japanese Economy",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Table 4. The Composition of Finance provided by the Export-Import Bank of Japan",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Table 5. The Composition of Japanese Foreign Trade",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reviews the role of the international monetary arrangements on the Japanese economy which showed the",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "highest economic growth rates among the developed countries. Japan joined the International Monetary",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "countries as France and Canada allowed floating exchange rates for a number of years. Japan, on the other",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "towards capital movements, was there any characteristics of Japanese controls?",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Indeed, the international financial transactions during the “high growth era\" remained small scale in Japan,",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japan opened the door to foreign investors, yet allowed only limited access. Why did Japan keep the closed",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "rate on the Japanese macroeconomic performances is the theme of section 4. Rather than discussing the",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "fact that Japan observed the \"rules of the game”, is interpreted in terms of her economic growth.",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2. The External Framework of the Japanese Economy",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The balance of payments situation largely determined the course of Japanese economic policy in the post-",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "expenditures in Japan during the Korean War (1950-1954) totaled up to 30 billion dollars (Ouchi, 1971,p.98).",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "aids and Korean War expenditures could have played greater role in Japanese reconstruction than Marshall",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "英国、フランス、ドイツ、ソ連、日本──主要工業国はすべて、本土を激しい爆撃や戦闘で破壊された",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "復興する欧州・日本は、",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば日本がブラジルから鉄鉱石を輸入したいとする",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "日本円をブラジルに渡しても、ブラジルはそれを使う場所がない(日本国内でしか使えない)",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": ":ドイツ国債は規模が小さい、日本国債は日銀がほぼ独占、中国国債は資本規制で外国人が自由に売買できない",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "AppleはiPhone生産の一部をインド・ベトナムへ、TSMCは半導体工場を米国・日本に新設した",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "| | 米国 | 欧州(ユーロ圏) | 日本 | 中国 |",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "日本の政府債務がGDP比約234%",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "日本国債が崩壊しないのは、約9割を国内勢(日銀・国内銀行・保険・年金)が保有しているからだが、この構造自体が",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "、米国の労働生産性は欧州・日本を",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bretton AIとは 料金・ 日本 語対応 - 知能圏 — Bretton AIとは 料金・ 日本 語対応 - 知能圏 chinouken.com https://www.chinouken.com > tools > bretton-ai",
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "新たなブレトンウッズは必要か？元の協定と世界経済の仕組み — 新たなブレトンウッズは必要か？元の協定と世界経済の仕組み World Economic Forum https://jp.weforum.org > what-is-bretton-woods-agreement",
+    "url": "https://jp.weforum.org/stories/financial-and-monetary-systems/what-is-bretton-woods-agreement",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Bretton , Author at NinjaOne — Peter Bretton , Author at NinjaOne NinjaOne https://www.ninjaone.com > author > peterbretton",
+    "url": "https://www.ninjaone.com/ja/author/peterbretton/",
+    "pass": 3
+   },
+   {
+    "quote": "A simple explanation of the Bretton Woods system - YouTube — A simple explanation of the Bretton Woods system - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=YQ7_HQM7nss",
+    "pass": 3
+   },
+   {
+    "quote": "Our Company - Bretton AI — Our Company - Bretton AI Bretton AI https://www.bretton.com > company",
+    "url": "https://www.bretton.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Services - Bretton Globalization Solutions — Services - Bretton Globalization Solutions Bretton Globalization Solutions https://www.brettonglobal.com > cop...",
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "pass": 3
+   },
+   {
+    "quote": "our company at a glance - Bretton Group — our company at a glance - Bretton Group Bretton Group http://www.bretton-group.com > com...",
+    "url": "http://www.bretton-group.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Episode 14 | Has Japan Entered a New Era of Economic ... — Episode 14 | Has Japan Entered a New Era of Economic ... The Bretton Woods Committee https://brettonwoods.org > episode-14-has-japan-entered-...",
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Our Members - The Bretton Woods Committee — Meet Our Members - The Bretton Woods Committee The Bretton Woods Committee https://brettonwoods.org > meet-our-...",
+    "url": "https://brettonwoods.org/meet-our-members-29/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan , Bretton Woods 2.0, and the End of the Carry Era ... - X — Japan , Bretton Woods 2.0, and the End of the Carry Era ... - X X https://x.com > @DrJStrategy",
+    "url": "https://x.com/DrJStrategy/status/2083883457483035025",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Experiences under the Bretton Woods System — Japan's Experiences under the Bretton Woods System cirje PDF https://www.cirje.e.u-tokyo.ac.jp > research",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AI 2026 Company Profile: Valuation, Funding & Investors — Bretton AI 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/534561-49",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AI has raised a $75M Series B to modernize AML ... — Bretton AI has raised a $75M Series B to modernize AML ... LinkedIn https://www.linkedin.com > posts > y-combinator_bretton...",
+    "url": "https://www.linkedin.com/posts/y-combinator_bretton-ai-has-raised-a-75m-series-b-to-activity-7427109153053024256-c04B",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AI Company Profile: 30 Employees - TrueUp — Bretton AI Company Profile: 30 Employees - TrueUp TrueUp https://www.trueup.io > Companies",
+    "url": "https://www.trueup.io/co/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AI raises $75M Series B to modernize AML & KYC ... — Bretton AI raises $75M Series B to modernize AML & KYC ... Bretton AI https://www.bretton.com > blog > bre...",
+    "url": "https://www.bretton.com/blog/bretton-raises-75m-series-b-to-modernize-aml-kyc-staffing",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton AI Raises $75 Million, Rebrands to Focus on Agentic ... — Bretton AI Raises $75 Million, Rebrands to Focus on Agentic ... Automation Today https://automationtoday.net > news",
+    "url": "https://automationtoday.net/news/bretton-ai-raises-75-million-rebrands-to-focus-on-agentic-compliance-infrastructure/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We partner with clients to design and execute end-to-end commercial strategies that accelerate revenue and establish a strong, credible presence in new markets. From marketing and sales to channel partnerships and service infrastructure, we help you build what it takes to win commercially.",
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "pass": 3
+   },
+   {
+    "quote": "We help you define your brand positioning, messaging, and visual identity to resonate with local stakeholders. We build the credibility international medtech companies need to establish trust and drive adoption in new markets.",
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "第三次ブレトンウッズ体制( Bretton Woods III) - note 第三次ブレトンウッズ体制( Bretton Woods III) - note note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "第三次ブレトンウッズ体制(Bretton Woods III)｜YoshitakaOkayama",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "第三次ブレトンウッズ体制(Bretton Woods III)",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "ニュースで「ドル離れ」「BRICS決済」「中央銀行の金爆買い」といった言葉を目にすることが増えた。これらバラバラに見える現象を、一本の筋で説明しようとした有名な仮説がある。それが",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "提唱者は、元クレディ・スイスのストラテジスト、",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "(Zoltan Pozsar)。2022年3月、ロシアのウクライナ侵攻直後に発表したレポートで、世界の金融システムが大きな転換点を迎えたと主張した。",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "ただし最初に大事なことを言っておく。これは「予測」であって「事実」ではない。提唱者本人もあとで主張をやや弱めている。教科書として学ぶときは、この温度感を間違えないこと。",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   },
+   {
+    "quote": "https://static.bullionstar.com/blogs/uploads/2022/03/Bretton-Woods-III-Zoltan-Pozsar.pdf",
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bretton AI (@brettonai) / X Bretton AI (@brettonai) / X X https://x.com > brettonai",
+    "url": "https://x.com/brettonai",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Boboev on X: \"   FUNDING: Bretton AI Raises $75M ... Sam Boboev on X: \"   FUNDING: Bretton AI Raises $75M ... X https://x.com > @samboboev",
+    "url": "https://x.com/samboboev/status/2021932304999100619",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton Woods Committee (@BrettonWoodsCom) / X Bretton Woods Committee (@BrettonWoodsCom) / X X https://x.com > BrettonWoodsCom",
+    "url": "https://x.com/BrettonWoodsCom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bretton AI | LinkedIn Bretton AI | LinkedIn LinkedIn https://www.linkedin.com > bretton-ai",
+    "url": "https://www.linkedin.com/company/bretton-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Will Lawrence - CEO @ Bretton AI | AI Agents for Banking Will Lawrence - CEO @ Bretton AI | AI Agents for Banking LinkedIn https://www.linkedin.com > lawrence...",
+    "url": "https://www.linkedin.com/in/lawrencewill",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton DeNomme - Greater Cleveland | Professional Profile Bretton DeNomme - Greater Cleveland | Professional Profile LinkedIn https://www.linkedin.com > brettonde...",
+    "url": "https://www.linkedin.com/in/brettondenomme",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton Woods Committee | LinkedIn Bretton Woods Committee | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/the-bretton-woods-committee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bretton Woods | Carroll NH - Facebook Bretton Woods | Carroll NH - Facebook Facebook https://www.facebook.com > brettonwoodsnh",
+    "url": "https://www.facebook.com/brettonwoodsnh/",
+    "pass": 3
+   },
+   {
+    "quote": "Roy Bretton Online (@roybrettononline) - Facebook Roy Bretton Online (@roybrettononline) - Facebook Facebook https://www.facebook.com > roybrettononline",
+    "url": "https://www.facebook.com/roybrettononline/",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Bretton Productions (@chrisbrettonproductions) Chris Bretton Productions (@chrisbrettonproductions) Facebook https://www.facebook.com > ... > Public figure > Producer",
+    "url": "https://www.facebook.com/chrisbrettonproductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Bretton Hanson - Facebook Bretton Hanson - Facebook Facebook https://www.facebook.com > bretton.hanson",
+    "url": "https://www.facebook.com/bretton.hanson/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bretton.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/payward-parent-company-of-kraken-saves-52-000-hours-of-manual-compliance-work-with-bretton-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/grasshopper-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/baas-platform-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/retail-brokerage-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/financial-crime-team-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/meso-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/sling-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bretton.com/case-studies/hitpay-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/695ee159104b9c8342c9fe31/696676ddb056742210801ef6_Greylock%20Partners%20Logo%20(1)%201.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.chinouken.com/tools/bretton-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.weforum.org/stories/financial-and-monetary-systems/what-is-bretton-woods-agreement",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.citizensclimatelobby.org/2024/10/09/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%82%A6%E3%83%83%E3%82%BAiii-%E4%B8%96%E7%95%8C%E9%8A%80%E8%A1%8C%E3%81%AEcplc%E6%94%AF%E6%8F%B4%E3%82%92%E8%A6%81%E8%AB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ninjaone.com/ja/author/peterbretton/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brettonglobal.com/copy-of-about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.bretton-group.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.robertleelawoffices.com/ja/services/corporate-commercial/distribution-agency-agreements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brettonwoods.org/meet-our-members-29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DrJStrategy/status/2083883457483035025",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://breton.it/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960OzyKVp9_dMW9d0Q4KXEjLsfzaJykL2-brfulb5weF7WVv3NU5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/534561-49",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_bretton-ai-has-raised-a-75m-series-b-to-activity-7427109153053024256-c04B",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.trueup.io/co/bretton-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/brettonai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/samboboev/status/2021932304999100619",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BrettonWoodsCom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bretton-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/lawrencewill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/brettondenomme",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/the-bretton-woods-committee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/brettonwoodsnh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/roybrettononline/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chrisbrettonproductions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bretton.hanson/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BrettonWoodsCom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/brettonai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bretton 日本 導入",
+   "results": [
+    "https://www.chinouken.com/tools/bretton-ai",
+    "https://jp.weforum.org/stories/financial-and-monetary-systems/what-is-bretton-woods-agreement",
+    "https://japan.citizensclimatelobby.org/2024/10/09/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%82%A6%E3%83%83%E3%82%BAiii-%E4%B8%96%E7%95%8C%E9%8A%80%E8%A1%8C%E3%81%AEcplc%E6%94%AF%E6%8F%B4%E3%82%92%E8%A6%81%E8%AB%8B/",
+    "https://www.ninjaone.com/ja/author/peterbretton/",
+    "https://www.youtube.com/watch?v=YQ7_HQM7nss",
+    "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%88%E3%83%B3%E3%83%BB%E3%82%A6%E3%83%83%E3%82%BA%E5%8D%94%E5%AE%9A",
+    "https://brixton.motorists.jp/",
+    "https://eow.alc.co.jp/search?q=bretton",
+    "https://manareki.com/bretton-woods-agreements",
+    "https://ja.wikipedia.org/wiki/ブレトン・ウッズ協定"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bretton 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bretton.com/company",
+    "https://www.brettonglobal.com/copy-of-about",
+    "http://www.bretton-group.com/company.html",
+    "https://www.robertleelawoffices.com/ja/services/corporate-commercial/distribution-agency-agreements",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://growth-dx.com/column/agency_system_column/",
+    "https://www.bgent.net/",
+    "https://www.provej.jp/column/distributor-vs-agent-2026/",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bretton Japan",
+   "results": [
+    "https://brettonwoods.org/episode-14-has-japan-entered-a-new-era-of-economic-transition-2/",
+    "https://brettonwoods.org/meet-our-members-29/",
+    "https://x.com/DrJStrategy/status/2083883457483035025",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/dp/92/f1/dp.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S1049007809001092",
+    "https://www.realclearworld.com/2026/08/03/japan_bretton_woods_20_and_the_end_of_the_carry_era_1198027.html",
+    "https://rosa.uniroma1.it/rosa04/psl_quarterly_review/article/view/10639",
+    "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+    "https://www.ebay.com/itm/306765272996",
+    "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bretton manufacturing customer case study",
+   "results": [
+    "https://breton.it/customer-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960OzyKVp9_dMW9d0Q4KXEjLsfzaJykL2-brfulb5weF7WVv3NU5",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer",
+    "https://go.perceptyx.com/customer-stories",
+    "https://www.factbird.com/resources/case-studies",
+    "https://c3.ai/customers",
+    "https://markforged.com/resources/case-studies",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.casestudies.com/company/marketing-originals/case-study/bradshaw-bretton-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bretton white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://webinone.com/reseller-program",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bretton founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/534561-49",
+    "https://www.linkedin.com/posts/y-combinator_bretton-ai-has-raised-a-75m-series-b-to-activity-7427109153053024256-c04B",
+    "https://www.trueup.io/co/bretton-ai",
+    "https://www.bretton.com/blog/bretton-raises-75m-series-b-to-modernize-aml-kyc-staffing",
+    "https://automationtoday.net/news/bretton-ai-raises-75-million-rebrands-to-focus-on-agentic-compliance-infrastructure/",
+    "https://www.ycombinator.com/companies/bretton-ai",
+    "https://nextplayso.substack.com/p/should-you-join-bretton-ai",
+    "https://www.businesswire.com/news/home/20260209387593/en/Bretton-AI-Raises-%2475M-Series-B-Rebrands-from-Greenlite-AI-to-Build-the-AI-Standard-for-Financial-Crime",
+    "https://www.linkedin.com/posts/grishinrobotics_financial-crime-compliance-just-got-a-major-activity-7427772063194566657-VeoD",
+    "https://tracxn.com/d/companies/bretton-ai/__diHF2HhEHkJaWnvFoKG_8rVYdpuobLmmJQpYtMLq1Iw"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Bretton",
+   "results": [
+    "https://note.com/0xyoshi/n/n875a79d5db7f",
+    "https://note.com/umaki11/n/n64fbcf22441e?hl=en",
+    "https://note.com/kaimasaki/n/nd8c919b5daa3?hl=en",
+    "https://note.com/tatablog/n/na8eefb7da99b?hl=en",
+    "https://note.com/ifrslabo/n/n3d66b2e36b3c?hl=en",
+    "https://note.com/sekaishijuku/n/ncfb9f1f30203?hl=en",
+    "https://note.com/fareasternbks/n/n6a2478943f6c",
+    "https://note.com/skarai/n/n9ba8459941fa?hl=en",
+    "https://note.com/growthable11/n/ne68c84cfdfb2?hl=en",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Bretton",
+   "results": [
+    "https://x.com/brettonai",
+    "https://x.com/samboboev/status/2021932304999100619",
+    "https://x.com/BrettonWoodsCom",
+    "https://x.com/will_lawrenceTO",
+    "https://x.com/brettonwoodspr",
+    "https://x.com/DavidSacks/status/2105312446949085627",
+    "https://x.com/intent/like?tweet_id=1560251889580740608&ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Escreen-name%3Abrettonwoodspr%7Ctwcon%5Es1",
+    "https://x.com/BrettonWoodsCom/status/2125628079708193227",
+    "https://x.com/BrettonWoodsCom/status/2125673377579016271",
+    "https://x.com/Bretton"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Bretton",
+   "results": [
+    "https://www.linkedin.com/company/bretton-ai",
+    "https://www.linkedin.com/in/lawrencewill",
+    "https://www.linkedin.com/in/brettondenomme",
+    "https://www.linkedin.com/company/the-bretton-woods-committee",
+    "https://www.linkedin.com/jobs/view/financial-crime-analyst-at-bretton-ai-4408573977",
+    "https://www.linkedin.com/company/brettonai",
+    "https://www.linkedin.com/news/story/bretton-ai-raises-75m-to-fight-financial-crimes-like-fraud-7005932/",
+    "https://www.linkedin.com/in/bretton-hunchak",
+    "https://www.linkedin.com/products/greenlite-ai-greenlite/",
+    "https://ca.linkedin.com/in/bretton-clark-b781bb18b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Bretton",
+   "results": [
+    "https://www.facebook.com/brettonwoodsnh/",
+    "https://www.facebook.com/roybrettononline/",
+    "https://www.facebook.com/chrisbrettonproductions/",
+    "https://www.facebook.com/bretton.hanson/",
+    "https://www.facebook.com/p/Bretton-Beverage-100094214890449/",
+    "https://www.facebook.com/theburninghell/videos/the-1944-bretton-woods-conference-was-the-birthplace-of-the-imf-and-the-world-ba/917037507504583/",
+    "https://www.facebook.com/bretton.raymond/",
+    "https://www.facebook.com/barbarabretton/",
+    "https://www.facebook.com/bretton.vickers.7/",
+    "https://www.facebook.com/barrelinnbretton/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bretton note 社長",
+   "results": [
+    "https://note.com/standage/n/n2fc61ef58196",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://renasunocpa.com/archives/information/note%E3%81%A7%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%A8%98%E4%BA%8B%E3%81%AE%E5%9F%B7%E7%AD%86%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Bretton X 投稿",
+   "results": [
+    "https://x.com/BrettonWoodsCom",
+    "https://x.com/brettonai",
+    "https://www.bretton.com/contact-us",
+    "https://brettonwoods.org/press/",
+    "https://x.com/bretton_woods",
+    "https://www.bretton.com/changelog",
+    "https://www.youtube.com/watch?v=J1r-j8RdYCQ",
+    "https://www.linkedin.com/company/brettonai",
+    "https://www.instagram.com/bretton_j/",
+    "https://x.com/Bretton"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部36頁・検索12回）"
+ }
+}

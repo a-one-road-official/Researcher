@@ -1,0 +1,202 @@
+{
+ "name": "Chari",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T06:46:49.125199+00:00",
+ "official_url": "https://chari.co/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aller au contenu principal",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Rechargez votre téléphone, payez vos factures, envoyez de l’argent à vos proches (Chari → Chari à 0 DH), déposez et retirez du cash, et profitez d’une carte Visa — tout depuis votre téléphone.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Envoyez à un proche sur chari.ma à 0 DH. Vers un RIB marocain, les frais s’affichent avant validation.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Rechargez votre téléphone et celui de vos proches : Maroc Telecom, Orange et inwi, à tout moment.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Cartes-cadeaux et recharges de jeux livrées tout de suite. Faites-vous plaisir ou gâtez vos proches, en un instant.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Le transfert entre proches, sans un centime de frais.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "De Chari à Chari : 0,00 DH de frais, votre proche reçoit le montant exact",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "En plus d’encaisser vos clients, proposez-leur la recharge télécom, le paiement de factures et les cartes-cadeaux. Plus votre volume grandit, plus votre cashback augmente.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Vos clients achètent des cartes-cadeaux et des recharges Free Fire, PUBG Mobile ou Carry1st chez vous. Un produit d’appel qui fait grimper votre volume et votre cashback.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Déposez et retirez du cash près de chez vous.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Réseaux DamaneCash, ChaabiCash et Tasshilate, près de chez vous",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Prêt en quelques minutes.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Profitez de vos services",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Carte, transferts, recharge, factures… Tout est prêt, tout de suite.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   },
+   {
+    "quote": "Votre argent est protégé, dès la conception.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Vos clients achètent des cartes-cadeaux et des recharges Free Fire, PUBG Mobile ou Carry1st chez vous. Un produit d’appel qui fait grimper votre volume et votre cashback.",
+    "url": "https://chari.co/fr",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://chari.co/fr",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/Chibi_Japan_Expo",
+    "status": "http_429",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chari 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Chibi_Japan_Expo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "Chari manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Chari",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Chari",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Chari",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Chari",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chari X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部1頁・検索12回）"
+ }
+}

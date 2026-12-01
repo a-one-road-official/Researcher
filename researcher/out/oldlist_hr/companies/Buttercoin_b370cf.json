@@ -1,0 +1,820 @@
+{
+ "name": "Buttercoin",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:37:59.495268+00:00",
+ "official_url": "http://buttercoin.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "BUTTERCOINエコシステムが発展するにつれ、Bitget Walletの最先端技術への取り組みは、Proof of Luckの可能性とその潜在的なアプリケーションを探求するための理想的なプラットフォームとなります",
+    "url": "https://web3.bitget.com/ja/wiki/buttercoin-wallet",
+    "pass": 3
+   },
+   {
+    "quote": "PremiumおよびAPIキープランが最大36% OFF",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN to JPY: BUTTERCOIN Price in Japanese Yen | Coingecko",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Up to 36% Off Premium & API",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Scan the QR code above to track crypto prices on-the-go",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Refer to our conversion tables for popular BUTTERCOIN trading amounts in their corresponding JPY prices.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN / JPY 7-day Price History",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Within the week, the price of BUTTERCOIN in JPY had the largest 24-hour price movement on Saturday (3 days ago) by",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Get BUTTERCOIN Price on:",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Need older prices? Get full BUTTERCOIN price history with the",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Institutional & Enterprise Trust",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "For Enterprise users, we support custom SLA, SOC 2 documentation, and data licensing for fund valuations, tax platforms, and regulated reporting (FASB, IFRS).",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "After integrating Coingecko's real-time price feeds across its exchange.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Processed using Coingecko market data as the pricing foundation.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "For crypto tax reporting, priced at exact transaction timestamps with Coingecko data.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "As of now, the price of 1 BUTTERCOIN (BUTTERCOIN) in Japanese Yen (JPY) is about ¥0.002226.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "You can buy approximately 449.16 BUTTERCOIN for ¥1 today.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "How do I convert the price of BUTTERCOIN to JPY?",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Calculate BUTTERCOIN's price in Japanese Yen by inputting your desired amount on Coingecko’s BUTTERCOIN to JPY converter. Track its historical price movements on the BUTTERCOIN to JPY chart, and explore more",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "What is the highest price of BUTTERCOIN/JPY in history?",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "The all-time high price of 1 BUTTERCOIN in JPY is ¥0.1224. It remains to be seen if the value of 1 BUTTERCOIN/JPY will exceed the current all-time high.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "What is the price trend of BUTTERCOIN in JPY?",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Over the last month, the price of BUTTERCOIN (BUTTERCOIN) has gone down by",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Once you’ve identified a preferred DEX, you’ll need to buy a popular cryptocurrency such as",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Transfer the base cryptocurrency to a crypto wallet. Setting up a crypto wallet such as MetaMask enables you to control your private keys and manage all assets in one place. Store your private keys somewhere safe & easily accessible.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Connect your crypto wallet to a preferred DEX. On the exchange, select BUTTERCOIN (BUTTERCOIN) and enter the amount of crypto you’d like to trade. Verify the details before confirming the transaction.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Can I get historical BUTTERCOIN prices in JPY via API?",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "PremiumおよびAPIキープランが最大36% OFF",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin's demise was primarily due to a combination of insufficient funding and an overly cautious stance on regulatory compliance, which diverted resources from scaling...",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "CoinAIx would be an AI-first cryptocurrency trading platform focused on providing personalized trading insights and automated compliance features. By leveraging machine learning algorithms, the platform would offer predictive analytics and risk assessment tools to enhance user decision-making while maintaining high standards of security and compliance.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Step 1: AI-first prototype blueprint using OpenAI for predictive trading insights.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Step 2: Deploy a marketing campaign targeting crypto enthusiasts and tech-savvy investors.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Step 3: Implement a referral program to drive user acquisition and build an initial user base.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "CoinAIx would monetize through a tiered subscription model offering premium analytics and trading strategies. Additional revenue streams could include transaction fees, partnership commissions, and a marketplace for AI-driven trading bots. Pricing should reflect the value of advanced insights and the security and compliance features provided.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "BUTTERCOIN (BUTTERCOIN) 価格, 時価総額, 図表およびファンダメンタルズ情報 - BeInCrypto Japan",
+    "url": "https://jp.beincrypto.com/prices/buttercoin/",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN/JPYチャート: BUTTERCOINの価格（Japanese Yen） | Coingecko",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "現在、1 BUTTERCOIN (BUTTERCOIN) のJapanese Yen (JPY) での価格は約¥0.002226です",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Coingeckoのカリキュレーター BUTTERCOIN→JPY に希望の金額を入力し、Japanese Yen 建てで BUTTERCOIN 価格を計算できます",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "過去1カ月で、BUTTERCOIN (BUTTERCOIN) の価格はJapanese Yen (JPY)に対して",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "単一の日付については GET /coins/buttercoin/history を、特定の期間については GET /coins/buttercoin/market_chart/range?vs_currency=jpy を使用して、Japanese Yen での BUTTERCOIN の過去の価格を取得できます",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN to JPY: BUTTERCOIN Price in Japanese Yen | Coingecko",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "As of now, the price of 1 BUTTERCOIN (BUTTERCOIN) in Japanese Yen (JPY) is about ¥0.002226.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Calculate BUTTERCOIN's price in Japanese Yen by inputting your desired amount on Coingecko’s BUTTERCOIN to JPY converter. Track its historical price movements on the BUTTERCOIN to JPY chart, and explore more",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "against the Japanese Yen (JPY). In fact, BUTTERCOIN has underperformed against the broader crypto market, which is down by",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Get BUTTERCOIN's historical price in Japanese Yen using GET /coins/buttercoin/history for a single date, or GET /coins/buttercoin/market_chart/range?vs_currency=jpy for a range. Both endpoints are available on the free Coingecko API Demo plan, though rate limits apply.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BeInCrypto (Japanese)",
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BUTTERCOINウォレット：BUTTERCOINの保管や送金、利用に最適なウォレ... — Jul 21, 2026 · BUTTERCOINの保管、送金、利用に最適なBUTTERCOINウォレットをダウンロードしましょう。 BUTTERCOINウォレットの作成方法、DAppsへのアクセス方法、そしてBUTTERCOINを安全に管理する方法について学びましょう。",
+    "url": "https://web3.bitget.com/ja/wallet/buttercoin-wallet",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN（BUTTERCOIN）ウォレット：BUTTERCOIN通貨を購入 | BUTTER... — 最も安全で便利なBUTTERCOIN（BUTTERCOIN）ウォレットを使用すると、BUTTERCOINを簡単かつ迅速に購入・取引し、BUTTERCOINをより簡単に手に入れることができます。",
+    "url": "https://web3.bitget.com/ja/wiki/buttercoin-wallet",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN (BUTTERCOIN) 価格, 時価総額, 図表およびファンダメンタ... — Jul 22, 2026 · 最新のBUTTERCOIN (BUTTERCOIN) 価格と市場動向を把握しましょう。 BeInCryptoでリアルタイムチャート、履歴データ、専門分析にアクセスしてください。",
+    "url": "https://jp.beincrypto.com/prices/buttercoin/",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN/JPYチャート: BUTTERCOINの価格（Japanese Yen） | CoinGe... — Aug 3, 2026 · BUTTERCOIN/JPYのライブチャートと価格を確認できます。 BUTTERCOIN（BUTTERCOIN）をJapanese Yen（JPY）に換算することもできます。",
+    "url": "https://www.coingecko.com/ja/コイン/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN to JPY: BUTTERCOIN Price in Japanese Yen | CoinGecko — Calculate BUTTERCOIN's price in Japanese Yen by inputting your desired amount on CoinGecko’s BUTTERCOIN to JPY converter. Track its historical price movements on the BUTTERCOIN to JPY chart, and explore more crypto prices in JPY.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN/USDチャート（ドル）:BUTTERCOIN価格・時価総額 | CoinGec... — 本日のBUTTERCOIN (BUTTERCOIN) の価格は$0.00002277で、24時間の取引高は$345.03です。 CoinGeckoでBUTTERCOINのリアルタイム価格、時価総額、ニュースなどを追跡しましょう。",
+    "url": "https://www.coingecko.com/ja/コイン/buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "コンバートする BUTTERCOIN から JPY (BUTTERCOIN から 日本円) - BeI... — Jul 22, 2026 · BUTTERCOIN を DOGE、STETH、TON などの他の通貨に交換することができます。 為替レートは 2026/07/26 21:54 に更新されました。 直近24 時間で、 1.000000 BUTTERCOIN から JPY への最大為替レートは ¥0.0171 で、最小為替レートは ¥0.00552 です。",
+    "url": "https://jp.beincrypto.com/converter/buttercoin-to-jpy/",
+    "pass": 3
+   },
+   {
+    "quote": "BUTTERCOIN to JPY Converter — 1 BUTTERCOIN to Japanese yen ... — The 3Commas currency calculator allows you to convert a currency from BUTTERCOIN (BUTTERCOIN) to Japanese yen (JPY) in just a few clicks at live exchange rates. Simply enter the amount of BUTTERCOIN you wish to convert to JPY and the conversion amount automatically populates.",
+    "url": "https://3commas.io/converter/buttercoin-jpy",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin | Failed Startup Case Study — Discover why Buttercoin failed after burning $1.2M. Buttercoin was a Bitcoin exchange platform aimed at providing a secure and efficient means to trade Bitcoin with fiat currencies.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Why Buttercoin Failed: The Story of a Bitcoin Marketplace — Discover the story of Buttercoin, a YC-backed Bitcoin marketplace that aimed to revolutionize digital currency trading. Learn why it ultimately closed its doors.",
+    "url": "https://reforgers.com/startups/buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin - 2026 Company Profile, Team, Funding ... - TracxnButtercoin — Company Profile, Funding & InvestorsButtercoin — Company Profile | The Company CheckButtercoin — Funding, Investors & Team | SeedtableButtercoin - Crunchbase Company Profile & FundingButtercoin Company Profile: Financials, Valuation, and GrowthButtercoin: Funding, Team & Investors | Startup Intros — Aug 31, 2026 · Buttercoin",
+    "url": "https://tracxn.com/d/companies/buttercoin/__eBzJd9xHMCGfO1wLx1-tSshLNRMwcK2oK46e6YQczYE",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin — Company Profile, Funding & Investors — Buttercoin company profile with HQ in Palo Alto, United States, founded 2013. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin — Company Profile | The Company Check — About Buttercoin Buttercoin is a company based in Palo Alto (United States) founded in 2013 by Cedric Dahl and Bennett Hoffman. It operates as a B2B. Buttercoin has raised $1.38 million across 4 funding rounds from investors including Numbrs, Zillionize and Rothenberg Ventures.",
+    "url": "https://www.thecompanycheck.com/company/b/buttercoin/bcee0baa33ff48029",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin — Funding, Investors & Team | Seedtable — What changed at Buttercoin recently — detected automatically from funding, hiring and leadership data.",
+    "url": "https://seedtable.com/companies/buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin - Crunchbase Company Profile & FundingButtercoin Company Profile: Financials, Valuation, and GrowthButtercoin: Funding, Team & Investors | Startup Intros — Buttercoin is an open source, high-volume digital trading engine used to arrange trades in an order book. Buttercoin was a Bitcoin exchange platform that aimed to provide a secure and easy-to-use service for buying and selling Bitcoi",
+    "url": "https://www.crunchbase.com/organization/buttercoin",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You will receive an email with instructions for how to confirm your email address in a few minutes.",
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Buttercoin | Failed Startup Case Study",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Step 3: Implement a referral program to drive user acquisition and build an initial user base.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Step 3: Implement a referral program to drive user acquisition and build an initial user base.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   },
+   {
+    "quote": "CoinAIx would monetize through a tiered subscription model offering premium analytics and trading strategies. Additional revenue streams could include transaction fees, partnership commissions, and a marketplace for AI-driven trading bots. Pricing should reflect the value of advanced insights and the security and compliance features provided.",
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Buttercoin (@buttercointrade) / X What was Buttercoin? @Buttercoin was a bitcoin based token exchange. It provided some of the earliest swap services on chain. However, it ceased operations in 2015. But, it is widely rumored to be the inspiration for Robinhood, the largest retail brokerage. (see attached)",
+    "url": "https://x.com/buttercointrade",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin Buttercoin (@buttercointrade). 33 likes 5 replies. We have officially passed $200,000 in volume. We thank you all for your support. Big things coming soon.",
+    "url": "https://x.com/buttercointrade/status/2079482861783040285",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin Buttercoin (@buttercointrade). 9 likes 3 replies. The full book has been seeded. Live Trading on the CASHCAT $CASHCAT perpetual market begins at 11:20PM EST Today. PONS $PONS open market buys will be completed randomly by the treasury wallet until the full $2000 amount is filled.",
+    "url": "https://x.com/buttercointrade/status/2079402161885123011",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin Buttercoin (@buttercointrade). 11 likes 244 views. Robinhood Wallet $WALLET has been selected for prospective SPOT listing. Announcement pending.",
+    "url": "https://x.com/buttercointrade/status/2079751572301480389",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Buttercoin - LinkedIn Buttercoin | Trade Bitcoin with Ease",
+    "url": "https://www.linkedin.com/company/buttercoin/",
+    "pass": 3
+   },
+   {
+    "quote": "VC-backed Buttercoin to shut down due to lack of investor ... Apr 13, 2015 · Bitcoin trading platform Buttercoin is closing its service on April 10, the company announced in a post on its site.",
+    "url": "https://www.linkedin.com/pulse/vc-backed-buttercoin-shut-down-due-lack-investor-interest-eoin-murphy",
+    "pass": 3
+   },
+   {
+    "quote": "0 Buttercoin jobs in Worldwide - LinkedIn Today's top 0 Buttercoin jobs in Worldwide. Leverage your professional network, and get hired. New Buttercoin jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/buttercoin-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Mashable on LinkedIn: Farewell, Buttercoin. Farewell, Buttercoin. Bitcoin exchange Buttercoin shuts down due to lack of funding 17 2 Comments",
+    "url": "https://www.linkedin.com/posts/mashable_bitcoin-exchange-buttercoin-shuts-down-due-activity-5991012855254634496-4TPT",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Buttercoin - Facebook Oct 12, 2015 · Buttercoin is an open source, high-volume trading engine used to arrange trades in an order book. It's inspired by the architecture of LMAX and aspires to very high throughput while remaining agnostic of what is traded.",
+    "url": "https://www.facebook.com/ButtercoinExchange/",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin - Facebook Apr 6, 2015 · Buttercoin. 220 likes. Buttercoin is an open source, high-volume digital trading engine used to arrange trades in an order book.",
+    "url": "https://www.facebook.com/Buttercoin-370534169731488/",
+    "pass": 3
+   },
+   {
+    "quote": "ButterCoin - Facebook Jul 22, 2019 · ButterCoin. 2 likes. Buttercoin is a ERC20 compilant Ethereum tracking based token pegged to Ethereum Buttercoin provides an internal Turing-complete...",
+    "url": "https://www.facebook.com/realbuttercoin/",
+    "pass": 3
+   },
+   {
+    "quote": "Buttercoin - What is Buttercoin, and why do we need it ... Jan 16, 2014 · There are spin-offs even at this initial stage that are looking into that, but Buttercoin is focused on creating a fast, scalable, reliable exchange platform. Whilst someone may choose to provide a module that \"scales\" across p2p nodes, that is outside of the core aim of the Buttercoin project.",
+    "url": "https://www.facebook.com/ButtercoinExchange/photos/what-is-buttercoin-and-why-do-we-need-itbuttercoin-is-an-open-source-high-volume/640529092661679/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://buttercoin.com",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://web3.bitget.com/ja/wallet/buttercoin-wallet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web3.bitget.com/ja/wiki/buttercoin-wallet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.beincrypto.com/prices/buttercoin/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coincheck.com/ja/otc_buys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bitcoin.org/ja/getting-started",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.beincrypto.com/prices/buttercoin/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.beincrypto.com/converter/buttercoin-to-jpy/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.loot-drop.io/startup/1556-buttercoin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://reforgers.com/startups/buttercoin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/buttercoin/__eBzJd9xHMCGfO1wLx1-tSshLNRMwcK2oK46e6YQczYE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://acquirezy.com/organization/buttercoin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/buttercoin/bcee0baa33ff48029",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/buttercoin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/buttercointrade",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buttercointrade/status/2079482861783040285",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buttercointrade/status/2079402161885123011",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buttercointrade/status/2079751572301480389",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/buttercoin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/vc-backed-buttercoin-shut-down-due-lack-investor-interest-eoin-murphy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/buttercoin-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mashable_bitcoin-exchange-buttercoin-shuts-down-due-activity-5991012855254634496-4TPT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ButtercoinExchange/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Buttercoin-370534169731488/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/realbuttercoin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ButtercoinExchange/photos/what-is-buttercoin-and-why-do-we-need-itbuttercoin-is-an-open-source-high-volume/640529092661679/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buttercointrade",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Buttercoin 日本 導入",
+   "results": [
+    "https://web3.bitget.com/ja/wallet/buttercoin-wallet",
+    "https://web3.bitget.com/ja/wiki/buttercoin-wallet",
+    "https://jp.beincrypto.com/prices/buttercoin/",
+    "https://www.coingecko.com/ja/コイン/buttercoin/jpy",
+    "https://www.nri.com/jp/media/journal/20250203.html",
+    "https://catalog.monex.co.jp/article/?p=71091",
+    "https://www.pwc.com/jp/ja/knowledge/news/tax-jtu/20260105.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://coincheck.com/ja/otc_buys",
+    "https://bitcoin.org/ja/getting-started",
+    "https://isamist.work/torihikijyo",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin Japan",
+   "results": [
+    "https://www.coingecko.com/en/coins/buttercoin/jpy",
+    "https://jp.beincrypto.com/prices/buttercoin/",
+    "https://www.coingecko.com/ja/コイン/buttercoin",
+    "https://jp.beincrypto.com/converter/buttercoin-to-jpy/",
+    "https://3commas.io/converter/buttercoin-jpy",
+    "https://www.coinbase.com/ru/converter/buttercoin/jpy",
+    "https://beincrypto.com/convert/buttercoin-to-jpy/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin manufacturing customer case study",
+   "results": [
+    "https://www.loot-drop.io/startup/1556-buttercoin",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://reforgers.com/startups/buttercoin",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.casestudies.com/",
+    "https://startupintros.com/orgs/buttercoin",
+    "https://www.bounteous.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/buttercoin/__eBzJd9xHMCGfO1wLx1-tSshLNRMwcK2oK46e6YQczYE",
+    "https://acquirezy.com/organization/buttercoin",
+    "https://www.thecompanycheck.com/company/b/buttercoin/bcee0baa33ff48029",
+    "https://seedtable.com/companies/buttercoin",
+    "https://www.crunchbase.com/organization/buttercoin",
+    "https://www.privco.com/company/buttercoin",
+    "https://startupintros.com/orgs/buttercoin"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Buttercoin",
+   "results": [
+    "https://note.com/mizukami_nene/n/n5d6217369b49?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/",
+    "https://note.com/jolly_crane7631/n/nc5362d4c1744?hl=en",
+    "https://note.com/seoulbiyori/n/n638231dbdc20?hl=en",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Buttercoin",
+   "results": [
+    "https://x.com/buttercointrade",
+    "https://x.com/buttercointrade/status/2079482861783040285",
+    "https://x.com/buttercointrade/status/2079402161885123011",
+    "https://x.com/buttercointrade/status/2079751572301480389",
+    "https://x.com/buttercointrade/status/2080010823347446057",
+    "https://x.com/buttercointrade/status/2079359569424208287",
+    "https://x.com/buttercointrade/status/2079352191555404217"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Buttercoin",
+   "results": [
+    "https://www.linkedin.com/company/buttercoin/",
+    "https://www.linkedin.com/pulse/vc-backed-buttercoin-shut-down-due-lack-investor-interest-eoin-murphy",
+    "https://www.linkedin.com/jobs/buttercoin-jobs-worldwide",
+    "https://www.linkedin.com/posts/mashable_bitcoin-exchange-buttercoin-shuts-down-due-activity-5991012855254634496-4TPT",
+    "https://www.linkedin.com/in/ricky-daren-cash-jr-93a160128",
+    "https://fr.linkedin.com/in/valerianbarbot",
+    "https://uk.linkedin.com/in/dan-baguley-bb47b22a7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Buttercoin",
+   "results": [
+    "https://www.facebook.com/ButtercoinExchange/",
+    "https://www.facebook.com/Buttercoin-370534169731488/",
+    "https://www.facebook.com/realbuttercoin/",
+    "https://www.facebook.com/ButtercoinExchange/photos/what-is-buttercoin-and-why-do-we-need-itbuttercoin-is-an-open-source-high-volume/640529092661679/",
+    "https://www.facebook.com/ButtercoinExchange/posts/what-is-buttercoin-and-why-do-we-need-itbuttercoin-is-an-open-source-high-volume/640529092661679/",
+    "https://www.facebook.com/coin.butter.1/",
+    "https://www.facebook.com/buttercoin/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buttercoin X 投稿",
+   "results": [
+    "https://x.com/buttercointrade",
+    "https://ponsfamily.com/launchpad/0xcdd50d73b45085d71cb05e2ca238d12c3bd7bebd",
+    "https://x.com/Butter_6915/status/2106943961709641886",
+    "https://lifrell-tech.com/950/",
+    "https://d-cubed-lab.com/how-to-auto-post-tweets",
+    "https://cg-method.com/ai/muse-x-auto-post/",
+    "https://www.choge-blog.com/hobby/discordxtwitterautopost/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

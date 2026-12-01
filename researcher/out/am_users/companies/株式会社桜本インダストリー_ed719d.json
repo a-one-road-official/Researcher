@@ -1,0 +1,547 @@
+{
+ "name": "株式会社桜本インダストリー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:21:08.339484+00:00",
+ "official_url": "https://www.sakuramoto-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t畠山　晃\n\t\t\t\t\t\t\t\t\t（ハタケヤマ　アキラ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t\t\t\t畠山　晃\n\t\t\t\t\t\t\t\t\t\t\t\t（ハタケヤマ　アキラ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒959-0215 新潟県燕市吉田下中野1464-1",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "住所 〒959-0215 新潟県燕市吉田下中野1464-1 TEL 0256923144 FAX 0256-93-6789",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "label": "ご住所",
+    "value": "必 須",
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地面積",
+    "value": "16695㎡",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "label": "工場建屋(棟数・面積)",
+    "value": "6939㎡",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "従業員数 30人",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "30人",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品加工を中心に、熟練の職人の技と、先進の生産管理体制の融合により、",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "■アルミ材料を用いた自動車用床下遮熱板の製品加工",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "高張力鋼板（ハイテン）の塑性加工、アルミ材料を用いた自動車用床下遮熱板の製品加工を中心に、熟練の職人の技と、最新の生産管理体制の融合により、お客様のさまざまなご要望にお応えします",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の加工製品は、多くの自動車メーカーのさまざまな車種に、広く採用されています",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "以来一貫として、金属プレス部品加工に従事し、多くの自動車に搭載されている極めて複雑で難易度の高い三次元形状部品を主力製品としています",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "どこよりも安全で、高品質・低コスト・短納期の製品提供を可能とし、国内外の多くの大手自動車メーカー様にご愛用頂いております",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品 加工サービス 桜本インダストリー | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・アルミの複雑な三次元絞り加工をロボットラインで実現！",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、複雑な三次元形状を必要とする自動車部品の加工を得意としています",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "高張力鋼板(ハイテン)の塑性加工、アルミ材料を用いた自動車用床下遮熱板の",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "■アルミ材料を用いた自動車用床下遮熱板の製品加工",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車産業向けに複雑で高度な三次元形状部品を製造しており、",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 高難度三次元形状の自動車部品加工・製造",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は他社から敬遠されることの多い、複雑な三次元形状の非鉄材部品加工に早くから挑戦し、今や多くの大手自動車メーカーから高い評価をいただいています",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "複雑な三次元形状を必要とする自動車部品の加工を得意としています",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高張力鋼板（ハイテン）の塑性加工、アルミ材料を用いた自動車用床下遮熱板の製品加工を中心に、熟練の職人の技と、最新の生産管理体制の融合により、お客様のさまざまなご要望にお応えします",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質な自動車部品加工製造を手がけています",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の加工製品は、多くの自動車メーカーのさまざまな車種に、広く採用されています",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 企業情報 高難度三次元形状の自動車部品加工・製造",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "以来一貫として、金属プレス部品加工に従事し、多くの自動車に搭載されている極めて複雑で難易度の高い三次元形状部品を主力製品としています",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "どこよりも安全で、高品質・低コスト・短納期の製品提供を可能とし、国内外の多くの大手自動車メーカー様にご愛用頂いております",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタL&F社製、金型保管用の重量ラック設置による金型保管倉庫新設",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "200tRYライン用 ORII製 2軸高速サーボロボット 更新導入",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "治工具設計、金型設計、試作開発・少量生産 機械加工、自動車部品製造",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・アルミの三次元絞り加工をＲＹロボットラインでの量産加工・ＰＲＧ加工",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品(ボディーパーツ、内装品、他)",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・アルミの三次元絞り加工をＲＹロボットラインでの量産加工を主力としている",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品(ボディーパーツ、内装品、他)",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品（車体、ブレーキ部品）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 お問い合わせ 高難度三次元形状の自動車部品加工・製造",
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "関連リンク - https://www.sakuramoto-k.co.jp/",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー Sakuramoto industry Co.ltd",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.sakuramoto.co.jp/",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.sakuramoto-k.co.jp/",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "自動車部品 加工サービス 桜本インダストリー | イプロスものづくり — 株式会社桜本インダストリーは、金属プレス加工を主力とする企業です。 自動車産業向けに複雑で高度な三次元形状部品を製造しており、 高い技術力と品質管理を持ってお客様のニーズにお応えしています。 品質と信頼性を重視し、常に先進の技術と設備を導入しており、 お客様との信頼 ...",
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 高難度三次元... — 私たちの得意なこと Special Skill 複雑な三次元形状を必要とする自動車部品の加工を得意としています。高張力鋼板（ハイテン）の塑性加工、アルミ材料を用いた自動車用床下遮熱板の製品加工を中心に、熟練の職人の技と、最新の生産管理体制の融合により、お客様のさまざまなご要望にお応え ...",
+    "url": "https://sakuramoto-i.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 技術力 高難度... — 設備紹介 Facility ハイフレックス・プレスマシン、RYロボット反転装置、多軸タッピングマシンのほか、各種測定器も完備。 複雑な形状のパーツであっても素早く高品質な製品加工を実現します。",
+    "url": "https://www.sakuramoto-i.co.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "桜本インダストリーの製品・サービス一覧｜イプロスものづくり — Jul 11, 2024 · 【私たちの得意なこと】 高張力鋼板の塑性加工 - 難加工成形部品の取り込み アルミ材料を用いた自動車用床下遮熱板の製品加工 職人の「技」と先進の生産管理体制の融合 ※詳しくはPDFをダウンロードしていただくか、お気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/company/detail/2114700/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 企業情報 高難...会社概要 - 桜本製作所株式会社桜本インダストリー | 企業詳細情報 | 燕三条ものづくり企業...桜本インダストリー | 企業情報 | イプロスものづくり株式会社桜本インダストリー（新潟県）の会社概要・役員 | Compalyze株式会社桜本インダストリー | 加工会社ナビ — こうした中で私たち“株式会社桜本インダストリー”は、物づくりのまち新潟県燕市に1994年に創立。 以来一貫として、金属プレス部品加工に従事し、多くの自動車に搭載されている極めて複雑で難易度の高い三次元形状部品を主力製品としています。 ご挨拶 私たち桜本製作所は1960年の創業以来、家電・自動車・OA機器等の分野における精密金型の設計製作、プレス加工の専門メーカーとして多くのお客様に高品質低コスト、短納期の製品提供を可能とすべく、常に新技術",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 桜本製作所株式会社桜本インダストリー | 企業詳細情報 | 燕三条ものづくり企業...桜本インダストリー | 企業情報 | イプロスものづくり株式会社桜本インダストリー（新潟県）の会社概要・役員 | Compalyze株式会社桜本インダストリー | 加工会社ナビ — ご挨拶 私たち桜本製作所は1960年の創業以来、家電・自動車・OA機器等の分野における精密金型の設計製作、プレス加工の専門メーカーとして多くのお客様に高品質低コスト、短納期の製品提供を可能とすべく、常に新技術の開発に努めております。 企業名 株式会社桜本インダストリー （サクラモトインダストリー） 企業概要・PR 鉄・アルミの三次元絞り加工をRYロボットラインでの量産加工を主力としている。 PRG加工ができる。 抵抗溶接機を使用しスポット・プロジェクションでナット・ボルトの組み付けを行う。 加工内容 プレス加工 ",
+    "url": "https://www.sakuramoto.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー | 企業詳細情報 | 燕三条ものづくり企業... — 企業名 株式会社桜本インダストリー （サクラモトインダストリー） 企業概要・PR 鉄・アルミの三次元絞り加工をRYロボットラインでの量産加工を主力としている。 PRG加工ができる。 抵抗溶接機を使用しスポット・プロジェクションでナット・ボルトの組み付けを行う。 加工内容 プレス加工 ...",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "pass": 3
+   },
+   {
+    "quote": "桜本インダストリー | 企業情報 | イプロスものづくり — Jul 11, 2024 · 桜本インダストリーの会社概要 バンパー、ピラーから床下遮熱板まで。 多くの自動車メーカーのさまざまな車種に広く採用 株式会社桜本インダストリーは、金属プレス加工を主力とする企業です。",
+    "url": "https://mono.ipros.com/company/detail/2114700/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー（新潟県）の会社概要・役員 | Compalyze — 〒959-0215 新潟県燕市に本社を置く株式会社桜本インダストリーの企業情報。株式会社桜本インダストリーは、新潟県燕市を拠点に、高難度三次元形状の自動車部品加工・製造を専門とする企業です。製造業 (自動車・輸送機器)、社会保険被保険者数35名。代表者 畠山晃。役員1名・登記3件。",
+    "url": "https://compalyze.co.jp/company/5110001015849",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 お問い合わせ ... — 株式会社桜本インダストリー（以下「当社」といいます）は、以下のとおり個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取組みを徹底させることにより、個人情報の保護を推進致します。 個人情報の管理 当社は、お客様の個人情報を ...",
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "治工具設計、金型設計、試作開発・少量生産 機械加工、自動車部品製造",
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "株式会社桜本インダストリー (旧桜本工業)｜新潟県燕市 お問い合わせ 高難度三次元形状の自動車部品加工・製造",
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 桜本インダストリー - Facebook 株式会社 桜本インダストリー",
+    "url": "https://www.facebook.com/株式会社-桜本インダストリー-397842680084606/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sakuramoto-k.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2001274360/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sakuramoto-i.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakuramoto-i.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakuramoto.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakuramoto-i.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mat-i.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://custom-industry.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-桜本インダストリー-397842680084606/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "桜本インダストリー 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2001274360/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://sakuramoto-i.co.jp/",
+    "https://www.sakuramoto-i.co.jp/business.html",
+    "https://mono.ipros.com/company/detail/2114700/category/",
+    "https://www.sakuraidc.co.jp/",
+    "https://www.sakuramoto.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桜本インダストリー 会社概要 事業内容",
+   "results": [
+    "https://www.sakuramoto-i.co.jp/about.html",
+    "https://www.sakuramoto.co.jp/company/",
+    "https://webdb.tsjiba.or.jp/main/company/00001799/show",
+    "https://mono.ipros.com/company/detail/2114700/",
+    "https://compalyze.co.jp/company/5110001015849",
+    "https://eigyo-mfg.com/service/navi/company/NfWF6nezpmUB",
+    "https://sakuramoto-i.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桜本インダストリー お問い合わせ メール",
+   "results": [
+    "https://www.sakuramoto-i.co.jp/contact.html",
+    "https://mat-i.com/contact/",
+    "https://custom-industry.co.jp/contact/",
+    "https://aoindustries.com/contact.do?language=ja",
+    "https://sakuramoto-i.co.jp/",
+    "https://www.sakuramoto.co.jp/contact/",
+    "https://www.sakuramoto.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 桜本インダストリー",
+   "results": [
+    "https://note.com/marisakura",
+    "https://note.com/shigen_kanri",
+    "https://note.com/sakuramoto02/n/n4ee48d42e0c2",
+    "https://note.com/spakona_ai/n/n9ecf0606078c",
+    "https://tales.note.com/",
+    "https://note.com/industry_alpha/n/n0765d414bb52",
+    "https://note.com/sio_daily/n/nbda7a8fea353"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 桜本インダストリー",
+   "results": [
+    "https://x.com/tamaki_Cherry/status/2118600080030875876",
+    "https://x.com/sanshoindy",
+    "https://x.com/reverse_tokyo",
+    "https://x.com/sakuramotokyoko",
+    "https://x.com/marisakura",
+    "https://x.com/39ram",
+    "https://x.com/tamaki_Cherry/status/2091852495341723845"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 桜本インダストリー",
+   "results": [
+    "https://www.linkedin.com/company/sunco-japan",
+    "https://www.linkedin.com/check/en",
+    "https://jp.linkedin.com/in/亮-山之内-a03587253",
+    "https://fr.linkedin.com/in/antton-rouget-5676a556",
+    "https://za.linkedin.com/company/linkedin",
+    "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "https://gb.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 桜本インダストリー",
+   "results": [
+    "https://www.facebook.com/株式会社-桜本インダストリー-397842680084606/",
+    "https://www.facebook.com/hi.industry/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/public/桜本.",
+    "https://www.facebook.com/SAKURAHONYA/",
+    "https://www.facebook.com/p/株式会社-桜本瓦工業-100077347995072/",
+    "https://www.facebook.com/2GymINDUSTRY/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桜本インダストリー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sakuramoto-i.co.jp/about.html",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://compalyze.co.jp/company/5110001015849",
+    "https://sakuramoto-i.co.jp/",
+    "https://note.com/marisakura",
+    "https://www.sakuramoto.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桜本インダストリー X 投稿",
+   "results": [
+    "https://www.sakuramoto-i.co.jp/about.html",
+    "https://sakuramoto-i.co.jp/",
+    "https://x.com/Reverse_Tokyo/status/2099407817413149095",
+    "https://x.com/Reverse_Tokyo/status/2080447949964992697",
+    "https://x.com/Reverse_Tokyo/status/2080230926823620959",
+    "https://x.com/tamaki_Cherry/status/1960290008830517488",
+    "https://x.com/Reverse_Tokyo/status/2084172108461191516"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

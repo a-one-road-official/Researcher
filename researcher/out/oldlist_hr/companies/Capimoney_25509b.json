@@ -1,0 +1,784 @@
+{
+ "name": "Capimoney",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:33:53.429536+00:00",
+ "official_url": "https://www.capimoney.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$18,000,000",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "London, England, United Kingdom",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Group payments and dividends, finally a priority.",
+    "url": "https://capimoney.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mitch Riley and Scott Liddle founded Capi in 2023, went through Y Combinator, and launched in Dakar that August. In April 2025, Capi raised a $14.5M Series A led by Creandum.",
+    "url": "https://capimoney.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FX partners — African currencies at fair prices | Capi Money",
+    "url": "https://capimoney.com/fx-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "African currencies at fair prices, settled on time.",
+    "url": "https://capimoney.com/fx-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get the local currency your programmes need on the ground, on agreed timelines.",
+    "url": "https://capimoney.com/fx-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Direct liquidity for traders, remittance providers, and businesses moving African currencies.",
+    "url": "https://capimoney.com/fx-trading-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Banking and payments experts across product, engineering, compliance and operations.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "We operate in regulated environments where trust, safety, and reliability are non-negotiable. Moving fast at Capi means acting with urgency and pragmatism, not recklessness.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "We are tackling inherently hard problems. Setbacks and failure are inevitable. Resilience means facing difficulty honestly, supporting one another, and emerging stronger.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is too important (and too difficult) to compromise on talent. We hire people who are exceptional at what they do and humble in how they do it. We put team before self, believe no task is beneath us, and assume good intent.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "Before Capi, Mitch was COO, CFO, and General Counsel at Taptap Send. Prior to that, he launched new markets and ran field operations across Africa and Latin America at GiveDirectly. A former Cravath lawyer turned startup builder, Mitch is driven to build financial infrastructure that expands global access and opportunity.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "Before Capi, Scott was CRO and CMO at Taptap Send, where he launched operations across 25 markets. Prior to that, he founded SpareHand and led a 200-person team across the Middle East and Afghanistan at Turquoise Mountain. A polyglot, Scott is driven to build infrastructure that connects economies and expands opportunity.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibited Industries and Countries — Capi Money",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibited industries and countries",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibited Industries",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Any illegal products or services;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Adult content (videos, magazines, DVDs, galleries);",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "CBD oil and related products;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Credit card / identity theft protection;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Foreclosure protection;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Investment programs and business opportunities;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Capi Money will not onboard or service any client with a material business presence in the following countries, nor process any transactions to or from them:",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "Clients with a material business presence in the following countries may be onboarded subject to Enhanced Due Diligence (EDD):",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "These lists are updated at least yearly. Applicants declined based on location may reapply at any time.",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   },
+   {
+    "quote": "During onboarding, you will be asked to provide information about your company and upload the following documents to verify your business:",
+    "url": "https://capi-money.zendesk.com/hc/en-us/articles/25025823121692-How-can-I-start-using-Capi-Money",
+    "pass": 3
+   },
+   {
+    "quote": "Proof of business address dated within the last 6 months (for example a utility bill, bank statement, or rental contract issued in the company’s name).",
+    "url": "https://capi-money.zendesk.com/hc/en-us/articles/25025823121692-How-can-I-start-using-Capi-Money",
+    "pass": 3
+   },
+   {
+    "quote": "Importers of goods in Africa pay up to 10% to settle an invoice and wait weeks for the payment to arrive. We’re on a mission to give businesses in Africa the same price and speed as businesses expect in the US and Europe.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money has approximately",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Debt collection agencies;",
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Capi Moneyの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 出典・生成情報 本ページの企業情報は、公式サイト（https://capimoney.com）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。",
+    "url": "https://www.firstcvc.jp/global/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "How can I start using Capi Money? – Capi Money — To get started with Capi, you can create your account in just a few minutes using this link: https://app.capimoney.com/sign-up?locale=fr. During onboarding, you will be asked to provide information about your company and upload the following documents to verify your business:",
+    "url": "https://capi-money.zendesk.com/hc/en-us/articles/25025823121692-How-can-I-start-using-Capi-Money",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money — The business account for emerging markets trade — African businesses pay suppliers in 90+ countries with Capi: top up in local currency, hold USD and EUR balances, track every payment on WhatsApp.",
+    "url": "https://capimoney.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money - creandum.com — Capi Money Capi Money is a 24/7 self-service platform that allows importers to pay invoices of up to $/€1 million to their suppliers around the world within 48 hours—to cut out middlemen, speed up transactions, and reduce excessive fees. Small and medium sized businesses sit at the heart of any economy. In unlocking global trade for SMEs in emerging markets, Capi Money ",
+    "url": "https://creandum.com/commitments/capi-money/",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money: Helping businesses in emerging markets make pay ... — Capi helps businesses in emerging markets make international payments. Importers in emerging markets pay up to 10% to settle invoices and wait weeks for payments to arrive. We’re on a mission to give businesses in emerging markets the same price and speed as we expect in the US and Europe.",
+    "url": "https://www.ycombinator.com/companies/capi-money",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money — The business account for emerging markets trade — Pay suppliers in 30+ currencies to 90+ countries via SWIFT, SEPA, stablecoins or Alipay. Convert local currency to USD and EUR when the rate works for you. Hold your funds or pay right away. Top up in local currency and pay everywhere Visa is accepted, up to $25k per payment. Tailored to every business. Your supplier paid in 48h, not 1",
+    "url": "https://capimoney.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Capi — Capi Money — Banking and payments experts across product, engineering, compliance and operations. Headquartered in London and Paris, with offices in 10+ locations across emerging markets. Our mission. Emerging markets are home to the world’s fastest-growing economies.",
+    "url": "https://capimoney.com/about-capi",
+    "pass": 3
+   },
+   {
+    "quote": "What is Capi Money? – Capi Money — Capi Money helps businesses in emerging markets make international payments in a simple, fast, and secure way.Goods importers pay up to...",
+    "url": "https://capi-money.zendesk.com/hc/en-us/articles/24809692065820-What-is-Capi-Money",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How CapiMoney Uses Software & Services — Explore case studies featuring CapiMoney as the customer — learn how vendors and partners helped CapiMoney solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/capimoney",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: CapiMoney cuts onboarding from 3 weeks to 3 ... — As a result, AiPrise helped CapiMoney reduce client onboarding time from three weeks to just three minutes, slash operational costs by 75%, and increase their KYC completion rate to 90% with minimal manual intervention.",
+    "url": "https://www.casestudies.com/company/aiprise/case-study/driving-growth-in-african-markets-capimoneys-partnership-with-aiprise",
+    "pass": 3
+   },
+   {
+    "quote": "Driving Growth in African Markets: CapiMoney’s Partnership ... — As CapiMoney expanded into over 20 African markets, they faced a number of serious compliance and operational challenges. Verifying businesses across different countries meant dealing with v aried regulations and inconsistent data sources.",
+    "url": "https://www.aiprise.com/case-studies/driving-growth-in-african-markets-capimoneys-partnership-with-aiprise",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money Revenue, Funding & Valuation - prospeo.io — How much funding has Capi Money raised? Capi Money has raised a total of $18,000,000 across 2 funding rounds. This investment has helped the company grow and expand its operations.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money – Financials, Industry Trends & Funding Info – 2026 — Capi Money Revenue & Valuation With growing operations, Capi Money reportedly earns $5M per year. Capi Money’s operational efficiency results in $168K revenue per employee. Capi Money has received total funding worth $23M.",
+    "url": "https://compworth.com/company/capi-money",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money Revenue 2024: $2.9M Est. - getlatka.com — Oct 30, 2026 · Who is the CEO of Capi Money? Mitch Riley is the CEO of Capi Money and founded the company in 2023.",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money - 2026 Company Profile, Team, Funding ... - Tracxn — Apr 7, 2026 · Capi Money is a series A company based in Toronto (Canada), founded in 2023 by Mitch Riley and Scott Liddle. It operates as a Cross-border remittance and currency exchange solution for businesses. Capi Money has raised $20.1M in funding from Y Combinator and Creandum.",
+    "url": "https://tracxn.com/d/companies/capimoney/__56xXonPKP4iqD7yu5J027ZNvF-3-15Bc4WnLdvh8SGI",
+    "pass": 3
+   },
+   {
+    "quote": "Capi 2026 Company Profile: Valuation, Funding & Investors ...Capi Money Funding History: $17.9M | Indexed.vcCapi - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, investors, and executives for Capi. Use the PitchBook Platform to explore the full profile. Nov 19, 2026 · Capi Money is a fintech company in London, United Kingdom, founded in 2023. It h",
+    "url": "https://pitchbook.com/profiles/company/534577-87",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We're backed by Firstminute Capital, Y Combinator, General Catalyst, Raba, Kima Ventures, Africa Fintech Collective, Musha Ventures, Four Cities, former a16z and YC partners (including Paul Graham), scouts from a16z and Sequoia, and co-founders and operators from Onfido, Taptap Send, McKinsey, Earnest, GiveDirectly, and Turquoise Mountain",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Capi Money Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Capi Money",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Importers of goods in Africa pay up to 10% to settle an invoice and wait weeks for the payment to arrive. We’re on a mission to give businesses in Africa the same price and speed as businesses expect in the US and Europe.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Capi Money?",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Capi Money have?",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money Revenue 2024: $2.9M Est.",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money has not published its revenue. GetLatka estimates it at about $2.9M a year (June 2024).",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money CEO, founders & employees",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mitch Riley founded Capi Money in 2023 and runs it as CEO. Capi Money had 5–19 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Capi Money's revenue?",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Capi Money's revenue at about",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Capi Money have?",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Capi Money - Facebook Aug 31, 2023 · Capi Money. 7 likes. Helping importers in Africa pay international suppliers with a reliable source of foreign currency",
+    "url": "https://www.facebook.com/p/Capi-Money-100095552430587/",
+    "pass": 3
+   },
+   {
+    "quote": "Capi Money - Facebook Aug 31, 2023 · Capi Money. 2 likes. Helping importers in Africa pay international suppliers with a reliable source of foreign currency",
+    "url": "https://www.facebook.com/100095552430587/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://capimoney.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/fx-trading-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/about-capi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/prohibited-industries-and-countries",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/capimoney.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capi-money.zendesk.com/hc/en-us/articles/25025823121692-How-can-I-start-using-Capi-Money",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://capimoney.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokunaga-lawfirm.com/column/2026/11/24/capula-fake-sagi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kapital.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.capy.me/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kapital.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://capimoney.com/about-capi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capgemini.com/jp-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/capimoney",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/aiprise/case-study/driving-growth-in-african-markets-capimoneys-partnership-with-aiprise",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aiprise.com/customer-proof",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/capgemini-case-study-64988438/64988438",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/capi-money-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/capi-money",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/capimoney.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/capimoney/__56xXonPKP4iqD7yu5J027ZNvF-3-15Bc4WnLdvh8SGI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Capi-Money-100095552430587/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100095552430587/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Capimoney 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/capimoney.com",
+    "https://capi-money.zendesk.com/hc/en-us/articles/25025823121692-How-can-I-start-using-Capi-Money",
+    "https://capimoney.com/",
+    "https://tokunaga-lawfirm.com/column/2026/11/24/capula-fake-sagi/",
+    "https://creandum.com/commitments/capi-money/",
+    "https://huntscreens.com/ja/products/capi-money",
+    "https://capimoney.com/about-capi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://capimoney.com/",
+    "https://www.kapital.jp/",
+    "https://corp.capy.me/",
+    "https://www.ycombinator.com/companies/capi-money",
+    "https://ke.linkedin.com/company/capimoney",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney Japan",
+   "results": [
+    "https://www.kapital.jp/",
+    "https://capimoney.com/",
+    "https://capimoney.com/about-capi",
+    "https://www.capgemini.com/jp-jp/",
+    "https://capi-money.zendesk.com/hc/en-us/articles/24809692065820-What-is-Capi-Money",
+    "https://capimoney.com/exporters",
+    "https://capimoney.com/help"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/capimoney",
+    "https://www.casestudies.com/company/aiprise/case-study/driving-growth-in-african-markets-capimoneys-partnership-with-aiprise",
+    "https://www.aiprise.com/case-studies/driving-growth-in-african-markets-capimoneys-partnership-with-aiprise",
+    "https://www.slideshare.net/slideshow/capgemini-case-study-64988438/64988438",
+    "https://www.researchgate.net/publication/353217147_The_Future_with_New_Brand_Identity_-_Success_Story_of_Capgemini_A_Case_Study",
+    "https://www.capgemini.com/us-en/news/client-stories/",
+    "https://www.capgemini.com/news/client-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.xm.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/capi-money-revenue",
+    "https://compworth.com/company/capi-money",
+    "https://getlatka.com/companies/capimoney.com",
+    "https://tracxn.com/d/companies/capimoney/__56xXonPKP4iqD7yu5J027ZNvF-3-15Bc4WnLdvh8SGI",
+    "https://pitchbook.com/profiles/company/534577-87",
+    "https://indexed.vc/companies/capimoney",
+    "https://www.cbinsights.com/company/capi-money"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Capimoney",
+   "results": [
+    "https://note.com/tag/GPT-6+Cyber",
+    "https://note.com/takken_capy/n/n5ef5d23e174e?hl=en",
+    "https://note.com/fond_cobra6179/n/n0f4a626592aa?hl=en",
+    "https://note.com/hiroyukika3/n/nd280f1774134?hl=en",
+    "https://note.com/chachabee/n/n3b4b408d35fe?hl=en",
+    "https://note.com/gzkb/n/n012636135484?hl=en",
+    "https://note.com/sekhmet_games/n/nfd13c653dd14"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Capimoney",
+   "results": [
+    "https://x.com/CapiLynn",
+    "https://x.com/CapitoMoney/status/2123183665186210009",
+    "https://money.x.com/en/i/faq",
+    "https://x.com/CAPICATcoin/status/2100664218072543664",
+    "https://x.com/theobjectivist",
+    "https://x.com/lanisusername/status/2127466015529583023",
+    "https://x.com/capixbt/status/2096985988484760053"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Capimoney",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Capimoney",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Capi-Money-100095552430587/",
+    "https://www.facebook.com/100095552430587/",
+    "https://www.facebook.com/caspercapitaltv/",
+    "https://developers.facebook.com/documentation/ads-commerce/conversions-api/guides/gateway/",
+    "https://developers.facebook.com/documentation/ads-commerce/conversions-api/app-events/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/sadaaki",
+    "https://capimoney.com/about-capi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Capimoney X 投稿",
+   "results": [
+    "https://x.com/capmoney",
+    "https://x.com/i/trending/2124342799289995461",
+    "https://capmoney.app/support/",
+    "https://capimoney.com/",
+    "https://www.pixiv.net/artworks/152604244",
+    "https://creandum.com/commitments/capi-money/",
+    "https://capimoney.com/help"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

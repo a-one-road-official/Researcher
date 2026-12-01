@@ -1,0 +1,519 @@
+{
+ "name": "Playquell",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜未接触",
+ "researched_at": "2026-12-01T06:34:16.785488+00:00",
+ "official_url": "https://playquell.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.",
+    "url": "https://playquell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Another company owns Quell. The date and price of the deal are not on record.",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
+    "url": "https://playquell.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Quell Impact Fitness Gaming System: Comprehensive Setup Guide日本導入が決定したホンダ「インテグラ Type S」最速試乗 シビック Ty...Amazon.co.jp: Playwell Tank-G マルチエフェクトギターペダル エレキ...playwell inc. — Ideas in play. Systems in motion.Quellの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Download the launcher on the computer you'll use for gaming by visiting playquell.com/start and selecting the Windows or macOS download button. Ensure your",
+    "url": "https://manuals.plus/video/77cfb81f464a7533f16bf02bfd6720e836acc6741a1cd97c585eca3767231bf8",
+    "pass": 3
+   },
+   {
+    "quote": "Quell Revenue 2023: $7.8M Est. - GetLatka — Quell Revenue 2023: $7.8M Est. - GetLatka GetLatka https://getlatka.com > playquell",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Quell Revenue 2023: $7.8M Est.",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue & acquisition",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Quell has not published its revenue. Growjo puts it at about $7.8M a year (December 2023).",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Quell CEO, founders & employees",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Cameron Brookhouse founded Quell in 2020 and led it as CEO. Quell had 57 employees (December 2023, Growjo estimate).",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "What was Quell's revenue?",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Quell's revenue at about",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Quell have?",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/playquell.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Quell | Fitness Gaming (@ playquell ) / X Quell | Fitness Gaming (@ playquell ) / X X https://x.com > playquell",
+    "url": "https://x.com/playquell",
+    "pass": 3
+   },
+   {
+    "quote": "Ian Hughes/epredator on X: \"Received my @playquell unit today ... Received my @playquell unit today. It’s been a while since backing it in 2020 on Kickstarter :) punch hand motion controllers and body movement sensor belt with optional resistant bands to use as an exercise game controller.",
+    "url": "https://x.com/epredator/status/1777744554357067886",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Quell (@ playquell ) - Facebook Quell (@ playquell ) - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/playquell/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://playquell.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.aiqveone.co.jp/news/service/20250207-playable-mobile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://interbelle.co.jp/media_sp/information/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E7%99%BA%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%80%8C%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%8C%E6%97%A5%E6%9C%AC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiqveone.co.jp/news/service/20250516-playable/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://playwell.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/playquell/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plazajapan.com/?srsltid=AY6E9618hSsuYml2rJ8_oLeFtbHXupTPgqsP9zsjnsQUYs6v82nNmvg6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/quell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://castle.xyz/explore/tag/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/str/playjapan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960A9UhwO_XX_S5VrBQt_dz55b2WNXcgnVJM975HqmOBnbQUJfRR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E963Lbn4VH-GbKwghPlyk82ysTQLDIU-aSn7x2eiZ5G_CsW-exRvH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uncountable.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyperhuman.cc/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelworkouts.com/agency-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/playquell.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/quell-1ffb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/quell/__5To6VeNf10_L4a-OZUrYkebxk7K8viM3jdSC0wjceBw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.workspace.co.uk/content-hub/entrepreneurs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/playquell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/epredator/status/1777744554357067886",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/playquell/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/playquell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/playquell/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Playquell 日本 導入",
+   "results": [
+    "https://www.aiqveone.co.jp/news/service/20250207-playable-mobile/",
+    "https://interbelle.co.jp/media_sp/information/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E7%99%BA%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%80%8C%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%8C%E6%97%A5%E6%9C%AC/",
+    "https://www.aiqveone.co.jp/news/service/20250516-playable/",
+    "https://playwell.jp/",
+    "https://manuals.plus/video/77cfb81f464a7533f16bf02bfd6720e836acc6741a1cd97c585eca3767231bf8",
+    "https://www.firstcvc.jp/global/playquell.com",
+    "https://blog.ja.playstation.com/2026/11/09/20261109-playstation-portal-announcement-o/",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://www.amazon.co.jp/Playwell-マルチエフェクトギターペダル-TANK-G-デジタルエレキギターエフェクター/dp/B0CPDYLXL6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Playquell 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.facebook.com/playquell/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://chigai-hikaku.com/?p=36920",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Playquell Japan",
+   "results": [
+    "https://www.plazajapan.com/?srsltid=AY6E9618hSsuYml2rJ8_oLeFtbHXupTPgqsP9zsjnsQUYs6v82nNmvg6",
+    "https://uk.linkedin.com/company/quell",
+    "https://castle.xyz/explore/tag/japan",
+    "https://www.ebay.com/str/playjapan",
+    "https://www.richter-spielgeraete.de/en/play-spaces/playville-takatsuki-2018-690/",
+    "https://www.instagram.com/reel/DAdqdrcyFTG/",
+    "https://www.youtube.com/watch?v=lXw8Chx6J_g",
+    "https://www.facebook.com/PlaylandJapan/",
+    "https://www.play-asia.com/en/games/japan_pre-orders/14/712fd?srsltid=AY6E962FbVHgU07y3_cnckrPAe_rFNBYCQCXwwfRbp7twQ_VgFFnF66F",
+    "https://www.facebook.com/playquell/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Playquell manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960A9UhwO_XX_S5VrBQt_dz55b2WNXcgnVJM975HqmOBnbQUJfRR",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963Lbn4VH-GbKwghPlyk82ysTQLDIU-aSn7x2eiZ5G_CsW-exRvH",
+    "https://www.uncountable.com/case-studies",
+    "https://www.pekoprecision.com/resources/casestudies/",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.trustpilot.com/review/playquell.com"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Playquell white label OR reseller OR partner program",
+   "results": [
+    "https://hyperhuman.cc/resellers",
+    "https://whitelabelworkouts.com/agency-reseller-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.looksomething.com/resellers",
+    "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "https://simvoly.com/website-reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Playquell founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/playquell.com",
+    "https://www.crunchbase.com/organization/quell-1ffb",
+    "https://tracxn.com/d/companies/quell/__5To6VeNf10_L4a-OZUrYkebxk7K8viM3jdSC0wjceBw",
+    "https://www.workspace.co.uk/content-hub/entrepreneurs/workspace-customer-quell-tech-celebrates-$3m-in-se",
+    "https://growjo.com/company/PlaytestCloud",
+    "https://www.linkedin.com/posts/michailkatkoff_the-math-that-killed-gaming-vc-gaming-startup-activity-7457398814417780737-5u4N",
+    "https://www.youtube.com/watch?v=7JH3tNDJgQU",
+    "https://investgame.net/news/digest/42-2026/",
+    "https://www.play.vc/news",
+    "https://techlist.ai/playquell.com"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Playquell",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/winracingclub",
+    "https://note.com/kenhori2",
+    "https://note.com/kc_tmn/n/n593da9da51c9?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/tsujitax/n/n07ef8a30688c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Playquell",
+   "results": [
+    "https://x.com/playquell",
+    "https://x.com/duportet",
+    "https://x.com/DrunkenMstrPaul",
+    "https://x.com/epredator/status/1777744554357067886",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/SandyLockie",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Playquell",
+   "results": [
+    "https://uk.linkedin.com/company/quell",
+    "https://uk.linkedin.com/in/matthew-jeffery-74809b24",
+    "https://uk.linkedin.com/in/diego-maga%C3%B1a-ib%C3%A1%C3%B1ez-7984b4151",
+    "https://uk.linkedin.com/in/natalielouiseholder",
+    "https://uk.linkedin.com/in/itsbxd",
+    "https://dk.linkedin.com/in/wouter-van-veen-ba1463106",
+    "https://it.linkedin.com/in/gianluca-bargellini",
+    "https://it.linkedin.com/in/fcolliv",
+    "https://it.linkedin.com/in/luca-donzelli-1b17a0220",
+    "https://it.linkedin.com/in/riccardo-berardi-9826a0186"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com Playquell",
+   "results": [
+    "https://www.facebook.com/playquell/",
+    "https://www.facebook.com/groups/Quest2Community/posts/1278092483337145/",
+    "https://www.facebook.com/LDAworld/videos/%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99-fitforce-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A2-%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%9E%E0%B8%87/256228488780007/?locale=da_DK",
+    "https://www.facebook.com/playquell/shop/",
+    "https://www.facebook.com/playquell/posts/lets-play-this-or-that-which-ones-are-you-picking-quell-fitnessgaming-playquell-/964763322337666/",
+    "https://www.facebook.com/playquell/videos/get-lost-in-your-workout-with-the-quell-fitness-gaming-platform/1138807964044985/",
+    "https://www.facebook.com/playquell/posts/were-about-to-plug-you-working-out-has-never-been-so-fun-have-you-played-shardfa/973520744795257/",
+    "https://www.facebook.com/playquell/videos/1029277425045438/",
+    "https://www.facebook.com/playquell/reels/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Playquell note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/cwmasaki",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Playquell X 投稿",
+   "results": [
+    "https://x.com/playquell",
+    "https://www.instagram.com/playquell/",
+    "https://www.facebook.com/playquell/",
+    "https://playquell.co.uk/",
+    "https://www.reviews.io/company-reviews/store/playquell.com",
+    "https://www.playxplaystudios.com/",
+    "https://www.playbookux.com/",
+    "https://x.com/itplaysout",
+    "https://www.playq.com/",
+    "https://poipiku.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

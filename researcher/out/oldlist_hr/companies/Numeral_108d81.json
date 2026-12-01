@@ -1,0 +1,1535 @@
+{
+ "name": "Numeral",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T07:04:56.520486+00:00",
+ "official_url": "https://www.numeral.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "05-Jun-2023 $4.4M $500K  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "label": "Seed-1",
+    "value": "182,304 $0.000010 8% $0.82 $0.82 1x $0.82 0.92%",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "1,909,547 $0.000010 8% $2.19 $2.19 1x $2.19 9.6%",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI agents proactively monitor your government tax portals daily for notices and updates.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI product classification",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise product classification at scale.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product tax categories",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real human support from onboarding through filings and beyond.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral provides documentation and support in the event of an audit.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intuit Enterprise Suite",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Funding will accelerate product development, support continued hiring, and help Numeral serve more businesses and accounting firms worldwide.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "recently enacted a law that will extend sales and use tax to prewritten software, including SaaS and software delivered electronically or accessed remotely, beginning in 2027",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": ". “Businesses need infrastructure that can keep pace as rules and requirements change across jurisdictions, without adding more manual work for their teams. We’re building Numeral to provide that foundation, backed by tax expertise and service that customers can rely on.”",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "The investment comes at a time of significant momentum for Numeral. Key milestones include a 327% year-over-year increase in total transaction volume, and Numeral expects to process more than 80 million transactions via its tax engine.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "“Sales tax is mission-critical to get right, and the complexity is only growing as regulations expand into new products and markets,”",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": ", financial platforms and enterprise resource planning systems.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2023 by Ross and CTO Matt DuVall, Numeral previously raised a $35 million Series B in September 2025. Its existing investors include Benchmark, Uncork Capital, Y Combinator, Mantis, FCVC, and Mayfield.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "This press release contains forward-looking statements that are subject to risks and uncertainties, and actual results may differ materially from those expressed or implied. Forward-looking statements speak only as of the date of this release. Numeral undertakes no obligation to update these statements, except as required by law.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral Partner Program",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re an accounting firm, fractional CFO, technology partner, or software provider, and you’d like to refer clients to Numeral, we’d love to partner with you.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Intuit Enterprise Suite",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Real human support from onboarding through filings and beyond.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral provides documentation and support in the event of an audit.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Join Numeral’s partner program",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Offer your clients an end-to-end sales tax compliance solution—let Numeral handle the heavy lifting of preparing and filing returns.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Training and access to tax specialists help partners build on their expertise and support clients as compliance requirements evolve.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "We provide multiple opportunities to showcase you in our marketing campaigns, including webinars, blog posts, newsletters, and in-person events.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Tax Partner Program for Accountants | Numeral",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral partner program",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "One partner program. Every kind of practice.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Regional and boutique SALT practices",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "CAS & outsourced CFO practices",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Add sales tax to the services you already provide for clients.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Bookkeepers & sole practitioners",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your reputation",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "A two-way partner model with multiyear partner rewards you can keep or pass on to clients at the opportunity level. Sales tax becomes a profit center and not a client problem you absorb.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Named contacts, fast answers, and curated support from the sale through onboarding and ongoing support. We're built to be easy to work with when you're already stretched thin.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "A transparent product roadmap and continuous investment in an AI-powered platform plus real tax expertise — shaped directly by partner feedback, not decided in a vacuum.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Bulk client onboarding",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Offer Numeral under our brand or your own, and own the client relationship, pricing and renewals.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Co-marketing materials",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "First priority on Numeral sourced leads",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Bespoke co-marketing opportunities",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Access to the product roadmap",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Priority placement on Numeral advisory board",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Sona Akmakjian, CPA, leads Numeral's accounting firm strategy and partner ecosystem — working directly with firms to build the growth, product, and go-to-market relationships that fit their practice.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Numeral Partner Program",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Aggregate sales across DTC, marketplaces, and wholesale for comprehensive nexus monitoring and alerts.",
+    "url": "https://www.numeral.com/solutions/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "to register, file, and remit automatically the moment you incur new liabilities. Prefer to review registrations and filings prior to submission? Review and approve them directly from your dashboard in a few clicks.",
+    "url": "https://www.numeral.com/solutions/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "to register and file automatically the moment you incur new liabilities. Prefer to review registrations and filings prior to submission? Review and approve them directly from your dashboard in a few clicks.",
+    "url": "https://www.numeral.com/solutions/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Join over 4,000 businesses that stay compliant with Numeral’s proactive solution for sales tax compliance.",
+    "url": "https://www.numeral.com/solutions/distribution-wholesale",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral handles global registrations, filings, calculations, collection, and remittance in-house with a dedicated team. No need to manage a patchwork of regional providers.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "Get notified as you approach and reach sales tax, VAT, or GST nexus thresholds.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "Calculate and collect with precision",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "How much support do you provide?",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "Payment services for US customers are provided by Airwallex US, LLC (NMLS #1928093), a licensed money transmitter in most states. If you have concerns or wish to obtain information about Airwallex's licenses, click",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral Pricing | Compare Prices by Plan",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AI product classification",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Everything in Professional and:",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated technical support and onboarding",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Rooftop accuracy with true coordinate-level precision across all jurisdictions",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Process requests with 140ms p95 latency",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How is Numeral priced?",
+    "url": "https://www.numeral.com/pricing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The trusted solution for U.S. sales tax, VAT, and GST compliance, used by 4,000+ global businesses.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 4,000 customers.",
+    "url": "https://www.numeral.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral’s growth is also extending across a broader mix of industries. The company recorded a significant increase in software, distribution, and manufacturing customers, many of which are dealing with significant change.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "The trusted solution for U.S. sales tax, VAT, and GST compliance, used by 4,000+ global businesses.",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral serves more than 4,000 customers, including many of the fastest-growing ecommerce brands, venture-backed startups, and some of the largest distribution and manufacturing businesses. Founded in 2022, Numeral has raised $157M in funding and is backed by investors including Insight Partners, Salesforce Ventures, Benchmark, Mayfield, and Y Combinator.",
+    "url": "https://www.numeral.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "operators, and engineers.",
+    "url": "https://www.numeral.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "From marketplaces processing tens of billions to Big Four accounting firms, Numeral is already trusted by more than 3,500 companies. The company supports the full sales tax compliance lifecycle, alongside VAT and GST compliance in more than 90 countries.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "The trusted solution for U.S. sales tax, VAT, and GST compliance, used by 4,000+ global businesses.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "“Tax compliance has traditionally forced businesses to choose between expensive manual work and software that still leaves them carrying the operational burden,” said",
+    "url": "https://www.numeral.com/blog/series-c",
+    "pass": 1
+   },
+   {
+    "quote": "Earn recurring revenue from referrals or pass those incentives on to clients at the individual opportunity level.",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral connects directly to your sales channels and HR software to continuously monitor sales tax exposure across every revenue stream and team location.",
+    "url": "https://www.numeral.com/solutions/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Join over 4,000 businesses including Brex, Supabase, and RevenueCat that trust Numeral for end-to-end sales tax compliance.",
+    "url": "https://www.numeral.com/solutions/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your billing platforms and HR software to continuously monitor indirect tax exposure across every revenue stream and team location.",
+    "url": "https://www.numeral.com/solutions/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your billing platforms and HR software to continuously monitor indirect tax exposure across every revenue stream and team location.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. A dedicated account manager will handle all correspondence with foreign revenue agencies—from opening letters to responding to inquiries—and alert you to any required actions so you remain in full control without the hassle.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "\"Sales tax is not necessarily a strategic focus,\" he explained. \"It's pure compliance. There's no revenue that can be generated, or even cost savings. So when I start working with companies, one of the patterns I see is that it's not something they're proactively focused on.\"",
+    "url": "https://www.numeral.com/customers/character-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Brex is growing quickly; it increased revenue by 80% year-over-year in 2025. And it has become a global solution, expanding into new regions and serving many large and fast-growing enterprises.",
+    "url": "https://www.numeral.com/customers/brex",
+    "pass": 1
+   },
+   {
+    "quote": "New partner program helps partners meet clients’ ever-changing sales tax compliance needs while broadening their services and creating revenue opportunities",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "- Partners can refer clients, resell or white-label the platform, or build Numeral into their own practices and products. They can also implement Numeral for their clients, expanding their services and creating another revenue stream. Each partner picks the approach that fits how their business already serves clients.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "- Partners can earn recurring revenue from referrals or pass those incentives on to clients at the individual opportunity level. Both options count toward Platinum status, allowing partners to advance through the program in a way that best suits their business model.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "The counters that carry ordinary conversation:",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral (Financial Software) has 165 total employees.",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "quote": "What is Numeral (Financial Software)’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Numeral (Financial Software) is",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "quote": ", which is written right to left, numerals are read exactly as the Arabic digits are arranged—starting from the rightmost edge (the ones place) and adding larger places toward the left. Taking these multilingual circumstances into account, I have set down some broad observations exploring the background behind how the order of English numerals reversed.",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "generally arrange values from larger to smaller places from left to right (e.g., XXI = 21, V̄DCLXXVIII = 5678). This visual arrangement matches the word order of the Latin vīgintī ūnus.",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While Roman numerals incorporate subtractive notation—such as writing 4 as IV and 9 as IX—in the positional decimal system, each place is represented by digits from 0 to 9, neatly arranged from left to right as \"hundreds place → tens place → ones place.\" As these numerals took root in commerce and daily calculation,",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "it likely became overwhelmingly more rational to align the visual arrangement of numbers (from left: 2 in the tens place → 1 in the ones place) with the spoken word order (twenty → one)",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Sanskrit, the classical language of India that gave birth to the positional notation system that spread to Europe, there were broadly two patterns for arranging numerals. One was arranging them",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "—\"ones place → tens place → hundreds place → thousands place\" (the same order as modern Arabic). The other was \"arranging them in order from the larger place, but",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", and written notation was standardized into a format arranged from left to right, from the highest place value to the lowest (5678).",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although the arrangement where \"the ones place is on the right, and the digits increase to the left as place values rise\"",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As one reason why the English 21 is twenty-one rather than twenty-and-one, it was mentioned on a heldio broadcast that twen-ty-and-one carries a stressed-unstressed-unstressed-stressed rhythm that does not fit the",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When expressing multi-digit numbers in bhūtasaṃkhyā, just like the word order of Sanskrit numerals mentioned earlier, digits are arranged in ascending order starting from the lowest place: \"ones place → tens place → hundreds place → thousands place.\"",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "sense organs (indriya), five great elements (bhūta), arrows (bāṇa), etc.",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", the symbolic words are arranged in the order of \"8 → 7 → 6 → 5,\" resulting in a compound word such as the following:",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "nāga (serpent = 8) + ṛṣi (sage = 7) + rasa (taste = 6) + bāṇa (arrow = 5)",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "* The numeral ān underwent grammaticalization and acquired its function as an indefinite article.",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is this number sense something acquired only after learning number words and numerals? Or does it exist even earlier?",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"The workings of the visual system seem to be sufficient to arrive at a visual sense of number.\"",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(The workings of the visual system alone appear to be sufficient to arrive at a visual sense of number.)",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Numeral Partner Program",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Join Numeral’s partner program",
+    "url": "https://www.numeral.com/partner-program",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Tax Partner Program for Accountants | Numeral",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Numeral partner program",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "One partner program. Every kind of practice.",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Resell or white-label",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Numeral Partner Program",
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. A dedicated account manager will handle all correspondence with foreign revenue agencies—from opening letters to responding to inquiries—and alert you to any required actions so you remain in full control without the hassle.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "from wholesale buyers in order to ensure that resellers are",
+    "url": "https://www.numeral.com/customers/fishwife",
+    "pass": 1
+   },
+   {
+    "quote": "Resellers don't pay taxes when purchasing items wholesale to sell to customers. However, they must provide an exemption certificate, and the company selling them the items must keep that certificate on file.",
+    "url": "https://www.numeral.com/customers/fishwife",
+    "pass": 1
+   },
+   {
+    "quote": "Businesses like Fishwife sell to numerous resellers, so many exemption certificates must be collected and managed. This means keeping them on file, making sure they are valid, and taking action to update them if and when they expire.",
+    "url": "https://www.numeral.com/customers/fishwife",
+    "pass": 1
+   },
+   {
+    "quote": "New partner program helps partners meet clients’ ever-changing sales tax compliance needs while broadening their services and creating revenue opportunities",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": ", the AI-powered sales tax compliance platform, today launched the Numeral Partner Program, helping accounting and advisory firms, value-added resellers, systems integrators, and technology providers expand their services to meet clients’ evolving sales tax compliance needs.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "“Our partners are the trusted voice their clients turn to when compliance gets complicated,” said Sona Akmakjian, Global Head of Accounting Strategy & Partnerships at Numeral. “The Numeral Partner Program helps them turn that trust into growth and more value to mutual clients, with multiyear rewards, dedicated support and new ways to expand the services they offer.”",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "Highlights of the Numeral Partner Program include:",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "- Partners can refer clients, resell or white-label the platform, or build Numeral into their own practices and products. They can also implement Numeral for their clients, expanding their services and creating another revenue stream. Each partner picks the approach that fits how their business already serves clients.",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "Its platform combines automation with human expertise, helping partners serve clients as their tax obligations evolve. The partner program builds on Numeral’s investment in expanding its compliance capabilities and reach, supported by its",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   },
+   {
+    "quote": "To learn more about the Numeral Partner Program, visit",
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "When we say concierge support, we mean it. Leverage our team for expert guidance every step of the way. Chat with us, send an email, or schedule a meeting with our team.",
+    "url": "https://www.numeral.com/solutions/global",
+    "pass": 1
+   },
+   {
+    "quote": "\"There's a human touch to Numeral that you don't get with most systems,\" she said. \"The thing that I love so much about Numeral is that it's not just a tool or a piece of faceless software. There are real humans behind it that I can communicate with over email, and they're both incredibly buttoned-up and very responsive.\"",
+    "url": "https://www.numeral.com/customers/fishwife",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語WordNet(英和)での「numeral」の意味",
+    "url": "https://ejje.weblio.jp/content/numeral",
+    "pass": 3
+   },
+   {
+    "quote": "Numbers in Japanese: 1 to 100 Chart, Counters, Big Numbers",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The complete English-language reference for the Japanese number system. 1 to 10 with audio, counters, big numbers, and the contexts that change how numbers are read.",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese numbers 1 to 10: ichi, ni, san, yon, go",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ichi ni san yon go: counting 1 to 10 in Japanese",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How do you count in Japanese?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese numbers 1 to 100 chart",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese numbers 1 to 100, full table with hiragana",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Test yourself: the Japanese numbers quiz",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese has two number systems and dozens of counters. This site covers all of them.",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How to count in Japanese",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How do you say 1 to 10 in Japanese?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sino-Japanese: ichi (1), ni (2), san (3), shi or yon (4), go (5), roku (6), shichi or nana (7), hachi (8), ku or kyū (9), jū (10). Native (Yamato): hitotsu, futatsu, mittsu, yottsu, itsutsu, muttsu, nanatsu, yattsu, kokonotsu, tō. The Sino set is the default; the native set survives in counting general objects with 〜つ.",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Why does 4 have two readings in Japanese?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "What are Japanese counters?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Counter words (josūshi, 助数詞) attach to a number when counting things. The counter changes by category: 人 (nin) for people, 本 (hon) for long thin objects, 枚 (mai) for flat thin objects, 匹 (hiki) for small animals, 個 (ko) as a fallback for small compact objects. Japanese has many counters; /counters covers the 12 a beginner meets first.",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How do you say 10,000 in Japanese?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "10,000 is 一万 (ichi-man). Japanese groups large numbers by 10,000 instead of by 1,000, so 100,000 is 十万 (jū-man, \"ten ten-thousands\"), 1,000,000 is 百万 (hyaku-man, \"hundred ten-thousands\"), and 100,000,000 is 一億 (ichi-oku). See /big-numbers for the chunk visualiser.",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Why is 4 considered unlucky in Japan?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How do you write numbers in Japanese?",
+    "url": "https://numbersinjapanese.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "数字 - Wikipedia — 様々な数字。 数字 （すうじ、 英: numeral）とは、 数 を表すために用いられる記号または文字である。 たとえば、 アラビア数字 の「12」、 ローマ数字 の「XII」、 漢数字 の「十二」は、いずれも同じ数を異なる数字体系で表したものである。 [1][2]",
+    "url": "https://ja.wikipedia.org/wiki/数字",
+    "pass": 3
+   },
+   {
+    "quote": "英語「numeral」の意味・使い方・読み方 | Weblio英和辞書 — We use the term numeral for linguistic expressions and number for meanings. For example, five is a numeral expressing the number \"5\" - and fifteen hundred and one thousand five hundred are different numerals expressing the same number, \"1, 500 \".",
+    "url": "https://ejje.weblio.jp/content/numeral",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral | Sales Tax and VAT Compliance, Solved. — Numeral guarantees your sales tax is filed on time, or we’ll pay your penalties and interest charges.",
+    "url": "https://www.numeral.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NUMERALS | BRAND ブランド | ニコアンド（niko and ... ）オフィシャ... — 都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。私たちがデザインするのは、機能そのものではなく、都市生活を心地...",
+    "url": "https://www.nikoand.jp/brands/numerals/",
+    "pass": 3
+   },
+   {
+    "quote": "NUMERALS｜ヌメラルズの通販 - ZOZOTOWN — NUMERALS｜ヌメラルズの通販サイトです。ZOZOTOWNが運営。即日配送（一部地域・一部商品）もご利用いただけます。",
+    "url": "https://zozo.jp/brand/numerals/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese numerals - Wikipedia — There are two ways of writing the numbers in Japanese: in Arabic numerals (1, 2, 3) or in Chinese numerals (一, 二, 三). The Arabic numerals are more often used in horizontal writing, and the Chinese numerals are more common in vertical writing.",
+    "url": "https://en.wikipedia.org/wiki/Japanese_numerals",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese pitch accent rules (numerals and counters) - Wikipedia — Japanese pitch accent rules (numerals and counters) This article is an non-exhaustive list of rules that govern the Tokyo pitch accent of numerals, numbers and number– counter sequences.",
+    "url": "https://en.wikipedia.org/wiki/Japanese_pitch_accent_rules_(numerals_and_counters)",
+    "pass": 3
+   },
+   {
+    "quote": "Read Customer Case Studies from Numeral — Learn how Numeral helps leading ecommerce and SaaS businesses get compliant, stay compliant, and eliminate mistakes – we guarantee it.",
+    "url": "https://www.numeral.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "7 Numeral Case Studies, Success Stories, & Customer Stories — Numeral has a 4.8/5 star rating. Learn what their customers think, get 7 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral B2B Case Studies & Customer Successes — See how Numeral solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/numeralhq",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Numeral streamlines sales tax automation and ... — Numeral (Computer Software) partnered with Rutter (Computer Software) to solve key challenges. \"How Numeral streamlined customer sales tax while saving $200K annually on engineering\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/rutter/case-study/how-numeral-streamlined-customer-sales-tax-while-saving-200k-annually-on-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "20 Numeral Case Studies, Success Stories, & Customer Stories — Discover how other companies use Numeral, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/numeralhq/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral – Financials, Industry Trends & Funding Info – 2026 — Discover Numeral's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/numeral-com",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral 2026 Company Profile: Valuation, Funding & Investors ...Numeral - 2026 Company Profile, Funding & Investors | The ...Numeral (Financial Software) 2026 Company Profile: Valuation ...Numeral – Strategic Position & Company Metrics – 2026Numeral Revenue, Funding & Valuation - prospeo.ioNumeric: revenue, CEO, employees, and company profile (2026) — Information on valuation, funding, cap tables,",
+    "url": "https://pitchbook.com/profiles/company/518028-13",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral - 2026 Company Profile, Funding & Investors | The ... — Numeral has raised $3 million across 1 funding round from investors including Angel List and Bienville Capital. The company has 5 employees. Its chief executive, as recorded, is Christopher Kim. Numeral offers products and services including Revenue Recognition, Cash Reconciliation, and Data Reconciliation.",
+    "url": "https://www.thecompanycheck.com/company/b/numeral/ih9ms00gelxe5dz4s",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral (Financial Software) 2026 Company Profile: Valuation ...Numeral – Strategic Position & Company Metrics – 2026Numeral Revenue, Funding & Valuation - prospeo.ioNumeric: revenue, CEO, employees, and company profile (2026) — Jun 5, 2023 · Information on valuation, funding, cap tables, investors, and executives for Numeral (Financial Software). Use the PitchBook Platform to explore the full pro",
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral – Strategic Position & Company Metrics – 2026 — Discover Numeral's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/numeralhq-com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "#421. Notes on the \"Twenty-One\" Problem｜mozhi gengo What Is the \"Twenty-One\" Problem with Numerals? The \"numeral twenty-one problem\" refers to a topic discussed on the commemorative 2,000th episode of heldio: Radio for Acquiring English Etymology (Eigo no gogen ga minitsuku rajio heldio), hosted by English historical linguist Ryuichi Hotta. It was ...",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Was \"an\" Actually First?! — Uncovering the True Nature of the ... Over time, this numeral ān came not only to express the quantity \"one\", but also to take on the function of introducing an unspecified person or thing. In other words, a shift occurred from a numeral to an indefinite article.",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Two-Day-Old Infants Match \"Numbers\" Across Sounds and ... On the other hand, numeral neurons showed a more decisive response, reacting only to their preferred numeral. When decoding the perceived number from population activity, accuracy was 65.6% for dot quantities and 38.8% for numerals (chance level was 20%).",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "#421. Notes on the \"Twenty-One\" Problem｜mozhi gengo",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#421. Notes on the \"Twenty-One\" Problem",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Is the \"Twenty-One\" Problem with Numerals?",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The \"numeral twenty-one problem\" refers to a topic discussed on the commemorative",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2,000th episode of heldio: Radio for Acquiring English Etymology",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Eigo no gogen ga minitsuku rajio heldio)",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", hosted by English historical linguist Ryuichi Hotta. It was brought up by three listeners—Mr. Kawakami, Masanyan (Masato Morita), and Lilimi—during a strategy meeting ahead of an interview regarding Hotta's book",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Solving the Mysteries of English Grammar Through the History of English",
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Was \"an\" Actually First?! — Uncovering the True Nature of the Indefinite Articles \"a\" and \"an\" through the History of English｜英語郎｜英検1級・TOEIC985",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Was \"an\" Actually First?! — Uncovering the True Nature of the Indefinite Articles \"a\" and \"an\" through the History of English",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Is \"a\" the default and \"an\" the exception?",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How were you taught about the indefinite articles \"a\" and \"an\" in junior high school?",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You probably learned a rule like this:",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"The indefinite article is basically 'a', but 'an' is used when it is immediately followed by a vowel.\"",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For learning English, this is of course perfectly fine (strictly speaking, it is based on sounds that begin with a vowel sound, not vowel letters).",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, upon hearing this explanation, doesn't it give the impression that the form \"a\" originally existed, and then \"n\" was added before vowels?",
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Two-Day-Old Infants Match \"Numbers\" Across Sounds and Images: A Number Sense That Precedes Language｜apelnic",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Two-Day-Old Infants Match \"Numbers\" Across Sounds and Images: A Number Sense That Precedes Language",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do babies who cannot yet count still have a sense of number? We trace this question through research in behavior, brain cells, and AI.",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recognizing \"More\" Without Counting",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do the human mind and brain have a dedicated mechanism for processing numbers?",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Just as there are specialized regions for faces and places, are there dedicated components for numbers as well?",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The word \"number\" here does not refer to the ability to count 1, 2, 3, or perform long division. For example, consider glancing for just a split second at a screen showing a scattered mix of yellow and blue dots and answering which color has more. Even without time to count, most people can get it right quite accurately. This ability to grasp approximate quantities without counting is called the \"",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This ability has a distinct characteristic. Whether you can distinguish between two quantities is determined",
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Numeral (@numeral) / X According to recent reports, @numeral and @useOrb have officially partnered and integrated their leading platforms, Numeral for sales tax and VAT, and Orb for pricing, billing, and revenue design.",
+    "url": "https://x.com/numeral",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral (@joinnumeral) / Posts / X Numeral is delighted to announce that we have become a member of @PAssocEU 🤝We look forward to expanding our payments network further and to the many collaborations and events facilitated through this partnership!",
+    "url": "https://x.com/joinnumeral",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral on X: \"It's @numeral x @vacation_inc\" Super cool collab with @vacation_inc a couple weeks ago. Crystal really is the best in the business, and we're lucky to work with her at @numeral. Thanks to League of Originals for bringing this together!",
+    "url": "https://x.com/numeral/status/2118670947662368864",
+    "pass": 3
+   },
+   {
+    "quote": "numeral on X: \"@The_RubyRose (Yes even Chengdu and the rest ... @The_RubyRose (Yes even Chengdu and the rest of the Chinese air MIC. They’re just held back by their government but have shown to be very eager to get their stuff in Ace combat and are usually only stopped because of diplomatic bs)",
+    "url": "https://x.com/AssadGaming2025/status/2125754727749296289",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Numeral - LinkedIn Numeral | 15,569 followers on LinkedIn. Sales tax and VAT, solved. Trusted by 4,000+ businesses, including Brex, Fishwife, and Eight Sleep. | Sales tax and VAT, solved.",
+    "url": "https://www.linkedin.com/company/numeralhq",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral - LinkedIn Empowering finance teams with innovative technology, Numeral is the partner of choice for businesses seeking to elevate their financial strategy and operations.",
+    "url": "https://www.linkedin.com/company/gonumeral",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral Group - LinkedIn Numeral XII is a growth oriented, forward-thinking, diversified investment holding group. Specializing in acquiring, improving and expanding businesses, our diverse portfolio spans industries...",
+    "url": "https://za.linkedin.com/company/numeral-group",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral IOT | LinkedIn Numeral IOT | 4,946 followers on LinkedIn. IoT innovations tailored to address unique challenges and opportunities in Africa | Winner - BEST QUALITY SPEED GOVERNOR SERVICE Provider 2024 at the...",
+    "url": "https://in.linkedin.com/company/numeral-iot",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Numeral | Pretoria - Facebook Numeral offers structured financial support tailored to growth-stage companies, helping them unlock capital and maintain healthy cash flow for long- term success.",
+    "url": "https://www.facebook.com/p/Numeral-100078116503000/",
+    "pass": 3
+   },
+   {
+    "quote": "Numeral767 | Bogotá - FacebookFacebook - log in or sign upLog Into FacebookNumeral Financial Services | Pretoria - FacebookNumeral - FacebookNumeral music - Facebook Mar 31, 2026 · Desde este sábado 28 de marzo, el numeral #767 entra en actualización para mejorar tu experiencia. Mientras avanzamos en este proceso, consulta el estado de las vías y reporta novedades a través de nuestros canales alte",
+    "url": "https://www.facebook.com/Numeral767/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.numeral.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/blog/series-c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/accounting-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/solutions/ecommerce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/solutions/saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/solutions/distribution-wholesale",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/solutions/global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/customers/character-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/customers/fishwife",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/customers/brex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.numeral.com/blog/numeral-launches-new-partnership-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6a219d3ca4f9ef92939b285c/6ab3dbe40dcbc1c5129a5b34_insight_partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/numeral",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikoand.jp/brands/numerals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japanese_numerals",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japanese_pitch_accent_rules_(numerals_and_counters)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://numbersinjapanese.com/numbers-1-to-100/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://numbersinjapanese.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/numeralhq",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/rutter/case-study/how-numeral-streamlined-customer-sales-tax-while-saving-200k-annually-on-engineering",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/numeral-com",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/518028-13",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/numeral/ih9ms00gelxe5dz4s",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/517870-09",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/numeral",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/joinnumeral",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/numeral/status/2118670947662368864",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AssadGaming2025/status/2125754727749296289",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/numeralhq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gonumeral",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/company/numeral-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/numeral-iot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Numeral-100078116503000/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Numeral767/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/numeral",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Numeral 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/数字",
+    "https://ejje.weblio.jp/content/numeral",
+    "https://www.numeral.com/",
+    "https://www.nikoand.jp/brands/numerals/",
+    "https://zozo.jp/brand/numerals/",
+    "https://ejje.weblio.jp/content/numerical",
+    "https://carview.yahoo.co.jp/article/detail/42f21c9af7fd79b29208aa173c25f765fee9a4d5/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://beautytree.fan/job/company/KFlRD5I7livGs6RnPDIO"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japanese_numerals",
+    "https://en.wikipedia.org/wiki/Japanese_pitch_accent_rules_(numerals_and_counters)",
+    "https://numbersinjapanese.com/numbers-1-to-100/",
+    "https://numbersinjapanese.com/",
+    "https://90dayjapanese.com/japanese-numbers/",
+    "https://www.nikoand.jp/brands/numerals/",
+    "https://your-new-japan.com/en/word-en/numeral-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral manufacturing customer case study",
+   "results": [
+    "https://www.numeral.com/case-studies",
+    "https://www.featuredcustomers.com/vendor/numeral-io/case-studies",
+    "https://www.casestudies.com/company/numeralhq",
+    "https://www.casestudies.com/company/rutter/case-study/how-numeral-streamlined-customer-sales-tax-while-saving-200k-annually-on-engineering",
+    "https://www.featuredcustomers.com/vendor/numeralhq/case-studies",
+    "https://www.rutter.com/case-studies/numeral",
+    "https://www.usestable.com/blog/numeral-sales-tax-mail-management"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral white label OR reseller OR partner program",
+   "results": [
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/numeral-com",
+    "https://pitchbook.com/profiles/company/518028-13",
+    "https://www.thecompanycheck.com/company/b/numeral/ih9ms00gelxe5dz4s",
+    "https://pitchbook.com/profiles/company/517870-09",
+    "https://compworth.com/company/numeralhq-com",
+    "https://prospeo.io/c/numeral-revenue",
+    "https://exa.ai/exapedia/numeric"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Numeral",
+   "results": [
+    "https://note.com/mozhi_gengo/n/nc0e2e3db2669?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/eigoroeng/n/nf6233bf5959a?hl=en",
+    "https://note.com/apelnic/n/n7e5393c3dddd?hl=en",
+    "https://note.com/hum220/n/ne7fd37d4bd55",
+    "https://note.com/suduke_umeboshi/n/n7a5e1566444a?hl=en",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Numeral",
+   "results": [
+    "https://x.com/numeral",
+    "https://x.com/joinnumeral",
+    "https://x.com/numeral/status/2118670947662368864",
+    "https://x.com/AssadGaming2025/status/2125754727749296289",
+    "https://x.com/numeral767",
+    "https://x.com/NumeralRiver",
+    "https://x.com/SpamRoss"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Numeral",
+   "results": [
+    "https://www.linkedin.com/company/numeralhq",
+    "https://www.linkedin.com/company/gonumeral",
+    "https://za.linkedin.com/company/numeral-group",
+    "https://in.linkedin.com/company/numeral-iot",
+    "https://ar.linkedin.com/company/numeral-9",
+    "https://fr.linkedin.com/company/numéral-groupe",
+    "https://ar.linkedin.com/company/numeralarsa"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Numeral",
+   "results": [
+    "https://www.facebook.com/p/Numeral-100078116503000/",
+    "https://www.facebook.com/Numeral767/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/numeralfinancialservices/",
+    "https://www.facebook.com/NumeralMx/",
+    "https://www.facebook.com/numeralmusic/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.com/ample_pika7429/n/na2ca93a3ab09",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Numeral X 投稿",
+   "results": [
+    "https://x.com/numeral",
+    "https://www.numeral.com/",
+    "https://historyofstars.com/",
+    "https://x.com/numberweb",
+    "https://help.x.com/ja/using-x/articles",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部36頁・検索12回）"
+ }
+}

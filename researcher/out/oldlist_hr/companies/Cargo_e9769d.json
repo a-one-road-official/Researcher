@@ -1,0 +1,1368 @@
+{
+ "name": "Cargo",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜返信あり",
+ "researched_at": "2026-12-01T06:54:26.173596+00:00",
+ "official_url": "https://www.platinumcargologistics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "ANAホールディングスは2026年9月14日、2027年4月1日に予定しているグループ内の貨物事業会社3社の統合に伴い、新たに発足する貨物航空会社の社名を「ANA Nippon Cargo Airlines株式会社」、ブランド名を「ANA Nippon Cargo」に決定したと発表しました",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "統合の対象となるのは、株式会社ANA Cargo、日本貨物航空株式会社、NCA Japan株式会社の3社です",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、社名については2027年4月1日の統合時点では「日本貨物航空株式会社」とし、関係当局の許認可等を経たうえで、2027年下期以降に「ANA Nippon Cargo Airlines株式会社」（英語表記：ANA Nippon Cargo Airlines Co., Ltd.）へと変更する予定です",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "ANAグループ、8度の延期を経て本日2025年8月1日に日本貨物航空/NCAの完全子会社化",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan (140)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Air Lines Cargo Flight 46E — Grokipedia",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Air Lines Cargo Flight 46E was a scheduled international cargo flight from Anchorage",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "N473EV was wet-leased to Japan Air Lines (JAL) by",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The flight crew of Japan Air Lines Cargo Flight 46E consisted of three members from the flight deck and two loadmasters serving as non-revenue passengers. The captain, aged 42, held an Airline Transport Pilot certificate and had accumulated over 10,000 total flight hours, including approximately 750 hours on the Boeing 747 aircraft type.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Air Lines, Flight 46E was a scheduled international cargo service originating from Tokyo's",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Air Lines Cargo Flight 46E, a",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "on March 31, 1993, Japan Air Lines Cargo Flight 46E encountered sudden severe",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "(NTSB) initiated its investigation into the in-flight engine separation of Japan Air Lines Cargo Flight 46E immediately following the incident on March 31, 1993, assuming leadership of the probe with active participation from the",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", representatives from Japan Air Lines and",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", and Japan’s Aircraft Accident Investigation Commission.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "(NTSB) determined that the primary cause of the engine separation on Japan Air Lines Cargo Flight 46E was the lateral separation of the No. 2 engine pylon, resulting from an encounter with severe or possibly extreme",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ". The aircraft resumed cargo operations, including wet-leased flights for Japan Air Lines, and no recurring defects or similar structural issues were reported during its subsequent use.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Following the investigation into the in-flight separation of the No. 2 engine pylon on Japan Air Lines Flight 46E, the",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "[PDF] In-Flight Engine Separation, Japan Airlines, Inc., Flight 46E, ...",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Airlines 46E CVR Transcript",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "日本の主要空港から全世界への航空輸出に対応いたします",
+    "url": "https://www.japancargo.net/ja",
+    "pass": 3
+   },
+   {
+    "quote": "日本の主要空港における輸入貨物に関して、",
+    "url": "https://www.japancargo.net/ja",
+    "pass": 3
+   },
+   {
+    "quote": "日本の主要港から全世界への海上輸出に対応いたします",
+    "url": "https://www.japancargo.net/ja",
+    "pass": 3
+   },
+   {
+    "quote": "日本の主要港における輸入貨物に関して、",
+    "url": "https://www.japancargo.net/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CARGO CONTAINER JAPAN",
+    "url": "https://cargo-container.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "The Artemis program is an international project led by the National Aeronautics and Space Administration (NASA), carried out in cooperation with international partners like Japan and commercial companies, aimed at crewed lunar exploration and sustainable lunar surface activities for the first time since the Apollo program.",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The landing is scheduled by 2028, showing that NASA has begun paying for an \"infrastructure capable of delivering repeatedly.\" (NASA moves fast; I also feel that whether Japan can coordinate and move in tandem with this will be key.)",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Zaikei Shimbun, \"ispace Adopts H3 Rocket for Lunar Lander 'ULTRA': Aiming for First Moon Landing Using All-Domestic Japanese Craft in 2028\" (July 30, 2026) https://zaikei.co.jp/article/20260730/863701.html",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ANAグループ、8度の延期を経て本日2025年8月1日に日本貨物航空/NCAの完全子会社化",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve launched six new courses this October, with new Industry Learning focused on air cargo operations and new CargoWise Product Learning across revenue recognition, container automation and quote management.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Delta Cargo expands digital booking capabilities through CargoWise Carrier Connectivity Program",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Understand where shipping risk is set to build or ease across key global trade lanes in October. Forwarders and shippers should prepare for tighter space and longer delays this month, with reduced carrier capacity and rising booking rejections driving pressure across the Asia–North America trade lane.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes: From Submarines To Sushi: How WiseTech's acquisition of FRDM scales the global fight against forced labor",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "speaks to Justin Dillon and Zubin Appoo about the driving forces behind WiseTech's acquisition of FRDM and how supply chain risk is no longer just a reporting and compliance issue, it’s an import-export issue.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": ", and two nonrevenue employees.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The flight crew of Japan Air Lines Cargo Flight 46E consisted of three members from the flight deck and two loadmasters serving as non-revenue passengers. The captain, aged 42, held an Airline Transport Pilot certificate and had accumulated over 10,000 total flight hours, including approximately 750 hours on the Boeing 747 aircraft type.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Air Lines as part of its cargo network across the Pacific and North America.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", after the aircraft's arrival from",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "This turbulence produced dynamic multi-axis lateral loadings that exceeded the ultimate load-carrying capability of the pylon, which had been compromised by an undetected",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cargo",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cargo?",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cargo have?",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Artemis program is an international project led by the National Aeronautics and Space Administration (NASA), carried out in cooperation with international partners like Japan and commercial companies, aimed at crewed lunar exploration and sustainable lunar surface activities for the first time since the Apollo program.",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Moon is beginning to transform from a site of exploration into a place of business where cargo arrives on a regular basis.",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "During the actual exam, it is essential to stay mindful of the number of questions per field and avoid spending too much time on questions that leave you uncertain. Nuances regarding statutory figures and who is obligated to do what make it easy to misjudge if you overlook even a small part of a sentence.",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Under the Motor Truck Transportation Business Safety Regulations, if a driver waits at a cargo collection point or other location due to the shipper's circumstances, and the arrival date and time are designated by the shipper, the designated date and time are mandatory items to record in the work records.",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Article 8, Paragraph 1, Item 7 (b) of the Motor Truck Transportation Business Safety Regulations stipulates that, regarding waiting at cargo collection points or other locations due to the shipper's circumstances, if the arrival date and time are designated by the shipper, that date and time must be recorded.",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Understand the requirements regarding waiting time due to shipper circumstances and cases where an arrival date and time are designated, then check the details to be recorded. Practicing reading the conditions and conclusions separately will help you evaluate options in multiple-choice questions and save time for challenging problems.",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I think the first thing people look at when considering starting out in light cargo delivery is gross revenue.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Earn 30,000 yen a day.\" \"A monthly income of 600,000 yen is possible.\" Numbers like that naturally catch your eye. But what actually matters isn't gross revenue; it's the money left in your pocket—your actual take-home pay.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From your revenue, you deduct gas, vehicle lease fees, parking, voluntary insurance, royalties, and administrative fees. On top of that, you deduct National Health Insurance, National Pension, resident tax, and income tax. The amount left over is your true income.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Working as an independent contractor in light cargo delivery myself, I've felt that feeling of \"having revenue, but nothing left in hand\" many times over. Calculating this beforehand changes your judgment completely—both when choosing a company and when choosing assignments.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "- You can enter revenue in two formats: for recurring routes, \"daily rate × operating days\"; for home deliveries, broken down by package type (standard delivery, mailbox drop, COD, refrigerated courier, etc.) as \"unit rate per parcel × parcel count × operating days\"",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "- Displays a subtotal of revenue minus expenses, and then subtracts taxes and insurance to show both your \"monthly take-home pay\" and \"annual take-home pay\"",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you are thinking about starting light cargo delivery, try plugging the numbers into this app as soon as you hear about an assignment. Before jumping straight at the revenue figure, make your decision based on take-home pay. Doing just that will significantly reduce avoidable mistakes.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "We’ve launched two new courses this November, featuring ACE, the AI assistant that helps CargoWise users find answers and discover relevant learning, alongside practical Industry Learning focused on end-to-end warehouse operations.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "How connected AI agents help freight forwarders and customs brokers find missing information, validate responses and prepare declarations with greater confidence.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve launched six new courses this October, with new Industry Learning focused on air cargo operations and new CargoWise Product Learning across revenue recognition, container automation and quote management.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Delta Cargo expands digital booking capabilities through CargoWise Carrier Connectivity Program",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Understand where shipping risk is set to build or ease across key global trade lanes in October. Forwarders and shippers should prepare for tighter space and longer delays this month, with reduced carrier capacity and rising booking rejections driving pressure across the Asia–North America trade lane.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Recognition reflects the strength of e2open’s network-powered, AI-powered approach to transportation management - a platform strategy built on connectivity, intelligence and execution at scale.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Find out more about the industry's approach to sustainability and decarbonization, from Sustainable Aviation Fuel (SAF), CORSIA, to non-CO2 emissions, cabin waste, and more.",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "As a trusted voice in the aviation community, we can help raise your profile and ensure you are seen by the audience that matters to you. Our offers are customizable to your needs, whether on our websites, our events, or in our manuals.",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Travel Agency Program",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Join us in Calgary, Canada on 9-11 March 2027 for the largest and most prestigious annual event in the air cargo industry.",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Press Releases & Speeches",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up for Press Updates",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Find all press materials from IATA's Annual General Meeting and World Air Transport Summit that took place in Rio de Janeiro, Brazil on 6-8 June 2026",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "CargoLink - Directory of Cargo Professionals",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "CargoLink currently gives you access to over 20,000 supply chain professionals across more than 80 countries. You can use any search criteria, jointly or independently. Specialties are only included and searchable in",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Changes to your Profile Contact Details",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium members and others: please",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyprus (17)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Accredited Training School (26)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Software Provider (2)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Courier & express services (58)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Project management (48)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Training Services (75)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium (214)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "AAT Training Hub Pte Ltd",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Accredited Training School",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Is your Company Involved in Training?",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Become an IATA Training Partner",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Our mission is to represent, lead, and serve the airline industry",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "that induced a 50-degree left bank and airspeed fluctuations between 170 and 245 knots, leading to multi-axis lateral loads on the engine pylon that exceeded its design limits.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "(NTSB) investigation determined the probable cause to be the severe",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", which generated excessive loads on the No. 2 engine pylon, compounded by a pre-existing",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "to mandate inspections of similar pylons, revise certification requirements for lateral load analyses, and modify departure procedures at turbulence-prone airports like Anchorage.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "was urged to improve low-altitude",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "loads, along with the removal of passenger windows and interior fittings to accommodate",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "engines, each rated at approximately 50,000 pounds of thrust, mounted on structural pylons beneath the wings with forward and aft attachments designed to withstand aerodynamic loads and engine vibrations during flight.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", with load limits specified in the Boeing maintenance manual to prevent excessive stress concentrations.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "requirements, with no unresolved airframe or engine discrepancies noted prior to the flight.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The flight crew of Japan Air Lines Cargo Flight 46E consisted of three members from the flight deck and two loadmasters serving as non-revenue passengers. The captain, aged 42, held an Airline Transport Pilot certificate and had accumulated over 10,000 total flight hours, including approximately 750 hours on the Boeing 747 aircraft type.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The first officer, aged 47, also possessed an Airline Transport Pilot certificate with about 10,500 total flight hours, of which approximately 690 were on the Boeing 747.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The flight engineer, aged 33, was certified as a flight engineer with approximately 2,600 total flight hours, including 1,201 hours on the Boeing 747.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", with Anchorage International Airport serving as a technical stop for refueling, customs processing, and crew change.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to departure from Anchorage, the crew received a comprehensive flight release and weather package from Evergreen operations, which included a",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", and the dispatch adhered to Evergreen's operations manual, including verification of fuel loads,",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "Rotation occurred at 12:31:52, and the aircraft lifted off at 12:31:58, initiating a standard departure climb on the runway heading (approximately 060°) while passing through 1,000 feet at 12:32.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "approximately 2,000 feet above ground level, attributed to mountain wave activity generated by the",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "manifested as intense vertical gusts exceeding 40 knots, accompanied by significant lateral accelerations that imposed excessive aerodynamic loads on the aircraft's structure.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "induced uncommanded deviations in the aircraft's flight path, including an altitude loss of approximately 500 feet and airspeed fluctuations of up to 75 knots, ranging from 170 to 245 knots",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "position—separated completely from the pylon due to the overwhelming lateral loads fracturing the structure aft of the forward engine mount bulkhead.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The detached engine and pylon assembly fell to the ground near coordinates 61°10′N 149°56′W, impacting an area with private dwellings, automobiles, and landscaping east of Anchorage.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "The pylon's design, intended to withstand routine operational loads, proved vulnerable to such extreme dynamic forces in this scenario.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "and requesting priority for an immediate return. Air",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "acknowledged the declaration and provided vectors, including a left turn to a heading of 240 degrees and clearance to maintain 3,000 feet before descending to 1,600 feet, facilitating the turn-back to",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": ", including a quick reference for return procedures started at 12:36:32 AST and initiating a",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "CARGO × Supremeのスペシャルなデュアルファン！",
+    "url": "https://cargo-container.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "Brand, Brand Implementation, Illustration, Infographics, Web Design And Devlopment, Print/Marketing",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo delivers creative design solutions for brand, print and web. We believe that our clients deserve to experience outstanding customer service aswell as our core service of design.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Whether your company needs a full re-brand, website or suite of marketing material, Cargo deliver. We believe in building long relationships with clients, and operating with clear lines of communication. We will present you in a reputable, professional manner and position you at the top of your marketplace, with return on investment at the heart of everything we do.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo has approximately",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We’ve launched two new courses this November, featuring ACE, the AI assistant that helps CargoWise users find answers and discover relevant learning, alongside practical Industry Learning focused on end-to-end warehouse operations.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Dray Dog integrates with CargoWise Landside Transport Management Systems, streamlining port appointments for drayage operators",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse and bond operations (47)",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "in 1970 with manufacturer's serial number 19657 and",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "model, leaving operators without specific guidance for such extreme low-level encounters.",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "On March 2, 2025, US-based Firefly Aerospace's lander \"Blue Ghost\" touched down in the Mare Crisium on the near side of the Moon, delivering 10 NASA instruments.",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本貨物航空 - Wikipedia — 統合後の貨物ブランドは「ANA Nippon Cargo」となるほか、2027年10月中にも、統合後の日本貨物航空の社名を「ANA Nippon Cargo Airlines 株式会社」に変更する。",
+    "url": "https://ja.wikipedia.org/wiki/日本貨物航空",
+    "pass": 3
+   },
+   {
+    "quote": "ANAグループ、貨物事業統合後の新社名を「ANA Nippon Cargo Airlines... — Sep 14, 2026 · 統合の対象となるのは、株式会社ANA Cargo、日本貨物航空株式会社、NCA Japan株式会社の3社です。 新ブランド名である「ANA Nippon Cargo」（英語表記：ANA Nippon Cargo）は、統合日である2027年4月1日より導入されます。",
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "pass": 3
+   },
+   {
+    "quote": "ANA Cargo・NCAなど3社統合、新ブランド「ANA Nippon Cargo」に！ 202... — Sep 14, 2026 · ANAホールディングスは2026年9月14日、グループ内の貨物事業会社3社を統合して発足する新たな貨物航空会社について、社名を「ANA Nippon Cargo Airlines ...",
+    "url": "https://flyteam.jp/news/article/146327",
+    "pass": 3
+   },
+   {
+    "quote": "単一プラットフォームソリューション、CargoWiseでグローバルロジステ... — We’ve launched six new courses this October, with new Industry Learning focused on air cargo operations and new CargoWise Product Learning across revenue recognition, container automation and quote management.",
+    "url": "https://www.cargowise.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ANA貨物新ブランド「ANA Nippon Cargo」に 27年4月から — Sep 14, 2026 · ANAホールディングス（ANAHD、9202）は9月14日、2027年4月1日に予定する貨物事業会社3社の統合に伴い、統合後に変更する社名を「ANA Nippon Cargo Airlines ...",
+    "url": "https://www.aviationwire.jp/archives/350510",
+    "pass": 3
+   },
+   {
+    "quote": "IATA - CargoLink Directory — Search for your ideal supplier or business partner using CargoLink. Get details of more than 6,000 freight forwarders, airlines, airports and other industry professionals.",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Air Lines Cargo Flight 46E — Japan Air Lines Cargo Flight 46E was a scheduled international cargo flight from Anchorage International Airport in Alaska to Chicago O'Hare International Airport in...",
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "pass": 3
+   },
+   {
+    "quote": "JALCARGO — JAL staff with extensive experience in cargo handling will take care of your cargo. We provide environmentally friendly and efficient freight forwarding. We Transport Your Valuable Cargo with World-Leading Quality.",
+    "url": "https://www.jal.co.jp/jp/en/jalcargo/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Cargo Network — Japan Cargo Network offers air and ocean export and import services from and to major ports and airports in Japan and worldwide. You can request for quotes, track your cargo, and contact us online.",
+    "url": "https://www.japancargo.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CARGO CONTAINER JAPAN — 無骨でありながら、心から信頼できるギアを届け続けています。 使う人の不安を取り除き、フィールドで過ごす時間そのものに集中できる環境をつくること。 それが、CARGO CONTAINERの使命です。",
+    "url": "https://cargo-container.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo! JAPAN - 航空/海上貨物追跡、国際/国内荷物追跡＋便利なリンク... — カーゴジャパン: 貨物追跡、荷物追跡、輸送・配送に役立つリンク集＋αなサイト。 MAWB追跡、HAWB追跡、B/L追跡、コンテナ追跡、フライト検索、エアライン検索、空港検索、国コード検索、国名検索、容積重量計算、単位換算、長さ、重さ、キログラム、グラム、ミリグラム、トン、英トン、米トン、ストーン、ポンド、オンス、グレーン、センチメートル、ミリメートル、メートル、キロメートル、インチ、フィート、ヤード、マイル、海里.",
+    "url": "https://cargo-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Drayage Success Stories & Results — See how Spartanus Cargo Systems helps businesses optimize supply chains with reliable drayage. Real results: cost savings, on-time delivery, dedicated capacity.",
+    "url": "https://spartanuscargo.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo - 2026 Company Profile, Team, Funding & Financials - Tracxn — Nov 18, 2026 · It operates as a Provider of a digital platform for air cargo booking and management. Cargo has raised $64M in funding from investors like Bessemer Venture Partners, Creandum and Lufthansa Cargo.",
+    "url": "https://tracxn.com/d/companies/cargo/__95ABW2dBKn4MyVl4EfKSIYNhlW8fGFi8qknnH_Cs0vM",
+    "pass": 3
+   },
+   {
+    "quote": "CARGO Therapeutics – Funding, Acquisitions & Key Rivals – 2026 — Discover CARGO Therapeutics's estimated revenue, valuation, funding history, employee data, and top competitors. CARGO Therapeutics, formerly Syncopation Life Sciences, is advancing a new generation of adoptive cell therapies for cancers.",
+    "url": "https://compworth.com/company/cargo-therapeutics",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo Revenue, Funding & Valuation — What are the revenues of Cargo? Cargo generates an estimated annual revenue of $910,335. This revenue figure reflects the company's market position and business performance in its industry. What is the valuation of Cargo? Cargo has an estimated valuation of $3,000,000.",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo - Crunchbase Company Profile & FundingCargo – Financials, Industry Trends & Funding Info – 2026cargo.one Revenue 2024: $8.4M Est., $63.8M Raised - LATKACargo X 2026 Company Profile: Valuation, Funding & Investors ... — A visual workflow builder to create and manage complex revenue operations workflows, automating lead enrichment, scoring, assignment, and routing. Revenue, valuation, and fund",
+    "url": "https://www.crunchbase.com/organization/cargo-d02f",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo – Financials, Industry Trends & Funding Info – 2026 — Revenue, valuation, and funding figures for Cargo are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/cargo",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Publications Resellers",
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Forefront of the Business Delivering Cargo to the Moon ... Good evening, everyone. I am feeling a bit better, which makes me very happy 😃Now then! Today!I will summarize the contractual mechanics of \"lunar transport services\" that deliver cargo to the Moon.This is essentially the lunar version of anchor tenancy (the mechanism where the government serve",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Operation Manager (Cargo)] 200 True/False Questions with ... The Operation Manager Examination (Cargo) tests a wide range of fields, from laws and regulations to practical knowledge, all within a limited amount of time. Facing fine distinctions in legal provisions, you might worry that your judgment will falter right at the crucial moment. During the actual ...",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: The Hidden \"Huge Loss\" Eating Away at Light Cargo ... Focusing solely on that single point, I optimized the layout of my cargo bed down to the millimeter and set clear rules for unpacking bags. Once you build the system, your body moves on its own. Turning a 46-minute \"huge loss\" into 46 minutes of \"rest\" or \"additional sales.\" This is the very first step to becoming a true professional.",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I Built an App to Calculate Take-Home Pay for Light Cargo ... If you are thinking about starting light cargo delivery, try plugging the numbers into this app as soon as you hear about an assignment. Before jumping straight at the revenue figure, make your decision based on take-home pay.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The Forefront of the Business Delivering Cargo to the Moon: NASA's CLPS and ispace's Contract Structure｜Maji Hiroki｜ひろの宇宙ビジネス通信簿",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Forefront of the Business Delivering Cargo to the Moon: NASA's CLPS and ispace's Contract Structure",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Maji Hiroki｜ひろの宇宙ビジネス通信簿",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Good evening, everyone. I am feeling a bit better, which makes me very happy 😃",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I will summarize the contractual mechanics of \"lunar transport services\" that deliver cargo to the Moon.",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is essentially the lunar version of anchor tenancy (the mechanism where the government serves as the first customer) that I introduced in a previous article 🌕",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like an explanation of anchor tenancy, please check out this article! ⇩",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I have gathered global case studies from 2024 onward! (Some areas lacked the latest data... so please forgive me for including 2024 data...)",
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Operation Manager (Cargo)] 200 True/False Questions with Answers & Explanations! FY2026 (Reiwa 8) Edition • PDF Included｜資格ヤマ張り研究所",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Operation Manager (Cargo)] 200 True/False Questions with Answers & Explanations! FY2026 (Reiwa 8) Edition • PDF Included",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*Last updated: November 26, 2026",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*Target audience: Those planning to take the FY2026 Operation Manager Examination (Cargo)",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Operation Manager Examination (Cargo) tests a wide range of fields, from laws and regulations to practical knowledge, all within a limited amount of time. Facing fine distinctions in legal provisions, you might worry that your judgment will falter right at the crucial moment.",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The scope is so broad—where should I even start reviewing?",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I just can't remember all the different numbers and who bears which obligations.\"",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If I get stuck on the actual exam, will I be able to finish in time?",
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: The Hidden \"Huge Loss\" Eating Away at Light Cargo Drivers' Hourly Earnings｜みょん吉",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: The Hidden \"Huge Loss\" Eating Away at Light Cargo Drivers' Hourly Earnings",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How many minutes a day do you spend searching for packages?",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Those few seconds during delivery when you open the cargo area and rummage around thinking, \"Uh, where did that package go...?\" Most drivers consider this to be \"unavoidable time.\"",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, these few seconds are the **true culprits** throwing your hourly wage down the drain.",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Imagine this: suppose it takes you just 10 seconds to search for a package for a single delivery.",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you do 100 deliveries a day, that is a loss of about 17 minutes.",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you do 200 deliveries a day, that is a loss of about 33 minutes.",
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I Built an App to Calculate Take-Home Pay for Light Cargo Drivers | Looking Only at Sales Is Dangerous｜闇金まで行った男",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I Built an App to Calculate Take-Home Pay for Light Cargo Drivers | Looking Only at Sales Is Dangerous",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I think the first thing people look at when considering starting out in light cargo delivery is gross revenue.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Earn 30,000 yen a day.\" \"A monthly income of 600,000 yen is possible.\" Numbers like that naturally catch your eye. But what actually matters isn't gross revenue; it's the money left in your pocket—your actual take-home pay.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From your revenue, you deduct gas, vehicle lease fees, parking, voluntary insurance, royalties, and administrative fees. On top of that, you deduct National Health Insurance, National Pension, resident tax, and income tax. The amount left over is your true income.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Working as an independent contractor in light cargo delivery myself, I've felt that feeling of \"having revenue, but nothing left in hand\" many times over. Calculating this beforehand changes your judgment completely—both when choosing a company and when choosing assignments.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So, I built a calculator app where you can see your take-home pay simply by plugging in your projected figures. It is free to use.",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[What the App Can Do]",
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cargo - LinkedIn At Cargo, we help growing brands of all sizes build what’s next through strategy, technology and creative. From digital platforms and connected experiences to campaigns and brand touchpoints, we...",
+    "url": "https://www.linkedin.com/company/cargo",
+    "pass": 3
+   },
+   {
+    "quote": "Cargoo - LinkedIn Cargoo is a modular, AI-native ocean freight platform to run your supply chain end-to-end. One system to procure freight, move containers, and control spend.",
+    "url": "https://www.linkedin.com/company/cargoo-com",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo Cargo ARG | LinkedIn Con más de 40 años de experiencia Grupo Cargo se impone como uno de los principales actores en el mercado de América Latina en la provisión de servicios de logística integral.",
+    "url": "https://ar.linkedin.com/company/cargo-servicios-industriales",
+    "pass": 3
+   },
+   {
+    "quote": "CARGO S.A. | LinkedIn Fundada en 1994, Cargo SA es una empresa familiar, que a través de los años y con mucho esfuerzo ha logrado posicionarse con éxito en el mercado, siendo reconocida tanto por clientes, pares y...",
+    "url": "https://ar.linkedin.com/company/cargo-s.a.",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cargo TX | Longview TX - FacebookCargo Largo | Independence MO - FacebookMeta Business SuiteCargo Vans for sale in Pensacola Beach, Florida - FacebookCargo Vans for sale in Omaha, Nebraska | Facebook MarketplaceForest River Travel Trailer Club | FacebookCargo Coffee East | Madison WI - Facebook Nov 21, 2026 · LONGVIEW, GET READY! 🤠 Kolby Cooper is coming to Cargo this Saturday, November 21, with L",
+    "url": "https://www.facebook.com/cargotx/",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo Largo | Independence MO - FacebookMeta Business SuiteCargo Vans for sale in Pensacola Beach, Florida - FacebookCargo Vans for sale in Omaha, Nebraska | Facebook MarketplaceForest River Travel Trailer Club | FacebookCargo Coffee East | Madison WI - Facebook 3 days ago · Saturday, November 21st, visit Cargo Largo for 30% OFF ALL CLOTHING!! That’s an additional 30% off our already everyday low ",
+    "url": "https://www.facebook.com/cargolargofanpage/",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo Vans for sale in Pensacola Beach, Florida - Facebook New and used Cargo Vans for sale in Pensacola Beach, Florida from $1,000 to $7,995 on Facebook Marketplace. Compare prices and mileage from local sellers.",
+    "url": "https://l.facebook.com/marketplace/103093906397735/cargo-vans/",
+    "pass": 3
+   },
+   {
+    "quote": "Cargo Vans for sale in Omaha, Nebraska | Facebook Marketplace New and used Cargo Vans for sale in Omaha, Nebraska on Facebook Marketplace. Compare prices and mileage from local sellers.",
+    "url": "https://l.facebook.com/marketplace/omaha/cargo-vans/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.platinumcargologistics.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%B2%A8%E7%89%A9%E8%88%AA%E7%A9%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flyteam.jp/news/article/146327",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cargowise.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jal.co.jp/jp/en/jalcargo/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japancargo.net/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cargo-container.shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dhl.com/sg-en/home/engineering-and-manufacturing-logistics/case-studies.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/supply-chain/how-a-manufacturer-gained-supply-chain-agility-by-land-air-and-sea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cevalogistics.com/en/who-we-are/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dhl.com/ae-en/home/engineering-and-manufacturing-logistics/case-studies.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cargo/__95ABW2dBKn4MyVl4EfKSIYNhlW8fGFi8qknnH_Cs0vM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/cargo-therapeutics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cargo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cargo-d02f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/cargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cargoo-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/cargo-servicios-industriales",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/cargo-s.a.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cargotx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cargolargofanpage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/marketplace/103093906397735/cargo-vans/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/marketplace/omaha/cargo-vans/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cargo 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本貨物航空",
+    "https://sky-budget.com/2026/09/14/ana-group-selects-ana-nippon-cargo-airlines-as-new-name-following-cargo-business-integration/",
+    "https://flyteam.jp/news/article/146327",
+    "https://www.cargowise.com/ja-jp/",
+    "https://www.aviationwire.jp/archives/350510",
+    "https://www.nca.aero/main.html",
+    "https://www.anahd.co.jp/group/pr/202609/20260914.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.iata.org/en/publications/directories/cargolink/directory/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://biz.moneyforward.com/contract/templates/990/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo Japan",
+   "results": [
+    "https://grokipedia.com/page/Japan_Air_Lines_Cargo_Flight_46E",
+    "https://www.jal.co.jp/jp/en/jalcargo/",
+    "https://www.japancargo.net/",
+    "https://cargo-container.shop/",
+    "https://cargo-japan.com/",
+    "https://www.jal.co.jp/jp/ja/jalcargo/inter/",
+    "https://cargo-jpn.com/",
+    "https://www.cargojapan.or.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Cargo manufacturing customer case study",
+   "results": [
+    "https://www.dhl.com/sg-en/home/engineering-and-manufacturing-logistics/case-studies.html",
+    "https://www.ey.com/en_us/insights/supply-chain/how-a-manufacturer-gained-supply-chain-agility-by-land-air-and-sea",
+    "https://www.cevalogistics.com/en/who-we-are/case-studies",
+    "https://www.dhl.com/ae-en/home/engineering-and-manufacturing-logistics/case-studies.html",
+    "https://spartanuscargo.com/case-studies",
+    "https://www.freightpop.com/case-studies",
+    "https://gsicargo.com/case-study/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/cargo/__95ABW2dBKn4MyVl4EfKSIYNhlW8fGFi8qknnH_Cs0vM",
+    "https://compworth.com/company/cargo-therapeutics",
+    "https://prospeo.io/c/cargo-revenue",
+    "https://www.crunchbase.com/organization/cargo-d02f",
+    "https://compworth.com/company/cargo",
+    "https://getlatka.com/companies/cargoone",
+    "https://pitchbook.com/profiles/company/162900-73"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cargo",
+   "results": [
+    "https://note.com/hiroki_maji/n/n1f572fda815e?hl=en",
+    "https://note.com/yamahari_labo/n/nce7de57bc06e?hl=en",
+    "https://note.com/myonchann/n/n0c6235397090?hl=en",
+    "https://note.com/tomonanodesu/n/n7c554625120d?hl=en",
+    "https://note.com/data_analyst_jp/n/n9daa58a26b2a?hl=en",
+    "https://note.com/tetutaro1052/n/n6837af8a1f11?hl=en",
+    "https://note.com/tatsuya_sabato/n/ne372676b1d01"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cargo",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Cargo",
+   "results": [
+    "https://www.linkedin.com/company/cargo",
+    "https://www.linkedin.com/company/cargoo-com",
+    "https://ar.linkedin.com/company/cargo-servicios-industriales",
+    "https://ar.linkedin.com/company/cargo-s.a.",
+    "https://pe.linkedin.com/company/cargo-transport",
+    "https://za.linkedin.com/company/sacargo-services",
+    "https://fr.linkedin.com/company/groupe-cargo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cargo",
+   "results": [
+    "https://www.facebook.com/cargotx/",
+    "https://www.facebook.com/cargolargofanpage/",
+    "https://l.facebook.com/marketplace/103093906397735/cargo-vans/",
+    "https://l.facebook.com/marketplace/omaha/cargo-vans/",
+    "https://business.facebook.com/groups/forestrivertrailers/",
+    "https://www.facebook.com/cargocoffeeeast/",
+    "https://business.facebook.com/hashtag/tricocargo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://cargonote.app/ja",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cargo X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

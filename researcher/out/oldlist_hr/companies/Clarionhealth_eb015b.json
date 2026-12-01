@@ -1,0 +1,855 @@
+{
+ "name": "Clarionhealth",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T06:42:39.257667+00:00",
+ "official_url": "https://clarionhealth.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "21-Sep-2026 $10M   Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "01-Feb-2025    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "01-Jan-2024 $5.3M $5.8M  Completed Stealth",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Clarion | The AI Practice Operations Platform",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From answering every call to processing referrals and bringing patients back for care, Clarion keeps your practice running without adding headcount.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handles scheduling, rescheduling, refills, patient questions, and escalations using your practice's workflows.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clarion doesn't sit beside your EHR. It works inside it. Scheduling rules, provider availability, payer logic, and patient records all run through the systems you already use.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Priced on resolutions, not seats or minutes. If Clarion resolves the call, you're billed for it. If it hands off to your team or doesn't solve anything, you're not.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your scheduling rules, learned and built in. We map your providers' heads and sticky notes, build the agent, and test it against real calls. Your IT team writes nothing.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We don't hand over software and disappear. We listen to real calls alongside your team and keep tuning the agents until they beat what they replaced. The partnership is the product.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why leading practices choose Clarion",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale your practice with AI that mirrors your best staff, simplifies complex escalations, and keeps data secure.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protected patient data and complete audit trails ensure every patient interaction is protected and compliant.",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The first system built to run the whole practice - Clarion",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Guiding practices into an AI-powered future",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI agents handle the conversations and workflows that keep practices running, giving staff more time for the moments where people matter most.",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "The company was built alongside a practicing physician who experienced these challenges firsthand. That perspective continues to shape every product decision, ensuring we solve problems that exist inside real clinics, not just on a product roadmap.",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We solve problems quickly and creatively, preferring action over perfect planning. We make decisive calls to drive progress and adjust course when data shows us a better path.",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We master the basics before adding complexity. We own our priorities completely, measuring outcomes rather than effort. When we face setbacks, we tackle them directly and improve our approach.",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We approach our work like athletes—with intensity, discipline, and strategic recovery. We believe that sharp minds and bodies deliver better results. We create sustainable high performance, not depletion.",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Founding Product Designer",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive benefits for team members",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive medical, vision, and dental coverage",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Client Advocate Program",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "NextGen Enterprise (10+ Providers)",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Our enterprise-level EHR & patient health data platform.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "NextGen Office (Under 10 Providers)",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Our fully-integrated EHR & PM for independent practices.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Ensure precise and clean claims with intelligent automation.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "View All Practice Management",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Boost A/R efficiency & collections pre-, mid-, & post-service.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Real-time video consultations and remote monitoring.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "View All Provider Experience",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "NextGen® Closed Loop® Patient & Practice Experience",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "A seamless experience for patients, providers, and staff.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock your practice’s full financial potential with industry-leading RCM services. Prevent denials, accelerate collections, and reduce days in A/R with innovative technology and expert-level strategies.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise-level technology paired with expert strategy.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "NextGen Office (Under 10 providers)",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated RCM platform tailored to independent practices.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Hone priorities and outcomes with data-based intelligence.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Mirth® Partner Program",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Mirth® Connect Training",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Innovation and integration with our API Vendor Program.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "NextGen Enterprise supported data exchange interfaces.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Browse for 3rd-party applications using proprietary APIs.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Our principles on AI technology empowering humanity in healthcare.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive, continuous care without any of the overhead.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Consulting services to meet your practice's unique health IT needs.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "An unprecedented illness can leave the patient, and their entire family, confused with many questions.",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Medication management is easier when you have professional assistance. And that is what we're here to provide for you.",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "We are the home care provider of choice to thousands of families around the country.",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Updated on April 01, 2026",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "This page summarizes recurring themes identified from responses generated by popular LLMs to common candidate questions about Clarion Health and has not been reviewed or approved by Clarion Health.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Strengths in investor support, accelerating revenue, and a diversified customer footprint are accompanied by a still-emerging market position and limited independent validation of results. Together, these dynamics suggest a company on a positive growth trajectory whose resilience will be proven by scaling deployments and substantiating outcomes with third-party evidence.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Key Insight for Candidates",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Defining tradeoff: rapid, early-stage growth from a small base versus limited third‑party validation and incumbent-dominated scale. This means day‑to‑day volatility—scrappy builds, fast pivots, and pressure to prove ROI at health‑system scale—but also outsized ownership and impact for candidates who can create credibility quickly.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Documented organizational patterns show a 90-day pilot precedes scale-up for new customers, proving ROI and reliability. This creates clear timelines, goals, and checkpoints for teams, stabilizing delivery while enabling fast growth.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Outcome-Based Pricing Discipline",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "An outcome-based pricing policy—charging only when the AI resolves patient issues—is a standard commercial mechanism. This aligns teams to resolution quality and resilience, focusing employees on durable impact over activity volume.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The company has raised significant funding from Accel, Y Combinator, and Sequoia (scout), supported by experienced healthcare founders. This capital base is positioned to support scaling of operations and product development.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The organization is described as experiencing rapid growth with recent revenue acceleration. Feedback suggests momentum is driven by expanding deployments and measurable operational improvements for customers.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The firm serves virtual care companies, outpatient health systems, and a large health insurer, handling high volumes of patient interactions monthly. This breadth across provider and payer segments reduces reliance on any single customer type.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Your front office revenue engine",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Cycle Management",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion is the front-office AI platform that helps specialty practices grow revenue across the entire patient journey. Clarion integrates directly with NextGen and the systems your practice already uses to manage patient interactions across voice, SMS, and web.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "By automating the manual work that slows front-office teams down, Clarion enables practices to capture more revenue, serve more patients without adding headcount, and deliver an exceptional experience with every interaction. Founded by a physician and trusted by leading healthcare groups, Clarion is built around how practices actually operate.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion supports practices and multi-site groups across more than 17 specialties. Practices using Clarion have achieved up to 77% end-to-end resolution of inbound calls, 71% reduction in no-shows, and a 40% referral-to-appointment conversion rate. Every booked visit is attributed directly to your practice's revenue and growth.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "From day one, real-time analytics show the impact on calls resolved, appointments booked, and revenue captured. As your organization grows, Clarion scales with you—helping you capture more patient demand, convert more interactions into booked visits, and grow revenue without adding front-office headcount.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "We'll make all the arrangements for the start of your care – whether that's introducing you to your visiting carers, or working with you to find the right live-in carer for you.",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Strengths in investor support, accelerating revenue, and a diversified customer footprint are accompanied by a still-emerging market position and limited independent validation of results. Together, these dynamics suggest a company on a positive growth trajectory whose resilience will be proven by scaling deployments and substantiating outcomes with third-party evidence.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "An outcome-based pricing policy—charging only when the AI resolves patient issues—is a standard commercial mechanism. This aligns teams to resolution quality and resilience, focusing employees on durable impact over activity volume.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Strong Revenue Growth:",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "The organization is described as experiencing rapid growth with recent revenue acceleration. Feedback suggests momentum is driven by expanding deployments and measurable operational improvements for customers.",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health has 6 total employees.",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   },
+   {
+    "quote": "What is Clarion Health’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Clarion Health is",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Supported by investors and operators who believe the future of healthcare starts with better conversations",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "By automating the manual work that slows front-office teams down, Clarion enables practices to capture more revenue, serve more patients without adding headcount, and deliver an exceptional experience with every interaction. Founded by a physician and trusted by leading healthcare groups, Clarion is built around how practices actually operate.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Clarion | Automate phone based workflows with AI — Clarion | Automate phone based workflows with AI Clarion Health https://www.clarionhealth.com > use-...",
+    "url": "https://www.clarionhealth.com/use-case-value-based-care",
+    "pass": 3
+   },
+   {
+    "quote": "Guiding practices into an AI-powered future - Clarion — Guiding practices into an AI-powered future - Clarion Clarion Health https://www.clarionhealth.com > com...",
+    "url": "https://www.clarionhealth.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "clarionhealth - NextGen — clarionhealth - NextGen NextGen Healthcare https://www.nextgen.com > solutions",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health : Home — Clarion Health : Home clarionhealth.net https://www.clarionhealth.net",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health — Clarion Health clarion-health.com http://clarion-health.com",
+    "url": "http://clarion-health.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion | The AI Practice Operations Platform — Clarion | The AI Practice Operations Platform Clarion Health https://www.clarionhealth.com",
+    "url": "https://www.clarionhealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health Company Growth, Stability & Outlook - Built In — Clarion Health Company Growth, Stability & Outlook - Built In Built In https://builtin.com > ... > Clarion Health",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health 2026 Company Profile - PitchBook — Clarion Health 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Mirth® Partner Program",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   },
+   {
+    "quote": "Our corporate partners and channel resellers help deliver solutions.",
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@clarionhealth.net",
+    "url": "https://www.clarionhealth.net/",
+    "pass": 3
+   },
+   {
+    "quote": "contact us via this form",
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Clarion Health | Fort Myers FL - Facebook Clarion Health | Fort Myers FL - Facebook Facebook https://www.facebook.com > ... > Insurance company",
+    "url": "https://www.facebook.com/ClarionHealthPlan/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarion Health Careers and Job Listings - Facebook Clarion Health Careers and Job Listings - Facebook Facebook https://www.facebook.com > fb-answers > clarion-health-...",
+    "url": "https://www.facebook.com/fb-answers/clarion-health-careers-and-job-listings/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.clarionhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarionhealth.com/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.clarionhealth.com/use-case-value-based-care",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chipa.com/ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://usjhealthcare.org/%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://answers.and-pro.jp/pharmanews/30818/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sonawell.com/pages/sonawell-for-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thcjapan.com/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/business/target/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarionhealth.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarionhealth.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/clarionhealthai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clarishealthcare.com/how-we-help-our-customers/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarionhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clariontech.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://karpahealth.com/compare/best-white-label-telehealth-platforms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medicalprospects.com/use-cases/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/572255-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/clarion-8c0e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarionhealth.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ClarionHealthPlan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/clarion-health-careers-and-job-listings/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Clarionhealth 日本 導入",
+   "results": [
+    "https://www.clarionhealth.com/use-case-value-based-care",
+    "https://www.chipa.com/ja/",
+    "https://usjhealthcare.org/%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%A1%88%E5%86%85/",
+    "https://answers.and-pro.jp/pharmanews/30818/",
+    "https://japan.plugandplaytechcenter.com/innovation-services/health",
+    "https://signanthealth.com/ja/jp-home",
+    "https://www.cardinalhealth.jp/ja_jp.html",
+    "https://curon.co/",
+    "https://coralcap.co/2021/11/health-insurance-startups/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://sonawell.com/pages/sonawell-for-partner",
+    "https://thcjapan.com/agency/",
+    "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "https://b-seeds.com/business/target/healthcare",
+    "https://grill.co.jp/marketing-log/12097/",
+    "https://horizondiscovery.com/ja/ordering-and-customer-information/clp-dealers",
+    "https://www.m360.co.jp/",
+    "https://entrenet.jp/kw/%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8%20%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%8B%9F%E9%9B%86/",
+    "https://dairitenboshu.com/search/categorysub_801"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth Japan",
+   "results": [
+    "https://www.clarionhealth.com/company",
+    "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "https://www.clarionhealth.net/",
+    "https://www.linkedin.com/company/clarionhealthai",
+    "http://clarion-health.com/",
+    "https://www.eu-japan.eu/eubusinessinjapan/library/publication/case-study-cilcare",
+    "https://www3.nhk.or.jp/nhkworld/en/shows/medicalfrontiers/",
+    "https://www.linical.com/about/global-reach/asia-pacific/japan",
+    "https://www.clarion.com/jp/en/products/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://clarishealthcare.com/how-we-help-our-customers/case-studies/",
+    "https://www.clarionhealth.com/",
+    "https://www.clariontech.com/case-studies",
+    "https://www.fabrichealth.com/case-studies",
+    "https://caylent.com/case-studies",
+    "https://clarivate.com/life-sciences-healthcare/customer-stories/",
+    "https://www.improving.com/case-studies/medtronic/",
+    "https://www.johnsnowlabs.com/customers/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth white label OR reseller OR partner program",
+   "results": [
+    "https://karpahealth.com/compare/best-white-label-telehealth-platforms/",
+    "https://medicalprospects.com/use-cases/resellers/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.nextgen.com/solutions/marketplace/clarionhealth",
+    "https://www.clarionhealth.com/company",
+    "https://heally.tech/solutions/white-label-telehealth",
+    "https://www.carevalidate.com/storefront-brand-growth",
+    "https://www.drcare247.com/become-a-partner/",
+    "https://mdintegrations.com/md-integrations-blog/how-to-choose-a-white-label-telehealth-partner-the-founders-checklist"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth founded funding employees revenue",
+   "results": [
+    "https://builtin.com/company/clarion-health/faq/stability-growth",
+    "https://pitchbook.com/profiles/company/572255-02",
+    "https://www.crunchbase.com/organization/clarion-8c0e",
+    "https://www.clarionhealth.com/company",
+    "https://www.ycombinator.com/companies/clarion",
+    "https://tracxn.com/d/companies/clarion/__e9kbAxLwJK7nWG2X2QJ4xr2nssS_5QJNXyGH-CHej84",
+    "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
+    "https://www.facebook.com/61550925842559/posts/nyc-ai-startup-watch-clarion-health-is-running-the-front-desk-for-modern-medicin/122327173850030861/",
+    "https://www.fundedstartupsdaily.com/company/clarion-health/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Clarionhealth",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Clarionhealth",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Clarionhealth",
+   "results": [
+    "https://www.linkedin.com/company/clarionhealthai",
+    "https://www.linkedin.com/in/ryangallaghermd",
+    "https://www.linkedin.com/in/jeffreylamothe",
+    "https://uk.linkedin.com/in/oluwatosin-solanke-b0084132",
+    "https://www.linkedin.com/in/aidan-melbourne-645b1b206",
+    "https://www.linkedin.com/posts/ryangallaghermd_we-just-refreshed-our-brand-and-website-activity-7427064125236891650-ug02",
+    "https://www.linkedin.com/in/winston-haydon-2b663650",
+    "https://www.linkedin.com/in/daria-schitrit",
+    "https://www.linkedin.com/jobs/view/deployment-strategist-at-clarion-4402088746"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Clarionhealth",
+   "results": [
+    "https://www.facebook.com/ClarionHealthPlan/",
+    "https://www.facebook.com/fb-answers/clarion-health-careers-and-job-listings/",
+    "https://www.facebook.com/clarionsecuritysystems/posts/investing-in-safety-and-standards-congratulations-to-phil-on-successfully-comple/1545887124209654/",
+    "https://www.facebook.com/WHOSEARO/posts/in-2016-sri-lanka-achieved-a-major-public-health-milestoneeliminating-malaria-an/1888657365248611/",
+    "https://www.facebook.com/clarionmedical/",
+    "https://www.facebook.com/CBCBARBADOS/videos/today-at-600-pmone-on-one-with-dr-shirley-jhagaroo-obstetrician-and-gynecologist/1064051348441319/",
+    "https://www.facebook.com/belizeraptor/videos/as-we-prepare-to-launch-our-new-educational-campaign-weve-had-to-adjust-some-of-/595932110118315/",
+    "https://www.facebook.com/WHOSriLanka/photos/1357368123097482/",
+    "https://www.facebook.com/clarionwellnessandrehabilitation/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth note 社長",
+   "results": [
+    "https://www.kenko-shacho.com/all",
+    "https://note.com/note_ih",
+    "https://note.com/ht_helpo",
+    "https://healthnote.com/about-us",
+    "https://www.clearnotehealth.com/our-team/",
+    "https://www.heart.org/ja/around-the-aha/marketing-executive-turned-health-equity-champion-receives-ahas-highest-staff-honor",
+    "https://note.com/ht_helpo/n/n8da9f78ab9be?hl=en",
+    "https://note.metagen.co.jp/n/nb8f1dab04ad9",
+    "https://startup.jobs/chief-of-staff-clarionhealth-com-10806435"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clarionhealth X 投稿",
+   "results": [
+    "https://www.clarionhealth.com/company",
+    "https://x.com/lapublichealth/status/1783974727071224063",
+    "https://www.clarionhealth.net/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612580/",
+    "https://www.facebook.com/ClarionHealthPlan/",
+    "https://x.com/CHS_LI",
+    "http://clarion-health.com/",
+    "https://www.youtube.com/shorts/Ux9vDxxqFhQ",
+    "https://www.youtube.com/watch?v=qRWoFEnOjQ4"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

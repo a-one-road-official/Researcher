@@ -1,0 +1,1338 @@
+{
+ "name": "Cartage",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T06:32:09.461723+00:00",
+ "official_url": "https://cartage.ai",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$2,400,000",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "San Francisco, California, United States",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "label": "HQ",
+    "value": "San Francisco, CA, USA",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Booked · PRO 4471-2290",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "All 57 loads up to date",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "57 open loads.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "I get you better rates. I combine your loads with other Wilson customers, so you pay what big shippers pay.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From the shippers who hired me.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Wilson negotiates toward your rate targets. Anything outside your limits goes to your team to approve.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson sends loads to your approved carriers first, follows up until they answer and keeps a record of every load.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A flat monthly fee, sized by how many loads you ship. Book a demo and we'll price it on your freight.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ship more freight without hiring more people.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "General models handle about 98% of logistics work. The last 2% is where loads go wrong. So we trained Cartage_1 on two years of real Wilson work.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI products wrap someone else's model. We built our own, because freight is too specific for general intelligence.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Freight is a solved problem, run by teams with AI working for them.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Ship more freight without hiring more people.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Aspire Industries is a growing timber company. With Wilson, Cartage’s AI logistics agent, its small team starts each day with one clear report, and approvals and action items get done fast.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Finding the right carrier at the right price got harder as volume grew across North America.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson uses lane data to make better procurement decisions.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "every day, Wilson shares a custom report with everyone who needs it, with approvals and action items at the top.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Approvals and action items get done fast, so shipments keep moving.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "What is moving and what is next, with approvals and action items at the top.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "#1 Product of the Day",
+    "url": "https://moge.ai/ja/product/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Intensive Speaking Practice",
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "The cartage service provided us with timely deliveries every week.",
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "BAILEY METAL PRODUCTS LIMITED",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY | BAILEY METAL PRODUCTS LIMITED",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bailey Metal Products Limited (Bailey Metal), the largest manufacturer",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of steel framing products in Canada, has served the commercial and",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "supplying the largest product portfolio of lightweight steel products",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "their own fleet of seven trucks to deliver products from their",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "about the level of customer service that would be provided. “We",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "President of Bailey Metal.",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "After considering all of their options, Bailey Metal hired Canada’s",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "largest provider of outsourced dedicated fleets, Canada Cartage, to",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Canada Cartage provides Bailey Metal with services tailored to meet",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "team that works on continuous improvement initiatives for both",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "deliver on the promises we’ve made to our customers.”",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "small company feel,” an intangible advantage that is appreciated by",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The outsourced transportation model provides cost certainty,",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ensure all their products consistently exceed industry standards. This",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "is supported by a network of dealers with a reputation for providing",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant-to-dealer deliveries of finished products. Their criteria for a",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "carrier partner went beyond simply moving products from “Point A” to",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "capabilities that would help improve customer satisfaction with both",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "North Star was also looking for a carrier that could provide additional",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provide digital fleet technology, and help North Star to grow their",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Canada Cartage provided a fully-integrated fleet outsourcing solution",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Dedicated trucks and drivers: Canada Cartage provides a",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manage continuous improvement efforts",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Order accuracy: Drivers use the Radius app to scan all product",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "any product shortages, and start the process of back-filling any",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Product damages and claims reconciliation: Using the Radius",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "product damages that occur in-transit, or when off-loading",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products. Photos and damage descriptions are sent in real-time",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and improved customer satisfaction. Damage KPI reporting",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "includes details such as “broken prior to unload”, “strap not",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This data helps with continuous improvement, and also creates a",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "more streamlined and effective claims process with full visibility",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Data to drive continuous improvement: Canada Cartage provides",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Indicators. These KPIs provide North Star with metrics on the",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "has resulted in numerous benefits that have improved their business",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products are at all times",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Wilson by Cartage | AI Logistics Agent for Manufacturers and Distributors",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson, by Cartage, is an AI logistics agent. He quotes, books, tracks and pays for freight for manufacturers and distributors.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Studies | Manufacturers and Distributors on Wilson",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers and distributors",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Built for manufacturers and distributors, I work from wilson@yourdomain.com like I'm part of the team.",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We're the engineers and operators behind Wilson.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、「The cartage of goods to the warehouse was delayed due to traffic」（倉庫への品物の運搬は交通渋滞のため遅れた）などの文で使われます",
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY | BAILEY METAL PRODUCTS LIMITED",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bailey Metal Products Limited (Bailey Metal), the largest manufacturer",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing facilities to residential and commercial construction",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY | NORTH STAR WINDOWS & DOORS",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in the manufacturing of attractive and energy-efficient vinyl windows",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "North Star is committed to best-in-class manufacturing technology to",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant-to-dealer deliveries of finished products. Their criteria for a",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing facility, and the core fleet is parked there",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage is building Wilson — the only AI built to manage freight for manufacturers and distributors. Wilson handles the tedious work of shipping -- creating loads, booking, tracking, and managing shipments end-to-end.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our customers range from lumber mills to furniture manufacturers. With Wilson, teams can offload their logistics function and scale effortlessly — all while reducing costs, improving customer experience and internal visibility.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Wilson is an AI logistics agent that coordinates freight. He gets quotes, books carriers, tracks shipments, audits invoices and pays carriers.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "and carrier follow-ups. Handled.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Northline · carrier API",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "To 14 carriers",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "I pay your carriers and vendors and send you one bill. Anything that doesn't match the rate, I dispute.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson checks every load with the best source for that carrier: carrier systems, GPS, the carrier's website, email or a call. He tells your team when a load is late.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Wilson negotiate freight rates with carriers?",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Wilson manage our carriers?",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson sends loads to your approved carriers first, follows up until they answer and keeps a record of every load.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "ISFAB runs 100% carrier-direct freight with Wilson",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Woodard Furniture consolidates POs and goes carrier-direct with Wilson",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Built for manufacturers and distributors, I work from wilson@yourdomain.com like I'm part of the team.",
+    "url": "https://cartage.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Cartage built Wilson, an AI logistics agent for freight coordination. He gets quotes, books carriers, tracks shipments, audits invoices and pays carriers.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "You do. Your lanes, rates and carriers are never sold or shown to another shipper, and you can take them with you any time.",
+    "url": "https://cartage.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson helps decide which carriers to use, manages carrier relationships and sends a custom report every morning, so the team knows what is moving and what is next.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Finding the right carrier at the right price got harder as volume grew across North America.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Orders had to arrive on time without the team working late.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson finds the best carrier for each load, balancing cost and performance.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson manages carrier communication and keeps everyone in the loop.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson picks carriers, handles cross-border shipments, manages carrier communication and sends a custom report every morning.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "I quote, book, track, talk to carriers, check invoices and pay them.",
+    "url": "https://cartage.ai/case-studies/aspire",
+    "pass": 1
+   },
+   {
+    "quote": "We need to arrange for cartage if we want to deliver these items on time.",
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "personal touch with our long standing clients,” says Angelo Sarracini,",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In 2019, North Star began searching for a dedicated carrier for their",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "carrier partner went beyond simply moving products from “Point A” to",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Point B”; they wanted to find a carrier with sophisticated technology",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "North Star was also looking for a carrier that could provide additional",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cartage",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cartage?",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cartage have?",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition of Westcore Logistics and partnerships with shippers and carriers strengthen its network and operational capabilities.",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "safer.fmcsa.dot.gov/query.asp?query_type=queryCarrierSnapshot&query_param=USDOT&query_string=4270273",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "freightwaves.com/news/cartage-secures-3-3m-to-support-shippers-and-carriers-with-automation",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Consulting Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Consulting Revenue",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cartage Consulting",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arrow Equipment Finance",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cartage Consulting?",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Consulting generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cartage Consulting have?",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Emailed for the lumper receipt",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Email, Teams, Slack, WhatsApp, text or a phone call.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No portal and no new logins. I work from my own email, wilson@yourdomain.com.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wilson checks every load with the best source for that carrier: carrier systems, GPS, the carrier's website, email or a call. He tells your team when a load is late.",
+    "url": "https://cartage.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The system integrates seamlessly with existing workflows like email and phone calls, minimizing disruption while enhancing automation.",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "cartage 日本語 | Goong.com - 新世代の辞書",
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cartage:荷主と輸送業者の間で直接貨物を調整し、従来の仲介業者のマ... — Cartageは、荷主と輸送業者を直接結び付けることで貨物調整を革新する包括的な物流管理プラットフォームです。このサービスは、自動化された物流調整と人間の専門知識を組み合わせて、製造業者、流通業者、サプライヤーに代わって配送プロセス全体を処理します。従来の貨物ブローカーや ...",
+    "url": "https://moge.ai/ja/product/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage | らくらく貿易｜貿易実務の情報サイトらくらく貿易。用語、... — Jan 10, 2014 · Cartage カーテージ。 航空輸送で使われる物流コスト用語。 航空貨物に使われる用語。 空港内上屋から航空会社の指定倉庫に運搬する地上運送料金のこと。 関連用語： Drayage",
+    "url": "https://www.rakuraku-boeki.jp/word/c011",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage - UNIS 貨物・物流用語集 — カートージ（Cartage）について学びましょう。これは、都市内での商品の短距離・地域的な輸送のことです。都市ロジスティクスと効率的なサプライチェーンの流通に不可欠です。",
+    "url": "https://www.unisco.com/ja/freight-glossary/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "cartage 日本語 | Goong.com - 新世代の辞書 — cartage 日本語 「cartage」という単語について、以下のように詳しく説明します。 定義 「cartage」は、物品をある地点から別の地点まで運ぶための輸送を指します。特に、小型の荷物を手作業で運搬することに関連しています。一般に、トラックや馬車などの輸送手段を使用して行われることが ...",
+    "url": "https://goong.com/ja/word/cartage_日本語/",
+    "pass": 3
+   },
+   {
+    "quote": "かーてーじ・カーテージ | らくらく貿易｜貿易実務の情報サイトらくら... — Jan 15, 2014 · Cartage 物流コスト用語。航空貨物に使われる。 空港内上屋から航空会社の指定倉庫に運搬する地上運送料金のこと。 関連用語： Drayage",
+    "url": "https://www.rakuraku-boeki.jp/word/c011-2",
+    "pass": 3
+   },
+   {
+    "quote": "cartage - Japanese translation – Linguee — Many translated example sentences containing \"cartage\" – Japanese-English dictionary and search engine for Japanese translations.",
+    "url": "https://www.linguee.com/english-japanese/translation/cartage.html",
+    "pass": 3
+   },
+   {
+    "quote": "cartage translation — English-Japanese dictionary — Translations of “cartage” into Japanese: 輸送, 運搬, 運搬費. Noun, definitions, pronunciation, synonyms, idiomatic expressions in English, and examples in ...",
+    "url": "https://dictionary.reverso.net/english-japanese/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Stagecoach Cartage improves performance and ... — Stagecoach Cartage and Distribution (Truck Transportation) partnered with Eaton (Appliances, Electrical, and Electronics Manufacturing) to solve key challenges. \"UltraShift PLUS Transmissions Provide Better Performance and Reduce Maintenance Costs\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/eaton/case-study/ultrashift-plus-transmissions-provide-better-performance-and-reduce-maintenance-costs",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY — The success of the relationship is due in large part to Canada Cartage’s commitment to a customer-centric business model. Canada Cartage is described by Angelo as “...a big company, with a small company feel,” an intangible advantage that is appreciated by mid-sized clients facing unique business challenges.",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY — They struggled to meet seasonal demands, resulting in missed delivery commitments and rescheduling of customer deliveries. After extensive research, North Star turned to Canada Cartage, a dedicated fleet outsourcing company to manage their deliveries, provide digital fleet technology, and help North Star to grow their business.",
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Lipsett Cartage Limited saves $400,000/year and ... — Lipsett Cartage Limited - Customer Case Study Lipsett Cartage Ltd., a 50-unit flat-deck hauler based in Regina, Saskatchewan, faced duplicated data entry, manual parts/inventory tracking, slow invoicing and growing administrative load as the business grew from 20 to 50 trucks. To address these issues they implemented Axon Software’s",
+    "url": "https://www.casestudies.com/company/axon-software/case-study/lipsett-cartage-limited-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: California Cartage Company - Hytrol Blog — Hytrol and the integration partner worked diligently with Cal Cartage to implement an automated material handling system capable of processing the customer’s large volume of product. The conveyor system gives Cal Cartage the capacity to deconsolidate up to 20 containers at the same time, with 4 additional doors for future growth.",
+    "url": "https://blog.hytrol.com/case-study-cal-cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Revenue, Funding & Valuation - prospeo.io — Cartage has revenue of $855,550, estimated valuation of $2,800,000, $2,400,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage 2026 Company Profile: Valuation, Funding & Investors ...Cartage: Funding, Team & Investors | Startup IntrosCartage Consulting Revenue, Funding & ValuationCartage Revenue 2024: $1.7M Est. - getlatka.comCartage — Funding, Investors & Team | SeedtableCarta Revenue 2025: $500M ARR, $3.5B Est. Valuation - LATKA — Cartage has 26 total employees. What industry is Cartage in? Cartage’s primary ind",
+    "url": "https://pitchbook.com/profiles/company/601525-45",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The enterprise currently operates with a team of 12 employees, generates under $5 million in revenue, and has secured $3.3 million in venture capital funding from investors including Y Combinator and Tom Blomfield. Cartage was founded in 2023 by Abdul Basharat and Josh Lampen.",
+    "url": "https://startupintros.com/orgs/cartage",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Consulting Revenue, Funding & Valuation — Cartage Consulting has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Revenue 2024: $1.7M Est. - getlatka.com — Oct 30, 2026 · Cartage 2024 estimated revenue: $1.7M. 11 employees. Industry: Freight Management Software. Founded 2023. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/cartage.ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "M&M Cartage (@MMCARTAGE) / Posts / X M&M Cartage Trucking is the greenest trucking company in the region, working to convert their 170 truck fleet to compressed natural gas. Family run. Est. 1972.",
+    "url": "https://x.com/mmcartage",
+    "pass": 3
+   },
+   {
+    "quote": "Portage Cartage (@PortageCartage) / Posts / X Portage Cartage (@PortageCartage) - Posts - We're a Winnipeg-based moving & storage company affiliated with Mayflower Transit. | X (formerly Twitter)",
+    "url": "https://x.com/portagecartage",
+    "pass": 3
+   },
+   {
+    "quote": "Canada Cartage (@CanadaCartage) / Posts / X CANADA CARTAGE - THANKS FOR BEING THE DRIVING FORCE THAT DELIVERS GOOD! Today we're sending a huge shoutout and heartfelt gratitude to Canada Cartage, one of our amazing transport partners who help drive the Trucks for Change Network.",
+    "url": "https://x.com/CanadaCartage",
+    "pass": 3
+   },
+   {
+    "quote": "National Cartage Ltd (@NationalCartage) / Posts / X National Cartage specializes in truck service to SK, AB, BC, WA, OR, and the US midwest, with crossdocking and local delivery services in Saskatoon and Regina.",
+    "url": "https://x.com/nationalcartage",
+    "pass": 3
+   },
+   {
+    "quote": "cartage brhim (@cartage) / X 82 followers · 0 following. sidi bou saïD. Joined Sep 2008. See the latest conversations with @cartage",
+    "url": "https://x.com/cartage",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cartage - LinkedIn Cartage | 3,396 followers on LinkedIn. The AI logistics department for manufacturers & distributors sick of hiring, training and turnover. | You hire someone for your logistics team. You train ...",
+    "url": "https://www.linkedin.com/company/cartage-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage - LinkedIn Cartage | 2,394 followers on LinkedIn. Let's democratize the shared car! The launching is for - very soon, it's time to follow the page... | The solution that removes all the obstacles to sharing ...",
+    "url": "https://www.linkedin.com/company/cartageclub",
+    "pass": 3
+   },
+   {
+    "quote": "Verspeeten Cartage Ltd. - LinkedIn Verspeeten Cartage Ltd. | 304 followers on LinkedIn. Verspeeten Cartage has been a 100% family owned and operated company since 1953. As an award winning Truck Load Carrier to the Automotive Industry and a transporter of “just-in-time” parts to the North American Market, Verspeeten Cartage’s reputation speaks for itself. In 1999, we opened our state of the art fa",
+    "url": "https://ca.linkedin.com/company/verspeeten-cartage-ltd-",
+    "pass": 3
+   },
+   {
+    "quote": "Cam Cartage Inc - LinkedIn CAM CARTAGE INC. is a well established fully Insured Transportation Company, servicing the Toronto and Southwestern Ontario area. We have built our reputation on the ideals of competitive rates and personalized service that seems to have become a rare commodity in today's rapidly changing world. Our ability to adapt to the special needs and requirements of our customers ",
+    "url": "https://ca.linkedin.com/company/cam-cartage-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Canada Cartage - FacebookCartage Australia | Devon Meadows VIC - FacebookK&K Cartage Inc. | Sunbury PA - FacebookBelger Cartage Service, Inc. | Kansas City MO - FacebookCrouse Cartage Co. - FacebookCanal Cartage Company | Houston TX - FacebookD-B Cartage | Bedford Park IL - Facebook Oct 16, 2026 · Canada Cartage was also proud to support the practical training by providing vehicles and equipment u",
+    "url": "https://www.facebook.com/drivecanadacartage/",
+    "pass": 3
+   },
+   {
+    "quote": "Cartage Australia | Devon Meadows VIC - FacebookK&K Cartage Inc. | Sunbury PA - FacebookBelger Cartage Service, Inc. | Kansas City MO - FacebookCrouse Cartage Co. - FacebookCanal Cartage Company | Houston TX - FacebookD-B Cartage | Bedford Park IL - Facebook Cartage Australia is looking for skilled HC Tipper Truck Drivers to join our crew in Devon Meadows. With both day and night shifts available,",
+    "url": "https://www.facebook.com/Cartageaustralia/",
+    "pass": 3
+   },
+   {
+    "quote": "K&K Cartage Inc. | Sunbury PA - FacebookBelger Cartage Service, Inc. | Kansas City MO - FacebookCrouse Cartage Co. - FacebookCanal Cartage Company | Houston TX - FacebookD-B Cartage | Bedford Park IL - Facebook Nov 11, 2026 · K&K Cartage Inc., Sunbury. 137 followers · 2 were here. Dump Truck Hauling Transportation of dirt,stone,sand and Blacktop . Available to do site work Dri Nov 11, 2026 · Belge",
+    "url": "https://www.facebook.com/KKCartage/",
+    "pass": 3
+   },
+   {
+    "quote": "Belger Cartage Service, Inc. | Kansas City MO - FacebookCrouse Cartage Co. - FacebookCanal Cartage Company | Houston TX - FacebookD-B Cartage | Bedford Park IL - Facebook Nov 11, 2026 · Belger Cartage Service, Inc. Wishing a happy and safe holiday weekend to our customers, employees, and their families as we celebrate the nation's Semiquincentennial! 🎉 #CenturyofHeavyLifting #BetterCallBelger Imag",
+    "url": "https://www.facebook.com/belgercartage/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cartage.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cartage.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cartage.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cartage.ai/case-studies/aspire",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cartage.ai/v1/logos/reseat.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cartage.ai/v1/logos/garage.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cartage.ai/v1/logos/hetta.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cartage.ai/v1/logos/mien.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://moge.ai/ja/product/cartage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakuraku-boeki.jp/word/c011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unisco.com/ja/freight-glossary/cartage",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kata.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp-cartridge.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakuraku-boeki.jp/word/c011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unisco.com/ja/freight-glossary/cartage",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linguee.com/english-japanese/translation/cartage.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/eaton/case-study/ultrashift-plus-transmissions-provide-better-performance-and-reduce-maintenance-costs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/axon-software/case-study/lipsett-cartage-limited-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cartage-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/601525-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/cartage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cartage-consulting-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mmcartage",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/portagecartage",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CanadaCartage",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nationalcartage",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cartage-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cartageclub",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/verspeeten-cartage-ltd-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/cam-cartage-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/drivecanadacartage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Cartageaustralia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KKCartage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/belgercartage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cartage",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cartage 日本 導入",
+   "results": [
+    "https://moge.ai/ja/product/cartage",
+    "https://www.rakuraku-boeki.jp/word/c011",
+    "https://www.unisco.com/ja/freight-glossary/cartage",
+    "https://goong.com/ja/word/cartage_日本語/",
+    "https://www.rakuraku-boeki.jp/word/c011-2",
+    "https://www.uber.com/jp/ja/newsroom/robot-delivery-launch/",
+    "https://prtimes.jp/main/html/rd/p/000000006.000157453.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "http://www.kata.co.jp/",
+    "https://japan.catalent.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.nipponcat.co.jp/access/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage Japan",
+   "results": [
+    "https://jp-cartridge.com/",
+    "https://www.rakuraku-boeki.jp/word/c011",
+    "https://www.unisco.com/ja/freight-glossary/cartage",
+    "https://www.linguee.com/english-japanese/translation/cartage.html",
+    "https://dictionary.reverso.net/english-japanese/cartage",
+    "https://ejje.weblio.jp/content/cartage",
+    "https://english_japanese.en-academic.com/78358/cartage"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/eaton/case-study/ultrashift-plus-transmissions-provide-better-performance-and-reduce-maintenance-costs",
+    "https://www.canadacartage.com/wp-content/uploads/2020/10/Case-Study-Bailey-Metal-for-web.pdf",
+    "https://www.canadacartage.com/wp-content/uploads/2021/05/Case-Study-North-Star-final.pdf",
+    "https://www.casestudies.com/company/axon-software/case-study/lipsett-cartage-limited-customer-case-study",
+    "https://blog.hytrol.com/case-study-cal-cartage",
+    "https://cartage.ai/case-studies",
+    "https://totalfiltrationservices.com/wp-content/uploads/2024/11/TFS-Customer-Case-Study-Liquid-Cartridge-Solution-Improves-Safety-and-Provides-Cost-Savings-over-300000.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cartage-revenue",
+    "https://pitchbook.com/profiles/company/601525-45",
+    "https://startupintros.com/orgs/cartage",
+    "https://prospeo.io/c/cartage-consulting-revenue",
+    "https://getlatka.com/companies/cartage.ai",
+    "https://seedtable.com/companies/cartage",
+    "https://getlatka.com/companies/carta"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cartage",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cartage",
+   "results": [
+    "https://x.com/mmcartage",
+    "https://x.com/portagecartage",
+    "https://x.com/CanadaCartage",
+    "https://x.com/nationalcartage",
+    "https://x.com/CartagenaMemo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com Cartage",
+   "results": [
+    "https://www.linkedin.com/company/cartage-ai",
+    "https://www.linkedin.com/company/cartageclub",
+    "https://ca.linkedin.com/company/verspeeten-cartage-ltd-",
+    "https://ca.linkedin.com/company/cam-cartage-inc",
+    "https://za.linkedin.com/company/wardens-cartage",
+    "https://be.linkedin.com/in/virginie-cartage-5030a01",
+    "https://nz.linkedin.com/in/jt-cartage-731017337"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cartage",
+   "results": [
+    "https://www.facebook.com/drivecanadacartage/",
+    "https://www.facebook.com/Cartageaustralia/",
+    "https://www.facebook.com/KKCartage/",
+    "https://www.facebook.com/belgercartage/",
+    "https://www.facebook.com/groups/143412589020725/",
+    "https://www.facebook.com/canalcartage/",
+    "https://www.facebook.com/p/D-B-Cartage-61558509762371/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cartage X 投稿",
+   "results": [
+    "https://x.com/cartage",
+    "https://newwebapps.calcartage.com/wsphp/logon.php",
+    "https://cartage.ai/",
+    "https://x.com/YulissaCartage1/status/2113557919396683888",
+    "https://www.careerkoumei.jp/articles/x-toukou-shikata-gazou-hashtag-pc",
+    "https://www.canva.com/ja_jp/features/twitter-yoyaku-toukou/",
+    "https://xfolio.jp/portfolio/official/fan_community/49770"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部37頁・検索12回）"
+ }
+}

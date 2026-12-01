@@ -1,0 +1,918 @@
+{
+ "name": "株式会社青海製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:30:01.729730+00:00",
+ "official_url": "https://www.aomi-ss.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "会長    青海 幸一 代表取締役 青海 剛",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "［本社・工場］ 〒950-1301 新潟県新潟市南区下曲通字中江下787番地 ［中部事業所］ 〒441-0314 愛知県豊川市御津町御幸浜１号地2番28 [米国 現地法人] Aomi Precision USA, Inc. 410 N Cedar Bluff Rd., Ste 203 Knoxville, TN 37923 TEL:+1 (949)745-0084",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "025-371-1510",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "025-371-1520",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "新潟県新潟市南区下曲通字中江下787番地",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "［本社工場］ 敷地面積 40,400 m 2 工場面積 8,369 m 2 ［中部事業所］ 敷地面積 3,775 m 2 工場面積 1,646 m 2",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "130名",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "中部事業所",
+    "value": "0533-75-6762",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "中部事業所",
+    "value": "0533-75-6782",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "超精密加工、医療デバイス受託加工、試作・小ロット加工",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "（技術・製品・業務プロセス等における独自の強み）",
+    "url": "https://aomi-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「品質第一と環境保全に徹し、顧客の信頼と満足を得る製品を供給する」",
+    "url": "https://aomi-ss.jp/recruit-info/",
+    "pass": 1
+   },
+   {
+    "quote": "新潟県と愛知県に拠点を構える株式会社青海製作所は、「他社では加工が難しい製品を積極的に引き受ける」という明確なスタンスで事業を続けてきた企業だ",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "同社では、最終製品メーカーが保有するレベルを上回る測定機を導入し、微細部品であっても品質を数値で示せる体制を整えている",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "でも、お客様の最終製品に使われているものは簡単には発信できない",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所｜出展展示会・製品情報（高精度・難加工技術展2026出展）｜BizExpo.jp",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (16)",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "加工分野では、医療機器（生体・器具）・自動車開発・半導体関連・NDA締結の各先端分野など、",
+    "url": "https://aomi-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、自動車開発、半導体製造関連など様々な先進分野でお役に立っています",
+    "url": "https://aomi-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連部品、自動車関連部品、半導体関連部品、",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "光学機器関連部品、航空.宇宙.防衛関連部品 等",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用具製造業許可(15BZ6014)取得",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業許可(15BZ006014)更新取得",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業許可（15BZ200020）取得",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO13485（医療機器品質マネジメントシステム）認証取得",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道・巻潟東 I.C. からお車で10 分",
+    "url": "https://aomi-ss.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "眼科、内視鏡、血管治療など、医療分野で使われる部品を中心に、試作品や小ロットの精密加工品が静かに展示されていた",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "加工対象は自動車、医療、半導体、航空宇宙・防衛と幅広いが、共通しているのは、精度や形状、素材の面で高い難易度が求められる部品であることだ",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "展示されていたのは、髪の毛よりも細い穴が開いた極小部品や、長期間体内に留置される医療機器用の金属部品など、設計図どおりに削るだけでは成立しない加工品ばかりだった",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "現在、自動車と医療がそれぞれ35%程度のウェイトを占め、自動車もエンジン部品から水素自動車、空飛ぶ車、F1などレース関連へとシフト",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "医療分野で「国内競合がいない」部品が生まれる背景",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "展示されていた医療分野の部品の中には、国内で競合がほとんど存在しないものもあった",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "緑内障治療用の極小部品は、目の中に埋め込み、定期的に眼圧を下げる薬を出し続ける医療機器に使われる",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：超精密加工、医療デバイス受託加工、試作・小ロット加工",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "医療用機器向けの高精度切削加工技術として用いるほか、切削に加えてレーザーによる微細加工も手がけ、試作・単品・小ロットの精密部品製作に生かしている",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "耐酸性・耐食性・耐熱性・耐摩耗性・軽量高強度・生体適合性などの高性能を持つ難削材を切削する超精密部品加工で、医療機器（生体・器具）、自動車開発、半導体関連などの分野に対応する",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "シビアな幾何公差、多軸複合形状、三次元形状などに対応する高精度加工技術で、自動車、半導体、防衛・航空・宇宙、光学向けに難削材加工と合わせて提供する",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "最小φ0.01のミーリング・孔加工、肉厚0.05mmの薄肉加工などを得意とし、医療機器、自動車、半導体、光学、航空・宇宙・防衛の各分野向けに部品を供給する",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "主要生産品：医療関連部品、自動車関連部品、電機・電子部品、半導体関連部品、光通信関連部品",
+    "url": "https://www.atengineer.com/pr/aomi-ss/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社は試作開発部品、自動車関連部品、医療関連部品、半導体関連部品等の",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作開発部品、自動車関連部品、医療関連部品、",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "国際認証はISO9001、ISO14001、ISO13485、医療機器製造業許可を取得済みです",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：Ti-6Al-4V",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ti-6A-4V, SUS303",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS440C",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS316L",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ti-6Al-4V, SUS303",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUH660",
+    "url": "https://aomi-ss.jp/hard-to-cut-materials-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：左からタングステン,",
+    "url": "https://aomi-ss.jp/hard-to-cut-materials-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ti-6Al-4V",
+    "url": "https://aomi-ss.jp/hard-to-cut-materials-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ti-6Al-4V",
+    "url": "https://aomi-ss.jp/thin-wall-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A6061",
+    "url": "https://aomi-ss.jp/thin-wall-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：左からPEEK, POM, アクリル",
+    "url": "https://aomi-ss.jp/thin-wall-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A2011",
+    "url": "https://aomi-ss.jp/high-precision-complex-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A7075",
+    "url": "https://aomi-ss.jp/high-precision-complex-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A2024",
+    "url": "https://aomi-ss.jp/high-precision-complex-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：AUS316L-H2",
+    "url": "https://aomi-ss.jp/high-precision-complex-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ni-Ti,",
+    "url": "https://aomi-ss.jp/ct-laser/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://aomi-ss.jp/ct-laser/",
+    "pass": 1
+   },
+   {
+    "quote": "美しさと適度な重さで操作性の良い高級チタン製",
+    "url": "https://aomi-ss.jp/chess/",
+    "pass": 1
+   },
+   {
+    "quote": "表面は漆と樹脂の混合剤を塗装してあり、高級感溢れる格調高い仕上がりです",
+    "url": "https://aomi-ss.jp/chess/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン（Ti-6AL-4V）",
+    "url": "https://aomi-ss.jp/chess/",
+    "pass": 1
+   },
+   {
+    "quote": "φ20以下（0.01とび）／鋼製・セラミックス製（1㎜とび）",
+    "url": "https://aomi-ss.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "加工例として、チタン（Ti-6AL-4V）を1点ずつ削り出した競技用チェス駒と専用チェス盤のセットがある",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "加工素材：純チタン、チタン合金、ステンレス（SUS303・SUS304・SUS310・SUS316・SUS410・SUS416・SUS420・SUS430・SUS440・SUS630など）、S45C、SCM、NAK、SKD、SUYB、樹脂、アルミ、真鍮、銅合金、コバール、ハステロイ、ニッケル、インコネル、タングステン ほか難削材",
+    "url": "https://www.atengineer.com/pr/aomi-ss/company",
+    "pass": 3
+   },
+   {
+    "quote": "柔らかい樹脂、特殊材や各種難削材まで幅広い材質にノウハウを有し、",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "試作メインで、幅広い材質にノウハウを有し、加工から熱処理、研磨、表面処理まで一貫対応しております",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "受注生産につき、価格・納期についてはお問合せ下さい",
+    "url": "https://aomi-ss.jp/chess/",
+    "pass": 1
+   },
+   {
+    "quote": "眼科、内視鏡、血管治療など、医療分野で使われる部品を中心に、試作品や小ロットの精密加工品が静かに展示されていた",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "量産ではなく、試作・小ロットに特化する理由",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "青海製作所が手がける仕事の多くは、量産ではなく試作からの小ロットだ",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "「不景気の真っ只中に、量産から試作・多品種少量へ事業転換しました",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "超精密、微細、短納期、試作・小ロット",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：超精密加工、医療デバイス受託加工、試作・小ロット加工",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "最小φ0.01の孔加工や肉厚0.05mmの薄肉加工、多軸の高精度複合加工を試作から小ロットまで請け負い、温度20±0.5℃に管理された精密測定室で全数検査を行う体制を整えている",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "医療用機器向けの高精度切削加工技術として用いるほか、切削に加えてレーザーによる微細加工も手がけ、試作・単品・小ロットの精密部品製作に生かしている",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "切削加工（削り出し）による超精密部品加工の一つとして、難削材を含む高機能材料の試作・単品・小ロットの精密部品製作に用いる",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "難削材を含む高機能材料の精密部品を、試作・単品・小ロットの受注生産で製作する",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット超短納期の対応が得意！精密部品加工なら青海製作所にお任せください！",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は試作開発部品、自動車関連部品、医療関連部品、半導体関連部品等の",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作開発部品、自動車関連部品、医療関連部品、",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "試作メインで、幅広い材質にノウハウを有し、加工から熱処理、研磨、表面処理まで一貫対応しております",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "LAMICS AQL1900／StarCutTube Fiber 他",
+    "url": "https://aomi-ss.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD／CAM",
+    "url": "https://aomi-ss.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://aomi-ss.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から図面をもらったら、どの機械でどう作るかを自分で考え、工具手配から段取り(CAD/CAMでプログラム作成)、加工、測定まで全てを行う",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "【現場経験者多数】加工を理解した技術者によるCAD/CAMの実践",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 青海製作所 – 超精密切削加工技術のオーソリティ — 金属を「紙より薄く削り出す」 切削加工（削り出し）の中でも、とりわけ加工の難しい高機能材料を蓄積された超精密切削加工のノウハウを駆使し、試作・単品・小ロットなどバイオーダで精密部品を製作しているのがわたくしたち青海製作所です。",
+    "url": "https://aomi-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密・微細・短納期──難しい加工を引き受ける、青海製作所 — Jan 22, 2026 · テーブルの上には、思わず覗き込まなければ形状が分からないほど小さな金属部品が並ぶ。 眼科、内視鏡、血管治療など、医療分野で使われる部品を中心に、試作品や小ロットの精密加工品が静かに展示されていた。",
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所｜出展展示会・製品情報（高精度・難加工技術展202... — Nov 23, 2026 · 最小φ0.01の孔加工や肉厚0.05mmの薄肉加工、多軸の高精度複合加工を試作から小ロットまで請け負い、温度20±0.5℃に管理された精密測定室で全数検査を行う体制を整えている。",
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所 会社概要 青海製作所 | イプロスものづくり — 小ロット超短納期の対応が得意！ 精密部品加工なら青海製作所にお任せください！ 当社は試作開発部品、自動車関連部品、医療関連部品、半導体関連部品等の 精密部品加工を行っています。",
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "pass": 3
+   },
+   {
+    "quote": "微細加工（切削） – 株式会社 青海製作所 — 採用情報 ご案内 プライバシーポリシー 加工技術 微細加工（切削） 難削材加工 薄肉加工 高精度複合加工 微細加工（レーザー） 歯車加工 チタン製チェス（製品） 業界 医療機器 自動車 （Coming soon） 半導体 （Coming soon） 防衛・航空・宇宙 （Coming soon） 光学（Coming soon）",
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所 - 会社概要 — 株式会社青海製作所の事業概要 旋削加工とマシニングセンタのドッキング（7軸制御）で自由自在に複合加工 主要生産品：医療関連部品、自動車関連部品、電機・電子部品、半導体関連部品、光通信関連部品",
+    "url": "https://www.atengineer.com/pr/aomi-ss/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所の会社概要・製品情報 | Metoree — 株式会社青海製作所は1965年に設立された新潟県新潟市南区下曲通字中江下787番地に本社が所在する会社です。 精密機械加工、寸法測定、微細加工、放電加工、穴あけ加工、切削加工等を取り扱っています。",
+    "url": "https://metoree.com/companies/46700/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所 | 加工会社ナビ — 株式会社青海製作所の 設備情報 ... 株式会社青海製作所の 詳細情報 創業 1965年4月 設立 1992年1月 従業員数 135名 郵便番号 〒950-1301 住所 新潟県新潟市南区下曲通字中江下787 電話番号 025-371-1510 公式サイト https://www.aomi-ss.jp/",
+    "url": "https://eigyo-mfg.com/service/navi/company/M885fIVe9gnJ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社 青海製作所 — メールアドレス * メールアドレス メールアドレスを確認 お問い合わせ項目 * 技術のご相談 試作について お見積りについて WEBミーティング 採用について その他 お問い合わせ内容 * 送信する",
+    "url": "https://aomi-ss.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "workshop-access [ 株式会社青海製作所 お問い合わせフォーム ] — 株式会社青海製作所 へのお問い合わせページです。 下記の項目にご入力の上、ボタンをクリックしていただきますとお問い合わせが完了します。 お問い合わせ後、実働3日以上返信が無い場合は、お手数ですがお電話ください。",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "workshop-access [ 株式会社青海製作所 お問い合わせフォーム ]",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社青海製作所 へのお問い合わせページです",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   },
+   {
+    "quote": "下記の項目にご入力の上、ボタンをクリックしていただきますとお問い合わせが完了します",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ後、実働3日以上返信が無い場合は、お手数ですがお電話ください",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力いただいたお問い合わせは、一旦事務局へ送信されます",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   },
+   {
+    "quote": "メール送信後、数日経過しても加工メーカから対応がなかった場合は、担当者が不在であったり、出張中の可能性もございますので、恐れ入りますが、一度お電話などでお確かめされることをお奨めいたします",
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(株)青海製作所（AOMI Precision Co., Ltd.） (@aomi_precision) / X 【求人募集】青海製作所｜歯科技工士資格を活かした新しい働き方 現在弊社では、歯科技工士資格をお持ちの方を募集しています！ 📩 詳しい求人情報はInstagram (プロフィールのリンクより)のハイライト「求人募集」から詳細をご確認いただけます！",
+    "url": "https://x.com/aomi_precision",
+    "pass": 3
+   },
+   {
+    "quote": "(株)青海製作所（AOMI Precision Co., Ltd.） on X: \"青海製作所は福... 青海製作所は福利厚生の施設が豊富なんです！ 休み時間や勤務後はもちろん、土日には同居の家族と楽しむこともできるんですよ “働くだけ”じゃなく楽しむこともできる会社です♪ 就職を考えている皆さん 青海製作所で一緒に働きませんか？",
+    "url": "https://x.com/aomi_precision/status/2073987422699085907",
+    "pass": 3
+   },
+   {
+    "quote": "【ブログを更新しました 】 豊川市にある青海製作所さんの中部事業所... 【ブログを更新しました🖊】 豊川市にある青海製作所さんの中部事業所に行ってきました🤖 こちら本社ですが青海製作所さんアカウント @aomi_precision 『青海製作所様 中部事業所を訪問しました』 heiseikogyo.co.jp/%e9%9d%92%e6%b…",
+    "url": "https://x.com/heisei_pipekun/status/2030822564210307406",
+    "pass": 3
+   },
+   {
+    "quote": "【展示会開催中 ジュネーブ】 EPHJ 2026 に出展しております！ 本展示... (株)青海製作所（AOMI Precision Co., Ltd.） (@aomi_precision). 16 views. 【展示会開催中📍ジュネーブ】 EPHJ 2026 に出展しております！ 本展示会の公式の冊子に、弊社の記事を掲載して頂きました！",
+    "url": "https://x.com/aomi_precision/status/2067183744398868794",
+    "pass": 3
+   },
+   {
+    "quote": "(株)青海製作所（AOMI Precision Co., Ltd.） on X: \"青海製作所は福... Jul 6, 2026 · 青海製作所は福利厚生の施設が豊富なんです！ 休み時間や勤務後はもちろん、土日には同居の家族と楽しむこともできるんですよ “働くだけ”じゃなく楽しむこともできる会社です♪ 就職を考えている皆さん 青海製作所で一緒に働きませんか？",
+    "url": "https://x.com/aomi_precision/status/2073987422699085907",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社青海製作所 - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/株式会社青海製作所-204626816277820/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)青海製作所 - Facebook (株)青海製作所",
+    "url": "https://www.facebook.com/株青海製作所-124523890971285/",
+    "pass": 3
+   },
+   {
+    "quote": "青海製作所さんとインテリジェント・サーフェスの取り組みが取り上げ... Aug 4, 2025 · 青海製作所さんとインテリジェント・サーフェスの取り組みが取り上げられています。 ↓本記事リンク先↓ https://smbiz.asahi.com/article/15918401 中堅・中小企業とスタートアップの連携事例 ネコ用トイレの高機能化も | #ツギノジダイ 以下抜粋...",
+    "url": "https://www.facebook.com/IntelligentSurfacesInc/posts/青海製作所さんとインテリジェントサーフェスの取り組みが取り上げられています本記事リンク先-中堅中小企業とスタートアップの連携事例-ネコ用トイレの高機能化も-ツギ/1250492753437442/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aomi-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/contract-measurement-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/microfabrication/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/hard-to-cut-materials-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/thin-wall-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/high-precision-complex-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/ct-laser/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/gear-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/chess/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/recruit-info/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://aomi-ss.jp/wp-content/uploads/2025/04/test-01_6_gra.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aomi-ss.jp/wp-content/uploads/2025/04/test-02_6_gra.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://aomi-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/aomi-ss",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/aomi-ss/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000444460/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aomi-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/aomi_precision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aomi_precision/status/2073987422699085907",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/heisei_pipekun/status/2030822564210307406",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aomi_precision/status/2067183744398868794",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社青海製作所-204626816277820/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株青海製作所-124523890971285/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IntelligentSurfacesInc/posts/青海製作所さんとインテリジェントサーフェスの取り組みが取り上げられています本記事リンク先-中堅中小企業とスタートアップの連携事例-ネコ用トイレの高機能化も-ツギ/1250492753437442/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aomi_precision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aomi_precision/status/2073987422699085907",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "青海製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://aomi-ss.jp/",
+    "https://salesfirst.bizarena.jp/articles/aomi-precision-machining",
+    "https://bizexpo.jp/companies/aomi-ss",
+    "https://mono.ipros.com/product/detail/2000444460/",
+    "https://aomi-ss.jp/microfabrication/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/cg2/試作開発製品/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "青海製作所 会社概要 事業内容",
+   "results": [
+    "https://aomi-ss.jp/",
+    "https://www.atengineer.com/pr/aomi-ss/company",
+    "https://mono.ipros.com/product/detail/2000444460/",
+    "https://metoree.com/companies/46700/",
+    "https://eigyo-mfg.com/service/navi/company/M885fIVe9gnJ",
+    "https://aomi-ss.jp/about/",
+    "https://km.lne.st/wp-content/uploads/sites/81/2024/03/83c6e272943e2be39ce5f7335341adc9.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "青海製作所 お問い合わせ メール",
+   "results": [
+    "https://aomi-ss.jp/contact/",
+    "https://aomi-ss.jp/",
+    "https://www.workshop-access.com/forum/contact/aomi_ct.html",
+    "http://www.chuo-seisakusho.co.jp/contact/",
+    "https://www.asj-fasteners.co.jp/inquiry/general/",
+    "https://www.akiyama-pearl.co.jp/contact/",
+    "https://iharamfg.co.jp/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 青海製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 青海製作所",
+   "results": [
+    "https://x.com/aomi_precision",
+    "https://x.com/aomi_precision/status/2073987422699085907",
+    "https://x.com/heisei_pipekun/status/2030822564210307406",
+    "https://x.com/aomi_precision/status/2067183744398868794",
+    "https://x.com/dmgmorijapan/status/2121936325356224815",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/oumi_channel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 青海製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 青海製作所",
+   "results": [
+    "https://www.facebook.com/株式会社青海製作所-204626816277820/",
+    "https://www.facebook.com/株青海製作所-124523890971285/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/IntelligentSurfacesInc/posts/青海製作所さんとインテリジェントサーフェスの取り組みが取り上げられています本記事リンク先-中堅中小企業とスタートアップの連携事例-ネコ用トイレの高機能化も-ツギ/1250492753437442/",
+    "https://www.facebook.com/IntelligentSurfacesInc/photos/青海製作所さんとインテリジェントサーフェスの取り組みが取り上げられています本記事リンク先httpssmbizasahicomarticle15918401中堅中/1250492520104132/",
+    "https://www.facebook.com/DMGMORI.CO/posts/フロントランナー-customer-story-process-integration-with-advanced-technology-工程集約で-進化する/1753461696787660/",
+    "https://www.facebook.com/DMGMORI.CO/photos/1754273873373109/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "青海製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://aomi-ss.jp/about/",
+    "https://salesfirst.bizarena.jp/authors/aomi-ss",
+    "https://aomi-ss.jp/",
+    "https://compalyze.co.jp/company/8010701000216",
+    "https://www.nico.or.jp/sien/senmonka/65474/",
+    "https://aichi-nagoya-aerospace.jp/companies/files/pdf/4_AOMI.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "青海製作所 X 投稿",
+   "results": [
+    "https://x.com/aomi_precision",
+    "https://x.com/aomi_precision/status/2073987422699085907",
+    "https://aomi-ss.jp/",
+    "https://aomi-ss.jp/author/aomi/",
+    "https://www.instagram.com/p/DRIz9Fbk0_2/",
+    "https://www.instagram.com/reel/Dei8o7hBcb9/",
+    "https://www.youtube.com/watch?v=HZyckslAhgc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部18頁・検索9回）"
+ }
+}

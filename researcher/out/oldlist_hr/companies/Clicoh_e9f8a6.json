@@ -1,0 +1,980 @@
+{
+ "name": "Clicoh",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T06:14:39.083364+00:00",
+ "official_url": "https://clicoh.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We collect your products directly from your location. Our vehicle fleet picks up your goods and integrates them into our logistics network quickly and efficiently.",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We customize your product packaging with your brand. From labeling to custom packaging to create a memorable unboxing experience for your customers.",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Commerce plugin for WordPress",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We provide technology that integrates with the most-used e-commerce platforms. We also offer native API integration for maximum flexibility.",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Protection while you make deliveries",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Berkshire Greyは、小売、Eコマース、物流向けのサプライチェーン業務を自動化するAI搭載ロボットソリューションを提供します",
+    "url": "https://www.toolmage.com/ja/tool/clicoh/",
+    "pass": 3
+   },
+   {
+    "quote": "#1 Product of the Day",
+    "url": "https://moge.ai/ja/product/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH provides Amazon-like logistics for LatAM e-commerce",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH’s shipping technology provides Amazon-like logistics to e-commerce companies in LatAm",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "ClicOH, a 2021 Y Combinator alum, operates in Argentina, Mexico, Chile and Uruguay, and its proprietary technology enables sellers to track shipments in real time via a dashboard with key indicators and traceability.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "CEO Novillo Saravia told TechCrunch via email that Latin America “was not prepared in terms of infrastructure for the post-pandemic surge in e-commerce,” namely an e-commerce penetration that jumped five to 10 years in a matter of 10 months.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "“The logistics for e-commerce is a problem that can only be solved with data and efficiency,” he added. “Our asset light model allows us to penetrate 100% of the countries in which we operate, to understand the consumer behaviors to store the inventory very close to the demand and speed up our shipping times.”",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "So far this year, the number of packages clicOH processes monthly is growing at around 30% and revenue in the first quarter was six times over the same period in 2021, Novillo Saravia said. A year ago, the company had 40 employees, and that has now grown to 175.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "“We’re excited to expand into Colombia and are identifying additional regions throughout LatAm,” he added. “We are also developing a whole ecosystem where e-commerce merchants can grow sustainable businesses, including new products aimed at strengthening partnerships with sellers under development.”",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Diagnóstico de procesos",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Ingeniería de procesos",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Personas. Procesos. Tecnología.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Agencias de marketing",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Historias remarcables, entre fracasos y éxitos, sobre ejemplos de empresas de diferentes sectores, tamaños y países; para aprender, conocer e informarse.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Estructura de procesos",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Formalización de procesos",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Proceso vs procedimiento",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Creemos que los procesos claros, con el apoyo de la tecnología adecuada, generan un entorno donde las personas trabajan más felices, y en consecuencia vuelve a tu empresa más productiva.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Política de privacidad",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Soluciones de primer nivel para tu empresa.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "profunda transformación por efectos de la tecnología",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ". Las empresas, en una carrera por mejorar su relación con los consumidores, advierten que",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ", en 24 o 48hs, repetir las visitas cuando los clientes están ausentes, gestionar las devoluciones de productos y otras complejidades que ocurren “detrás escena” de la compleja cadena logística.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "usuario de Internet es muy sensible con el trato que recibe por parte de la empresa en la que confío",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ". Ese servicio luego es castigado con el abandono o recompensado con nuevas compras, recomendaciones y buenas reseñas en la red.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ", la premisa diferencial de su modelo de negocio que fue reconocida por YCombinator, la aceleradora más grande del mundo,",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "y qué perspectivas tienen sus fundadores para el futuro de la empresa",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Proyecto clicOH: De empresa de limpieza a app de delivery",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ", cuando con apenas 19 años, Emiliano Segura y Agustín Novillo Saravia, emprenden juntos con la idea de crear una",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "empresa de servicios de limpieza corporativos a la que llamaron Grupo Ruselim",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "deciden desprenderse de su primer emprendimiento",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "encontraron en su propia competencia un interés de llevarse el negocio y así lograr hacerse de fondos para fundar su segundo, y definitivo, emprendimiento: clicOH",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ", concebida en sus inicios como una empresa de servicios de delivery para restaurantes.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "pasan a distribuir productos de cualquier empresa que necesite realizar un envío a domicilio en la ciudad de Córdoba",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Operator of an on-demand delivery platform intended to improve the transportation of goods.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Operator of an on-demand delivery platform intended to improve the transportation of goods. The company permits local stores and e-commerce sites to find couriers on demand to deliver their products in minutes, enabling businesses to improve the operational management of their customers' shopping experience.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2024",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2021",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Operator of an on-demand delivery platform intended to improve the transportation of goods. The company permits local st",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH’s primary industry is Logistics.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Is clicOH a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Your brand, your style",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We customize your product packaging with your brand. From labeling to custom packaging to create a memorable unboxing experience for your customers.",
+    "url": "https://clicoh.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "页面另设 Become a partner 与 Become a DSP 入口，显示业务既面向商家，也连接本地配送资源",
+    "url": "https://www.cxgn.cn/ja/clicoh",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "clicOH：AI活用EC物流 | SeekToolツールディレクトリ — Nov 9, 2026 · clicOHとは何ですか？ clicOHは、メキシコ、コロンビア、アルゼンチンの3カ国でEC事業者向けの物流サービスを提供するプラットフォームです。在庫管理からラストマイル配送までをAI技術で最適化し、迅速な配達を実現します。利用にはShopifyやMercado LibreなどのECサイトとの連携、またはREST APIを ...",
+    "url": "https://seektool.ai/jp/ai/clicoh-com",
+    "pass": 3
+   },
+   {
+    "quote": "clicoh：Eコマース向けAI搭載物流＆フルフィルメント - ToolMage — Aug 6, 2025 · clicohのAI駆動型物流でEコマース業務を合理化。フルフィルメント、倉庫管理、高速でコスト効率の高いラストマイル配送を提供します。Shopify、WooCommerceなどと連携。",
+    "url": "https://www.toolmage.com/ja/tool/clicoh/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH | 面向電子商取引的倉庫保管、履约与末端配送サービス商 — clicOH面向电商企业的智能物流服务，覆盖上门取件、仓储、拣选包装、末端配送和自提点网络，用于缩短订单交付时间并降低履约成本。官网展示五千万级运单、百分之九十八准时率和三个国家覆盖，适合独立站、平台卖家、消费品牌及需要区域配送资源的商家评估接入。具体服务价格、系统对接 ...",
+    "url": "https://www.cxgn.cn/ja/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH - LinkedIn 日本 — clicOH | LinkedInのフォロワー数21,275人。AI-powered last-mile logistics trusted by LatAm’s leading banks, retailers, telecoms & e-commerce | clicOH is the leading AI-powered last-mile logistics company in Latin America. It helps top enterprises in banking, retail, telecoms, and e-commerce ship faster, more reliably, and at lower cost. Combining real-time routing, a flexible ...",
+    "url": "https://jp.linkedin.com/company/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH:Eコマース企業向けにエンドツーエンドフルフィルメントと超高... — clicOHは2018年に設立された物流テクノロジー企業で、ラテンアメリカ全域で包括的なフルフィルメントと配送ソリューションを提供しています。Eコマース企業が在庫管理、注文梱包、ラストマイル配送をAmazonレベルの速度と信頼性でアウトソーシングすることを可能にします。オンラインストア ...",
+    "url": "https://moge.ai/ja/product/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH | LinkedIn — clicOH | LinkedInのフォロワー数21,275人。AI-powered last-mile logistics trusted by LatAm’s leading banks, retailers, telecoms & e-commerce | clicOH is the leading AI-powered last-mile logistics company in Latin America. It helps top enterprises in banking, retail, telecoms, and e-commerce ship faster, more reliably, and at lower cost. Combining real-time routing, a flexible ...",
+    "url": "https://jp.linkedin.com/company/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "Monitor de tracking | clicOH — Consulta el estado, la ruta y las novedades de tus envíos clicOH.",
+    "url": "https://follow.clicoh.com/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH | Logística Inteligente para E-commerce — Almacenamiento, fulfillment y entregas rápidas potenciadas por inteligencia artificial. Operamos en México, Colombia y Argentina.",
+    "url": "https://www.clicoh.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | clicOH - Logistics for your business — About us Transforming logistics in Latin America We are a logistics company that applies technology to every process, offering an agile and modern alternative to traditional carriers. Our end-to-end platform helps leading Latin American brands break the status quo and deliver outstanding customer experiences.",
+    "url": "https://clicoh.com/en/sobre-clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH provides Amazon-like logistics for LatAM e-commerce — May 23, 2022 · clicOH delivers a package every 20 seconds and services customers of all sizes, from AB inBev and Red Bull to small Shopify merchants.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Caso clicOH: Logística colaborativa - blog.wearedrew.co — Jan 15, 2023 · En este nuevo caso de estudio, vamos a conocer los orígenes de ClicOh y la premisa diferencial que atrajo de su modelo de negocio. Conoce el caso ClicOh.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "How clicOH Built Its Success in LatAm E-commerce Logistics — Their services enable same-day and next-day delivery, mirroring the efficiency of Amazon's logistics model, tailored specifically for the LatAm market. By streamlining the fulfillment process, clicOH empowers e-commerce companies to enhance customer satisfaction and scale their operations effectively.",
+    "url": "https://reforgers.com/startups/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "Clicoh – Revenue, Valuation & Top Competitors – 2026 — Strong fundamentals at Clicoh include estimated revenue of $81.5M, team of around 200+ employees, Cordoba-based, paving the way for long-term sustainability.",
+    "url": "https://compworth.com/company/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH 2026 Company Profile: Valuation, Funding & Investors ...Clicoh — Company Profile | The Company CheckclicOH - Overview, News & Similar companies | ZoomInfo.comclicOH — Company Profile & Funding | Indexed.vcClicoh - 2025 Company Profile, Team, Funding & Competitors ...Clicoh: Funding, Investors & Team (Nov 2026) | FundedIQ — Information on valuation, funding, cap tables, investors, and execut",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Clicoh — Company Profile | The Company Check — About Clicoh Clicoh is a company based in Cordoba (Argentina) founded in 2018 by Juan Martin Altamirano, Maria Elisa Botero Roba, Martin Arancibia, Agustin Novillo Saravia, and Emiliano Segura. Clicoh has raised $25.13 million across 2 funding rounds from investors including Flexport, FundersClub and Tiger Global.",
+    "url": "https://www.thecompanycheck.com/company/b/clicoh/kc533ro82jttvcxqr",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH - Overview, News & Similar companies | ZoomInfo.com — View clicOH (www.clicoh.com) location in Cordoba, Argentina , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/clicoh/557816782",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH — Company Profile & Funding | Indexed.vc — Sep 17, 2026 · clicOH applies technology to e-commerce logistics, offering an… Founded 2019. 51–200 employees. Buenos Aires, Argentina. $25.1M raised across 2 rounds.",
+    "url": "https://indexed.vc/companies/clicoh",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "So far this year, the number of packages clicOH processes monthly is growing at around 30% and revenue in the first quarter was six times over the same period in 2021, Novillo Saravia said. A year ago, the company had 40 employees, and that has now grown to 175.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Actualidad, eventos relevantes y desarrollos significativos en diversas áreas, reflejando la realidad de distintos contextos, brindando perspectivas enriquecedoras para estar al día.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ". Las empresas, en una carrera por mejorar su relación con los consumidores, advierten que",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": ". Si bien al principio la aceleradora rechazó a clicOH en dos oportunidades, la insistencia de los fundadores y las ganas de expandir una solución logística integral para Latinoamérica, derribó las barreras de resistencia. Finalmente,",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "YCombinator demostró interés en el tercer encuentro con los fundadores, cuando lograron desarrollar una empresa tecnológica de logística integral para eCommerce",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Equipo de redacción de Drew",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": ", a Corporate Backed or Acquired company based in Austin, TX.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions (2)",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "To view clicOH’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH has 256 total employees.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "What is clicOH’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for clicOH is",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "CEO Novillo Saravia told TechCrunch via email that Latin America “was not prepared in terms of infrastructure for the post-pandemic surge in e-commerce,” namely an e-commerce penetration that jumped five to 10 years in a matter of 10 months.",
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ". La empresa que hasta entonces contaba con un plantel estable de 6 colaboradores, logró sumar 200 personas. De esta manera, se fueron conformando los departamentos de Recursos Humanos, Marketing, Customer service, Finanzas, Ventas, Tecnología y Operaciones.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   },
+   {
+    "quote": "Imagen tomada del warehouse de clicOH.",
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Clinton Cohen (@clicoh) / Posts / X Nov 26, 2012 · Clinton Cohen (@clicoh) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "#ClicOh - Search / X See posts about #ClicOh on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/ClicOh",
+    "pass": 3
+   },
+   {
+    "quote": "#ClicOh - Search / X People matching #ClicOh on X. Find accounts and join the conversation.",
+    "url": "https://x.com/hashtag/ClicOh?f=user",
+    "pass": 3
+   },
+   {
+    "quote": "#ClicOh - Search / X No results for \"#ClicOh\" Try searching for something else, or check your Search settings to see if they’re protecting you from potentially sensitive content.",
+    "url": "https://x.com/hashtag/ClicOh?f=list",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "clicOH - LinkedIn clicOH is the leading AI-powered last-mile logistics company in Latin America. It helps top enterprises in banking, retail, telecoms, and e-commerce ship faster, more reliably, and at lower cost ...",
+    "url": "https://www.linkedin.com/company/clicoh/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH - LinkedIn clicOH is the leading AI-powered last-mile logistics company in Latin America. It helps top enterprises in banking, retail, telecoms, and e-commerce ship faster, more reliably, and at lower cost. Combining real-time routing, a flexible driver network, and end-to-end visibility to ship millions of packages across Argentina, Mexico, and Colombia. From credit cards to consumer goods",
+    "url": "https://ar.linkedin.com/company/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH - LinkedIn clicOH is the leading AI-powered last-mile logistics company in Latin America. It helps top enterprises in banking, retail, telecoms, and e-commerce ship faster, more reliably, and at lower cost. Combining real-time routing, a flexible driver network, and end-to-end visibility to ship millions of packages across Argentina, Mexico, and Colombia. From credit cards to consumer goods",
+    "url": "https://co.linkedin.com/company/clicoh",
+    "pass": 3
+   },
+   {
+    "quote": "Clicoh Jobs in United States (6,000+ Open Roles) | LinkedIn Today’s top 6,000+ Clicoh jobs in United States. Leverage your professional network, and get hired. New Clicoh jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/clicoh-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "clicOH - FacebookClicoh Colombia - FacebookclicOH México | Mexico City - FacebookclicOH Chile - FacebookClicoh - Nuestras bodegas cuentan con ubicación privilegiada ...Clicoh - FacebookclicOH - Tenemos diferentes ubicaciones para cada país en ... Jan 17, 2026 · clicOH. 1,661 followers · 218 talking about this. Logística para tu negocio Movimiento sin límites Jan 19, 2026 · En clicOH, todo empieza ",
+    "url": "https://www.facebook.com/clicOH/",
+    "pass": 3
+   },
+   {
+    "quote": "Clicoh Colombia - FacebookclicOH México | Mexico City - FacebookclicOH Chile - FacebookClicoh - Nuestras bodegas cuentan con ubicación privilegiada ...Clicoh - FacebookclicOH - Tenemos diferentes ubicaciones para cada país en ... Jan 19, 2026 · En clicOH, todo empieza con la data correcta 📍 Con nuestro agente de IA, el destinatario puede confirmar su dirección por chat antes del envío ya sea escri",
+    "url": "https://www.facebook.com/clicoh.co/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH México | Mexico City - FacebookclicOH Chile - FacebookClicoh - Nuestras bodegas cuentan con ubicación privilegiada ...Clicoh - FacebookclicOH - Tenemos diferentes ubicaciones para cada país en ... Jan 19, 2026 · clicOH México, Mexico City. 1,540 followers · 315 talking about this. 📦 Logística para tu negocio 🚀 Movimiento sin límites Feb 7, 2025 · En clicOH vamos más allá de hacer entregas d",
+    "url": "https://www.facebook.com/clicoh.mx/",
+    "pass": 3
+   },
+   {
+    "quote": "clicOH Chile - FacebookClicoh - Nuestras bodegas cuentan con ubicación privilegiada ...Clicoh - FacebookclicOH - Tenemos diferentes ubicaciones para cada país en ... Feb 7, 2025 · En clicOH vamos más allá de hacer entregas de paquetes 📦, somos disrupción logística y tecnológica 💡 que lleva tu empresa al siguiente nivel. Con millones de entregas realizadas, somos el aliado estratégico de las grande",
+    "url": "https://www.facebook.com/clicoh.cl/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://clicoh.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clicoh.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://clicoh.com/_next/image?url=%2Fimages%2Fpartners%2Fnvidia.png&w=256&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://seektool.ai/jp/ai/clicoh-com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toolmage.com/ja/tool/clicoh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cxgn.cn/ja/clicoh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://seektool.ai/jp/ai/clicoh-com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://follow.clicoh.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/clicoh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clecotools.com/case-study-listing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/clicoh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437860-81",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/clicoh/kc533ro82jttvcxqr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/clicoh/557816782",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ClicOh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ClicOh?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ClicOh?f=list",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/clicoh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/company/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/clicoh-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clicOH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clicoh.co/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clicoh.mx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clicoh.cl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/clicoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ClicOh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ClicOh?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Clicoh 日本 導入",
+   "results": [
+    "https://seektool.ai/jp/ai/clicoh-com",
+    "https://www.toolmage.com/ja/tool/clicoh/",
+    "https://www.cxgn.cn/ja/clicoh",
+    "https://jp.linkedin.com/company/clicoh",
+    "https://moge.ai/ja/product/clicoh",
+    "https://www.clicoh.com/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2157014.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh Japan",
+   "results": [
+    "https://jp.linkedin.com/company/clicoh",
+    "https://seektool.ai/jp/ai/clicoh-com",
+    "https://follow.clicoh.com/",
+    "https://moge.ai/ja/product/clicoh",
+    "https://www.clicoh.com/",
+    "https://clicoh.com/en/sobre-clicoh",
+    "https://cliocosmetic.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh manufacturing customer case study",
+   "results": [
+    "https://www.clecotools.com/case-study-listing",
+    "https://clicoh.com/en/sobre-clicoh",
+    "https://techcrunch.com/2022/05/23/clicoh-e-commerce-latam-amazon-logistics/",
+    "https://blog.wearedrew.co/caso-de-estudio/caso-clicoh-logistica-colaborativa",
+    "https://reforgers.com/startups/clicoh",
+    "https://www.clicoh.com/",
+    "https://www.clecotools.com/case-study/vehicle-manufacturer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/clicoh",
+    "https://pitchbook.com/profiles/company/437860-81",
+    "https://www.thecompanycheck.com/company/b/clicoh/kc533ro82jttvcxqr",
+    "https://www.zoominfo.com/c/clicoh/557816782",
+    "https://indexed.vc/companies/clicoh",
+    "https://tracxn.com/d/companies/clicoh/__-ITJFVGJDdOInb-BN4-sdcLKQaRVnBDI2BfYo8XBMHI",
+    "https://fundediq.co/clicoh-clicoh-com-funding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Clicoh",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Clicoh",
+   "results": [
+    "https://x.com/clicoh",
+    "https://x.com/hashtag/ClicOh",
+    "https://x.com/hashtag/ClicOh?f=user",
+    "https://x.com/hashtag/ClicOh?f=list",
+    "https://x.com/ycombinator/status/1528814586979201025",
+    "https://x.com/mercado_fl98980/status/2118819599110341043",
+    "https://x.com/fcassia/status/2111197537898033528"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Clicoh",
+   "results": [
+    "https://www.linkedin.com/company/clicoh/",
+    "https://ar.linkedin.com/company/clicoh",
+    "https://co.linkedin.com/company/clicoh",
+    "https://www.linkedin.com/jobs/clicoh-jobs",
+    "https://mx.linkedin.com/in/juan-altamirano",
+    "https://ar.linkedin.com/in/emiliano-segura",
+    "https://mx.linkedin.com/in/carmen-camargo-3b190885"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Clicoh",
+   "results": [
+    "https://www.facebook.com/clicOH/",
+    "https://www.facebook.com/clicoh.co/",
+    "https://www.facebook.com/clicoh.mx/",
+    "https://www.facebook.com/clicoh.cl/",
+    "https://www.facebook.com/p/Clicoh-100057484664643/",
+    "https://www.facebook.com/clicoh.co/photos/nuestras-bodegas-cuentan-con-ubicación-privilegiada-en-bogota-cali-y-medellín-lo/2607295449373142/",
+    "https://www.facebook.com/clicOH/posts/tenemos-diferentes-ubicaciones-para-cada-país-en-el-que-operamos-sabías-que-el-e/947444015794497/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clicoh note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Clicoh X 投稿",
+   "results": [
+    "https://x.com/clicoh",
+    "https://x.com/hashtag/ClicOh",
+    "https://x.com/hashtag/ClicOh?f=user",
+    "https://www.clicoh.com/",
+    "https://x.com/cliojapan",
+    "https://x.com/elixir_TW/status/1484666192350564356",
+    "https://x.com/satoimonchoco/status/2113566043700351092"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部38頁・検索12回）"
+ }
+}

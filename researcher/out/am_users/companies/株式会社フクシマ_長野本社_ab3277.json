@@ -1,0 +1,447 @@
+{
+ "name": "株式会社フクシマ 長野本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T06:22:25.434265+00:00",
+ "official_url": "https://www.u-fukushima.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　福島将晃",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-3702 長野県上伊那郡飯島町飯島3856-15 TEL.0265-86-5862（代） FAX.0265-86-8521",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "40名（パート含む）",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "40名",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "こうした中、（株)フクシマがお届けする製品は、その応用性、堅牢性等、業界のあらゆる要望に対し、確実な製品提供を致しております",
+    "url": "https://u-fukushima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる製品作りに邁進してまいりますので、ご期待下さい",
+    "url": "https://u-fukushima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "こうした中、(株)フクシマがお届けする製品は、その応用性、堅牢性等、業界のあらゆる要望に対し、確実な製品提供を致しております",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる製品作りに邁進してまいりますので、ご期待下さい",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "UV照射器(自社製品)Fks-300wLED",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "フクシマの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "当社がお届けする製品は、その応用性、堅牢性等、業界の様々な要望に対し",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "製品作りに邁進してまいりますので、ご期待下さい",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年3月より自社製品、12インチ対応卓上LEDＵＶ照射器、Fks300ｗＬＥＤの販売を開始いたしました",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "セラミックス・ガラス・ガラエポ・テフロンなどのダイシング切削加工、クリーンルームでの基板検査・熟練者による組立作業",
+    "url": "https://u-fukushima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイシング切削加工 セラミック、ガラスガラエボ、テフロン他",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイシングマシーン４台導入しセラミックス加工を開始する",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではダイヤモンドブレードを使用してセラミックス、ガラス、ガラエポ（ＦＲ－４）、テフロンなどの基盤及び電子部品の精密切削を行っております",
+    "url": "https://u-fukushima.jp/works/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではダイヤモンドブレードを使用してセラミックス、ガラス、ガラエポ",
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックス・ガラス・ガラエポ・テフロンなどのダイシング切削加工ならお任せ 12インチ対応卓上LEDＵＶ照射器の販売",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体部品(セラミックス・テフロン基板、ガラエポ基板)の切削加工",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "■BGA・セラミックス基板・フレキ基盤を主として、あらゆる基盤の外観検査",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる製品作りに邁進してまいりますので、ご期待下さい",
+    "url": "https://u-fukushima.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる製品作りに邁進してまいりますので、ご期待下さい",
+    "url": "https://u-fukushima.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を軸に小ロット・多機種への対応など、今後も皆様に喜ばれる",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "15w fluorescent lamp type UVA-LED",
+    "url": "https://u-fukushima.jp/own-products/",
+    "pass": 1
+   },
+   {
+    "quote": "卓上型UV照射器『AMU-35-DU/LED』",
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『AMU-35-DU/LED』を取り扱っております",
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "pass": 3
+   },
+   {
+    "quote": "卓上型UV照射器『AMU-35-DU/LED』",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "そのため技術力が高ければ高いほど応用範囲が広くなり、形状が複雑になりがちな自動車部品や機械部品などの製作にも重宝されています",
+    "url": "https://u-fukushima.jp/works/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品、自動車部品、半導体",
+    "url": "https://u-fukushima.jp/works/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、ダイシングマシーンによる電子部品、半導体部品の",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体部品(セラミックス・テフロン基板、ガラエポ基板)の切削加工",
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://u-fukushima.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/own-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/works/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/equipments/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://u-fukushima.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2076901/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2076901/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3100002034405",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fksm-inc.com/jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-fukushima.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuku-net.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フクシマ 長野本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://u-fukushima.jp/",
+    "https://mono.ipros.com/company/detail/2076901/category/",
+    "https://mono.ipros.com/company/detail/2076901/",
+    "https://fuku-net.co.jp/",
+    "https://metoree.com/companies/58066/",
+    "https://u-fukushima.jp/own-products/",
+    "https://www.galilei.co.jp/solution/foodconsulting/showroom/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フクシマ 長野本社 会社概要 事業内容",
+   "results": [
+    "https://u-fukushima.jp/company/",
+    "https://u-fukushima.jp/",
+    "https://compalyze.co.jp/company/3100002034405",
+    "https://metoree.com/companies/58066/",
+    "https://fuku-net.co.jp/about/",
+    "https://www.galilei.co.jp/company/profile/",
+    "https://data-link-plus.com/jp/corporation/3100002034405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フクシマ 長野本社 お問い合わせ メール",
+   "results": [
+    "https://fksm-inc.com/jp/contact.php",
+    "https://u-fukushima.jp/inquiry/",
+    "https://fuku-net.co.jp/contact/",
+    "https://www.fukushimashouji.co.jp/contact/",
+    "https://fuku-net.co.jp/contact/confirmation/",
+    "https://fukufood.co.jp/contact/",
+    "https://www.fukusei.co.jp/Inquiry/Form/Inquiry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フクシマ 長野本社",
+   "results": [
+    "https://note.com/tom3949/n/ne8e8ab14207b",
+    "https://money.note.com/rankings/地方銀行/market_cap_desc",
+    "https://note.com/su_ke1230",
+    "https://note.com/fukushimakenki/m/m20da080df671",
+    "https://note.com/fourseeds1980/n/nb2cd3abd6861",
+    "https://note.com/ndoyu_shinano/n/n9b0282c7b767",
+    "https://note.com/zimuing/n/n67ee1de4dfea"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フクシマ 長野本社",
+   "results": [
+    "https://x.com/toscom_inc",
+    "https://x.com/RE_TokyoCentral/status/2126527518224289961",
+    "https://x.com/xevious100",
+    "https://x.com/fukushimaya_TOM",
+    "https://x.com/flexjapan",
+    "https://x.com/Fuku_Money_/status/2127508506014253148",
+    "https://x.com/fukuda_corp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フクシマ 長野本社",
+   "results": [
+    "https://www.linkedin.com/in/gfukushima",
+    "https://jp.linkedin.com/in/nobutsune-fukushima-937a6a221",
+    "https://jp.linkedin.com/in/隼人-仲野-2aba9491",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://za.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/in/sonja-denobrega-8b854028",
+    "https://in.linkedin.com/in/ranjeevmalik"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フクシマ 長野本社",
+   "results": [
+    "https://www.facebook.com/goudoukaishafukushima/",
+    "https://www.facebook.com/fukushima.koumu10/",
+    "https://www.facebook.com/FukushimaTokoya/",
+    "https://www.facebook.com/kosuke.fukushima/",
+    "https://www.facebook.com/taisei.fukushima/",
+    "https://business.facebook.com/groups/266829956697429/",
+    "https://business.facebook.com/groups/chichibujin/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フクシマ 長野本社 note 社長",
+   "results": [
+    "https://f-kenzai.com/2026/09/25/【社長のココだけの話】頭が真っ白になる筋トレ/",
+    "https://note.com/happy_yarrow3175",
+    "https://f-kenzai.com/2025/04/08/「フクシマ建材」社員インタビュー！【vol-8】福嶋/",
+    "https://compalyze.co.jp/company/3100002034405",
+    "https://note.com/fukushimakenzai",
+    "https://the-shashi.com/tse/6955/ceo/",
+    "https://global.fujitsu/ja-jp/about/corporate/management"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フクシマ 長野本社 X 投稿",
+   "results": [
+    "https://terubusan.blog.jp/archives/14459971.html",
+    "https://www.j-cast.com/photo/2026/08/14517134.html",
+    "https://incident-wo.com/post-126935/",
+    "https://yuumeijin.net/geinou/2026/08/14/河北新報、「フクシマ」「ヒロシマ」見出しで大/",
+    "https://crx7601.com/archives/1051/",
+    "https://x.com/RE_TokyoCentral/status/2126527518224289961",
+    "https://x.com/fukashi164/status/2125752041159151769"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

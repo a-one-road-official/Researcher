@@ -1,0 +1,940 @@
+{
+ "name": "Bunkerhillhealth",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:37:49.320660+00:00",
+ "official_url": "http://bunkerhillhealth.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Improving outcomes in healthcare comes from identifying hundreds of right actions and taking each of them, consistently, over weeks and months. Bunkerhill’s AI agent lets health systems do exactly that for all knowledge work, at a scale and persistence no health system has been able to achieve before.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure no patient waits on prior authorization to start an oral oncolytic, carrying denials through appeal rather than returning them to the clinic.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Diagnose and treat the osteoporosis already visible on prior CTs, using FDA-cleared opportunistic BMD measurement to drive confirmatory DEXA orders.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve advance directive completion above 60% across the Medicare population this year, with directives discoverable in the chart rather than scanned into media.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to the security, privacy, and compliance standards health systems require.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fully compliant with HIPAA privacy and security standards",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The problems we work on are hard, and there's no shortage of them. What you build here reaches patients at Cleveland Clinic, Intermountain Health, and dozens of other leading health systems putting our AI agent to work today. We're backed by the best investors in the world, including Sequoia Capital and Khosla Ventures.",
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You’re free to question assumptions and make big bets because the team has your back, and you have theirs. A blocked teammate is your top priority.",
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Forward Deployed Product Lead",
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Technical Implementation Program Manager",
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This is a paid press release. Contact the press release distributor directly with any inquiries.",
+    "url": "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "pass": 3
+   },
+   {
+    "quote": "\"Medicine has advanced faster than our healthcare system's ability to operationalize it,\" said Nishith Khandwala, co-founder and chief executive officer of Bunkerhill Health. \"Every leading health system has more opportunities to improve patient outcomes than its workforce has capacity to address. We believe AI agents can help them turn more of those ideas into reality.\"",
+    "url": "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health will use the funding to expand the Carebricks platform, helping health systems turn a wider range of their own clinical and operational ideas into production-grade AI agents while advancing the governance, monitoring, and safeguards that health systems require to deploy AI at scale.",
+    "url": "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "pass": 3
+   },
+   {
+    "quote": "“Medicine has advanced faster than our healthcare system's ability to operationalize it,” said Nishith Khandwala, co-founder and chief executive officer of Bunkerhill Health. “Every leading health system has more opportunities to improve patient outcomes than its workforce has capacity to address. We believe AI agents can help them turn more of those ideas into reality.”",
+    "url": "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health will use the funding to expand the Carebricks platform, helping health systems turn a wider range of their own clinical and operational ideas into production-grade AI agents while advancing the governance, monitoring, and safeguards that health systems require to deploy AI at scale.",
+    "url": "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "pass": 3
+   },
+   {
+    "quote": "The Innovator's Burnout Problem",
+    "url": "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with Bunkerhill Health: AI Agents that Improve Patient Outcomes | Sequoia Capital",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with Bunkerhill Health: AI Agents that Improve Patient Outcomes",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "Health systems need the right platform to quickly adopt AI, so they can refocus their time back on improving patient outcomes and providing better care.",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "is that platform. Their core product, Carebricks, lets health systems create and deploy AI agents across any clinical or operational use case – turning the data a hospital already generates into timely action for the patients who need it. We first backed Nish Khandwala and David Eng at the seed, and we are proud to continue to double down.",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "We have watched this compound in the field. At UTMB Health, Bunkerhill rapidly went from one agent in production to more than twenty, spreading from one specialty to the next as clinicians saw what it could do. And just as importantly, it has allowed UTMB to consolidate what used to be multiple vendors’ point solutions into a single platform with Carebricks.",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "Nish and David are outlier founders with the technical depth and the relentlessness this problem demands, and they are pulling healthcare toward faster iteration and better outcomes for every patient, not just the average one. We are excited to partner with Nish, David, and the entire Bunkerhill team as they build the agentic AI platform for healthcare.",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with Profound",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "Decision Maker Primary Research",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Signify Premium Insights",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Content Marketing Support",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Diagnostic Imaging Procedure Volumes",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "31 Dec 2025: Healthcare IT, Market Intelligence Services, Medical Imaging, AI in Healthcare, Marketing, AI in Healthcare, Healthcare IT, Medical Imaging",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "AI in Medical Imaging Company and Product Database 2025",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "01 Dec 2024: Market Intelligence Services, Medical Imaging, AI in Healthcare, Market Reports, Marketing, AI in Healthcare, Healthcare IT",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "AI in Medical Imaging Company and Product Database 2024",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "A database showcasing US-FDA, CE-Mark and NMPA-approved medical imaging AI products as well as the...",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "AI in medical imaging is undergoing profound disruption. Already in 2025, the market has seen the 10th acquisition announced and Bayer’s withdrawal from its AI strategy. These moves underscore a broader trend of uncertainty, risk, and consolidation rippling across the ecosystem.",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "AI in Medical Imaging: Buyer Adoption & Implementation Priorities – US – 2026",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "We are uniquely positioned to collaborate with you on all related content marketing. Enhance your marketing with content such as whitepapers on defined market trends and topics on product or regional markets, webinar and podcasts support (including hosting or co-hosting) or hire us for your speaking engagements and keynote speaker positions (conferences and customer-focused events).",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Signify Premium Insight",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "At the start of 2024 Signify Premium Insights made five core predictions, detailing our...",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Maverick Medical AI has announced the launch of a new product which has been developed to help...",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Medicare Payment for AI Triage and FDA Pressure on Vision Language Models",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Cardiovascular AI, VC Investment, European Screening Approvals & CMS Reimbursement",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Geopolitical disruption across key trade routes is transforming healthcare technology markets. Explore five critical trends including helium shortages, supply chain challenges, hospital budget pressures, cloud strategy shifts, and funding constraints shaping the future of healthtech.",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Please complete the form to the right for enquiries relating to sales, vendor briefings or for media interviews with our analysts or use one of the contact details below.",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Website Privacy Policy",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the World’s Leading Health Systems",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ensure no patient waits on prior authorization to start an oral oncolytic, carrying denials through appeal rather than returning them to the clinic.",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare hasn’t historically been known as a fast or early technology adopter. Researchers struggle to access external data, collaborate with research institutions, and navigate complex regulations. Hospitals and health systems try to create their own tools or implement narrow point solutions from vendors, but they too often stall in experimentation and never reach patient care.",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "AI in medical imaging is undergoing profound disruption. Already in 2025, the market has seen the 10th acquisition announced and Bayer’s withdrawal from its AI strategy. These moves underscore a broader trend of uncertainty, risk, and consolidation rippling across the ecosystem.",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "This is a topical report that forms part of Signify Research's Global Diagnostic Cardiology market coverage.",
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Revenue 2024: $2.4M Est.",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health revenue",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health has not published its revenue. GetLatka estimates it at about $2.4M a year (June 2024).",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health CEO, founders & employees",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Nishith Khandwala founded Bunkerhill Health in 2021 and runs it as CEO. Bunkerhill Health had 35 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Bunkerhill Health's revenue?",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Bunkerhill Health's revenue at about",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Bunkerhill Health have?",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bunkerhill Health: The Long-Horizon AI Agent for Health ... — Bunkerhill Health: The Long-Horizon AI Agent for Health ... Bunkerhill Health https://www.bunkerhillhealth.com",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health - LinkedIn — Bunkerhill Health - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Raises $55 Million to Help Health Systems ... — Bunkerhill Health Raises $55 Million to Help Health Systems ... Yahoo Finance https://finance.yahoo.com > articles",
+    "url": "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "pass": 3
+   },
+   {
+    "quote": "Careers - Bunkerhill Health — Careers - Bunkerhill Health Bunkerhill Health https://www.bunkerhillhealth.com > c...",
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "Nishith Khandwala - CEO and Co-founder at Bunkerhill Health — Nishith Khandwala - CEO and Co-founder at Bunkerhill Health LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health (@joinBunkerhill) / X — Bunkerhill Health (@joinBunkerhill) / X X https://x.com > joinBunkerhill",
+    "url": "https://x.com/joinBunkerhill",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Raises $55 Million to Help Health Systems ... — Bunkerhill Health Raises $55 Million to Help Health Systems ... Bunkerhill Health https://www.bunkerhillhealth.com > s...",
+    "url": "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health | Inc.com — Bunkerhill Health | Inc.com inc.com https://www.inc.com > profile > bunk...",
+    "url": "https://www.inc.com/profile/bunkerhill-health",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies : Long-Horizon AI at Work - Bunkerhill Health — Case Studies : Long-Horizon AI at Work - Bunkerhill Health Bunkerhill Health https://www.bunkerhillhealth.com > c...",
+    "url": "https://www.bunkerhillhealth.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Raises $55M for AI Platform in Healthcare — Bunkerhill Health Raises $55M for AI Platform in Healthcare LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "pass": 3
+   },
+   {
+    "quote": "Partnering with Bunkerhill Health : AI Agents that Improve ... — Partnering with Bunkerhill Health : AI Agents that Improve ... Sequoia Capital https://sequoiacap.com > Stories",
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "pass": 3
+   },
+   {
+    "quote": "How Bunkerhill Health secured CMS payment for AI cardio ... — How Bunkerhill Health secured CMS payment for AI cardio ... Fierce Healthcare https://www.fiercehealthcare.com > h...",
+    "url": "https://www.fiercehealthcare.com/health-tech/health-systems-are-exploring-ai-powered-opportunistic-screening-new-cms-reimbursement",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health : The Long-Horizon AI Agent for Health ... — Bunkerhill Health : The Long-Horizon AI Agent for Health ... Bunkerhill Health https://www.bunkerhillhealth.com",
+    "url": "https://www.bunkerhillhealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health raises $55 million to put AI agents to work ... — Bunkerhill Health raises $55 million to put AI agents to work ... Fortune https://fortune.com > 2026/07/16 > b...",
+    "url": "https://fortune.com/2026/07/16/bunkerhill-health-raises-55-million-ai-agents-work-inside-hospitals/",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health : Revenue , Competitors, Alternatives - Growjo — Bunkerhill Health : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Bunkerhill_Health",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Revenue 2024: $2.4M Est. - GetLatka — Bunkerhill Health Revenue 2024: $2.4M Est. - GetLatka GetLatka https://getlatka.com > bunkerhillhealth",
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health 2026 Company Profile - PitchBook — Bunkerhill Health 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/265282-57",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health closes $55M Series B funding for agentic AI ... — Bunkerhill Health closes $55M Series B funding for agentic AI ... Becker's Hospital Review https://www.beckershospitalreview.com > ...",
+    "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/bunkerhill-health-closes-55m-series-b-funding-for-agentic-ai-platform/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Cold-Emailing Cleveland Clinic",
+    "url": "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bunkerhill Health (@joinBunkerhill) / X Bunkerhill Health (@joinBunkerhill) / X X https://x.com > joinBunkerhill",
+    "url": "https://x.com/joinBunkerhill",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health (YC S20) has raised $55M to build a state-of ... Bunkerhill Health (YC S20) has raised $55M to build a state-of ... X https://x.com > @ycombinator",
+    "url": "https://x.com/ycombinator/status/2077812757722976432",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bunkerhill Health - LinkedIn Bunkerhill Health - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "pass": 3
+   },
+   {
+    "quote": "Nishith Khandwala - CEO and Co-founder at Bunkerhill Health Nishith Khandwala - CEO and Co-founder at Bunkerhill Health LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health Raises $55M for AI Platform in Healthcare Bunkerhill Health Raises $55M for AI Platform in Healthcare LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "pass": 3
+   },
+   {
+    "quote": "Bunkerhill Health posted on the topic | LinkedIn Bunkerhill Health posted on the topic | LinkedIn LinkedIn https://www.linkedin.com > posts > bunkerhill-health_𝐎𝐧...",
+    "url": "https://www.linkedin.com/posts/bunkerhill-health_%F0%9D%90%8E%F0%9D%90%A7%F0%9D%90%9E-%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9F%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%A6-%F0%9D%90%83%F0%9D%90%A8%F0%9D%90%B3%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AC-%F0%9D%90%A8%F0%9D%90%9F-activity-7369034753003384833-kbXB",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Is this remote job application with Bunkerhill Health a scam? Is this remote job application with Bunkerhill Health a scam? Facebook https://www.facebook.com > whatupacadiana > posts",
+    "url": "https://www.facebook.com/groups/whatupacadiana/posts/3528487077455146/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bunkerhillhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bunkerhillhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=s4U_D4GlPqQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://chunichi-grp-medicalcare.jp/partnerV2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/joinBunkerhill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsj.com/pro/venture-capital/growing-pains-for-startups-in-the-chatgpt-generation-f6f8f196",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Bunkerhill_Health",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/bunkerhillhealth.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265282-57",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/joinBunkerhill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ycombinator/status/2077812757722976432",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bunkerhill-health_%F0%9D%90%8E%F0%9D%90%A7%F0%9D%90%9E-%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9F%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%A6-%F0%9D%90%83%F0%9D%90%A8%F0%9D%90%B3%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AC-%F0%9D%90%A8%F0%9D%90%9F-activity-7369034753003384833-kbXB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/whatupacadiana/posts/3528487077455146/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/joinBunkerhill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bunkerhill-health",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bunkerhillhealth 日本 導入",
+   "results": [
+    "https://www.bunkerhillhealth.com/",
+    "https://www.linkedin.com/company/bunkerhill-health",
+    "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "https://www.youtube.com/watch?v=s4U_D4GlPqQ",
+    "https://www.ycombinator.com/companies/bunkerhill-health",
+    "https://sequoiacap.com/companies/bunkerhill-health",
+    "https://x.com/ycombinator/status/2077812757722976432",
+    "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "https://jobs.ashbyhq.com/bunkerhillhealth/8e4b579f-374a-4983-abd2-57b3d68d2ce2"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Bunkerhillhealth 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bunkerhillhealth.com/careers",
+    "https://www.linkedin.com/company/bunkerhill-health",
+    "https://chunichi-grp-medicalcare.jp/partnerV2/",
+    "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "https://www.gbo.com/ja-jp/%E4%BC%9A%E7%A4%BE/%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8A%E3%82%88%E3%81%B3%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://metoree.com/companies/40845/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5523",
+    "https://thcjapan.com/agency/",
+    "https://www.euglena.jp/businessrd/healthcare/partner/",
+    "https://www.bunkerhillhealth.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bunkerhillhealth Japan",
+   "results": [
+    "https://www.bunkerhillhealth.com/",
+    "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "https://x.com/joinBunkerhill",
+    "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "https://www.inc.com/profile/bunkerhill-health",
+    "https://sequoiacap.com/companies/bunkerhill-health",
+    "https://www.ycombinator.com/companies/bunkerhill-health",
+    "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "https://www.crunchbase.com/organization/bunkerhill-health",
+    "https://en.firstcvc.jp/global/bunkerhillhealth.com"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bunkerhillhealth manufacturing customer case study",
+   "results": [
+    "https://www.bunkerhillhealth.com/case-studies",
+    "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "https://www.fiercehealthcare.com/health-tech/health-systems-are-exploring-ai-powered-opportunistic-screening-new-cms-reimbursement",
+    "https://www.linkedin.com/company/bunkerhill-health",
+    "https://www.healthcareaiguy.com/p/company-deep-dive-bunkerhill",
+    "https://klasresearch.com/report/bunkerhill-health-carebricks-2026-ai-that-enhances-efficiency-reduces-clinical-reasoning-workload-and-drives-action-oriented-outcomes/3992",
+    "https://www.bunkerhillhealth.com/resources",
+    "https://www.mckinsey.com/about-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Bunkerhillhealth white label OR reseller OR partner program",
+   "results": [
+    "https://www.bunkerhillhealth.com/",
+    "https://sequoiacap.com/article/partnering-with-bunkerhill-health-ai-agents-that-improve-patient-outcomes",
+    "https://www.signifyresearch.net/coverage/ai-in-healthcare/",
+    "https://www.wsj.com/pro/venture-capital/growing-pains-for-startups-in-the-chatgpt-generation-f6f8f196",
+    "https://fortune.com/2026/07/16/bunkerhill-health-raises-55-million-ai-agents-work-inside-hospitals/",
+    "https://newmarketpitch.com/blogs/news/digital-health-top-startups-valuation",
+    "https://www.bioworld.com/content/medtech-collaborations-2025",
+    "https://digitalhealthwire.com/newsletter/medical-superintelligence-anthropic-ipo-and-2027-predictions/",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2813016",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bunkerhillhealth founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Bunkerhill_Health",
+    "https://getlatka.com/companies/bunkerhillhealth.com",
+    "https://www.bunkerhillhealth.com/resources/series-b-announcement",
+    "https://pitchbook.com/profiles/company/265282-57",
+    "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/bunkerhill-health-closes-55m-series-b-funding-for-agentic-ai-platform/",
+    "https://www.linkedin.com/posts/nishith-khandwala-16b27227_today-i-am-excited-to-share-that-bunkerhill-activity-7483551081117990912-NO78",
+    "https://fortune.com/2026/07/16/bunkerhill-health-raises-55-million-ai-agents-work-inside-hospitals/",
+    "https://digitalhealthwire.com/newsletter/bunkerhill-ai-head-to-head-and-rpm-in-the-crosshairs/",
+    "https://www.zoominfo.com/c/bunkerhill/1290258198",
+    "https://www.crunchbase.com/organization/bunkerhill-health"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Bunkerhillhealth",
+   "results": [
+    "https://note.com/peopeo1729/n/nf59a6ec070e5?hl=en",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bunkerhillhealth",
+   "results": [
+    "https://x.com/joinBunkerhill",
+    "https://x.com/ycombinator/status/2077812757722976432",
+    "https://x.com/nikillinit/status/2076748736034755005",
+    "https://x.com/UCSF_Ci2",
+    "https://x.com/konstiwohlwend/status/2124281996839104823",
+    "https://x.com/zyadelgoharyx/status/2124067882724458726/people",
+    "https://x.com/gangaramstyle",
+    "https://x.com/jaykhan",
+    "https://x.com/jaykhan/status/2123997074886971850",
+    "https://x.com/hashtag/BunkerhillHealth?f=user"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Bunkerhillhealth",
+   "results": [
+    "https://www.linkedin.com/company/bunkerhill-health",
+    "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "https://www.linkedin.com/posts/y-combinator_bunkerhill-health-yc-s20-has-raised-55m-activity-7483592545822777344-GZTb",
+    "https://www.linkedin.com/posts/bunkerhill-health_%F0%9D%90%8E%F0%9D%90%A7%F0%9D%90%9E-%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%9F%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%A6-%F0%9D%90%83%F0%9D%90%A8%F0%9D%90%B3%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AC-%F0%9D%90%A8%F0%9D%90%9F-activity-7369034753003384833-kbXB",
+    "https://www.linkedin.com/in/bennettseanmichael",
+    "https://www.linkedin.com/in/judith-li-4b887b70",
+    "https://www.linkedin.com/posts/bunkerhill-health_in-case-you-missed-this-mornings-news-bunkerhill-activity-7483641661068161026-7u1-",
+    "https://www.linkedin.com/posts/nishith-khandwala-16b27227_today-i-am-excited-to-share-that-bunkerhill-activity-7483551081117990912-NO78",
+    "https://www.linkedin.com/posts/healthcareaiguy_new-company-deep-dive-bunkerhill-health-activity-7488598750018359297-l-Lb",
+    "https://www.linkedin.com/jobs/view/ai-product-engineer-at-bunkerhill-health-4331773809"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Bunkerhillhealth",
+   "results": [
+    "https://www.facebook.com/groups/whatupacadiana/posts/3528487077455146/",
+    "https://www.facebook.com/wolterskluwer/posts/ai-adoption-is-accelerating-but-adoption-alone-isnt-the-same-as-impact-the-real/1600574745432140/",
+    "https://www.facebook.com/WoltersKluwerHealth/posts/wolters-kluwer-health-has-been-recognized-as-a-winner-in-the-newsweek-ai-impact-/1581900610638938/",
+    "https://www.facebook.com/mint.live/posts/better-health-outcomes-begin-with-better-possibilitiescongratulations-to-oncoste/1612596584243389/",
+    "https://www.facebook.com/kfshrc/posts/at-the-newsweek-ai-health-summit-2026-in-new-york-kfsh-shared-how-its-clinical-r/1435147628722830/",
+    "https://www.facebook.com/GeBBSHealthcareSolutionsIndia/posts/we-are-glad-and-proud-to-announce-that-gebbs-healthcare-solutions-won-the-award/2234072403343241/",
+    "https://www.facebook.com/harvardmedprofessionallearning/posts/congratulations-to-the-most-recent-cohorts-capstone-project-winners-from-ai-in-h/1229175939230413/",
+    "https://www.facebook.com/HelpingOhioHospitals/posts/corporate-partner-spotlight-xsolis-is-an-ai-driven-technology-company-with-a-hum/1210582801091129/",
+    "https://www.facebook.com/ssmhealth/posts/corey-jacobson-ssm-healths-vp-of-technology-innovation-and-operations-and-an-hon/1189884543183149/",
+    "https://www.facebook.com/bunkerhillveterinaryhospital/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bunkerhillhealth note 社長",
+   "results": [
+    "https://www.bunkerhillhealth.com/",
+    "https://www.linkedin.com/in/nishith-khandwala-16b27227",
+    "https://www.ycombinator.com/companies/bunkerhill-health",
+    "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "https://x.com/joinBunkerhill",
+    "https://healthnote.com/about-us",
+    "https://sequoiacap.com/companies/bunkerhill-health",
+    "https://trust.bunkerhillhealth.com/",
+    "https://www.youtube.com/watch?v=3lQQadC6vKg",
+    "https://wellfound.com/company/bunkerhill-health-3/people"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Bunkerhillhealth X 投稿",
+   "results": [
+    "https://www.bunkerhillhealth.com/",
+    "https://x.com/joinBunkerhill",
+    "https://www.linkedin.com/company/bunkerhill-health",
+    "https://www.bunkerhillhealth.com/resources",
+    "https://www.youtube.com/watch?v=0s3MmYMtL4s",
+    "https://x.com/MinorityHealth",
+    "https://www.ycombinator.com/companies/bunkerhill-health",
+    "https://finance.yahoo.com/healthcare/articles/bunkerhill-health-raises-55-million-130000083.html",
+    "https://sequoiacap.com/companies/bunkerhill-health",
+    "https://x.com/hashtag/BunkerhillHealth?f=media"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

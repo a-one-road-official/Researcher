@@ -978,14 +978,43 @@
 
 ## 米国防総省のAM支出・部品調達の推移（US Department of Defense additive manufacturing spending by fiscal year）
 - 文脈：海外・国防総省
+- AM・3Dプリンタ：
+  - 「Revolutionizing an entire supply chain: additive manufacturing and the US Army - Technology and Operations Management」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「The Promise of Additive Manufacturing」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「Weighed down by a host of legal requirements, the Army’s new technology research, acquisition, and implementation process is typically slow and unwieldy [8]. However, given the vast gains in effectiveness possible with additive manufacturing, the Army has been quick to move forward with industry on several fronts [6].」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「In the longer term, the Army is integrating its efforts in additive manufacturing with the wider Department of Defense acquisition process, which has recently developed a roadmap setting the strategic direction and next steps required to create a robust additive manufacturing ecosystem [6]」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「Going forward, there are two, more general, questions that the Army must answer as it rolls out additive manufacturing technologies and sets its strategic priorities in the years to come:」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「How can the Army revamp its technology acquisition process to continuously stay ahead of competitors?」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「https://www2.deloitte.com/content/dam/insights/us/articles/additive-manufacturing-defense-3d-printing/DUP_1064-3D-Opportunity-DoD_MASTER1.pdf, accessed November 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[5] Shawn Brimley, Ben Fitzgerald, Kelley Sayler, “Game Changers – Disruptive Technology and US Defense Strategy,” Center for a New American Security,」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「https://s3.amazonaws.com/files.cnas.org/documents/CNAS_Gamechangers_BrimleyFitzGeraldSayler.pdf?mtime=20160906081305」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[6] “Additive Manufacturing” US Army Research, Development, and Engineering Command press release, August 8, 2017.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[7] MAJ Damian Green, “The Future of Ground Logistics: Convoys in the Department of Defense” (MA, diss, School of Advanced Military Studies, 2011)」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「Student comments on Revolutionizing an entire supply chain: additive manufacturing and the US Army」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+- 推移：
+  - 「Assignment: RC TOM Challenge 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「Operation and Maintenance Overview Budget Estimates Fiscal Year 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「, accessed November 2018.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「Strategic Plan 2018-2026,」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「accessed November 2018.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[3] COL Scott Haraburda. “Transforming military support processes from logistics to supply chain management.” US Army, February 29, 2016.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「https://www2.deloitte.com/content/dam/insights/us/articles/additive-manufacturing-defense-3d-printing/DUP_1064-3D-Opportunity-DoD_MASTER1.pdf, accessed November 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「https://s3.amazonaws.com/files.cnas.org/documents/CNAS_Gamechangers_BrimleyFitzGeraldSayler.pdf?mtime=20160906081305」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「, accessed November 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[6] “Additive Manufacturing” US Army Research, Development, and Engineering Command press release, August 8, 2017.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[8] Government Accountability Office, “Defense Acquisition Process,” Report GAO-15-469, June 2015.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「[9] C. Todd Lopez, “3-D printed grenade launcher only tip of future manufacturing possibilities for Army.” US Army, May 19, 2017.」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「November 13, 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「November 14, 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「November 15, 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+- 主体：
+  - 「[4] Matthew Louis, Tom Seymour, Jim Joyce, “3D opportunity in the DoD,” Deloitte University Press,」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
+  - 「https://www2.deloitte.com/content/dam/insights/us/articles/additive-manufacturing-defense-3d-printing/DUP_1064-3D-Opportunity-DoD_MASTER1.pdf, accessed November 2018」（https://aiinstitute.hbs.edu/platform-rctom/submission/revolutionizing-an-entire-supply-chain-additive-manufacturing-and-the-us-army/）
 - 件数の推移：記載なし（読んだ24頁・検索11回）
 - 金額の推移：記載なし（読んだ24頁・検索11回）
-- AM・3Dプリンタ：記載なし（読んだ24頁・検索11回）
 - 素材の内訳：記載なし（読んだ24頁・検索11回）
 - 場面・目的：記載なし（読んだ24頁・検索11回）
-- 推移：記載なし（読んだ24頁・検索11回）
 - 期間・審査：記載なし（読んだ24頁・検索11回）
-- 主体：記載なし（読んだ24頁・検索11回）
 
 ## 経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜）（Japan METI NEDO TRAFAM additive manufacturing national project budget by year）
 - 文脈：一次・経産省・NEDO
@@ -1383,233 +1412,235 @@
 ## 都産技研など公設試の3Dプリンタ・機器利用件数の推移（Tokyo TIRI public research institute 3D printer equipment use number by year）
 - 文脈：一次・公設試・場面③
 - 件数の推移：
-  - 「件数は 159 件で、中期計画目」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「た件数については、33 件を目標と」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「出願件数 16 18 11 11 11 67」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「登録件数 9 11 11 9 10 50」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「航空機部品製造・開発における課題解決を目的とした研究開発 25 件を実施」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「件数は 54 件で、中期計画目」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「新たに 2 件の特定運営費」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「公募型の共同研究 5 件を実施」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「公募型の共同研究 2 件を実施」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「め共同研究 34 件を実施」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「6 2 0社8 1 1名 ）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「1)提案公募型研究の応募件数」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2)新規外部資金導入研究の件数」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「応募件数 7 13 17 14 6」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「件数は 5 年間で提案公募型」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「の社員の方で、個人情報の利用に同意いただいた方3,356 名を対象とした」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「また、 「その他」の回答が122 件あるが、そのうち、 「以前から利用・知ってい」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「自社（自校）の方からの紹介 721 32.9%」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「・以前から利用・知っていた(53 件)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「・前職で利用 (3 件)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「上述のような目的達成に関する具体的な成果について、492 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「技術相談のサービスに対する意見・要望について、400 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「上述のような目的達成に関する具体的な成果について、224 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「依頼試験のサービスに対する意見・要望について、181 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「上述のような目的達成に関する具体的な成果について、381 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「機器利用のサービスに対する意見・要望について、345 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「上述のような目的達成に関する具体的な成果について、31 件のコメントをいただいた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「１ 技術相談実績 59,000 件（前年度61,341件）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「サービス産業からの相談にも積極的に対応 相談実績 13,264件 （前年度11,482件）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「４ 依頼試験実績 120,657件（前年度： 104,556件）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
 - 金額の推移：
-  - 「3)新規外部資金導入研究の歳入総額（千円）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「減額金額（百万円） 7.5 8.6 5.7 6.8 8.6」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「費用（億円） 3.8 4.0 4.0 3.7 3.5」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「計獲得金額 2.6 億円以上と」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「第三期中累計 17 件 261,819 千円」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「（千円） 363,871 316,278 1,852,854 5,554,048 1,555,892」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「産業省補正予算に 2度採択さ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「6)経済産業省補正予算への採択」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「平成 28 年度および平成 29 年度経済産業省補正予算に採択」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「10．利用者増加策、技術ノウハウの蓄積に困る」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
-  - 「投稿数は、2016 年以降に増加している」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
-  - 「４．金属 AM 技術に関するマーケティング情報等の蓄積が現在以上に増加すれば、」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
-  - 「金属３D プリンタは装置価格が 1 億円規模のものが多く、工作機械の更新需要や新規需」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
-  - 「力学 1.5 倍、耐食性 2 倍」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
-  - 「４．金属３D プリンタを導入する公設試が増加した」（https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/182_kosetushi%20kinzoku3D.pdf）
+  - 「をみると、2021 年に一度減少しているものの「十分達成できた」の割合が微増傾向にある」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「的効果額（※１）は437 万円となっている」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「「0 円超～50 万円」への回答は25 万円」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「「50～100 万円」への回答は75 万円 として、全体の加重平均を算出する」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「「1 億円超」への回答は1 億円」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「経済的効果額＝（25 万円×512 件）＋（75 万円×309 件）＋（200 万円×219 件）」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「＋（400 万円×97 件）＋（750 万円×106 件）＋（2,000 万円×71 件）」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「＋（4,000 万円×15 件）＋（7,500 万円×32 件）＋（1 億円×8 件）」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「＝72 億 0,075 万円」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「一企業あたりの経済的効果額＝72 億 0,075 万円÷1,648 件（有効回答数）＝約437 万円/企業」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「利用企業全体での経済的効果額＝437 万円×7,822 社（※１）＝ 約342 億円」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「0円超～50万円 25万円 512」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「50万～100万円 75万円 309」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「100万～300万円 200万円 219」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「300万～500万円 400万円 97」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
 - AM・3Dプリンタ：
-  - 「・AM 材料のデータベース化とその連携に関する協創的研究（技術開発支援部、」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「地域技術支援部、多摩テクノプラザ、開発第二部の連携／AM（Additive」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・AM 技術とプラスチック部品めっき技術による高周波ミリ波立体回路の開発」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「構造を AM により成形し、めっき処理を施したプラスチックアンテナを開」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・金属積層造形での構造最適化によるスポーツ義足用高機能アダプターの」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「全 22 機種の試験機器・設備を導入し、ロボットの試作開発から安全性評価」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「会員間でのマッチングや会員が協同で開発した試作案内ロボットの活動支」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「幅広い生活関連製品を総合的に分析、試作を行うことで、『新しい時代』に」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・金属製フックのファイバーレーザー加工機による試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・樹脂 AM による銀食器の試作とデザイン設計指導」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・高精度コンパクトレーザー加工機の試作造形等助言」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「積層造形設備による試作・製作支援など、高度な技術や先端技術を使った製品開発への支援ニーズにも対応できるよう、最新の技術動」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ング設備による試作・製作支援、三」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「1)アディティブマニュファクチャリング (AM)設備による高付加価値製品の開」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・AM ラボ 1」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「○ 製品改良が必要で有る事が把握でき、それを反映した製品試作を製作する事ができた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 製品改良が必要で有る事が把握でき、それを反映した製品試作を製作する事ができ」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「合が高く、 次いで 「製品化することができた」 、 「試作品を作ることができた」 の回答割合が高い」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 試作機ではあるが都産技研の設備で評価を行い顧客に提供できたため以降の」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「部の試作にあたり、材料選定や3D」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「・「技術支援戦略」に基づき、試作や評価、」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「業に展開し、製品の試作・改良を」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「究での試作・設計を経て、製品として販売を開始（事例①「腐食過程可視化装置」）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「・児童発達支援施設の支援に関わる専門職に対し実施したアンケート調査を基に、ストロー補助具を試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「及びインタビューを重ねて試作品を改良し、3種類のストロー補助具を開発」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「援するため、「航空機産業支援室」において、試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「3)歯ブラシのシリコン型を利用した試作支援（その他の製造業）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「3)クリーニング店で利用するハンガーのデザインおよび試作（金属製品製造業）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「験を通してクリーニング店用ハンガーのデザイン試作、製品化を行った」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「基板や器材の選定指導から、試作品の放射」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
 - 素材の内訳：
+  - 「○ 金属材料の材質と加工方法でトラブルが発生し材質の見直しと加工方法の見直しのアドバイ」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「※機能性材料は、 「微粒子材料・薄膜材料」+「航空宇宙素材」+「金属材料」+「炭素繊維強化ﾌﾟﾗｽﾁｯｸ」+「生分」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「□ 金属製品製造業（24）」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「□ 感性工学 □ 金属材料 □ スポーツ関連」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「□ 高齢者支援 □ 炭素繊維強化ﾌﾟﾗｽﾁｯｸ □ IoT・AI」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「3)クリーニング店で利用するハンガーのデザインおよび試作（金属製品製造業）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「・アクセス解析と PDCAサイクル（非鉄金属卸売業）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「・クリーニング店用ハンガーの製品化（金属製品製造業）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「プラスチック成形機黄銅部品の腐食層解析と改良部材の開発（平成 26 年 12 月販売開始）」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「「等質粒径カーボンオニオンの合成および弾性球接触を利用した摩擦制御への応用」」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「バイオマス素材を活用した樹脂をうちわ骨として納品」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「・平成 26 年度は、ニーズの高い試験に対応できる試験機を 3 機種追加するとともに、金属材料」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
+  - 「・金属材料の引張試験について、平成 27 年 1 月 26 日付で JNLA（試験事業者登録制度）登録認」（https://www.iri-tokyo.jp/uploaded/attachment/9850.pdf）
   - 「・金属積層造形での構造最適化によるスポーツ義足用高機能アダプターの」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
   - 「・航空機用チタン合金の低温成形加工法による高精度塑性加工」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・金属製フックのファイバーレーザー加工機による試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・樹脂 AM による銀食器の試作とデザイン設計指導」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・オール樹脂製鉗子のオートクレーブ滅菌後の形状評価と把持力評価」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「主にステンレス鋼やアルミニウム合金を材料とする金属粉末積層造形装」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「樹脂粉末を材料とする造形装置等の活用により電子部品筐体や医療器具」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・金属積層造形における小径穴造形技術の開発 等」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・「金属 3D プリンターによる造形」約 42 万回再生」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「3D プリンタ用材料開発と造形物の高精度化「金属積層造形用シミュレーショ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「産業用高強度繊維の織物加工、炭素繊維強化プラスチック（CFRP）成形、CFRP」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2)CFRP 材料の試作技術支援」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「炭素繊維等高強度繊維とプリント技術を融合し、燃料電池等の開発を支援」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「繊維製品や金属製品の破損、変色、腐食等の原因を解析し、事故・クレーム」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「て、産業用繊維材料、CFRP」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
 - 場面・目的：
-  - 「(7)プラスチック代替素材を活用した開発・普及プロジェクト（特定運営費交付」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「全 22 機種の試験機器・設備を導入し、ロボットの試作開発から安全性評価」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「会員間でのマッチングや会員が協同で開発した試作案内ロボットの活動支」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「幅広い生活関連製品を総合的に分析、試作を行うことで、『新しい時代』に」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「(6)プラスチック代替素材を活用した開発・普及プロジェクト（特定運営費交付」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「使い捨てプラスチックストローの代替製品の開発を目的に、基盤研究 1 件を」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「動物実験代替に貢献する生体モデルおよび評価系の開発を目的に、基盤研究」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・金属製フックのファイバーレーザー加工機による試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・樹脂 AM による銀食器の試作とデザイン設計指導」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・高精度コンパクトレーザー加工機の試作造形等助言」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「積層造形設備による試作・製作支援など、高度な技術や先端技術を使った製品開発への支援ニーズにも対応できるよう、最新の技術動」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ング設備による試作・製作支援、三」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「等さまざまな製品の技術開発および事業化に関わる試作・製作支援を推進」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2)CFRP 材料の試作技術支援」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「糸から最終製品の試作加工や評価を総合的に支援する体制を整備し、 「繊」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「（サプライチェーンを含めた対応方法について理解」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 製品改良が必要で有る事が把握でき、それを反映した製品試作を製作する事ができた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 製品改良が必要で有る事が把握でき、それを反映した製品試作を製作する事ができ」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 新製品の開発や新規事業立ち上げに必要な知識や情報が得られた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「合が高く、 次いで 「製品化することができた」 、 「試作品を作ることができた」 の回答割合が高い」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「また「新規事業・新技術分野への参入を決断することができた」 、 「知的財産を取得することがで」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 正しい法規制の解釈により、公正な取引を行いサプライチェーンでの信頼関係を」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ 試作機ではあるが都産技研の設備で評価を行い顧客に提供できたため以降の」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「□ 新規事業・新技術分野への参入を決断することができた」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「部の試作にあたり、材料選定や3D」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「・「技術支援戦略」に基づき、試作や評価、」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「業に展開し、製品の試作・改良を」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「究での試作・設計を経て、製品として販売を開始（事例①「腐食過程可視化装置」）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「・児童発達支援施設の支援に関わる専門職に対し実施したアンケート調査を基に、ストロー補助具を試作」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「及びインタビューを重ねて試作品を改良し、3種類のストロー補助具を開発」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
 - 推移：
-  - 「2021 年 6 月」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「1)協創的研究開発の開始（2018 年度）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2)基盤研究制度の改革（2016 年度）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「テーマごとに開始、中間、終了ヒアリングを実施し、進捗状況を把握」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「5)論文指導員制度の新設（2016 年度）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2016 2017 2018 2019 2020 合計」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2016 2017 2018 2019 2020」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「(5)TIRI クロスミーティングの開催（2016 年度開始）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「5 年間の評定 2016 2017 2018 2019 2020 A A S S」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「(5)航空機産業への参入支援事業（特定運営費交付金事業）（2017 年度開始）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「援事業（2017 年度）、」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「業(2017 年度)）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「(6)障害者スポーツ研究開発推進事業（特定運営費交付金事業）（2017 年度開始）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「金事業）（2019 年度開始）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「(8)中小企業の IoT 化支援事業（特定運営費交付金事業）（2017 年度開始）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「2022 年」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2023 年４月」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2023 年 4 月」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2022 年 1 月4 日から2022 年12 月28 日までの間に、 都産技研を利用した実績のある企業など」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「期間 ：2023 年2 月10 日から2023 年3 月 6 日まで」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「経年推移をみても、 大きな傾向の差はなく、「ウェブサイト」、「自社 （自校） の方からの紹介」」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2018年 (N=2,860)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2019年(N=2,896)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2020年(N=1,732)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2021年(N=1,870)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2022年(N=2,193)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「本アンケートの対象者である3,356 名が2022 年に利用した都産技研事業の内訳は、 「技術相談」」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「をみると、2021 年に一度減少しているものの「十分達成できた」の割合が微増傾向にある」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2018年 (N=1,691)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2019年 (N=1,673)」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
 - 期間・審査：
-  - 「中期計画 中期目標期間の主な実績 自己評価説明」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「て、第三期中期計画期間中に 100」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ては、第三期中期計画期間中に 70」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・所内のスケジュールを 2.5 か月前倒し、査読・申請書のブラッシュアップ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「度達成できた」で中期期間平均 95％を達成」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「度達成できた」の合計値が中期期間平均 97%以上」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「期間の最終年度である令和2年度の」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「度達成できた」の合計が中期期間平均 97％以上を達成」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ついては、 第三期中期計画期間の最」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「は、第三期中期計画期間の最終年度」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「短期間での試作品開発を必要としている中小企業に対して、都産技研の技術力を活用して個々の企業のニーズに即した支援ができるよ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「画期間の最終年度である令和2年度」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「3)入居率向上のため随時募集実施、迅速な入居者選定審査会開催」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ザともに期間中平均 90％」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「ては、第三期中期計画期間の最終年」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「期間 ：2023 年2 月10 日から2023 年3 月 6 日まで」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「に達成度が低い理由を聞いたところ、 「利用期間(時間)の不足」 、 「回答が不十分」 との回答割」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「に達成度が低い理由を聞いたところ、 「設備・機器の能力不足」 、 「利用期間（時間）の不足」、」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「○ もう少し長い期間（2 週間程度）の評価機材貸出しを希望」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「・達成度が低い理由としては、「技術相談」 、「依頼試験」 、 「機器利用」 で、 「利用期間 （時間）」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「測についてアドバイスいただけたので検討期間のコスト削減につながったと感じて」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「依頼試験及び機器利用の合計利用件数の第四期中期計画期間累計目標値： 130万件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「オーダーメード型技術支援による製品化・事業化件数の第四期中期計画期間累計目標値： 120件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「基盤研究の成果を基に、支援事業、共同研究、外部資金導入研究に発展した件数の第四期中期計画期間累計目標値：135件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「共同研究の実施により製品化又は事業化に至った件数の第四期中期計画期間累計目標値：70件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「外部資金導入研究の採択件数の第四期中期計画期間累計目標値：140件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「実施許諾件数の第四期中期計画期間累計目標値：35件」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「・職務発明審査会（計12回）」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「中期計画期間累計目標達成率117%」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
+  - 「３ 中小企業への助成や表彰などのための技術審査を継続」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e01bd98330d78c4810c39b10e5a4e7db）
 - 主体：
-  - 「し、都産技研内の分野間の横」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「基盤研究の成果は、 都産技研の技」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「都産技研戦略ロードマップに基づき、今後の成長が期待される 4 つの技術分野」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「資金を提供する機関の設定要件を踏まえ、都産技研が保有する研究成果を有効に活用して、中小企業のニーズや社会的ニーズに幅広く」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「都産技研の案内、荷物搬送など、移動ロボット 3 種を実際に活用」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「内閣府が取りまとめている「2020 年オリンピック・パラリンピック東京大」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「都産技研技術シーズや共同開発成果を羽田イノベーションシティのオープ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「人間工学を取り扱う全国の公設試と連携し、2016 年度に人間生活工学機器デ」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「都産技研に初めて「人」に関する測定を行う専用スペースとして設置」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「他の試験研究機関や大学と連携を図り、都産技研が保有していない技術分野に関する相談についても、可能な限り対応する」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「1)都産技研全体の技術相談実績」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「4)都産技研ご利用カード発行の継続」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「1)都産技研職員による実地技術支援」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「2)技術指導員またはエンジニアリングアドバイザーと都産技研職員による実」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
-  - 「・経済産業省 次世代自動車産業分野の連携支援計画における連携相談の実施」（https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/44495d47011fcb77eee91ac53b366bcd）
+  - 「地方独立行政法人東京都立産業技術研究センター（以下、 「都産技研」という」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「６年 4 月に全国の公設試験研究機関に先駆けて地方独立行政法人化いたしました」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「都産技研をご利用いただいている企業などの皆さまのより一層のお役に立てるよう、ご利」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「用に関する要望・意見などをお伺いする「都産技研の利用に関する調査」を先般実施いたし」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「調査の結果は、都産技研の事業運営や支援方法の改善を図る資料として、大いに活用させ」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「ともに、今後とも都産技研の一層のご利用をお願い申し上げます」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「２．１．都産技研利用のきっかけ ................................................................................................................ ２」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「２．２．都産技研の利用実態について ...................................................................................................... ３」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「２．３．都産技研の利用による経済的効果について ....................................................................... ２５」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「２．４．都産技研ご利用による事業効果について ............................................................................. ２９」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「都産技研の利用企業などにおける、 利用満足度やその活用実態、 支援ニーズなどを把握し、 都」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2022 年 1 月4 日から2022 年12 月28 日までの間に、 都産技研を利用した実績のある企業など」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「2.1. 都産技研利用のきっかけ」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「都産技研を利用したきっかけをみると、 「ウェブサイト」 、 「自社（自校）の方からの紹介」の」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
+  - 「都産技研以外の行政機関からの紹介 116 5.3%」（https://www.iri-tokyo.jp/uploaded/attachment/15289.pdf）
 
 ## 国内の3Dプリンタ関連サービス（受託造形）市場規模の推移（Japan 3D printing service bureau market size by year）
 - 文脈：市場調査・推移
 - 件数の推移：
-  - 「株式会社矢野経済研究所（代表取締役社長：水越孝）は、産業用3Dプリンタ世界市場の調査を実施し、需要分野別の動向、参入企業動向、将来展望を明らかにした」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「新型コロナウイルス感染症流行の影響を受け、導入検討中の案件の停止など、停滞感のあった産業用3Dプリンタ市場は、2021年以降順調に成長している」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「3.調査方法： 当社専門研究員による直接面談、電話・e-mailによるヒアリング、ならびに文献調査併用」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「株式会社矢野経済研究所（代表取締役社長：水越孝）は、産業用3Dプリンタ世界市場の調査を実施し、需要分野別の動向、参入企業動向、将来展望を明らかにした」（https://www.yanoict.com/summary/show/id/740）
-  - 「新型コロナウイルス感染症流行の影響を受け、導入検討中の案件の停止など、停滞感のあった産業用3Dプリンタ市場は、2021年以降順調に成長している」（https://www.yanoict.com/summary/show/id/740）
-  - 「3社によるサーキュラーエコノミーの仕組み」（https://www.yanoict.com/summary/show/id/740）
-  - 「市場調査会社CONTEXT（イギリス・ロンドン）の最新分析によれば、2025年第1四半期の世界3Dプリンタ市場は大きく異なる動きを見せた」（https://news.sharelab.jp/3dp-news/report/）
-  - 「金属積層造形分野の専門調査会社VoxelMatters（イタリア・ミラノ）は、2025年に向けた最新の市場レポート『Metal AM Market 2025』を…」（https://news.sharelab.jp/3dp-news/report/）
-  - 「みずほ銀行 産業調査部は2025年1月17日に自社ウェブサイト内「Mizuho Short Industry Focus」において「日本の製造業における金属 A…」（https://news.sharelab.jp/3dp-news/report/）
-  - 「市場調査会社のSmarTech Analysis社は、グローバルでの3Dプリント市場規模が2050年に約250億ドルに達する見込みであることを発表した」（https://news.sharelab.jp/3dp-news/report/）
-  - 「アメリカの調査会社のグランドビュー・リサーチは、全世界での金属3Dプリンティング市場が年率23.9%の成長を続け、2030年に226億ドル（約3兆2770億円）…」（https://news.sharelab.jp/3dp-news/report/）
-  - 「3Dプリンティング業界の調査会社であるSmarTexh Analysisは、2022年第2四半期の世界市場データを公開した」（https://news.sharelab.jp/3dp-news/report/）
-  - 「株式会社グローバルインフォメーションは、業務用3Dプリンターの世界市場に関する調査レポートを報告した」（https://news.sharelab.jp/3dp-news/report/）
-  - 「MARKETYSERS GLOBAL CONSULTING LLPのグループ会社であるEmergen Researchは、世界の航空宇宙業界における3Dプリンタ…」（https://news.sharelab.jp/3dp-news/report/）
-  - 「3Dプリント技術を活用した製造インフラを提供する株式会社3D Printing Corporation（以下、3DPC）は、アメリカのエンジニアリングソフトウェ…」（https://news.sharelab.jp/3dp-news/report/）
+  - 「株式会社矢野経済研究所（代表取締役社長：水越孝）は、産業用3Dプリンタ世界市場の調査を実施し、需要分野別の動向、参入企業動向、将来展望を明らかにした」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「新型コロナウイルス感染症流行の影響を受け、導入検討中の案件の停止など、停滞感のあった産業用3Dプリンタ市場は、2021年以降順調に成長している」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「3.調査方法： 当社専門研究員による直接面談、電話・e-mailによるヒアリング、ならびに文献調査併用」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「出典：株式会社矢野経済研究所『2021年版3Dプリンタ市場の現状と展望』（2021年3月発刊）」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「出荷台数ベースでは2020年よりわずかに増え、2020年に停滞した案件も思ったより早く動き出したという話を多く聞きました」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「「自社だけではすべての課題を解決できない、他社の力も借りて一緒に成長しよう」という考え方が海外の3Dプリンター業界では根付いています」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「3Dプリンターは国内で進んでいないように見えつつも、実は少しずつ使っている会社が増えているということですね」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「国内市場の最近の事例では、高島屋が2023年の初売りでセレンディクス社の3Dプリンター住宅を出すと発表しました」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「3Dプリント住宅「Sphere」 出典：セレンディクス社」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「小山氏が「日本企業では知らないうちに成功しているところは成功している」と語ったように、知らないうちに競合他社では3Dプリンティング・AM技術を使いこなしているのかもしれない」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「市場調査会社CONTEXT（イギリス・ロンドン）の最新分析によれば、2025年第1四半期の世界3Dプリンタ市場は大きく異なる動きを見せた」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「当社の6段階の調査プロセス」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
+  - 「一次調査は当社の調査手法の中核であり、分析上の知見全体の約80％を占めます」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
+  - 「データ収集・分析は当社の調査プロセスの重要な一部であり、調査手法全体の約20％を占めます」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
+  - 「5. 予測モデルと主要な前提条件」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
 - 金額の推移：
-  - 「産業用3Dプリンタ世界市場規模推移と予測」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2023年の産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）は、前年比113.2％の3万台となった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「​産業用3Dプリンタを利用して製造されているものをみると、最終製品が増加基調にあるほか、量産を視野に入れるユーザーも多い」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「金属3Dプリンタの出荷台数が増加」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「近年は産業用3Dプリンタメーカーとして金属3Dプリンタ市場に参入する企業が増加しているだけでなく、日本で購入できる海外メーカーの金属3Dプリンタも増えている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「また、金属3Dプリンタの出荷台数が増加している理由のひとつに、最終製品の造形に対する需要の拡大が挙げられる」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ市場は装置の性能向上、後処理や受託造形などの周辺サービスの充実、材料の種類の増加、ソフトウェア機能の拡充などにより、最終製品の造形、量産を行うユーザーが拡大し、引き続き成長すると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「こうした中、産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）の2019年から2025年までの年平均成長率（CAGR）は8.9％で推移し、2025年にはメーカー出荷台数が3万5,000台になると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「本調査では、本体価格100万円以上の装置を産業用3Dプリンタとする」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「国内の産業向け3Dプリンタ市場規模」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2023年の世界市場規模は30,000台となった」（https://www.yanoict.com/summary/show/id/740）
-  - 「【図表：産業用3Dプリンタ世界市場規模推移と予測】」（https://www.yanoict.com/summary/show/id/740）
-  - 「2023年の産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）は、前年比113.2％の3万台となった」（https://www.yanoict.com/summary/show/id/740）
-  - 「​産業用3Dプリンタを利用して製造されているものをみると、最終製品が増加基調にあるほか、量産を視野に入れるユーザーも多い」（https://www.yanoict.com/summary/show/id/740）
-  - 「■金属3Dプリンタの出荷台数が増加」（https://www.yanoict.com/summary/show/id/740）
+  - 「産業用3Dプリンタ世界市場規模推移と予測」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「2023年の産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）は、前年比113.2％の3万台となった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「​産業用3Dプリンタを利用して製造されているものをみると、最終製品が増加基調にあるほか、量産を視野に入れるユーザーも多い」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「金属3Dプリンタの出荷台数が増加」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「近年は産業用3Dプリンタメーカーとして金属3Dプリンタ市場に参入する企業が増加しているだけでなく、日本で購入できる海外メーカーの金属3Dプリンタも増えている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「また、金属3Dプリンタの出荷台数が増加している理由のひとつに、最終製品の造形に対する需要の拡大が挙げられる」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「産業用3Dプリンタ市場は装置の性能向上、後処理や受託造形などの周辺サービスの充実、材料の種類の増加、ソフトウェア機能の拡充などにより、最終製品の造形、量産を行うユーザーが拡大し、引き続き成長すると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「こうした中、産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）の2019年から2025年までの年平均成長率（CAGR）は8.9％で推移し、2025年にはメーカー出荷台数が3万5,000台になると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「本調査では、本体価格100万円以上の装置を産業用3Dプリンタとする」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「国内の産業向け3Dプリンタ市場規模」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「提供いただいた資料では、2020年の出荷台数は9,210台で前年と比べて微増となっていますが、売上高は減少していますね」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「3Dプリンタ国内市場規模推移と予測」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「出荷台数としては微増なのですが、ハイエンドの3Dプリンターの出荷台数が思うように伸びなかったため、売上高は少し落ち込んでしまいました」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「3Dプリンタ世界市場規模推移と予測」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「これはとても夢がある取り組みですし、3Dプリンター住宅が300万円台で購入できるのは身近な感じがしますね」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
 - AM・3Dプリンタ：
-  - 「産業用3Dプリンタ世界市場に関する調査を実施（2024年） | ニュース・トピックス | 市場調査とマーケティングの矢野経済研究所」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界市場に関する調査を実施（2024年）」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界出荷台数は2023年に30,000台」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「株式会社矢野経済研究所（代表取締役社長：水越孝）は、産業用3Dプリンタ世界市場の調査を実施し、需要分野別の動向、参入企業動向、将来展望を明らかにした」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界市場規模推移と予測」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2023年の産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）は、前年比113.2％の3万台となった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「新型コロナウイルス感染症流行の影響を受け、導入検討中の案件の停止など、停滞感のあった産業用3Dプリンタ市場は、2021年以降順調に成長している」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「今後、市場を牽引していくのは金属を材料とする産業用3Dプリンタで、成長率は樹脂を材料とする産業用3Dプリンタよりも大きくなると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「​産業用3Dプリンタを利用して製造されているものをみると、最終製品が増加基調にあるほか、量産を視野に入れるユーザーも多い」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「金属3Dプリンタの出荷台数が増加」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタは大別すると樹脂を材料とする装置、金属を材料とする装置がある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「出荷台数別にみれば樹脂を材料とする装置の市場の方が大きいが、金属を材料とする産業用3Dプリンタへの需要が高まっている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2024年には国内の産業用3Dプリンタ出荷台数のうち、1割以上が金属3Dプリンタになる見込みである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「近年は産業用3Dプリンタメーカーとして金属3Dプリンタ市場に参入する企業が増加しているだけでなく、日本で購入できる海外メーカーの金属3Dプリンタも増えている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-- 素材の内訳：
-  - 「今後、市場を牽引していくのは金属を材料とする産業用3Dプリンタで、成長率は樹脂を材料とする産業用3Dプリンタよりも大きくなると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「金属3Dプリンタの出荷台数が増加」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタは大別すると樹脂を材料とする装置、金属を材料とする装置がある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「出荷台数別にみれば樹脂を材料とする装置の市場の方が大きいが、金属を材料とする産業用3Dプリンタへの需要が高まっている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「国内市場においても同様の傾向にあり、金属を材料とする装置の出荷台数が増加基調にある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2024年には国内の産業用3Dプリンタ出荷台数のうち、1割以上が金属3Dプリンタになる見込みである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「近年は産業用3Dプリンタメーカーとして金属3Dプリンタ市場に参入する企業が増加しているだけでなく、日本で購入できる海外メーカーの金属3Dプリンタも増えている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「こうした点も国内の金属3Dプリンタ市場成長の一因だと考える」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「また、金属3Dプリンタの出荷台数が増加している理由のひとつに、最終製品の造形に対する需要の拡大が挙げられる」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「金属3Dプリンタの装置選定の観点として材料交換の容易性を挙げるユーザーは多い」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「成長率でみるとメーカー出荷台数ベース、メーカー出荷金額ベースともに金属3Dプリンタの伸びが大きくなると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「本調査における産業用3Dプリンタとは、3次元データをもとに樹脂や金属などの積層によって、立体物を造形する装置を指し、主な製品タイプとしては造形方式や使用する材料の違いにより、粉末床融合方式（PBF）、指向性エネルギー方式（DED）、材料噴射方式（MJT）、材料押出方式（MEX）などがある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタはメーカー出荷ベース・金額ベースともに金属3Dプリンタが大きく伸びると予測」（https://www.yanoict.com/summary/show/id/740）
-  - 「今後、市場を牽引していくのは金属を材料とする産業用3Dプリンタで、成長率は樹脂を材料とする産業用3Dプリンタよりも大きくなると予測する」（https://www.yanoict.com/summary/show/id/740）
-  - 「■金属3Dプリンタの出荷台数が増加」（https://www.yanoict.com/summary/show/id/740）
-- 場面・目的：
-  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「これは主に試作コスト削減や自由な形状での造形を期待してのことである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「また、産業用3Dプリンタを利用して製造されているものの割合は試作や治具（加工・組み立て・検査などに用いる補助工具）が大きい」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「これは最終製品の造形が増えたからといって試作・治具の製造が減少するわけではなく、最終製品、試作、治具いずれの造形も増えていくためである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yanoict.com/summary/show/id/740）
-  - 「これは主に試作コスト削減や自由な形状での造形を期待してのことである」（https://www.yanoict.com/summary/show/id/740）
-  - 「また、産業用3Dプリンタを利用して製造されているものの割合は試作や治具（加工・組み立て・検査などに用いる補助工具）が大きい」（https://www.yanoict.com/summary/show/id/740）
-  - 「これは最終製品の造形が増えたからといって試作・治具の製造が減少するわけではなく、最終製品、試作、治具いずれの造形も増えていくためである」（https://www.yanoict.com/summary/show/id/740）
-  - 「自動車業界の試作開発部門で活躍する3Dプリンター」（https://news.sharelab.jp/3dp-news/report/）
+  - 「成長が期待される産業用3Dプリンター市場の動向」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「1. 3Dプリンターの概要 2」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「1. 3Dプリンターの概要」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「（1）3Dプリンターの特徴」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「3Dプリンターは積層方法・材料に応じて複数に分類され、何れも加工精度や材料コストに課題はありますが、複雑形状を造形できる」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「出所 :経済産業省「新ものづくり研究会報告書 3Dプリンタが生み出す付加価値と2つのものづくり」を基に弊行作成」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「方式別積層方法・材料比較 3Dプリンターの特徴」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
   - 「数時間で試作品を生産できることから、」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「3Dプリンターに適した材料が限られて」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「（2）3Dプリンターの沿革」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「3Dプリンターの沿革」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
   - 「3Dプリンターの技術は1980年代からありましたが、製品強度や精度、加工スピード、コスト等の課題から、用途は試作品や治具（ジ」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
-  - 「①試作・開発プロセス ：1.6兆円」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
-  - 「3Dプリンターによる試作型の」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
-  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vLiwTG0zjEkkLFTCVvctFHA_KzCtQ3qLmM_53DaSLhbhA4zegtK）
-  - 「これは主に試作コスト削減や自由な形状での造形を期待してのことである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vLiwTG0zjEkkLFTCVvctFHA_KzCtQ3qLmM_53DaSLhbhA4zegtK）
+  - 「しかし、現在は3Dプリンターを用いて実製品を生産すべく、世界各地で研究開発が進められています」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「3Dプリンターの始まり」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「y ソニーとJSRがディーメックを設立し、3Dプリンター加工システムを発売」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+- 素材の内訳：
+  - 「今後、市場を牽引していくのは金属を材料とする産業用3Dプリンタで、成長率は樹脂を材料とする産業用3Dプリンタよりも大きくなると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「金属3Dプリンタの出荷台数が増加」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「産業用3Dプリンタは大別すると樹脂を材料とする装置、金属を材料とする装置がある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「出荷台数別にみれば樹脂を材料とする装置の市場の方が大きいが、金属を材料とする産業用3Dプリンタへの需要が高まっている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「国内市場においても同様の傾向にあり、金属を材料とする装置の出荷台数が増加基調にある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「2024年には国内の産業用3Dプリンタ出荷台数のうち、1割以上が金属3Dプリンタになる見込みである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「近年は産業用3Dプリンタメーカーとして金属3Dプリンタ市場に参入する企業が増加しているだけでなく、日本で購入できる海外メーカーの金属3Dプリンタも増えている」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「こうした点も国内の金属3Dプリンタ市場成長の一因だと考える」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「また、金属3Dプリンタの出荷台数が増加している理由のひとつに、最終製品の造形に対する需要の拡大が挙げられる」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「金属3Dプリンタの装置選定の観点として材料交換の容易性を挙げるユーザーは多い」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「成長率でみるとメーカー出荷台数ベース、メーカー出荷金額ベースともに金属3Dプリンタの伸びが大きくなると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「本調査における産業用3Dプリンタとは、3次元データをもとに樹脂や金属などの積層によって、立体物を造形する装置を指し、主な製品タイプとしては造形方式や使用する材料の違いにより、粉末床融合方式（PBF）、指向性エネルギー方式（DED）、材料噴射方式（MJT）、材料押出方式（MEX）などがある」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「HPが金属3Dプリンターを発表しました」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「HPの3Dプリンターは速くきれいに、かつ良いものができるのが特徴で人気も高いため、金属対応のものが発売されるのは、多くの方の期待に応えるものではないでしょうか」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「これにより金属3Dプリンターがますます普及するのではと期待しています」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+- 場面・目的：
+  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「これは主に試作コスト削減や自由な形状での造形を期待してのことである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「また、産業用3Dプリンタを利用して製造されているものの割合は試作や治具（加工・組み立て・検査などに用いる補助工具）が大きい」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「これは最終製品の造形が増えたからといって試作・治具の製造が減少するわけではなく、最終製品、試作、治具いずれの造形も増えていくためである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「当初は試作品や治具が多かったんですが、」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
+  - 「すなわち、認定金属合金の拡充、印刷モダリティの高度化、そして粉末やワイヤ原料を生産環境に近づける成熟したサプライチェーンです」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「冶金学、プロセス制御、デジタルスレッド統合における進歩の融合が、試作段階から産業規模の金属積層造形生産への移行をどのように推進しているか」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「2025年に米国が実施した関税措置が、金属積層造形におけるサプライチェーン戦略、設備投資判断、材料認定プロセスに与えた影響の評価」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「2025年に米国が導入した政策変更と貿易措置は、金属積層造形のサプライチェーン、部品コスト、戦略的調達決定に対して複雑な影響をもたらします」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「金属積層造形における地域的な動向は、アメリカ大陸、欧州、中東・アフリカ、アジア太平洋地域における産業の専門性、規制体制、投資環境、サプライチェーンの回復力などの差異を反映しています」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「北米における戦略的材料の現地化と重要サプライチェーンの確保に向けた取り組みは、粉末生産および機械製造能力への投資を強化しています」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「まず、関税や供給混乱の影響を軽減し、重要合金の代替調達経路を確保するため、材料と設備の両面で認定サプライヤーの多様化を優先してください」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「結論として、産業用金属積層造形の可能性を実現するためには、認定プロセス、デジタルトレーサビリティ、サプライチェーンの多様化への協調的な投資が必要であることを強調します」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「材料革新、多様な造形技術の融合、そして成熟しつつあるデジタルスレッドの進展により、金属積層造形は試作段階を超え、要求の厳しい産業分野における認証生産へと移行する基盤が整いつつあります」（https://www.gii.co.jp/report/ires1921704-metal-material-3d-printing-market-by-material-type.html）
+  - 「サプライチェーンの分断や医療物資の不足などで産業用3Dプリンタによる物資の製造や加工が注目されたことが、同市場に対して一定程度プラスに働き、市場の回復は早まった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
 - 推移：
-  - 「産業用3Dプリンタ世界市場に関する調査を実施（2024年） | ニュース・トピックス | 市場調査とマーケティングの矢野経済研究所」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2024/05/28」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界市場に関する調査を実施（2024年）」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界出荷台数は2023年に30,000台」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界市場規模推移と予測」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2023年の産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）は、前年比113.2％の3万台となった」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「新型コロナウイルス感染症流行の影響を受け、導入検討中の案件の停止など、停滞感のあった産業用3Dプリンタ市場は、2021年以降順調に成長している」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2024年には国内の産業用3Dプリンタ出荷台数のうち、1割以上が金属3Dプリンタになる見込みである」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「こうした中、産業用3Dプリンタ世界市場規模（メーカー出荷台数ベース）の2019年から2025年までの年平均成長率（CAGR）は8.9％で推移し、2025年にはメーカー出荷台数が3万5,000台になると予測する」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「2024年版 3Dプリンタ市場の現状と展望」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「発刊日：2024年04月26日 体裁：A4 125ページ」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「1.調査期間： 2023年12月～2024年4月」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「産業用3Dプリンタ世界市場（2024年）」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
-  - 「Yano ICT | 産業用3Dプリンタ世界市場に関する調査を実施（2024年）」（https://www.yanoict.com/summary/show/id/740）
-  - 「2024.05.29」（https://www.yanoict.com/summary/show/id/740）
+  - 「2017年7月」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「特許庁「平成２５年度 特許出願技術動向調査報告書（概要） 3Dプリンター」、各社プレスリリースを基に弊行作成」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「市場は2020年に装置・材料・ソフトだけで1兆円に達し、造形サービスや生産性向上の効果を含めれば20兆円を超えるとの見方があります」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「2020年の世界の3Dプリンター市場見通し（経産省）」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「金属3Ｄプリンターへの参入事例（2014～2017年）」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「出所 ：特許庁「平成２５年度 特許出願技術動向調査報告書（概要） 3Dプリンター」を基に弊行作成」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「2014/4月に経産省は金属3Dプリンター開発を担う技術研究組合「TRAFAM」を設立し、海外メーカー製を上回る装置の共同開発を推」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「2016年の中間目標は概ね過達しており、略予定通り2020年を目途に実用機を開発する計画となっています」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「13年度 14年度 15年度 16年度 17年度 18年度 合計」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「出所 ：日本航空機開発協会「民間航空機に関する市場予測2016－2035」、各社プレスリリースを基に弊行作成」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「16/4 キヤノンMJ CT等で撮影した画像データから骨等を造形するサービスを開始」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「国内自動車販売台数推移・見通し 自動車業界で想定される活用方法①」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「で成型する｢COPEN Effect Skin 3DP｣を開始すると発」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「010203040506070809101112131415161718192021222324」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
+  - 「産業用3Dプリンタ世界市場に関する調査を実施（2024年） | ニュース・トピックス | 市場調査とマーケティングの矢野経済研究所」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
 - 期間・審査：
+  - 「1.調査期間： 2023年12月～2024年4月」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AY6E962s370hyiryfaAIi3v5nW0lmyPt54zRfZkDbLxI2sZo5Z-VpaxP）
+  - 「この期間には、COVID-19パン…」（https://news.sharelab.jp/3dp-news/report/market-yanoresearchinstitute-220113/）
   - 「1.調査期間： 2023年12月～2024年4月」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vIdvATpKxh3qV77lPYsGSdCFn-Ktfh2aVk9fpoWVJ5hs9rgoFrO）
   - 「この期間には、COVID-19パン…」（https://news.sharelab.jp/3dp-news/report/）
   - 「量産終了後に長期間に渡って無償で金型の保管を押し付けられる」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
@@ -1623,8 +1654,6 @@
   - 「コンプライアンス上の不明確さにより、市場投入までの期間が延び、開発コストが上昇し、社内でのPoC投資が妨げられる」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
   - 「北米は予測期間の序盤から中盤にかけて、市場投入の速さで優位性を維持する」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
   - 「また、確立された医療機器審査プロセスにより、臨床応用の商業化に向けた道筋が明確になっている」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
-  - 「予測期間中、アジア太平洋地域が最も高い成長率を示すと予測される」（https://www.gminsights.com/ja/industry-analysis/healthcare-3d-printing-market）
-  - 「1.調査期間： 2023年12月～2024年4月」（https://www.yano.co.jp/press-release/show/press_id/3555?srsltid=AYCX9vLAxdrhadmZ_HNJQb9jlLMAUcy-lSG9YMuSWAWBoMCg8e6uyKOf）
 - 主体：
   - 「出所 :経済産業省「新ものづくり研究会報告書 3Dプリンタが生み出す付加価値と2つのものづくり」を基に弊行作成」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
   - 「y 経産省が産業用3Dプリンター開発プロジェクト「TRAFAM」を立ち上げ、」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport038.pdf）
@@ -1806,6 +1835,12 @@
   - 「営業収益 (百万円) 69,463 125,338 211,979 75,819 57,621」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「経常利益 (百万円) 52,616 103,063 186,575 51,650 48,377」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
 - AM・3Dプリンタ：
+  - 「3D printing can be done in」（https://en.wikipedia.org/wiki/3D_printing）
+  - 「3D printing processes were first developed in the 1980s as a type of」（https://en.wikipedia.org/wiki/3D_printing）
+  - 「The precision, repeatability, and material range of 3D printing have since improved, and 3D printing processes are considered viable as an industrial-scale production technology as of 2019.」（https://en.wikipedia.org/wiki/3D_printing）
+  - 「One of the main advantages of 3D printing」（https://en.wikipedia.org/wiki/3D_printing）
+  - 「of additive manufacturing (AM) gained popularity in the 2000s,」（https://en.wikipedia.org/wiki/3D_printing）
+  - 「for the large family of machining processes with material removal or」（https://en.wikipedia.org/wiki/3D_printing）
   - 「コーティング＆アディティブスサブセグ メントにおいて は、販売価格の維持 ・向上があったものの、塗料・」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「ム地上検証モデル試作評 価」の研究開発の一環とし て、㈱KDDI総合研究所、㈱アークエッジ ・スペース、㈱テ」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「・抗血栓性熱可塑性エラストマー「Zelas ™ AMP」の医療機器への適応について、九州大学先導物質化学研究所及」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
@@ -1815,12 +1850,6 @@
   - 「推進する「経済安全保障重要技術育成プログラム（K Program）」に2025年５月に採択されており、焼結型積層」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「造形とデジタルプロセ ス設計を組み合わせた金 属3Dプリンタシステムの研究 開発に2024年度から2028年度まで」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「本プロジェクトで は、得意とするプロセス雰囲 気ガス制御技術や金属 AM」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
-  - 「に関する知見を活か し、造形条件の最適化技術お よび製造条件探索システ ムの開発を通じ て、金属AM技術の産」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
-  - 「3D printing - Wikipedia」（https://en.wikipedia.org/wiki/3D_printing）
-  - 「Benefits of 3D printing」（https://en.wikipedia.org/wiki/3D_printing）
-  - 「Multi-material 3D printing」（https://en.wikipedia.org/wiki/3D_printing）
-  - 「3D printing」（https://en.wikipedia.org/wiki/3D_printing）
-  - 「additive manufacturing」（https://en.wikipedia.org/wiki/3D_printing）
 - 素材の内訳：
   - 「2007年３月 三菱化学㈱が三菱樹脂㈱の株式を公開買付けにより追加取得」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「〃 ９月 三菱化学㈱が保有する三菱樹脂㈱の株式のすべてを株式の現物配当の方法により取得」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
@@ -1850,6 +1879,7 @@
   - 「主に、三菱ケミカル㈱におい て、コークス及び炭素材事業 の撤退を決定したことに 関連して、設備撤去費用」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「ム地上検証モデル試作評 価」の研究開発の一環とし て、㈱KDDI総合研究所、㈱アークエッジ ・スペース、㈱テ」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
 - 推移：
+  - 「The precision, repeatability, and material range of 3D printing have since improved, and 3D printing processes are considered viable as an industrial-scale production technology as of 2019.」（https://en.wikipedia.org/wiki/3D_printing）
   - 「第 21 期 自 2025年４月１日至 2026年３月31日」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「１ 【主要な経営指標等の推移】………………………………………………………………………………… ２」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「【提出日】 2026年６月22日」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
@@ -1864,7 +1894,6 @@
   - 「2020年３月 田辺三菱製薬㈱の株式を公開買付け及び売渡請求により取得し、同社を完全子会社化」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「2022年７月 当社の商号を三菱ケミカルグループ㈱に変更」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「2022年10月 当社の全額直接出資子会 社である三菱ケミカルホールディン グスアメリカ社及び三菱 ケミカルホ」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
-  - 「2023年４月 当社の全額直接出資子会社である㈱地球快適化インスティテュートを吸収合併により統合」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
 - 期間・審査：
   - 「その考え方に基づ き、2035年までの期間を対象とす る経営ビジョ ン「KAITEKI Vision」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
   - 「の見積りが変更された会計期間及び影響を受ける将来の会計期間において認識されます」（https://www.mcgc.com/ir/pdf/02679/02924.pdf）
@@ -1901,6 +1930,14 @@
   - 「5) 調査会社からお客様へ納品されます」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「お客様の御支払い条件が60日以上の場合は御相談ください」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
 - 金額の推移：
+  - 「製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）の合成ゼオライトY吸着剤市場：世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「2-ヘキシルデカノール市場：製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）― 世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）の亜鉛メチオニンキレート市場：世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「バニリン酸市場：製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）— 世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「エレクトロニクス市場におけるPUR接着剤：製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）― 世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）の海洋バイオ燃料市場：世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）の黒鉛用炭化タンタルコーティング市場：世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「グリホサート市場：製品タイプ、エンドユーザー、地域別（北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ）― 世界の業界分析、市場規模、シェア、成長、動向、および予測（2026年～2033年）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「この調査レポートは、金属積層造形産業の世界市場規模、地域別シェア、金属積層造形市場シェアを持つ競合企業、詳細な金属積層造形市場セグメント、市場動向、ビジネスチャンスなど、金属積層造形市場統計を提供し、金属積層造形産業で成功するために必要なあらゆるデータを提供する、The Business Research Companyの最新レポートシリーズの1つです」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「例えば、2022年11月に航空宇宙産業協会が報告したように、アメリカの航空宇宙・防衛産業は2021年に合計売上高で8,920億ドルを達成し、前年から2.1％増加した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「2022年9月に国際エネルギー機関（IEA）が報告したように、電気自動車の販売台数は2020年の300万台超から2021年には2倍の660万台に増加する」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
@@ -1908,25 +1945,24 @@
   - 「5.2.金属積層造形の世界歴史的市場規模および成長、2018年～2023年、金額（億ドル）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「5.3.金属積層造形の世界予測市場規模・成長率、2023年～2028年、2033年、金額（億ドル）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「世界の金属積層造形市場規模は、2024年には45.5億米ドルと評価され、2025年には53.4億米ドル、2033年には192.4億米ドルに達すると予測されており、予測期間（2025年～2033年）のCAGRは17.39%になると見込まれています」（https://www.marketresearch.co.jp/metal-additive-manufacturing-market/）
-  - 「航空宇宙、医療、歯科、自動車、学術産業などのさまざまな産業における新製品の使用と金属積層造形技術の受容の増加により、世界市場シェアは19.21%のCAGRで成長すると予測されています」（https://www.marketresearch.co.jp/metal-additive-manufacturing-market/）
-  - 「FAAによると、北米の航空宇宙産業におけるアディティブ・マニュファクチャリング技術の利用は劇的に増加しており、多くの企業が3Dプリントを生産プロセスに組み込んでいます」（https://www.marketresearch.co.jp/metal-additive-manufacturing-market/）
 - AM・3Dプリンタ：
-  - 「金属積層造形の世界市場レポート 2024年/The Business Research Company (TBRC)/調査レポート|市場調査レポートの依頼・購入」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属積層造形の世界市場レポート 2024年」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「Metal Additive Manufacturing Global Market Report 2024」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属3Dプリンティングとも呼ばれる金属積層造形では、コンピュータ支援設計（CAD）アプリケーションを使用するか、製品の3Dスキャンを生成することで、堅牢で複雑な部品を作成します」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属積層造形の主な種類には、選択的レーザー溶融（SLM）、電子ビーム溶融（EBM）、粉末床溶融、シートラミネーション、指向性エネルギー堆積法、バインダージェッティングなどがある」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「この調査レポートは、金属積層造形産業の世界市場規模、地域別シェア、金属積層造形市場シェアを持つ競合企業、詳細な金属積層造形市場セグメント、市場動向、ビジネスチャンスなど、金属積層造形市場統計を提供し、金属積層造形産業で成功するために必要なあらゆるデータを提供する、The Business Research Companyの最新レポートシリーズの1つです」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「この金属積層造形市場調査レポートは、業界の現在と将来のシナリオの詳細な分析により、必要なあらゆるものの完全な展望を提供します」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属積層造形市場規模は近年急速に成長しています」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属積層造形市場規模は、今後数年間で急成長が見込まれる」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「航空宇宙産業における金属積層造形技術の拡大は、今後の金属積層造形市場の成長を促進すると予測される」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「航空機、宇宙船、衛星、および関連部品の設計、開発、生産、運用、保守を包含する航空宇宙部門では、金属積層造形を利用して軽量部品を製造している」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「その結果、航空宇宙分野での金属積層造形技術の採用が、金属積層造形市場の需要を促進している」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「電気自動車に対する需要の高まりは、金属積層造形市場の成長を促進すると予想される」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「電気自動車は、搭載されたバッテリーパックを動力源とする1つまたは複数の電気モーターによって駆動され、オンデマンド生産を容易にし、複雑なサプライチェーンへの依存を軽減することで、金属積層造形の恩恵を受ける」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「したがって、電気自動車の需要増加が金属積層造形市場の成長の原動力となっている」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「Metal Additive Manufacturing Market Size, Share, Growth, 2034」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Glass Ceramics & Fibers」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Size, Share, Demand, Growth, Analysis Report, (2026-2034)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market is Segmented By Type (Powder Bed Fusion, Binder Jetting, Direct Energy Deposition, Bound Powder Extrusion, Others), By Component (Systems, Materials, Service and Parts), By End-User Industry (Aerospace, Automotive, Healthcare, Others) and By Region (North America, Europe, APAC, Middle East and Africa, LATAM).」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Size & Growth Analysis」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「The global metal additive manufacturing market size was valued at USD 5.34 billion in 2025 and is projected to grow from USD 6.27 billion in 2026 to USD 22.61 billion by 2034, registering a CAGR of 17.39% during the forecast period (2026–2034). North America dominated the metal additive manufacturing market with a share of 37.2% in 2025.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Key Takeaways」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「North America Market Share (2025)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Download a Free Sample」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Trends」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Dynamics」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Industrial tooling and mold manufacturing creates opportunities for metal additive manufacturing companies to serve automotive manufacturers, injection-molding companies, and industrial equipment producers.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal 3D printing」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Metal Additive Manufacturing Market Segmentation Analysis」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
 - 素材の内訳：
+  - 「PEEK, PEKK」（https://ampower.eu/reports/）
   - 「金属積層造形の世界市場レポート 2024年/The Business Research Company (TBRC)/調査レポート|市場調査レポートの依頼・購入」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「金属積層造形の世界市場レポート 2024年」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「金属3Dプリンティングとも呼ばれる金属積層造形では、コンピュータ支援設計（CAD）アプリケーションを使用するか、製品の3Dスキャンを生成することで、堅牢で複雑な部品を作成します」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
@@ -1941,27 +1977,26 @@
   - 「その結果、航空宇宙分野での金属積層造形技術の採用が、金属積層造形市場の需要を促進している」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「電気自動車に対する需要の高まりは、金属積層造形市場の成長を促進すると予想される」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「電気自動車は、搭載されたバッテリーパックを動力源とする1つまたは複数の電気モーターによって駆動され、オンデマンド生産を容易にし、複雑なサプライチェーンへの依存を軽減することで、金属積層造形の恩恵を受ける」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「したがって、電気自動車の需要増加が金属積層造形市場の成長の原動力となっている」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
 - 場面・目的：
   - 「電気自動車は、搭載されたバッテリーパックを動力源とする1つまたは複数の電気モーターによって駆動され、オンデマンド生産を容易にし、複雑なサプライチェーンへの依存を軽減することで、金属積層造形の恩恵を受ける」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「これには、サプライチェーンに沿った再販（サプライチェーンのさらに途中、または他の製品の一部としての再販）による収入は含まれない」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「「○○のサプライチェーンが知りたい」 など、お気軽にご相談ください」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
 - 推移：
-  - 「金属積層造形の世界市場レポート 2024年/The Business Research Company (TBRC)/調査レポート|市場調査レポートの依頼・購入」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「金属積層造形の世界市場レポート 2024年」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「Metal Additive Manufacturing Global Market Report 2024」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2024年2月14日」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2023年の46.4億ドルから2024年には53.6億ドルまで、年平均成長率（CAGR）15.5％で成長する」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「例えば、2022年11月に航空宇宙産業協会が報告したように、アメリカの航空宇宙・防衛産業は2021年に合計売上高で8,920億ドルを達成し、前年から2.1％増加した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「さらに、2021年の航空宇宙・防衛産業からの輸出は11.2％増の総額1004億ドルに達した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2022年9月に国際エネルギー機関（IEA）が報告したように、電気自動車の販売台数は2020年の300万台超から2021年には2倍の660万台に増加する」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「例えば、2022年11月、米国を拠点とする金属積層造形ソリューションのプロバイダーであるADDiTECは、完全自動化ロボット金属AMシステムであるAMRC-P（積層造形ロボットセル・ポータブル）を発表した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2022年11月、ノルウェーに本拠を置く保証とリスク管理の専門家であるDNV GLは、エネルギー産業のデジタル変革を支援することを目的とした新しいアディティブ・マニュファクチャリング・サービス仕様を発表した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2022年8月、米国の積層造形企業であるマークフォージドは、ヘガネスABからデジタルメタルを3,200万ドルで買収し、金属積層造形における地位を強化した」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「2023年の金属積層造形市場は北米が最大地域であった」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「5.2.金属積層造形の世界歴史的市場規模および成長、2018年～2023年、金額（億ドル）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「5.3.金属積層造形の世界予測市場規模・成長率、2023年～2028年、2033年、金額（億ドル）」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
-  - 「6.1.金属積層造形の世界市場、タイプ別セグメント、歴史的および予測、2018年～2023年、2023年～2028年、2033年、10億ドル」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
+  - 「Metal Additive Manufacturing Market Size, Share, Demand, Growth, Analysis Report, (2026-2034)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「October 22, 2026」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「The global metal additive manufacturing market size was valued at USD 5.34 billion in 2025 and is projected to grow from USD 6.27 billion in 2026 to USD 22.61 billion by 2034, registering a CAGR of 17.39% during the forecast period (2026–2034). North America dominated the metal additive manufacturing market with a share of 37.2% in 2025.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「2025 Market Size」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「2026 Market Size」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「2026–2034」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Market CAGR (2026–2034)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Largest Regional Market (2025)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「North America Market Share (2025)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Asia Pacific CAGR (2026–2034)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Market Share in 2025」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「20.2% (2026–2034)」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Powder bed fusion dominated the type segment with a share of 43.5% in 2025, due to its high precision and ability to manufacture complex metal components. Its suitability for aerospace, healthcare, and industrial applications supports its leading position in the market.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Systems dominated the component segment with a share of 46.3% in 2025, due to the essential role of metal 3D printing equipment in producing prototypes and functional components. Demand for precise, reliable, and efficient manufacturing systems supports the segment's leading position.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
+  - 「Aerospace dominated the end-user industry segment with a share of 39.7% in 2025, due to the need for lightweight components, complex geometries, and efficient material utilization. The technology supports the production of high-performance aircraft parts while reducing material waste and enabling greater design flexibility.」（https://straitsresearch.com/report/metal-additive-manufacturing-market）
 - 期間・審査：
   - 「予測期間中に予想される成長は、歯科産業の拡大、教育機関の成長、効率性の向上、コスト削減の重視の高まり、重量の最小化に対する注目の高まりに起因すると考えられる」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
   - 「予測期間に予想される主な動向には、3Dプリンティングの進歩、自動化とワークフローの合理化の統合、技術革新、製品革新などがある」（https://www.dri.co.jp/auto/report/tbrc/240214-metal-additive-manufacturing-global-market.html）
@@ -1977,48 +2012,74 @@
 
 ## 国内企業の3Dプリンタ導入率の推移（大企業・中小企業別）（Japan companies 3D printer adoption rate by company size trend）
 - 文脈：一次・調査・規模別
+- 件数の推移：
+  - 「国内法人における3Dプリンターの導入実態調査（2019年5月調査） ≪ プレスリリース | 株式会社ＭＭ総研」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「一方、100～999人の企業は「自社保有」が前回調査比1.5ポイント増の4.3％、1,000人以上の大企業の「自社保有」は前回調査比2.0ポイント増の5.1％となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「従業員規模が大きい企業ほど、自社に3Dプリンターを導入する傾向にある」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2．回答件数 ：34,776社」（https://www.m2ri.jp/release/detail.html?id=356）
+- 金額の推移：
+  - 「■ 2018年の国内3Dプリンター市場規模は330億円（前年比18.4％増）」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「調査を集計・分析したところ、2018年の国内3Dプリンター全体の市場規模は330億円（前年比18.4％増）となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2018年の国内市場規模は330億円」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「今回の調査において、2018年における国内3Dプリンター市場全体の規模は前年比18.4％増の330億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「セグメント別にみると、2018年の「デスクトップ3Dプリンター」は5.8億円、「産業3Dプリンター」は136.1億円で、「3Dプリント出力サービス」の実績は56.4億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2021年の市場規模は、2017年比2.4倍の673億円と予測する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年5月現在、デスクトップ3Dプリンターの利用率は4.0％と2018年1月の前回調査から0.7ポイント増加し、検討率は2.2％(前回調査比0.8ポイント減)となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「一方、産業3Dプリンターの利用率は3.5％と前回から0.4ポイント減少、検討率は2.0％(前回調査比1.1ポイント減)」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「デスクトップ3Dプリンターの導入・検討率を従業員規模別に見ると、1～99人の中小企業の利用率は減少」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「3Dプリントする造形物は、「試作品、試作型」(66.0％)のみ前回調査から2.5ポイント増加したが、「模型」が24.1％(16.1ポイント減)、「金型、治具」が16.6％(14.7ポイント減)という結果になった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「最終製品を造形する割合は7.2％と前回調査から8.6ポイント減少」（https://www.m2ri.jp/release/detail.html?id=356）
 - AM・3Dプリンタ：
-  - 「Japan 3D Printing Market Size, Share | Report 2026-2034」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan 3D Printing Market Size, Share, Trends and Forecast by Technology, Process, Material, Offering, Application, End User, and Region, 2026-2034」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan 3D Printing Market Size, Share, Trends & Forecast (2026-2034)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「The Japan 3D printing market grew from」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan's 3D printing market expanded from USD 0.90 Billion in 2020 to USD 2.02 Billion in 2025 and an estimated USD 2.48 Billion in 2026, anchored at USD 4.55 Billion in 2030, expected to reach USD 9.08 Billion by 2034. Metal additive manufacturing acquisitions and government-backed automation programs are reshaping Japan's precision-manufacturing economics above the historical baseline.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Electron beam melting grows fastest among technologies at an estimated ~21.2% CAGR (2026-2034), fueled by aerospace and medical-implant demand for high-strength metal parts. Digital light processing follows at ~19.5% CAGR, supported by rising jewelry and dental prototyping needs, while fused deposition modeling, the largest segment, grows at a steadier ~16.8% through 2034.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Metal AM expansion in aerospace, automotive gigacasting, and healthcare prosthetics」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan 3D Printing Market Overview」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Government Funding and METI-Backed Manufacturing Programs:」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan's government actively subsidizes additive-manufacturing adoption among SMEs, targeting complex components domestically via metal 3D printing by 2030, per industry funding announcements.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Automakers use 3D printing for rapid prototyping and lightweight component production, while aerospace suppliers increasingly qualify additive parts for turbine and structural applications, expanding Japan's ~17.60% CAGR base.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「The high cost of industrial 3D printers, specialized software, post-processing systems, and advanced printing materials limits adoption, particularly among small and medium-sized enterprises. Uncertain returns on investment and ongoing maintenance expenses can further delay purchasing decisions.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「A lack of uniform standards for materials, process validation, quality assurance, and part certification makes large-scale 3D printing difficult. Variations in equipment and production outcomes can reduce consistency, slowing adoption in regulated and high-volume industries.」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Metal AM Expansion in Automotive Gigacasting:」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「The integration of metal additive manufacturing with automotive gigacasting offers significant opportunities for producing complex mould inserts, conformal cooling channels, lightweight components, and customized tooling. Japan’s strong automotive manufacturing base can accelerate adoption by reducing tooling lead times, improving casting efficiency, and supporting rapid vehicle design innovation.」（https://www.imarcgroup.com/japan-3d-printing-market）
+  - 「国内法人における3Dプリンターの導入実態調査（2019年5月調査） ≪ プレスリリース | 株式会社ＭＭ総研」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「国内法人における3Dプリンターの導入実態調査（2019年5月調査）」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「■ 2018年の国内3Dプリンター市場規模は330億円（前年比18.4％増）」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「ＭＭ総研(東京都港区、所長・中島 洋)は6月17日、国内法人における3Dプリンターの導入実態に関する調査結果を発表した」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「国内法人の34,776人を対象にWebアンケートを実施し、回答者の中から、さらに3Dプリンター機器の導入または３Dプリント出力サービスの(※1)の利用について「決裁権がある」および「選定に関与する」、「利用・運用する」担当者600人を対象に詳細な調査を実施した」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「調査を集計・分析したところ、2018年の国内3Dプリンター全体の市場規模は330億円（前年比18.4％増）となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年5月現在、国内法人における「デスクトップ3Dプリンター」の導入率は4.0％で、「産業3Dプリンター」(※2)の導入率は3.5％だった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年は試験的に導入していた利用者が減り、3Dプリンターの特性やメリットを享受した企業等が本格運用に入るフェーズだと推察する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「※1 3Dプリント出力サービスとは、施設で3Dプリンター機器が借りられるセルフサービスや3Dデータを送るだけで出力企業が3Dプリンターで出力してくれるサービスを指す」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「※2 卓上型のものを「デスクトップ3Dプリンター」、卓上以外の大型のものを「産業3Dプリンター」と定義する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「今回の調査において、2018年における国内3Dプリンター市場全体の規模は前年比18.4％増の330億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「セグメント別にみると、2018年の「デスクトップ3Dプリンター」は5.8億円、「産業3Dプリンター」は136.1億円で、「3Dプリント出力サービス」の実績は56.4億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年5月現在、デスクトップ3Dプリンターの利用率は4.0％と2018年1月の前回調査から0.7ポイント増加し、検討率は2.2％(前回調査比0.8ポイント減)となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「一方、産業3Dプリンターの利用率は3.5％と前回から0.4ポイント減少、検討率は2.0％(前回調査比1.1ポイント減)」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「デスクトップ3Dプリンターの導入・検討率を従業員規模別に見ると、1～99人の中小企業の利用率は減少」（https://www.m2ri.jp/release/detail.html?id=356）
+- 場面・目的：
+  - 「試作品製造としての利用が多く6割に達する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「3Dプリントする造形物は、「試作品、試作型」(66.0％)のみ前回調査から2.5ポイント増加したが、「模型」が24.1％(16.1ポイント減)、「金型、治具」が16.6％(14.7ポイント減)という結果になった」（https://www.m2ri.jp/release/detail.html?id=356）
 - 推移：
-  - 「Japan 3D Printing Market Size, Share | Report 2026-2034」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan 3D Printing Market Size, Share, Trends and Forecast by Technology, Process, Material, Offering, Application, End User, and Region, 2026-2034」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「October 21, 2026」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「SR112026A9911」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Japan 3D Printing Market Size, Share, Trends & Forecast (2026-2034)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「in 2025 to」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「in 2026 and is projected to reach」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Base Year Market Size (2025)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Market Size (2026)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「CAGR (2026-2034)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「2020-2025」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「2026-2034」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Fused Deposition Modeling – 26.8% share (2025)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Printer – 37.4% share (2025)」（https://www.imarcgroup.com/japan-3d-printing-market）
-  - 「Kanto Region - 34.1% share (2025)」（https://www.imarcgroup.com/japan-3d-printing-market）
-- 件数の推移：記載なし（読んだ24頁・検索11回）
-- 金額の推移：記載なし（読んだ24頁・検索11回）
+  - 「国内法人における3Dプリンターの導入実態調査（2019年5月調査） ≪ プレスリリース | 株式会社ＭＭ総研」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「国内法人における3Dプリンターの導入実態調査（2019年5月調査）」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年06月17日」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「■ 2018年の国内3Dプリンター市場規模は330億円（前年比18.4％増）」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「■ 導入率の伸びは鈍化、メリットを得た利用者が本格運用を開始」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「調査を集計・分析したところ、2018年の国内3Dプリンター全体の市場規模は330億円（前年比18.4％増）となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年5月現在、国内法人における「デスクトップ3Dプリンター」の導入率は4.0％で、「産業3Dプリンター」(※2)の導入率は3.5％だった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年は試験的に導入していた利用者が減り、3Dプリンターの特性やメリットを享受した企業等が本格運用に入るフェーズだと推察する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2018年の国内市場規模は330億円」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「今回の調査において、2018年における国内3Dプリンター市場全体の規模は前年比18.4％増の330億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「セグメント別にみると、2018年の「デスクトップ3Dプリンター」は5.8億円、「産業3Dプリンター」は136.1億円で、「3Dプリント出力サービス」の実績は56.4億円となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2021年の市場規模は、2017年比2.4倍の673億円と予測する」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「導入率の伸びは鈍化、メリットを得た利用者が本格運用を開始」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年5月現在、デスクトップ3Dプリンターの利用率は4.0％と2018年1月の前回調査から0.7ポイント増加し、検討率は2.2％(前回調査比0.8ポイント減)となった」（https://www.m2ri.jp/release/detail.html?id=356）
+  - 「2019年は試験的に導入していた利用者が減り、3Dプリンターの特性やメリットを享受した企業等が本格運用に入るフェーズであると推察する」（https://www.m2ri.jp/release/detail.html?id=356）
+- 期間・審査：
+  - 「4．調査期間 ：2019年5月23日～5月24日」（https://www.m2ri.jp/release/detail.html?id=356）
 - 素材の内訳：記載なし（読んだ24頁・検索11回）
-- 場面・目的：記載なし（読んだ24頁・検索11回）
-- 期間・審査：記載なし（読んだ24頁・検索11回）
 - 主体：記載なし（読んだ24頁・検索11回）
 
 ## リンカーズの技術探索件数・成約率の推移（Linkers technology search number of projects close rate by year）
 - 文脈：上場企業IR・場面②
 - 件数の推移：
+  - 「2017年 2月 本社オフィスを東京都中央区日本橋本町に移転」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「2020年11月 本社オフィスを東京都文京区後楽に移転」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「2021年 2月 事業会社向けマッチングシステム「Linkers for Business」の提供を開始」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「2024年 8月 リサーチ事業を分社化し、株式会社リンカーズOI研究所を連結子会社として設立」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「©2025 リンカーズ株式会社 5」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「©2025 リンカーズ株式会社 6」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「◼ SaaS型マッチングシステムが新たに1機関に導入され、累計導入機関数が46機関（前年同期38機関）となり、ストック」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「©2025 リンカーズ株式会社 7」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
   - 「01 ミッション・会社概要」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「2011年 9月 Disty株式会社設立」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「2015年 4月 社名をリンカーズ株式会社に変更」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
@@ -2026,30 +2087,22 @@
   - 「2020年11月 本社オフィスを東京都文京区後楽に移転」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「2021年 2月 事業会社向けマッチングシステム「Linkers for Business」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「2024年７月期第３四半期累計業績」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 売上高は、前年同期比では約20％、第3四半期累計比では約12％の減収で着地」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 販管費全体では前年同期比で約21％増となったものの、概ね人件費やシステム関連経費等の重点施策への投資であり、」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 業容拡大による採用強化や従業員賞与原資の増加などもあり、人件費については前年同期比で約20％増」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「マッチングデータ 約1,900件**」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「登録数 約20,000社」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「※赤字で示した数字は、2024年4月時点の累計」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 探索・マッチングサービス（Linkers Sourcing/Linkers Marketing）の案件数は、前年同期比で約30％減」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「なった国内探索案件数は前年同期比で約55％減とペースダウン」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
 - 金額の推移：
-  - 「245百万円（2024年4月末日現在）」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 売上高全体は、前年同期比で約12％の減収」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「管費が増加したことから、経常利益は前年同期比で△184百万円で着地」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「△ 155百万円」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「経常利益 △ 65百万円 前年同期比 △ 184百万円」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「四半期純利益 △ 48百万円 前年同期比 △ 144百万円」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「売上高 1,104百万円 前年同期比」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「マッチングサービス 223 百万円 △11.8 %」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「リサーチサービス 348 百万円 △24.3 % 当期においては、今後の事業拡大を目的とした体」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「Trading 142 百万円 △14.1 % サービスとしての利益率が低いため、当期以降は」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「システム 322 百万円」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「(287 百万円)」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 売上高は、前年同期比では約20％、第3四半期累計比では約12％の減収で着地」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 業容拡大による採用強化や従業員賞与原資の増加などもあり、人件費については前年同期比で約20％増」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「• 自社運営マッチングサービス全体の売上高は、前年同期比で約23％減、自治体関連の案件減少等もあり、「Linkers」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
+  - 「 売上高全体は、前年比で約7％の減収となるものの、「Linkers Trading」の主力商材の取扱いを終了したことに起因するも」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「前年同期比 △234百万円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「△4.5億円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「13.6億円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「333百万円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「583百万円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「223百万円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「220百万円」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「当該商材に係る売上を控除した場合の売上高は、前期比で約4％の増収に」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「 SaaS型マッチングシステムの売上高へのシェアは年々向上し、当期末においては約43％を占めており、ストック収益の」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「ものであり、当該商材に係る売上を控除した場合の売上高は、前年同期比で約4％の増収」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「資 本 金 249百万円（2025年1月末日現在）」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「◼ 売上高全体は、前年同期比で約8％の減収となるものの、「Linkers Trading」の主力商材の取扱いを終了したことによる」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「前年同期比 △119百万円」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
+  - 「△2.7億円」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
 - AM・3Dプリンタ：
   - 「Combined Linkers' team experience, years」（https://linkersconnect.com/）
   - 「Free Ideas To Use. Gamify Corporate Values!」（https://linkersconnect.com/）
@@ -2059,6 +2112,10 @@
   - 「Welcome to The Developers’ Side of The Linkers! Hi! My name is Michael Yegorov, I’m…」（https://linkersconnect.com/）
   - 「Why a manager should follow the example of rebellious art?」（https://linkersconnect.com/）
 - 素材の内訳：
+  - 「白銅、半導体製造装置向けの販売が伸長 中間期の連結売上高・経常利益は過去最高、年間配当予想を引き上げ」（https://finance.logmi.jp/articles/378543）
+  - 「白銅、半導体製造装置向けの販売が伸長 中間期の連結売上高・経常利益は過去最高、年間配当予想を引き上げ」（https://finance.logmi.jp/articles/379315）
+  - 「 前期末をもって、「Linkers Trading」での主⼒商材であるリサイクルアルミニウムの取扱いを終了」（https://tdnet-pdf.kabutan.jp/20250612/140120250612588140.pdf）
+  - 「 前期末で、「Linkers Trading」での主力商材であるリサイクルアルミニウムの取扱いを終了」（https://www2.jpx.co.jp/disc/51310/140120250912557177.pdf）
   - 「• 国内企業からの依頼で自社運営マッチングサービスを利用し、海外のリサイクルアルミサプライヤーを繋ぐ商流介在*を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「医療機器用樹脂成型 インフラ点検向け非破壊検査技術 自動会計機能付ショッピングカート 導電性繊維のサプライヤー」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「 前期末で、「Linkers Trading」での主力商材であるリサイクルアルミニウムの取扱いを終了」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
@@ -2068,6 +2125,11 @@
   - 「• 国内企業からの依頼で自社運営マッチングサービスを利用し、海外のリサイクルアルミサプライヤーを繋ぐ商流介在を開始*」（http://ke.kabupro.jp/tsp/20221214/140120221213577764.pdf）
   - 「医療機器用樹脂成型 インフラ点検向け非破壊検査技術 自動会計機能付ショッピングカート 導電性繊維のサプライヤー」（http://ke.kabupro.jp/tsp/20221214/140120221213577764.pdf）
 - 場面・目的：
+  - 「川上・川中・川下と、サプライチェーン自体が全世界とつながっています」（https://finance.logmi.jp/articles/378543）
+  - 「ものづくりのマッチングは川上、川中、川下までサプライチェーンが全世界とつながっています」（https://finance.logmi.jp/articles/378543）
+  - 「リンカーズ（5131、東証グロース）は、製造業の研究開発、新規事業、販路開拓を支える技術マッチング企業です」（https://note.com/okko_fil/n/n1b74249f5ed6）
+  - 「 世界の技術動向情報を提供、新規事業やマーケティングの研究/技術パートナーの探索、技術ベンチマーク調査」（https://www2.jpx.co.jp/disc/51310/140120250912557177.pdf）
+  - 「標値として開示を行うことで、従来の「SaaS型マッチングシステム」の量的拡大を示す代替指標とするため、本項に係る開示は終了する」（https://www2.jpx.co.jp/disc/51310/140120250912557177.pdf）
   - 「• 新規事業やマーケティングの研究/技術パートナーの探索、技術ベンチマーク調査」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「研究・技術パートナーの探索、新規事業やR&Dのテーマ検討など、企業が抱える様々な課題、情報の取得困難性に対して、技術専門性のあるリサーチャーがアウトプットを提供します」（https://finance.biggo.jp/news/jpx_tdnet_140120260911535164）
   - 「◼世界の技術動向、新規事業・R&Dテーマ、研究・技術パートナー等について、顧客の目的に応じた技術情報を提供」（https://finance.biggo.jp/news/jpx_tdnet_140120260911535164）
@@ -2078,28 +2140,31 @@
   - 「優先配分すべき領域ではないと判断し、当該領域におけるサービス提供及び新規事業開発を停止」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
   - 「今後は、既存事業の収益力向上、及び「Linkers TX」等の重点領域への経営資源の集中を優先することから、当該領域におけるサービス提供及び新規事業」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
   - 「 世界の技術動向情報を提供、新規事業やマーケティングの研究/技術パートナーの探索、技術ベンチマーク調査」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
-  - 「標値として開示を行うことで、従来の「SaaS型マッチングシステム」の量的拡大を示す代替指標とするため、本項に係る開示は終了する」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
-  - 「研究開発、新規事業開発等において必要となる技術情報や関連企業を効率的に探索・整理し、外部パートナー候補との接点創出までを支援することで、企業の研究開発及び事業化に係る業務の効率化を図っております」（https://kitaishihon.com/company/5131/business）
-  - 「当社が蓄積してきた技術情報や企業データ等をAI等により検索・整理することで、研究開発や新規事業開発に必要な情報収集及び候補企業の探索を効率的に行うことができます」（https://kitaishihon.com/company/5131/business）
-  - 「これにより、システムの導入にとどまらず、研究開発や新規事業開発の業務プロセスにおける継続的な活用を促進しております」（https://kitaishihon.com/company/5131/business）
-  - 「「Linkers Research」は、企業の新規事業、研究開発及び事業戦略等に関する意思決定を支援するため、世界の技術動向、研究・技術パートナーの探索、新規事業・R＆D（注８）のテーマ、市場・競合環境等について、顧客の目的に応じた調査・分析を行い、その結果をレポート等として提供するリサーチサービスであります」（https://kitaishihon.com/company/5131/business）
 - 推移：
-  - 「02 2024年７月期 第３四半期業績サマリー」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「03 2024年７月期 通期業績予想」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「従業員数 86名（2024年4月末日現在）」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「245百万円（2024年4月末日現在）」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2013年10月 技術探索サービス「eEXPOソーシング（現 Linkers Sourcing）」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2015年 4月 社名をリンカーズ株式会社に変更」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2017年 2月 本社オフィスを東京都中央区日本橋本町に移転」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2017年 6月 グローバル技術リサーチサービス「Linkers Research」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2018年 1月 金融機関向けマッチングシステム「Linkers for BANK」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2018年 3月 ISMSの国際規格である「JIS Q 27001:2014 (ISO/IEC 27001:2013)」を取得」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2018年12月 プライバシーマークの日本産業規格である「JIS Q 15001:2006」を取得」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2019年 6月 用途開拓サービス「Linkers Marketing」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2020年 6月 調達支援サービス「Linkers Trading」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2020年 7月 サービスプロモーション支援サービス「TechMesse Academy」の提供を開始」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
-  - 「2020年11月 本社オフィスを東京都文京区後楽に移転」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
+  - 「２. 2026年7月期 決算概要」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「※2026年4月に提供を開始した「Linkers TX」については、PoC期間（2025年10月～2026年3月）については、「その他サービス」に、」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「2026年4月以降は「自社運営マッチングサービス」に計上」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「◼ 過年度に売上高への影響が大きかった「Linkers Trading（以下、LT）」の主力商材に係る売上を控除し、継続事業ベースで売上高の」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「◼ LT控除後の売上高は、2025年7月期以降、13.5億円前後の水準を確保」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「2023/7期 2024/7期 2025/7期 2026/7期」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「※2 2024年8月～2026年7月の利⽤実態」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「各種サービスのKPI推移_探索・マッチングサービス」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「*2025年9月12日公表の「事業計画及び成長可能性に関する事項」の目標値との差異」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「各種サービスのKPI推移_SaaS型マッチングサービス」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「◼ 既存機関の解約により、期末の累計導入機関数は49機関となったものの、既存導入機関からのストック収益は安定的に推移」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「各種サービスのKPI推移_リサーチサービス」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
+  - 「2025年9月12日」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「02 2025年7月期決算概況」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
+  - 「2リンカーズ株式会社©2025」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
 - 期間・審査：
+  - 「* 営業活動を独力で遂行できる人員数を指し、入社後7か月目から1名としてカウントしております」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251212518948.pdf）
+  - 「** 営業部門に所属する全従業員数となり、育成期間中の社員も含めた総数を指しております」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251212518948.pdf）
+  - 「※2026年7月期は、2025年8月～2025年10月（3ヶ月間）のみの発生数にて算出」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251212518948.pdf）
+  - 「※2026年7月期の算出期間における前年同期の実績」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251212518948.pdf）
+  - 「我々はM&Aの前工程はマッチングであると考えており、数ヶ月かけて、試験的に複数案件でM&Aの運用を行ってきました」（https://finance.logmi.jp/articles/378543）
+  - 「直近数ヶ月で試験的な運用をM&Aで行ってきました」（https://finance.logmi.jp/articles/378543）
+  - 「※2025年7⽉期の算出期間における」（https://tdnet-pdf.kabutan.jp/20250612/140120250612588140.pdf）
+  - 「** 2025/7期にリサーチ売上の計上があった顧客のうち、3期間（2021/7期～」（https://www2.jpx.co.jp/disc/51310/140120250912557177.pdf）
   - 「前年同期比では約33%減となるものの、同累計期間比では約14％減に留まり、計画を上回って進捗」（https://www2.jpx.co.jp/disc/51310/140120240613527711.pdf）
   - 「※2026年4月に提供を開始した「Linkers TX」については、PoC期間（2025年10月～2026年3月）については、「その他サービス」に、2026年4月以降は「自社運営マッチングサービス」に計上」（https://finance.biggo.jp/news/jpx_tdnet_140120260911535164）
   - 「** 2026/7期にリサーチ売上の計上があった顧客のうち、3期間（2022/7期～2025/7期）の受注回数」（https://finance.biggo.jp/news/jpx_tdnet_140120260911535164）
@@ -2107,52 +2172,48 @@
   - 「** 2026/7期にリサーチ売上の計上があった顧客のうち、3期間」（https://search.sbisec.co.jp/v2/popwin/info/home/seminar/home_seminar_briefing_261027_linkers_02.pdf）
   - 「** 2025/7期にリサーチ売上の計上があった顧客のうち、3期間（2021/7期～」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250912/20250912557177.pdf）
   - 「※2025年7月期は、2024年8月～2025年1月（6ヶ月間）のみの発生数にて算出」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
-  - 「※2025年7月期の算出期間における」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20250314_archive/f81dso/140120250314594104.pdf）
-  - 「また、「Linkers TX」は、サービス利用開始後、月額利用料が契約期間に従って継続的に収益として発生するとともに、システム上で提供するレポートについては、顧客による成果物の検収時に収益が発生いたします」（https://kitaishihon.com/company/5131/business）
-  - 「また、「LFB」は、導入機関との間で、システム導入時に①導入支援料が、サービス利用開始後は②月額利用料が契約期間に従って継続的に収益として発生いたします」（https://kitaishihon.com/company/5131/business）
-  - 「しかしながら、新たに採用した営業人員の戦力化には一定の期間を要したことに加え、新規顧客における検討プロセスの長期化等の影響もあり、当連結会計年度においては、営業体制強化による売上回復効果を十分に発現させるには至りませんでした」（https://kitaishihon.com/company/5131/business）
-  - 「モックアップはほぼ出来上がっており、募集要項を記載してからロングリストが出来上がるまで、従来では1ヶ月かかるところが、今は最短5分程度でできる状態です」（https://finance.logmi.jp/articles/379315）
-  - 「つまり今、探索対象物が非常に明確でたくさんの情報を入力でき、マッチングするまで数ヶ月から半年ぐらい待てることに加え、1つの案件について100万円から300万円程度まで投資できるセグメントを対象としています」（https://finance.logmi.jp/articles/379315）
-  - 「すなわち、少ない情報で短期間に大手企業にアイデアを提供できるサービスになるため、広い市場にどんどん入り込んでいけると思っています」（https://finance.logmi.jp/articles/379315）
-  - 「まず、SaaS型マッチングシステムに関しては、導入の期間が下半期に固まっているところもあり、今は明確にお答えできないものの、今期も前期比で大きな伸びを予定しています」（https://finance.logmi.jp/articles/379315）
 - 主体：
   - 「２．令和５年12月25日 内閣府経済社会総合研究所 国民経済計算部『2022年度（令和４年度）国民経済計算年次推計』」（https://kitaishihon.com/company/5131/business）
 
 ## JMC・SOLIZEなど国内AM受託大手の受託売上の推移（JMC SOLIZE 3D printing service revenue trend）
 - 文脈：上場企業IR
 - 件数の推移：
-  - 「SOLIZE Holdings（5871）の財務情報ならログミーFinance SOLIZE HD、上期は売上高・売上総利益が過去最高 持株会社体制へ移行し中長期目標の実現を目指す - ログミーファイナンス」（https://finance.logmi.jp/articles/382498）
-  - 「ただいまより、SOLIZE Holdings株式会社の2025年12月期第2四半期決算説明会を始めます」（https://finance.logmi.jp/articles/382498）
-  - 「当社は1990年に設立されました」（https://finance.logmi.jp/articles/382498）
-  - 「グループ会社としては、中核会社を新たに設立したことに加え、海外ではインド、アメリカ、中国、タイ、カナダの5地域に進出しています」（https://finance.logmi.jp/articles/382498）
-  - 「当社は2010年代には約160億円から170億円の売上高を維持していましたが、2020年には新型コロナウイルスの影響で一時的に約15パーセント減少しました」（https://finance.logmi.jp/articles/382498）
-  - 「ものづくりのデジタル化、現在でいうDXが90年代初頭から始まった中で、当社はその黎明期からエンジニアリングサービスおよびマニュファクチュアリングサービスを実践してきました」（https://finance.logmi.jp/articles/382498）
-  - 「昨今、自動車メーカー各社も「100年に一度の転換期」として、ハードウェア中心の研究開発からソフトウェア中心へと大幅な開発リソースのシフトを進めています」（https://finance.logmi.jp/articles/382498）
-  - 「さらに、2020年以降、当社は一定の投資を行い、これまでものづくりの設計、解析、生産準備を中心に業務を展開してきましたが、上流工程として、お客さまのPoC（概念実証）を早めるというニーズに対し3Dプリンターが非常に適しており、これまでお客さまの聖域であった研究開発領域にも入る機会が増えています」（https://finance.logmi.jp/articles/382498）
-  - 「また、下流工程では、これまで試作品製造を中心としていた当社ですが、3Dプリンティングの性能や品質が向上したことで、少量量産工程まで進出できています」（https://finance.logmi.jp/articles/382498）
-  - 「まず、当社はこの7月に、中長期目標を達成するため、新たに持株会社体制に移行しSOLIZE株式会社からSOLIZE Holdings株式会社へと商号変更しました」（https://finance.logmi.jp/articles/382498）
-  - 「そして、3つの中核事業会社であるSOLIZE PARTNERS、SOLIZE Ureka Technology、および＋81に分社化し、事業展開を進めています」（https://finance.logmi.jp/articles/382498）
-  - 「2つ目の事業会社であるSOLIZE Ureka Technologyについてです」（https://finance.logmi.jp/articles/382498）
-  - 「中核事業会社:＋81株式会社」（https://finance.logmi.jp/articles/382498）
-  - 「最後に＋81という会社についてです」（https://finance.logmi.jp/articles/382498）
-  - 「6. Appendix 1：会社概要」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
+  - 「SOLIZE（5871）の財務情報ならログミーFinance【QAあり】SOLIZE、2Q連結累計期間の売上高は過去最高額を記録 大手自動車メーカーの設計開発の旺盛な需要が牽引 - ログミーファイナンス」（https://finance.logmi.jp/articles/380131）
+  - 「SOLIZE株式会社 2024年12月期 第2四半期決算説明会」（https://finance.logmi.jp/articles/380131）
+  - 「当社は1990年に設立し、今年で創業35年目を迎えます」（https://finance.logmi.jp/articles/380131）
+  - 「社員数は、今年4月に新卒が100名以上入社し、現在は2,000名を超える規模となっています」（https://finance.logmi.jp/articles/380131）
+  - 「海外拠点は、アメリカ、インド、中国の3ヶ所にグループ会社があります」（https://finance.logmi.jp/articles/380131）
+  - 「2012年末に民事再生手続きが終結、完済したことを機に、現在の社名へと変更しています」（https://finance.logmi.jp/articles/380131）
+  - 「2020年に私が社長となり、新型コロナウイルスによる感染症が拡大する中、再度成長を加速するために、国内3法人を統合し、今の状況となりました」（https://finance.logmi.jp/articles/380131）
+  - 「まさに、ものづくりのデジタル化の黎明期、2Dから3Dに変わるタイミングに、当社は3D CADの教育をスタートしました」（https://finance.logmi.jp/articles/380131）
+  - 「そして、3Dプリンターの販売や、3Dプリンターを使った自社での製品の試作部品の販売等を始め、マニュファクチュアリングサービスをスタートさせました」（https://finance.logmi.jp/articles/380131）
+  - 「当社のビジネスモデルは、創業以来のエンジニアリングサービス、マニュファクチュアリングサービス、そして2000年代から開始したコンサルティングサービスです」（https://finance.logmi.jp/articles/380131）
+  - 「当社の3つの事業の特長を、スライドに1ページずつまとめました」（https://finance.logmi.jp/articles/380131）
+  - 「当社の主力事業はエンジニアリングサービスで、実質的には全体の7割を占めています」（https://finance.logmi.jp/articles/380131）
+  - 「当社は日本に初めて3Dプリンターを持ってきました」（https://finance.logmi.jp/articles/380131）
+  - 「代表的な例を1つお話しすると、当社は昨年、トヨタ自動車さまのブランド「LEXUS」で、国内で初めて純正オプションパーツとして3Dプリンティングによる部品の少量量産を実施しました」（https://finance.logmi.jp/articles/380131）
+  - 「2000年以降、ものづくりのデジタル化が進む中で、当社はいち早く独自のメソドロジーを開発しました」（https://finance.logmi.jp/articles/380131）
 - 金額の推移：
+  - 「SOLIZE（5871）の財務情報ならログミーFinance【QAあり】SOLIZE、2Q連結累計期間の売上高は過去最高額を記録 大手自動車メーカーの設計開発の旺盛な需要が牽引 - ログミーファイナンス」（https://finance.logmi.jp/articles/380131）
+  - 「そして、2023年12月期の業績は売上高が200億8,100万円、経常利益が8億7,600万円となっています」（https://finance.logmi.jp/articles/380131）
+  - 「お客さまからの引き合いは、おかげさまで非常に多く、売上高は2期連続となる50億円を達成しました」（https://finance.logmi.jp/articles/380131）
+  - 「上期の売上高は107億4,700万円と、過去最高額です」（https://finance.logmi.jp/articles/380131）
+  - 「そのため、ある程度の支出が発生しましたが、営業利益は8,800万円となりました」（https://finance.logmi.jp/articles/380131）
+  - 「季節性について、2023年12月期の売上高は上期が47パーセント、下期が53パーセント、営業利益は上期が20パーセント、下期が80パーセントと、下期偏重になっています」（https://finance.logmi.jp/articles/380131）
+  - 「売上高は前年同期比13.6パーセント増の107億4,700万円と、非常によいかたちで成長を遂げています」（https://finance.logmi.jp/articles/380131）
+  - 「主な増減要因として、2024年2月の上場に伴い、流動資産が増加したことがあります」（https://finance.logmi.jp/articles/380131）
+  - 「通期の修正予想について、売上高は若干下がり、227億3,900万円です」（https://finance.logmi.jp/articles/380131）
+  - 「営業利益は、前回発表予想の9億7,700万円から、今回修正予想は3億5,000万円と、64.2パーセントの減少です」（https://finance.logmi.jp/articles/380131）
+  - 「2021年以降、売上高は毎年2桁以上成長し、粗利率も改善しています」（https://finance.logmi.jp/articles/380131）
+  - 「スライドに記載の中島氏が、過去の投資会社での経験や、約1,000億円規模のホールディングス会社でのCOOの経験を踏まえてジョインしています」（https://finance.logmi.jp/articles/380131）
+  - 「フリュー、クレーンゲーム景品と海外物販が好調で通期売上高予想を上方修正 自己株式30億円取得の決定」（https://finance.logmi.jp/articles/380131）
+  - 「マネジメントソリューションズ、3Q売上高は四半期で過去最高 AI普及で需要拡大のPMO事業に経営資源集中 「国策・防衛」「AIデータセンター」関連好調」（https://finance.logmi.jp/articles/380131）
   - 「SOLIZE Holdings（5871）の財務情報ならログミーFinance SOLIZE HD、上期は売上高・売上総利益が過去最高 持株会社体制へ移行し中長期目標の実現を目指す - ログミーファイナンス」（https://finance.logmi.jp/articles/382498）
-  - 「売上高推移（2017年~2024年）」（https://finance.logmi.jp/articles/382498）
-  - 「当社は2010年代には約160億円から170億円の売上高を維持していましたが、2020年には新型コロナウイルスの影響で一時的に約15パーセント減少しました」（https://finance.logmi.jp/articles/382498）
-  - 「そのような取り組みを重ねることで、2023年の200億円の売上高に対し、中期で2027年には倍の400億円、さらに2033年には1,000億円の売上高を目指しています」（https://finance.logmi.jp/articles/382498）
-  - 「加えて、2020年以降は売上高の約5パーセントを新規事業へ投資しています」（https://finance.logmi.jp/articles/382498）
-  - 「売上高は上期で122億2,600万円と過去最高を記録しました」（https://finance.logmi.jp/articles/382498）
-  - 「売上総利益も32億1,300万円となり、こちらも過去最高です」（https://finance.logmi.jp/articles/382498）
-  - 「一方で営業利益については、今年2月にお伝えしたように、昨年下期から進めている投資を加速させたことにより販管費が増加し、結果として営業利益は4億3,100万円の損失、中間純利益は2億5,200万円の損失となっています」（https://finance.logmi.jp/articles/382498）
-  - 「これらグローバル展開に向けた追加の費用が発生した結果、上期の営業利益は4億3,100万円の損失となっています」（https://finance.logmi.jp/articles/382498）
-  - 「期初に公表した売上高270億円、営業利益は微増の5億円で、最終着地は変わらないものと想定しています」（https://finance.logmi.jp/articles/382498）
-  - 「SOLIZE、売上高・売上総利益は過去最高を達成 アジア・北米に2拠点を設立 M&A戦略とグローバル展開で成長加速狙う」（https://finance.logmi.jp/articles/382498）
-  - 「川崎汽船、通期経常利益を上方修正 新中計発表で31年度ROE15％以上・当期純利益2,100億円プラスアルファを目指す」（https://finance.logmi.jp/articles/382498）
-  - 「BASE、3Q累計売上高YoY34％増・売上総利益48.5％増 グループの非連続な成長の実現に向け、SBIHDとの資本業務提携契約を締結」（https://finance.logmi.jp/articles/382498）
-  - 「提供価値の拡大を推進し、2027年に売上高400億円、2033年に売上高1,000億円を目標とする」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「• 2027年売上高400億円、2033年売上高1,000億円を達成するための基盤となる持株会社体制への移行にかかる費用については、当初」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
 - AM・3Dプリンタ：
+  - 「そして、3Dプリンターの販売や、3Dプリンターを使った自社での製品の試作部品の販売等を始め、マニュファクチュアリングサービスをスタートさせました」（https://finance.logmi.jp/articles/380131）
+  - 「当社は日本に初めて3Dプリンターを持ってきました」（https://finance.logmi.jp/articles/380131）
+  - 「さらに、3Dプリンターの保有台数も、日本でトップクラスを誇っています」（https://finance.logmi.jp/articles/380131）
+  - 「さらには、「LEXUS」に初めて採用された少量量産部品など、我々が進出している3Dプリンターによる量産の領域です」（https://finance.logmi.jp/articles/380131）
   - 「さらに、2020年以降、当社は一定の投資を行い、これまでものづくりの設計、解析、生産準備を中心に業務を展開してきましたが、上流工程として、お客さまのPoC（概念実証）を早めるというニーズに対し3Dプリンターが非常に適しており、これまでお客さまの聖域であった研究開発領域にも入る機会が増えています」（https://finance.logmi.jp/articles/382498）
   - 「また、下流工程では、これまで試作品製造を中心としていた当社ですが、3Dプリンティングの性能や品質が向上したことで、少量量産工程まで進出できています」（https://finance.logmi.jp/articles/382498）
   - 「のれん、3Dプリンター等減価償却費増加 等」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
@@ -2164,13 +2225,11 @@
   - 「デジタルエンジニアリング開発支援 3Dプリンター パーツ製造」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「ス、ソフトウェア開発サービス、及び試作品・3Dプリンターの販売の分野における売上高は、前年同期と比べて引」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「3Dプリンター パーツ製造導入事例」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「3Dプリンターによる試作部品、」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「3Dプリンター装置販売・保守」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「3Dプリンター装置・部品・材料の」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「将来の競争力強化に向けた変革活動実行開発力増大派遣エンジニア数、試作部品外部委託増加エンジニア派遣、試作部品受注」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
 - 素材の内訳：
+  - 「白銅、半導体製造装置向けの販売が伸長 中間期の連結売上高・経常利益は過去最高、年間配当予想を引き上げ」（https://finance.logmi.jp/articles/380131）
   - 「• PEEK、PEKK、PEI、PPS など多くのスーパーエンプラ材料での」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
 - 場面・目的：
+  - 「そして、3Dプリンターの販売や、3Dプリンターを使った自社での製品の試作部品の販売等を始め、マニュファクチュアリングサービスをスタートさせました」（https://finance.logmi.jp/articles/380131）
   - 「また、下流工程では、これまで試作品製造を中心としていた当社ですが、3Dプリンティングの性能や品質が向上したことで、少量量産工程まで進出できています」（https://finance.logmi.jp/articles/382498）
   - 「加えて、2020年以降は売上高の約5パーセントを新規事業へ投資しています」（https://finance.logmi.jp/articles/382498）
   - 「それぞれの中核ビジネスがしっかりと収益の核となるビジネスを持ち、そこで得た収益を新規事業に投資することで、成長を一気に加速させていきます」（https://finance.logmi.jp/articles/382498）
@@ -2185,25 +2244,25 @@
   - 「3Dプリンターによる試作品製作」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「ト試作・最終製品製作事業、3Dプ」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「3Dプリント試作・最終製品製作」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-  - 「事業内容 社会・産業課題の解決に向けた新規事業の開発及び運営」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
 - 推移：
-  - 「SOLIZE Holdings（5871）の財務情報ならログミーFinance SOLIZE HD、上期は売上高・売上総利益が過去最高 持株会社体制へ移行し中長期目標の実現を目指す - ログミーファイナンス」（https://finance.logmi.jp/articles/382498）
-  - 「2025年12月期第2四半期決算説明」（https://finance.logmi.jp/articles/382498）
-  - 「ただいまより、SOLIZE Holdings株式会社の2025年12月期第2四半期決算説明会を始めます」（https://finance.logmi.jp/articles/382498）
-  - 「売上高推移（2017年~2024年）」（https://finance.logmi.jp/articles/382498）
-  - 「当社は2010年代には約160億円から170億円の売上高を維持していましたが、2020年には新型コロナウイルスの影響で一時的に約15パーセント減少しました」（https://finance.logmi.jp/articles/382498）
-  - 「さらに、2020年以降、当社は一定の投資を行い、これまでものづくりの設計、解析、生産準備を中心に業務を展開してきましたが、上流工程として、お客さまのPoC（概念実証）を早めるというニーズに対し3Dプリンターが非常に適しており、これまでお客さまの聖域であった研究開発領域にも入る機会が増えています」（https://finance.logmi.jp/articles/382498）
-  - 「このように工程の上流と下流の両方に展開を広げるとともに、これまではハードウェア中心だった事業領域を、2020年以降、ソフトウェア領域、さらにはサイバーセキュリティのデジタルリスク領域へと拡大させ、成長を続けています」（https://finance.logmi.jp/articles/382498）
-  - 「そのような取り組みを重ねることで、2023年の200億円の売上高に対し、中期で2027年には倍の400億円、さらに2033年には1,000億円の売上高を目指しています」（https://finance.logmi.jp/articles/382498）
-  - 「加えて、2020年以降は売上高の約5パーセントを新規事業へ投資しています」（https://finance.logmi.jp/articles/382498）
-  - 「その結果、新しいビジネス領域として、ソフトウェアやサイバーセキュリティ領域、AI、デジタル製造分野では3Dプリンティングを活用した少量量産を開始しました」（https://finance.logmi.jp/articles/382498）
-  - 「また、2024年2月には上場を果たし、資金調達を進める中で、M&Aも実施しました」（https://finance.logmi.jp/articles/382498）
-  - 「売上高は上期で122億2,600万円と過去最高を記録しました」（https://finance.logmi.jp/articles/382498）
-  - 「売上総利益も32億1,300万円となり、こちらも過去最高です」（https://finance.logmi.jp/articles/382498）
-  - 「国内採用数は、3年で500名体制を構築するという目標のもと、今期も順調に推移し、第2四半期で280名を超える採用を達成しています」（https://finance.logmi.jp/articles/382498）
-  - 「2025年12月期 連結業績予想」（https://finance.logmi.jp/articles/382498）
+  - 「SOLIZE（5871）の財務情報ならログミーFinance【QAあり】SOLIZE、2Q連結累計期間の売上高は過去最高額を記録 大手自動車メーカーの設計開発の旺盛な需要が牽引 - ログミーファイナンス」（https://finance.logmi.jp/articles/380131）
+  - 「SOLIZE株式会社 2024年12月期 第2四半期決算説明会」（https://finance.logmi.jp/articles/380131）
+  - 「そして、2023年12月期の業績は売上高が200億8,100万円、経常利益が8億7,600万円となっています」（https://finance.logmi.jp/articles/380131）
+  - 「2012年末に民事再生手続きが終結、完済したことを機に、現在の社名へと変更しています」（https://finance.logmi.jp/articles/380131）
+  - 「2020年に私が社長となり、新型コロナウイルスによる感染症が拡大する中、再度成長を加速するために、国内3法人を統合し、今の状況となりました」（https://finance.logmi.jp/articles/380131）
+  - 「おかげさまで、2024年2月7日に東京証券取引所のスタンダード市場に上場しました」（https://finance.logmi.jp/articles/380131）
+  - 「2000年代には、ものづくりのデジタル化を進める中で培ったノウハウを活かし、3つ目の柱となる、コンサルティングサービスを開始しました」（https://finance.logmi.jp/articles/380131）
+  - 「その中で、まずは自動車業界のモデルベース開発に参入し、2020年以降はソフトウェア、サイバーセキュリティのデジタルリスクの領域にも進出しました」（https://finance.logmi.jp/articles/380131）
+  - 「当社のビジネスモデルは、創業以来のエンジニアリングサービス、マニュファクチュアリングサービス、そして2000年代から開始したコンサルティングサービスです」（https://finance.logmi.jp/articles/380131）
+  - 「2020年代には、独自のAIも開発しています」（https://finance.logmi.jp/articles/380131）
+  - 「2024年12月期 第2四半期の決算ハイライトです」（https://finance.logmi.jp/articles/380131）
+  - 「上期の売上高は107億4,700万円と、過去最高額です」（https://finance.logmi.jp/articles/380131）
+  - 「季節性について、2023年12月期の売上高は上期が47パーセント、下期が53パーセント、営業利益は上期が20パーセント、下期が80パーセントと、下期偏重になっています」（https://finance.logmi.jp/articles/380131）
+  - 「主な増減要因として、2024年2月の上場に伴い、流動資産が増加したことがあります」（https://finance.logmi.jp/articles/380131）
+  - 「2024年12月期 連結業績予想の修正」（https://finance.logmi.jp/articles/380131）
 - 期間・審査：
+  - 「SOLIZE（5871）の財務情報ならログミーFinance【QAあり】SOLIZE、2Q連結累計期間の売上高は過去最高額を記録 大手自動車メーカーの設計開発の旺盛な需要が牽引 - ログミーファイナンス」（https://finance.logmi.jp/articles/380131）
   - 「⚫ 当第3四半期連結会計期間は前年同期比15.2％増収であったが、受注拡大ペースは当初計画を下回った」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「• 提案時点で納期まで 2ヶ月を切る短期間での製作が求められるなか 、完成データを受領後 、データ作」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
   - 「⚫ 2024年12月期第4四半期単独期間においては、当社設立以来初の60億円を超過」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20251107591698/140120251107591698.pdf）
-- 主体：記載なし（読んだ24頁・検索11回）
+- 主体：記載なし（読んだ23頁・検索11回）

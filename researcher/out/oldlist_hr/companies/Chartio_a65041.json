@@ -1,0 +1,803 @@
+{
+ "name": "Chartio",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:22:30.033986+00:00",
+ "official_url": "https://chartio.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Chartio has joined Atlassian! For over a decade, we have loved serving tens of millions of charts on millions of dashboards for thousands of incredible companies. All of you have helped us create a product that truly enables anyone in a company, not just data teams, to explore and understand their data.",
+    "url": "https://chartio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chartio Privacy Policy",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Chartio is committed to clear and open communication with the users of our products and visitors to our websites. If you're a registered Chartio user, we'll email you directly if we ever make changes to our Terms of Service.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Chart.io, Inc. (\"Chartio\") provides its Service (as defined below) to you through its web site located at",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Chartio may change this TOS from time to time without prior notice. You can review the most current version of this TOS at any time at",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "You agree that communications from Chartio about the use of the Service and about relevant information regarding the Chartio product and such communications may occur via online chat, email or phone.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "The failure of Chartio to exercise or enforce any right or provision of this TOS shall not be a waiver of that right. You acknowledge that this TOS is a contract between you and Chartio, even though it is electronic and is not physically signed by you and Chartio, and it governs your use of the Service and takes the place of any prior agreements between you and Chartio.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Representations and Warranties",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "You may not assign this TOS without the prior written consent of Chartio, but Chartio may assign or transfer this TOS, in whole or in part, without restriction.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "- No need to learn SQL or any other proprietary language to explore your data",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/chartio-5300664.chartio?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "/staticstorage/20261125.1/assets/videoOverlay_62a424ca921ff733.png",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/chartio-5300664.chartio?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 08, 2026",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "合計注文数と同様に、売上、ディスカウント金額、税金の合計値は、それぞれtotal_price、total_discounts、total_taxesのフィールドから計算することができます",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "このクエリには、total_priceとidカラムと共にprocessed_atカラムを追加しました",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay up to date with the latest data news and Integrate.io content.",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Low-code ETL with 220+ data transformations to prepare your data for insights and reporting.",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Generate a REST API on any data source in seconds to power data products.",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Our team is committed to providing you the best level of support, and we’ll guide you with next steps for transitioning away from Chartio.",
+    "url": "https://www.chartio.com/product/support/",
+    "pass": 3
+   },
+   {
+    "quote": "Your time is valuable. We promise to send only what’s actually worth reading.",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Proven methods and insights to help teams collaborate",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Put the future of work into practice",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "A look inside Atlassian’s approach to building apps and teams",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Flexible project management",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Quick, async video updates",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "We are thrilled to announce that Atlassian has acquired Chartio, a cloud-based visualization and analytics solution, based in San Francisco and Blacksburg, Virginia. We’re excited for Chartio to help us provide data visualization across Atlassian products.",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Atlassian products are home to a treasure trove of data, and our goal is to unleash the power of this data so our customers can go beyond out-of-the-box reports and truly customize analytics to meet the needs of their organization. Chartio is an important component of this vision as it will serve as our new analytics and data visualization engine across our products, starting with the Jira family.",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "As we work to integrate Chartio into the Atlassian platform, our north star is to centralize and connect data across our products and third-party tools to surface unique insights to teams and drive them to act. Chartio has built a feature-rich, easy-to-use product, and their outstanding culture and relentless customer focus will play a key role in furthering the opportunity to",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Recently, I’ve redesigned of the Atlassian development tutorial that introduces developers to our software developer kit (SDK) . This is the second of a three-part series of blogs related to this project. Part 1, What is Your Tutorial’s Funnel Conversion Rate introduced the assignment and the funnel conversion report I use to measure its success. […]",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Training & certification",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Infor Birst® is a native cloud business intelligence (BI) and business analytics platform that helps organizations understand and optimize complex processes in less time than traditional BI solutions. Built with …",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Representations and Warranties",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Disclaimer of Warranties",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Some states do not allow the exclusion of implied warranties or limitation of liability for incidental or consequential damages, which means that some of the above limitations may not apply to you. IN THESE STATES, CHARTIO'S LIABILITY WILL BE LIMITED TO THE GREATEST EXTENT PERMITTED BY LAW.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Announcing our acquisition of Chartio - Inside Atlassian",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Announcing our acquisition of Chartio",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "We are thrilled to announce that Atlassian has acquired Chartio, a cloud-based visualization and analytics solution, based in San Francisco and Blacksburg, Virginia. We’re excited for Chartio to help us provide data visualization across Atlassian products.",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Looker is a unified data platform that delivers actionable business insights to employees at the point of decision. Looker integrates data into the daily workflows of users to allow organizations …",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Chartio is committed to clear and open communication with the users of our products and visitors to our websites. If you're a registered Chartio user, we'll email you directly if we ever make changes to our Terms of Service.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "You agree that communications from Chartio about the use of the Service and about relevant information regarding the Chartio product and such communications may occur via online chat, email or phone.",
+    "url": "https://chartio.com/about/legal/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Replicate data to your warehouses giving you real-time access to all of your critical data.",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Formerly DreamFactory",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Chartio - marketplace.microsoft.comChartio - DXiesChartioのデータ準備はIntegrate.ioで!! Part2 : データの可視化FitGap | Chartioとは？強み、注意点を専門家がレビューChartioのデータ準備はIntegrate.ioで!! Part 1:Cloud-based data analytics exploration for all | ChartioChartioがサービス終了 – 新しいBIベンダーとしてRevealをお選びくだ... — Chartio is a cloud-based business analytics solution on a mission to enable both data analysts and business users (in marketing, sa",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/web-apps/chartio-5300664.chartio?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio - DXies — 製品ウェブサイト: https://chartio.com 販売元企業: Atlassian 製品ウェブサイト: https://chartio.com 販売元企業: Atlassian",
+    "url": "https://dxies.com/products/chartio/",
+    "pass": 3
+   },
+   {
+    "quote": "Chartioのデータ準備はIntegrate.ioで!! Part2 : データの可視化FitGap | Chartioとは？強み、注意点を専門家がレビューChartioのデータ準備はIntegrate.ioで!! Part 1:Cloud-based data analytics exploration for all | ChartioChartioがサービス終了 – 新しいBIベンダーとしてRevealをお選びくだ... — 最初のステップは、SingleStoreクラスタ情報をChartioに追加することです。設定手順は、Integrate.ioでSingleStoreデータベース接続を追加した方法に似ています。 接続すると、Chartioは自動的にデータベースからスキーマをロードします。これでデータを探索して、ビジュアライゼーションを作成することができるようになりました。 Se",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "FitGap | Chartioとは？強み、注意点を専門家がレビュー — Chartio の利用環境・機能 利用環境 端末・OS Windows シングルサインオン 対応言語 提供形態 クラウド 対応サポート - 機能 標準対応 オプション/条件付き 非対応 Chartio のプラン",
+    "url": "https://fitgap.com/jp/products/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Chartioのデータ準備はIntegrate.ioで!! Part 1: — Apr 8, 2026 · Integrate.ioの幅広いソースデータとの統合機能は、Chartioに豊富なデータを提供し、データ準備面で最適なペアです。 今回の2部構成のシリーズの第1部では、Chartioで使用するためのIntegrate.ioの設定方法を紹介します。",
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-1-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio - marketplace.microsoft.com株式会社カミオジャパン｜ファンシーグッズの企画、デザイン、製造、...Chartioがサービス終了 – 新しいBIベンダーとしてRevealをお選びくだ...Chartio SupportAnnouncing our acquisition of Chartio - Inside AtlassianChartio: データ分析を簡単にするクラウドベースのソリューション — Chartio is a cloud-based business analytics solution on a mission to enable both data analysts and business users (in marketing, sales, operations, finance) within an organizati",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/web-apps/chartio-5300664.chartio?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Chartioがサービス終了 – 新しいBIベンダーとしてRevealをお選びくだ... — Oct 29, 2021 · 最新の買収がChartioです。 「当社の発表 [https://chartio.com/blog/atlassian/]をご覧になっていない場合、ChartioはAtlassianに合流し、本製品は2022年3月1日にサービスを終了します。",
+    "url": "https://www.revealbi.io/ja/blog/chartio-is-shutting-down/",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio Support — Mar 1, 2022 · We’re here to help. Our team is committed to providing you the best level of support, and we’ll guide you with next steps for transitioning away from Chartio.",
+    "url": "https://www.chartio.com/product/support/",
+    "pass": 3
+   },
+   {
+    "quote": "Announcing our acquisition of Chartio - Inside Atlassian — Feb 26, 2021 · We are thrilled to announce that Atlassian has acquired Chartio, a cloud-based visualization and analytics solution, based in San Francisco and Blacksburg, Virginia.",
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio: データ分析を簡単にするクラウドベースのソリューション — Chartioは、誰でも簡単にデータ分析できるクラウドベースのデータ探索ソリューションです。 SQL知識は不要！ データを接続して、強力なダッシュボードを数分で作成できます。",
+    "url": "https://huntscreens.com/ja/products/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "41 Chartio Case Studies, Success Stories, & Customer Stories — Browse Chartio case studies and success stories to help make the right purchasing decision.",
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Chartio Uses Software & Services — Explore case studies featuring Chartio as the customer — learn how vendors and partners helped Chartio solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio B2B Case Studies & Customer Successes — See how Chartio solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Chartio — Jun 19, 2019 · Room 214 wanted to become very intentional about using data to inform decisions within their business and in that of their clients. They chose to use Panoply to collect and manage their data and Chartio to visualize data outcomes.",
+    "url": "https://chartio.com/blog/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customers - Chartio — Jun 19, 2019 · Room 214 wanted to become very intentional about using data to inform decisions within their business and in that of their clients. They chose to use Panoply to collect and manage their data and Chartio to visualize data outcomes.",
+    "url": "https://chartio.com/blog/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio Information - RocketReach — Chartio is a Business Intelligence, Analytics, and Software General company located in San Francisco, California with $8.7 million in revenue and 26 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/chartio-profile_b5ddbed9f42e554d",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio 2026 Company Profile: Valuation, Investors ...Chartio Information - RocketReachChartio – Business Snapshot & Rival Analysis – 2026Chartio - $8.7 M Revenue, Employees & Growth | Kona EquityChartio - 2025 Company Profile, Team, Funding & Competitors ...Chartio - Overview, News & Similar companies | ZoomInfo.com — Information on acquisition, funding, cap tables, investors, and executives for ",
+    "url": "https://pitchbook.com/profiles/company/53342-92",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio Information - RocketReach — Chartio is a Software Development, Software General, and Software company located in San Francisco, California with $8.7 million in revenue and 6 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/chartio-profile_b5f509d3f42d2bc7",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio – Business Snapshot & Rival Analysis – 2026 — Discover Chartio's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio - $8.7 M Revenue, Employees & Growth | Kona Equity — Chartio, has an estimated annual revenue of $8.7 M, with approximately 33 employees, headquartered in San Francisco, CA, operating in the Software Company industry, founded in 2010.",
+    "url": "https://www.konaequity.com/company/chartio-4388807747/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "There were four times I've felt like I had super powers as a ... There were four times I've felt like I had super powers as a data analyst: The first was when I used Chartio for the first time, and I could just write SQL and get charts instead of copying and pasting data from a SQL runner to Excel",
+    "url": "https://x.com/sethrosen/status/1334200003494080514",
+    "pass": 3
+   },
+   {
+    "quote": "Tim Miller on X: \"You a football fan? Yeah, me too. Here is a ... You a football fan? Yeah, me too. Here is a stat for you: In 44 fewer starts, Ryan Fitzpatrick has 16 more touchdowns than Troy Aikman. #Data #SportsAnalytics #FitzMagic #Chartio",
+    "url": "https://x.com/timmiller716/status/1042426094622629888",
+    "pass": 3
+   },
+   {
+    "quote": "@chartio | X The latest posts from @chartio",
+    "url": "https://x.com/chartio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Chartio - LinkedIn Chartio | 3,385 followers on LinkedIn. Chartio is a cloud-based data exploration solution for all. Easily connect your data and create powerful dashboards in minutes, without any SQL...",
+    "url": "https://www.linkedin.com/company/chartio",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio - LinkedIn Chartio | Chartio's cloud-based business intelligence and analytics solution enables everyone to analyze their data from their business applications.",
+    "url": "https://www.linkedin.com/products/chartio/",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio Mateo - Capital One | LinkedIn Karanasan: Capital One · Edukasyon: Baggao national Agricultural School · Lokasyon: Laguna · 7 koneksyon sa LinkedIn. Tingnan ang profile ni Chartio Mateo sa LinkedIn, isang propesyonal na...",
+    "url": "https://ph.linkedin.com/in/chartio-mateo-a5499b3a5",
+    "pass": 3
+   },
+   {
+    "quote": "CHARTIO OLIVA - SUPREME COURT, PHIILIPPINES | LinkedIn Karanasan: SUPREME COURT, PHIILIPPINES · Lokasyon: Philippines · 5 koneksyon sa LinkedIn. Tingnan ang profile ni CHARTIO OLIVA sa LinkedIn, isang propesyonal na komunidad na may 1 bilyong...",
+    "url": "https://ph.linkedin.com/in/chartio-oliva-0a1ab442",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CharTio CharTio - Facebook CharTio CharTio is on Facebook. Join Facebook to connect with CharTio CharTio and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/chartio.chartio/",
+    "pass": 3
+   },
+   {
+    "quote": "Chartio Mateo - Facebook Chartio Mateo is on Facebook. Join Facebook to connect with Chartio Mateo and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/p/Chartio-Mateo-61569110609643/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://chartio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chartio.com/about/legal/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/chartio-5300664.chartio?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dxies.com/products/chartio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fitgap.com/jp/products/chartio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/chartio-5300664.chartio?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.revealbi.io/ja/blog/chartio-is-shutting-down/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chartio.com/product/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/chartio",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/chartio",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://respond.io/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/chartio-profile_b5ddbed9f42e554d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/53342-92",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/chartio-profile_b5f509d3f42d2bc7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/chartio",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sethrosen/status/1334200003494080514",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/timmiller716/status/1042426094622629888",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chartio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/chartio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/chartio-mateo-a5499b3a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/chartio-oliva-0a1ab442",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chartio.chartio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Chartio-Mateo-61569110609643/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chartio",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chartio 日本 導入",
+   "results": [
+    "https://marketplace.microsoft.com/ja-jp/product/web-apps/chartio-5300664.chartio?tab=overview",
+    "https://dxies.com/products/chartio/",
+    "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-2-ja/",
+    "https://fitgap.com/jp/products/chartio",
+    "https://www.integrate.io/jp/blog/using-chartio-with-integrateio-part-1-ja/",
+    "https://chartio.com/",
+    "https://www.revealbi.io/ja/blog/chartio-is-shutting-down/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio Japan",
+   "results": [
+    "https://marketplace.microsoft.com/ja-jp/product/web-apps/chartio-5300664.chartio?tab=overview",
+    "https://www.revealbi.io/ja/blog/chartio-is-shutting-down/",
+    "https://www.chartio.com/product/support/",
+    "https://www.atlassian.com/blog/company-news/atlassian-acquires-chartio",
+    "https://huntscreens.com/ja/products/chartio",
+    "https://chartio.com/",
+    "https://kamiojapan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio manufacturing customer case study",
+   "results": [
+    "https://www.featuredcustomers.com/vendor/chartio/case-studies",
+    "https://www.casestudies.com/customer/chartio",
+    "https://www.casestudies.com/company/chartio",
+    "https://chartio.com/blog/case-study",
+    "https://chartio.com/blog/customers",
+    "https://www.featuredcustomers.com/vendor/chartio",
+    "https://d3kjp0zrek7zit.cloudfront.net/uploads/attachment/file/22158/uploads_2F4076b222-2eed-4858-921b-93ed3c93805d_2Fchartio_casestudy_optimizely.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio white label OR reseller OR partner program",
+   "results": [
+    "https://partners.spectrum.com/",
+    "https://partner.vw.com/",
+    "https://respond.io/reseller",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://nextcloud.com/channel-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/chartio-profile_b5ddbed9f42e554d",
+    "https://pitchbook.com/profiles/company/53342-92",
+    "https://rocketreach.co/chartio-profile_b5f509d3f42d2bc7",
+    "https://compworth.com/company/chartio",
+    "https://www.konaequity.com/company/chartio-4388807747/",
+    "https://tracxn.com/d/companies/chartio/__5BzOvEbvXjH61Qw91BWjga0OSTMb9kHP_6V2WOqjI68",
+    "https://www.zoominfo.com/c/chartio/355357141"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Chartio",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Chartio",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/sethrosen/status/1334200003494080514",
+    "https://x.com/timmiller716/status/1042426094622629888",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chartio",
+   "results": [
+    "https://www.linkedin.com/company/chartio",
+    "https://www.linkedin.com/products/chartio/",
+    "https://ph.linkedin.com/in/chartio-mateo-a5499b3a5",
+    "https://ph.linkedin.com/in/chartio-oliva-0a1ab442",
+    "https://pe.linkedin.com/pulse/chartio-free-everything-you-need-know-chartios-anastasia-lazarieva-p2lhe",
+    "https://www.linkedin.com/jobs/chartio-jobs",
+    "https://www.linkedin.com/in/dave-fowler-chartio"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Chartio",
+   "results": [
+    "https://www.facebook.com/chartio.chartio/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/Chartio-Mateo-61569110609643/",
+    "https://www.facebook.com/charitovoice/",
+    "https://www.facebook.com/chartio.laboy/",
+    "https://www.facebook.com/chartio/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://note.jp/n/ncc37a1d4aa0b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chartio X 投稿",
+   "results": [
+    "https://x.com/chartio",
+    "https://chartio.com/",
+    "https://www.chartio.com/product/support/",
+    "https://xfolio.jp/portfolio/official/fan_community/49770",
+    "https://xfolio.jp/portfolio/official/fan_community/45743",
+    "https://faq.xfolio.jp/faq/184",
+    "https://meganelab.gob.jp/illustration/xfolio/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

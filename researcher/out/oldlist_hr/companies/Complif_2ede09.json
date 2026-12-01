@@ -1,0 +1,780 @@
+{
+ "name": "Complif",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜未接触",
+ "researched_at": "2026-12-01T06:36:57.568734+00:00",
+ "official_url": "https://complif.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Ejido Distrito Federal, Baja California",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2021",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We help financial institutions centralize and automate their processes end-to-end: customer onboarding, transaction monitoring, ongoing screening, RFIs and periodic reviews.",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver a digital onboarding experience tailored to both individuals and businesses.",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple solutions to complex problems",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding for Businesses",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Individual Onboarding",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transactional Profile",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated audit of onboarding and historical cases to verify compliance with established procedures.",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding Owner in Petersen Group",
+    "url": "https://www.complif.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple solutions to complex problems — orchestrated by AI Agents",
+    "url": "https://www.complif.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Individual Onboarding",
+    "url": "https://www.complif.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding for Businesses",
+    "url": "https://www.complif.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Transactional Profile",
+    "url": "https://www.complif.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Automate processes through specialized AI Agents",
+    "url": "https://www.complif.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We drive operational excellence in financial services by simplifying processes and lifting the operational burden, so institutions can focus on what truly matters: growing, innovating, and transforming their industry.",
+    "url": "https://www.complif.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "A team prepared to help you reach your goals",
+    "url": "https://www.complif.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We don't have content that matches that criteria",
+    "url": "https://www.complif.com/resources?tipo-de-contenido=Customer",
+    "pass": 1
+   },
+   {
+    "quote": "Individual Onboarding",
+    "url": "https://www.complif.com/solutions/kyc",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-party and multi-product support",
+    "url": "https://www.complif.com/solutions/kyc",
+    "pass": 1
+   },
+   {
+    "quote": "Support for joint accounts and multiple financial product types: checking, savings, cards, investment accounts, etc.",
+    "url": "https://www.complif.com/solutions/kyc",
+    "pass": 1
+   },
+   {
+    "quote": "Complif automates compliance processes for financial entities, including KYC/KYB, AML, risk profiling, documentation management and regulatory reporting.",
+    "url": "https://www.ycombinator.com/companies/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Onboarding de Clientes | Complif - Software de Compliance",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Deliver a digital onboarding experience tailored to both individuals and businesses",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile-responsive web application that lets individual and business clients apply for different financial products and complete the account opening process in a fully digital, end-to-end flow.",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "A tracking dashboard so the sales team can invite new clients, monitor the status of each application, and collaborate in real time to assist them throughout the process.",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "The platform meets the requirements of the leading U.S. regulators, following best practices in AML, cybersecurity, and consumer and investor protection.",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Our AI agent, Kayce, can run due diligence checks, read and summarize documentation, and provide recommendations to human analysts to streamline decision-making and enhance the customer experience.",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Individual Onboarding",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Onboarding for Businesses",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Automate processes through specialized AI Agents",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Onboarding Owner in Petersen Group",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Products, services and certifications.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Private equity and investors",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Complif is headquartered in Ejido Distrito Federal, Baja California, Mexico. Founded in 2021, the company employs approximately 66 people worldwide.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Complif's main headquarters office is located at 420 Av. Corrientes, Ejido Distrito Federal, Baja California, Mexico. This is the company's primary corporate address.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "The platform that centralizes and automates AML processes of financial institutions.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Complif is a comprehensive compliance process automation platform. We help financial entities with the prevention and compliance of Anti Money Laundering (AML) tasks.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "- Digital onboarding solutions for individuals (KYC) and companies (KYB).",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "- Customization of risk matrix, transactional profile and sanctions screening.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "A B2B identity graph. It resolves each organization into one entity drawn from public sources, with a confidence score, and maps its parent and subsidiaries, employees, competitors and news signals. Revenue teams use it in the product; AI agents query it through the REST API and MCP server.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Is GraphIQ.ai a list of companies like a spreadsheet?",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "fixes that. Whether you're building target account lists, routing inbound leads, or keeping your CRM clean as",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Custom white-label web form",
+    "url": "https://www.complif.com/solutions/kyc",
+    "pass": 1
+   },
+   {
+    "quote": "White-label customer portal",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Complif | Operational excellence for financial institutions — Complif | Operational excellence for financial institutions Complif https://www.complif.com",
+    "url": "https://www.complif.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Complif : Compliance tools & AI agents for financial entities — Complif : Compliance tools & AI agents for financial entities Y Combinator https://www.ycombinator.com > com...",
+    "url": "https://www.ycombinator.com/companies/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Complif - LinkedIn — Complif - LinkedIn LinkedIn https://www.linkedin.com > complif",
+    "url": "https://www.linkedin.com/company/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Complif - Crunchbase Company Profile & Funding — Complif - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > organi...",
+    "url": "https://www.crunchbase.com/organization/celeri-19c5",
+    "pass": 3
+   },
+   {
+    "quote": "Complif - YouTube — Complif - YouTube YouTube https://www.youtube.com > @complif",
+    "url": "https://www.youtube.com/@complif",
+    "pass": 3
+   },
+   {
+    "quote": "Onboarding de Clientes | Complif - Software de Compliance — Onboarding de Clientes | Complif - Software de Compliance Complif https://www.complif.com > onboarding",
+    "url": "https://www.complif.com/onboarding",
+    "pass": 3
+   },
+   {
+    "quote": "Complif 2026 Company Profile: Valuation, Funding & Investors — Complif 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/493086-07",
+    "pass": 3
+   },
+   {
+    "quote": "Complif Headquarters & Office Locations - GraphIQ.ai — Complif Headquarters & Office Locations - GraphIQ.ai GraphIQ.ai https://graphiq.ai > Dossier",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Nosotros | Complif - Software de Compliance — Nosotros | Complif - Software de Compliance Complif https://www.complif.com > about-us",
+    "url": "https://www.complif.com/about-us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Employees · est. 2026",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, headcount, growth and industry codes.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and GTM teams",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Put Complif to work across your revenue bowtie",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Leadership changes, funding and M&A arrive linked to the account, not a loose headline.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "A B2B identity graph. It resolves each organization into one entity drawn from public sources, with a confidence score, and maps its parent and subsidiaries, employees, competitors and news signals. Revenue teams use it in the product; AI agents query it through the REST API and MCP server.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Complif have?",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue teams waste hours stitching together data from a dozen tools before a single rep can make a meaningful touch.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   },
+   {
+    "quote": "From territory planning and lead scoring to handoff workflows and pipeline hygiene, our platform connects the data your GTM engine needs to run without friction. Sign up today and see how GraphIQ helps your revenue team spend less time finding information and more time acting on it.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "This page shows the public record. Sign in with a work email to open the rest of the entity.",
+    "url": "https://graphiq.ai/dossier/complif",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Complif - X Complif - X X https://x.com > complif",
+    "url": "https://x.com/complif",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Complif - LinkedIn Complif - LinkedIn LinkedIn https://www.linkedin.com > complif",
+    "url": "https://www.linkedin.com/company/complif",
+    "pass": 3
+   },
+   {
+    "quote": "Mathias Caramutti - COO & Co-founder @ Complif | LinkedIn Mathias Caramutti - COO & Co-founder @ Complif | LinkedIn LinkedIn https://www.linkedin.com > mcaramutti",
+    "url": "https://www.linkedin.com/in/mcaramutti/en",
+    "pass": 3
+   },
+   {
+    "quote": "Gaston Diaz | Prev: Software Engineer @ Complif (YC) | Gaston Diaz | Prev: Software Engineer @ Complif (YC) | LinkedIn https://www.linkedin.com > gastongdi...",
+    "url": "https://www.linkedin.com/in/gastongdiaz",
+    "pass": 3
+   },
+   {
+    "quote": "Valentina Aragona - Strategy Director at Complif - LinkedIn Valentina Aragona - Strategy Director at Complif - LinkedIn LinkedIn México https://mx.linkedin.com > valentina-a...",
+    "url": "https://mx.linkedin.com/in/valentina-aragona/en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Complif | Buenos Aires - Facebook Complif | Buenos Aires - Facebook Facebook https://www.facebook.com > ... > Financial service",
+    "url": "https://www.facebook.com/p/Complif-61557235191981/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.complif.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/resources?tipo-de-contenido=Customer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/solutions/kyc",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mcframe.com/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnp.co.jp/news/detail/10161521_1587.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comp.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-shift.jp/flash_news/FN200901_8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fc-kamei.net/ID30/KW11",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.deex.co.jp/media/8uGKOPAJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/complif",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/complif",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/celeri-19c5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9608QQgD7wtL3TyvH7TY2R9VNYz7_RoR3oFWC8-79s6IZCJuaKBm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.conveyormg.com/resources/blogs/creating-manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.complif.com/onboarding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/493086-07",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/celeri-19c5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://graphiq.ai/dossier/complif",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/complif",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/complif",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/complif",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mcaramutti/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/gastongdiaz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/valentina-aragona/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Complif-61557235191981/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Complif 日本 導入",
+   "results": [
+    "https://www.mcframe.com/case",
+    "https://www.dnp.co.jp/news/detail/10161521_1587.html",
+    "https://comp.jp/",
+    "https://digital-shift.jp/flash_news/FN200901_8",
+    "https://japan.plugandplaytechcenter.com/about/news",
+    "https://www.broadleaf.co.jp/products/showcase/",
+    "https://www.sri.com/ja/press-release/sri-international%E3%80%81ai%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%E5%89%B5%E8%96%AC%E9%96%8B%E7%99%BA%E8%87%AA%E5%8B%95%E5%8C%96%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC/",
+    "https://www.dx-pharmadevice.com/post/%E5%8C%BB%E8%96%AC%E5%93%81%E8%A3%BD%E9%80%A0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96%E7%B5%B1%E5%90%88%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%80%90copa-data-japan%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%91",
+    "https://clecom.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://fc-kamei.net/ID30/KW11",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://faq-smp.sompo-japan.jp/insglossary/faq_detail.html?id=200062",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://b-seeds.com/business/use/contract",
+    "https://ecnomikata.com/blog/51120/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif Japan",
+   "results": [
+    "https://www.complif.com/",
+    "https://www.ycombinator.com/companies/complif",
+    "https://www.linkedin.com/company/complif",
+    "https://www.crunchbase.com/organization/celeri-19c5",
+    "https://www.youtube.com/@complif",
+    "https://www.complif.com/about-us",
+    "https://www.croplifejapan.org/english/?utm_source=chatgpt.com",
+    "https://www.youtube.com/watch?v=NFSyYQFrr8Y",
+    "https://www.instagram.com/complif_/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9608QQgD7wtL3TyvH7TY2R9VNYz7_RoR3oFWC8-79s6IZCJuaKBm",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.conveyormg.com/resources/blogs/creating-manufacturing-case-studies",
+    "https://www.linkedin.com/top-content/innovation/innovation-in-manufacturing-processes/case-studies-on-successful-manufacturing-innovations/",
+    "https://www.accountmate.com/casestudies-manufacturing/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.assent.com/company/our-customers/customer-case-study-videos/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif white label OR reseller OR partner program",
+   "results": [
+    "https://www.complif.com/onboarding",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://zift.io/white-label-payment-gateway-reseller/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://www.aba.com/experts-peers/partner-network/directory/complif",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/493086-07",
+    "https://www.crunchbase.com/organization/celeri-19c5",
+    "https://graphiq.ai/dossier/complif",
+    "https://www.ycombinator.com/companies/complif",
+    "https://www.complif.com/about-us",
+    "https://bullfincher.io/",
+    "https://getlatka.com/companies/complyadvantage",
+    "https://growjo.com/company/Compliance.ai",
+    "https://dealroom.co/news/155745-mycomplianceoffice-raises-100m-in-debt-from-accel-kkr/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Complif",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Complif",
+   "results": [
+    "https://x.com/complif",
+    "https://x.com/innovacionar/status/2126058034028060844",
+    "https://x.com/valenaragona",
+    "https://x.com/animega_sunshin/status/2125830354443583770",
+    "https://x.com/animega_sunshin/all",
+    "https://x.com/CamaraFintechAr/status/2115148340124082527",
+    "https://x.com/TryEbra",
+    "https://x.com/agenciasanluis/status/2124621761979506795?lang=bg",
+    "https://x.com/TryEbra/status/1981270587470119342"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Complif",
+   "results": [
+    "https://www.linkedin.com/company/complif",
+    "https://www.linkedin.com/in/mcaramutti/en",
+    "https://www.linkedin.com/in/gastongdiaz",
+    "https://mx.linkedin.com/in/valentina-aragona/en",
+    "https://www.linkedin.com/in/laura-cohen-bbb69160",
+    "https://www.linkedin.com/posts/complif_we-have-some-news-to-share-ebna-bank-is-activity-7482818733736902657-dkTr",
+    "https://ar.linkedin.com/jobs/view/legal-counsel-at-complif-4438734772",
+    "https://ar.linkedin.com/in/tomas-silberman",
+    "https://www.linkedin.com/in/guidosasson",
+    "https://ar.linkedin.com/in/lucasranallo/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Complif",
+   "results": [
+    "https://www.facebook.com/p/Complif-61557235191981/",
+    "https://www.facebook.com/ASONOC.OFICIAL/posts/-no-te-pierdas-el-webinar-de-nuestro-gran-patrocinador-complif-la-ia-lleg%C3%B3-al-co/744697655220705/",
+    "https://www.facebook.com/LifeSpineInc/videos/what-is-a-midline-plif-a-posterior-lumbar-interbody-fusion-plif-is-a-surgical-te/1041386683107049/",
+    "https://www.facebook.com/61552548271652/videos/kayanja-ibra-vs-chandiga-caesar-lukies-arena-48-man-monthly-double-life-comp-lif/1658943482576668/",
+    "https://www.facebook.com/LifeSpineInc/",
+    "https://www.facebook.com/ASONOC.OFICIAL/videos/sabes-qu%C3%A9-significa-la-sigla-fto-qui%C3%A9n-puede-designar-a-un-grupo-como-fto-qu%C3%A9-co/1563741491930263/",
+    "https://www.facebook.com/ohanamotorsinc/videos/2018-lifted-toyota-tacoma-trd-sport-4x4-double-cab-only-47049-miles-pro-comp-lif/2026672814946433/",
+    "https://www.facebook.com/ASONOC.OFICIAL/videos/gracias-a-nuestros-patrocinadores-nos-complace-presentar-a-las-organizaciones-qu/4637744296447147/",
+    "https://www.facebook.com/officialcompleteseluler/videos/unboxing-villaon-v50s/1671957824228991/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Complif X 投稿",
+   "results": [
+    "https://publish.x.com/",
+    "https://docs.emplifi.io/platform/latest/home/twitter-publishing",
+    "https://note.com/socialselling/n/n80449faef8e2",
+    "https://chromewebstore.google.com/detail/twitter-post-exporter-dow/jdegdcamkndlebppmdlkgolkknkbjcne?hl=ja",
+    "https://www.youtube.com/watch?v=ZSnkr8KMAjY",
+    "https://www.upload-post.com/ja/skills/claude-code/x/",
+    "https://n2p.co.jp/blog/twitter-wiki/twitter-commercial-picture/",
+    "https://uravation.com/media/claude-code-x-auto-post-2026/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

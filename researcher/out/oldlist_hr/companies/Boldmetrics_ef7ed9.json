@@ -1,0 +1,1286 @@
+{
+ "name": "Boldmetrics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:10:38.392550+00:00",
+ "official_url": "https://www.boldmetrics.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$340,000",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$8,000,000",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total raised",
+    "value": "$12.3M",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "548 Market St, Suite 74845, San Francisco, California 94104, US",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics' AI body data platform leverages digital twin technology to optimize your brand's fit and sizing — improving conversion and AOV while reducing returns.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce fit-related returns by enabling customer fit preference.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today's shopper craves personalization as part of their online experience. Put your customers first with virtual fitting and realize the benefits of visualizing fit preference:",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Not only does Bold Metrics provide tailor-level accuracy when it comes to size recommendations, but you’ll begin building your customer digital twin library to:",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze your size charts and grading processes",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-install sizing solution that communicates fit across critical measurement points on the product page.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "API solution that takes sizing beyond a button – powering profiles, product finders, personalized landing pages, and more.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics has been a key driver in improving our ecommerce performance. By helping customers make more confident sizing decisions, we’ve significantly reduced return rates and seen a clear lift in both AOV and conversion rate. Their flexible API has also allowed us to build custom experiences and capture valuable first-party data to better serve our customers.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol | Bold Metrics Sizing Solutions",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "ASP is designed to work across any agent, platform, or surface. Whether you're running a single storefront agent or scaling across multiple agentic environments, one protocol connects them all to the same sizing intelligence.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Go beyond a simple size recommendation and help shoppers make decisions based on their unique fit preferences. ASP reduces fit-related returns, converts hesitant shoppers, and keeps the checkout flow moving, turning sizing from a conversion barrier into a competitive advantage.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Every AI shopping agent on the market has the same blind spot: it can't help a shopper pick the right size. Agentic Sizing Protocol™ solves this. Any AI agent can call ASP, receive a personalized size recommendation with fit context, and continue the checkout process.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "It's not enough to tell a shopper what size to buy; today's shopper needs to know how it will fit them. ASP returns personalized recommendations with plain-language fit context for each measurement. In agentic commerce, where an agent might know a shopper wants a jacket a little looser in the chest to fit a sweater underneath, ASP can express that preference directly.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Garment scoring that provides confidence in every recommendation",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "ASP is built for enterprise environments where credential isolation isn't optional. Retailer API credentials never touch the agent, are never sent to any LLM, and never appear in any response.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-install sizing that communicates fit on the product page.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Build your customer digital twin library to optimize technical design, analyze size charts and grading processes, and leverage customer body data insights for strategic decision-making from marketing and eCommerce to product and design.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Embrace data as a competitive advantage to connect your product creation, operations, and go-to-market teams with data-backed insights that optimize business decisions.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly and easily validate proposed grading and size chart changes based your real customer body data",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Pair customer body data with purchases and returns behavior to drive improved design and distribution",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Apparel Insights® builds on customer-driven data and enriches it through AI leveraging digital twin technology with product specifications to provide powerful insights across your organization.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock your real customer body data to enhance the customer fit experience, improve technical design, and optimize operations across your organization.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your product creation, operations, and go-to-market teams",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Improve sustainability",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "“We desperately wanted data to validate proposed grading and size chart changes. We were unable to work with competitors due to the high cost of acquiring their data. Instead, with the data from Bold Metrics, we were able to reference data from our actual customers on our site to validate our work before going live. CLUTCH!”",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-install sizing that communicates fit on the product page.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Our AI digital twin technology has been proven to consistently outperform standard size charts, camera-based technologies, and other question-based fit recommenders.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Don’t lose hard-earned customers to a complicated sizing process — connect them to their best size, in their preferred fit, with just a few easy clicks.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "The Smart Size Chart™ leverages our AI digital twin platform in combination with your brand's garment data to provide detailed size recommendations to your shoppers.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Contextualized results show shoppers how a garment will fit their specific body measurements, so they can choose based on personal fit preferences.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Sizing isn't singular and preferences are unique. Empower your shoppers to find their best fit, based on their personal style, activities, and preferences.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Easy setup, just copy and paste a snippet of code and immediately provide your shoppers with a best-in-class sizing solution.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Multiple Products. Multiple Solutions.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Utilize the Multi-SSC Experience, which uses our AI-powered digital twin platform alongside your product data to deliver individualized size recommendations for multiple products displayed on a single PDP.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Help shoppers find their best fit for every piece, whether a jacket and pants, a base layer and shell, or a bra and leggings. The Multi-SSC feature provides personalized, contextualized fit guidance, so customers can confidently purchase complete outfits, coordinated sets, or layered systems.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Fit isn't one-size-fits-all, and neither is a single size chart. With Multi-SSC, shoppers can choose their best size for each item based on their body, preferences, and use cases.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Seamless to set up — a simple code snippet enables a best-in-class multi-product fit experience on your PDP.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Help shoppers choose confidently for fast-growing kids—whether it’s everyday basics, school uniforms, or seasonal outerwear. SSC Kids provides precise, age-appropriate guidance right on your product page, so parents spend less time guessing and more time clicking add to cart.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-install sizing that communicates fit on the product page.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic Sizing Protocol™",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Size varies by style - scale your business by helping your shoppers find the right size, in their preferred fit, on a per-garment basis.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual Sizer™ references our AI digital twin platform in combination with your brand's garment data to provide detailed size recommendations to shoppers. Virtual Sizer™ is white-labeled to ensure that it fits seamlessly into your brand's personality.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Contextualized results show shoppers how a garment will fit their specific body measurements, so they can choose based on personal fit preferences.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Sizing isn't singular and preferences are unique. Empower your shoppers to find their best fit, based on their personal style, activities, and preferences.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Customize survey questions to go beyond traditional sizing inputs to collect detailed shopper information such as body shape, style preferences, loyalty properties, marketing activities, and more.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Progress towards sustainability initiatives",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "“With the Virtual Sizer™ the entire sizing process can be completed in a matter of minutes, allowing the sales rep to spend the additional time working on new accounts or providing higher levels of support to our existing customers.”",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "VP Product Innovation & Strategy, Fire-Dex",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-install sizing that communicates fit on the product page.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics is a San Francisco-based company that provides powerful SaaS solutions to help brands unlock the power of body data to improve the customer experience around fit.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Bold Metrics' AI body data platform leverages digital twin technology to optimize your brand's fit and sizing — improving conversion and AOV while reducing returns.",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build your brand's customer digital twin library giving you an in-depth analysis of your real customer's body data",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Build your brand's customer digital twin library",
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "pass": 1
+   },
+   {
+    "quote": "The Smart Size Chart™ leverages our AI digital twin platform in combination with your brand's garment data to provide detailed size recommendations to your shoppers.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Built on over 1 million child-specific digital twins and your brand’s unique sizing data, SSC Kids continuously adapts to deliver the right fit across ages 2–19.",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Personalize Your Brand's",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Our powerful Virtual Sizer™ API empowers apparel businesses with a customized fit and sizing experience tailored to your brand. From the input questions to the look and feel, Virtual Sizer™ is ideal for brands seeking a seamless sizing experience that is an extension of their brand's DNA.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand is unique. Customize the fitting experience to your brand's look and feel.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual Sizer™ references our AI digital twin platform in combination with your brand's garment data to provide detailed size recommendations to shoppers. Virtual Sizer™ is white-labeled to ensure that it fits seamlessly into your brand's personality.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients experience transformative results across their organizations. See how we can do the same for your brand.",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "Experience that matches your brand",
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Experience",
+    "url": "https://boldmetrics.com/solutions/virtual-tailor",
+    "pass": 1
+   },
+   {
+    "quote": "Experience that matches your brand",
+    "url": "https://boldmetrics.com/solutions/virtual-tailor",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics' AI-driven body data platform is designed to elevate your brand's fit and sizing strategy across every category of apparel. By leveraging advanced digital twin technology, our platform increases conversion rates and average order value while significantly reducing returns.",
+    "url": "https://boldmetrics.com/category-stories",
+    "pass": 1
+   },
+   {
+    "quote": "We feed purchase and return data into our algorithms adding unique sophistication to our machine-learning models dedicated to your brand and based on your actual shopper's behavior.",
+    "url": "https://boldmetrics.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "We process style and material details from your brand’s apparel collections. Your product details, specs, and design guidelines are integrated with body measurements, unlocking fit, and style preference choice for the shopper.",
+    "url": "https://boldmetrics.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "We build a library of your brand's actual customer body measurements, creating a digital twin of your shoppers, so that you can use data-rich actionable insights to design better apparel.",
+    "url": "https://boldmetrics.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Provide accurate recommendations based on shoppers' actual body measurements, fit preferences, and your brand's products on a style-by-style basis - no more shoppers comparing competitor brands on your site.",
+    "url": "https://info.boldmetrics.com/fit-frustration",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Bold Metrics solutions connect your shoppers to their best fit accurately, easily, and fast - driving sales and reducing returns. Improve your brand's sustainability efforts while empowering growth.",
+    "url": "https://info.boldmetrics.com/fit-frustration",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Today's shopper craves personalization as part of their online experience. Put your customers first with virtual fitting and realize the benefits of visualizing fit preference:",
+    "url": "https://boldmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go beyond a simple size recommendation and help shoppers make decisions based on their unique fit preferences. ASP reduces fit-related returns, converts hesitant shoppers, and keeps the checkout flow moving, turning sizing from a conversion barrier into a competitive advantage.",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in creating a work culture that enables our employees to thrive and strive — where hard work is tempered with fun and good synergy between teams, along with the occasional joke thrown in for good measure.",
+    "url": "https://boldmetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Bold Metrics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Bold Metrics",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Bold Metrics?",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Bold Metrics have?",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Revenue 2024: $3.2M Est., $12.3M Raised",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics has not published its revenue. GetLatka estimates it at about $3.2M a year (October 2024).",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics CEO, founders & employees",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Daina Burnes founded Bold Metrics in 2017 and runs it as CEO. Bold Metrics had 19 employees (October 2024, LinkedIn), down from 23 a year earlier.",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "What is Bold Metrics' revenue?",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Bold Metrics' revenue at about",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Bold Metrics have?",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The same platform trusted by global apparel brands —",
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study →",
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted for on-demand manufacturing, made-to-measure, and custom clothier applications, Virtual Tailor™ determines over 50 body measurements with tailor-level accuracy — no photos, scanning, or measuring tapes required.",
+    "url": "https://boldmetrics.com/solutions/virtual-tailor",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions are implemented across many digital apparel experiences built on an ever-growing database of consumer digital twins. We work with clients of all sizes — from custom clothiers to enterprise-level retailers and manufacturers — to improve apparel intelligence, optimize supply chains, improve inventory management, and promote sustainability.",
+    "url": "https://boldmetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are a venture-backed well-funded company and work with some of the world’s largest brands, retailers, and clothing manufacturers in the U.S., Europe, and Asia. Our office is located in San Francisco, CA.",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Travel Moments in Japan with Mastercard®",
+    "url": "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bold Metrics | AI body data platform — Bold Metrics’ AI fit and sizing platform utilizes digital twin technology and body data to improve apparel brand's profits, sustainability, and operations.",
+    "url": "https://boldmetrics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics - Mastercard — Bold MetricsのAIボディデータプラットフォームは、デジタルツイン技術を使用して正確なサイズとフィット感の推奨事項を提供し、AOVとコンバージョンを向上させ、返品を削減します。4～6件の買い物客の入力から、50件以上の ...",
+    "url": "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "pass": 3
+   },
+   {
+    "quote": "Platform - The Bold Metrics — Bold Metrics AI Body Data platform unlocks the power of customer body data to drive data-led decisions, operational efficiencies, and personalization.",
+    "url": "https://boldmetrics.com/platform",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics | デジタルツイン技術を活用したプラットフォーム | Too... — 説明 Bold Metricsは、デジタルツイン技術とボディデータを活用してアパレル業界を革新するために設計された、先進的なAI駆動のプラットフォームです。このプラットフォームは、ボディ測定の取得において比類のない精度を提供し、アパレルブランドが運営を最適化し、返品を減少させ、持続 ...",
+    "url": "https://toolpotion.ai/ja/ai-apps/bold-metrics-ai-body-data-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics | Agentic Sizing Protocol : デジタルツイン技術を活用... — Bold Metricsは、AIを活用したボディデータプラットフォームで、デジタルツイン技術を用いてアパレルブランドに正確なフィット感とサイズの推奨を提供します。わずか4〜6の簡単な質問から50以上の個別の身体測定値をマッピングし、各買い物客にユニークなデジタルツインを作成します。この ...",
+    "url": "https://hootool.ai/ja/product/boldmetrics-com",
+    "pass": 3
+   },
+   {
+    "quote": "Capabilities - Bold Metrics — Learn how Bold Metrics' AI Body Data platform provides unmatched accuracy and body data intelligence to fit any need.",
+    "url": "https://boldmetrics.com/capabilities",
+    "pass": 3
+   },
+   {
+    "quote": "Blog — Bold Metrics is revolutionizing the apparel industry with AI sizing technology. Learn from client success stories, industry insights, and more.",
+    "url": "https://blog.boldmetrics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Platform - boldmetrics.com — Bold Metrics AI Body Data platform unlocks the power of customer body data to drive data-led decisions, operational efficiencies, and personalization.",
+    "url": "https://boldmetrics.com/platform",
+    "pass": 3
+   },
+   {
+    "quote": "Fit Frustration - info.boldmetrics.com — Say goodbye to fit frustration with Bold Metrics AI sizing solutions. Unlock the power of body data to boost conversion and AOV while reducing returns.",
+    "url": "https://info.boldmetrics.com/fit-frustration",
+    "pass": 3
+   },
+   {
+    "quote": "Powering the perfect product page - info.boldmetrics.com — As shoppers, we know what it takes to get your UX right. That's why Bold Metrics AI powers the fit engine of the perfect product page.",
+    "url": "https://info.boldmetrics.com/the-perfect-product-page",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics - Mastercard — Mastercard Partner Advantageプログラムを探索し、ビジネスソリューションの設計、統合、拡張を支援するパートナーとつながりましょう。",
+    "url": "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Case Studies — The brand found that the average order value (AOV) with a customer who used the Smart Size Chart was almost 12% more than those who did not, resulting in an ROI gain of 393% from AOV increase alone in just seven months.",
+    "url": "https://info.boldmetrics.com/hubfs/Case+Studies/Workwear+Case+Study+2023+M.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Case Studies — Pact aims to increase customer confidence in selecting the right fit to offer a more personalized shopping experience, increase their conversion, and see a significant decrease in returns due to sizing uncertainty. Pact had considered using and evaluated sizing solutions in the past, but were hesitant to add another step to the purchasing process.",
+    "url": "https://info.boldmetrics.com/hubfs/Case+Studies/Pact+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics B2B Case Studies & Customer Successes — Bold Metrics has created a suite of AI technologies that allows brands to accurately predict customer body measurements and relate them to garment specifications. Using their cutting-edge machine learning algorithms, retailers and brands are ditching conventional sizing solutions and leveraging their technology to reduce returns and increase con",
+    "url": "https://www.casestudies.com/company/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Mizzen+Main boosts revenue and conversions with ... — Mizzen+Main (Apparel Manufacturing) partnered with Bold Metrics (Software Development) to solve key challenges. \"Mizzen+Main increases revenue 7% with Bold Metrics\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/bold-metrics/case-study/mizzenmain-increases-revenue-7-with-bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Bold Metrics — Bold Metrics is the industry leader in AI fit and sizing solutions enabling brands to create a virtual in-store fitting room experience online.",
+    "url": "https://boldmetrics.com/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Revenue, Funding & Valuation - prospeo.io — Bold Metrics has revenue of $8,500,000, estimated valuation of $27,200,000, $8,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Revenue 2024: $3.2M Est. ARR, $12.3M Raised — Oct 17, 2024 · Bold Metrics 2024 estimated revenue: $3.2M ARR (up from $2.8M in 2023). Total funding: $12.3M across 4 rounds. 19 employees Updated Oct 17, 2024.",
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics 2026 Company Profile: Valuation, Funding ...Bold Metrics – Company Insights & Financial Strength – 2026Bold Metrics - 2026 Company Profile, Team, Funding ... - TracxnBold Metrics - Overview, News & Similar companies - ZoomInfoBold Metrics — Company Profile | The Company Check — Information on valuation, funding, cap tables, investors, and executives for Bold Metrics. Use the PitchBook",
+    "url": "https://pitchbook.com/profiles/company/63789-67",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics - 2026 Company Profile, Team, Funding ... - Tracxn — Apr 3, 2026 · Bold Metrics - About the company Bold Metrics is a series A company based in Austin (United States), founded in 2012 by Daina Burnes and Morgan Linton. It operates as a Provider of SaaS-based AI-enabled virtual trial fitting solution for fashion retailers and brands. Bold Metrics has raised $12.3M in funding from Besse",
+    "url": "https://tracxn.com/d/companies/boldmetrics/__WVTk4sNbH_mRXQHycCoUuBuBgcei86Ff_F3ifhCyyK4",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics – Company Insights & Financial Strength – 2026 — Tracking Bold Metrics reveals estimated revenue of $4.6M, team of around 30+ employees, operating in San Francisco, a sign of continued relevance.",
+    "url": "https://compworth.com/company/bold-metrics",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Fit intelligence has become a core pillar of apparel ... boldmetrics (Bold Metrics). 4 likes 1 replies. Fit intelligence has become a core pillar of apparel ecommerce. But not every platform delivers the same results. 📊 ...",
+    "url": "https://x.com/boldmetrics/status/2070622215390023706",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics on X: \"Pretty neat idea, an Agentic Commerce ... Pretty neat idea, an Agentic Commerce Index, thanks to Yuri for putting this together. While consumers still are trying to wrap their heads around agents doing the entire end-to-end shopping journey, payment companies are getting everything ready, still early, but exciting to see how fast it's mo…",
+    "url": "https://x.com/boldmetrics/status/2119803104577327300",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics on X: \"@boldmetrics announces a new partnership ... Bold Metrics on X: \"@boldmetrics announces a new partnership with @queenofraw - an A.I-powered platform that keeps textile waste out of landfills and turns pollution into profit.",
+    "url": "https://x.com/boldmetrics/status/1337398061765627906",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics (@boldmetrics) / X The AI Body Data Platform: powering fit and sizing for apparel brands and retailers globally.",
+    "url": "https://x.com/boldmetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Morgan on X: \"@addyosmani @boldmetrics Will do! And thanks ... @addyosmani @boldmetrics Will do! And thanks for doing this, seriously, was like the last mile I felt like we had to solve ourselves for too long!",
+    "url": "https://x.com/morganlinton/status/2125021534133899473",
+    "pass": 3
+   },
+   {
+    "quote": "Join us for our July 26 #webinar with Pact & Sourcing Journal ... Bold Metrics (@boldmetrics). 148 views. Join us for our July 26 #webinar with Pact & Sourcing Journal! Register below ⬇️ #AI #sizingsolutions #sizing",
+    "url": "https://x.com/boldmetrics/status/1675907224609378304",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Smart Size Chart | LinkedIn Bold Metrics Smart Size Chart Easy API integration means it's simple to get the AI-powered Smart Size Chart up and running on your eCommerce site so you can start reducing returns and improving the customer retail experience around fit. Proven to boost conversion and slash return rates by almost a third. Request a demo today.",
+    "url": "https://in.linkedin.com/products/boldmetrics-smart-size-chart/",
+    "pass": 3
+   },
+   {
+    "quote": "Daina Burnes - Bold Metrics Inc | LinkedInVirtual Tailor API - LinkedInApparel Insights™ - LinkedIn Jan 28, 2014 · Founder and CEO of Bold Metrics, Inc (BMI), headquartered in San Francisco, California… · Experience: Bold Metrics Inc · Location: United States · 500+ connections on LinkedIn. View Daina ... Virtual Tailor API | Bold Metrics’ core AI Body Scanning technology captures the human body f",
+    "url": "https://www.linkedin.com/in/dainaburnes",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Inc. - LinkedIn Bold Metrics Inc. (BMI) has created a suite of AI technologies that allows brands to accurately predict customer body measurements and relate them to garment specifications. Using our cutting-edge ...",
+    "url": "https://www.linkedin.com/company/boldmetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics Inc. - LinkedIn Bold Metrics Inc. | Bold Metrics technology enables brands to build a scalable library of shopper digital twins, unlocking the power of body data to meet the demands of today's increasingly ...",
+    "url": "https://www.linkedin.com/products/boldmetrics-bold-metrics-inc/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bold Metrics - FacebookContactless Fit™ by Bold Metrics helps apparel ... - FacebookBold Metrics - Founded in 1983 and headquartered in... - FacebookBold Metrics and Mizzen+Main are now... - FacebookBold Metrics - A recent article in... | FacebookBold Metrics - Bold Metrics helps apparel brands and ...Bold Metrics is now powering sizing for... - Facebook Aug 30, 2023 · Bold Metrics. 398 followers.",
+    "url": "https://www.facebook.com/boldmetrics/",
+    "pass": 3
+   },
+   {
+    "quote": "Contactless Fit™ by Bold Metrics helps apparel ... - Facebook Sep 21, 2020 · Contactless Fit™ by Bold Metrics helps apparel brands connect customers to their best size, according to their personal fit preferences, in just a few clicks.",
+    "url": "https://www.facebook.com/boldmetrics/videos/contactless-fit-by-bold-metrics-helps-apparel-brands-connect-customers-to-their/964331357376858/",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics - Founded in 1983 and headquartered in... - Facebook Founded in 1983 and headquartered in Medina, Ohio, Fire-Dex is a family-owned global manufacturer of #PPE for first responders and the nation's largest Independent Service Provider (ISP) of PPE care...",
+    "url": "https://www.facebook.com/boldmetrics/posts/770775004758938/",
+    "pass": 3
+   },
+   {
+    "quote": "Bold Metrics and Mizzen+Main are now... - Facebook Bold Metrics and Mizzen+Main are now working together to redefine performance menswear fit Mizzen+Main shoppers can now use the Find My Size solution powered by Bold Metrics’ AI-driven Smart Size Chart to quickly and accurately find the best size for their preferred fit.",
+    "url": "https://www.facebook.com/boldmetrics/posts/854540433049061/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://boldmetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/solutions/agentic-sizing-protocol",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/solutions/apparel-insights",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/solutions/smart-size-chart",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/solutions/virtual-sizer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/solutions/virtual-tailor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/category-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://boldmetrics.com/hs-fs/hubfs/GoBolt-All-Logos_GoBolt-Primary-for-White-Bg%20(1).png?width=240&name=GoBolt-All-Logos_GoBolt-Primary-for-White-Bg%20(1).png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://boldmetrics.com/hs-fs/hubfs/bm-icons/bm-icon-person-hexagons-deep.png?width=44&height=44&name=bm-icon-person-hexagons-deep.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://boldmetrics.com/hs-fs/hubfs/bm-logos-transparent/american-tall-updated-logo-t.png?height=48&name=american-tall-updated-logo-t.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://boldmetrics.com/hs-fs/hubfs/bm-logos-transparent/amsale-logo-t.png?height=48&name=amsale-logo-t.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://boldmetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toolpotion.ai/ja/ai-apps/bold-metrics-ai-body-data-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A0%B1%E5%A0%82",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/capabilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.boldmetrics.com/fit-frustration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.boldmetrics.com/the-perfect-product-page",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boldmetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.boldmetrics.com/hubfs/Case+Studies/Workwear+Case+Study+2023+M.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://info.boldmetrics.com/hubfs/Case+Studies/Pact+Case+Study.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/bold-metrics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/bold-metrics/case-study/mizzenmain-increases-revenue-7-with-bold-metrics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/bold-metrics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/bold-metrics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/63789-67",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/boldmetrics/__WVTk4sNbH_mRXQHycCoUuBuBgcei86Ff_F3ifhCyyK4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics/status/2070622215390023706",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics/status/2119803104577327300",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics/status/1337398061765627906",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/products/boldmetrics-smart-size-chart/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/dainaburnes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/boldmetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/boldmetrics-bold-metrics-inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/boldmetrics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/boldmetrics/videos/contactless-fit-by-bold-metrics-helps-apparel-brands-connect-customers-to-their/964331357376858/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/boldmetrics/posts/770775004758938/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/boldmetrics/posts/854540433049061/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/morganlinton/status/2125021534133899473",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boldmetrics/status/1675907224609378304",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Boldmetrics 日本 導入",
+   "results": [
+    "https://boldmetrics.com/",
+    "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "https://boldmetrics.com/platform",
+    "https://toolpotion.ai/ja/ai-apps/bold-metrics-ai-body-data-platform",
+    "https://hootool.ai/ja/product/boldmetrics-com",
+    "https://www.firstcvc.jp/global/boldmetrics.com",
+    "https://jp.linkedin.com/pulse/ai-success-stories-bold-metrics-kevin-corrigan-fjhpf?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/博報堂",
+    "https://boldmetrics.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://boldmetrics.com/capabilities",
+    "https://blog.boldmetrics.com/",
+    "https://www.moodys.com/web/ja/jp/moodys-company-info.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics Japan",
+   "results": [
+    "https://boldmetrics.com/platform",
+    "https://info.boldmetrics.com/fit-frustration",
+    "https://info.boldmetrics.com/the-perfect-product-page",
+    "https://boldmetrics.com/",
+    "https://www.mastercard.com/jp/ja/business/services/mastercard-partner-advantage-program/find-a-partner/bold-metrics.html",
+    "https://www.linkedin.com/company/boldmetrics",
+    "https://impactmetrics.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics manufacturing customer case study",
+   "results": [
+    "https://info.boldmetrics.com/hubfs/Case+Studies/Workwear+Case+Study+2023+M.pdf",
+    "https://info.boldmetrics.com/hubfs/Case+Studies/Pact+Case+Study.pdf",
+    "https://www.casestudies.com/company/bold-metrics",
+    "https://www.casestudies.com/company/bold-metrics/case-study/mizzenmain-increases-revenue-7-with-bold-metrics",
+    "https://boldmetrics.com/customer-stories",
+    "https://blog.boldmetrics.com/customer-story-bold-metrics-canada-goose-conversion",
+    "https://blog.boldmetrics.com/customer-story-bold-metrics-workwear-aov"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.xm.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bold-metrics-revenue",
+    "https://getlatka.com/companies/bold-metrics",
+    "https://pitchbook.com/profiles/company/63789-67",
+    "https://tracxn.com/d/companies/boldmetrics/__WVTk4sNbH_mRXQHycCoUuBuBgcei86Ff_F3ifhCyyK4",
+    "https://compworth.com/company/bold-metrics",
+    "https://www.zoominfo.com/c/bold-metrics-inc/400317815",
+    "https://www.thecompanycheck.com/company/b/bold-metrics/q1vofhy7j938emq6q"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Boldmetrics",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/bold_llama3428/n/nf91871853a31?hl=en",
+    "https://note.com/bold_slug5139/n/n59bc408eea63?hl=en",
+    "https://note.com/ai_prompt_o00/n/na86d952ac9a3?hl=en",
+    "https://note.com/ai_prompt_o00/n/na86d952ac9a3",
+    "https://note.com/engawa_notes/n/n76a3bf6566fd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Boldmetrics",
+   "results": [
+    "https://x.com/boldmetrics/status/2070622215390023706",
+    "https://x.com/boldmetrics/status/2119803104577327300",
+    "https://x.com/boldmetrics/status/1337398061765627906",
+    "https://x.com/boldmetrics",
+    "https://x.com/boldmetrics/status/2126512608014684498",
+    "https://x.com/boldmetrics/status/2126327007474831628",
+    "https://x.com/boldmetrics/status/1630588137180110850"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Boldmetrics",
+   "results": [
+    "https://in.linkedin.com/products/boldmetrics-smart-size-chart/",
+    "https://www.linkedin.com/in/dainaburnes",
+    "https://www.linkedin.com/company/boldmetrics",
+    "https://www.linkedin.com/products/boldmetrics-bold-metrics-inc/",
+    "https://in.linkedin.com/posts/boldmetrics_ai-and-its-impact-on-apparel-sizing-activity-7034876641243762688-urdj",
+    "https://www.linkedin.com/products/boldmetrics-virtual-tailor-api",
+    "https://www.linkedin.com/products/boldmetrics-apparel-insights™/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Boldmetrics",
+   "results": [
+    "https://www.facebook.com/boldmetrics/",
+    "https://www.facebook.com/boldmetrics/videos/contactless-fit-by-bold-metrics-helps-apparel-brands-connect-customers-to-their/964331357376858/",
+    "https://www.facebook.com/boldmetrics/posts/770775004758938/",
+    "https://www.facebook.com/boldmetrics/posts/854540433049061/",
+    "https://www.facebook.com/boldmetrics/posts/827585352411236/",
+    "https://www.facebook.com/boldmetrics/posts/849657713537333/",
+    "https://www.facebook.com/boldmetrics/posts/bold-metrics-helps-apparel-brands-and-retailers-unlock-the-power-of-body-data-to/620605749775865/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/lively_ferret926/n/n218570dde5f2",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://boldmetrics.com/",
+    "https://boldmetrics.com/careers",
+    "https://www.linkedin.com/company/boldmetrics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boldmetrics X 投稿",
+   "results": [
+    "https://x.com/morganlinton/status/2125021534133899473",
+    "https://x.com/boldmetrics",
+    "https://x.com/boldmetrics/status/1675907224609378304",
+    "https://boldmetrics.com/",
+    "https://x.com/boldmetrics/status/2119803104577327300",
+    "https://boldmetrics.com/platform",
+    "https://blog.boldmetrics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部39頁・検索12回）"
+ }
+}

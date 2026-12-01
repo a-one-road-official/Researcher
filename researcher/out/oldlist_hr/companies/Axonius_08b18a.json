@@ -1,0 +1,888 @@
+{
+ "name": "Axonius",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜商談中",
+ "researched_at": "2026-12-01T06:54:31.990141+00:00",
+ "official_url": "https://www.axonius.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Established",
+    "value": "Established：2017",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：2017",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "New York, New York, United States",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "label": "HQ",
+    "value": "New York City, NY, USA",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$200M",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "なぜ今、ARR2億ドルを突破するほどこのツールが評価されているのか、現場目線で紐解いていく",
+    "url": "https://tectecasobi.hatenablog.com/entry/2026/05/21/100051",
+    "pass": 3
+   },
+   {
+    "quote": "Poly improves asset visibility and compliance with Axonius for 6,500+ employees",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius Revenue 2023: $100M, $2.6B Valuation",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius' annual revenue was $100M in December 2023, the most recent reported figure.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius CEO, founders & employees",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Dean Sysman founded Axonius in 2017 and runs it as CEO. Axonius has 825 employees (November 2025, LinkedIn), up from 632 a year earlier.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "What is Axonius' revenue?",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius' annual revenue was",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Axonius have?",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "$100 million ARR",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "bvp.com/atlas/lessons-from-axonius-100-million-arr-and-beyond",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Axonius - Achieving comprehensive asset/vulnerability management -Macnica",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have a problem like this?",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "We have contracts for multiple products with similar functions for different purposes, and we can't keep up with managing them.",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "It takes time to process data when managing multiple pieces of information in an integrated manner.",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover assets where IT management/security products (agents, etc.) are not deployed correctly",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Venture Capital and Private Equity Principals",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise (1001+)",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "MarinHealth Stops IoT Device Malware in Its Tracks and Inspires a New Axonius Product",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cimpress doubles EDR coverage from 40% to 80% with Axonius",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Poly improves asset visibility and compliance with Axonius for 6,500+ employees",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Federal Credit Union increases protected remote devices by 18% with Axonius",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "North Lincolnshire and Goole NHS Foundation Trust Reduce IoT Risk and Achieve DSP Toolkit Compliance with Axonius",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius is privately held, so there is no Axonius stock to buy. Investors valued it at $2.6B in its March 2024 Series E.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "No. Axonius is a private company, so its shares aren't traded on a stock exchange.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": ", launching innovative products like SaaS Management via its AxoniusX arm, and earning recognition as one of the fastest-growing cybersecurity startups from CNBC, Forbes, Fortune, and others, while managing millions of assets globally[1][4][5].",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": ": Delights users with elegant, intuitive interfaces that turn visibility into intelligent actions—prioritizing critical risks, automating policy enforcement, and providing context for smart decisions on exposures and misconfigurations[1][2][4].",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": ": Innovation arm rapidly develops and launches products like SaaS Management (growing fast, potentially unicorn-scale), unifying solutions for evolving security, IT, and operational needs in one platform[1].",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Proven Scale and Recognition",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": ": Manages millions of assets for global enterprises; cited for rapid growth, workplace culture (Fortune's Best Small & Medium Workplaces, Great Place to Work), and diversity focus[4][5][7].",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "axonius.com/newsroom/press-release/axonius-named-a-top-cybersecurity-startup",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "axonius.com/newsroom/press-release/axonius-named-one-of-fortunes-2021-best-small-medium-workplaces",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Handling Manufacturer",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Computer Hardware Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Sporting Goods Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Government Research Agency - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【2026年最新】AxoniusのAI資産管理がやばい。本音レビュー - 新しい... — May 21, 2026 · ざっくり言うと、Axoniusは「社内のあらゆるデバイスやアプリが、今どこでどう動いているか」を一元管理するためのプラットフォームだ。 最近は部署単位で勝手にSaaS（クラウドサービス）を契約してAIツールを使うケースが激増している。",
+    "url": "https://tectecasobi.hatenablog.com/entry/2026/05/21/100051",
+    "pass": 3
+   },
+   {
+    "quote": "The Asset Intelligence Platform | Axonius.com — Axonius automatically inventories all software — including AI clients — across every managed and unmanaged device. Full context on versions, risk, ownership, and lifecycle status included.",
+    "url": "https://www.axonius.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - Achieving comprehensive asset/vulnerability ... — Axonius is a platform that visualizes all IT assets and vulnerability information and centralizes risk management. It achieves efficient security through automation and integrated management.",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius（アクソニウス）包括的な資産/脆弱性管理を実現_マクニカ — 各ツールから集約したデータを自動で突合・正規化することで、精度の高い資産インベントリ管理を可能にします。 セキュリティギャップの特定とリスク管理 「アンチウイルスが未導入の端末」や「未管理のクラウドアカウント」などを分析し可視化します。",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Axoniusの特徴・導入事例など製品情報を紹介！【ITreview】IT製品のレ... — Aug 22, 2025 · 導入経験者によるリアルな評価や口コミを通じて、製品の機能や使い勝手、サポート品質などを比較できます。 まずは実際のユーザーの声をチェックしてみてください。 あなたのビジネスにぴったりの選択肢がきっと見つかります。",
+    "url": "https://www.itreview.jp/products/axonius/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius Partner Experience — Welcome to Axonius Partner Xchange, a platform for partners to collaborate, access resources, and grow their cybersecurity asset management expertise.",
+    "url": "https://partners.axonius.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The Asset Intelligence Platform | Axonius.com — The asset intelligence platform for taking intelligence action: Get a Demo. Request Pricing.",
+    "url": "https://www.axonius.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius（アクソニウス）包括的な資産/脆弱性管理を実現_マクニカ — Axoniusは、すべてのIT資産や脆弱性情報を可視化し、リスクを一元管理するプラットフォームです。 自動化と統合管理により、効率的なセキュリティを実現します。",
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "The Asset Intelligence Platform | Axonius.com — Axonius AI turns a plain-language question into an answer grounded in your live environment, and, with your approval, acts on it. Every answer and action is grounded in your live asset data, whether you work in the platform or outside of it.",
+    "url": "https://www.axonius.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Who We Are | Axonius — Axonius was founded in 2017 with one vision - to help you preemptively tackle hard-to-spot exposures, misconfigurations, and operational challenges across your entire technology footprint – all in one place, backed by one asset data model.",
+    "url": "https://www.axonius.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - Achieving comprehensive asset/vulnerability ...Axonius（イスラエルおよびアメリカを拠点とするサイバーセキュリティ...「あなたの組織が管理する端末数を知っていますか？」IT資産管理の課...Axonius Asset Cloud — Axonius is a platform that visualizes all IT assets and vulnerability information and centralizes risk management. It achieves efficient security through automation and integrated management. Axoniusは、アメリカ・ニューヨークに本社を置き、イスラエル・テルアビブに研究開発センターを構えるサイバ",
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius（イスラエルおよびアメリカを拠点とするサイバーセキュリティ... — Axoniusは、アメリカ・ニューヨークに本社を置き、イスラエル・テルアビブに研究開発センターを構えるサイバーセキュリティ企業であり、サイバーセキュリティ資産管理プラットフォームの研究開発と提供に注力している。",
+    "url": "https://baike.baidu.com/ja/item/Axonius/2465674",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius Customer Stories | Successes in Cybersecurity & Asset ... — Explore Axonius customer stories to see how organizations across industries are leveraging our platform to enhance cybersecurity, streamline asset management, and drive operational efficiency.",
+    "url": "https://www.axonius.com/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "38 Axonius Case Studies, Success Stories, & Customer Stories — Learn what their customers think, get 38 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - Customer Case Study — Axonius (Computer & Network Security) partnered with Kickstand (Public Relations and Communications) to solve key challenges. \"Axonius - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/kickstand/case-study/axonius-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "InComm Payments Enhances Security Posture with Axonius — InComm Payments gained real-time asset visibility with Axonius, increasing workflow efficiency 30% and completing PCI compliance projects in half the time.",
+    "url": "https://www.axonius.com/customer-stories/incomm-payments",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius Revenue 2023: $100M, $2.6B Valuation - getlatka.com — Oct 30, 2026 · Axonius 2023 revenue: $100M. Valuation: $2.6B. Total funding: $200M across 1 round. 670 customers, 825 employees. Founded 2017. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius – Revenue, Valuation & Top Competitors – 2026 — Employee growth reached 12% as Axonius completed its Series E funding round. The company is based in New York City and serves the IT Security industry. Axonius secured $595M in funding across 6 rounds to date. Productivity metrics show $273.6K revenue per employee across the 806-person workforce.",
+    "url": "https://compworth.com/company/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius 2026 Company Profile: Valuation, Funding & Investors ...Axonius: Funding, Team & Investors | Startup IntrosAxonius - 2026 Company Profile, Team, Funding & Competitors ...Axonius - Overview, News & Similar companies | ZoomInfo.comAxonius: $595M Funding, 706 Employees & Latest News | Mandos — Information on valuation, funding, cap tables, investors, and executives for Axonius. Use the PitchB",
+    "url": "https://pitchbook.com/profiles/company/185933-08",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The firm generates over $100 million in annual recurring revenue with a workforce of more than 500 employees. The venture-backed business has reached a $2.6 billion valuation after raising approximately $700 million in total funding, which includes a recent $200 million Series E extension.",
+    "url": "https://startupintros.com/orgs/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - 2026 Company Profile, Team, Funding & Competitors ... — Mar 3, 2026 · Axonius is a series E company based in New York City (United States), founded in 2017 by Dean Sysman, Ofri Shur and Avidor Bartov. It operates as a Cloud based asset attack surface management solutions provider.",
+    "url": "https://tracxn.com/d/companies/axonius/__FKDdrWR6HqseJbXi8bSpHFzibSlmsPqwYcPHrBgXwDI",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Axonius (@AxoniusInc) / X Pivoting across tools to inventory your AI apps is a slow way to find out what you have. With the Axonius AI Companion, security and IT teams can accomplish that with one prompt. Watch the demo.",
+    "url": "https://x.com/AxoniusInc",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius on X: \"Robert Skinner (executive chairman of Axonius ... Oct 1, 2026 · Robert Skinner (executive chairman of Axonius Federal Systems) and @ gregotto from @ CyberScoopNews talked about the Big Four nation-states (China, Iran, North Korea, and Russia) for an episode of the Safe Mode podcast.",
+    "url": "https://x.com/AxoniusInc/status/2105734492598268136",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius Federal Systems (@AxoniusFederal) / Posts / X Sep 21, 2023 · Axonius Federal Systems (@AxoniusFederal) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/AxoniusFederal",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius on X: \"Zero scanner findings on PHP2Shell. The ... Oct 21, 2026 · Read our blog to learn more about how to identify and fix vulnerable assets impacted by PHP2Shell: axonius.com/blog/php2shell…",
+    "url": "https://x.com/AxoniusInc/status/2113035145263665154",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius (@AxoniusInc) / X AI without controls in a federal environment is a compliance problem. Jared Vichengrad (senior vice president and general manager at Axonius Federal Systems) on why moving too fast with AI costs more than moving with proper processes.",
+    "url": "https://x.com/AxoniusInc",
+    "pass": 3
+   },
+   {
+    "quote": "@axonius | X The latest posts from @axonius",
+    "url": "https://x.com/axonius",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Axonius - LinkedIn Transform asset intelligence into intelligent action with Axonius. | Axonius is the asset intelligence platform for unified security operations and exposure management.",
+    "url": "https://www.linkedin.com/company/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - LinkedIn Axonius | The Axonius Asset Cloud is the asset intelligence platform built to work across your entire technology stack.",
+    "url": "https://www.linkedin.com/products/axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius | LinkedIn Axonius is the asset intelligence platform for unified security operations and exposure management. The Axonius Asset Cloud is the one source of truth for assets and exposures across an...",
+    "url": "https://br.linkedin.com/company/axonius",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - LinkedIn Axonius is the asset intelligence platform for unified security operations and exposure management. The Axonius Asset Cloud is the one source of truth for assets and exposures across an...",
+    "url": "https://il.linkedin.com/company/axonius",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Axonius | New York NY - FacebookAxonius - In this month’s Employee Spotlight, we’re... | FacebookFaced with hard-to-identify tech stack redundancies and an ...Axonius - \"The hidden value behind Axonius is the fact ...Axonius - Members of our NYC-based team celebrated summer ...Financial technology firm Avant centralizes and enhances its ...Meet Axonius at Black Hat | Headed to Black Hat? If asset ",
+    "url": "https://www.facebook.com/Axonius/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - In this month’s Employee Spotlight, we’re... | Facebook Aug 11, 2022 · In this month’s Employee Spotlight, we’re chatting with Director of Commercial and Channel Sales Engineering Drew Senko. Read all about what it’s like to be an Axonian and Drew’s wisdom for career success! AXONIUS.COM Employee Spotlight: Drew Senko",
+    "url": "https://www.facebook.com/Axonius/posts/in-this-months-employee-spotlight-were-chatting-with-director-of-commercial-and-/5553820757971677/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - \"The hidden value behind Axonius is the fact ... \"The hidden value behind Axonius is the fact that all the groups within IT collaborating more than they ever did because they all have the same data.\" - Jerich Beason, CISO & Senior Vice President of Epiq Watch our newest case study to learn how Epiq democratized asset data with Axonius. https://okt.to/IcF2tX",
+    "url": "https://www.facebook.com/Axonius/videos/the-hidden-value-behind-axonius-is-the-fact-that-all-the-groups-within-it-collab/679447776712696/",
+    "pass": 3
+   },
+   {
+    "quote": "Axonius - Members of our NYC-based team celebrated summer ... Jul 27, 2022 · Raf Borges, Director of Security Operations at Axonius, has worked with organizations making this transition. He’s seen why teams struggle—and how they can break free.",
+    "url": "https://www.facebook.com/Axonius/posts/5513619848658435/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.axonius.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tectecasobi.hatenablog.com/entry/2026/05/21/100051",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ARCHION",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.axonius.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axon.com/resources/axon-manufacturing-case-study",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/kickstand/case-study/axonius-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/axonius",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/axonius",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/185933-08",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/axonius",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AxoniusInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxoniusInc/status/2105734492598268136",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxoniusFederal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxoniusInc/status/2113035145263665154",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/axonius",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/axonius/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/axonius",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/axonius",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Axonius/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Axonius/posts/in-this-months-employee-spotlight-were-chatting-with-director-of-commercial-and-/5553820757971677/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Axonius/videos/the-hidden-value-behind-axonius-is-the-fact-that-all-the-groups-within-it-collab/679447776712696/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Axonius/posts/5513619848658435/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxoniusInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/axonius",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxoniusFederal",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Axonius 日本 導入",
+   "results": [
+    "https://tectecasobi.hatenablog.com/entry/2026/05/21/100051",
+    "https://www.axonius.com/",
+    "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "https://www.itreview.jp/products/axonius/profile",
+    "https://mnb.macnica.co.jp/2025/06/asm/axonius.html",
+    "https://techblitz.com/startup-interview/axonius/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ARCHION",
+    "https://partners.axonius.com/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.axonius.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.axial-r.com/company/shops/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius Japan",
+   "results": [
+    "https://www.macnica.co.jp/business/security/manufacturers/axonius/",
+    "https://www.axonius.com/",
+    "https://www.axonius.com/company",
+    "https://www.macnica.co.jp/en/business/security/manufacturers/axonius/",
+    "https://baike.baidu.com/ja/item/Axonius/2465674",
+    "https://docs.axonius.com/",
+    "https://techblitz.com/startup-interview/axonius/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius manufacturing customer case study",
+   "results": [
+    "https://www.axonius.com/customer-stories",
+    "https://www.axon.com/resources/axon-manufacturing-case-study",
+    "https://www.featuredcustomers.com/vendor/axonius/case-studies",
+    "https://www.casestudies.com/company/kickstand/case-study/axonius-customer-case-study",
+    "https://www.axonius.com/customer-stories/incomm-payments",
+    "https://www.casestudies.com/company/axonius",
+    "https://docs.axonius.com/docs/use-cases-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius white label OR reseller OR partner program",
+   "results": [
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/axonius",
+    "https://compworth.com/company/axonius",
+    "https://pitchbook.com/profiles/company/185933-08",
+    "https://startupintros.com/orgs/axonius",
+    "https://tracxn.com/d/companies/axonius/__FKDdrWR6HqseJbXi8bSpHFzibSlmsPqwYcPHrBgXwDI",
+    "https://www.zoominfo.com/c/axonius-inc/435331760",
+    "https://mandos.io/data/companies/axonius"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Axonius",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/login",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Axonius",
+   "results": [
+    "https://x.com/AxoniusInc",
+    "https://x.com/AxoniusInc/status/2105734492598268136",
+    "https://x.com/AxoniusFederal",
+    "https://x.com/AxoniusInc/status/2113035145263665154",
+    "https://x.com/AxoniusInc/status/2117644402122453338",
+    "https://x.com/SlashdotMedia/status/2118073858368450623",
+    "https://x.com/AxoniusInc/status/2064771889596191039"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Axonius",
+   "results": [
+    "https://www.linkedin.com/company/axonius",
+    "https://www.linkedin.com/products/axonius/",
+    "https://br.linkedin.com/company/axonius",
+    "https://il.linkedin.com/company/axonius",
+    "https://il.linkedin.com/in/ofri-shur-3683a13b",
+    "https://ie.linkedin.com/in/dara-hess-4b20a984",
+    "https://uk.linkedin.com/in/justincoker"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Axonius",
+   "results": [
+    "https://www.facebook.com/Axonius/",
+    "https://www.facebook.com/Axonius/posts/in-this-months-employee-spotlight-were-chatting-with-director-of-commercial-and-/5553820757971677/",
+    "https://www.facebook.com/Axonius/videos/the-hidden-value-behind-axonius-is-the-fact-that-all-the-groups-within-it-collab/679447776712696/",
+    "https://www.facebook.com/Axonius/posts/5513619848658435/",
+    "https://www.facebook.com/Axonius/videos/meet-axonius-at-black-hat/1923102347710221/",
+    "https://www.facebook.com/Axonius/videos/gigamon-case-study/1232538934407534/",
+    "https://www.facebook.com/Axonius/videos/financial-technology-firm-avant-centralizes-and-enhances-its-it-data-with-axoniu/1322386902231421/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.axonius.com/company/leadership",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.axonius.com/newsroom/press-release/axonius-surpasses-200m-arr-appoints-joe-diamond-ceo",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Axonius X 投稿",
+   "results": [
+    "https://x.com/AxoniusInc",
+    "https://x.com/axonius",
+    "https://x.com/AxoniusFederal",
+    "https://www.axonius.com/",
+    "https://docs.axonius.com/",
+    "https://www.axonius.com/platform/exposures",
+    "https://docs.axonius.com/docs/report-configuration-page"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

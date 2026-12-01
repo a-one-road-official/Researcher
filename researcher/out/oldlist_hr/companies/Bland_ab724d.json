@@ -1,0 +1,1728 @@
+{
+ "name": "Bland",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T07:15:40.837587+00:00",
+ "official_url": "https://www.bland.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bland | Enterprise Voice AI Platform for Phone Agents",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents that improve themselves",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Reads the required disclosure",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Gemini 2.5 Pro TTS",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Phone calls, where polish reads as fake",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "More hotline revenue, without hiring",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Bland self-hosts its models and uses no third-party model providers, so every model on every call is Bland’s. Your security team reviews one company, and no call data reaches a third party.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing agreements",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Bland self-hosts its models and uses no third-party model providers. Every enterprise customer runs on its own isolated infrastructure, run by Bland.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No third-party providers",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your enterprise infrastructure",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Content-Type: application/json\"",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How does per-minute pricing work?",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One per-minute rate covers Bland's language model, speech-to-text, and text-to-speech, at $0.14 a minute on the self-serve Start plan. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost. There are no per-token charges and no per-feature surcharges. Enterprise pricing is custom, set with Bland's sales team.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your team can build and edit agents in plain English with Norm or in Bland's visual builder, with no engineers needed on your side. On Enterprise, Bland's forward-deployed engineers build a customer's first agent end to end. They own the pathway, the integrations, and the test loop with your ops team, so you're not stitching it together yourself.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI voice agents",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Partnered with 50+ companies worldwide across reseller, technology, and implementation programs.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise customers via partners",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sell Bland to your customer base. We provide the platform, you provide the relationship.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate your product with Bland to create joint solutions for mutual customers.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Help enterprises deploy and customize Bland. Get certified and access our partner deal flow.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Joint case studies, webinars, and content to drive leads for both of us.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Training and certification",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive training program so your team can confidently sell and implement Bland.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to sales about the right partnership program for you.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI voice agents",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "I just got rear-ended on the I-5 outside Bakersfield. My car's pretty banged up.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Dial every new lead in seconds, qualify them on the call, and warm-transfer hot prospects to reps with the full conversation context attached.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive, multi-channel confirmations and follow-ups. One agent across every property, every shift, every time zone.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "property tours scheduled",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Lead qualification, FNOL and claims intake, renewals, and payment processing. SOC 2 Type II and PCI DSS included at the standard rate.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "qualified transfer rate improvement at Kin",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "IVR replacement, authentication, and omnichannel support. In production at mortgage lenders, banks, and financial platforms.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Outbound confirmations, tour scheduling, and guest follow-ups. One agent runs across every property in the portfolio.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "property tours scheduled by Bland",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Encryption, audit trails, and compliance that pass procurement, security, and legal on day one. No third party touches a single call.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bland is SOC 2 Type II audited, HIPAA compliant with BAAs, GDPR compliant, and PCI DSS self-attested. Bland self-hosts its models and uses no third-party model providers, so your call data never touches OpenAI, Anthropic, or Google.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How does pricing work?",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Per-minute usage pricing covers Bland’s language model, speech-to-text, and text-to-speech in one rate, at $0.14 a minute on the self-serve Start plan, with no token surcharges. Phone is billed separately, on a customer’s own carrier or Bland’s at pass-through cost. Enterprise pricing is custom, set with Bland’s sales team. See /pricing or talk to sales.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI voice agents",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 250+ enterprises where every call counts.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "One Bland agent qualifies every inbound call. Another reads the required disclosures after the sale. Every rep closes one more sale per day.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bland has the systems and processes to handle all of it.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "to go live in production, now handling thousands of calls a day.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bland was the only provider that we were confident had the guardrails.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Our product wouldn't exist if we didn't have AI to do the calls. Full stop.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bland reached human-level performance in under a month, surpassing both prior AI and human benchmarks.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bland lets us run omnichannel onboarding without our support team breaking.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bland qualified our leads at machine speed without sounding like a machine.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI voice agents",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Clear pricing across every call",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No token charges. No model-provider pass-throughs. No surprise bills.",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Guardrails (Protected Calls)",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Bland's pricing compare to platforms like Vapi or Retell?",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can we bring our own telephony provider?",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Bland integrates with your existing Twilio account, with SIP trunks from any contact-center or telephony provider, or you can use Bland's built-in Twilio at pass-through cost. BYOT customers do not pay transfer fees. You handle carrier costs directly and Bland charges only the per-minute AI rate.",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Is Bland HIPAA, SOC 2, GDPR, and PCI compliant?",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. SOC 2 Type II (independently audited), HIPAA compliant with a signed BAA, GDPR compliant with a DPA, and PCI DSS v4.0.1 self-attested. Bland's FedRAMP status: FedRAMP 20x Class C (Moderate), certified 17 November 2026, FedRAMP Marketplace FR2628647242. Compliance documentation is available under NDA on Enterprise.",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Our forward-deployed engineering team works directly with yours to build, optimize, and scale the deployment. Enterprise plans include FDE support.",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI voice agents",
+    "url": "https://www.bland.ai/customers/ihfa",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "more revenue,",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue added in five months",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "More hotline revenue, without hiring",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "More revenue per repair order",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Arrange rides to treatment, follow up after discharge, and answer questions about care.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One per-minute rate covers Bland's language model, speech-to-text, and text-to-speech, at $0.14 a minute on the self-serve Start plan. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost. There are no per-token charges and no per-feature surcharges. Enterprise pricing is custom, set with Bland's sales team.",
+    "url": "https://www.bland.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Earn ongoing revenue for every customer you bring to Bland. Competitive commission structure with no caps.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 carrier intake, dispatch coordination, and live status updates. Qualifies and routes in under 90 seconds, no hold time.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "carrier calls fully autonomous at Parade",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Per-minute usage pricing covers Bland’s language model, speech-to-text, and text-to-speech in one rate, at $0.14 a minute on the self-serve Start plan, with no token surcharges. Phone is billed separately, on a customer’s own carrier or Bland’s at pass-through cost. Enterprise pricing is custom, set with Bland’s sales team. See /pricing or talk to sales.",
+    "url": "https://www.bland.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "more revenue per repair order across Alpha Drive's dealers.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "revenue increase from eliminating missed calls.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from automated outbound qualification.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "More swings at the bat equals more revenue. And Bland gives us those swings.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "in revenue from calls only AI can make.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "month-over-month revenue lift.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "added revenue in the first 60 days.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "to qualify or route every carrier.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Bland integrates with your existing Twilio account, with SIP trunks from any contact-center or telephony provider, or you can use Bland's built-in Twilio at pass-through cost. BYOT customers do not pay transfer fees. You handle carrier costs directly and Bland charges only the per-minute AI rate.",
+    "url": "https://www.bland.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "of verification were the most repetitive part of the job, but they were also one of the most important. In a mortgage servicing context, verification and authentication is not optional. It has to be done every time, the same way, with zero shortcuts.",
+    "url": "https://www.bland.ai/customers/ihfa",
+    "pass": 1
+   },
+   {
+    "quote": "What began as an experiment to replace an outdated IVR quickly became a core part of how IHFA manages growth. By offloading repetitive, non-value work to a conversational AI, the organization built a more scalable, more human front door, without compromising compliance or service quality, and",
+    "url": "https://www.bland.ai/customers/ihfa",
+    "pass": 1
+   },
+   {
+    "quote": "One I'm really interested in is the conversational AI piece to use internally. Like a number that is always available to employees to answer any questions they have,",
+    "url": "https://www.bland.ai/customers/ihfa",
+    "pass": 1
+   },
+   {
+    "quote": "revenue in 60 days",
+    "url": "https://www.bland.ai/customers/ihfa",
+    "pass": 1
+   },
+   {
+    "quote": "Cost was only part of the problem. Pharmacies use inconsistent IVR systems that frequently change. Calls often require navigating multiple menus just to reach the right department.",
+    "url": "https://www.bland.ai/customers/needle",
+    "pass": 1
+   },
+   {
+    "quote": "month-over-month revenue increase",
+    "url": "https://www.bland.ai/customers/needle",
+    "pass": 1
+   },
+   {
+    "quote": "Additional annual revenue",
+    "url": "https://www.bland.ai/customers/mpa",
+    "pass": 1
+   },
+   {
+    "quote": "is a Medicare brokerage that runs entirely on the phone. With more than a hundred licensed agents and thousands of inbound calls every day, the way those calls are routed, qualified, and processed has a direct impact on revenue. As their VP of Growth Jake Peters, the man behind all the extreme growth the company has seen, explains, \"",
+    "url": "https://www.bland.ai/customers/mpa",
+    "pass": 1
+   },
+   {
+    "quote": "$40M in revenue each year",
+    "url": "https://www.bland.ai/customers/mpa",
+    "pass": 1
+   },
+   {
+    "quote": "month-over-month revenue increase",
+    "url": "https://www.bland.ai/customers/mpa",
+    "pass": 1
+   },
+   {
+    "quote": "The legal company that increased revenue by 30% with AI phone calls | Bland AI",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "The legal company that increased revenue by 30% with AI phone calls",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "For a business spending heavily on ads, every missed call meant wasted acquisition spend and lost revenue opportunities.",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "The hotline revenue shot up after implementing Bland,",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue increased by about 30%",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "For James, each call they no longer missed turned into direct revenue.",
+    "url": "https://www.bland.ai/customers/cabrank",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue per repair order",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "When voice AI arrived, Alpha Drive saw a way to take on more calls than its human agents ever could. If AI handled the routine calls, its team could focus on the complex cases, and dealership staff could keep handling the customers in front of them.",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": ", loading each dealership's hours, transfer rules, and scheduling system at the start of every call. Callers identify themselves and their vehicle, talk through the problem, pick a time, and arrange transportation. When a call needs a person, the agent routes it to the right service advisor or BDC based on that dealership's rules.",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": ", and warranty orders from",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "For our customers, missed calls are how they can lose tens of thousands of dollars of revenue every single day,",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "Now they're not losing that revenue, and Bland is making that possible.",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "It has also changed how Alpha Drive proves its impact. With Bland's API, Alpha Drive can build analytics to show each dealer how many appointments their agent booked and the revenue those bookings brought in. The agent handles the high-volume, routine calls, and service advisors stay focused on the customers in front of them.",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "Alpha Drive needed a voice AI partner it could stake its business on, and chose Bland. Now Alpha Drive answers every call for its customers, proves its value in revenue, and scales seamlessly as it adds dealerships.",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "revenue increase from eliminating missed calls",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "\"More swings at the bat equals more revenue. And Bland gives us those swings.\"",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue at Oxycell, where AI answers every inbound sales call",
+    "url": "https://www.bland.ai/solutions/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue at American Way Health, an insurance brokerage, from automated outbound qualification with Bland.",
+    "url": "https://www.bland.ai/solutions/outbound-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Bland is $0.14 a minute on the self-serve Start plan, while a single rep costs $4,000 to $7,000 a month fully loaded. Enterprise pricing is custom, set with Bland's sales team. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost.",
+    "url": "https://www.bland.ai/solutions/outbound-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional qualification depends on rep availability, so most leads wait hours, reps cherry-pick the obvious winners, and after-hours leads sit until Monday. Bland calls every lead the moment it arrives, runs the same rubric on every conversation, and hands qualified prospects to your team with full context, on self-hosted models, with SOC 2 Type II and self-attested PCI DSS.",
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "pass": 1
+   },
+   {
+    "quote": "Why revenue teams qualify with Bland",
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "pass": 1
+   },
+   {
+    "quote": "Bland qualifies leads the moment they arrive around the clock, so nothing waits until Monday.",
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "pass": 1
+   },
+   {
+    "quote": "How revenue teams qualify at scale with Bland",
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "pass": 1
+   },
+   {
+    "quote": "When a human is needed, the transfer carries verified identity, stated intent, and account data, so the agent picks up mid-story.",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical urgency detected. The agent doesn’t attempt a medical answer — it transfers to a human and carries the full context over.",
+    "url": "https://www.bland.ai/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Added revenue in 5 months",
+    "url": "https://www.bland.ai/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Bland is $0.14 a minute on the self-serve Start plan. Enterprise pricing is custom, set with Bland's sales team. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost.",
+    "url": "https://www.bland.ai/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Insurance Automation Software: Self-Hosted Voice AI for Carriers & Brokers | Bland AI",
+    "url": "https://www.bland.ai/industries/insurance/insurance-automation-software",
+    "pass": 1
+   },
+   {
+    "quote": "How carriers and brokers automate calls with Bland",
+    "url": "https://www.bland.ai/industries/insurance/insurance-automation-software",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue MyPlanAdvocate added in five months",
+    "url": "https://www.bland.ai/industries/insurance/insurance-automation-software",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers, brokers, and MGAs run different pathways on the same platform.",
+    "url": "https://www.bland.ai/industries/insurance/insurance-automation-software",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partnered with 50+ companies worldwide across reseller, technology, and implementation programs.",
+    "url": "https://www.bland.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Often not. Bland delivers sub-200ms latency, so the conversation stays natural instead of robotic. You can configure the agent to disclose that it is an AI when your brand or your regulators require it.",
+    "url": "https://www.bland.ai/solutions/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Often not. Bland delivers sub-200ms latency, so the conversation stays natural instead of robotic. You can configure the agent to disclose that it is an AI when your brand or your regulators require it.",
+    "url": "https://www.bland.ai/solutions/outbound-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Often not. Bland delivers sub-200ms latency, so the conversation stays natural instead of robotic. You can configure the agent to disclose that it is an AI when your brand or your regulators require it.",
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "pass": 1
+   },
+   {
+    "quote": "AI IVR replacement for insurance agencies",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "AI IVR replacement for marketing agencies",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "AI IVR replacement for staffing agencies",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "How serious operators run their phones.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 250+ enterprises where every call counts.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "For more than ten years, Alpha Drive has answered the phones for automotive dealerships selling brands like BMW, Mercedes-Benz, and Toyota, so their staff can focus on helping in-store customers. Today it adds around",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "MyPlanAdvocate case study",
+    "url": "https://www.bland.ai/solutions/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Transcripts, intents, and outcome tags flow into your CRM and data warehouse, replacing the black box your IVR left you with.",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "AI IVR replacement for automotive dealerships",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "Every call produces a transcript, an intent, and outcome tags that flow into your CRM and data warehouse, with live monitoring and post-call analysis for QA. Legacy IVRs tell you which buttons were pressed; Bland tells you what callers actually wanted.",
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "pass": 1
+   },
+   {
+    "quote": "Watch live calls, replay any interaction, and pipe outcomes to your data warehouse for compliance reporting.",
+    "url": "https://www.bland.ai/industries/financial-services",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Bland is the only platform that can give us one truly conversational voice across every channel: calls, texts, email, inbound, and outbound,",
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "pass": 1
+   },
+   {
+    "quote": "Bland answers when your team is closed or every line is busy, so no caller lands in voicemail, and routes urgent cases to on-call staff with context.",
+    "url": "https://www.bland.ai/solutions/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Bland answers nights, weekends, and volume spikes so no customer lands in voicemail, and routes urgent cases to on-call staff with context.",
+    "url": "https://www.bland.ai/solutions/customer-service",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bland-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "[1. 架電・受電シナリオを日本語設定]",
+    "url": "https://director-life.com/ai-automation-tools/dl-012/",
+    "pass": 3
+   },
+   {
+    "quote": "Google Chrome標準のページ翻訳を使えば設定メニューの意味を日本語で把握できます",
+    "url": "https://director-life.com/ai-automation-tools/dl-012/",
+    "pass": 3
+   },
+   {
+    "quote": "また、プロンプトの指示やデータの入出力は日本語に完全対応しているため、英語力を問わず初日から実務に投入できます",
+    "url": "https://director-life.com/ai-automation-tools/dl-012/",
+    "pass": 3
+   },
+   {
+    "quote": "DocsBotは多言語の音声ワークフローと日本語対応を文書化しています",
+    "url": "https://voiceagentsguide.com/ja/software/bland-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語と必要な他言語への対応は、各プロバイダーに直接確認してください",
+    "url": "https://voiceagentsguide.com/ja/software/bland-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "BLAND | translate English to Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "How to say bland in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for bland",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say \"Bland\" in Japanese - How To Say Guide",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Bland” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "The English word 'bland' can be translated into Japanese as",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "can also be used metaphorically in Japanese to describe a person's personality or even a piece of art that lacks impact or",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "describes the seasoning, Japanese has a separate word",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Boring” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Plain” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Unpleasant” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Elegant” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Calmness” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Elegance” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Annoyed” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say “Ugly” in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "on saying things in Japanese",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese, spoken by about 128 million people in Japan, has polite verb forms ending in",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bland AIレビュー 2026: 価値があるか？+代替案 | Wiserep AI — May 15, 2026 · Bland AIは音声自動化の分野で知名度を上げており、特に長い調達期間をかけずに迅速な導入を求めるチームから注目されています。 本記事では、Blandの強みと、どのような場合に他の選択肢を検討すべきかについて、公平な視点からレビューします。",
+    "url": "https://wiserep.com/ja/blog/bland-ai-review/",
+    "pass": 3
+   },
+   {
+    "quote": "Bland AIの料金と使い方！AI電話代行・自動架電エージェントの導入手... — Oct 31, 2026 · 「日中の電話問い合わせ対応に追われて本来のクリエイティブ作業に集中できない」「顧客へのリマインド電話を自動化したい」という事業主の間で話題なのが、自然な音声で人間のように通話できる電話AIエージェントBland AI（ブランドエーアイ）です",
+    "url": "https://director-life.com/ai-automation-tools/dl-012/",
+    "pass": 3
+   },
+   {
+    "quote": "2026 年版：規制業界に最適な Bland AI 代替プラットフォーム | Patho... — 金融・医療など規制業界の音声 AI 導入では、機能よりコンプライアンス対応力が重要。Bland AI の法規制面のギャップを分析し、SOC 2 やデータレジデンシー要件を満たす 2026 年の代替案を評価します。",
+    "url": "https://pathors.com/ja/blog/bland-ai-alternatives",
+    "pass": 3
+   },
+   {
+    "quote": "Bland AIの音声エージェント製品プロフィール — 自社システムでの権限、更新状況、障害時の動作はプロバイダーに確認してください。 Bland AIの試験導入では何をテストすべきですか？ 同じ指示とエスカレーションルールで代表的な通話を実行してください。",
+    "url": "https://voiceagentsguide.com/ja/software/bland-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "圧倒的な「人間味」を武器にするBland AIの実態 - AI Profit Log AIマ... — Mar 5, 2026 · 例えば、不動産投資の勧誘や、光回線の乗り換え案内の電話を想像してほしい。 現在それらを支えているのは安価な労働力だが、Bland AIを導入すればコストは100分の1以下に抑えられる。 日本の「義理人情」という壁にどう穴を開けるか",
+    "url": "https://aiprofitlog.hatenablog.com/entry/2026/03/05/221252",
+    "pass": 3
+   },
+   {
+    "quote": "BLAND | translate English to Japanese - Cambridge Dictionary — BLAND translate: おもしろ味に欠ける, 退屈な, 味のない, 淡白な, 味（あじ）のない, 面白（おもしろ）みのない. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "How to say bland in Japanese - WordHippo — Japanese words for bland include ブランド, 柔らかい, 軟らかい, 軟らか and やりこい. Find more Japanese words at wordhippo.com!",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "pass": 3
+   },
+   {
+    "quote": "How to Say \"Bland\" in Japanese - How To Say Guide — Sep 30, 2026 · The English word 'bland' can be translated into Japanese as 薄味. 薄味 is used to describe food that lacks intense flavor or is lightly seasoned.",
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "pass": 3
+   },
+   {
+    "quote": "bland | translation English to Japanese: Cambridge Dictionary — bland translations: おもしろ味に欠ける, 退屈な, 味のない, 淡白な. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english-japanese/bland",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Bland AI — See how MyPlanAdvocate, Idaho Housing, Kin Insurance, Needle, and 250+ enterprises run their phones on Bland. Case studies across healthcare, financial services, insurance, and operations.",
+    "url": "https://www.bland.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 1 .docx - Accounting Information Systems - ACC... — Accounting Information Systems – ACC 403 Final Project Case Study of Bland Manufacturing Overview of the company Bland Manufacturing is a leader in custom saddles and tack. It was started by Don Bland in McPherson, Kansas. Drawing on his family heritage of cowboys and his education in leather tanning, he recognized a need for custom sa",
+    "url": "https://www.coursehero.com/file/164534456/Case-Study/",
+    "pass": 3
+   },
+   {
+    "quote": "Bland Creative - Customer Case Study — Bland Creative partnered with MRC (Design) to solve key challenges. \"Bland Creative - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/mrc/case-study/bland-creative-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Bland B2B Case Studies & Customer Successes — See how Bland solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/bland",
+    "pass": 3
+   },
+   {
+    "quote": "5 Bland Case Studies, Success Stories, & Customer Stories ... — Narrow down 5 case studies by company size & industry to find out how Bland works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/bland/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Bland. Revenue, Funding & Valuation — Bland. has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/bland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bland AI 2026 Company Profile: Valuation, Funding & Investors ...Bland AI Revenue 2024: $3.8M Est., $100M RaisedBland – Business Snapshot & Rival Analysis – 2026Bland - 2026 Company Profile, Team, Funding & Competitors ...The Bland Company Revenue, Funding & ValuationBland Company – Strategic Position & Company Metrics – 2026 — Information on valuation, funding, cap tables, investors, and executiv",
+    "url": "https://pitchbook.com/profiles/company/552888-28",
+    "pass": 3
+   },
+   {
+    "quote": "Bland AI Revenue 2024: $3.8M Est., $100M Raised — Oct 30, 2026 · Bland AI 2024 estimated revenue: $3.8M. Total funding: $100M. 25 employees. Industry: Voice AI Agents. Founded 2023. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/bland.com",
+    "pass": 3
+   },
+   {
+    "quote": "Bland – Business Snapshot & Rival Analysis – 2026 — Discover Bland's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/bland",
+    "pass": 3
+   },
+   {
+    "quote": "Bland - 2026 Company Profile, Team, Funding & Competitors ...The Bland Company Revenue, Funding & ValuationBland Company – Strategic Position & Company Metrics – 2026 — Feb 25, 2026 · Bland is a series B company based in San Francisco (United States), founded in 2023 by Isaiah N Granet and Sobhan Nejad. It operates as a Developer of conversational artificial intelligence platform for automating bu",
+    "url": "https://tracxn.com/d/companies/bland/__U3PFUE4xCNcou4lVFSJVlH5qI8FLOCBiCanU-A4pnzs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【英単語】blandを徹底解説！意味、使い方、例文、読み方 Mar 29, 2024 · blandは【退屈でワクワクしない】意味として使われています。和訳しますと【おもしろ味に欠ける, 退屈な】になります。読み方はblændです。豊富な例文及び運用法を通して「bland」の意味を学びましょう! 例文At the same time, distinctive local environments seem more precious as global forces foster a bland uniformity in ...",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "bland＝【なんともない】－発音・意味・語源・例文・コロケーション－... Jul 7, 2026 · bland －発音・意味・語源・例文・コロケーション－ 英検1級・TOEIC900レベルの英単語を徹底解説 今回取り上げる単語は bland です。 「味気ない」と訳されることが多いですが、それだけで覚えると実際の英語で使いこなすのは難しい。",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "Bland–Altman分析とは？相関の高さと測定値の一致を区別する Sep 9, 2026 · 新旧2台の測定器を比較し、相関係数がほぼ1だった。これで同じ値を返す測定器だと言えるだろうか。片方が常に2だけ高い値を返しても、相関は高くなる。測定法を比較するときは、連動の強さと数値の一致を分けて確かめたい。 横軸に平均、縦軸に差を置く Bland–Altmanプロットでは、同じ ...",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of How the Words \"Isn't It a Bit Bland?\" Ruined a ... Taking a sip, a family member said without any malice, \"Isn't this a little bland?\" In that instant, something inside me boiled over. Even before the miso soup could, I did. Time elapsed: about 0.3 seconds. Before I knew it, \"Then make it yourself\" slipped out of my mouth, and an atmosphere far colder than the miso soup descended upon",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【英単語】blandを徹底解説！意味、使い方、例文、読み方｜英文法",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "【英単語】blandを徹底解説！意味、使い方、例文、読み方",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "blandは【退屈でワクワクしない】意味として使われています。和訳しますと【おもしろ味に欠ける, 退屈な】になります。読み方はblændです。豊富な例文及び運用法を通して「bland」の意味を学びましょう!",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "例文At the same time, distinctive local environments seem more precious as global forces foster a bland uniformity in the conditions in which people live.同時に、グローバルな力が人々の生活条件に当たり障りのない均一性を助長するにつれて、独特のローカル環境はより貴重に見えます.",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "例文They became opinion leaders, neutralizing the guarded and bland pronouncements of scientific experts and panels by drawing on existing perceptions of public risk.彼らはオピニオン リーダーとなり、公衆のリスクに対する既存の認識を利用することで、科学専門家やパネルの慎重で当たり障りのない発言を無力化しました。",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "例文The other point about official histories is that they have a tradition of being rather bland , indeed boring, in tone.公式の歴史についてのもう 1 つのポイントは、彼らの口調はどちらかというと当たり障りのない、実に退屈であるという伝統があるということです。",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "例文Allegiance to fashion snobbery was quickly dissolved with ravers championing the rise of the blatantly pirated clothing that mutated into children's clothing and bland beachwear.ファッションのスノッブへの忠誠心は、子供服や当たり障りのないビーチウェアに変化したあからさまに海賊版の服の台頭を擁護するレイバーによってすぐに解消されました.",
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "pass": 3
+   },
+   {
+    "quote": "bland＝【なんともない】－発音・意味・語源・例文・コロケーション－英検1級・TOEIC900レベルの英単語を徹底解説｜Lexicon Forge",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "bland＝【なんともない】－発音・意味・語源・例文・コロケーション－英検1級・TOEIC900レベルの英単語を徹底解説",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "－発音・意味・語源・例文・コロケーション－",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "英検1級・TOEIC900レベルの英単語を徹底解説",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "「味気ない」と訳されることが多いですが、それだけで覚えると実際の英語で使いこなすのは難しい。食品・文化批評・性格・日常会話まで幅広く登場するこの単語の「核心」を、今回は徹底的に解説します。",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "：性質・評価 ＞ 平板さ ＞ 刺激・個性・特徴が欠けていてつまらない状態",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "：食品・文化批評・性格・メディア・日常会話",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "👉 柔らかく穏やかな → 刺激がない → 特徴・個性が欠けてつまらない",
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "pass": 3
+   },
+   {
+    "quote": "Bland–Altman分析とは？相関の高さと測定値の一致を区別する｜R&D Analytics Lab",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "Bland–Altman分析とは？相関の高さと測定値の一致を区別する",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "新旧2台の測定器を比較し、相関係数がほぼ1だった。これで同じ値を返す測定器だと言えるだろうか。片方が常に2だけ高い値を返しても、相関は高くなる。測定法を比較するときは、連動の強さと数値の一致を分けて確かめたい。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "Bland–Altmanプロットでは、同じ試料を測ったAとBについて、横軸に平均（A＋B）/2、縦軸に差B−Aを置く。差の向きを統一すると、全体的なずれと、測定値の大きさに伴う変化が見やすくなる。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "下図は測定器を想定した人工データ30組だ。相関係数は約0.9988と高いが、平均差は約2.16で、Bが高めになる傾向がある。相関だけでは、このずれを見落としてしまう。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "差がおおむね正規分布に従い、そのばらつきが測定範囲でほぼ一定なら、平均差±1.96×差の標準偏差を、約95%の一致限界の推定値として使える。この例では約−0.47～4.80になる。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "平均差は系統的なずれ、一致限界は個々の測定差の広がりを表す。一致限界は「平均差の95%信頼区間」ではない。また、標本から推定した上下限そのものにも不確実性があるため、重要な判断では上下限の信頼区間も確認したい。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "一致限界に多くの点が入っただけでは、測定器を交換してよいとは言えない。許容できる測定差を、用途や工程の要求から事前に決めておく必要がある。例えば差を±1までに抑えたい用途なら、この例の広がりは十分とは言いにくい。",
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of How the Words \"Isn't It a Bit Bland?\" Ruined a Sunday Morning｜梁世◎りょうせい",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of How the Words \"Isn't It a Bit Bland?\" Ruined a Sunday Morning",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this series, we will take a relaxed look at 25 common struggles everyone experiences through the \"windows\" of four classical schools of thought: the I Ching, Buddhism, Daoism, and Western philosophy.",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Leaving complicated discussions aside, let us start with relatable, everyday moments. Please relax and join me on this journey.",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of How the Words \"Isn't It a Bit Bland?\" Ruined a Sunday Morning | #03 Everyday Essay Edition",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On a Sunday morning, having woken up unusually early, I made miso soup for my family. I made the dashi broth from scratch. Not instant granules. This is an important detail.",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Taking a sip, a family member said without any malice, \"Isn't this a little bland?\"",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In that instant, something inside me boiled over. Even before the miso soup could, I did. Time elapsed: about 0.3 seconds. Before I knew it, \"Then make it yourself\" slipped out of my mouth, and an atmosphere far colder than the miso soup descended upon the dining table.",
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bland (@usebland) / X Bland CIO Juan Riojas, formerly CIO at @twilio, breaks down how Bland’s self-hosted, end-to-end infrastructure made it possible and what it means for government agencies.",
+    "url": "https://x.com/usebland",
+    "pass": 3
+   },
+   {
+    "quote": "Blando (@Bland0_0) / X illustrator in training. Commissions closed. AI Banner by: @GlitchAce alt: @blandtwo",
+    "url": "https://x.com/Bland0_0",
+    "pass": 3
+   },
+   {
+    "quote": "The Tarren Bland (@TheTarrenBland) / X The Tarren Bland @TheTarrenBland Mr. @ 1023TheBeat A Kid From Cincinnati who loves sports, music, wrestling, God & his family ☝🏾 #LakeShow #SKOL #Buckeyes #TeamDeRozan #MambaForever #NewDay DJ Domino City",
+    "url": "https://x.com/TheTarrenBland",
+    "pass": 3
+   },
+   {
+    "quote": "Bland on X: \"ChatGPT can make phone calls now. Setup takes 2 ... ChatGPT can make phone calls now. Setup takes 2 minutes. Add Bland as a connector in the ChatGPT plugin marketplace, sign in, done. Every new Bland account gets free credits, so your first calls from ChatGPT are on us. No card needed. If you want a dedicated number, unlimited calls and texts, tr…",
+    "url": "https://x.com/usebland/status/2115504837718909316",
+    "pass": 3
+   },
+   {
+    "quote": "pictBLand＠BL特化SNS (@pictBLand) / X イラスト・小説投稿SNS「pictBLand」はBL好きな人の為のBL特化仕様SNSです。AI学習BOTや検索サービスのBOTから除外されるよう設計しています。 お問合せは以下のフォームよりお願いいたします。 x.gd/480sM",
+    "url": "https://x.com/pictBLand",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bland - LinkedIn Bland Conversational AI Software Bland is the end-to-end platform for building, monitoring, and improving voice, SMS, and chat agents. As the only voice AI platform that's fully self-hosted, we ...",
+    "url": "https://www.linkedin.com/company/bland-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Bland - LinkedIn Bland | Bland is the end-to-end platform for building, monitoring, and improving voice, SMS, and chat agents. As the only voice AI platform that's fully self-hosted, we deliver the security ...",
+    "url": "https://www.linkedin.com/products/bland-ai-bland/",
+    "pass": 3
+   },
+   {
+    "quote": "Anne Bland - United Kingdom | Professional Profile | LinkedInBland Group | LinkedInBen Bland - Director, Asia-Pacific Programme, Chatham House ...MH Bland Group of Companies - LinkedInPaul Bland - Senior Vice President, Excess Liability at Chubb ... Chief executive and interim leader for mission-driven organisations. For twenty years… · Experience: The Disability Resource Centre · Education: Bayes",
+    "url": "https://uk.linkedin.com/in/annebland",
+    "pass": 3
+   },
+   {
+    "quote": "Bland Group | LinkedIn Bland Group | 1,266 followers on LinkedIn. Established over 200 years ago, Bland Group is a company built on the foundation of solid and strong family ties in Gibraltar. Steered by generations of the Gaggero family the company now proudly operates on an international scale with an extensive range of companies based in the UK, Gibraltar, Spain and Morocco. At Bland Group Inte",
+    "url": "https://gi.linkedin.com/company/blandgroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BLAND | Khulna - FacebookBland Ministry Center | Bland VA - FacebookBland County Proud - FacebookBland ISD - FacebookBland Landscaping Company, Inc. - FacebookCounty of Bland, Va - FacebookBland County Historical Society | Bland VA - Facebook Oct 15, 2026 · BLAND, Khulna. 9,387 followers · 79 talking about this · 43 were here. BLAND BE BRILLIANT, BE BOLD, BE YOU. Bland Ministry Center, Bland. 5,19",
+    "url": "https://www.facebook.com/bland.fashion/",
+    "pass": 3
+   },
+   {
+    "quote": "Bland Ministry Center | Bland VA - FacebookBland County Proud - FacebookBland ISD - FacebookBland Landscaping Company, Inc. - FacebookCounty of Bland, Va - FacebookBland County Historical Society | Bland VA - Facebook Bland Ministry Center, Bland. 5,198 followers · 141 talking about this · 772 were here. BMC is a non-profit organization serving Southwest Virginia and Southern West Virginia. We are",
+    "url": "https://www.facebook.com/blandministrycenter/",
+    "pass": 3
+   },
+   {
+    "quote": "Bland County Proud - FacebookBland ISD - FacebookBland Landscaping Company, Inc. - FacebookCounty of Bland, Va - FacebookBland County Historical Society | Bland VA - Facebook Oct 13, 2026 · Bland County Proud. 2,218 followers · 82 talking about this. This is a page to share Bland County, Virginia upcoming events and celebrate Good news. No political Nov 14, 2026 · Bland ISD. 1,847 followers · 432 ",
+    "url": "https://www.facebook.com/BlandCountyProud/",
+    "pass": 3
+   },
+   {
+    "quote": "Bland ISD - FacebookBland Landscaping Company, Inc. - FacebookCounty of Bland, Va - FacebookBland County Historical Society | Bland VA - Facebook Nov 14, 2026 · Bland ISD. 1,847 followers · 432 talking about this. Welcome to Bland Independent School District, home of the fighting Tigers. Nov 23, 2026 · Bland Landscaping Company, Inc. 2,406 followers · 254 talking about this. Established in 1976, B",
+    "url": "https://www.facebook.com/BlandISD.org/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bland.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers/ihfa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers/needle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers/mpa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers/cabrank",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/customers/alpha-drive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions/ai-receptionist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions/customer-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions/outbound-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions/lead-qualification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/solutions/ivr-replacement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/industries/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/industries/insurance/insurance-automation-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bland.ai/industries/financial-services",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.bland.ai/_next/image?url=%2Fimages%2Flogos%2Fkin.png&w=3840&q=75&dpl=dpl_BsJpQkM5KPf3gVawt21dYmu7aDKj",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.bland.ai/_next/image?url=%2Fimages%2Flogos%2Fmutual-omaha.png&w=3840&q=75&dpl=dpl_BsJpQkM5KPf3gVawt21dYmu7aDKj",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.bland.ai/_next/image?url=%2Fimages%2Flogos%2Ftravelperk.png&w=3840&q=75&dpl=dpl_BsJpQkM5KPf3gVawt21dYmu7aDKj",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.bland.ai/_next/image?url=%2Fimages%2Flogos%2Fcorgi.png&w=3840&q=75&dpl=dpl_BsJpQkM5KPf3gVawt21dYmu7aDKj",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://wiserep.com/ja/blog/bland-ai-review/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://director-life.com/ai-automation-tools/dl-012/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pathors.com/ja/blog/bland-ai-alternatives",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voiceagentsguide.com/ja/software/bland-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Board_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coursehero.com/file/164534456/Case-Study/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mrc/case-study/bland-creative-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/bland",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bland-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/552888-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/bland.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bland",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bakanote/n/n6497a741a1da",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/usebland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Bland0_0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TheTarrenBland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/usebland/status/2115504837718909316",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bland-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/bland-ai-bland/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/annebland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gi.linkedin.com/company/blandgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bland.fashion/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/blandministrycenter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlandCountyProud/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlandISD.org/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pictBLand",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bland 日本 導入",
+   "results": [
+    "https://wiserep.com/ja/blog/bland-ai-review/",
+    "https://director-life.com/ai-automation-tools/dl-012/",
+    "https://pathors.com/ja/blog/bland-ai-alternatives",
+    "https://voiceagentsguide.com/ja/software/bland-ai/",
+    "https://aiprofitlog.hatenablog.com/entry/2026/03/05/221252",
+    "https://ai-guide-expert.com/ai-voice-agent-phone-automation-guide-2026/",
+    "https://motor-fan.jp/article/1586205/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bland 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Bland Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Board_Japan",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/bland",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-efb61c7f9cd0668361362e3943aaaf8916cf7084.html",
+    "https://howtosayguide.com/how-to-say-bland-in-japanese/",
+    "https://dictionary.cambridge.org/us/dictionary/english-japanese/bland",
+    "https://ejje.weblio.jp/content/BLAND",
+    "https://www.definitions.net/translate/bland/ja",
+    "https://www.collinsdictionary.com/dictionary/english-japanese/bland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Bland manufacturing customer case study",
+   "results": [
+    "https://www.bland.ai/customers",
+    "https://www.coursehero.com/file/164534456/Case-Study/",
+    "https://www.casestudies.com/company/mrc/case-study/bland-creative-customer-case-study",
+    "https://www.casestudies.com/company/bland",
+    "https://www.featuredcustomers.com/vendor/bland/case-studies",
+    "https://www.coursehero.com/student-questions/28515350-Case-Study-of-Bland-Manufacturing-Accounting-Information/",
+    "https://university.bland.ai/modules/3/lesson-3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bland white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bland founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bland-revenue",
+    "https://pitchbook.com/profiles/company/552888-28",
+    "https://getlatka.com/companies/bland.com",
+    "https://compworth.com/company/bland",
+    "https://tracxn.com/d/companies/bland/__U3PFUE4xCNcou4lVFSJVlH5qI8FLOCBiCanU-A4pnzs",
+    "https://prospeo.io/c/the-bland-company-revenue",
+    "https://compworth.com/company/bland-company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Bland",
+   "results": [
+    "https://note.com/right_snipe1430/n/n72897e5a0da1",
+    "https://note.com/bakanote/n/n6497a741a1da",
+    "https://note.com/rd_analytics_hub/n/nc6c403d6f7ab",
+    "https://note.com/ryousei_carecat/n/n7f4c18f96c6e?hl=en",
+    "https://note.com/brainy_echium846/n/ne2a0daf2d9f7?hl=en",
+    "https://note.com/calm_squid678/n/nfea262f7e6f7?hl=en",
+    "https://note.com/bright_works/n/neb64052fae85?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bland",
+   "results": [
+    "https://x.com/usebland",
+    "https://x.com/Bland0_0",
+    "https://x.com/TheTarrenBland",
+    "https://x.com/usebland/status/2115504837718909316",
+    "https://x.com/bland_Aid/status/2109175268036198440",
+    "https://x.com/markbland/status/2124615217225351611",
+    "https://x.com/markbland"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Bland",
+   "results": [
+    "https://www.linkedin.com/company/bland-ai",
+    "https://www.linkedin.com/products/bland-ai-bland/",
+    "https://uk.linkedin.com/in/annebland",
+    "https://gi.linkedin.com/company/blandgroup",
+    "https://uk.linkedin.com/in/benjaminbland",
+    "https://gi.linkedin.com/company/mh-bland-group-of-companies",
+    "https://bm.linkedin.com/in/paul-bland-67693759"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Bland",
+   "results": [
+    "https://www.facebook.com/bland.fashion/",
+    "https://www.facebook.com/blandministrycenter/",
+    "https://www.facebook.com/BlandCountyProud/",
+    "https://www.facebook.com/BlandISD.org/",
+    "https://www.facebook.com/BlandLandscaping/",
+    "https://www.facebook.com/p/County-of-Bland-Va-100064654485319/",
+    "https://www.facebook.com/BlandCountyHistoricalSociety/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bland note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Bland X 投稿",
+   "results": [
+    "https://x.com/pictBLand",
+    "https://pictbland.net/",
+    "http://blandx.com/",
+    "https://pictbland.net/statics/about",
+    "https://www.bland.ai/",
+    "https://x.com/Blend_no9/status/2127312188503388255",
+    "https://www.shubl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部40頁・検索12回）"
+ }
+}

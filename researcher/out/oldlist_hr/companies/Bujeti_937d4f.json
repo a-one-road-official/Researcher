@@ -1,0 +1,1081 @@
+{
+ "name": "Bujeti",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:58:49.154953+00:00",
+ "official_url": "https://www.bujeti.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$34,000",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$2,000,000",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Lagos, Lagos State, Nigeria",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2021",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Automate approval flows across transactions, categories and vendors",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We used to wait three days to approve a single transaction. Now, it’s done in three minutes. That kind of speed has changed the way we operate.”",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We used to wait three days to approve a single transaction. Now, it’s done in three minutes. That kind of speed has changed the way we operate.”",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Set approval rules and expense policies",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create and send professional invoices",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You’re fully protected",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti uses bank-grade security and PCI DSS, GDPR, and NDPR-compliant standards to protect your business funds and data.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Set approval rules and expense policies once. BRAIN enforces them automatically across every transaction and request, every time.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Model cash flow, hiring, and growth scenarios from live data. BRAIN turns projections into decisions your team can act on with confidence.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent document processing",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customise policies, rules, and approval flows to match how your business operates.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to a product expert today.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti is a technology company, not a bank. Banking services are provided by our licensed partner banks, regulated by the Central Bank of Nigeria. Deposits are insured by the NDIC.",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Selar moved from manual expense processes to automated financial workflows",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Koolboks use approval workflows to cut payment delays from 72 hours to 3 minutes",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Rural Homes Group shifts project spending from cash and paperwork to a single digital workflow",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Measurable boost in team productivity",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Faster turnaround for expense approvals",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "transaction approval time",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Selar replaced manual expense processes with automation using Bujeti",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Scrella streamlined expense approvals and reduced financial back-and-forth with Bujeti",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Nosh cut transaction processing time by 99% as it scale with Bujeti",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Rural Homes Group moved project expenses from cash and paperwork to one digital workflow",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to a product expert today.",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti is a technology company, not a bank. Banking services are provided by our licensed partner banks, regulated by the Central Bank of Nigeria. Deposits are insured by the NDIC.",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing and Plans for African Businesses – Bujeti",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "3 approval levels",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "5 approval levels",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Essential tools for established enterprises",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "10 approval levels",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited approval levels & policies",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Custom document storage & retention",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile bill approvals",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Approval rules and routing",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Core payroll processing",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Approval workflows (payroll, OT, deductions)",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "1 Approver",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "3 Approvers",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "5 Approvers",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Priority and dedicated manager",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "All prices are monthly and billed according to the billing cycle selected at checkout.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Start on Starter, upgrade to Enterprise. Your data stays with you. No migration needed. Just unlock features as you grow.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti provides top-tier, bank-level security that is compliant with GDPR and NDPR.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Customise Bujeti for your business with policies, roles, and approval workflows.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Get quick and comprehensive answers to common questions about our platform, services, and features.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to a product expert today.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti is a technology company, not a bank. Banking services are provided by our licensed partner banks, regulated by the Central Bank of Nigeria. Deposits are insured by the NDIC.",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "average transaction approval time",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Centralised approvals and manual payment processes created bottlenecks as Koolboks scaled across multiple subsidiaries.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Koolboks is revolutionising refrigeration in Africa by making it accessible, affordable, and sustainable to everyone who needs it. Their solar-powered freezers are delivered through an innovative Cooling-as-a-Service model and equipped with Pay-As-You-Go (PAYGO) technology, which allows customers to spread payments over time.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "We used to wait three days to approve a single transaction. Now, it’s done in three minutes. That kind of speed has changed the way we operate.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": ", their internal processes couldn't keep up. The company had to split into multiple subsidiaries to stay agile, but their finance operations remained centralised and painfully manual.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Even simple approvals triggered delays. Manual processes were draining hours, frustrating employees, and hurting customer satisfaction.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "“That call was a turning point. Bujeti gave us exactly what we needed: a system that could decentralise approvals without losing control.”",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Transaction approvals cut from 72 hours to 3 minutes",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "What used to be a tangled, multi-team process is now a smooth, self-service workflow across all Koolboks units.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Replace manual processes and disconnected financial workflows with one finance control centre that gives your team the visibility and control to move faster.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Africa's Industry leaders to manage finances",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Africa's Industry leaders to manage finances",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Selar is an e-commerce tool that creators and entrepreneurs use to sell their content, products and services globally with ease. Trusted by over 2 million users and 350,000+ creators across 15 African countries, Selar is the driving force of the creator economy in Africa.",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Africa's Industry leaders to manage finances",
+    "url": "https://www.bujeti.com/about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "“Before Bujeti, we managed expenses with Slack messages, emails, and stressful bank transfers. Now, we issue cards, fund a budget, and that’s it. Everything just flows.”",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Manual expense processes created unnecessary operational bottlenecks, forcing leadership to handle routine finance tasks through Slack, email, and bank transfers.",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "Before Bujeti, we managed expenses with Slack messages, emails, and stressful bank transfers. Now, we issue cards, fund a budget, and that’s it. Everything just flows.",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "“We were processing internal expenses through Slack messages and emails. If someone needed a reimbursement, they’d ping me, and I’d have to log into a corporate bank account and send the transfer manually.”",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "For product inquiries, partnerships, or support, please email us at contact@bujeti.com or",
+    "url": "https://www.bujeti.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "• Add, edit and remove the emails that receive billing emails",
+    "url": "https://apps.apple.com/jp/app/bujeti/id6749535019",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "51-200 employees",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "Even simple approvals triggered delays. Manual processes were draining hours, frustrating employees, and hurting customer satisfaction.",
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "pass": 1
+   },
+   {
+    "quote": "11-50 employees",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "Employees receive funds without delays, reducing internal frustration",
+    "url": "https://www.bujeti.com/customers/selar",
+    "pass": 1
+   },
+   {
+    "quote": "To replace the patchwork of fragmented finance tools with a single, powerful platform that unifies every part of financial operations.",
+    "url": "https://www.bujeti.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Bujeti (YC W23) Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti (YC W23) Revenue",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Bujeti (YC W23)",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Bujeti (YC W23)?",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti (YC W23) generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Bujeti (YC W23) have?",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bujeti – The Finance Control Centre for African Businesses — Bujeti is the finance control centre for African businesses. Manage expenses, automate payments, and issue corporate cards for total control and visibility.",
+    "url": "https://www.bujeti.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bujetiアプリ - App Store — Bujeti Inc.の「Bujeti」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Bujeti」に似たゲームを見ることなどができます。",
+    "url": "https://apps.apple.com/jp/app/bujeti/id6749535019",
+    "pass": 3
+   },
+   {
+    "quote": "Mac・Windows・Linux向けBujeti - WebCatalog — BujetiのデスクトップアプリをMac、Windows、Linux向けにダウンロード。 Bujetiは、アフリカの企業向けの費用管理、会計、予算編成を行える財務管理アプリです。複数の金融アカウントと同期が可能です。",
+    "url": "https://webcatalog.io/ja/apps/bujeti",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti (YC W23) - LinkedIn 日本 — Bujeti is the Finance Control Centre for African businesses — built for ambitious teams that need clarity, control, and speed to scale with confidence. From expense management and automated payments to corporate cards, invoicing, vendor management, accounting, budgeting, and (soon) payroll — Bujeti brings every financial operation into one ...",
+    "url": "https://jp.linkedin.com/company/bujeti",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Powering clarity, control, and confidence | Bujeti — Bujeti is the Finance Control Centre for African businesses, unifying expense management, payment automation, corporate cards, invoicing, and more in one platform",
+    "url": "https://www.bujeti.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti - 2026 Company Profile, Funding & Investors | The ... — Bujeti is a Technology company based in Lagos, Nigeria, founded in 2021. Budgeting and expense management are enabled via integrated software platform.",
+    "url": "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "pass": 3
+   },
+   {
+    "quote": "BujetiHQ (@bujetihq) • Instagram photos and videos — 1,509 Followers, 42 Following, 388 Posts - BujetiHQ (@bujetihq) on Instagram: \"One platform to control your business finances. Expense control, corporate cards, invoicing, budgeting & more — all in one place. Start here ↙️\"",
+    "url": "https://www.instagram.com/bujetihq/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories – Bujeti — See how growing African businesses use Bujeti to manage expenses, automate payments, and take control of their finances.",
+    "url": "https://www.bujeti.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti 2026 Company Profile: Valuation, Funding & Investors ...Bujeti - 2026 Company Profile, Funding & Investors | The ...Bujeti (YC W23) Revenue, Funding & Valuation - prospeo.ioBujeti - 2026 Company Profile, Funding & Competitors - TracxnHow Bujeti hit $2.6M revenue with a 17 person team in 2024.Bujeti Company Profile, Lagos FinTech Startup, Founders and ...Bujeti Revenue 2024: $2.6M Est. - get",
+    "url": "https://pitchbook.com/profiles/company/501176-89",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti - 2026 Company Profile, Funding & Investors | The ... — Bujeti is a Technology company based in Lagos (Nigeria) founded in 2021. Budgeting and expense management are enabled via integrated software platform. Bujeti has raised $2.13 million across 2 funding rounds from investors including Y Combinator, Entree Capital and Voltron Capital. Its website bujeti.com draws about 18 thousand monthly",
+    "url": "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti (YC W23) Revenue, Funding & Valuation - prospeo.io — Bujeti (YC W23) has revenue of $1,000,000, estimated valuation of $3,200,000, $2,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti - 2026 Company Profile, Funding & Competitors - Tracxn — Feb 16, 2026 · Bujeti is a seed company based in Lagos (Nigeria), founded in 2021. It operates as a Software-based budgeting and expense management platform. Bujeti has raised $2.5M in funding from Y Combinator. The company has 2727 active competitors, including 192 funded and 162 that have exited. Its top competitor s include compani",
+    "url": "https://tracxn.com/d/companies/bujeti/__Bq9-cbpJGByKjmcTUa887hN82CMDKWwbBvIg5TsKzt4",
+    "pass": 3
+   },
+   {
+    "quote": "How Bujeti hit $2.6M revenue with a 17 person team in 2024. — Bujeti CEO Achille AROUKO shares how Bujeti grew to $2.6M over the past 4 years. Bujeti has bootstrapped. See Bujeti growth here.",
+    "url": "https://getlatka.com/companies/bujeti.com/customers",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アフリカのイノベーション：資金調達からアクセラレーションまでの最... Dec 12, 2023 · ナイジェリアのBujeti、ビジネス財務・運営の変革のために200万ドルのシード資金を確保 ナイジェリアのスタートアップBujetiは、経費管理と予算編成プラットフォームとして、200万米ドルのシード資金を調達しました。これにより、成長を加速し、市場シェアを拡大する予定です。2018年に ...",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "アフリカのイノベーション：資金調達からアクセラレーションまでの最新動向 (2023年12月11日)｜VC blog",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカのイノベーション：資金調達からアクセラレーションまでの最新動向 (2023年12月11日)",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "ナイジェリアのBujeti、ビジネス財務・運営の変革のために200万ドルのシード資金を確保",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "ナイジェリアのスタートアップBujetiは、経費管理と予算編成プラットフォームとして、200万米ドルのシード資金を調達しました。これにより、成長を加速し、市場シェアを拡大する予定です。2018年に設立されたBujetiは、企業の財務管理を変革し、経費の一元化、支払いの自動化、従業員やベンダーへのカード発行、財務ワークフローのデジタル化を提供しています。この資金調達により、中小企業向けの信用ラインの導入や、企業向けの新製品の開発に注力する計画です。 *引用元:",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "Nigeria’s Bujeti secures $2m seed funding to transform business finances, operations",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカのスタートアップ、RIoTアクセラレータープログラムへの参加募集",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカのインターネット・オブ・シングス（IoT）分野のスタートアップが、12週間のRIoTアクセラレータープログラムへの参加を募集しています。このプログラムは、スタートアップをIoT技術スタックの90社以上の企業コンソーシアムとつなぎ、製品の市場導入を支援します。研究商業化、スタートアップの成長、企業イノベーションプロジェクトなど、様々な起業プロセスを支援する内容となっています。参加者は、業界パートナーや顧客との接続、エンジニアリング試作ラボとツールへのアクセス、政府・学術・産業の協力者からなるIoTエコシステムを利用できます。 *引用元:",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   },
+   {
+    "quote": "African startups invited to apply for RIoT Accelerator Programme",
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bujeti Limousine (@Bujetilimo) / X We are a small family owned and operated business. We located 10 Minutes from Boston & Logan Airport. Bujeti Limo Service provides reliable transportation.",
+    "url": "https://x.com/Bujetilimo",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti Inc (YC W23) on X: \"Most payment links are broken ... Bujeti Smart Payment Links isn't a collection tool. It's a finance automation layer, so every payment does its own accounting. A customer pays, your books update, your budget adjusts, and your team sees the impact the moment it happens.",
+    "url": "https://x.com/BujetiHQ/status/2084596122329198776",
+    "pass": 3
+   },
+   {
+    "quote": "For Bujeti, in Q1, we hit the ground running. We shipped big ... Bujeti Inc (YC W23) (@BujetiHQ). 18 likes 701 views. For Bujeti, in Q1, we hit the ground running. We shipped big, we moved fast, and everything we built was with our customers in mind. From the Bujeti Mobile App, enhancing finance on the go, to Tax Management, putting tax compliance under control and more.",
+    "url": "https://x.com/BujetiHQ/status/2041848509029056635",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti Inc (YC W23) on X: \"Big news: Bujeti has been selected ... Big news: Bujeti has been selected as one of the five global companies to join the inaugural cohort of Rain's Agentic Startup Program 🚀 Bujeti will leverage @raincards infrastructure to power USD corporate cards for agentic transactions, accepted at 175M+ merchant locations worldwide. Read what …",
+    "url": "https://x.com/BujetiHQ/status/2102692369048977589",
+    "pass": 3
+   },
+   {
+    "quote": "To celebrate this launch, we’re giving out 2 months of Bujeti ... Bujeti Inc (YC W23) (@BujetiHQ). 4 likes 352 views. To celebrate this launch, we’re giving out 2 months of Bujeti Payroll completely free 🎉 Repost and reply this post with \"PAYROLL'' to claim your offer.",
+    "url": "https://x.com/BujetiHQ/status/2057482015922958389",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bujeti (YC W23) | LinkedIn Bujeti (YC W23) | 7,803 followers on LinkedIn. The Finance Control Centre for African Businesses | Bujeti is the Finance Control Centre for African businesses — built for ambitious teams that need clarity, control, and speed to scale with confidence. From expense management and automated payments to corporate cards, invoicing, vendor management, accounting, budgeting, an",
+    "url": "https://ng.linkedin.com/company/bujeti",
+    "pass": 3
+   },
+   {
+    "quote": "Kamal Bujeti - CEO / President at Bujeti Transportation ...Bujeti - LinkedInBujeti | Bénin - LinkedInBenjamin Dada - Bujeti (YC W23) | LinkedInBajeti Hub - LinkedInAchille AROUKO - Bujeti | LinkedIn CEO / President at Bujeti Transportation · Experience: Bujeti Transportation LTD · Education: Wentworth Institute of Technology · Location: Greater Boston · 157 connections on LinkedIn. View ... Bujeti",
+    "url": "https://www.linkedin.com/in/kamal-bujeti-549305107",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti - LinkedIn Bujeti | 7 804 abonnés sur LinkedIn. Le centre de pilotage financier des entreprises africaines | Bujeti est le centre de pilotage financier des entreprises africaines. Une plateforme conçue pour les équipes ambitieuses qui ont besoin de visibilité, de contrôle et de réactivité pour se développer en toute confiance. De la gestion des dépenses aux paiements automatisés, en passant",
+    "url": "https://fr.linkedin.com/company/bujeti",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti | Bénin - LinkedIn Bujeti | Bénin | 14 followers on LinkedIn. Le centre de pilotage financier des entreprises africaines | Bujeti est le centre de pilotage financier des entreprises africaines, conçu pour les ...",
+    "url": "https://www.linkedin.com/showcase/bujeti-bénin/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bujetihq | Lagos - Facebook Oct 15, 2026 · Bujetihq, Lagos. 2,157 followers · 17 talking about this. Your Finance Control Centre. One platform to control spend, automate payments, issue cards, send invoices, and run payroll (soon).",
+    "url": "https://www.facebook.com/p/Bujetihq-61561211295975/",
+    "pass": 3
+   },
+   {
+    "quote": "Bujeti - Facebook Bujeti is on Facebook. Join Facebook to connect with Bujeti and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/bujeti.bujeti.1/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bujeti.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bujeti.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bujeti.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bujeti.com/customers/koolboks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bujeti.com/customers/selar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bujeti.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://apps.apple.com/jp/app/bujeti/id6749535019",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webcatalog.io/ja/apps/bujeti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/bujeti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bungyjapan.com/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hpe.com/us/en/customer-case-studies.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/501176-89",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bujeti/__Bq9-cbpJGByKjmcTUa887hN82CMDKWwbBvIg5TsKzt4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/vc_blog/n/n6508519b01a8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Bujetilimo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BujetiHQ/status/2084596122329198776",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BujetiHQ/status/2041848509029056635",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BujetiHQ/status/2102692369048977589",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ng.linkedin.com/company/bujeti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kamal-bujeti-549305107",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/bujeti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/bujeti-bénin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Bujetihq-61561211295975/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bujeti.bujeti.1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BujetiHQ/status/2102692369048977589",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BujetiHQ/status/2057482015922958389",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bujeti 日本 導入",
+   "results": [
+    "https://www.bujeti.com/",
+    "https://apps.apple.com/jp/app/bujeti/id6749535019",
+    "https://webcatalog.io/ja/apps/bujeti",
+    "https://jp.linkedin.com/company/bujeti",
+    "https://carislife.hatenablog.com/entry/20260404/1775296800",
+    "https://www.webcg.net/articles/-/53200",
+    "https://bulletjapan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.budgetjapan.jp/company",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti Japan",
+   "results": [
+    "https://www.bujeti.com/",
+    "https://www.bujeti.com/about",
+    "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "https://www.bungyjapan.com/?lang=en",
+    "https://www.instagram.com/bujetihq/",
+    "https://b2bhint.com/en/company/ng/bujeti-ltd--RC-1893632",
+    "https://www.budgetjapan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti manufacturing customer case study",
+   "results": [
+    "https://www.bujeti.com/customers",
+    "https://www.bujeti.com/",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.universal-robots.com/case-stories/",
+    "https://www.rutter.com/case-studies/bujeti",
+    "https://www.youtube.com/playlist?list=PLVebhOUBhCND1RWmgmfQIObz0wZcTd62d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/501176-89",
+    "https://www.thecompanycheck.com/company/b/bujeti/kbyfoc61faluoo2i8",
+    "https://prospeo.io/c/bujeti-yc-w23-revenue",
+    "https://tracxn.com/d/companies/bujeti/__Bq9-cbpJGByKjmcTUa887hN82CMDKWwbBvIg5TsKzt4",
+    "https://getlatka.com/companies/bujeti.com/customers",
+    "https://www.startuplist.africa/startups/bujeti",
+    "https://getlatka.com/companies/bujeti.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Bujeti",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/vc_blog/n/n6508519b01a8",
+    "https://note.com/kino9988/n/n712dab997be3",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/hyosasa/n/nd36879962602"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bujeti",
+   "results": [
+    "https://x.com/Bujetilimo",
+    "https://x.com/BujetiHQ/status/2084596122329198776",
+    "https://x.com/BujetiHQ/status/2041848509029056635",
+    "https://x.com/BujetiHQ/status/2102692369048977589",
+    "https://x.com/BujetiHQ/status/2103430103791272327",
+    "https://x.com/BujetiHQ/status/2109603161803505910",
+    "https://x.com/BujetiHQ/status/2046987847245107224"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Bujeti",
+   "results": [
+    "https://ng.linkedin.com/company/bujeti",
+    "https://www.linkedin.com/in/kamal-bujeti-549305107",
+    "https://fr.linkedin.com/company/bujeti",
+    "https://www.linkedin.com/showcase/bujeti-bénin/",
+    "https://uk.linkedin.com/in/benjamindada",
+    "https://ke.linkedin.com/company/bajetihub1",
+    "https://fr.linkedin.com/in/achille-arouko/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Bujeti",
+   "results": [
+    "https://www.facebook.com/p/Bujetihq-61561211295975/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/bujeti.bujeti.1/",
+    "https://www.facebook.com/bujeti.bujeti/",
+    "https://www.facebook.com/profile.php/?id=61578589311187",
+    "https://www.facebook.com/bajetihub1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bujeti note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Bujeti X 投稿",
+   "results": [
+    "https://www.bujeti.com/",
+    "https://x.com/BujetiHQ/status/2102692369048977589",
+    "https://x.com/BujetiHQ/status/2057482015922958389",
+    "https://www.instagram.com/bujetihq/",
+    "https://x.com/BujetiHQ/status/2082462789696737428",
+    "https://www.xvideos.com/?k=本物の素人投稿動画",
+    "https://x.com/_Fu3uki/status/2125603671383949804"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

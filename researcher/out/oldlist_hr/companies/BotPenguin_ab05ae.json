@@ -1,0 +1,1989 @@
+{
+ "name": "BotPenguin",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:12:42.935403+00:00",
+ "official_url": "https://botpenguin.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Branded Emails",
+    "value": "Included Included Included Included",
+    "url": "https://botpenguin.com/white-label-chatbot-pricing",
+    "pass": 1
+   }
+  ],
+  "料金": [
+   {
+    "label": "Pricing Model",
+    "value": "Flat annual fee with 100% revenue retention Flat annual fee Open-source, paid cloud tier Monthly subscription Annual white-label fee + per-bot usage",
+    "url": "https://botpenguin.com/blogs/best-white-label-ai-agent-platforms",
+    "pass": 1
+   },
+   {
+    "label": "Pricing Model",
+    "value": "Best For How It Works",
+    "url": "https://botpenguin.com/blogs/white-label-ai-agents-for-agencies",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Respond to queries, qualify leads, and book appointments across every channel, 24 hours a day, 7 days a week.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Answer inbound calls, qualify leads over voice, and schedule bookings automatically using natural-sounding AI voice agents and voicebots.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I need pricing for 50 seats",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every Business Has a Conversation Problem. Our",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build automated drip sequences that nurture leads over days and weeks. Use chatbot flows and AI agents to handle every follow-up, 24/7.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Send product brochures, catalogs, and limited-time offers directly to customers across WhatsApp, Instagram, and other supported channels.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Marketing Automation",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Thank you for the thoughtful message and for the excellent collaboration throughout this project. Working with the BotPenguin team has been a smooth and genuinely positive...”",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Great solution that helped us to automate sales funnel It helped us to automatize the sales funnel saving a lot of money and increasing the % of the leads being qualified....”",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We are using BotPenguin for our Facebook bots, responding to Facebook messages automatically. Currently handling millions of messages on a monthly basis and really great product\"",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how real businesses use BotPenguin to capture leads, automate support, and grow revenue.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Generated 800+ Leads with Automotive Chatbot Automation",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Galaxy Toyota unified Instagram, Facebook, WhatsApp & website with BotPenguin, generated new qualified leads, and auto-transferred every lead into Bitrix CRM across 7 Delhi NCR showrooms.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read how BVK Biryani used BotPenguin to automate WhatsApp ordering, reduce manual order-processing, and manage high-volume customer conversations more efficiently.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Hans Hyundai improved lead qualification, reduced response time, and automated service bookings using BotPenguin’s AI chatbot with CRM and appointment system integration.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Offer AI agents under your brand that handle lead capture, client onboarding, appointment booking, and support, without building a single line of infrastructure.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Every business wants AI agents but few can build them. BotPenguin gives you that edge. Offer enterprise-grade AI agents under your own brand, on infrastructure that's already live, compliant, and trusted worldwide. Your clients never know we exist.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Average time to finish onboarding and setup",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Every user-facing screen, email notification, and login page shows your logo. Your clients experience your product, not ours.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Branded Sign-Up & Onboarding",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Change layout, colors, and messaging to deliver a dashboard that looks and feels like your native product. Your clients assume it's all built in-house.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Marketing Kit",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "We give you editable sales decks, help documentation, onboarding guides, and email templates, all pre-built with placeholder branding, ready for your name and logo in minutes.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "One place to see all your clients, their subscription status, usage, and support tickets. No Notion, no Stripe tab-switching, no spreadsheets.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "You can customize plans by adding integration add-ons, usage upsells, or managed service packages. You design the product. You set the price.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "You Set Pricing. You Keep Client Revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Package AI agent setup, training, custom integration work, or ongoing optimization into your monthly subscription package. Your expertise becomes billable, recurring revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Create Any Agent with a Single Prompt",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Type what you want the agent to do: \"Handle product returns, check order status, and book replacement appointments\". The agent builds itself. No flow-builder or node-clicking.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Prebuilt Agent AI Templates for Fast Delivery",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Each client can choose the AI model that fits their cost, accuracy, and compliance requirements. You're not locked into one provider.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Let clients choose from Professional, Friendly, Witty, or Bold, or define a fully custom tone. The agent’s communication style matches their brand.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Improving Agents",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Agents auto-learn from past chats to handle future queries more accurately - no retraining needed",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Generation Workflow",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Automate campaign follow-ups, audience engagement, lead nurturing, and recurring marketing tasks across connected tools.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Marketing Agencies",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Embed white-label AI agents into your consulting offering as a native product. Sell it under your brand, charge a recurring fee, and let BotPenguin handle the infrastructure.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label SaaS Entrepreneurs",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Launch your own AI agent SaaS, fully branded. Embed via SSO and embedded sign-on, bundle into existing plans, or sell - your product, your margins.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "A white label AI chatbot platform lets agencies sell AI chatbots under their own brand, domain, and pricing. With BotPenguin's white label chatbot reseller program, you control the client relationship and keep 100% of the revenue. BotPenguin never appears to your clients.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Set your own pricing and own the customer relationship.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Launch faster on a proven AI chatbot platform.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Set your own pricing, own the customer relationship, and keep 100% of your revenue. Grow your AI chatbot builder business with white label services powered by BotPenguin's technology, infrastructure, and ongoing platform development.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Host your whitelabel chatbot maker platform on any preferred domain or subdomain.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Set the prices you charge your clients. No restrictions, no interference, complete pricing freedom.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "From subscriptions and add-ons to implementation fees and upsells, BotPenguin offers a proven monetization process and built-in revenue tools to maximize what you earn from every client.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Design pricing tiers around what your clients actually need, and charge accordingly to maximize revenue per client.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Bundle premium features, extra channels, or integrations as paid add-ons and create additional income streams from every client.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Watch how branded AI chatbots engage visitors, answer questions, capture leads, and automate conversations across every channel.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Chatbot Platform | Your Brand, Your Clients, Your Pricing",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Create Chatbots With Custom AI Prompts",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you'd expect from white label chatbot software, backed by a partnership built to help you sell and succeed. Get a no-code AI chatbot builder packed with every feature your clients demand for lead generation, marketing automation, customer support, omnichannel presence, and more.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Get white-labeled help docs that your clients can access anytime, branded as your own product.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Rebranded Marketing Kit",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage sales decks, promotional assets, and client acquisition material, fully customized & branded under your name.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Security, Data Protection & Compliance",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Meet enterprise requirements with GDPR, HIPAA, and CCPA compliance, ISO certification, SOC 2 attestation, and VAPT assessment by a CERT-In empanelled auditor.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Most partners start with one of three approaches:",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Offer chatbot services to current clients or partner with web agencies, CRM consultants, and IT providers.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Generated 800+ Leads with Automotive Chatbot Automation",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use your first successful deployment as a case study, then package setup, support, reporting, and optimization as recurring client services.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "See how an IT agency launched its own branded SaaS chatbot product through BotPenguin's white-label program and built a new business. Read the case study.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 250+ White-Label Partners",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by businesses worldwide, with a strong partner community.",
+    "url": "https://botpenguin.com/partners/white-label-instagram-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "An Australian messaging provider increased margins by 50% and achieved 6x ROI by adding AI chatbot services with BotPenguin white-label. Read the case study.",
+    "url": "https://botpenguin.com/partners/white-label-sms",
+    "pass": 1
+   },
+   {
+    "quote": "See how an IT agency launched its own branded SaaS chatbot product through BotPenguin's white-label program and built a new business. Read the case study.",
+    "url": "https://botpenguin.com/partners/white-label-sms",
+    "pass": 1
+   },
+   {
+    "quote": "See how an IT agency launched its own branded SaaS chatbot product through BotPenguin's white-label program and built a new business. Read the case study.",
+    "url": "https://botpenguin.com/partners/white-label-automations",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Agencies. Proven",
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "pass": 1
+   },
+   {
+    "quote": "See how an IT agency launched its own branded SaaS chatbot product through BotPenguin's white-label program and built a new business. Read the case study.",
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "pass": 1
+   },
+   {
+    "quote": "NeoDialog - an operations management firm - generated ~$2,500 at 5x ROI across 5 clients in under one year as a BotPenguin reseller. Read the early-stage case study.",
+    "url": "https://botpenguin.com/partners/chatbot-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Digiwah - India's Zoho and AI implementation firm - earned ~$25,000 in revenue share across 68 clients as a BotPenguin reseller in 2.3 years. 20x ROI. Read the case study.",
+    "url": "https://botpenguin.com/partners/chatbot-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Generated 800+ Leads with Automotive Chatbot Automation",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Dealership",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Galaxy Toyota - Case Study",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "The Sachdev Group / TSG Automotive",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive workflow understanding",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Galaxy Toyota is part of The Sachdev Group. BotPenguin could support not just one Toyota dealership chatbot use case, but a broader automotive group with multiple brands and locations.",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "The same automation model could scale across TSG Automotive brands",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "The same automation layer is positioned to support the wider TSG Automotive group across other brands.",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "BotPenguin deployed an automotive chatbot lead-generation system across Galaxy Toyota’s four digital channels. Every enquiry entered one structured flow and moved into Bitrix CRM automatically.",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "This matters in automotive retail. Buyers comparing Toyota models can quickly contact another dealership if follow-up is slow.",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "The same model can scale across TSG Automotive brands",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "This BotPenguin automotive chatbot case study shows how a dealership can use a chatbot for car dealer website, WhatsApp, Instagram, and Facebook enquiries to capture buyer intent faster.",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Digital Marketing & Technology, The Sachdev Group / TSG Automotive, India",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Never Miss an Automotive Lead Again",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Automate Automotive Lead Capture Across Channels",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "Does BotPenguin support CRM automation for automotive dealerships?",
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "pass": 1
+   },
+   {
+    "quote": "BVK Biryani - Case Study",
+    "url": "https://botpenguin.com/case-studies/customers/bvk-biryani",
+    "pass": 1
+   },
+   {
+    "quote": "This WhatsApp order automation case study for a biryani restaurant in Dubai shows what restaurant management AI chatbot deployment looks like when it is built around the actual operation, not forced from a generic template.",
+    "url": "https://botpenguin.com/case-studies/customers/bvk-biryani",
+    "pass": 1
+   },
+   {
+    "quote": "Hans Hyundai - Case Study",
+    "url": "https://botpenguin.com/case-studies/customers/hans-hyundai",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Sales and Services",
+    "url": "https://botpenguin.com/case-studies/customers/hans-hyundai",
+    "pass": 1
+   },
+   {
+    "quote": "The dealership has achieved greater efficiency, higher customer satisfaction, and a consistent experience across channels. With BotPenguin's automation running 24/7, Hans Hyundai continues to set a new standard for customer engagement and responsiveness in the automotive industry.",
+    "url": "https://botpenguin.com/case-studies/customers/hans-hyundai",
+    "pass": 1
+   },
+   {
+    "quote": "Digiwah - India's Zoho and AI implementation firm - earned ~$25,000 in revenue share across 68 clients as a BotPenguin reseller in 2.3 years. 20x ROI. Read the case study.",
+    "url": "https://botpenguin.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Generated 800+ Leads with Automotive Chatbot Automation",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Tour operators and travel agencies automating lead capture and trip planning.",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "AI Chatbot for Travel Agency: BreakBag Case Study Results",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "An Australian messaging provider increased margins by 50% and achieved 6x ROI by adding AI chatbot services with BotPenguin white-label. Read the case study.",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how an IT agency launched its own branded SaaS chatbot product through BotPenguin's white-label program and built a new business. Read the case study.",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Case Study · White-Label · Dubai, UAE",
+    "url": "https://botpenguin.com/case-studies/partners/white-label/dubai-uae",
+    "pass": 1
+   },
+   {
+    "quote": "Dubai IT Solutions - Case Study",
+    "url": "https://botpenguin.com/case-studies/partners/white-label/dubai-uae",
+    "pass": 1
+   },
+   {
+    "quote": "A BotPenguin partner case study reports that a",
+    "url": "https://botpenguin.com/blogs/white-label-ai-agents-for-agencies",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "See how real businesses use BotPenguin to capture leads, automate support, and grow revenue.",
+    "url": "https://botpenguin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You keep 100% of client subscription revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "You Set Pricing. You Keep Client Revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "You bill your clients directly. Whatever subscription rate you set, 100% of that revenue is yours. BotPenguin charges you the platform fee; your margin is entirely up to you.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Package AI agent setup, training, custom integration work, or ongoing optimization into your monthly subscription package. Your expertise becomes billable, recurring revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "* Contact sales for current regional plan pricing. No hidden fees or revenue sharing.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Your Estimated Revenue",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Approx. revenue over 12 months",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "From first deployment to full-scale AI agent businesses, explore how BotPenguin partners turned white label AI into a serious revenue stream.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "An Israeli AI automation partner built a $60,650 revenue business with 26 clients using BotPenguin white-label, ChatGPT, Make, and MCP-powered agents. 14x ROI in 2.4 years.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "A US healthcare automation partner built a HIPAA and SOC 2 attested AI agent business serving 17 private clinics, generating $16,000 in partner revenue with 7x ROI using BotPenguin white-label.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "A Dubai IT company achieved 9x ROI and $90K in partner revenue, with a 3-day median client deployment, the fastest in BotPenguin's entire partner cohort. Read the full story.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Do I keep 100% of client revenue with BotPenguin?",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You set your own subscription prices, collect revenue directly, and BotPenguin never appears on your client's invoice. Your platform fee and client billing are completely separate.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Sell white label AI chatbots under your own brand. Keep 100% of every sale with zero revenue sharing and launch in just 12 hours.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "A white label AI chatbot platform lets agencies sell AI chatbots under their own brand, domain, and pricing. With BotPenguin's white label chatbot reseller program, you control the client relationship and keep 100% of the revenue. BotPenguin never appears to your clients.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Keep 100% of Your Revenue.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Set your own pricing, own the customer relationship, and keep 100% of your revenue. Grow your AI chatbot builder business with white label services powered by BotPenguin's technology, infrastructure, and ongoing platform development.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "From subscriptions and add-ons to implementation fees and upsells, BotPenguin offers a proven monetization process and built-in revenue tools to maximize what you earn from every client.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Keep 100% of every client sale. No revenue share, no hidden cuts.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Design pricing tiers around what your clients actually need, and charge accordingly to maximize revenue per client.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage sales decks, promotional assets, and client acquisition material, fully customized & branded under your name.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Your Estimated Revenue",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Approx. revenue over 12 months",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "BotPenguin’s annual platform fee gives partners full revenue ownership, unlimited growth potential, advanced branding, partner support, and enterprise deployment options.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "When comparing a whitelabel chatbot platform, the biggest differences usually come down to revenue ownership, launch speed, client scalability, and branding control.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue share or reseller margins",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "An Italian SaaS product company added AI chatbot automation to its services, served 140 clients, generated $117,000 in partner revenue, and achieved 29x ROI with BotPenguin white-label.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from 58 clients",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label AI Chatbot Business | $78K Revenue | Puerto Rico | BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "A Puerto Rico AI company saved $500K in R&D, launched in 9 days, and built $78K in revenue with 84 clients using BotPenguin white-label. 19x ROI. Read the full story.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "One platform fee. No commissions, revenue sharing, or per-chatbot charges. Set your own pricing, keep 100% of every sale, and choose a plan that supports your growth.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "*All plans include white-label setup. No hidden fees, no revenue sharing.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "BotPenguin's white-label pricing varies by region. In India, plans start with the Pebble plan at ₹50,000 per year. For partners outside India, the Pebble plan starts at $600 per year. White-label partners keep 100% of client revenue with no revenue share to BotPenguin.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White-label partners pay an annual platform fee, sell under their own brand, domain, and pricing, and keep 100% of client revenue while BotPenguin stays invisible. Commission resellers sell BotPenguin under its own brand, while BotPenguin handles onboarding and support, and partners earn 30% recurring commission.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. BotPenguin offers live demos and consultations for prospective partners. You can explore the platform, review white-label features, understand revenue opportunities, and evaluate whether the solution aligns with your business goals before making a commitment.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. AI agents and AI voice agents are available on the King and Emperor plans, alongside white-label AI chatbots and automation solutions. This lets partners expand their offerings and generate revenue from multiple AI-powered business solutions.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Let clients create, manage, and monitor AI voice agents, call activity, transcripts, and performance inside a platform that carries your brand, domain, and identity.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your AI voice agents with CRM, booking, payment, and business tools through 100+ integrations. Need something specific? We build it. King and Emperor partners get one payment gateway free. Enterprise-grade partners get custom APIs and webhooks. Every output carries your brand name, not ours.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Manage client accounts, AI voice agents, subscriptions, billing, usage, and revenue from one partner dashboard.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Package voice agent setup, training, and optimization into recurring service fees. Your expertise becomes billable revenue.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Offer AI voice automation as a native part of your consulting stack. White-label the platform, charge a recurring fee, and let BotPenguin handle the infrastructure.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "* AI voice agents are available on King and Emperor tiers. Add-on and usage charges may vary by requirement. Contact sales for applicable details. No hidden fees or revenue sharing.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Your Estimated Revenue",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Approx. revenue over 12 months",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from 58 clients",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "A Dubai IT company achieved 9x ROI and $90K in partner revenue, with a 3-day median client deployment, the fastest in BotPenguin's entire partner cohort. Read the full story.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "How does billing and revenue sharing work?",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "There is no revenue sharing. You set your own client pricing and keep the revenue you collect. Your BotPenguin costs depend on your selected plan, call usage, integrations, and applicable add-ons.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You can offer paid setup, client onboarding, training, workflow configuration, and ongoing optimization services alongside the white-label platform, creating additional revenue while helping clients launch and manage their AI voice agents effectively.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Available from the King plan. Get payments directly into your account with no middlemen, revenue sharing, or caps.",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Offer WhatsApp AI agents, automation workflows, plugins, and services on top of base plans. More value for clients, more revenue for you.",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Your Estimated Revenue",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Approx. revenue over 12 months",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Embed white-label WhatsApp chatbots into your consulting stack. Build recurring revenue without managing the underlying infrastructure.",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "revenue from 35 clients",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "A Colombian IT and digital marketing agency generated $43,580 in partner revenue and achieved 19x ROI using BotPenguin white-label for WhatsApp Catalog automation.",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "revenue as a solo founder",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label AI Business | $71K Revenue | Panama | BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "A Panama entrepreneur built $71,800 in AI automation revenue with 18x ROI using BotPenguin white-label, starting from the Little plan and scaling to King with 79 clients.",
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White Label AI Agent Platform for Agencies | BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Agents",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "for Agencies - No Development Required",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Offer AI agents under your brand that handle lead capture, client onboarding, appointment booking, and support, without building a single line of infrastructure.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Every business wants AI agents but few can build them. BotPenguin gives you that edge. Offer enterprise-grade AI agents under your own brand, on infrastructure that's already live, compliant, and trusted worldwide. Your clients never know we exist.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Agent Platform",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "From the login screen and client dashboard to invoices and communications, every touchpoint reflects your brand.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Design a custom sign-up flow with your fields, your tone, and your visuals. New clients onboard into your brand, not a third-party platform.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Marketing Kit",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Mobile App",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Sell White Label AI Agents",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "See white-label AI agents use business knowledge, connected tools, and workflows to assist customers from a single platform.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Launch Your Own White Label AI Chatbot, AI Agent and Voice Agent Platform in 12 Hours: BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your branded automation stack with our",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "white-label SMS platform",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Agents With the Capabilities to",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "offer AI agents that reason, decide, and act under your brand name.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "white-label AI voice agent platform",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Explore White Label Plans",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "white label AI software categories",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "best white-label AI agent platforms for agencies",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Agents for Agencies and Industry Verticals",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Serve different agency models and client industries from one white-label AI agent platform, with solutions built around sales, support, booking, and automation needs.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Agencies and Business Models",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Marketing Agencies",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Chatbot Platform for Agencies | BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Chatbot Platform",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Sell white label AI chatbots under your own brand. Keep 100% of every sale with zero revenue sharing and launch in just 12 hours.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Chatbot?",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "A white label AI chatbot platform lets agencies sell AI chatbots under their own brand, domain, and pricing. With BotPenguin's white label chatbot reseller program, you control the client relationship and keep 100% of the revenue. BotPenguin never appears to your clients.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Rebrand with your logo, domain, and identity.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Put Your Brand on Our Whitelabel Chatbot Platform.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Set your own pricing, own the customer relationship, and keep 100% of your revenue. Grow your AI chatbot builder business with white label services powered by BotPenguin's technology, infrastructure, and ongoing platform development.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Your Branding (BotPenguin Stays Invisible)",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Host your whitelabel chatbot maker platform on any preferred domain or subdomain.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Every Way to Monetize Your White Label Chatbot Partnership",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Onboard unlimited clients under your own brand. Create sub-user accounts for each client’s team, with user capacity scaling based on your plan.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Build Your Own Reseller Network",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Build your white label chatbot reseller network under your own brand and expand your reach through additional sellers.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Attract more clients by offering free trials on your white label platform and convert them on your own terms.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Chatbot",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Chatbot Platform | Your Brand, Your Clients, Your Pricing",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the walkthrough to see what BotPenguin's whitelabel chatbot platform includes and what businesses can do with it.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "What You Get With Our Whitelabel Chatbot Partnership:",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you'd expect from white label chatbot software, backed by a partnership built to help you sell and succeed. Get a no-code AI chatbot builder packed with every feature your clients demand for lead generation, marketing automation, customer support, omnichannel presence, and more.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Manage all clients from one central panel and give them access to your branded dashboard. Track usage and team performance through the multilingual White Label Chatbot Partner Panel.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Get white-labeled help docs that your clients can access anytime, branded as your own product.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Send client-facing notifications and transactional emails using your own branding and sender identity.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Rebranded Marketing Kit",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "How Far BotPenguin's White Label Goes:",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "White Label AI Voice Agent Platform | BotPenguin",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": ": Inbound and Outbound Calls Under Your Brand",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy white-label AI voice agents under your brand for inbound support, outbound calls, lead qualification,",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "White label AI Voice Agent?",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "A white-label AI voice agent platform lets agencies rebrand, sell, and manage AI-powered inbound and outbound calling solutions under their own name and pricing model.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "how to start a white label voice AI business",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "white label AI calling agent",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "white label AI voice receptionist",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "handles inbound and outbound conversations under your brand.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Let clients create, manage, and monitor AI voice agents, call activity, transcripts, and performance inside a platform that carries your brand, domain, and identity.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Every user-facing screen, email notification, and login page shows your logo. Your clients experience your product, not ours.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "We give you editable sales decks, help documentation, onboarding guides, and email templates, all pre-built with placeholder branding, ready for your name and logo in minutes.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Reach our team via Email, Support Bot or Whatsapp for fast and reliable assistance, whenever a platform question or client issue comes up.",
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Send client-facing notifications and transactional emails using your own branding and sender identity.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Get multi-channel support via email, Support Bot or WhatsApp, across time zones, whenever you need it.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 1
+   },
+   {
+    "quote": "Your logo appears on every screen your clients touch: the dashboard, login page, emails, and mobile app. No BotPenguin branding, anywhere.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Reach us via email, support bot, or WhatsApp for reliable assistance whenever a client issue comes up.",
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "pass": 1
+   },
+   {
+    "quote": "The AI collects name, email, and intent, then routes leads straight to the CRM.",
+    "url": "https://botpenguin.com/partners/white-label-sms",
+    "pass": 1
+   },
+   {
+    "quote": "Rebranded sales decks, email sequences, and onboarding docs, ready from day one.",
+    "url": "https://botpenguin.com/partners/white-label-automations",
+    "pass": 1
+   },
+   {
+    "quote": "Your logo on the widget, your domain in the dashboard, your email on every notification. With white label live chat, clients only ever see your brand. BotPenguin runs the engine behind the scenes; you own the entire customer-facing experience.",
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "pass": 1
+   },
+   {
+    "quote": "Prospects get instant programme answers. Students raise issues without emailing admissions, all auto-tracked.",
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "pass": 1
+   },
+   {
+    "quote": "Booking, availability, and cancellation queries get handled in chat, faster than phone or email.",
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "pass": 1
+   },
+   {
+    "quote": "Add chatbot engagement to PPC, SEO, or email packages. Bigger deal size, same selling effort.",
+    "url": "https://botpenguin.com/partners/chatbot-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Technical support across time zones via email, support bot, or WhatsApp.",
+    "url": "https://botpenguin.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Capture and store unlimited leads data like email, phone number, address, etc",
+    "url": "https://botpenguin.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Lead notification on email",
+    "url": "https://botpenguin.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Get lead details on your email instantly.",
+    "url": "https://botpenguin.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, you can book a demo using our chatbot from the bottom-right corner or fill contact us & we will arrange it for you.",
+    "url": "https://botpenguin.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "It will be sent to your email address; if you need anything specific, feel free to contact your customer success manager.",
+    "url": "https://botpenguin.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email and marketing automation triggered from chat.",
+    "url": "https://botpenguin.com/case-studies/partners/white-label/dubai-uae",
+    "pass": 1
+   },
+   {
+    "quote": "Conversational E-Commerce + Email Templates",
+    "url": "https://botpenguin.com/white-label-chatbot-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Call, Email & WhatsApp Support",
+    "url": "https://botpenguin.com/white-label-chatbot-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Your clients only see your brand. BotPenguin is invisible across every client-facing screen, email, login page, and help document on every white label AI chatbot plan.",
+    "url": "https://botpenguin.com/white-label-chatbot-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-labeled transactional emails",
+    "url": "https://botpenguin.com/blogs/best-white-label-ai-agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Full white-label covering custom domain, mobile apps, emails, and documentation",
+    "url": "https://botpenguin.com/blogs/best-white-label-ai-agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance customer data by collecting and managing visitor details such as page history, location, device, email, social handles, phone number, etc., enabling your WordPress ChatGPT Chatbots to lead personalized and targeted engagement strategies for optimal results.",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "22. Leads on Email",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquire valuable leads and receive notifications via email, ensuring prompt follow-up and engagement with potential customers.",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Exceptional Customer Support – In case of any issue, we provide multiple-channel support via email, live chat, or WhatsApp messaging.",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "For more information, you can reach out to us at contact@botpenguin.com",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, we offer White Labelling to agencies for Websites and WhatsApp Chatbots. You can completely customize your platforms, be it pricing, branding, logos, subscription plans, features, integrations, and more. Please write to us at contact@botpenguin.com",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrate with the Email list",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/BotPenguin",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/BotPenguin",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ホワイトラベル／代理店向け再販プログラム：",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の業界に特化したソリューションを必要とする代理店や企業にとって、BotPenguinの価格帯でこれほどのカスタマイズ性を実現できるサービスは他に類を見ません",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "エンペラーティアの料金は、小規模な代理店にとっては高額すぎる",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店および再販業者向けBotPenguin",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "とはいえ、チャットボット1台あたり月額300ドル以上を顧客に請求する代理店にとっては、すぐに採算が取れるでしょう",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin – Generative AI Chatbot with Live Chat & ChatGPT – WordPress プラグイン | WordPress.org 日本語",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Break language barriers by conducting conversations in over 20+ languages, including English, Spanish, Portuguese, Arabic, Chinese, Danish, Dutch, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Persian, Polish, Romanian, Russian, and Swedish, ensuring global accessibility and inclusivity.",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BotPenguinのレビュー、価格設定、機能、代替サービス — BotPenguinはノーコードのオムニチャネルツールです。 AI 企業が顧客サポート、リード生成を自動化できるように設計されたチャットボットおよびエージェント構築プラットフォーム。",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "Free AI Agent, Chatbot & Voice Agent Builder | BotPenguin — Read how BVK Biryani used BotPenguin to automate WhatsApp ordering, reduce manual order-processing, and manage high-volume customer conversations more efficiently.",
+    "url": "https://botpenguin.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin:複数チャネルでインテリジェントなチャットボットをノーコ... — 製品概要 BotPenguinとは？ BotPenguinは、顧客対応の自動化、リード獲得、マルチプラットフォームでのエンゲージメントを実現する包括的なAIチャットボットビルダーです。",
+    "url": "https://moge.ai/ja/product/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin AI：ノーコードの多チャネル型チャットボット — Oct 28, 2025 · BotPenguin AIとは？ BotPenguin AIは、Webサイト、WhatsApp、Facebook、Telegramに対応した ノーコードのAIチャットボット作成ツール です。 ライブチャット用プラグインとChatGPT連携を備え、対話型AIによる自然な応答と人手によるサポート切り替えをスムーズに実現します。",
+    "url": "https://aitools.aiting.com/ja/ai/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin – Generative AI Chatbot with Live Chat & ChatGPTBotPenguin：AIユーザー必読！RAG向け最強オープンソースLLMを徹底解...BotPenguin — BotPenguin is a user-friendly AI-powered chatbot platform designed to automate customer interactions for businesses. It offers customizable chatbots for various platforms, including websites, WhatsApp, Instagram, Facebook Messenger, Telegram, MS Teams, Shopify, and WordPress. Nov 3, ",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin — BotPenguin is a no-code platform for building AI agents, chatbots, and voice agents that automate lead generation, sales, marketing, and customer support across WhatsApp, Instagram, Facebook, Telegram, phone, and websites. Used by 80,000+ businesses in 193 countries, with support for SMS and Microsoft Teams.",
+    "url": "https://botpenguin.com/platform",
+    "pass": 3
+   },
+   {
+    "quote": "Omnichannel AI Chatbot Builder & App Features | BotPenguin — BotPenguin is an all-in-one chatbot that helps you collect leads and push them further into the sales funnel, improving the output of the work your sales team puts in.",
+    "url": "https://botpenguin.com/features/overview",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguinのレビュー、価格設定、機能、代替サービス — BotPenguinは、ドラッグ＆ドロップインターフェースを使用してコードを一切記述することなく、インテリジェントな会話フローを構築できます。 さらに、URLスクレイピング、FAQのアップロード、過去のチャットデータなど、独自のビジネスデータに基づいてボットをトレーニングすることも可能です。 193か国に50,000万社以上の顧客を抱え、CRM、カレンダー、決済ゲートウェイなど80以上のシステムと連携しているBotPenguinは、既存のビジネスワークフローにスムーズに統合でき、サポート業務の負担を軽減し、あらゆる顧客接点におけるコンバージョン率を向上させます。",
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin — BotPenguin is an AI-powered chatbot maker for websites, WhatsApp, and social platforms, offering lead generation, customer support, and marketing automation.",
+    "url": "https://landing.botpenguin.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin – Generative AI Chatbot with Live Chat & ChatGPT — BotPenguin is a user-friendly AI-powered chatbot platform designed to automate customer interactions for businesses. It offers customizable chatbots for various platforms, including websites, WhatsApp, Instagram, Facebook Messenger, Telegram, MS Teams, Shopify, and WordPress.",
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "pass": 3
+   },
+   {
+    "quote": "Free AI Agent, Chatbot & Voice Agent Builder | BotPenguin — Build AI agents, chatbots, and voice agents that capture leads, book appointments, and support customers on WhatsApp, Instagram, Facebook, Telegram, phone calls, and your website. No code. Free forever. * Watch a short walkthrough.",
+    "url": "https://botpenguin.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Chatbot & AI Agent Case Studies | Growth with BotPenguin — Browse AI chatbot case studies from white-label partners and reseller-led implementation firms that built recurring revenue on BotPenguin. Every story covers what they sold, how they positioned it, and what it grew into.",
+    "url": "https://botpenguin.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin Reviews: Customer Success Stories & Results — See how 80,000+ businesses including Cipla, Balenciaga, and Galaxy Toyota use BotPenguin. Read verified reviews and real case study results.",
+    "url": "https://botpenguin.com/botpenguin-review",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin Case Studies & Customer Success | CusperaBotPenguin: AI Chatbot for Automated Customer SupportList of BotPenguin Customers - Apps Run The World5 Case Studies of big brands using a chatbot | BotPenguinCustomer Panel — Complete Overview | BotPenguin Documentation — Stay updated on BotPenguin’s latest product launches, partnerships, and funding news. Curated by Cuspera. Botpenguin is an AI",
+    "url": "https://www.cuspera.com/products/botpenguin-x-17158/customer-story",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin: AI Chatbot for Automated Customer Support — Botpenguin is an AI solution focused on conversational automation and personalized recommendation within the education sector, enabling students to receive tailored course suggestions based on their goals and interactions.",
+    "url": "https://citrusbug.com/work/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "List of BotPenguin Customers - Apps Run The World — Since 2010, our global team of researchers has been studying BotPenguin customers around the world, aggregating massive amounts of data points that form the basis of our forecast assumptions and perhaps the rise and fall of certain vendors and their products on a quarterly basis.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Chatbot Platform for Agencies | BotPenguin — How is a white label chatbot reseller program different from BotPenguin's commission reseller program? White-label partners pay an annual platform fee, sell under their own brand, domain, and pricing, and keep 100% of client revenue while BotPenguin stays invisible.",
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Automation for Agencies | BotPenguin — Launch a white label automation platform under your brand and pricing. Build client workflows with 100+ integrations and no code as BotPenguin manages the tech.",
+    "url": "https://botpenguin.com/partners/white-label-automations",
+    "pass": 3
+   },
+   {
+    "quote": "White label chatbot - BotPenguin - Medium — May 31, 2024 · BotPenguin offers a comprehensive white label chatbot solution, enabling businesses to provide customized and branded chatbot services. Our platform allows you to create and deploy intelligent ...",
+    "url": "https://medium.com/@botpenguinseo/white-white-label-chatbot-9cae0d8d97d3",
+    "pass": 3
+   },
+   {
+    "quote": "Transform Your Business with BotPenguin’s White-Label ChatGPT — Jun 6, 2024 · Machine Learning Enhancements BotPenguin’s white-label ChatGPT uses machine learning algorithms to continuously improve its performance. By analyzing past interactions, the chatbot can learn ...",
+    "url": "https://medium.com/@botpenguinseo/transform-your-business-with-botpenguins-white-label-chatgpt-498859150360",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin – Valuation, Revenue & Market Scope – 2026 — Financial stats for BotPenguin include estimated revenue of $435K, team of around 1-10 employees, operating from Chicago, suggesting steady progress.",
+    "url": "https://compworth.com/company/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin Revenue 2024: $894.9K Est. - getlatka.com — Oct 30, 2026 · How many employees does BotPenguin have? BotPenguin had 22 employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin - Crunchbase Company Profile & Funding — Designed to understand intent, BotPenguin triggers business actions automatically, helping teams reduce manual work and improve response times. With 80+ integrations across CRMs, calendars, payment systems, and AI tools, it fits easily into existing workflows.",
+    "url": "https://www.crunchbase.com/organization/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin: Revenue, Competitors, Alternatives — BotPenguin top competitors are Custom Software Development Company, Continuum.ai and AI 21 and they have annual revenue of $435k and 3 employees.",
+    "url": "https://growjo.com/company/BotPenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin Startup Deep Dive: Business Model, Funding, Risks — Aug 19, 2026 · BotPenguin deep dive: No-code AI chatbot platform startup in India. Business model, funding, competitors and risks explained for founders and investors.",
+    "url": "https://www.indianstartuptimes.com/startup-deep-dive/botpenguin-deep-dive/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BotPenguin - LinkedIn BotPenguin is a no-code platform for building AI agents, chatbots, and voice agents that automate lead generation, sales, marketing, and customer support on WhatsApp, Instagram, Facebook,...",
+    "url": "https://www.linkedin.com/company/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin - LinkedIn As a complete conversational automation platform, BotPenguin empowers businesses to deploy AI agents and chatbots across WhatsApp, Websites, Instagram, Facebook, Telegram, and more.",
+    "url": "https://www.linkedin.com/products/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin | LinkedIn BotPenguin is a no-code platform for building AI agents, chatbots, and voice agents that automate lead generation, sales, marketing, and customer support on WhatsApp, Instagram, Facebook,...",
+    "url": "https://in.linkedin.com/company/botpenguin",
+    "pass": 3
+   },
+   {
+    "quote": "Rohit Garg - Founder, BotPenguin | AI Agents | Voicebots ...#botpenguinreimagined #botpenguin #aichatbot #aiassistant # ...Say Hello To BotPenguin - LinkedIn#gitexglobal2026 #gitex #botpenguin #aiagents # ... - LinkedIn In 2018 we launched BotPenguin from Chandigarh with no outside funding. Today it powers AI chatbots, agents, and voice for businesses across 193 countries — on WhatsApp, Instagram,",
+    "url": "https://in.linkedin.com/in/iimrohitgarg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BotPenguin | Chicago IL - FacebookBotPenguin: The Chatbot Community - Facebook\"𝗔𝗳𝘁𝗲𝗿 𝗲𝘅𝘁𝗲𝗻𝘀𝗶𝘃𝗲 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵 𝗮𝗻𝗱 𝗰𝗼𝗺𝗽𝗮...BotPenguin - 𝗠𝗲𝗲𝘁 𝗕𝗼𝘁𝗣𝗲𝗻𝗴𝘂𝗶𝗻 𝗮𝘁 𝗕𝗼𝗼𝘁𝗵 𝗛𝟰....It's 3 AM, and a customer lands on your ... - FacebookBotPenguin - 𝗪𝗲’𝗿𝗲 𝗹𝗶𝘃𝗲 𝗮𝘁 𝗚𝗜𝗧𝗘𝗫 𝗔𝗜 𝗘𝘂𝗿𝗼𝗽𝗲...BotPenguin - Create AI based chatbots for ... - Facebook Oct 21, 2026 · 𝗪𝗲’𝗿𝗲 𝗹𝗶𝘃𝗲 𝗮𝘁 𝗚𝗜𝗧𝗘𝗫 𝗔𝗜 𝗘𝘂𝗿𝗼𝗽𝗲 𝗶𝗻 𝗕𝗲𝗿𝗹𝗶𝗻. 🚀 Meet BotPenguin at Messe B",
+    "url": "https://www.facebook.com/botpenguin/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin: The Chatbot Community - Facebook Jun 28, 2019 · 🤖🐧 Welcome to BotPenguin Community!! 🤖🐧 This is a community for #chatbot lovers, helpers and AI lovers who want to share their views, ideas, give advice...",
+    "url": "https://www.facebook.com/groups/BotPenguinCommunity/",
+    "pass": 3
+   },
+   {
+    "quote": "BotPenguin - 𝗠𝗲𝗲𝘁 𝗕𝗼𝘁𝗣𝗲𝗻𝗴𝘂𝗶𝗻 𝗮𝘁 𝗕𝗼𝗼𝘁𝗵 𝗛𝟰.... Jul 1, 2026 · Well, the secret is still safe. Mostly. BotPenguin is bringing something transformative to GITEX GLOBAL and we're letting curiosity do the talking until December. Want to know what's changing? You'll have to meet us at our stand to find out. P.S. If the founder asks, you didn't see this post. 🤝#BotPenguin#GITEXGlobal#GITEX2026#ComingSoon# ",
+    "url": "https://www.facebook.com/botpenguin/posts/-𝗠𝗲𝗲𝘁-𝗕𝗼𝘁𝗣𝗲𝗻𝗴𝘂𝗶𝗻-𝗮𝘁-𝗕𝗼𝗼𝘁𝗵-𝗛𝟰𝟮-𝗖𝟭𝟭𝟵day-2-at-𝗚𝗜𝗧𝗘𝗫-𝗔𝗜-𝗘𝘂𝗿𝗼𝗽𝗲-𝗕𝗲𝗿𝗹𝗶𝗻-𝗶s-underwayaft/1515385560601624/",
+    "pass": 3
+   },
+   {
+    "quote": "It's 3 AM, and a customer lands on your ... - Facebook Jul 3, 2026 · chatbot can. BotPenguin lets you deploy AI chatbots, voice agents, and autonomous AI agents across your website. WhatsApp, Instagram, Facebook, and Telegram. No code, no developers. Live in minutes. Automate lead generation, appointment bookings, customer support, and sales all from one platform trusted by over 80, 000 businesses",
+    "url": "https://www.facebook.com/botpenguin/videos/-its-3-am-and-a-customer-lands-on-your-website-with-a-question-that-could-decide/2066549184258404/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://botpenguin.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-ai-agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-chatbot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-ai-voice-agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-whatsapp-chatbot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-instagram-chatbot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-sms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-automations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/white-label-live-chat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners/chatbot-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/case-studies/customers/galaxy-toyota",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/case-studies/customers/bvk-biryani",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/case-studies/customers/hans-hyundai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/case-studies/partners/white-label/dubai-uae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/white-label-chatbot-pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/best-white-label-ai-agent-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/white-label-ai-agents-for-agencies",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.botpenguin.com/assets/website/icons/ai-agent.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.botpenguin.com/assets/website/images/wl-aa-sec-7-new.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.botpenguin.com/assets/website/background/desktop-wl-ai-chatbot-bg.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.botpenguin.com/assets/website/icons/strategic-tech-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/botpenguin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aitools.aiting.com/ja/ai/botpenguin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aimojo.io/ja/tools/botpenguin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://landing.botpenguin.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cuspera.com/products/botpenguin-x-17158/customer-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://citrusbug.com/work/botpenguin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/@botpenguinseo/white-white-label-chatbot-9cae0d8d97d3",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://medium.com/@botpenguinseo/transform-your-business-with-botpenguins-white-label-chatgpt-498859150360",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/botpenguin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/botpenguin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/botpenguin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/BotPenguin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/botpenguin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/botpenguin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/botpenguin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/iimrohitgarg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/botpenguin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/BotPenguinCommunity/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/botpenguin/posts/-𝗠𝗲𝗲𝘁-𝗕𝗼𝘁𝗣𝗲𝗻𝗴𝘂𝗶𝗻-𝗮𝘁-𝗕𝗼𝗼𝘁𝗵-𝗛𝟰𝟮-𝗖𝟭𝟭𝟵day-2-at-𝗚𝗜𝗧𝗘𝗫-𝗔𝗜-𝗘𝘂𝗿𝗼𝗽𝗲-𝗕𝗲𝗿𝗹𝗶𝗻-𝗶s-underwayaft/1515385560601624/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/botpenguin/videos/-its-3-am-and-a-customer-lands-on-your-website-with-a-question-that-could-decide/2066549184258404/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BotPenguin 日本 導入",
+   "results": [
+    "https://aimojo.io/ja/tools/botpenguin/",
+    "https://botpenguin.com/",
+    "https://moge.ai/ja/product/botpenguin",
+    "https://aitools.aiting.com/ja/ai/botpenguin",
+    "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "https://skywork.ai/skypage/ja/botpenguin-ai-open-source-llm/1984081965747195904",
+    "https://botpenguin.com/platform"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://botpenguin.com/platform",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin Japan",
+   "results": [
+    "https://botpenguin.com/features/overview",
+    "https://aimojo.io/ja/tools/botpenguin/",
+    "https://landing.botpenguin.com/",
+    "https://ja.wordpress.org/plugins/botpenguinbot/",
+    "https://botpenguin.com/",
+    "https://botpenguin.com/platform",
+    "https://botpenguin.com/features"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin manufacturing customer case study",
+   "results": [
+    "https://botpenguin.com/case-studies",
+    "https://botpenguin.com/botpenguin-review",
+    "https://www.cuspera.com/products/botpenguin-x-17158/customer-story",
+    "https://citrusbug.com/work/botpenguin/",
+    "https://www.appsruntheworld.com/customers-database/products/view/botpenguin",
+    "https://www.linkedin.com/posts/botpenguin_5-case-studies-of-big-brands-using-a-chatbot-activity-7102970206527848448-TTGl",
+    "https://help.botpenguin.com/getting-started/customer-panel-complete-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin white label OR reseller OR partner program",
+   "results": [
+    "https://botpenguin.com/partners/white-label-chatbot",
+    "https://botpenguin.com/partners/white-label-automations",
+    "https://medium.com/@botpenguinseo/white-white-label-chatbot-9cae0d8d97d3",
+    "https://medium.com/@botpenguinseo/transform-your-business-with-botpenguins-white-label-chatgpt-498859150360",
+    "https://partner.vw.com/partner",
+    "https://www.youtube.com/watch?v=xI7N9Ew7kRo",
+    "https://www.linkedin.com/posts/botpenguin_websitewhitelabelchatbot-aichatbot-aiagent-activity-7476287079816105984-0T1H"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/botpenguin",
+    "https://getlatka.com/companies/botpenguin",
+    "https://www.crunchbase.com/organization/botpenguin",
+    "https://growjo.com/company/BotPenguin",
+    "https://www.indianstartuptimes.com/startup-deep-dive/botpenguin-deep-dive/",
+    "https://www.zoominfo.com/c/botpenguin/481470706",
+    "https://www.cbinsights.com/company/botpenguin"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BotPenguin",
+   "results": [
+    "https://note.com/komzweb/n/n2225c67c3107",
+    "https://note.com/design_penguin/n/n3f4e4c89b109?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/lefort_diary33",
+    "https://note.com/nkuwon/m/m002b8140ae80",
+    "https://note.com/8384bg/n/nb0a5c1f0ff4d?hl=en",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BotPenguin",
+   "results": [
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2122986225200246881",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en",
+    "https://x.com/bot_bosssol",
+    "https://x.com/penguin_sales",
+    "https://jf.x.com/images/media-preview/2122517684650979597",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com BotPenguin",
+   "results": [
+    "https://www.linkedin.com/company/botpenguin",
+    "https://www.linkedin.com/products/botpenguin",
+    "https://in.linkedin.com/company/botpenguin",
+    "https://in.linkedin.com/in/iimrohitgarg",
+    "https://www.linkedin.com/posts/botpenguin_botpenguinreimagined-botpenguin-aichatbot-activity-7231657700026163201-BFQB",
+    "https://www.linkedin.com/posts/botpenguin_say-hello-to-botpenguin-activity-7067408560082534400-zEsS",
+    "https://www.linkedin.com/posts/botpenguin_gitexglobal2026-gitex-botpenguin-activity-7515403538773110784-pWAe"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BotPenguin",
+   "results": [
+    "https://www.facebook.com/botpenguin/",
+    "https://www.facebook.com/groups/BotPenguinCommunity/",
+    "https://www.facebook.com/botpenguin/posts/-𝗠𝗲𝗲𝘁-𝗕𝗼𝘁𝗣𝗲𝗻𝗴𝘂𝗶𝗻-𝗮𝘁-𝗕𝗼𝗼𝘁𝗵-𝗛𝟰𝟮-𝗖𝟭𝟭𝟵day-2-at-𝗚𝗜𝗧𝗘𝗫-𝗔𝗜-𝗘𝘂𝗿𝗼𝗽𝗲-𝗕𝗲𝗿𝗹𝗶𝗻-𝗶s-underwayaft/1515385560601624/",
+    "https://www.facebook.com/botpenguin/videos/-its-3-am-and-a-customer-lands-on-your-website-with-a-question-that-could-decide/2066549184258404/",
+    "https://www.facebook.com/botpenguin/posts/𝗪𝗲𝗿𝗲-𝗹𝗶𝘃𝗲-𝗮𝘁-𝗚𝗜𝗧𝗘𝗫-𝗔𝗜-𝗘𝘂𝗿𝗼𝗽𝗲-𝗶𝗻-𝗕𝗲𝗿𝗹𝗶𝗻-meet-botpenguin-at-messe-berlin-and-see-h/1514112957395551/",
+    "https://www.facebook.com/botpenguin/posts/create-ai-based-chatbots-for-website-facebook-telegram-within-minutes-using-botp/281391257334400/",
+    "https://www.facebook.com/botpenguin/videos/𝗔𝗳𝘁𝗲𝗿-𝗲𝘅𝘁𝗲𝗻𝘀𝗶𝘃𝗲-𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵-𝗮𝗻𝗱-𝗰𝗼𝗺𝗽𝗮𝗿𝗶𝗻𝗴-𝗺𝘂𝗹𝘁𝗶𝗽𝗹𝗲-𝗽𝗿𝗼𝘃𝗶𝗱𝗲𝗿𝘀-𝗼𝗻𝗲-𝗽𝗹𝗮𝘁𝗳𝗼𝗿𝗺-𝘀𝘁𝗼𝗼𝗱-𝗼𝘂𝘁/4323432021319789/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://botpenguin.com/",
+    "https://botpenguin.com/platform",
+    "https://www.cbinsights.com/company/botpenguin/people",
+    "https://www.linkedin.com/company/botpenguin",
+    "https://in.linkedin.com/in/iimrohitgarg",
+    "https://note.com/bocchi_shacho"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BotPenguin X 投稿",
+   "results": [
+    "https://botpenguin.com/",
+    "https://botpenguin.com/platform",
+    "https://www.instagram.com/iambotpenguin/",
+    "https://create.botpenguin.com/",
+    "https://landing.botpenguin.com/",
+    "https://bataitools.com/zh/tools/botpenguin",
+    "https://x.com/neuralink/status/2124995598898098299"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

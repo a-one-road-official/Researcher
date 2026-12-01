@@ -1,0 +1,1739 @@
+{
+ "name": "Campfire",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:53:12.281050+00:00",
+ "official_url": "https://campfire.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "General ledger with multi entity consolidation without the spreadsheet.",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Policies, roles, approval workflows, and 1,200+ granular permissions.",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How PostHog is building an enterprise-ready finance function without adding headcount",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Venture Capital Practice",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Usage, subscription, milestone, and prepaid billing tied to contracts, with ASC 606 rev rec off the same data.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Ember Agents handle categorization, reconciliation, and matching. The team reviews and approves.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Diligence-ready books, SOC 1 and 2, locked periods, and approvals. One system through IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Proof from venture-backed companies.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "The Campfire VC Program",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Support for every portfolio company and its finance leaders, with pricing that grows with each round.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred pricing by funding stage",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Priority implementation resourcing with expert implementers",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Usage pricing, ramps, and ASC 606 living in spreadsheets.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire | Private Equity Partnerships",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire for Private Equity",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Our Private Equity Practice",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "The most experienced AI-native ERP practice in private equity",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated private equity team led by our Global Head of Private Equity, focused only on sponsors and their portfolio companies.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Proven across the deal lifecycle",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Portfolio companies backed by top private equity firms already run on Campfire, across vertical software, business software, healthcare, education, marketplaces, and more.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Move to usage or subscription pricing cleanly.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "The Campfire PE Program",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Preliminary pricing for your diligence model",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred pricing agreements",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Priority implementation resourcing",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Ready for a real ERP without a year-long project.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "The accounting firms building AI-Native practices choose Campfire",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to scale your advisory practice, built in.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Lead a repeatable 6–8 week onboarding, then own the relationship long-term.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Our implementation agent cuts onboarding time — so you serve more clients at higher margins.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branded content and thought leadership that position your firm as an industry leader.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "We built our AI First ERP practice because we believed AI would fundamentally change the ERP market. Campfire has built their software with the same vision in mind. Together, we're helping clients adopt technology that will shape the future of finance, forever.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "We map Campfire to your practice and agree the commercial model.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Co-selling, referrals, and joint marketing turn on.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branded content and thought leadership that position your company as an industry leader.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Products that connect directly to Campfire.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Partners co-selling and co-marketing over the long term.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your product. We'll get you set up with a Campfire demo.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "We map your product to Campfire and agree the commercial model.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Co-selling, referrals, and joint marketing turn on.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize subscription, seat-based, and usage-based revenue automatically as transactions flow in from Stripe and other billing tools. Revenue waterfalls and journal entries stay accurate without a manual spreadsheet every close.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 400 leading software and technology companies, from early-stage startups to scaled enterprise SaaS.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Property, project and entity-level",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire gives real estate and home services finance teams one place to consolidate every entity, property, and location. Automate intercompany, allocations, and roll-up reporting so you close faster and see performance at every level of the portfolio.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Automate shared cost allocations across properties, entities, and locations. Stop rebuilding allocation schedules at every close.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Track costs and revenue by project or job so you can see which work is actually profitable.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by property operators, real estate sponsors, and home services in the trades.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest and post large transaction volumes without slowing the close. Campfire handles the journal-heavy workloads that bog down legacy systems.",
+    "url": "https://campfire.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize fee, interest, and transaction revenue on schedule. Revenue schedules stay tied to the ledger instead of living in spreadsheets.",
+    "url": "https://campfire.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire gives healthcare finance teams one platform that connects practice level financials with operating costs. Consolidate every practice, location, and entity, analyze revenue in detail, and close faster with the reporting operators expect.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Consolidate every practice, clinic, and management company in one platform. Add a new practice and it rolls into group reporting right away.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "See profitability for every practice, location, and legal entity. Give operators and owners clear, real-time financials for the parts of the business they run.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare finance teams across provider roll-ups, behavioral health platforms, senior care, value-based care, hospital systems, and life sciences.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire | Solutions | Nonprofit",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Nonprofit organizations run",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire gives nonprofit finance teams one platform for grant accounting, billing, and reporting. Track restrictions, allocate shared costs automatically, and produce the reports funders and boards expect, without the month-end spreadsheet work.",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "How nonprofit finance leaders work smarter on Campfire",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Here’s what nonprofit finance teams are finding before and after they switch to Campfire:",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Allocate rent, salaries, and overhead across programs and grants with automated rules. Keep allocations consistent and defensible for audits and funder reports.",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by nonprofit associations, cultural institutions, schools, congregations, foundations, and grant-funded service organizations.",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by industry leaders:",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full case study",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading sponsors",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full case study",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full case study",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 400 leading software and technology companies, from early-stage startups to scaled enterprise SaaS.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "accounting for owners, operators, and",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by property operators, real estate sponsors, and home services in the trades.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by financial services businesses across fund management, wealth management, payments, insurance, lending, and broker-dealer operations.",
+    "url": "https://campfire.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire gives healthcare finance teams one platform that connects practice level financials with operating costs. Consolidate every practice, location, and entity, analyze revenue in detail, and close faster with the reporting operators expect.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "See profitability for every practice, location, and legal entity. Give operators and owners clear, real-time financials for the parts of the business they run.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare finance teams across provider roll-ups, behavioral health platforms, senior care, value-based care, hospital systems, and life sciences.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by nonprofit associations, cultural institutions, schools, congregations, foundations, and grant-funded service organizations.",
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Marketing & Creative Services Agencies, BPO & Outsourced Services, Management Consulting & Advisory, and Fractional CFOs.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 400 leading mid-market and enterprise companies.",
+    "url": "https://campfire.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue recognition for any billing model.",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire helped us automate so much that we went from $10M to over $200M in ARR without having to grow our accounting team.",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "20x Revenue",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Replit scaled revenue without adding finance headcount",
+    "url": "https://campfire.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One AI-native ERP from first round to IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated partnerships team that works with your platform team and every portfolio company's finance lead, from the first round to IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Diligence and audits look back years. Native history on Campfire means books are ready for the next round, an audit, or an IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "One platform that keeps pace from seed to IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Diligence-ready books, SOC 1 and 2, locked periods, and approvals. One system through IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "saved monthly on revenue and invoicing at Coder",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Complex revenue early",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Building diligence-ready books and controls for the next round or IPO.",
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-entity, multi-location, consolidating acquisitions.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Building controls for a first audit, sale, or IPO.",
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock a seven-figure revenue stream",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Firms that want to carry the subscription.",
+    "url": "https://campfire.ai/partnerships/advisory",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock a new revenue stream",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Platforms that want to carry the subscription.",
+    "url": "https://campfire.ai/partnerships/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire automates subscription and usage-based revenue recognition, consolidates every entity as you scale, and keeps your books fundraising- and audit-ready — so finance moves at the same pace as the rest of the business.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire helped us automate so much of the revenue workflow when we went from $10M to over $200M in ARR without having to grow our accounting team.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Automated revenue recognition for usage-based & subscription billing",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize subscription, seat-based, and usage-based revenue automatically as transactions flow in from Stripe and other billing tools. Revenue waterfalls and journal entries stay accurate without a manual spreadsheet every close.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Give your board and investors accurate MRR, ARR, and burn-rate reporting whenever they ask for it, without rebuilding the numbers in Excel before every meeting.",
+    "url": "https://campfire.ai/solutions/technology-software",
+    "pass": 1
+   },
+   {
+    "quote": "Track costs and revenue by project or job so you can see which work is actually profitable.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Bring every acquired landscaping, pool, lawn care, or remodeling business onto one platform, with franchise/franchisee reporting built in.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring service revenue and route-level P&L",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize recurring, route-based service revenue correctly and see performance by route or by location, not just at the roll-up level.",
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "pass": 1
+   },
+   {
+    "quote": "Automated revenue recognition",
+    "url": "https://campfire.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize fee, interest, and transaction revenue on schedule. Revenue schedules stay tied to the ledger instead of living in spreadsheets.",
+    "url": "https://campfire.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire gives healthcare finance teams one platform that connects practice level financials with operating costs. Consolidate every practice, location, and entity, analyze revenue in detail, and close faster with the reporting operators expect.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your EMR to the general ledger so clinical financial data flows into your ERP. Cut manual entry and reconcile revenue with confidence.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Automate revenue schedules for contracts and recurring arrangements, tied directly to the ledger.",
+    "url": "https://campfire.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire helps agencies, consultancies, and staffing firms understand the profitability of every client and project. Track pass-through costs, recognize revenue automatically, and consolidate every entity and country in one platform built for a fast close.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   },
+   {
+    "quote": "Track revenue and costs by project and compare them to budget as work happens. Catch overruns before they hit your margin.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize recurring fees automatically on the right schedule. Deferred revenue stays accurate without month-end spreadsheet work.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire automated so much of the revenue workflow, we went from $10M to over $200M in ARR without having to grow our accounting team.",
+    "url": "https://campfire.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Replit scaled revenue 20X without adding finance headcount with Campfire.",
+    "url": "https://campfire.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Coder Saves 10+ Hours Monthly on Revenue Reporting and Invoicing Workflows with Campfire",
+    "url": "https://campfire.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We provide superpowers to accounting and finance teams. Campfire automates the work that slows finance teams down - transaction categorization, bank reconciliation, revenue recognition, reporting - so they can stop building spreadsheets and start driving the business.",
+    "url": "https://campfire.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "- $10K in family-building benefits through Carrot, and paid parental leave",
+    "url": "https://campfire.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Once live, Campfire consolidated Klarity’s financial operations into a single platform. Close tasks run in one place, eliminating dependence on third-party bookkeepers for day-to-day processing and replacing manual, multi-step reconciliation with real-time data. Campfire’s revenue recognition module replaced Rillet, where all revenue recognition and GL tasks are now centralized in one platform.",
+    "url": "https://campfire.ai/customers/klarity",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire’s MCP connector has also become a core part of how Klarity’s team operates. Given Klarity’s own AI-first ethos, the ability to connect Campfire directly into AI-powered workflows means close tasks that were once manual can now be automated and expedited. The team uses it regularly to surface insights and eliminate routine work, putting AI to work the same way Klarity’s own customers do.",
+    "url": "https://campfire.ai/customers/klarity",
+    "pass": 1
+   },
+   {
+    "quote": "The lack of interoperability slowed the team considerably. Routine tasks, such as bank reconciliations, would take days, revenue recognition required hours of manual updates, and month-end closes often stretched into weeks. Every day brought more manual tasks that drained the team’s already limited bandwidth.",
+    "url": "https://campfire.ai/customers/twelvelabs",
+    "pass": 1
+   },
+   {
+    "quote": "Brian and Nikki watched as internal efficiencies began to compound. Bank reconciliations dropped from days to hours. Month-end close times were slashed by over 50%. Once cumbersome day-to-day operations, such as revenue recognition, commentary writing, and matching uncategorized transactions, were now being handled autonomously.",
+    "url": "https://campfire.ai/customers/twelvelabs",
+    "pass": 1
+   },
+   {
+    "quote": "JPMorgan transaction data syncs to Campfire every day. Every payment, receipt, and transfer arrives already matched to outstanding entries in your general ledger — reconciliation becomes a review, not a project.",
+    "url": "https://campfire.ai/integrations/jpm-access",
+    "pass": 1
+   },
+   {
+    "quote": "How Replit scaled revenue 20X without adding finance headcount with Campfire",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "20X revenue growth",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "to close revenue (vs. 8 hours on QuickBooks)",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "$200M+ ARR",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Replit automates key revenue workflows while keeping headcount lean during hypergrowth with Campfire's AI-native ERP.",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "20X revenue growth without adding finance headcount",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "30 minutes to close revenue (vs. 8 hours on QuickBooks)",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "4-person accounting team managing $200M+ ARR",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "Campfire helped us automate so much of the revenue workflow when we went from $10M to over $200M in ARR without having to grow our accounting team.",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "\"Campfire helped us automate so much of the revenue workflow when we went from $10M to over $200M in ARR without having to grow our accounting team.\" — Tim Ryan, Senior Accounting Manager at Replit",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "\"After we launched Replit Agent, transaction volume exploded almost overnight. I wasn't going to lock up a team member for days every month assembling a monstrosity of a spreadsheet just to calculate revenue. We needed a more robust stack, or we'd have to double staff just to keep pace.\"",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "Automating Revenue Recognition and Reporting with Campfire",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "With Campfire, Replit's 4-person finance team effortlessly manages over $200 million in ARR, while operating at an efficiency level that would have required a workforce more than double its size. The fragmented, manual workflows that once drove operational bottlenecks are now streamlined, easily repeatable functions that scale with the company’s explosive growth.",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "4-person finance team managing $200M+ ARR",
+    "url": "https://campfire.ai/customers/replit",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Recognition Software",
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Campfire helps agencies, consultancies, and staffing firms understand the profitability of every client and project. Track pass-through costs, recognize revenue automatically, and consolidate every entity and country in one platform built for a fast close.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Marketing & Creative Services Agencies, BPO & Outsourced Services, Management Consulting & Advisory, and Fractional CFOs.",
+    "url": "https://campfire.ai/solutions/professional-services",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CAMPFIRE - JAPAN’S LARGEST CROWDFUNDING - CAMPFIRE (キャンプファイヤー)",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "We will continue to pursue the essence of crowdfunding and continue to grow as Japan's",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "Dependable support that includes introduction to local partners for a seamless Japanese market experience.",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "An assured way to connect with retailers in Japan.",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "Can I run a campaign if my company is unregistered in Japan?",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "This site is available to users outside Japan. Before continuing, please confirm the following.",
+    "url": "https://camp-fire.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【ブラジル日本移民120周年】移民の歴史と想いを詠んだ俳句を一冊に",
+    "url": "https://camp-fire.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE, Inc. - 株式会社CAMPFIRE",
+    "url": "https://campfire.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "能登でのフィールドワークを含むインターンシップを8月に実施 - 株式会社CAMPFIRE",
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大級のクラウドファンディング「CAMPFIRE」を運営する株式会社CAMPFIRE（本社：東京都渋谷区、代表取締役：中島 真、以下「当社」）は、2027年4月以降入社予定の学生を対象に初の",
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は2023年より、全社的にフルリモートワーク体制「CAMPFIRE Everywhere」を導入しており、日本全国の様々な地域から従業員が業務に従事しています",
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の能登地方での取り組みを皮切りに、今後は日本各地の地域創生に寄与する人材の採用・育成プロセスを継続的に構築していく方針です",
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "「QRコード」は株式会社デンソーウェーブの登録商標です",
+    "url": "https://camp-fire.jp/login",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE JAPANのウェブサイトにお越しいただきありがとうございます",
+    "url": "http://campfire-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "This site is available to users outside Japan. Before continuing, please confirm the following.",
+    "url": "https://studio.camp-fire.jp/login",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREが描く未来とは？最も起案者に近い統括チームの責任者が語る、取り組みとビジョン｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CAMPFIREで働くリーダーたちに話を聞くnoteのシリーズ「リーダーインタビュー」",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "その姿勢に共感してくださるJFA（日本サッカー協会）さんやJOIN（一般社団法人移住・交流推進機構）さんといった業界を代表する団体とも次々に手を組み挑戦者の裾野を広げることに取り組んでいます",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "経営陣が語る、CAMPFIREの未来｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "「日本で有名な企業のミッション、皆さんは言えますか？多分誰も言えないと思います",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役交代、CAMPFIREは第二創業期へ｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "この13年間、日本全国で約10万件のプロジェクトを支援し、数多くの夢や挑戦の実現、課題の解決に携わることができました",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "急速な人口減少が進む日本において、声を上げたくても上げられない人々は、今後さらに増加することが予想されます",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "実現された数々のプロジェクトは、日本における新しい価値創造、課題解決の歴史そのものです",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You can! If you have a base overseas, please feel free to contact us.",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CAMPFIRE - JAPAN’S LARGEST CROWDFUNDING - CAMPFIRE (キャンプファ... — CAMPFIRE is Japan’s largestcrowdfunding platform. A reward-based crowdfundingplatform that provides alternativefinancing to small businesses.",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドファンディング - CAMPFIRE (キャンプファイヤー) — 『シブヤスクランブルストーリーズ』開発参加型クラファン│第1部・第2部 累計特設ページ 田村装備開発 会社紹介 （株式会社MISO SOUPについて） 日本の素材甲子園「一 ichi」×CAMPFIRE もっとみる",
+    "url": "https://camp-fire.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE, Inc. - 株式会社CAMPFIRE — 「想いを起点に、あらゆる価値をめぐらせる。」株式会社CAMPFIREのコーポレートサイトです。会社概要、ミッション、経営体制、ニュース、採用などの情報をご覧いただけます。",
+    "url": "https://campfire.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE、初の新卒採用活動を開始。能登でのフィールドワークを含む... — Jun 26, 2026 · 今後の展望 当社は2023年より、全社的にフルリモートワーク体制「CAMPFIRE Everywhere」を導入しており、日本全国の様々な地域から従業員が業務に従事しています。今回の能登地方での取り組みを皮切りに、今後は日本各地の地域創生に寄与する人材の採用・育成プロセスを継続的に構築していく ...",
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドファンディング - CAMPFIRE (キャンプファイヤー) — CAMPFIRE（キャンプファイヤー）は、誰でも資金調達を実施できるクラウドファンディングです。あなたの夢をCAMPFIREで実現させましょう。プロジェクト成立件数国内No.1。",
+    "url": "https://studio.camp-fire.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドファンディング - CAMPFIRE (キャンプファイヤー) — CAMPFIRE（キャンプファイヤー）は、誰でも資金調達を実施できるクラウドファンディングです。あなたの夢をCAMPFIREで実現させましょう。プロジェクト成立件数国内No.1。",
+    "url": "https://camp-fire.jp/login",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE - JAPAN’S LARGEST CROWDFUNDING - CAMPFIRE (キャンプファ... — CAMPFIRE supports overseas projects in various categories such as social good, product, technology, gadget, fashion, game and anime. Learn how to start a project, get support from CAMPFIRE staff, and access local and overseas partners.",
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "pass": 3
+   },
+   {
+    "quote": "campfire-japan — CAMPFIRE JAPANのウェブサイトにお越しいただきありがとうございます。 “焚き火”が好き！ただそこからスタートしました。パチパチと音をたて揺らめく炎を眺め、薪の 香りが安らぎを与え。仲間と語らい、心穏やかな癒しの時間を共にする。日常では味わえない有意義な体験。私たちはその ...",
+    "url": "http://campfire-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ニュース - 株式会社CAMPFIRE — 「想いを起点に、あらゆる価値をめぐらせる。」株式会社CAMPFIREのコーポレートサイトです。会社概要、ミッション、経営体制、ニュース、採用などの情報をご覧いただけます。",
+    "url": "https://campfire.co.jp/press/",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire Customers | Customer Stories & Case Studies — See how finance teams at Replit, PostHog, Klarity, and more cut close times and scaled without adding headcount on Campfire's AI-native ERP.",
+    "url": "https://campfire.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire & Co. Case Study: Assembly – Assembly - Customer ... — Assembly partnered with Campfire & Co. (Design Services) to solve key challenges. \"Assembly - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/campfire-co/case-study/assembly-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire & Co. Case Study: The Jasper – The Jasper - Customer ... — The Jasper partnered with Campfire & Co. (Design) to solve key challenges. \"The Jasper - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/campfire-co/case-study/the-jasper-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "35 Campfire Customer Reviews & References | FeaturedCustomers — Campfire Read 16 Campfire reviews and testimonials from customers, explore 18 case studies and customer success stories, and watch 1 customer videos to see why companies chose Campfire as their Accounting Software Campfire is the AI-native ERP for mid-size and enterprise companies to close fast and scale faster.",
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire Case Study: Customer Success Management - Prezi — Questions & Answers We encourage open communication and invite any questions regarding the process or suggestions presented in this case study. Your insights and inquiries are valuable to ensure a comprehensive understanding and effective resolution.",
+    "url": "https://prezi.com/p/y0jqgqgp6z5e/campfire-case-study-customer-success-management/",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire – Company Insights & Financial Strength – 2026 — About This Data Revenue, valuation, and funding figures for Campfire are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While we",
+    "url": "https://compworth.com/company/campfire",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire (Financial Software) 2026 Company Profile: Valuation ...Campfire - 2026 Company Profile, Funding & Investors | The ...Campfire Revenue 2024: $2M Est. - getlatka.comCampfire Revenue, Funding & Valuation - prospeo.ioCampfire Group 2026 Company Profile: Valuation, Funding ...Campfire Investments Revenue, Funding & Valuation — Jul 1, 2023 · Campfire (Financial Software) General Information De",
+    "url": "https://pitchbook.com/profiles/company/534577-24",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire - 2026 Company Profile, Funding & Investors | The ... — Campfire is a Business Services company based in Salt Lake City, United States, founded in 2017. It has raised $2.5M across 1 funding round.",
+    "url": "https://www.thecompanycheck.com/company/b/campfire/vje7x3rn3zgqkuuz8",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire Revenue 2024: $2M Est. - getlatka.com — Oct 30, 2026 · Campfire 2024 estimated revenue: $2M. 13 employees. Industry: ERP Systems. Founded 2023. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/meetcampfire.com",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire Revenue, Funding & Valuation - prospeo.io — Campfire has revenue of $427,775, estimated valuation of $1,400,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/campfire-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社CAMPFIRE｜note 株式会社CAMPFIRE 「想いを起点に、あらゆる価値をめぐらせる」をミッションに掲げる株式会社CAMPFIREのb公式アカウントです。 運営する様々なサービスのストーリーやメンバーの想いをお届けします。 https://campfire.co.jp/",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREが描く未来とは？最も起案者に近い統括チームの責任者が語る... Nov 21, 2024 · CAMPFIREへの入社理由は、2つあって、まず1つは「挑戦する方の力になりたい」というミッションリンクです。 僕は小学校の卒業アルバムに書く将来の夢が思い浮かばなくて、「サッカーに関係ある人」という適当な夢を書いてしまったんです。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "「想いとお金がめぐる」の次へ。経営陣が語る、CAMPFIREの未来 Dec 18, 2025 · CAMPFIREは理念体系更新のため、「Reignite Project」を推進しています。今回は、経営陣3名—代表取締役CEOの中島真、取締役COOの藤﨑研一朗、取締役の髙山亜希子に、これまで大事にしてきたことと、思い描いている未来について話を伺いました。 ミッション刷新の背景 ——今回のミッション刷新は ...",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "#CAMPFIREコミュニティ｜note 誰でも月額制のコミュニティがつくれる「CAMPFIREコミュニティ」公式note｜コミュニティ運営のヒントや、サービスの新機能、おすすめのコミュニティなどをお届けします🕊",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役交代、CAMPFIREは第二創業期へ Nov 1, 2024 · 2024年11月1日、CAMPFIREは代表の交代を発表しました。交代の背景はプレスリリースにありますが、今回のnoteではファウンダー会長として今後もCAMPFIREを支える家入と、新たに代表取締役CEOに就任した中島からのコメントをまとめました。二人の言葉を通してCAMPFIFREの目指す未来について、みなさま ...",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "MVP受賞者が語る、成果の裏にある想いと葛藤",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "学生3名が語る、CAMPFIREのインターンシップ",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "【インターンシップ開催レポート】能登の地で挑戦者と向き合った学生たちの4日間",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "【#わたしの仕事】フォトショッパーでしかなかった僕が、CAMPFIREで見つけたもの。対話と物語で、人と想いをつなぐデザインの本質",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "視察の帰りに移住を決意。新しい挑戦が生まれ続ける三豊とは",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "【#わたしの仕事】「なんとなく」の納得を捨てた先に。CAMPFIREのデザイナーが、本質を突き詰める対話の果てに見つけたもの",
+    "url": "https://note.com/campfire_info",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREが描く未来とは？最も起案者に近い統括チームの責任者が語る、取り組みとビジョン｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREが描く未来とは？最も起案者に近い統括チームの責任者が語る、取り組みとビジョン",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CAMPFIREで働くリーダーたちに話を聞くnoteのシリーズ「リーダーインタビュー」。今のCAMPFIREの現場での具体的な取り組みや、面白さ、そして少し先の未来について聞いていきます。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREのクラウドファンディングの立ち上げをサポートするユニットは、クラウドファンディングに挑戦する一人ひとりをサポートするべく、日々奮闘しています。ユニットのマネージャーである岩井さんは執行役員の最年少メンバーでもあります。そんな岩井さんに現在の取り組みやユニットの目指す世界観について聞きました。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "プロダクトの強さで「挑戦する人の力になりたい」と入社を決めた",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "──まず、岩井さんのご経歴と、CAMPFIREとの出会いを教えてください。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "学生時代はインドネシアでリクルーティングアドバイザー（人材紹介会社の法人営業）を行っていました。その後、50名規模の金融×ITの会社に新卒で入社します。マーケティング、インサイドセールス、セールスを含めた事業全般のマネジメントを任せていただき、成長する機会をたくさん掴めました。とくに、大手企業との業務提携や新規事業開発、グロースの経験を積みましたね。働くなかで上場を経験し、150-200名規模にまで増え、グループ会社の執行役員も経験させていただきました。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREへの入社理由は、2つあって、まず1つは「挑戦する方の力になりたい」というミッションリンクです。僕は小学校の卒業アルバムに書く将来の夢が思い浮かばなくて、「サッカーに関係ある人」という適当な夢を書いてしまったんです。その体験が自分のなかに色濃く残っていて、自分はやりたいことがない人間なのかな？ という疑問を抱えてきました。一方で人の夢ややりたいことを聞いたり後押しすることはすごく好きで、その夢を応援することが自分のやりたいことだ、と学生時代に気づいたんです。前職もそうですが、CAMPFIREも「一人でも多く一円でも多く、想いとお金がめぐる世界をつくる。」を掲げてあらゆる挑戦者をサポートする会社なので、ミッションに対して共感したことが大きな理由ですね。",
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "pass": 3
+   },
+   {
+    "quote": "「想いとお金がめぐる」の次へ。経営陣が語る、CAMPFIREの未来｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "「想いとお金がめぐる」の次へ。経営陣が語る、CAMPFIREの未来",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIREは理念体系更新のため、「Reignite Project」を推進しています。今回は、経営陣3名—代表取締役CEOの中島真、取締役COOの藤﨑研一朗、取締役の髙山亜希子に、これまで大事にしてきたことと、思い描いている未来について話を伺いました。",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "——今回のミッション刷新は、どのような経緯で始まったのでしょうか？",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "中島： 実は2年前くらいからずっと議論していたことなんです。今年に入って本格的に始動した形ですね。",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "髙山： 特に大きなきっかけとなったのは、グループ会社Liveforの立ち上げやコミュニティ領域への展開を考え始めたタイミングだったと思います。従来のクラウドファンディング以上のことに挑戦しないといけないという議論が生まれ、それに合わせてミッション見直しの必要性も高まってきました。",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "——現在のミッション「一人でも多く一円でも多く、想いとお金がめぐる世界をつくる。」について、どのように評価されていますか？",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "藤﨑 ： 14年前に立ち上げた時からブレていない感覚がありますし、「人」を軸にした部分や「誰でもアクセス可能なインターネット」という要素も、今でも十分に価値があると感じています。ただ、私たちが実現したいことに対する期待値が上がっているのも事実です。クラウドファンディングという機能的な意義から、そこから生み出される価値をより深く表現できるのではないかという課題意識もあります。",
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "pass": 3
+   },
+   {
+    "quote": "コミュニティをはじめよう。公式ガイドブックのご紹介📕",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "アクティビティに、いいねのリアクションができるようになりました！",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "オンラインコミュニティを成功させる方法 〜AROAS（アロアス）の法則〜",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "運営に役立つノウハウをお届けする「コミュニティガイド」が誕生しました！",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "アクティビティを特典ごとに公開できるようになりました",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "初月無料機能から期間の設定項目が無くなりました",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "特定商取引に基づく表記の設定が必要になりました",
+    "url": "https://note.com/camp_community_",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役交代、CAMPFIREは第二創業期へ｜株式会社CAMPFIRE",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役交代、CAMPFIREは第二創業期へ",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "2024年11月1日、CAMPFIREは代表の交代を発表しました。交代の背景は",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "にありますが、今回のnoteではファウンダー会長として今後もCAMPFIREを支える家入と、新たに代表取締役CEOに就任した中島からのコメントをまとめました。二人の言葉を通してCAMPFIFREの目指す未来について、みなさまにお届けします。",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "いつまでも心に小さな火を灯し続ける、挑戦者でありたい。",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、私、家入一真はCAMPFIRE代表取締役をバトンタッチし、ファウンダー会長として新たな一歩を踏み出すことを決意いたしました。",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "2011年の創業以来、「一人でも多く一円でも多く、想いとお金がめぐる世界をつくる。」というミッションのもと、クラウドファンディングという未開拓の領域に挑戦してまいりました。当初、年間1億円の流通額を目標としていた私たちが、現在では累計1000億円近くが巡るプラットフォームへと成長できたのは、ひとえにビジョンとプロダクトを信じ抜いて歩んできた仲間たちと皆様のご支援の賜物です。この13年間、日本全国で約10万件のプロジェクトを支援し、数多くの夢や挑戦の実現、課題の解決に携わることができました。",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   },
+   {
+    "quote": "急速な人口減少が進む日本において、声を上げたくても上げられない人々は、今後さらに増加することが予想されます。このような状況下で、私たちはクラウドファンディングの枠を超え、あらゆるチャレンジを支える「仲間集めのプラットフォーム」として進化していく必要があります。",
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Campfire (@Meet_campfire) / X Campfire is the modern accounting platform that provides core accounting and revenue automation to startups and mid-size tech companies.",
+    "url": "https://x.com/meet_campfire",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire (@campfirewriting) / X Campfire @campfirewriting Jan 9 🚀 In 2026, Campfire is all-in on authors: faster performance, fewer bugs, major Encyclopedia & panel upgrades, better mobile writing, cleaner navigation—and new motivation features like streaks, achievements, and challenges. (2/3) 1 1 194",
+    "url": "https://x.com/campfirewriting",
+    "pass": 3
+   },
+   {
+    "quote": "V Campfire (@campfire_v) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia V Campfire @campfire_v 47m",
+    "url": "https://x.com/campfire_v",
+    "pass": 3
+   },
+   {
+    "quote": "ProjectCampfire (@Campfire_VR) / X 1 5 ProjectCampfire @Campfire_VR Aug 18 Rejoice to those that smith, we have got a nice blacksmithing update for the playtest this time around. #indiedev #indiegame #vr #virtualreality #indievr #steam 1",
+    "url": "https://x.com/Campfire_VR",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPFIRE（キャンプファイヤー）国内最大級のクラウドファンディング ... 国内最大級の #クラウドファンディングCAMPFIRE おすすめのプロジェクトやお得なキャンペーンの情報をご紹介しています🔥 各種お問い合わせは問い合わせフォームよりお願いします ︎ camp-fire.jp/inquiries ※ユーザー保護のために、コメント欄は管理しております。",
+    "url": "https://x.com/CAMPFIREjp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Campfire - LinkedIn Campfire is a modern ERP and full replacement to legacy systems like Quickbooks, Xero, NetSuite, and Sage. It offers all the advanced functionality you love, but on a modern and easy to use platform.",
+    "url": "https://www.linkedin.com/company/meetcampfire",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire - LinkedIn Campfire | 3,375 followers on LinkedIn. Campfire develops award-winning strategies and campaigns to launch new products and entertainment franchises. | Campfire is a marketing agency that launches ...",
+    "url": "https://www.linkedin.com/company/campfire",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire Technology Inc. - LinkedIn Campfire Technology Inc. IT Services and IT Consulting Calgary, Alberta 358 followers Our mission: Making technology not suck. IT Services and Consulting - Winnipeg - Calgary - GTHA About us We provide friendly workplace technology consulting and support solutions for businesses and organizations. Campfire is proudly a Premium Apple Technical ...",
+    "url": "https://ca.linkedin.com/company/campfiretech",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire | LinkedIn Campfire | Campfire is a modern ERP and full replacement to legacy systems like Quickbooks, Xero, NetSuite, and Sage. It offers all the advanced functionality you love, but on a modern and easy to use platform. We've reimagined the general ledger to automate things like revenue reporting, prepayments, and multi-entity & currency consolidation.",
+    "url": "https://pi.linkedin.com/products/meetcampfire-campfire/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Campfire Farm resort | Magalang - FacebookCampfire | Carlsbad CA - FacebookCamp Club - FacebookSouthern Sport Outdoors - Outdoor Addicts | FacebookCamp Fire North Shore, Inc. | Salem MA - FacebookCamp Fire North Texas | Wichita Falls TX - FacebookCamp Fire Long Beach | Long Beach CA - Facebook Campfire Farm resort, Magalang. 19,951 followers · 380 talking about this · 329 were here. Your portal to",
+    "url": "https://www.facebook.com/thecampfireresort/",
+    "pass": 3
+   },
+   {
+    "quote": "Campfire | Carlsbad CA - FacebookCamp Club - FacebookSouthern Sport Outdoors - Outdoor Addicts | FacebookCamp Fire North Shore, Inc. | Salem MA - FacebookCamp Fire North Texas | Wichita Falls TX - FacebookCamp Fire Long Beach | Long Beach CA - Facebook Campfire is a special place to us for many reasons, but mostly because of each other. We are campfire. . . 📸 by @devinac with the assist from @eboo",
+    "url": "https://www.facebook.com/campfirerestaurant/",
+    "pass": 3
+   },
+   {
+    "quote": "Camp Club - Facebook Fan Group for Campfire Bar & Grill! Stay up to date on our events! Drink craft beer and wine, play games, and enjoy great food! Welcome to our family...",
+    "url": "https://business.facebook.com/groups/campfiregrillclub/",
+    "pass": 3
+   },
+   {
+    "quote": "Southern Sport Outdoors - Outdoor Addicts | Facebook Nov 11, 2026 · A group of Outdoorsmen from all over the US (not just the south) here to share campfire stories and tactics! Be sure to follow SSO on instagram, youtube,...",
+    "url": "https://business.facebook.com/groups/southernsportoutdoors/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://campfire.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/partnerships/venture-capital",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/partnerships/private-equity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/partnerships/advisory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/partnerships/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/technology-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/real-estate-home-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/nonprofit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/solutions/professional-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/customers/klarity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/customers/twelvelabs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/customers/advisor360",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/integrations/jpm-access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.ai/customers/replit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/login",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/readyfor_overseas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://campfire-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://studio.camp-fire.jp/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://campfire.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/campfire-co/case-study/assembly-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/campfire-co/case-study/the-jasper-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/campfire",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/campfire",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/534577-24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/campfire/vje7x3rn3zgqkuuz8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/meetcampfire.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/campfire_info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/campfire_info/n/n506026ef18c2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/campfire_info/n/nad9754857b55",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/camp_community_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/meet_campfire",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/campfirewriting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/campfire_v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Campfire_VR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/meetcampfire",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/campfire",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/campfiretech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pi.linkedin.com/products/meetcampfire-campfire/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thecampfireresort/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/campfirerestaurant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/campfiregrillclub/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/southernsportoutdoors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CAMPFIREjp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/campfirewriting",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Campfire 日本 導入",
+   "results": [
+    "https://camp-fire.jp/readyfor_overseas",
+    "https://camp-fire.jp/",
+    "https://campfire.co.jp/",
+    "https://campfire.co.jp/press/2026/06/26/recruit/",
+    "https://studio.camp-fire.jp/",
+    "https://note.com/beam_japan/n/neeb0237f3639",
+    "https://catalog.monex.co.jp/service/5266"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://camp-fire.jp/login",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire Japan",
+   "results": [
+    "https://camp-fire.jp/readyfor_overseas",
+    "http://campfire-japan.com/",
+    "https://studio.camp-fire.jp/",
+    "https://campfire.co.jp/",
+    "https://campfire.co.jp/press/",
+    "https://community.camp-fire.jp/login",
+    "https://camp-fire.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire manufacturing customer case study",
+   "results": [
+    "https://campfire.ai/customers",
+    "https://www.casestudies.com/company/campfire-co/case-study/assembly-customer-case-study",
+    "https://www.casestudies.com/company/campfire-co/case-study/the-jasper-customer-case-study",
+    "https://www.featuredcustomers.com/vendor/campfire",
+    "https://prezi.com/p/y0jqgqgp6z5e/campfire-case-study-customer-success-management/",
+    "https://www.featuredcustomers.com/vendor/campfire/case-studies",
+    "https://prezi.com/p/bnosdbr9ednc/campfire-case-study-customer-success-management/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/campfire",
+    "https://pitchbook.com/profiles/company/534577-24",
+    "https://www.thecompanycheck.com/company/b/campfire/vje7x3rn3zgqkuuz8",
+    "https://getlatka.com/companies/meetcampfire.com",
+    "https://prospeo.io/c/campfire-revenue",
+    "https://pitchbook.com/profiles/company/512902-27",
+    "https://prospeo.io/c/campfire-investments-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Campfire",
+   "results": [
+    "https://note.com/campfire_info",
+    "https://note.com/campfire_info/n/n506026ef18c2",
+    "https://note.com/campfire_info/n/nad9754857b55",
+    "https://note.com/camp_community_",
+    "https://note.com/campfire_dev",
+    "https://note.com/outdoorlifestyle/n/n278de1e42ca2?hl=en",
+    "https://note.com/eiji_mochi/n/n6a9e2305dfc0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Campfire",
+   "results": [
+    "https://x.com/meet_campfire",
+    "https://x.com/campfirewriting",
+    "https://x.com/campfire_v",
+    "https://x.com/Campfire_VR",
+    "https://x.com/CampfireSocial",
+    "https://x.com/Campfire20SC",
+    "https://x.com/_CampfireStudio"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Campfire",
+   "results": [
+    "https://www.linkedin.com/company/meetcampfire",
+    "https://www.linkedin.com/company/campfire",
+    "https://ca.linkedin.com/company/campfiretech",
+    "https://pi.linkedin.com/products/meetcampfire-campfire/",
+    "https://au.linkedin.com/company/campfire-x",
+    "https://ca.linkedin.com/company/campfire-archaeology-and-heritage-ltd",
+    "https://uk.linkedin.com/company/campfireagencyltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Campfire",
+   "results": [
+    "https://www.facebook.com/thecampfireresort/",
+    "https://www.facebook.com/campfirerestaurant/",
+    "https://business.facebook.com/groups/campfiregrillclub/",
+    "https://business.facebook.com/groups/southernsportoutdoors/",
+    "https://www.facebook.com/CampFireNorthShore/",
+    "https://www.facebook.com/CampFireLB/",
+    "https://www.facebook.com/CampFireNorthTexas/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/家入一真",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/campfire_info/n/n6e7fac6ba645",
+    "https://campfire.co.jp/board/",
+    "https://www.campfire.co.jp/press/2024/11/01/daihyokoutai/",
+    "https://note.com/campfire_info/n/nad9754857b55",
+    "https://prtimes.jp/main/html/rd/p/000000545.000019299.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Campfire X 投稿",
+   "results": [
+    "https://x.com/CAMPFIREjp",
+    "https://x.com/campfirewriting",
+    "https://campfirex.co/",
+    "https://camp-fire.jp/activities",
+    "https://www.campfirewriting.com/",
+    "https://help.camp-fire.jp/hc/ja/プロジェクトを公開した方へ",
+    "https://camp-fire.jp/projects/853097/view"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部42頁・検索12回）"
+ }
+}

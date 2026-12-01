@@ -1,0 +1,2090 @@
+{
+ "name": "Corgi",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:08:39.593509+00:00",
+ "official_url": "https://corgi.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Claims handling and program administration",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We've raised over $450 million from investors including TCV, Y Combinator, and Kindred to build the technology and businesses behind our financial products.",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, we offer hundreds of thousands of customers better, faster, and more affordable solutions. We use technology to reduce paperwork, lower costs, and make financial products easier to access and use. Our mission is to bring those improvements to every product we build, so customers spend less time navigating financial services and more time running their businesses.",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Claims management services for your program",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Claims handling and program administration for carriers, program partners, and self-insured organizations.",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Property & real estate",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise risk solutions",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Financial products,",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured Products & Risk Solutions",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your property and your business",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Insurance for property owners and real estate businesses. Find coverage for your buildings, operations, and the people who depend on them.",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jessie Ghangas, Agency Principal",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan found the right coverage at a better price",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Property & Business Packages",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore a businessowners package for your business property and liability needs.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore coverage for commercial buildings and business property.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage for third-party injury and property-damage claims.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Liability (E&O)",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore liability coverage for errors or omissions in professional services.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Products & Completed Operations Liability",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore liability coverage for products and completed work.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Medical Professional Liability",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore professional liability for healthcare providers and medical practices.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Nonprofit Directors & Officers",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore leadership liability coverage for nonprofit organizations.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Employment Practices Liability",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore coverage for property during a construction project.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss inland marine coverage for business property and equipment.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss product recall coverage for your business.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Hired & Non-Owned Auto Liability",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore liability coverage for hired vehicles and vehicles your business does not own.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Specialist Programs for Specific Risks",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore fine art insurance and liquor liability for eligible clubs and lodges. Start with the artwork or activities you want to protect and discuss your needs with Corgi.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Corgi arranges coverage through affiliated and partner carriers. Depending on the product and state, that can include access to admitted partner carriers.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore businessowners packages, liability, workers’ compensation, crime, property, cyber, and equipment coverage, alongside specialized products for construction, healthcare, hospitality, agriculture, retail, and manufacturing. Some coverage is arranged through broker placement. Discuss the relevant product and eligibility with Corgi.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "No. The business, operations, location, and policy eligibility requirements must be reviewed. See the Liquor Liability page for the current product scope.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your business activities, locations, payroll or revenue information where relevant, property and equipment details, current insurance, and written coverage requirements. Include any licenses or contracts relevant to your operations.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our other coverage categories for trucking, property, startups, and specialty insurance. Each category lists its current policies.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Risk Solutions & Insurance | Corgi",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Property & real estate",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise risk solutions",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Financial Products,",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Structured Products & Risk Solutions",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Certain coverages may be underwritten by risk retention groups, which are state-chartered insurance companies that provide liability coverage to their members pursuant to the Liability Risk Retention Act (15 U.S.C. § 3901 et seq.).",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Corgi Insurance Services, Inc. is a licensed insurance producer (CA License #6012791) and acts as program administrator, not as the insurer.",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Securities products and services are offered through ANOS Capital, LLC, a registered broker-dealer and member of",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Corgi ETFs are distributed by Paralel Distributors LLC, which is not affiliated with ANOS Capital. Investing involves risk, including loss of principal.",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "We provide trading, execution, and capital markets services for asset managers, hedge funds, pension funds, endowments, insurers, and family offices.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We help clients access liquidity, evaluate execution strategies, and support their investment process with quantitative analytics.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Proprietary, bespoke and third-party algorithms",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We provide high-touch options trading support for institutional clients across listed derivatives markets. Our trading desk assists clients with liquidity sourcing, execution strategy, and market insight across single-leg and multi-leg options transactions. We work closely with clients to help navigate changing market conditions and execute efficiently across complex trading environments.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Our Fixed Income division provides institutional clients with agency execution and liquidity across a broad range of U.S. dollar-denominated fixed income products. Our experienced team leverages an extensive dealer network, multiple electronic trading venues and longstanding institutional relationships to source liquidity and deliver efficient execution.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We offer the following fixed income products and services:",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Supranational and Sovereign securities",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Agency and Private Label MBS",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Agency and Private Label CMOs",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Access to primary corporate syndicate desks",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We provide high-touch international trading coverage across global markets and time zones.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Claims handling and program administration for carriers, program partners, and self-insured organizations.",
+    "url": "https://corgi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore commercial auto liability for business vehicles, carriers, and fleets.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Corgi arranges coverage through affiliated and partner carriers. Depending on the product and state, that can include access to admitted partner carriers.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore businessowners packages, liability, workers’ compensation, crime, property, cyber, and equipment coverage, alongside specialized products for construction, healthcare, hospitality, agriculture, retail, and manufacturing. Some coverage is arranged through broker placement. Discuss the relevant product and eligibility with Corgi.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your business activities, locations, payroll or revenue information where relevant, property and equipment details, current insurance, and written coverage requirements. Include any licenses or contracts relevant to your operations.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers & self-insureds",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/insurance/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "— Institutional execution in listed options",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We provide high-touch options trading support for institutional clients across listed derivatives markets. Our trading desk assists clients with liquidity sourcing, execution strategy, and market insight across single-leg and multi-leg options transactions. We work closely with clients to help navigate changing market conditions and execute efficiently across complex trading environments.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Our quantitative team is focused on developing and delivering proprietary information not just data to our clients, designed to become an integral part of their processes. We are constantly rolling out new tools.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "We support clients’ soft-dollar arrangements for eligible research and brokerage services. Money managers relying on Section 28(e) of the Securities Exchange Act of 1934 must satisfy the safe harbor’s conditions.",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers & self-insureds",
+    "url": "https://corgi.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Offices in New York, San Francisco, Dallas, Chicago, Boston, Salt Lake City, London, and Atlanta. Drag or use arrow keys to rotate. Press Home to reset the view and Space to pause or resume.",
+    "url": "https://corgi.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/about",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Claims management and program administration for carriers, MGAs, captives, and self-insured organizations. Bring the full operation together, or get support for a specific part of your program.",
+    "url": "https://corgi.com/claims",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers, MGAs, captives, program partners, and self-insured organizations can discuss claims management and adjusting needs with Corgi Claims.",
+    "url": "https://corgi.com/claims",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The claims team welcomes conversations about a full program, backlog, or individual part of the operation that needs support.",
+    "url": "https://corgi.com/claims",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Corgi Claims identifies captives and self-insured organizations among the partners it serves, alongside carriers and MGAs.",
+    "url": "https://corgi.com/claims",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Discuss adjusting as part of the broader claims-management and administration scope, or identify the specific support your program needs.",
+    "url": "https://corgi.com/claims",
+    "pass": 1
+   },
+   {
+    "quote": "Explore commercial auto liability for business vehicles, carriers, and fleets.",
+    "url": "https://corgi.com/insurance/startups",
+    "pass": 1
+   },
+   {
+    "quote": "The insurer and placement arrangement depend on the product. Corgi offers coverage from its own carriers and through broker placements. Your quote and policy identify the issuing insurer and applicable terms.",
+    "url": "https://corgi.com/insurance/real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Explore commercial auto liability for business vehicles, carriers, and fleets.",
+    "url": "https://corgi.com/insurance/transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss the separate Cargo Legal Liability product for carriers.",
+    "url": "https://corgi.com/insurance/transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers & self-insureds",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": "Bring current insurance, employer travel arrangements, and the documents you already have.",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": "The listed foreign casualty and travel medical products are part of Golden’s sports programs. Follow a coverage card to explore those programs. For other travel needs, contact Corgi with your trip details.",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Bring existing policy and employer travel documents so the conversation starts with what is already arranged.",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/insurance/travel",
+    "pass": 1
+   },
+   {
+    "quote": "Explore custom programs that make insurance part of your organization’s membership offering.",
+    "url": "https://corgi.com/insurance/sports",
+    "pass": 1
+   },
+   {
+    "quote": "Can insurance be part of a membership program?",
+    "url": "https://corgi.com/insurance/sports",
+    "pass": 1
+   },
+   {
+    "quote": "Golden offers custom programs that extend insurance to members as part of their membership. Discuss the organization, members, and activities with the team.",
+    "url": "https://corgi.com/insurance/sports",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers & self-insureds",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "“With Corgi, it’s been faster, easier, and cheaper. You guys are both the carrier and the broker, two in one. We got it all done in two days.”",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan builds AI employees (starting with Ava, their AI BDR) and sells into banks, insurance companies, other regulated industries, and large B2B SaaS customers that all run heavy-duty InfoSec processes. That means",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Before Corgi, Jasper tried the usual playbook. A well-known, later-stage broker delivered insanely expensive pricing. A smaller one came in cheaper but took weeks to actually bind the policy. Either way, the broker-then- carrier handoff slowed every renewal and every policy change to a crawl.",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "The Solution: Broker and Carrier, Two in One",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Artisan switched to Corgi and collapsed the broker and carrier into a single team. With a 2.0 launch coming and a surge of enterprise demand behind it, Artisan needed",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "“You guys are both the carrier and the broker, two in one.” (Jasper, CEO of Artisan)",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Because Corgi is the broker and the carrier, changes don’t bounce between two companies. Artisan’s team gets answers directly from the people who price the policy.",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Broker and carrier in one team: no handoffs, no blind spots, no waiting.",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "AI Employees (BDR / Sales Automation)",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/customers/artisan",
+    "pass": 1
+   },
+   {
+    "quote": "The Solution: An AI Carrier Built for Speed",
+    "url": "https://corgi.com/customers/intryc",
+    "pass": 1
+   },
+   {
+    "quote": "Intryc needed a partner that understood the high-stakes world of AI and data security. They turned to Corgi. Unlike traditional brokers who act as middlemen, Corgi is a direct carrier. By owning the underwriting process, Corgi eliminated the back-and-forth, offering Intryc instant quotes and a “Startup Package” tailored specifically for their risk profile.",
+    "url": "https://corgi.com/customers/intryc",
+    "pass": 1
+   },
+   {
+    "quote": "By cutting out the broker, Intryc gets direct-to-carrier pricing.",
+    "url": "https://corgi.com/customers/intryc",
+    "pass": 1
+   },
+   {
+    "quote": "Do I really need insurance before we have revenue?",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Carriers & self-insureds",
+    "url": "https://corgi.com/careers/business-development-representative-strategic-partnerships-l-8cw2bq",
+    "pass": 1
+   },
+   {
+    "quote": "At Corgi, we're building the first fully automated insurance carrier.",
+    "url": "https://corgi.com/careers/business-development-representative-strategic-partnerships-l-8cw2bq",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage may be underwritten by affiliated or partner insurers, including Corgi Insurance Company, Inc., a property and casualty insurance carrier (NAIC #17989).",
+    "url": "https://corgi.com/careers/business-development-representative-strategic-partnerships-l-8cw2bq",
+    "pass": 1
+   },
+   {
+    "quote": ", and a subsidiary of Corgi Insurance Services Inc. Corgi Insurance Services Inc. is not a registered broker-dealer or investment adviser. Insurance products are offered through Corgi Insurance Services, Inc. and are not securities.",
+    "url": "https://corgi.com/careers/business-development-representative-strategic-partnerships-l-8cw2bq",
+    "pass": 1
+   },
+   {
+    "quote": "At Corgi, we’re building an AI-native insurance carrier. We underwrite and issue policies, combining technology with insurance expertise to understand risk, move quickly, and deliver a better experience for customers and broker partners. We’ve raised over $108 million and are building our trucking insurance business from the ground up.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "Set the standard for clear, accurate, polished communication. Write and edit announcements, emails, presentations, website copy, product materials, and executive communications. Adapt the message for brokers, customers, employees, and industry audiences.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "Turn leadership priorities, business updates, and product developments into clear internal announcements and presentations. Help employees understand what is changing, why it matters, and what they need to do.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "Experience in commercial insurance, trucking, financial services, or another technical industry is valuable. You do not need to arrive as an insurance expert, but you do need to demonstrate that you can learn the business deeply enough to communicate it accurately.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "Carriage and vaccination fee",
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "実際、同社のARRは4,000万ドルを超えており、ライセンス取得後の急成長を裏付けています",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Explore coverage for equipment used by contractors.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Explore businessowners packages, liability, workers’ compensation, crime, property, cyber, and equipment coverage, alongside specialized products for construction, healthcare, hospitality, agriculture, retail, and manufacturing. Some coverage is arranged through broker placement. Discuss the relevant product and eligibility with Corgi.",
+    "url": "https://corgi.com/insurance/specialized",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Legal Liability",
+    "url": "https://corgi.com/insurance/transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Explore legal liability coverage for warehouse operations.",
+    "url": "https://corgi.com/insurance/transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Commercial Auto Liability, Commercial Auto Physical Damage, Non-Trucking Liability, Annual Motor Truck Cargo, Per-Load Cargo, and Cargo Legal Liability. The transportation catalog also includes general liability, warehouse liability, stock throughput, aircraft hull and liability, and unmanned aircraft liability. Eligibility and terms depend on your operation and the selected product.",
+    "url": "https://corgi.com/insurance/transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Read Sorcerer case study",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Eragon case study",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Imagine AI case study",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Artisan case study",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Read Sorcerer case study",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Read Eragon case study",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Read Imagine AI case study",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Read Artisan case study",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Instead of acquiring every trucker directly, Corgi partnered with Trucker Path, a platform used by more than one million drivers.",
+    "url": "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "According to public information, in May 2026, Corgi announced \"AI Insurance Coverage\" for tech companies, startups, and large corporations that use AI in production environments. This is coverage to protect companies from damages caused by AI system malfunctions, biased output, and unpredictable behavior.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "They are transplanting the \"fast quotes\" and \"in-house operational foundation\" honed for startups into other industries.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I have summarized the functions that can be used by pressing the FN key located two keys to the right of the space bar.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Agency and Private Label MBS",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Agency and Private Label CMOs",
+    "url": "https://corgi.com/markets",
+    "pass": 1
+   },
+   {
+    "quote": "Within days you get a dedicated page with your branding and one link your team can share anywhere.",
+    "url": "https://www.corgi.insure/partnerships",
+    "pass": 3
+   },
+   {
+    "quote": "Nothing. The partner program is free for organizations that work with startups and growing companies. You share Corgi with your network, and we handle everything else.",
+    "url": "https://www.corgi.insure/partnerships",
+    "pass": 3
+   },
+   {
+    "quote": "As a platform connecting global insights with the Japanese insurance industry, we will present the latest InsurTech trends and the future vision of insurance companies and insurance agencies.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Getting insurance for our office spaces before used to mean days of emails, calls, and waiting on quotes. Corgi got us a quote and certificate so fast I actually double-checked it was real.",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Most founders complete the application in under five minutes and get covered the same day. No broker back-and-forth, no waiting on email threads, no phone calls unless you want one.",
+    "url": "https://corgi.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Set the standard for clear, accurate, polished communication. Write and edit announcements, emails, presentations, website copy, product materials, and executive communications. Adapt the message for brokers, customers, employees, and industry audiences.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "Own the visual quality of our marketing across web, email, presentations, print, and events. Establish consistent typography, layouts, and templates. Produce polished materials and direct additional design resources when needed.",
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "pass": 1
+   },
+   {
+    "quote": "sales@indoorcorgielec.com",
+    "url": "https://www.indoorcorgielec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Getting insurance for our office spaces before used to mean days of emails, calls, and waiting on quotes. Corgi got us a quote and certificate so fast I actually double-checked it was real.",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Most founders complete the application in under five minutes and get covered the same day. No broker back-and-forth, no waiting on email threads, no phone calls unless you want one.",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Claims produce contracts, reports, photos, emails, invoices, and other files.",
+    "url": "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Also, if you are interested in sponsoring or participating (speaking, etc.) in this event, or if you have any questions, please contact us.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We are also accepting sponsors at any time, so please contact us.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "I participated in the dog show in Japan in 1998.",
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, Japan kept standing from a lot of children in the top in these 13 years.",
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "japanese official site",
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "ブローカーや代理店など複数の事業者が介在し、見積もりから証券発行まで数週間、時には数カ月",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "―そこで、ディストリビューター（代理店）ではなく、みずから保険会社そのものを作る決断をしたのですね",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "―日本企業とのパートナーシップについてはどのようにお考えですか",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "日本には世界最大級の保険会社がいくつもあり、皆が懸命に働くという点でコーギーと非常によく似た仕事文化を持っていると感じます",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の皆様、コーギーはあらゆる種類の保険商品で新しいパートナーを探しています",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi、評価額26億ドルに到達 ― 「AI賠償責任」という新市場と日本のインシュアテックへの示唆｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi、評価額26億ドルに到達 ― 「AI賠償責任」という新市場と日本のインシュアテックへの示唆",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "そのうえで、この動きが日本の保険市場に対して持つ示唆を、国内の具体事例とともに論じます",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "先回りして結論を述べれば、Corgiの評価額の妥当性そのものよりも、同社が体現する「スタートアップ特有のリスク、とりわけAI起因のリスクを、AIネイティブな引受で保険商品として設計する」という発想こそが、日本のインシュアテックと損保業界が注視すべきポイントである、というのが本記事の主旨となります",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "このCorgiの動きは、日本の保険市場に何を示唆するでしょうか",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "まず前提として、Corgiが立脚する米国市場と日本市場では、事業環境が大きく異なります",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "この比較を踏まえると、日本市場への示唆は次の3点に整理できます",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "第一に、AI起因リスクの引受は、日本でも空白地帯を埋める取り組みがすでに始まっているということです",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "Corgiが指摘する「従来の保険商品では十分に手当てされてこなかったリスク」への対応を、日本でも損保とスタートアップの協業で進め始めている好例といえます",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "損保ジャパンは2025年7月に生成AIを活用した照会回答支援システムを全国の営業店で稼働させ、2026年1月には代理店業務の品質評価システムを投入しました",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "東京海上日動も2026年3月からコンタクトセンター業務にAIを本格導入しています",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "Corgiが「引受・証券管理・クレーム処理をAIで自社運営する」フルスタック型なのに対し、日本のメガ損保は既存業務へのAI実装から着手しているという、アプローチの違いがここに表れています",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "CorgiのようにAIを引受の中核に据えるモデルを日本で展開する場合、金融庁が2026年3月に公表したAIディスカッションペーパー第1.1版が求める「説明可能性（Explainability）」やリスクベース・アプローチ、さらに経済産業省が2026年4月に示した「AI利活用における民事責任の解釈適用に関する手引き」との整合が前提になります",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "なお、Corgiが顧客に据える「VC出資のスタートアップ」というセグメントは、日本ではまだ専業プレイヤーが少ない領域です",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも、あいおいニッセイ同和損保の生成AI専用保険、損保ジャパンや東京海上日動の業務AI実装など、同じ方向の動きはすでに始まっています",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Hokanグループ/CIEN 森田 大地",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "【週刊】日本で取り上げられてない海外企業の創業秘話",
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "正直、日本で言うところの",
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Xで、Head of BrandのErikaに連絡を取り、日本で取り上げさせてくれと言ったのがCorgiを取り上げるきっかけだったのですが、正直ここまで面白い会社だと思っていませんでした",
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "(というかCorgi Cafe日本にも作ってくれ...)",
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "【豆柴天国】日本最大級の豆柴カフェから始まる由布院での2日旅 | 由布院豆柴カフェ グランヴェルデリゾート",
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "pass": 3
+   },
+   {
+    "quote": "Kurashiki: Feline Friends - A Cat's-Eye View of Japan",
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "pass": 3
+   },
+   {
+    "quote": "Capybara Café in Tokyo 🇯🇵 Best animal cafe in Japan?",
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "pass": 3
+   },
+   {
+    "quote": "How To Spend Two Weeks in Japan - A Travel Itinerary",
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "pass": 3
+   },
+   {
+    "quote": "This Corgi From Japan Is Viral for His Emoji-Like Facial Expressions",
+    "url": "https://www.vice.com/en/article/gen-corgi-japan-instagram-viral-dog-photos/",
+    "pass": 3
+   },
+   {
+    "quote": "US Corgi San Francisco On-Site Interview by Hokan Group (Special Edition)｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From left: Josh from Corgi, Kosaka, Morita, and Otani from the Hokan Group.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From left: Nakanishi-sama, Sr. Venture Partner at Arbor Ventures; Otani from hokan; Morita from Hokan Group/CIEN; Josh from Corgi; and Kosaka, CEO of the Hokan Group.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To achieve this, they keep almost all functions in-house. That is why they can respond immediately to things that would take days or weeks if outsourced. This holds a significant implication for the industry in Japan.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, discussions about business efficiency through AI tend to be framed in the context of \"reducing labor costs\" and \"streamlining administrative work.\"",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, there are some professional indemnity insurance policies that do not sufficiently cover AI-induced liability.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Perhaps the question in the Japanese market is also shifting from \"Can AI risk be underwritten by insurance?\" to \"Who will build the foundation to underwrite it well?\"",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I would be happy to discuss more detailed content and the possibilities for specific implementation in the Japanese market with you directly.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Announcement: In March 2027, one of Japan's largest global insurance conferences, \"ITC Agents Japan,\" will be held at the Tokyo International Forum]",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As a platform connecting global insights with the Japanese insurance industry, we will present the latest InsurTech trends and the future vision of insurance companies and insurance agencies.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through this venue, which connects the world with Japan and discusses the future of agents, we hope to create a major movement together for the entire industry to move toward transformation.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Event Name: ITC Agents Japan 2027 (Tentative)",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Venue: Tokyo International Forum",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "USB-C cable (approx. 1.8m, with ferrite core), cleaning brush, keycap puller, Corgi magnet, Corgi keychain, Corgi stickers, quick installation guide (Japanese supported), Mac replacement keycaps",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For those accustomed to the JIS (Japanese) layout,",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the US (English) layout has different positions for \"symbol keys\" and different methods for \"English/Japanese conversion,\" so it may feel uncomfortable.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This change requires a restart, and you will need to switch between Japanese and English using \"Ctrl + Space\" or similar.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is convenient as it allows you to use the CapsLock key to switch between Japanese and English, and it also makes it easy to use in conjunction with a JIS keyboard.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On a Mac, the keyboard is identified as a US layout, and you can switch between Japanese and English using CapsLock as usual.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "米Corgi サンフランシスコ現地インタビュー by Hokanグループ（特別編）｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "ここに、日本の業界にとって重い示唆があります",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "AIによる業務効率化の議論は、日本では「人件費削減」「事務の省力化」という文脈で語られがちです",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、専門職賠償責任保険であっても、AI起因の賠償を十分にカバーしていないものがあります",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場における問いも、「AIリスクは保険で引き受けられるのか」から、「誰がそれをうまく引き受ける基盤をつくるのか」へと移りつつあるのではないでしょうか",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "より詳細な内容や、日本市場における具体的な実装の可能性については、ぜひ皆様と直接ディスカッションさせていただければ幸いです",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Hokanグループ/CIEN 森田 大地",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "【ご案内：2027年3月、日本最大級の保険グローバルカンファレンス「ITC Agents Japan」が東京国際フォーラムにて開催 】",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Indoor Corgi — Indoor Corgi Indoor Corgi https://www.indoorcorgielec.com",
+    "url": "https://www.indoorcorgielec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントの誤作動補償も ゼロから保険会社を作り直した ... — AIエージェントの誤作動補償も ゼロから保険会社を作り直した ... TECHBLITZ https://techblitz.com > startup-interview > corgi",
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi 、評価額26億ドルに到達 ― 「AI賠償責任」という新市場 ... — Corgi 、評価額26億ドルに到達 ― 「AI賠償責任」という新市場 ... note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "コーギー フェスティバル公式サイト — コーギー フェスティバル公式サイト コーギーフェスティバル https://corgi-festival.com",
+    "url": "https://corgi-festival.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kazy Hata on X: \" Corgi , Harper, pantaなど自分でAI使って保険 ... — Kazy Hata on X: \" Corgi , Harper, pantaなど自分でAI使って保険 ... X https://x.com > @kazyHata",
+    "url": "https://x.com/kazyHata/status/2043136682443342095",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ週7勤務の保険スタートアップ Corgi は、ここまで伸びたのか — なぜ週7勤務の保険スタートアップ Corgi は、ここまで伸びたのか みんなのニュースレター https://unicornsmedia.m-newsletter.com > posts > corgi-in...",
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "AI保険の新興 Corgi 、評価額2067億円で「ユニコーン」に    週 ... — AI保険の新興 Corgi 、評価額2067億円で「ユニコーン」に    週 ... Forbes JAPAN https://forbesjapan.com > スタートアップ > 起業家",
+    "url": "https://forbesjapan.com/articles/detail/97449",
+    "pass": 3
+   },
+   {
+    "quote": "【Adorable & Healing! Corgi Café Dog HILL】 In Japan , there ... — 【Adorable & Healing! Corgi Café Dog HILL】 In Japan , there ... Instagram https://www.instagram.com > ...",
+    "url": "https://www.instagram.com/p/DDnku55REhj/",
+    "pass": 3
+   },
+   {
+    "quote": "Adorable Corgi Café in Japan - YouTube — Adorable Corgi Café in Japan - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "pass": 3
+   },
+   {
+    "quote": "This Corgi From Japan Is Viral for His Emoji-Like Facial ... - VICE — This Corgi From Japan Is Viral for His Emoji-Like Facial ... - VICE VICE https://www.vice.com > article > gen-...",
+    "url": "https://www.vice.com/en/article/gen-corgi-japan-instagram-viral-dog-photos/",
+    "pass": 3
+   },
+   {
+    "quote": "Blanche Lily Kennel - Premium Pembroke Welsh Corgi ... — Blanche Lily Kennel - Premium Pembroke Welsh Corgi ... blanche-lily-kennel.com https://blanche-lily-kennel.com",
+    "url": "https://blanche-lily-kennel.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Insurance Reviews & Customer Stories — Corgi Insurance Reviews & Customer Stories Corgi Insurance https://www.corgi.insure > customers",
+    "url": "https://www.corgi.insure/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories - Corgi — Customer Success Stories - Corgi corgi.com https://corgi.com > customers",
+    "url": "https://corgi.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Insurance Valuation: How It Grew to $2.6B in 2 Years — Corgi Insurance Valuation: How It Grew to $2.6B in 2 Years Okara https://okara.ai > Blog",
+    "url": "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Insurance Review: Instant Quotes & Startup ... - YouTube — Corgi Insurance Review: Instant Quotes & Startup ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=Sgisp3u-vns",
+    "pass": 3
+   },
+   {
+    "quote": "Partner With Corgi | Startup Insurance Partnerships — Partner With Corgi | Startup Insurance Partnerships Corgi Insurance https://www.corgi.insure > partnerships",
+    "url": "https://www.corgi.insure/partnerships",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Company Profile: $4B Valuation, 20 Employees | TrueUp — Corgi Company Profile: $4B Valuation, 20 Employees | TrueUp TrueUp https://www.trueup.io > Companies",
+    "url": "https://www.trueup.io/co/corgi-insure",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Revenue 2026: $40M Est., $2.6B Valuation - GetLatka — Corgi Revenue 2026: $40M Est., $2.6B Valuation - GetLatka GetLatka https://getlatka.com > companies > se...",
+    "url": "https://getlatka.com/companies/secret.corgi.insure",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Reaches $2.6B Valuation With $106M Series B1 — Corgi Reaches $2.6B Valuation With $106M Series B1 Corgi Insurance https://www.corgi.insure > series-b1",
+    "url": "https://www.corgi.insure/press-releases/series-b1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "US Corgi San Francisco On-Site Interview by Hokan Group ... US Corgi San Francisco On-Site Interview by Hokan Group ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Syntech Chronos 68 [ Corgi Design] Hands-on Review - note Syntech Chronos 68 [ Corgi Design] Hands-on Review - note note https://note.com > plz_reference",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi 、評価額26億ドルに到達 ― 「AI賠償責任」という新市場 ... Corgi 、評価額26億ドルに到達 ― 「AI賠償責任」という新市場 ... note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "I made a Corgi plushie｜すきやき定食 - note I made a Corgi plushie｜すきやき定食 - note note https://note.com > sukiyakiteisyoku",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "米 Corgi サンフランシスコ現地インタビュー by Hokan ... - note 米 Corgi サンフランシスコ現地インタビュー by Hokan ... - note note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "AIネイティブ保険と支払いの約束 / Corgi の急成長とリスク保持 ... AIネイティブ保険と支払いの約束 / Corgi の急成長とリスク保持 ... note https://note.com > ビジネス > 法務・コンプライアンス・知財",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "US Corgi San Francisco On-Site Interview by Hokan Group (Special Edition)｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "US Corgi San Francisco On-Site Interview by Hokan Group (Special Edition)",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CIEN Insight previously covered the US AI-native insurance company \"Corgi,\" introducing how the company raised a massive amount of capital in a short period and is stepping into the new market of AI liability insurance.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since then, Corgi's momentum has not stopped.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "They have continued to raise funds in rapid succession: Series A in January 2026 ($108 million), Series B in May ($160 million, $1.3 billion valuation), and Series B1 about three weeks later ($106 million, $2.6 billion valuation), with Forbes reporting an additional funding round in July at a $4 billion valuation.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, we at the Hokan Group visited Corgi in San Francisco and had the opportunity to speak with Chief of Staff Josh Jung.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will organize the \"primary source information on Corgi\" that emerged from that conversation.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Photo: At the Corgi San Francisco office.",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Syntech Chronos 68 [Corgi Design] Hands-on Review｜参考サイトの管理人",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Syntech Chronos 68 [Corgi Design] Hands-on Review",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The product reviewed this time was provided by Syntech. Unlike the typical \"gadgets\" I often review, this product has an extremely high level of design, so there are many photos. This is about my 20th keyboard review.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "overwhelmingly cute Corgi design",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\" is almost everything about this keyboard. That might be an exaggeration, but",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "honestly, it is a product worth buying for the design alone.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With red switches, a low-profile mechanical design, and 3-way connectivity, its basic performance is also sufficient.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Points to note are that it is a \"US layout\" and a \"65% keyboard.\" (Usability varies between Windows and Mac.) I will explain the best way to use it toward the end of the article.",
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi、評価額26億ドルに到達 ― 「AI賠償責任」という新市場と日本のインシュアテックへの示唆｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi、評価額26億ドルに到達 ― 「AI賠償責任」という新市場と日本のインシュアテックへの示唆",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "米国のインシュアテック・スタートアップ「Corgi」が、",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月28日に1億600万ドル（約164億円）のシリーズB1での資金調達を発表し、評価額は26億ドル（約4,030億円）に達しました。",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "同社はこの3週間前にシリーズB（1億6,000万ドル・評価額13億ドル）を、さらに4か月前にはシリーズA（1億800万ドル）を実施したばかりでした。",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、まずCorgiという会社の概要とそのビジネスモデルを押さえたうえで、今回の調達が投資家コミュニティに投げかけた「内部マークアップ（internal markup）」という論点を整理します。",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "そのうえで、この動きが日本の保険市場に対して持つ示唆を、国内の具体事例とともに論じます。",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "先回りして結論を述べれば、Corgiの評価額の妥当性そのものよりも、同社が体現する「スタートアップ特有のリスク、とりわけAI起因のリスクを、AIネイティブな引受で保険商品として設計する」という発想こそが、日本のインシュアテックと損保業界が注視すべきポイントである、というのが本記事の主旨となります。",
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "pass": 3
+   },
+   {
+    "quote": "I made a Corgi plushie｜すきやき定食",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I made a Corgi plushie",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I made a Corgi plushie for a family member's 70th birthday celebration.",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I also prepared a purple chanchanko vest and a hat!",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(My own dog was the model)",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, I draw a rough concept sketch.",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since I wanted it to wear a chanchanko vest this time, I decided to borrow a human-shaped plushie base for the torso.",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recreating the Corgi butt",
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "米Corgi サンフランシスコ現地インタビュー by Hokanグループ（特別編）｜株式会社CIEN",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "米Corgi サンフランシスコ現地インタビュー by Hokanグループ（特別編）",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "CIEN Insightでは以前、米国のAIネイティブ保険会社「Corgi」を取り上げ、同社が短期間で巨額の資金を集め、AI賠償責任という新しい市場に踏み込んでいることをご紹介しました。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "その後もCorgiの勢いは止まっていません。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "2026年1月のシリーズA（1億800万ドル）、5月のシリーズB（1億6,000万ドル、評価額13億ドル）、その約3週間後のB1（1億600万ドル、評価額26億ドル）と立て続けに調達を重ね、7月には評価額40億ドルでの追加調達がForbesにより報じられました。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "今回、私たちHokanグループはサンフランシスコのCorgiを訪問し、Chief of StaffのJosh Jung氏にお話を伺う機会を得ました。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、その対話から見えた「一次情報のCorgi」を整理します。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "写真：Corgiサンフランシスコオフィスにて。",
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "pass": 3
+   },
+   {
+    "quote": "AIネイティブ保険と支払いの約束 / Corgiの急成長とリスク保持グループ 雑感｜柳平大樹 | AIと法研究者 | 東京大学法学修士 | JAIST（国立先端科学技術大）",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "AIネイティブ保険と支払いの約束 / Corgiの急成長とリスク保持グループ 雑感",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "柳平大樹 | AIと法研究者 | 東京大学法学修士 | JAIST（国立先端科学技術大）",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "保険会社が売っているのは、事故が起きたときに支払うという将来の約束である。その約束の信用は、引受けの速さやブランドの勢いよりも、資本の厚みや監督の質、破綻時の保証の仕組み、格付けといった外部の装置に支えられる部分が大きいと考えうる。本稿は、AIネイティブを掲げて急成長する米国のインシュアテック企業Corgiを手がかりに、引受けを担う法的な器の選び方が約束の信用を誰がどう確かめるかを左右するという視点から、米国のリスク保持グループ（RRG）の法構造を検討し、日本の少額短期保険業と保険募集規制との対比から制度設計上の論点を整理する。",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "比較法視点で参照するのは、米経済メディアのBusiness Insiderが2026年9月に報じたCorgiの内情と、同社自身の開示である。Corgiは2024年の創業から2年余りで評価額50億ドルに達したと報じられる一方、保険を主に引き受けているのは格付けを持たないRRGであり、州の破綻時保証の対象外とされている。RRGに対する州の規制権限の限界を示した2026年3月の米連邦地裁判決と、欧州の保険関係者がCorgiを高度のデューディリジェンスを要する取引相手と評したというLinkedIn上の応酬もあわせて取り上げる。",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "Corgiは、2024年にNico LaquaとEmily Yuanが創業したサンフランシスコの保険スタートアップである。両氏はRobloxのゲーム開発で名を上げた起業家で、保険業界での経験はなく、Y Combinatorのプログラムに採択された後に保険の免許を取得して同社を立ち上げたと報じられている〔注1〕。同社は自らをスタートアップ向けのAIネイティブで一気通貫型の保険会社と位置付け、引受けから保険金の処理までをAIで支えるとうたっている〔注2〕。",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "1 資金と組織の膨らみ方は保険会社の通例から大きく外れている",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   },
+   {
+    "quote": "成長の速さは資金調達の数字に表れている。Corgiは2026年5月、評価額13億ドルで1億6000万ドルを調達したと発表した〔注2〕。Business Insiderによれば、その3週間後には1億600万ドルの追加調達を公表し、調達総額は4億3100万ドルを超え、事情を知る関係者の話として評価額は50億ドルに達しているという〔注1〕。従業員は約400人を数え、ロンドンを含む8拠点を構えるほか、上場投資信託の運用、原告側の法律事務所、ファイル共有ソフト、24時間営業のカフェにまで事業を広げているとされる〔注1〕。",
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Winston Corgi Dog (@WinstonCorgiDog) / X Winston Corgi Dog (@WinstonCorgiDog) / X X https://x.com > WinstonCorgiDog",
+    "url": "https://x.com/WinstonCorgiDog",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi (@UseCorgi) / X Corgi (@UseCorgi) / X X https://x.com > UseCorgi",
+    "url": "https://x.com/UseCorgi",
+    "pass": 3
+   },
+   {
+    "quote": "What's Actually Going On With Corgi Insurance? - X What's Actually Going On With Corgi Insurance? - X X https://x.com > @MoFromYYZ",
+    "url": "https://x.com/MoFromYYZ/article/2080750895739105771",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Taco (@CorgiTaco) / X Corgi Taco (@CorgiTaco) / X X https://x.com > CorgiTaco",
+    "url": "https://x.com/CorgiTaco",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Corgi | LinkedIn Corgi | LinkedIn LinkedIn https://www.linkedin.com > usecorgi",
+    "url": "https://www.linkedin.com/company/usecorgi",
+    "pass": 3
+   },
+   {
+    "quote": "Emily Yuan - Corgi - LinkedIn Emily Yuan - Corgi - LinkedIn LinkedIn https://www.linkedin.com > emilyyua...",
+    "url": "https://www.linkedin.com/in/emilyyuan96",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi is coming out of stealth with a total of $108M raised to ... Corgi is coming out of stealth with a total of $108M raised to ... LinkedIn https://www.linkedin.com > posts > y-combinator_corgi-is...",
+    "url": "https://www.linkedin.com/posts/y-combinator_corgi-is-coming-out-of-stealth-with-a-total-activity-7415090061496586241-N0MX",
+    "pass": 3
+   },
+   {
+    "quote": "Let's Talk About the Corgi in the Room: Working Like a Dog Let's Talk About the Corgi in the Room: Working Like a Dog LinkedIn https://www.linkedin.com > pulse > le...",
+    "url": "https://www.linkedin.com/pulse/lets-talk-corgi-room-working-like-dog-fabio-faschi-yr08e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Corgi Owners | Facebook Corgi Owners | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/corgiloverscommunity/",
+    "pass": 3
+   },
+   {
+    "quote": "Why love Pembroke Welsh Corgis ? - Facebook Why love Pembroke Welsh Corgis ? - Facebook Facebook https://www.facebook.com > AmericanKennelClub > posts",
+    "url": "https://www.facebook.com/AmericanKennelClub/posts/among-the-most-agreeable-of-all-small-house-dogs-the-pembroke-welsh-corgi-is-a-s/1174250020730613/",
+    "pass": 3
+   },
+   {
+    "quote": "Pembroke Welsh Corgi Purebred Information - Facebook Pembroke Welsh Corgi Purebred Information - Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/1729545754009071/",
+    "pass": 3
+   },
+   {
+    "quote": "Corgi Con (@CorgiCon) - Facebook Corgi Con (@CorgiCon) - Facebook Facebook https://www.facebook.com > Pages > Other > Community",
+    "url": "https://www.facebook.com/CorgiCon/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corgi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/specialized",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/markets",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/claims",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/startups",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/real-estate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/transportation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/travel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/insurance/sports",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/customers/artisan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/customers/intryc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/careers/business-development-representative-strategic-partnerships-l-8cw2bq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgi.com/careers/marketing-lead-trucking-18jptv",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corgi.com/images/partnerships/corgi-mark.svg?dpl=dpl_HuLpD9mqbLSoh72cfuGvNYHSSaCS",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgi.com/images/customer-logos/pure-property-management.svg?dpl=dpl_HuLpD9mqbLSoh72cfuGvNYHSSaCS",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgi.com/_next/image?url=%2Fimages%2Fcustomer-logos%2Fcaf-management.webp&w=3840&q=85&dpl=dpl_HuLpD9mqbLSoh72cfuGvNYHSSaCS",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgi.com/_next/image?url=%2Fimages%2Fcustomer-logos%2Fwestward-360.png&w=3840&q=85&dpl=dpl_HuLpD9mqbLSoh72cfuGvNYHSSaCS",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indoorcorgielec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/corgi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kazyHata/status/2043136682443342095",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DDnku55REhj/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.redface-redfive.com/english/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vice.com/en/article/gen-corgi-japan-instagram-viral-dog-photos/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corgi.insure/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Sgisp3u-vns",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corgi.insure/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trueup.io/co/corgi-insure",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/sites/richardnieva/2026/05/06/corgi-ai-unicorn/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/secret.corgi.insure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cien_insight/n/n802378528754",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/WinstonCorgiDog",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/UseCorgi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MoFromYYZ/article/2080750895739105771",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CorgiTaco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/usecorgi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/emilyyuan96",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_corgi-is-coming-out-of-stealth-with-a-total-activity-7415090061496586241-N0MX",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/lets-talk-corgi-room-working-like-dog-fabio-faschi-yr08e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/corgiloverscommunity/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmericanKennelClub/posts/among-the-most-agreeable-of-all-small-house-dogs-the-pembroke-welsh-corgi-is-a-s/1174250020730613/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1729545754009071/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CorgiCon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/cien_insight/n/nf818cbb63b77",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/UseCorgi",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Corgi 日本 導入",
+   "results": [
+    "https://www.redface-redfive.com/english/about.html",
+    "https://www.indoorcorgielec.com/",
+    "https://techblitz.com/startup-interview/corgi/",
+    "https://note.com/cien_insight/n/n802378528754",
+    "https://corgi-festival.com/",
+    "https://www.instagram.com/genthecorgi/",
+    "https://www.youtube.com/watch?v=xFvHkoBmJPM",
+    "https://www.instagram.com/reel/DK9ZCVEpZsI/",
+    "https://ja.wikipedia.org/wiki/ウェルシュ・コーギー",
+    "https://note.com/yushi88/n/ned25d2287b72"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Corgi 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://techblitz.com/startup-interview/corgi/",
+    "https://note.com/cien_insight/n/n802378528754",
+    "https://x.com/kazyHata/status/2043136682443342095",
+    "https://unicornsmedia.m-newsletter.com/posts/corgi-insurance-startup-growth-analysis",
+    "https://forbesjapan.com/articles/detail/97449",
+    "https://www.redface-redfive.com/english/about.html",
+    "https://www.corgicons.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "https://www.corgi-tax.com/",
+    "https://blitzportal.com/startups/Corgi-Insurance-jbWqb3Vx",
+    "https://en.wikipedia.org/wiki/Welsh_Corgi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Corgi Japan",
+   "results": [
+    "https://www.instagram.com/p/DDnku55REhj/",
+    "https://www.redface-redfive.com/english/about.html",
+    "https://www.youtube.com/watch?v=facB7d4k6Mk",
+    "https://www.vice.com/en/article/gen-corgi-japan-instagram-viral-dog-photos/",
+    "https://blanche-lily-kennel.com/",
+    "https://www.facebook.com/AllTheDoggo/posts/meet-gen-corgi-from-japan-with-goofy-facial-expressions-by-genthecorgi/2668375773476464/",
+    "https://www.facebook.com/groups/DogspottingSociety/posts/4748291065423071/",
+    "https://pawspire.blog/corgi-dog-japan-culture-guide",
+    "https://alloftheanimals.com/meet-gen-a-corgi-from-japan-whose-facial-expressions-can-instantly/",
+    "https://iheartdogs.com/meet-gen-the-corgi-the-most-expressive-dog-in-the-world/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Corgi manufacturing customer case study",
+   "results": [
+    "https://www.corgi.insure/customers",
+    "https://corgi.com/customers",
+    "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "https://www.youtube.com/watch?v=Sgisp3u-vns",
+    "https://c3.ai/customers",
+    "https://www.xometry.com/resources/case-studies/",
+    "https://www.corgilabs.ai/corgi-model",
+    "https://formic.co/resources/customer-stories",
+    "https://www.goengineer.com/customer-stories",
+    "https://www.casestudies.com/company/foster-scott/case-study/corgi-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Corgi white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.corgi.insure/partnerships",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://stripe.partners/directory/corgi-labs",
+    "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Corgi founded funding employees revenue",
+   "results": [
+    "https://okara.ai/blog/corgi-insurance-revenue-growth",
+    "https://www.trueup.io/co/corgi-insure",
+    "https://www.forbes.com/sites/richardnieva/2026/05/06/corgi-ai-unicorn/",
+    "https://getlatka.com/companies/secret.corgi.insure",
+    "https://www.corgi.insure/press-releases/series-b1",
+    "https://www.linkedin.com/posts/y-combinator_corgi-is-coming-out-of-stealth-with-a-total-activity-7415090061496586241-N0MX",
+    "https://growjo.com/company/Corgi",
+    "https://www.forbes.com/sites/annatong/2026/07/22/ai-startup-corgi-of-seven-day-work-week-fame-raises-yet-again-at-4-billion-valuation/",
+    "https://multiples.vc/private-comps/corgi-insurance",
+    "https://compworth.com/company/corgi"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Corgi",
+   "results": [
+    "https://note.com/cien_insight/n/nf818cbb63b77?hl=en",
+    "https://note.com/plz_reference/n/ncf08edfa1df3?hl=en",
+    "https://note.com/cien_insight/n/n802378528754",
+    "https://note.com/sukiyakiteisyoku/n/nff4d12178629?hl=en",
+    "https://note.com/standby_tech/n/n75405ba30486?hl=en",
+    "https://note.com/higekuma_sencho/n/na117a8500732?hl=en",
+    "https://note.com/uchinoko_bag/n/n4686cdd94f9f?hl=en",
+    "https://note.com/posiwill_mei/n/n51fb226a1047?hl=en",
+    "https://note.com/gay_abelia2986/n/nb7178bf09b27?hl=en",
+    "https://note.com/yokohamadog/n/na38a910a7589?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Corgi",
+   "results": [
+    "https://x.com/WinstonCorgiDog",
+    "https://x.com/UseCorgi",
+    "https://x.com/MoFromYYZ/article/2080750895739105771",
+    "https://x.com/CorgiTaco",
+    "https://x.com/PushCorgi",
+    "https://x.com/i/trending/2060819449616216241",
+    "https://x.com/andruyeung/status/2088692546046156824",
+    "https://x.com/Hammyandolivia",
+    "https://x.com/ThyCorgiKing",
+    "https://x.com/corgi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Corgi",
+   "results": [
+    "https://www.linkedin.com/company/usecorgi",
+    "https://www.linkedin.com/in/emilyyuan96",
+    "https://www.linkedin.com/posts/y-combinator_corgi-is-coming-out-of-stealth-with-a-total-activity-7415090061496586241-N0MX",
+    "https://www.linkedin.com/pulse/lets-talk-corgi-room-working-like-dog-fabio-faschi-yr08e",
+    "https://www.linkedin.com/posts/danieljones4_18-months-ago-i-first-met-nico-laqua-and-activity-7457842576415588352-Wlz5",
+    "https://www.linkedin.com/posts/nico-laqua-302b17233_today-corgi-is-coming-out-of-stealth-with-activity-7415090932015968256-KurN",
+    "https://www.linkedin.com/in/erikavichilee",
+    "https://bm.linkedin.com/jobs/view/principal-representative-at-corgi-4436813882",
+    "https://www.linkedin.com/in/danish-a-khaliq-99909814",
+    "https://www.linkedin.com/company/corgiassetmanagement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Corgi",
+   "results": [
+    "https://www.facebook.com/groups/corgiloverscommunity/",
+    "https://www.facebook.com/AmericanKennelClub/posts/among-the-most-agreeable-of-all-small-house-dogs-the-pembroke-welsh-corgi-is-a-s/1174250020730613/",
+    "https://www.facebook.com/groups/1729545754009071/",
+    "https://www.facebook.com/CorgiCon/",
+    "https://www.facebook.com/thedailycorgi/",
+    "https://www.facebook.com/groups/391654551043454/",
+    "https://www.facebook.com/groups/358842408960950/",
+    "https://www.facebook.com/groups/corgiownersclub/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Corgi note 社長",
+   "results": [
+    "https://note.com/cien_insight/n/nf818cbb63b77",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/corgi-ceo-defends-staff-freedom-of-expression-amid-social-media-criticism-590714.aspx",
+    "https://www.youtube.com/watch?v=JY8cnW2lZg0",
+    "https://note.com/gifted_viola8806/n/n58ada0b756c5",
+    "https://x.com/sadaaki",
+    "https://www.facebook.com/techinsider/posts/corgi-cofounder-nico-laqua-is-one-of-many-ai-founders-flaunting-their-hardcore-w/1361427935856679/",
+    "https://startupfortune.com/corgis-ceo-refuses-to-discipline-staff-as-viral-posts-pile-up/",
+    "https://www.linkedin.com/posts/dashashunina_talkswithdasha-activity-7420534180356243456-y2yP",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/ノート:熊谷征男"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Corgi X 投稿",
+   "results": [
+    "https://x.com/UseCorgi",
+    "https://www.instagram.com/reel/DcrtxNyBEQI/",
+    "https://www.reddit.com/r/corgi/comments/225hs0/adorable_corgi_x_husky_mix/",
+    "https://www.instagram.com/popular/corgi/",
+    "https://www.facebook.com/YahooSports/videos/there-has-to-be-a-roster-spot-open-to-sign-this-corgi-via-k_funderburgx/1675424047374409/",
+    "https://www.tiktok.com/@pawpointuk/video/7395931967348329760",
+    "https://x.com/i/trending/2122141687292256271",
+    "https://corgi-festival.com/contents/snscampaign-i/",
+    "https://x.com/Pembroke__Corgi",
+    "https://www.instagram.com/corgi_0522/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部42頁・検索12回）"
+ }
+}

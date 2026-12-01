@@ -1,0 +1,1988 @@
+{
+ "name": "Chatbase",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T06:45:11.635137+00:00",
+ "official_url": "https://www.chatbase.co",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "Lets your AI agent automatically read, draft, and respond to incoming customer support emails around the clock.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "runs customer service, sales, and product guidance 24/7",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage prospects, answer product questions, and guide conversations toward revenue.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Product guidance agent",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "For a program running across 8 African markets, that kind of scale without added headcount is exactly what we needed.”",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Ground every reply in your approved knowledge so customers get consistent, on-brand answers.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Track resolution rates, review escalations, and refine instructions. Your agent improves with every conversation.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "You are an AI agent helping customers with inquiries and requests. Represent the company by providing friendly, efficient service. Listen carefully, understand their needs, and resolve issues with care.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid promising upcoming features or artist availability. Don't handle refunds; direct users to billing support or a human agent. Explain content availability varies by license.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "The complete product suite for customer-facing agents.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Product features and usage",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "How Arcadis built a repeatable AI communication model for public infrastructure projects",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Citizen access to project info",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "We follow industry-leading compliance standards and best-in-class encryption protocols to keep your customer data safe.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Full compliance with EU data protection standards.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to handle protected health information safely.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "I need a refill on my prescription.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "How Arcadis built a repeatable AI communication model for public infrastructure projects",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Citizen access to project info",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Europe's largest marketing festival personalizes the experience for 70,000 attendees with Chatbase",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase Enterprise agent",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Backstage and reporting",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Training content size",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We follow industry-leading compliance standards and best-in-class encryption protocols to keep your customer data safe.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Full compliance with EU data protection standards.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Built to handle protected health information safely.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Basic works for small teams launching their first agent, and Business for teams with a growing customer base. If you need higher volume or more powerful agents, have a security or procurement process, run multiple teams or brands, or need SLAs and a dedicated success manager, you'll need Enterprise.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your message credits are renewed at the start of every calendar month regardless of when you subscribed. So if you subscribe on the 15th of March, your credits will be renewed on the 1st of April.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "If your agent is private, only you have access to it. If you decide to make it public, anyone with the link will be able to interact with it.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Hobby, Basic and Business include 40 MB per AI agent. You can add up to 40 MB more with the Extra storage add-on, in 10 MB increments. For more than that, contact us about Enterprise.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Note: This is the total size of extracted text content, not file sizes.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Enterprise pricing work?",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise pricing is based on a commitment to message credits, conversations, or resolutions. We work with you to choose the model and commitment that fit your expected volume.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. On Enterprise, Chatbase's team works directly with you to build custom integrations and Actions for internal systems beyond the standard integration library.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What does working with Chatbase look like for enterprises?",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A named team helps scope, build, test, and launch your agent, then stays involved after go-live, including custom integrations, SSO, SLAs, a HIPAA Business Associate Agreement with zero data retention, and pricing modeled on your actual volumes.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Chatbase does not use customer data to train, retrain, fine-tune, or otherwise improve any AI model, and this applies to all accounts regardless of plan. Customer data is used solely to deliver the service to that customer. In addition, HIPAA-enabled accounts are covered by our zero data retention policy.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Chatbase pricing compare with Fin, Zendesk and Gorgias?",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How Arcadis built a repeatable AI communication model for public infrastructure projects",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Citizen access to project info",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "answers for prospective buyers and existing owners",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "If the chat helped you, you trust the brand more. If it causes you problems, you might think: these people don’t even bother to improve their main communication channel.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Of every 100 people you tell to read the manual, 90 get annoyed. People are practical.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "It was the clear standout from the first login. Among tools an expert had already vetted, Chatbase was the one that felt built by people who understood the problem. For a retail brand putting AI in front of its customers, that first impression mattered: if the product felt solid to Alberto, it was more likely to feel solid to Citizen’s shoppers.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Product Widgets: visually show real Citizen watches in the chat, so shoppers see exactly what they’re asking about",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Launching the agent was the start. What keeps Citizen’s answers more and more accurate over time is a simple routine Alberto runs himself, the same way a manager would coach a new hire. Once a month, he sits down with about 50 of the agent’s recent conversations and works through them:",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Go to the source when needed. When Alberto didn’t know the right answer himself, he tracked it down with Citizen’s product colleagues before updating the agent.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Answer what was asked, then point the way. Customers don’t want the full catalog or a manual. Show a handful of relevant products, give the direct answer, and link to the right page for anything more.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Citizen Watch Ibérica brings Citizen watches, from Eco-Drive to Promaster, to shoppers and retailers across Spain and Portugal.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "2x the instruction space of its previous tool",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 citizen access to official project info",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Arcadis built a repeatable AI communication model for public infrastructure projects with Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "15-20% reduction in onboarding e-learning",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Europe's largest marketing festival personalizes the experience for 70,000 attendees with Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Opal is the #1 focus app on iOS, helping millions of people reclaim their attention from social media, news feeds, and constant notifications.",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "15-20% reduction in onboarding e-learning",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 citizen access to official project info",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "How Arcadis built a repeatable AI communication model for public infrastructure projects with Chatbase",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 10,000+ brands,",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase empowers teams to create AI agents and is trusted by over 10,000 businesses.",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 10,000+ brands",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 10,000+ brands",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase is used by companies ranging from startups to large enterprises, across technology, retail and e-commerce, education, healthcare, banking and hospitality. Named customers and their published results are listed at",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Chatbase is built for customer support. Agents train on your own documentation and content, resolve issues across chat, email, WhatsApp, Slack and voice, take actions such as refunds and order lookups, and escalate to a human with an AI summary and the full transcript when needed. It is used by more than 10,000 businesses, from startups to large enterprises.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "In the midst of this, there is a very interesting case study.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In a 2026 Supabase case study, it was noted that Chatbase surpassed $10 million in ARR with zero external VC funding, growing to over 8,000 paying customers and a team of 18. (",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is something this case study proves.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I would summarize this case study as follows.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But there are things we can learn from this case study.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "that solve your customers' issues and grow your revenue.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage prospects, answer product questions, and guide conversations toward revenue.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Your package is in transit and will arrive in 2 days.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "“Chatbase has brought us a whole new layer of organic lead acquisition. It works around the clock, qualifies merchants before a human ever gets involved,",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Card frozen and a replacement is on its way. It should arrive in 3 days.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Subscription credits renew at the beginning of each calendar month, and any unused credits do not carry over. Auto-recharge credits are added when your available credits fall below the threshold you set. These auto-recharge credits do not expire and are always available.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "In January 2026, Firecrawl's traffic spiked. More signups meant more customers, and more customers meant more tickets: billing questions, refund requests, API errors, usage limits. The standard answer is to hire a support team, but Firecrawl wanted to stay lean. That meant an AI agent needed to carry most of the volume on its own, without a large team behind it to catch what it was missing.",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "The chatbot's operation is monitored daily by chatbot trainers. These are Financial Administration employees with experience working in the contact center, and they have poured that experience into the knowledge base. The trainers ensure the chatbot gets better every day. They review answers and upgrade the knowledge base so the chatbot keeps improving.",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "800,000+ citizen questions answered, more than the call center that used to carry all of them. The agents handle the volume that used to overwhelm the queue, consistently, around the clock.",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "Jumia (NYSE: JMIA) is Africa's leading ecommerce platform, operating across 8 countries including Nigeria, Kenya, Ghana, Egypt and Morocco.",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase has brought us a whole new layer of organic lead acquisition. It works around the clock, qualifies merchants before a human ever gets involved, and has genuinely changed how we think about scaling merchant growth.",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "Aplazo sees the current deployment as just the beginning. Having proven Chatbase as an acquisition tool, they are actively exploring how to expand its role deeper into the merchant lifecycle, particularly around onboarding and registration flows beyond initial sign-up.",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "Narrows by what the customer actually needs rather than by your category tree, and gives a reason for the recommendation rather than just naming one.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "part of your product rather than something a vendor bolted on.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Engage prospects, answer product questions, and guide conversations toward revenue.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "How Sandbox VR gives 1,000+ employees instant operational answers across 90 locations with Chatbase",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "reduction in onboarding for new employees",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "Apollo is essentially our internal knowledge agent where employees can ask and receive answers on daily operations, tech, and service instantly.",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "How Aplazo doubled merchant acquisition without adding headcount",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "How AP AGENCY® built a conversational mortgage calculator on WhatsApp for Hipofinance using Chatbase",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase makes conversational AI agents for customer experience that operate across chat, email, and voice. These agents handle every stage of the customer journey, resolving issues end to end instead of just deflecting tickets, while also driving revenue.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase is used by companies ranging from startups to large enterprises, across technology, retail and e-commerce, education, healthcare, banking and hospitality. Named customers and their published results are listed at",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase Revenue 2025: $6M (Bootstrapped)",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase's annual revenue was $6M in April 2025 (LinkedIn), the most recent reported figure.",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "All 5 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase CEO, founders & employees",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "Yasser Elsaid founded Chatbase in 2023 and runs it as CEO. Chatbase has 30 employees (April 2026, solofounders.com estimate), up from 18 a year earlier.",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "What is Chatbase's revenue?",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase's annual revenue was",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "chat, email, and voice",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Resolve complex support queries accurately across live chat, email, phone, Slack, and more.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Publish your agent across chat, WhatsApp, email, Slack, and more with a single click. Goes live instantly.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Request order number or email.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask for order number and email to locate order.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Your order is out for delivery today. Tracking link sent to your email.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting email support volume by 50%",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Hobby, Basic and Business include 40 MB per AI agent. You can add up to 40 MB more with the Extra storage add-on, in 10 MB increments. For more than that, contact us about Enterprise.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "Resolve complex support queries accurately across live chat, email, phone, Slack, and more.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "50% drop in email support volume",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of teams using Chatbase to build AI agents that deliver exceptional support at scale — across chat, email, and voice.",
+    "url": "https://www.chatbase.co/about",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase makes conversational AI agents for customer experience that operate across chat, email, and voice. These agents handle every stage of the customer journey, resolving issues end to end instead of just deflecting tickets, while also driving revenue.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Lets your AI agent automatically read, draft, and respond to incoming customer support emails around the clock.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbase is an AI agent platform for customer experience. Businesses build AI agents trained on their own content that resolve customer support issues across website chat, email, WhatsApp, Slack, Messenger, Instagram and phone, take real actions in connected systems such as Stripe and Shopify, and hand off to humans with an AI summary and the full transcript attached.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Chatbase is built for customer support. Agents train on your own documentation and content, resolve issues across chat, email, WhatsApp, Slack and voice, take actions such as refunds and order lookups, and escalate to a human with an AI summary and the full transcript when needed. It is used by more than 10,000 businesses, from startups to large enterprises.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "One agent deploys across website chat (widget, in-product, Help Page and Side Panel), email, phone (voice), WhatsApp, Slack, Messenger and Instagram.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Note that agents deploy across chat, email, voice, WhatsApp, Slack, Messenger and Instagram, take real actions in connected systems, and escalate to humans with an AI summary and full transcript.",
+    "url": "https://www.chatbase.co/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Helpdeskではwidget、email、WhatsApp、APIなどから届くチケットをまとめて管理できます",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Join our free newsletter to get unlimited access to all startup data. We just need your email:",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get our 5-minute email newsletter packed with business ideas and money-making opportunities, backed by real-life case studies.",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Have an account? Login by entering your email or continuing with Google.",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Check your email for a link to sign in",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We've sent you an email with a link to sign in. Click the link in the email to access your account.",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "If there's a Starter Story account associated with that email you'll get an email with a link to automatically log in. The link will expire in 24 hours.",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/opal",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/furs",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/dosm",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/jumia",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "pass": 1
+   },
+   {
+    "quote": "How Vision Service helped a Japanese municipality provide 24/7 multilingual tourism guidance with Chatbase",
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "pass": 1
+   },
+   {
+    "quote": "Chatbaseとは？料金・日本語対応・使い方を徹底解説",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseは日本語でも使える？料金はいくら？自社サイトへの導入は難しくないかな……",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語での質問・回答にも対応していますが、管理画面や公式ドキュメントには英語表記が多く、利用するAIモデルによってクレジット消費量が変わる点には注意が必要です",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "料金・機能・日本語対応・セキュリティについては、2026年11月14日時点のChatbase公式情報をもとに確認しています",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "各プランには7日間のトライアルがあり、まず自社サイトや資料を登録し、『どの程度自然に日本語で答えられるか』『自社のFAQに正しく回答できるか』を検証する用途に向いています",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseは日本語を扱えますが、「日本語対応」は回答・管理画面・サポートを分けて考える必要があります",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客との日本語会話には対応している一方、サービス運用側では英語に触れる場面があります",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントは日本語の質問を理解し、日本語で回答できます",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "公式FAQでは95以上の言語をサポートし、日本語も対応言語として明記されています",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語のFAQや商品情報、マニュアルなどを登録して国内顧客向けのAIエージェントを作ることも可能です",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語で顧客対応できることと、管理画面が完全に日本語化されていることは別です",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "基本操作は画面を見ながら進められますが、日本語のみで完結する国産サービスと同じ感覚を想定すると戸惑う可能性があります",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "公式FAQやドキュメントは英語が中心で、日本語専用サポートが提供されるとは公式情報で明記されていません",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェント自体の日本語性能だけではなく、導入担当者が英語ベースの管理情報を扱えるかも確認しておきたいポイントです",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "2.管理画面が完全日本語化されているとは限らない",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客との日本語会話には対応していますが、管理側では英語のメニューや用語に触れる場面があります",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "自社データを活用して顧客対応を自動化したい企業とは相性がよい一方、日本語完結や完全な有人対応を重視する企業は比較が必要です",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "管理画面やサポートまで完全に日本語だけで運用したい企業は、他サービスも含めて比較したほうが判断しやすいです",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語での質問・回答にも対応し、Webチャットだけでなくメールや音声、WhatsAppなどへ顧客対応を広げられます",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatBaseとは？特徴や機能、料金プランや主な用途から始め方・使い方も解説！ | 株式会社ipe",
+    "url": "https://ipeinc.jp/media/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Perplexity AIとは？日本語での使い方やChatGPTとの違い",
+    "url": "https://ipeinc.jp/media/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "大手実績多数の株式会社ipeが行っているSEOコンサルについて気になる方はこちらの資料をご覧ください",
+    "url": "https://ipeinc.jp/media/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは?自社データで答えるAIチャットボットをノーコードで作るツールの料金・使い方・日本から使う注意点 | Tokivela",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語で運用したい場合は、日本語のドキュメントやQ&Aを学習元として用意し、トライアルで回答を確認するのが基本と考えておくのが安全です",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "1ドル=150円で換算した日本円の目安も併記しますが、実際の請求額は決済時の為替レートやカード会社の手数料によって変動するため、あくまで参考としてください",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": ": エンドユーザー向けのチャットは利用者が書いた言語で返答する仕組みですが、管理画面を日本語で表示できるかどうかは公式ドキュメントで確認できませんでした(未確認)",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "為替レートの変動によって日本円での負担額が変わるほか、カード会社の海外事務手数料が上乗せされる点も見込んでおきましょう",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の適格請求書(インボイス)の要件を満たす請求書が発行されるかどうかは確認できなかったため、経費処理の方法は事前に確認しておくと安心です",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": ": 日本語でのサポート窓口は公式情報では確認できませんでした",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語での手厚いサポートや、日本の商習慣に沿った請求書対応を重視する組織",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "焼津での取り組みは、Chatbase公式の導入事例として紹介されているほか、ビジョンサービスが提供する「Leapfy_」は、焼津市の「スタートアップトライアル商品サービス」にも認定されています",
+    "url": "https://visionservice.co.jp/service/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の現場を知るChatbase Expertとして",
+    "url": "https://visionservice.co.jp/service/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ビジョンサービスは、Chatbase Expert Programに参加しています",
+    "url": "https://visionservice.co.jp/service/chatbase/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Your agent explains your products and services, compares the options honestly, and guides people to the right choice, in your brand's voice, on every channel.",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Speaks in your brand's voice",
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, ChatBase allows you to customize the chatbot's responses to align with your brand's voice and tone for a seamless customer experience",
+    "url": "https://www.chatbase.pro/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Chatbaseとは？料金・日本語対応・使い方を徹底解説 — Sep 7, 2026 · Chatbaseは、自社データを使って問い合わせ対応・営業・商品案内などを自動化できるAIエージェントプラットフォームです。 各プランに7日間トライアルがあるため、自社で使えるか試してから本格導入を判断できます。",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatBaseとは？特徴や機能、料金プランや主な用途から始め方・使い方... — Dec 20, 2023 · ChatBaseとは？ ChatBaseとは、AIチャットボット作成サービスです。 ChatGPTを活用したスマートチャットボットを作成し、Webサイトに組み込めます。",
+    "url": "https://ipeinc.jp/media/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは?海外で急成長のノーコードAIチャットボット構築ツールを... — Sep 11, 2026 · 自社サイトや資料を読み込ませるだけでAIサポート担当を作れる「Chatbase」を日本語で解説。 海外での評価、料金プラン、クレジット課金の注意点、日本から使う際のポイントをまとめました。",
+    "url": "https://tokivela.com/blog/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseを活用したAIチャットボット導入支援｜ビジョンサービス — 日本の現場を知るChatbase Expertとして。 株式会社ビジョンサービスは、Chatbase Expert Programに参加しています。 地域や企業ごとに異なる情報や運用体制を踏まえ、AIチャットボットの企画、情報整理、構築、Webサイトへの実装、公開後の運用まで支援します。",
+    "url": "https://visionservice.co.jp/service/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは？料金・日本語対応・使い方を実際の画面で解説 | askrun... — Sep 15, 2026 · Chatbaseの料金や日本語対応で迷っていませんか。 公式情報で確認した5つの料金プランとメッセージクレジットの仕組み、日本語対応の実態、無料登録からサイト設置までの手順を実際の画面で解説します。",
+    "url": "https://b-ask.run/home/blog/ai-chatbot/tools/chatbase",
+    "pass": 3
+   },
+   {
+    "quote": "Customer-facing AI Agent for Support and Sales | Chatbase — Chatbase builds AI agents for customer service, sales, and product guidance. They resolve complex queries in every channel for over 10,000 businesses.",
+    "url": "https://www.chatbase.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは？料金・日本語対応・使い方を徹底解説 — Sep 7, 2026 · Chatbaseは、企業が保有するWebサイトや文書などの情報をもとに、顧客と会話しながら対応を進められるAIエージェントプラットフォームです。 Webサイトのページ、PDF・Wordファイル、テキスト、Q&A、Notionなどをデータソースとして登録できます。",
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Chat Agent for Your Website | Chatbase — Chatbase is an AI chatbot builder that specializes intraining language models on your specific data. It enables you to integrate a sophisticated chat widget into yourwebsite or interact with it via an API.",
+    "url": "https://www.chatbase.co/chat",
+    "pass": 3
+   },
+   {
+    "quote": "ChatBase - Custom Chatbot for Enhanced Communication — Empower your business with ChatBase: a customized chatbot for customer service and internal communication. Answer queries across WhatsApp, Messenger, and Instagram while gathering leads.",
+    "url": "https://www.chatbase.pro/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseは日本語対応してる?UI・出力・サポートを検証 (2026) | AI P... — ChatbaseはUIまで日本語対応。 UI表示・入出力・サポートの日本語対応を、公式サイトの表示言語と編集部の評価をもとに整理しました。 日本語で業務に使えるかの判断材料と、同カテゴリの代替候補も確認できます。",
+    "url": "https://aipicks.jp/tool/chatbase/japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories | Chatbase — How over 10,000 businesses build AI agents on Chatbase — the results, the rollouts and the teams behind them, from retail and health to public sector and media.",
+    "url": "https://www.chatbase.co/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Ecommerce Chatbot Case Study: 3x Revenue in 6 Months [2026] — Mar 17, 2026 · How E-commerce companies use Chatbase AI agent to 3x revenue, cut support tickets by 68%, and double their conversion rate. Full implementation timeline.",
+    "url": "https://www.chatbase.co/blog/chatbase-ecommerce-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase B2B Case Studies & Customer Successes — See how Chatbase solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/chatbase-ai",
+    "pass": 3
+   },
+   {
+    "quote": "14 Chatbase Case Studies, Success Stories, & Customer Stories — Narrow down 14 case studies by company size & industry to find out how Chatbase works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Chatbase Uses Software & Services — Explore case studies featuring Chatbase as the customer — learn how vendors and partners helped Chatbase solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/chatbase-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase Revenue 2025: $6M (Bootstrapped) - LATKA — Oct 13, 2026 · Chatbase's annual revenue was $6M in April 2025, according to LinkedIn. No later figure has been reported. How much funding has Chatbase raised? Chatbase is bootstrapped and has never taken outside investment, according to solofounders.com. How many employees does Chatbase have?",
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for Chatbase. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/608790-16",
+    "pass": 3
+   },
+   {
+    "quote": "How Much Money Chatbase Makes - Starter Story — Apr 11, 2024 · “As a first-time founder, Yasser built Chatbase from zero to $8 million ARR in just 2.5 years with only 18 people.”",
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase - Crunchbase Company Profile & FundingChatbase Revenue: How Much Does Chatbase Make? (2026 ...How Chatbase Makes Money - Starter StoryHow much does Chatbase make? $864K/month revenue (2026) — Post-deployment, continually analyzing and optimizing virtual agent performance with Chatbase Virtual Agent Analytics helps expand use cases and ensure good user experiences over time. Chatbase ranks",
+    "url": "https://www.crunchbase.com/organization/chatbase",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase Revenue: How Much Does Chatbase Make? (2026 ... — Chatbase ranks #1 of 26 AI builders products on IndieMakerList with a comparable public revenue figure, at about $864K per month. The median among them is $12K per month.",
+    "url": "https://indiemakerlist.com/revenue/chatbase/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "From 16 Followers to $10M ARR: How the Founder of Chatbase ... In the midst of this, there is a very interesting case study. It is Yasser Elsaid, who created the AI customer support service \"Chatbase.\" He launched Chatbase during his final semester of university. He wasn't trying to build a large corporation from the start. He had no team.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "カスタムできるAI「Chatbase」が面白い！｜SUISHIP Aug 22, 2023 · チャットベースというAIを見つけました。 面白かったので紹介します♪ 《Chatbaseとは？ 》 Chatbaseとは、自分の持っているデータでChatGPTをトレーニングし、カスタマイズできるAIチャットボットを作れるもの。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseを使ってみた。｜okane - note（ノート） Sep 30, 2023 · Chatbaseとは？ Chatbaseとは、自分でチャットボットを作ることができるツールである。 ユーザーがテキストデータやウェブサイト、ドキュメントをChatbaseに登録することができ、ユーザーが登録した内容を基に返答してくれるチャットボットを作ることができる。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "「フォロワー16人」からARR1,000万ドル。Chatbase創業者がAIの波を掴... Chatbaseは何をするサービスなのか？ Chatbaseをものすごく簡単に説明すると、 「会社の情報をAIに学習させて、顧客対応をしてもらうサービス」 です。 例えば、企業が100ページの商品資料を持っているとします。",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "From 16 Followers to $10M ARR: How the Founder of Chatbase Caught the AI Wave｜Suuke",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From 16 Followers to $10M ARR: How the Founder of Chatbase Caught the AI Wave",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"It's the AI era, so I want to build an AI service.\"",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recently, the number of people thinking this way has increased significantly.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, there is one problem here.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"What should I build with AI?\"",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "People don't know this.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Use generative AI for images.",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "カスタムできるAI「Chatbase」が面白い！｜SUISHIP",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "カスタムできるAI「Chatbase」が面白い！",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは、自分の持っているデータでChatGPTをトレーニングし、カスタマイズできるAIチャットボットを作れるもの。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブサイトにチャットを追加して、訪問者へ",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "自分の事や製品などの疑問をチャットボット対話する形で解決できたりする。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブサイトを指定してクロール[巡回]させたりしてトレーニングして、そのコンテンツに関する質問に答えることができるチャットボットを作成できる。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "chatGPTの言語モデルが元になっているので、トレーニングでインポートした情報をちゃんと解釈して、適切に返答してくれるbotをつくれる。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "Googleアカウントかその他メールアドレスで登録できる。フリープランではアカウントにつき1つのbotしか作れないので、複数のアカウントで新規登録すれば複数つくることができる。",
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseを使ってみた。｜okane",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbaseとは、自分でチャットボットを作ることができるツールである。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "ユーザーがテキストデータやウェブサイト、ドキュメントをChatbaseに登録することができ、ユーザーが登録した内容を基に返答してくれるチャットボットを作ることができる。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "制限はあるが、無料でも利用することができる。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "有料プランに加入すると制限がなくなたったり、Chatbaseで作ったチャットボットをウェブサイトやWebアプリケーションに埋め込んだりもできる。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "ChatbaseのUI・UXのいい点・悪い点",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "〇情報の重要度とUIの強調度が合致している",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "下図は、チャットボットを作成する画面である。",
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "pass": 3
+   },
+   {
+    "quote": "「フォロワー16人」からARR1,000万ドル。Chatbase創業者がAIの波を掴んだ方法｜Suuke",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "「フォロワー16人」からARR1,000万ドル。Chatbase創業者がAIの波を掴んだ方法",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "「AI時代だから、何かAIサービスを作りたい。」",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "技術はどんどん進化しているのに、肝心の「何を作るか」が決まらない。",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "AIカスタマーサポートサービス「Chatbase」を作った、Yasser Elsaid氏です。",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "彼は大学最後の学期にChatbaseを立ち上げました。",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "最初から大企業を作ろうとしていたわけではありません。",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   },
+   {
+    "quote": "それでも最初のバージョンを約6週間で作り、価格ページを公開すると、",
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Chatbase (@chatbase) / X Chatbase AI agents now handle millions of customer interactions every day. At this scale, giving teams the right controls matters just as much as making the agents more capable.",
+    "url": "https://x.com/chatbase",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase on X: \"Today we’re relaunching our Chatbase plugin ... Today we’re relaunching our Chatbase plugin for ChatGPT and Connector for Claude with major upgrades. Improved agent tools and skills to manage all of your support from your daily AI app. Live now for all Chatbase agents.",
+    "url": "https://x.com/chatbase/status/2123479430236655653",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase on X: \"You can now connect Chatbase to Claude and ... You can now connect Chatbase to Claude and ChatGPT via MCP. Everything you were able to do in Backstage, like checking what's driving tickets, updating your agent and deploying new Procedures, you can now do from your own Claude or ChatGPT chat.",
+    "url": "https://x.com/chatbase/status/2102834373510807984",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase on X: \"𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝗜𝗺𝗽𝗿𝗼𝘃𝗲𝗱 𝗖𝗵𝗮𝘁... Chatbase now detects spam and prompt injection attempts and blocks the ones it catches, so they use no credits. It flags each blocked message in Chat logs and pauses a conversation after 3 blocks. If your business needs something stricter, you can still write your own spam rules under Guardrails. Deploy your agents with more confidence.\"",
+    "url": "https://x.com/chatbase/status/2126347963374919911",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Chatbase - LinkedIn Chatbase is the AI customer support platform for companies that take service seriously. Our platform enables businesses to build and deploy AI agents that don't just simply answer questions, but...",
+    "url": "https://www.linkedin.com/company/chatbase-co/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatBase - LinkedIn ChatBase | 394 followers on LinkedIn. Chatbase is a company that specializes in chat marketing, helping businesses improve communication with their clients through chat.",
+    "url": "https://www.linkedin.com/company/chatbasemarketing/",
+    "pass": 3
+   },
+   {
+    "quote": "C2B Chatbase - LinkedIn C2B Chatbase IT Services and IT Consulting Vancouver, BC 6 followers Follow Report this company",
+    "url": "https://ca.linkedin.com/company/c2b-chatbase",
+    "pass": 3
+   },
+   {
+    "quote": "Sina Doost - Enterprise Agents @Chatbase | LinkedInNayer Hany - Senior Software Engineer @ Chatbase | Former ...Yasser Elsaid - Chatbase | LinkedInChatbase Ao Jobs in United States (9,000+ Open Roles) | LinkedIn Enterprise Agents @Chatbase · Currently helping enterprises build & implement the best CX AI Agents possible · Experience: Chatbase · Education: York University · Location: Toronto · 500+.",
+    "url": "https://ca.linkedin.com/in/sina-doost",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Chatbase - Facebook Jan 12, 2026 · Chatbase Agents now support email, so the same agent that understands your business can now reply to customer emails automatically. It handles everything from simple questions to complex requests using your own data.",
+    "url": "https://www.facebook.com/p/Chatbase-61553857104369/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase - FacebookAI. Chatbase - FacebookChatbase - FacebookChatbase - FacebookChatBase - FacebookYasser Elsaid, Chatbase CEO, says his... - Business Insider ... Jun 12, 2017 · Chatbase. 169 followers. Tools/Equipment Thank you for using Google's APIs, other developer ... AI. Chatbase. Creating Custom AI chatbots trained on your data. Automate support and capture leads effortlessly. 2.5 years ago",
+    "url": "https://www.facebook.com/chatbas/",
+    "pass": 3
+   },
+   {
+    "quote": "AI. Chatbase - Facebook AI. Chatbase. Creating Custom AI chatbots trained on your data. Automate support and capture leads effortlessly.",
+    "url": "https://www.facebook.com/p/AI-Chatbase-61596782633625/",
+    "pass": 3
+   },
+   {
+    "quote": "Chatbase - Facebook 2.5 years ago I launched Chatbase, an AI agent builder for businesses. It now has over 10k active customers. Recently, I did this interview where I shared the story and broke down how to organically grow an AI startup without outside investment. Hope it's helpful!",
+    "url": "https://www.facebook.com/61553857104369/mentions/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chatbase.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/citizen-watch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/opal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/firecrawl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/thotis-media",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/furs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/dosm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/jumia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/aplazo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/use-cases/product-guidance-agent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/arcadis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/customers/sandbox-vr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.co/llm-info",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipeinc.jp/media/blog/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokivela.com/blog/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visionservice.co.jp/service/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ucbjapan.com/about-ucb/summary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nodemiru.com/ai-chatbot/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatbase.pro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokivela.com/blog/chatbase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/chatbase-ai",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/chatbase.co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/608790-16",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.starterstory.com/businesses/chatbase/revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/chatbase",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suiship/n/neccf68cdae84",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chatbase",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chatbase/status/2123479430236655653",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chatbase/status/2102834373510807984",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chatbase/status/2126347963374919911",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chatbase-co/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chatbasemarketing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/c2b-chatbase",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/sina-doost",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Chatbase-61553857104369/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chatbas/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AI-Chatbase-61596782633625/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61553857104369/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chatbase",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chatbase/status/2102834373510807984",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chatbase 日本 導入",
+   "results": [
+    "https://nodemiru.com/ai-chatbot/chatbase/",
+    "https://ipeinc.jp/media/blog/chatbase/",
+    "https://tokivela.com/blog/chatbase/",
+    "https://visionservice.co.jp/service/chatbase/",
+    "https://b-ask.run/home/blog/ai-chatbot/tools/chatbase",
+    "https://ai-gallery.jp/tools/chatbase",
+    "https://aitorisetsu.me/chatbase-manual/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chatbase.co/",
+    "https://www.ucbjapan.com/about-ucb/summary",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase Japan",
+   "results": [
+    "https://nodemiru.com/ai-chatbot/chatbase/",
+    "https://www.chatbase.co/chat",
+    "https://www.chatbase.pro/",
+    "https://tokivela.com/blog/chatbase/",
+    "https://aipicks.jp/tool/chatbase/japanese",
+    "https://www.chatbase.co/",
+    "https://www.chatsupportbase.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase manufacturing customer case study",
+   "results": [
+    "https://www.chatbase.co/customers/",
+    "https://www.chatbase.co/blog/chatbase-ecommerce-case-study",
+    "https://www.casestudies.com/company/chatbase-ai",
+    "https://www.featuredcustomers.com/vendor/chatbase-ai/case-studies",
+    "https://www.casestudies.com/customer/chatbase-ai",
+    "https://www.appsruntheworld.com/customers-database/products/view/chatbase",
+    "https://www.brandjet.ai/case-studies/chatbase"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase white label OR reseller OR partner program",
+   "results": [
+    "https://www.chatbase.co/",
+    "https://www.chatbase.co/blog/best-white-label-ai-chatbots",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.livechat.com/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/chatbase.co",
+    "https://pitchbook.com/profiles/company/608790-16",
+    "https://www.starterstory.com/businesses/chatbase/revenue",
+    "https://www.crunchbase.com/organization/chatbase",
+    "https://indiemakerlist.com/revenue/chatbase/",
+    "https://www.starterstory.com/businesses/chatbase/monetization",
+    "https://whatitmakes.com/startup/chatbase"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Chatbase",
+   "results": [
+    "https://note.com/tasty_ixora1712/n/nd2007c5e8451?hl=en",
+    "https://note.com/suiship/n/neccf68cdae84",
+    "https://note.com/gentle_serval715/n/n8c07c16ab041",
+    "https://note.com/tasty_ixora1712/n/nd2007c5e8451",
+    "https://note.com/marunage_lab2026/n/n93611f4493c7?hl=en",
+    "https://note.com/marunage_lab2026/n/n93611f4493c7",
+    "https://note.com/marunage_lab2026/n/n91dac7d13897?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Chatbase",
+   "results": [
+    "https://x.com/chatbase",
+    "https://x.com/chatbase/status/2123479430236655653",
+    "https://x.com/chatbase/status/2102834373510807984",
+    "https://x.com/chatbase/status/2126347963374919911",
+    "https://x.com/chatbase/status/2097723244488892830",
+    "https://x.com/chatbase/status/2028882042549596281",
+    "https://x.com/chatbase/status/2126349636076269830"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chatbase",
+   "results": [
+    "https://www.linkedin.com/company/chatbase-co/",
+    "https://www.linkedin.com/company/chatbasemarketing/",
+    "https://ca.linkedin.com/company/c2b-chatbase",
+    "https://ca.linkedin.com/in/sina-doost",
+    "https://eg.linkedin.com/in/nayer-hany-1ab169218",
+    "https://www.linkedin.com/in/yasserelsaid",
+    "https://www.linkedin.com/jobs/chatbase-ao-jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Chatbase",
+   "results": [
+    "https://www.facebook.com/p/Chatbase-61553857104369/",
+    "https://www.facebook.com/chatbas/",
+    "https://www.facebook.com/p/AI-Chatbase-61596782633625/",
+    "https://www.facebook.com/61553857104369/mentions/",
+    "https://www.facebook.com/p/Chatbase-100066861182259/",
+    "https://www.facebook.com/61555305263165/",
+    "https://www.facebook.com/businessinsider/posts/yasser-elsaid-chatbase-ceo-says-his-startup-is-doubling-its-40-person-team-becau/1497370212261258/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/hashtag/ChatBase",
+    "https://note.com/tasty_ixora1712/n/nd2007c5e8451"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chatbase X 投稿",
+   "results": [
+    "https://x.com/chatbase",
+    "https://www.youtube.com/watch?v=9aUS-2SPYQ8",
+    "https://x.com/chatbase/status/2102834373510807984",
+    "https://www.chatbase.co/",
+    "https://www.chatbase.co/auth/signin",
+    "https://www.youtube.com/watch?v=Pj909o6oeb4",
+    "https://note.com/marunage_lab2026/n/n93611f4493c7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

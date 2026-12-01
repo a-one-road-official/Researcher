@@ -1,0 +1,458 @@
+{
+ "name": "株式会社関根製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:34:29.797810+00:00",
+ "official_url": "http://www.bc9.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表電話",
+    "value": "24時間サポート受付",
+    "url": "https://kctnet.co.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "メールアドレスのつながらない場合のご確認方法",
+    "url": "https://kctnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールサーバーの移行に伴う工事完了のお知らせ(2026/10/29)",
+    "url": "https://kctnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 自動省力機械の設計、製作 | 東京都足立区関根製作所",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関根製作所へのお問い合わせありがとうございます",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "内容を確認次第、メールにてご連絡いたします",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "尚、お問い合わせ内容によりましては、回答に時間がかかる場合がございます",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからいただいたEメールアドレスが違っている場合や、システム障害などによりお返事できない場合がございます",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ情報は、フォームにご記入いただきましたメールアドレス宛にも自動返送されます",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "本人からの個人情報の取扱いに関するお問い合わせには、妥当な範囲において、すみやかな対応に努めます",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作所",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "エクステリア・金属建築金物製品の設計、製造、施工に関するお問い合わせ、資料請求は以下のフォームよりお願いいたします",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お送りいただきましたお問い合わせには、後日折り返しご返答させていただきます",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせ内容によっては、ご返答が遅れる場合がございます",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "b) お問い合わせいただいたご質問への回答のご連絡",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介 | 自動省力機械の設計、製作 | 東京都足立区関根製作所",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "だから、お客様が本当に欲しいと思う、本当に必要としている製品をお届けできます",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "原子力関係、腐食試験機、環境試験装置、圧力検査装置、製品検査装置、部品検査装置 etc.",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作所",
+    "url": "https://sekine-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作所",
+    "url": "https://sekine-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "常にお客様の立場となり、お客様のニーズにより近いものを形にすることに専念するとともに、より良い製品を製作することを第一にして、一つ一つの製品を大切に納めさせていただいております",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "これまで多種多様な数多くの製品を製作してきた経験と実績は、お客様への信頼へとつながり当社のモノづくりにとってかけがえのない財産であり、日本の製造業へまた新しい技術へ挑戦するための原動力となっております",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作所",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作所",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "エクステリア・金属建築金物製品の設計、製造、施工に関するお問い合わせ、資料請求は以下のフォームよりお願いいたします",
+    "url": "https://sekine-ss.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "専門性の高い機械をオーダーメイドで製作させていただいてきた結果として、今も多くのお客様にリピーターとしてご愛顧いただいています",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "大手メーカー様のご依頼に合わせ、用途や製造方式に合わせてオーダーメイドで設計・製作しています",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動機械の試作でお悩みなら関根製作所にお気軽にご相談ください",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "専用自動機械、試作機械、実験装置、専用検査装置、専用測定装置",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "各種精密機械部品製作、各種精密板金加工、試作部品製作、機械メンテナンス",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "産業用製造ライン用の各種機械、半導体溶着ロボット装置、各種組み立て装置など、生産ラインで使用されるさまざまな自動省力機械を設計・製作いたします",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "搬送ロボット・自動車製造ライン用機械、溶接・溶着ロボット、組み立て装置、切断装置、ブラスト装置、集塵装置、除染装置、洗浄装置、ろ過装置、減容装置、遠隔操作装置、搬送装置 etc.",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用部品、半導体関連部品、液晶用部品 etc.",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "モノを作る中で、人と人とのつながりを何よりも大切にし、お客様とともに成長し、より安心安全により効率良く、そして人の力となり環境にやさしい未来の産業をひろげるロボットや装置開発を目指し、社員一同一丸となって日々努力を続け、更なる技術向上を心掛けております",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "食品製造機械メーカー、自動車製造メーカー、電子・電気メーカー、原子力関係メーカー、洗浄機製造メーカー",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "関根 俊治により東京都北区田端新町に自動車、オートバイ製造ライン向けの機械部品及び治工具等の機械部品製造工場を創業",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品紹介 | 自動省力機械の設計、製作 | 東京都足立区関根製作所 — 株式会社関根製作所は各種自動機械、自動省力機械、専用機械、ロボット、試験装置などの設計から試作や製作、各種機械部品の製造を行っています。 お客様のニーズに合わせてオーダーメイドで製作いたします。",
+    "url": "https://www.sekiness.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 関根製作所 — 製品紹介 - POM，ABSをはじめ樹脂全般を加工します。また追加工も少ロットからの加工が可能です。まずはご相談、お見積りを宜しくお願い致します。",
+    "url": "https://sekineseisakusyo.amebaownd.com/pages/2720072/page_201602191746",
+    "pass": 3
+   },
+   {
+    "quote": "関根製作所 - Wikipedia — 社名・株式会社関根製作所 創業・ 1967年 4月 資本金・2000万円 従業員・56名 代表取締役社長・関根丈紀",
+    "url": "https://ja.wikipedia.org/wiki/関根製作所",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | エクステリア・金属建築金物製品の設計、製造、施工|株式...エクステリア・金属建築金物製品の設計、製造、施工|株式会社関根製作...株式会社 関根製作所 会社概要：会社概要関根製作所 - Wikipedia自動省力機械や機械部品の設計、製作 | 東京都足立区の株式会社関根製...会社案内 | 自動省力機械の設計、製作 | 東京都足立区関根製作所株式会社 関根製作所 栃木県鹿沼市の板金・溶接・プレス・設計等を行... — 市場対応力を高めるシステムの高度化、職人気質という言葉に表される人間のこだわり。 機械と人間、相互の長所をさらに引き出し、高めるための環境設備を実施した新工場から、関根製作所はより付加価値の高い商品を生み出し、提供していきます。 街を彩る様々な建物。 そのひとつひとつの表情に豊かな個性を創りたい。 関根製作所は、スチール、アルミ、ステンレス、3つの金属素材を用",
+    "url": "https://sekine-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 自動省力機械の設計、製作 | 東京都足立区関根製作所 — 株式会社関根製作所は各種自動機械、自動省力機械、専用機械、ロボット、試験装置などの設計から試作や製作、各種機械部品の製造を行っています。 当社概要についてご紹介いたします。",
+    "url": "https://www.sekiness.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 関根製作所 栃木県鹿沼市の板金・溶接・プレス・設計等を行... — 株式会社 関根製作所は、栃木県鹿沼市の板金・溶接・プレス・設計・建設を請け負う金属加工会社です。 金属加工、航空部門、CAD/CAMでの設計、工場建設物や立体駐車場の建設などもお任せください。",
+    "url": "https://www.sekine-seisaku.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 関根製作所 会社概要：会社概要 — 営業品目 ・営業品目につきましては、各部門ページ記載の営業品目内容をご参照ください。 お問い合わせ ・各種製造のご相談、お見積等、お気軽にお電話にてご連絡下さい。 TEL: 0289-62-7365",
+    "url": "https://www.sekine-seisaku.co.jp/summeryoverview.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 自動省力機械の設計、製作 | 東京都足立区関根製作所 — メールでのお問い合わせ お客さまからいただいたEメールアドレスが違っている場合や、システム障害などによりお返事できない場合がございます。 大変お手数ですが返答のない場合は、お電話でその旨お問い合わせください。",
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 関根製作所 お問い合わせ — 株式会社 関根製作所は、栃木県鹿沼市の板金・溶接・プレス・設計・建設を請け負う金属加工会社です。 金属加工、航空部門、CAD/CAMでの設計、工場建設物や立体駐車場の建設などもお任せください。",
+    "url": "https://www.sekine-seisaku.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 関根製作所 埼玉県 八潮市 — 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/75850/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kctnet.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sekiness.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E6%A0%B9%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://sekine-ss.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekiness.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekiness.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sekine-ss.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekine-seisaku.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "関根製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sekiness.co.jp/products.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.zen.co.jp/",
+    "https://kouno-ss.com/small-lot/",
+    "https://sekineseisakusyo.amebaownd.com/pages/2720072/page_201602191746",
+    "https://mono.ipros.com/company/detail/2078165/category/",
+    "https://www.sekiness.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関根製作所 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/関根製作所",
+    "https://sekine-ss.co.jp/company",
+    "https://www.sekiness.co.jp/company.html",
+    "https://www.sekine-seisaku.co.jp/",
+    "https://www.sekine-seisaku.co.jp/summeryoverview.html",
+    "https://sekine-ss.co.jp/",
+    "https://www.sekiness.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関根製作所 お問い合わせ メール",
+   "results": [
+    "https://www.sekiness.co.jp/contact.html",
+    "https://sekine-ss.co.jp/contact",
+    "https://www.sekine-seisaku.co.jp/contact.html",
+    "https://www.sekigahara.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/75850/inquiry/input/",
+    "http://kinki-seisakusho.co.jp/aboutus/contact/",
+    "https://www.sekiness.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 関根製作所",
+   "results": [
+    "https://note.com/sekinemegumi",
+    "https://note.com/sekinemegumi/m/m6a4fe4e4f91b",
+    "https://note.com/secky",
+    "https://note.com/deft_crab6065",
+    "https://note.com/sekinemegumi/n/nd4734eb97ee4",
+    "https://tales.note.com/",
+    "https://note.com/sekinemegumi/n/nee6246ad0c14"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 関根製作所",
+   "results": [
+    "https://x.com/sekine_tekko",
+    "https://x.com/sekinesuco",
+    "https://x.com/mohasekine",
+    "https://x.com/sekiss1969",
+    "https://x.com/fp_sekine",
+    "https://x.com/azusasekine",
+    "https://x.com/ce1maniax"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 関根製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 関根製作所",
+   "results": [
+    "https://www.facebook.com/sekikou.09/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/sekine205/",
+    "https://www.facebook.com/photo/?fbid=636533071842445",
+    "https://www.facebook.com/p/関根伸明-100062467664884/",
+    "https://www.facebook.com/sep1996/",
+    "https://www.facebook.com/sekikou.09/posts/カギ竿製作です戸田ボートコース水路用にご依頼いただきました言い訳引っかける-ただの棒ですが意外に工程が複数あって時間かかるんです/204763338294812/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関根製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/関根製作所",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/fumiyasekine",
+    "https://note.com/startup_ver2/m/m9fad36b292f3",
+    "https://www.sekiness.co.jp/",
+    "https://sekine-ss.co.jp/",
+    "https://lne.st/カネマサ製作_01/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "関根製作所 X 投稿",
+   "results": [
+    "https://www.sekine-seisaku.co.jp/",
+    "https://www.sekiness.co.jp/",
+    "https://sekine-ss.co.jp/",
+    "https://x.com/sekinesuco",
+    "https://x.com/hiko1963/status/2127021033802870792",
+    "https://search.yahoo.co.jp/realtime/search/関根/",
+    "https://sekine-co.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

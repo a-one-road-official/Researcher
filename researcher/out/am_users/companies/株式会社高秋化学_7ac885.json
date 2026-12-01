@@ -1,0 +1,908 @@
+{
+ "name": "株式会社高秋化学",
+ "aliases": [],
+ "context": "ipros_all:一品物",
+ "researched_at": "2026-12-01T06:31:57.034412+00:00",
+ "official_url": "http://www.takashu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地　工場敷地面積：3,960㎡（1,200坪）",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/repair/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1276　新潟県燕市小池3654番地",
+    "url": "https://www.takashu.co.jp/download/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1276 新潟県燕市小池3654",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "住所 〒959-1276 新潟県燕市小池3654 TEL 0256-62-2623 FAX 0256-63-7173",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　高橋靖之",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t高橋 靖之\n\t\t\t\t\t\t\t\t\t（タカハシ ヤスユキ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t\t\t\t高橋 靖之\n\t\t\t\t\t\t\t\t\t\t\t\t（タカハシ ヤスユキ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名（男子13名・女子7名）",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "従業員数 20人",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "20人",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "金・銀・ロジウム・パラジウム・白金等の貴金属めっき他。 創業以来、高級ホテル・レストランの銀食器等の銀めっきを中心に営業を行っている。 また、精密部品のめっきも手がけ、H-II大型ロケットの部品や航空機部品等にもめっきを行っている。",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地面積",
+    "value": "3960㎡",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "label": "工場建屋(棟数・面積)",
+    "value": "1815㎡",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "高秋化学の本物の抗菌技術ケニファイン（超抗菌めっき、超抗菌粉末、それらの応用製品）で、菌、かび、ぬめりを解決しませんか？当社は20年以上ケニファインめっき加工を継続しており、日本国内で、もっとも実績があると自負しております",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は㈱神戸製鋼所とライセンス契約に基づいてケニファイン製品を製造しております",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "めっきがされていた製品に対しては、また再度めっきを施すことが可能です",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "後継者不足や廃水処理など環境面での規制もだんだんと厳しくなり、廃業・倒産するめっき業者が多いなか、おかげさまで1931年(昭和６年)創業以来、めっき専門業者として100年ちかくの歴史を誇り、数多くの製品のめっき加工をしてきました",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "燕の地場産業である、金属洋食器(スプーン.フォーク)を中心とした製品に、銀・金、ロジウム等の装飾用貴金属めっきを手掛けております",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "（超抗菌めっき、超抗菌粉末、それらの応用製品）で、菌、かび、ぬめりを解決しませんか？",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "銀めっき製品(銀製品)も、永年ご愛用頂く間に傷が付いたり、磨耗(擦れ)によりめっきが取れて、汚い印象を与えてしまいます",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "永年築きあげた伝統の技術と最新の設備によって作り出すめっき製品を、少しでも皆様方にご愛用いただければ幸いと存じます",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "めっきの用途は多岐にわたり、スプーンなどはもちろん、自動車やスマホの部品にもつ川手織り、多くの製品はめっきがないと完成できない、日本のモノづくり欠かせない大事な仕事です",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からお預かりした製品に対して、お客様のオーダー通りの仕様でめっき処理をする仕事です",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の洗浄からめっき加工までの作業が中心となります",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の一部のみに対してめっきする“部分めっき”加工の場合はマスキング処理を施すこともあります",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からお預かりした製品の受入検査や、めっき後の出荷検査のお仕事を中心に担当していただきます",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理課の仕事のひとつに製品の受け入れ検査と出荷前検査があります",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "めっきがされていた製品に対しては、また再度めっきを施すことが可能です",
+    "url": "https://www.takashu.co.jp/repair/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、戦後はホテル・レストランをはじめとする業務用金属製品",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "新・銀食器（ステンレス製、銀メッキ製品）のすべて",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "純銀製 （92.5％以上の純度の銀で作られた製品）",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（プラッター ・ 飾台 ・ ポット等） ステンレス製 （主に、18 − 8 ステンレス等の素材で作られた製品で、ステンレスのままの状態）",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "10、18 − 12、18 − 18 等超高級ステンレス製品も生産されております",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・純銀製品と同じくらいの品格があり、温かみのある製品になる",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（再度、製品の表面",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "メッキ厚としましては、業務用製品においてほとんど第３種 3.8 ミクロン（旧 JIS 規格）が使",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・刃部は非常に硬いために他の金属製品を傷つけてしまう恐れがあります",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "要するに、銀メッキ製品は空気に触れると変色するという性質を持ち、ステンレス製品は空気に",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、ヨーロッパ製品等の 20 〜",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "又、最近人気を呼んでいる抗菌製品のほとんどに銀が含まれていることでも銀のもつ殺菌力と、",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "粉末の製造、 粉末を応用した印刷加工処理、 それらの応用製品の販売を行っ ています",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/kenifine_a4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特に、戦後はホテル・レストランをはじめとする業務用金属製品",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "新・銀食器（ステンレス製、銀メッキ製品）のすべて",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "純銀製 （92.5％以上の純度の銀で作られた製品）",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（プラッター ・ 飾台 ・ ポット等） ステンレス製 （主に、18 − 8 ステンレス等の素材で作られた製品で、ステンレスのままの状態）",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "10、18 − 12、18 − 18 等超高級ステンレス製品も生産されております",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・純銀製品と同じくらいの品格があり、温かみのある製品になる",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（再度、製品の表面",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "メッキ厚としましては、業務用製品においてほとんど第３種 3.8 ミクロン（旧 JIS 規格）が使",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・刃部は非常に硬いために他の金属製品を傷つけてしまう恐れがあります",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "要するに、銀メッキ製品は空気に触れると変色するという性質を持ち、ステンレス製品は空気に",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、ヨーロッパ製品等の 20 〜",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "又、最近人気を呼んでいる抗菌製品のほとんどに銀が含まれていることでも銀のもつ殺菌力と、",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の材質、用途に合った表面処理を提案・実施・保証",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "水素水生成器、電解水生成器用や触媒用途の白金チタン電極も喜んで承ります！こちらの加工につきましては、200×500×900（㎜）の寸法内に収まるものが対象となります",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、チタン材の機械加工を得意とした協力企業も地場にございますので、電極の製造そのものにつきましても是非ご相談ください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄプリンター樹脂造形品へのめっきも可能です！",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "SLA（光造形）方式及び FDM （熱溶解積層法）方式で製作された３Ｄプリンター樹脂造形品へのめっきも対応出来ます",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター樹脂造形品への",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年６月に燕三条地場産業振興センター様と約２年間という期間トライ＆エラーを繰り返し共同で開発した３Ｄプリンター樹脂造形品へのめっき技術を特許出願致しました",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロン樹脂、アクリル樹脂、エポキシ樹脂、ポリエステル樹脂、etc.",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・ 透明樹脂塗装（クリアラッカー等）をコーティングする方法",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・ 透明樹脂塗装（クリアラッカー等）をコーティングする方法",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の材質、用途に合った表面処理を提案・実施・保証",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "quote": "また、材質の多様化に対応し、インコ材、ワスパー材、アルミ、ベリ銅、リン青銅、SUS316L、チタン等に対応し、マグネシウム等も開発中で有る",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "quote": "航空機・宇宙部品(インコネル・ベリ銅等)、工業部品(SUS・チタン等)、洋食器・器物(SUS・SS・銅)、テーブルウェア(アルミ・真鍮等)の表面処理",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "日本最高技術レベルの特注品まで行えるのが高秋化学の強みです",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "職人の手作業によるめっきは一品物や試作品にも最適です",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "職人の手作業によるめっきは一品物や試作品にも最適です",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットを得意としておりますので、ロット１個から承っております",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "H-IIIロケットのエンジン部品の精密めっきという",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "40年以上航空・宇宙・防衛産業で積み上げてきました経験と実績でお客様をサポートさせていただきます",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "AMS（Aerospace Material Specifications:航空宇宙材料規格)対応のめっきについてもご相談ください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "めっきを施したい素材、仕様、めっき種類、治具有無などでお時間を頂戴する場合もございますので、別途ご相談ください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "実績としてH-IIロケットの開発時から部品のめっきを手掛け、各種航空機用部品や精密部品等のめっきも行っています",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "また、精密部品のめっきも手がけ、H-II大型ロケットの部品や航空機部品等にもめっきを行っている",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "純国産大型ロケットH-II第1号機の打ち上げに貢献",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "JISQ9100航空・宇宙認証取得",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "めっきの用途は多岐にわたり、スプーンなどはもちろん、自動車やスマホの部品にもつ川手織り、多くの製品はめっきがないと完成できない、日本のモノづくり欠かせない大事な仕事です",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではホテル・レストラン・式場で使用される洋食器・コーヒーサーバーや金属タンブラー・アクセサリーなどへの見た目の美しさを付与する装飾めっきから、航空機やロケットのエンジン部品や精密部品などに耐磨耗・耐食性、電導性などの性能を向上させる機能めっきまで幅広く行っております",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・エンジンやロケット部品への機能めっき加工",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・ドアハンドルや医療機器部品への抗菌めっき加工",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "普通自動車免許(通勤用) (必須) AT限定可",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "前より航空・宇宙関連部品（ロケット部品）の貴金属メッキ並びにクロムメッキ等幅広く行っており",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "前より航空・宇宙関連部品（ロケット部品）の貴金属メッキ並びにクロムメッキ等幅広く行っており",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "航空機・宇宙部品(インコネル・ベリ銅等)、工業部品(SUS・チタン等)、洋食器・器物(SUS・SS・銅)、テーブルウェア(アルミ・真鍮等)の表面処理",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMS（Aerospace Material Specifications:航空宇宙材料規格)対応のめっきについてもご相談ください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高秋化学の本物の抗菌技術ケニファイン（超抗菌めっき、超抗菌粉末、それらの応用製品）で、菌、かび、ぬめりを解決しませんか？当社は20年以上ケニファインめっき加工を継続しており、日本国内で、もっとも実績があると自負しております",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄプリンター樹脂造形品へのめっきも可能です！",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "SLA（光造形）方式及び FDM （熱溶解積層法）方式で製作された３Ｄプリンター樹脂造形品へのめっきも対応出来ます",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "＊造形の条件によっては、トライ＆エラーが必要となる場合もございます",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、AMS対応のめっきもご相談ください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "AMS2410 銀めっき、AMS2403ニッケルめっき、AMS2406クロムめっき、etc.",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "（超抗菌めっき、超抗菌粉末、それらの応用製品）で、菌、かび、ぬめりを解決しませんか？",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター樹脂造形品への",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年６月に燕三条地場産業振興センター様と約２年間という期間トライ＆エラーを繰り返し共同で開発した３Ｄプリンター樹脂造形品へのめっき技術を特許出願致しました",
+    "url": "https://www.takashu.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は３Dプリンタにより生成された造形物に対し、めっき被膜を形成することにも成功し、積極的に新技術への取組・開発も行っております",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・３Dプリンター造形品へのめっき加工",
+    "url": "https://www.takashu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末の製造、 粉末を応用した印刷加工処理、 それらの応用製品の販売を行っ ています",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/kenifine_a4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "各種粉末の黒麹かび生育抑制濃度 （mg／ml）",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/kenifine_a4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "所定濃度の粉末を添加したものを1週",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/kenifine_a4.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "対応可能な日時もございますので、まずはお問い合わせフォームなどでお申し付けください",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「銀器再生専用問い合わせフォーム」よりご相談ください",
+    "url": "https://www.takashu.co.jp/repair/",
+    "pass": 1
+   },
+   {
+    "quote": "銀食器再生の御見積依頼・お問い合わせを24時間受付けております",
+    "url": "https://www.takashu.co.jp/repair/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail silver@takashu.co.jp",
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail silver@takashu.co.jp",
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホーム - 高秋化学 — H-IIIロケットのエンジン部品の精密めっきという 日本最高技術レベルの特注品まで行えるのが高秋化学の強みです。 高品質の装飾めっきが得意です なかでも当社では家庭用スプーンやフォーク等から高級ホテルの銀食器まで多数の実績があります。",
+    "url": "https://www.takashu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "商品 - 高秋化学 — Dec 9, 2025 · いつも高秋化学のブログをご覧いただき、誠にありがとうございます。 展示会出展担当でもあります代表の高橋です。 今年は例年よりも若干少なかったものの、弊社では毎年4～7か所ほどの展示会へ出展しております。 県外の展示会へ出展する …",
+    "url": "https://www.takashu.co.jp/category/product/",
+    "pass": 3
+   },
+   {
+    "quote": "高秋化学公式ストア — こちらでは高秋化学オリジナルの商品や超抗菌・抗カビ・抗ウィルスめっき技術・KENIFINE™を適用したオリジナル商品やステンレスの酸化被膜を強固にした酸化黒発色加工シェラカップ含めたアウトドア用品、さらに酸化黒発色...",
+    "url": "https://takashu.stores.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高秋化学の製品・サービス一覧｜イプロスものづくり — Feb 6, 2017 · スプーン、フォーク等の金属加工産地で有名な新潟県燕市にある高秋化学では、 製品の製作からめっき加工まで、幅広くご要望にお応えいたします。 どうぞお気軽にご相談ください。",
+    "url": "https://mono.ipros.com/company/detail/2056509/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・組織図｜ハイケム株式会社株式会社高秋化学 | 企業詳細情報 | 燕三条ものづくり企業ナビ株式会社高秋化学の会社概要・製品情報 | Metoree株式会社高秋化学 会社案内...金、銀、白金 (プラチナ)、ロジュウム、...株式会社高秋化学｜RO企業データバンク — ハイケム（HighChem)の基本情報（設立、資本金、役員等）および組織体制を掲載しています。 日中化学業界の懸け橋として成長を続ける当社の企業プロフィールをご覧いただけます。 会社概要 設備一覧 企業名 株式会社高秋化学 （タカシュウカガク） 企業概要・PR 製品の材質、用途に合った表面処理を提案・実施・保証。 ・めっき後の水素脆性の問題も早くから考え、熱処理炉も設置し、対応可能。 株式会社高秋化学は1931年に設立された新潟県燕市小池3654番地に本社が所在する会社です。 ニッケルめっき、メッキ加工、パラジウムめっ",
+    "url": "https://highchem.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高秋化学 | 企業詳細情報 | 燕三条ものづくり企業ナビ — 会社概要 設備一覧 企業名 株式会社高秋化学 （タカシュウカガク） 企業概要・PR 製品の材質、用途に合った表面処理を提案・実施・保証。 ・めっき後の水素脆性の問題も早くから考え、熱処理炉も設置し、対応可能。",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高秋化学の会社概要・製品情報 | Metoree株式会社高秋化学 会社案内...金、銀、白金 (プラチナ)、ロジュウム、...株式会社高秋化学｜RO企業データバンク — 株式会社高秋化学は1931年に設立された新潟県燕市小池3654番地に本社が所在する会社です。 ニッケルめっき、メッキ加工、パラジウムめっき等を取り扱っています。 株式会社高秋化学の基本情報や取り扱い製品などの情報を掲載中です ごあいさつ 「誠心誠意」－1931年 (昭和6年)創業以来、この言葉を 当社の社是としてまた教訓としてまいりました。 受注から納入まで常にご利用になられる皆様方の気持ちになって スタッフ一同、日夜努力致しております。 永年築きあげた伝統の技術と最新の設備によって作り出すメッキ製品 ... 会社の概要 1931年創業のめっき専門企業。 金属洋食器などの装飾めっきから、航空宇宙・防衛産業向けの精密",
+    "url": "https://metoree.com/companies/44342/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 高秋化学 — 業務内容 金・銀・ロジウム・パラジウム・白金等の貴金属めっき他。 創業以来、高級ホテル・レストランの銀食器等の銀めっきを中心に営業を行っている。 また、精密部品のめっきも手がけ、H-II大型ロケットの部品や航空機部品等にもめっきを行っている。",
+    "url": "https://www.takashu.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 高秋化学 — ※ご相談の場合は、できるだけ具体的にお願いします。 ドメイン指定受信されている場合は「@takashu.co.jp」からのメールを受け取れるようにしてください。 回答内容の一部または全部を転用したり、二次利用することはご遠慮ください。",
+    "url": "https://www.takashu.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - KENIFINE™｜高秋化学の高機能抗菌めっき技術 — 高秋化学の高機能抗菌めっき技術「KENIFINE™」 お問い合わせ",
+    "url": "https://www.takashu.co.jp/koukin/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 高秋化学公式ストア — 当ショップの 利用規約 および プライバシーポリシー 事業者からの返信はお客様専用チャットでご確認いただけます。 このチャットはSTORESが提供しており、適切な対応を支援するためにやりとり内容を解析しています。",
+    "url": "https://takashu.stores.jp/inquiry",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takashu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takashu.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takashu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takashu.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takashu.co.jp/repair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takashu.co.jp/download/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2026calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2027calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2025calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/2023/11/silver_plating.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/company.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/kenifine_a4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/pdf/silver_plating.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takashu.co.jp/wp2019/wp-content/uploads/koukin_plate.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kojundo.co.jp/solutions/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highchem.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuo-kagaku.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "高秋化学 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.takashu.co.jp/",
+    "https://www.takashu.co.jp/category/product/",
+    "https://www.kojundo.co.jp/solutions/small-lot/",
+    "https://takashu.stores.jp/",
+    "https://mono.ipros.com/company/detail/2056509/category/",
+    "https://mono.ipros.com/company/detail/2056509/catalog/",
+    "https://koushi-chem.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高秋化学 会社概要 事業内容",
+   "results": [
+    "https://www.takashu.co.jp/",
+    "https://highchem.co.jp/about/company/",
+    "https://webdb.tsjiba.or.jp/main/company/00000359/show",
+    "https://metoree.com/companies/44342/",
+    "https://www.takashu.co.jp/company/",
+    "http://www.takashu-jin.jp/company.html",
+    "https://news.teiichi.jp/company/7110001015995/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高秋化学 お問い合わせ メール",
+   "results": [
+    "https://www.takashu.co.jp/inquiry/",
+    "https://www.takashu.co.jp/koukin/contact/",
+    "https://www.chuo-kagaku.co.jp/inquiry/",
+    "https://www.takaakisyokai.co.jp/contact.html",
+    "https://takashu.stores.jp/inquiry",
+    "https://www.koshin-chem.co.jp/contact/",
+    "http://takashu-jin.jp/form.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 高秋化学",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 高秋化学",
+   "results": [
+    "https://x.com/YongQuan/status/2113655184295354713",
+    "https://x.com/GaoQiuz",
+    "https://x.com/Doge9880/status/2122208041395273831",
+    "https://x.com/polystyrene7",
+    "https://x.com/naive_prince/status/2127561333076086991",
+    "https://x.com/1031kentakai",
+    "https://x.com/XUEQIUxka/status/2106976677079531638"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 高秋化学",
+   "results": [
+    "https://cn.linkedin.com/in/秋英-高-761396a4",
+    "https://www.linkedin.com/pub/dir/秋英/高",
+    "https://www.linkedin.com/pub/dir/Qiuxia/Gao",
+    "https://tw.linkedin.com/in/靖秋-社區副院長-高靖秋-萬芳-77401160",
+    "https://jp.linkedin.com/in/保-高元-9b37681b4",
+    "https://jp.linkedin.com/in/碧-秋泉-200b641aa",
+    "https://cn.linkedin.com/in/秋英-高-30bb98a5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 高秋化学",
+   "results": [
+    "https://www.facebook.com/gao.qiu.ting.2025/",
+    "https://www.facebook.com/gao.qiu.min/",
+    "https://www.facebook.com/gao.quan.qiu/",
+    "https://www.facebook.com/gao.qiu.mei.879130/",
+    "https://business.facebook.com/groups/143570895750107/",
+    "https://business.facebook.com/groups/889870008312139/",
+    "https://www.facebook.com/gao.marconi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高秋化学 note 社長",
+   "results": [
+    "https://www.takashu.co.jp/message/",
+    "https://compalyze.co.jp/company/7110001015995",
+    "https://snns.tama.ac.jp/?p=465",
+    "https://www.city.tsubame.niigata.jp/soshiki/kikaku_zaisei/2/26/ninteikigyoushoukai/20259.html",
+    "https://sites.google.com/tama.ac.jp/ies/インタビュー/株式会社高秋化学",
+    "https://www.takashu.co.jp/news/766/",
+    "https://www.youtube.com/watch?v=WuRNsqj1UHA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高秋化学 X 投稿",
+   "results": [
+    "https://www.takashu.co.jp/category/news/",
+    "https://www.takashu.co.jp/message/",
+    "https://x.com/mosorikagaku/status/2107456301278417033",
+    "https://x.com/nyushikagaku",
+    "http://www.highchem.com.cn/",
+    "https://www.imaibj.cn/talent/details/0111503238",
+    "https://ipe.cas.cn/sourcedb/zw/zjrc/yjy/202105/t20210511_6012380.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,822 @@
+{
+ "name": "Cloudchipr",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜未接触",
+ "researched_at": "2026-12-01T06:36:36.676594+00:00",
+ "official_url": "https://cloudchipr.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Cloudchipr | The #1 Actionable FinOps Platform",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr speaks the language of engineering, finance, and leadership, delivering value across your entire organization.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get visibility and control by consolidating cloud costs from all cloud providers into one platform.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how engineering, finance, and leadership teams use Cloudchipr to cut cloud and AI waste, improve forecasting, and drive business value.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "with Cloudchipr’s visibility, anomaly detection, automation, and FinOps AI agents.”",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceTitan Unlocks Six-Figure Cloud Savings with Cloudchipr",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr has been a game-changer for us. Their platform helped us cut cloud costs by 60%, while their DevOps team seamlessly migrated our workload to the cloud and ensured 99.99% uptime.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How CodeSignal saved 60% in cloud costs and achieved 99.9% uptime with Cloudchipr",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr helped us cut our cloud costs by 40%. We set up automated workflows that continuously scanned our environment and cleaned up orphaned resources every day, saving us both time and money.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Digital.ai Reduced AWS Costs by up to 40% by Eliminating Idle Resources with Cloudchipr",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finch knows your product, your teams, and your numbers, and follows through until the job is done.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One hire. 25+ providers.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every cloud, tool, and AI provider connects to Cloudchipr with least-privilege access. Finch reads them all.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Teams Trust Cloudchipr",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Teams using Cloudchipr to manage cloud and AI costs see measurable results.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security and compliance",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". We run several automation workflows that continuously scan our dev and sandbox accounts, cleaning up idle resources and helping us prevent future waste.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr's automation workflows saved us",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr found legacy resources that were costing us a significant amount of money every day. Now, we use it as a background service to ensure we only pay for what we actually use across all clouds.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr meets enterprise-grade security compliance requirements to ensure the confidentiality, integrity, and availability of your data.",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of data Cloudchipr collects from my cloud?",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How much does Cloudchipr cost?",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How do I reach Cloudchipr if I have a question?",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How do I know if I can trust Cloudchipr?",
+    "url": "https://cloudchipr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Studies - Blog | Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How an Enterprise AI Learning Platform Reached 99.99% Uptime and Cut Cloud Costs ~60% (CNCF Case Study)",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceTitan Unlocks Six-Figure Cloud Savings with Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Bardeen Reduced AWS Costs by 30% with Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Activeloop Cut AWS Costs by 50% with Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Digital.ai Reduced AWS Costs by up to 40% by Eliminating Idle Resources with Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How CodeSignal saved 60% in cloud costs and achieved 99.9% uptime with Cloudchipr",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See, track, and predict costs in real-time",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade security compliance",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing that adapts to your cloud needs",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every Cloudchipr plan is quoted for the environment you run. Book a demo, see the product on your use case, and get a quote you can take to finance.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Why Teams Trust Cloudchipr",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Teams using Cloudchipr to manage cloud and AI costs see measurable results.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security and compliance",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": ". We run several automation workflows that continuously scan our dev and sandbox accounts, cleaning up idle resources and helping us prevent future waste.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr's automation workflows saved us",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr found legacy resources that were costing us a significant amount of money every day. Now, we use it as a background service to ensure we only pay for what we actually use across all clouds.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr has been a game-changer for us. Their platform helped us cut cloud costs by 60%, while their DevOps team seamlessly migrated our workload to the cloud and ensured 99.99% uptime.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr helped us cut our cloud costs by 40%. We set up automated workflows that continuously scanned our environment and cleaned up orphaned resources every day, saving us both time and money.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cloudchipr meets enterprise-grade security compliance requirements to ensure the confidentiality, integrity, and availability of your data.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your cloud accounts to your dedicated Cloudchipr account using an IAM role. This method - recommended by AWS as a best practice - allows Cloudchipr to securely and periodically collect data on your cloud resources and generate tailored recommendations.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of data Cloudchipr collects from my cloud?",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We never have access or collect any sensitive data from your cloud. We collect only resource usage metrics and resource identifiers from your CloudAPI. Cloudchipr will never be able or try to gain access to your sensitive data.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "You can start by signing up for a free trial. Our software will then guide you through a simple process of connecting your cloud accounts, we’ll bring complete high level visualization and detailed view of your usage and saving opportunities. You can now start saving with Cloudchipr every day and be sure that you’ll not pay for idle resources ever again.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How much does Cloudchipr cost?",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How do I reach Cloudchipr if I have a question?",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Join our slack community or just email us at support@cloudchipr.com and we will get back to you with an answer as soon as possible. For our Enterprise customers we have dedicated cloud engineers who are available to chat anytime.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How do I know if I can trust Cloudchipr?",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your accounts in minutes and start saving with Cloudchipr. No credit card required.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceTitan Unlocks Six-Figure Cloud Savings with Cloudchipr",
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Per - team, product and business unit cost attribution.",
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "With Cloudchipr, we can see exactly where every dollar is going and break it down by team, product, or business unit. Our engineers quickly linked costs to the products they manage and applied several hundred thousand dollars in savings opportunities for the year 2024.",
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Teams now use actual spend data to decide where to invest or scale back. Finance stopped spending hours each month reconciling bills - Cloudchipr’s reports give them the numbers they need in minutes. And our leadership team can instantly see what it would cost to launch a new product or expand into a new market",
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "With Cloudchipr, we got the tools and support we needed to stay on top of our cloud costs and consistently meet our quarterly targets.",
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "How an Enterprise AI Learning Platform Reached 99.99% Uptime and Cut Cloud Costs ~60% (CNCF Case Study)",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Join our slack community or just email us at support@cloudchipr.com and we will get back to you with an answer as soon as possible. For our Enterprise customers we have dedicated cloud engineers who are available to chat anytime.",
+    "url": "https://cloudchipr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Join our slack community or just email us at support@cloudchipr.com and we will get back to you with an answer as soon as possible. For our Enterprise customers we have dedicated cloud engineers who are available to chat anytime.",
+    "url": "https://cloudchipr.com/book-a-demo",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cloudchipr | The #1 Actionable FinOps Platform — Cloudchipr | The #1 Actionable FinOps Platform Cloudchipr https://cloudchipr.com",
+    "url": "https://cloudchipr.com/",
+    "pass": 3
+   },
+   {
+    "quote": "For Leadership - Cloudchipr — For Leadership - Cloudchipr Cloudchipr https://cloudchipr.com > leadership",
+    "url": "https://cloudchipr.com/leadership",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr - LinkedIn — Cloudchipr - LinkedIn LinkedIn https://www.linkedin.com > cloudchipr",
+    "url": "https://www.linkedin.com/company/cloudchipr",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr Client | CNCF — Cloudchipr Client | CNCF Cloud Native Computing Foundation https://www.cncf.io > cloudchipr-client",
+    "url": "https://www.cncf.io/case-studies/cloudchipr-client/",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr : The #1 Actionable FinOps Platform - Y Combinator — Cloudchipr : The #1 Actionable FinOps Platform - Y Combinator Y Combinator https://www.ycombinator.com > clou...",
+    "url": "https://www.ycombinator.com/companies/cloudchipr",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Blog - Cloudchipr — Case Studies - Blog - Cloudchipr Cloudchipr https://cloudchipr.com > case-studies",
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr - Crunchbase Company Profile & Funding — Cloudchipr - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > cloudc...",
+    "url": "https://www.crunchbase.com/organization/cloudchipr",
+    "pass": 3
+   },
+   {
+    "quote": "CloudChipr - 2026 Company Profile & Team - Tracxn — CloudChipr - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/cloudchipr/__JdlHVpXrsOEYbO3szKk9MEF1YSC_gR62QKEr8-yhWZw",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr - Valuation, Funding & Investors - PitchBook — Cloudchipr - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/510174-01",
+    "pass": 3
+   },
+   {
+    "quote": "Cloudchipr Revenue 2023: $1.4M Est. - GetLatka — Cloudchipr Revenue 2023: $1.4M Est. - GetLatka GetLatka https://getlatka.com > cloudchipr",
+    "url": "https://getlatka.com/companies/cloudchipr.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cloudchipr Inc - X Cloudchipr Inc - X X https://x.com > cloudchipr",
+    "url": "https://x.com/cloudchipr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cloudchipr - LinkedIn Cloudchipr - LinkedIn LinkedIn https://www.linkedin.com > cloudchipr",
+    "url": "https://www.linkedin.com/company/cloudchipr",
+    "pass": 3
+   },
+   {
+    "quote": "Ash from Cloudchipr - LinkedIn Ash from Cloudchipr - LinkedIn LinkedIn https://www.linkedin.com > ashotayv...",
+    "url": "https://www.linkedin.com/in/ashotayvazyan",
+    "pass": 3
+   },
+   {
+    "quote": "Suren Marashlyan – Co-Founder at Cloudchipr (YC W23) Suren Marashlyan – Co-Founder at Cloudchipr (YC W23) LinkedIn https://de.linkedin.com > surenmarash...",
+    "url": "https://de.linkedin.com/in/surenmarashlyan",
+    "pass": 3
+   },
+   {
+    "quote": "Artash Sahakyan - Devops Engineer/SRE at Cloudchipr Artash Sahakyan - Devops Engineer/SRE at Cloudchipr LinkedIn Armenia https://am.linkedin.com > artashes-sah...",
+    "url": "https://am.linkedin.com/in/artashes-sahakyan",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cloudchipr.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudchipr.com/tags/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudchipr.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudchipr.com/blog/servicetitan-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudchipr.com/book-a-demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://d1.awsstatic.com/institute/Cloud-for-Healthcare-Japanese.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://qiita.com/gtrekter/items/77ccb02344143f8f42a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/ja-jp/aws",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=LKG33PtqFPM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cloudnavi.co.jp/about/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudpack.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cwis.jp/partner/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cybernet.co.jp/itasset/service/partner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/cloudchipr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cncf.io/case-studies/cloudchipr-client/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.42-q.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cloudchipr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cloudchipr/__JdlHVpXrsOEYbO3szKk9MEF1YSC_gR62QKEr8-yhWZw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/510174-01",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cloudchipr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cloudchipr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ashotayvazyan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/surenmarashlyan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://am.linkedin.com/in/artashes-sahakyan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cloudchipr",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cloudchipr 日本 導入",
+   "results": [
+    "https://d1.awsstatic.com/institute/Cloud-for-Healthcare-Japanese.pdf",
+    "https://qiita.com/gtrekter/items/77ccb02344143f8f42a3",
+    "https://www.hcltech.com/ja-jp/aws",
+    "https://www.youtube.com/watch?v=LKG33PtqFPM",
+    "https://cloudpack.jp/service/aws/construction.html",
+    "https://aws.amazon.com/jp/hybrid/",
+    "https://cloudassist.jp/case/",
+    "https://global.fujitsu/ja-JP/offering/cloud-platform-services",
+    "https://peaky.co.jp/cloudchipr/",
+    "https://marketplace.microsoft.com/ja-jp/product/cloudchipr.cloudchipr?tab=Overview"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Cloudchipr 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://cloudnavi.co.jp/about/partners",
+    "https://cloudpack.jp/",
+    "https://cwis.jp/partner/",
+    "https://www.cybernet.co.jp/itasset/service/partner.html",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://www.souken.co.jp/products/authorized-distributor/",
+    "https://www.google.com/partners/agency?id=4746045464",
+    "https://www.cscloud.co.jp/news/press/201804101236/",
+    "https://www.iret.co.jp/news/20180912.html",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cloudchipr Japan",
+   "results": [
+    "https://cloudchipr.com/",
+    "https://cloudchipr.com/leadership",
+    "https://www.linkedin.com/company/cloudchipr",
+    "https://www.cncf.io/case-studies/cloudchipr-client/",
+    "https://www.ycombinator.com/companies/cloudchipr",
+    "https://www.finops.org/members/cloudchipr/",
+    "https://cloudchipr.com/engineers",
+    "https://www.youtube.com/@cloudchipr",
+    "https://x.com/cloudchipr",
+    "https://marketplace.microsoft.com/ja-jp/product/cloudchipr.cloudchipr?tab=Overview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Cloudchipr manufacturing customer case study",
+   "results": [
+    "https://cloudchipr.com/tags/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.42-q.com/resources/case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://pages.awscloud.com/rs/112-TZM-766/images/01_Manufacturing%20Symposium_Cloud%20for%20Manufacturing.pdf?version=0",
+    "https://c3.ai/customers",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://kt.team/cases/manufacturing",
+    "https://aws.amazon.com/manufacturing/case-studies/",
+    "https://www.casestudies.com/company/cloudchipr"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Cloudchipr white label OR reseller OR partner program",
+   "results": [
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.quora.com/What-are-the-best-Cloud-Reseller-partner-programs",
+    "https://www.youtube.com/watch?v=AMYjabw_oEA",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Cloudchipr founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/cloudchipr",
+    "https://tracxn.com/d/companies/cloudchipr/__JdlHVpXrsOEYbO3szKk9MEF1YSC_gR62QKEr8-yhWZw",
+    "https://cloudchipr.com/leadership",
+    "https://pitchbook.com/profiles/company/510174-01",
+    "https://getlatka.com/companies/cloudchipr.com",
+    "https://www.smartgate.vc/post/smartgatevc-invests-in-cloudchipr",
+    "https://www.linkedin.com/in/ashotayvazyan",
+    "https://cloudchipr.com/",
+    "https://epoch.ai/data/ai-companies",
+    "https://prospeo.io/c/cloudchipr-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Cloudchipr",
+   "results": [
+    "https://note.com/it_tech_trends/n/n7c7c31f43045",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/scra/n/n131c22e34311?hl=en",
+    "https://note.com/tag/秋冬ファッション",
+    "https://note.com/ss_writer/n/n6ce866b3e363?hl=en",
+    "https://note.com/umaki11/n/nb7ff8f18d4fd?hl=en",
+    "https://note.com/chip_agri/n/n85e084b47cd1?hl=en",
+    "https://note.com/misty26222/n/n0f3c09d656da?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Cloudchipr",
+   "results": [
+    "https://x.com/cloudchipr",
+    "https://x.com/",
+    "https://x.com/cloudchipindia",
+    "https://help.x.com/en",
+    "https://x.com/CloudChiptune",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/flyingcloudchip",
+    "https://x.com/cloud11665"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Cloudchipr",
+   "results": [
+    "https://www.linkedin.com/company/cloudchipr",
+    "https://www.linkedin.com/in/ashotayvazyan",
+    "https://de.linkedin.com/in/surenmarashlyan",
+    "https://am.linkedin.com/in/artashes-sahakyan",
+    "https://de.linkedin.com/in/sardaryan",
+    "https://www.linkedin.com/in/taron-hovsepyan-00013",
+    "https://www.linkedin.com/posts/ashotayvazyan_book-a-demo-cloudchipr-activity-7306340005067513856-CSBm",
+    "https://am.linkedin.com/in/mikayel-ayvazyan",
+    "https://am.linkedin.com/in/nora-arakelyan",
+    "https://in.linkedin.com/company/cloudchip-io"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com Cloudchipr",
+   "results": [
+    "https://www.facebook.com/DataPointArmenia/",
+    "https://www.facebook.com/MSFTBayArea/videos/meet-padma-parthasarathy/352899540079824/",
+    "https://www.facebook.com/entranstech/videos/tag-that-reel-addict-in-your-officecorporate-life-office-culture-office-food-cor/1451528296418919/",
+    "https://www.facebook.com/gyumri.gtech/posts/%D5%B4%D5%A1%D6%80%D5%AB%D5%A1%D5%B6%D5%A1-%D5%B0%D5%A1%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%B5%D5%A1%D5%B6%D5%B6-%D5%A7-%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6%D5%B8%D6%82%D5%B4-javascript-react-js-%D5%A4%D5%A1%D5%BD%D5%A8%D5%B6%D5%A9%D5%A1%D6%81%D5%AB-%D5%B4%D5%A1%D5%BD%D5%B6%D5%A1%D5%AF%D5%AB%D6%81%D5%B6%D5%A5%D6%80%D5%AB%D6%81-%D5%B4/710609874410689/",
+    "https://www.facebook.com/tripleSvc/",
+    "https://www.facebook.com/buildplusrecruitment/videos/%E6%97%A5%E6%9C%AC%E3%81%AEit%E4%BC%81%E6%A5%AD%E3%81%AF%E7%A2%BA%E5%AE%9F%E3%81%AB%E5%A4%89%E5%8C%96%E3%82%92%E9%81%82%E3%81%92%E3%81%A6%E3%81%84%E3%82%8B-linkx-inc%E3%81%AEceomohamed-osamnia-phd-%E3%81%8C%E6%97%A5%E6%9C%AC%E3%81%AEit%E4%BC%81%E6%A5%AD%E3%81%8C%E6%8A%B1%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E8%AA%B2%E9%A1%8C%E3%81%9D%E3%81%97%E3%81%A6%E3%81%9D%E3%82%8C%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6%E3%81%AE%E5%AF%BE/712669440665211/",
+    "https://www.facebook.com/alphajobsai/posts/junior-front-end-developer-limassol/2277280345774546/",
+    "https://www.facebook.com/preciofishbonesweden/videos/de-flesta-vet-att-ai-kan-g%C3%B6ra-saker-f%C3%A4rre-vet-vad-det-faktiskt-kan-g%C3%B6ra-f%C3%B6r-dem/1500331921653176/",
+    "https://www.facebook.com/100090309157669/videos/%D5%AB%D5%B7%D5%AC%D5%AB-%D6%84%D5%B5%D5%B8%D6%82%D6%86%D5%A9%D5%A1-%D5%BA%D5%A1%D5%BF%D6%80%D5%A1%D5%BD%D5%BF%D5%A5%D5%AC%D5%B8%D6%82-%D6%86%D5%B8%D6%80%D5%B4%D5%A1/1072352590558910/",
+    "https://www.facebook.com/cloudchipr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cloudchipr note 社長",
+   "results": [
+    "https://note.com/cloudcircus/n/n3db78c631ab1",
+    "https://note.com/cloudcircus",
+    "https://www.youtube.com/watch?v=o4wCXZxfO7M",
+    "https://blog.cscloud.co.jp/n/nb2a7b5957ac4",
+    "https://note.com/hitoritonananin",
+    "https://note.com/keokeo/n/n48e6bd986b15",
+    "https://note.com/startup_now0708/n/n272975af7dc4",
+    "https://note.com/kuro_shacho",
+    "https://www.wafcharm.com/jp/casestudy/note/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cloudchipr X 投稿",
+   "results": [
+    "https://cloudchipr.com/security",
+    "https://x.com/cloudchipr",
+    "https://cloudchipr.com/collaboration",
+    "https://glama.ai/mcp/servers/0xhijo/mcp_twitter?locale=ja-JP",
+    "https://zenn.dev/nakurei/articles/cloudflare-workers-rss-summary-x-post",
+    "https://x.com/hashtag/cloud",
+    "https://note.com/shotovim/n/nc446b6a455c0",
+    "https://post-mesh.com/articles/claude-app-x-posting",
+    "https://k-tai.watch.impress.co.jp/docs/news/2078522.html",
+    "https://cloudchipr.com/blog"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

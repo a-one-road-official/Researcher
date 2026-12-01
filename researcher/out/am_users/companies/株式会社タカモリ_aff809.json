@@ -1,0 +1,933 @@
+{
+ "name": "株式会社タカモリ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:11:16.258217+00:00",
+ "official_url": "https://www.takamori-co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　原　直昭",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "原　直昭",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒399-3202長野県下伊那郡豊丘村神稲3250番地 TEL 0265-35-3101　FAX 0265-35-6113",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "399-3202長野県下伊那郡豊丘村神稲３２５０番地",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "label": "本社以外の事業所",
+    "value": "海外拠点（TAKAMORI SINGAPORE PTE.LTD、PT.TAKAMORI INDONESIA、TAKAMORI (HK)CO.,LTD、TAKAMORI CHINA METAL FACTORY）",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密プレス金型設計・製作 精密プレス打抜き絞り加工、試作",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "■精密プレス金型設計・製作■精密プレス打抜き絞り加工、試作",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "海外拠点",
+    "value": "TAKAMORI (HK)CO.,LTD TAKAMORI DONGGUAN CO.,LTD TAKAMORI SHAOGUAN CO.,LTD KOMATSU PRECISION (CHANGSHU) CO.,LTD",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "24人",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "最短3日で製品サンプル（接着積層によるワイヤーカット品）を納入可能",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また、量産品に近い順送金型による製品サンプルについても最短で納入いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "切削による製 品製作および金型による製品の製作、追加工、シャフト製作、バ－リング等の強度検討など承ります",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "・顧客ニーズ・要求事項を明確にし、生産前に社内展開することにより納入製品のＱＣＤの向上を図ります",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は、1959年7月の設立以来、OA機器、家電製品、自動車などの分野において、同社独自に開発した精密プレス金型設計（製図）制作、プレス加工、精密治工具加工を主体に業務を拡大し、精度の高い技術を確実に蓄積してきました",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発・製品企画(食品・消費財・日用品・その他)",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "製品企画・プロジェクトマネジメント(ものづくり系)",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "顧客精密部品の試作から、多品種",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "接着積層品のワイヤーカットから試作型、パイロット生産、試作量産、量産についてモーターコアの絶縁塗装含めアニール処理等二次処理についても対応しています",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作開発から量産化まで対応いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工、積層カシメ、絞り加工等の量産金型や試作金型も確かな技術で対応いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "回転積層の試作型等の専用モジュ－ル型についても数種類の対応が可能で安価な試作品をご提供いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また、モーターコアやローターコア、積層品の試作型による小ロット生産も可能です",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "モ－タの試作に欠かせない絞りによるローターケ－ス（ヨ－ク）の金型試作、切削及びへら絞りによる加工も可能",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "・総抜き単発金型 ・小ロットに対応した積層コア類の簡易順送金型",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の強みは、精密金型技術を基盤とした試作対応力と量産対応力にあります",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "特にモーターコア分野を中心に、接着積層やモジュール型など新工法にも注力し、独自技術を特許として保有しながら、試作から量産まで一貫して対応できる体制を整えております",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も当社は、業務の標準化と見える化、人材育成を徹底し、試作であっても再現性のある品質を実現できる組織づくりを進めてまいります",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス打抜き絞り加工、試作",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "車、EV車両に使用されるような高効率モーターの設計等を行う企業様から、試作の依頼にこたえる同社で、試作品の加工に関わる業務をお任せいたします",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "■ワイヤ放電加工機を使用し、お客様から依頼された試作品の加工を行います",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "(3)完成した試作品の加工精度を確認",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "・顧客のニーズに対応した精密部品の試作から、多品種少量生産に対応",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "→接着積層品のワイヤーカットから試作型、パイロット生産、試作量産、量産についてモーターコアの絶縁塗装含めアニール処理等二次処理についても対応しています",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "また、試作開発から量産化まで一貫した対応も行っています",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレス打抜き絞り加工、試作",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プレス金型設計・製作■精密プレス打抜き絞り加工、試作",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【製造職/WEカット加工】最先端の特許技術に関われる！/転勤無/借上社宅 仕事の内容 【概要】精密金型の設計～製造までを一貫して行う当社で、WEカット加工による試作品の加工に関わる業務をお任せいたします",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "【特徴】■当ポジションでは、量産品ではなく、試作品の製造に携わっていただきます",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "■また、モーターの試作品だけでなく、将来的には金型の製造にも注力したいと考えており、技術者としての成長の機会もあります",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "【期待】現在、要素技術設計の担当者が1名おり、試作等で作業を行うものが2名在籍",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【製造職】最先端の特許技術に関われる！/転勤無/借上社宅/UIJターン歓迎 仕事の内容 【概要】精密金型の設計～製造までを一貫して行う当社で、試作品の加工に関わる業務をお任せいたします",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "【詳細】■ワイヤ放電加工やプレス加工により、お客様からご依頼いただいた試作品の加工を行います",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作品を加工するステップは【(1)CADで図面を引き、加工プログラムを生成(2)部材を加工機に取り付ける(3)完成した試作品の加工精度を確認】です",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金属プレス加工、積層カシメ、絞り加工等の量産金型や試作金型も確かな技術で対応いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また、量産品に近い順送金型による製品サンプルについても最短で納入いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "モ－タの試作に欠かせない絞りによるローターケ－ス（ヨ－ク）の金型試作、切削及びへら絞りによる加工も可能",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "タカモリは金属プレスによる積層・絞り・曲げ金型及び加工部品の コスト削減、短納期化新規開発支援サービスをご提案します",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "切削による製 品製作および金型による製品の製作、追加工、シャフト製作、バ－リング等の強度検討など承ります",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の仕様に合わせてて、メンテ方法等も考慮した金型構成に対応いたします",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "・モ－タコアの積層カシメ順送金型 ・絞り順送金型 ・多種曲げ順送金型",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "・総抜き単発金型 ・小ロットに対応した積層コア類の簡易順送金型",
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1959年の創業以来、精密プレス金型の設計・製作、ならびに精密プレス加工を通じて、ものづくりの基盤を支えてまいりました",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の強みは、精密金型技術を基盤とした試作対応力と量産対応力にあります",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加 工、金型、治工具類製作開始",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型工場新設（第5工場）",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "薄板磁性材料の接着積層金型を構築、量産化 中国 二拠点目の韶関工場生産開始",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、精密プレス加工および精密プレス金型設計製作を柱とする事業を展開していることを踏まえ、環境問題に積極的に取り組むことを社会的責任の一つとして認識し、環境との調和に配慮した事業活動を推進します",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "○営業 ○金型技術者 ○プレス技術者 ○NC加工技術者",
+    "url": "https://www.takamori-co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計から制作、プレス加工まで一貫製造で対応するプロフェッショナル企業",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、1959年7月の設立以来、OA機器、家電製品、自動車などの分野において、同社独自に開発した精密プレス金型設計（製図）制作、プレス加工、精密治工具加工を主体に業務を拡大し、精度の高い技術を確実に蓄積してきました",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計から製作、プレス加工まで一貫製造で対応するプロフェッショナル企業",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "【長野】金型製作の技術営業（豊丘村）※ポテンシャル",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プレス金型設計・製作■精密プレス打抜き絞り加工、試作",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【品質管理責任者】転勤無/最先端技術を持つ会社/残業月15H 仕事の内容 【概要】精密金型の設計～製造までを一貫して行う当社で、品質管理部門の責任者として、品質管理・保証業務・品質保証体系の構築を担当していただきます",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【製造職/WEカット加工】最先端の特許技術に関われる！/転勤無/借上社宅 仕事の内容 【概要】精密金型の設計～製造までを一貫して行う当社で、WEカット加工による試作品の加工に関わる業務をお任せいたします",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界のお客様が多く、高効率モーターの開発に関わる案件を多くいただいており、最先端技術に携われる機会があります",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "■また、モーターの試作品だけでなく、将来的には金型の製造にも注力したいと考えており、技術者としての成長の機会もあります",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "豊丘村【金型設計】ベテラン歓迎/精密プレス金型/特許技術有/UIJターン歓迎 金型設計",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【金型設計】ベテラン歓迎/精密プレス金型/特許技術有/UIJターン歓迎 仕事の内容 当社金型設計職として、金型の設計、メンテナンス業務等をお任せいたします",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の採用予定者には、この実務担当者の金型設計に対する技術力向上ができるよう、基礎的な技術指導を担っていただける方を採用したいと考えております",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 豊丘村【金型設計】ベテラン歓迎/精密プレス金型/特許技術有/UIJターン歓迎",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社タカモリ 求人名 豊丘村【製造職】最先端の特許技術に関われる！/転勤無/借上社宅/UIJターン歓迎 仕事の内容 【概要】精密金型の設計～製造までを一貫して行う当社で、試作品の加工に関わる業務をお任せいたします",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂成型工場を増設（第4工場）、社名を現会社名に変更",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "TAKAMORI (HK)CO.,LTD",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TAKAMORI DONGGUAN CO.,LTD",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TAKAMORI SHAOGUAN CO.,LTD",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TAKAMORI DONGGUAN COMPANY LIMITED",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TAKAMORI SHAOGUAN COMPANY LIMITED",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TAKAMORI SINGAPORE PTE.LTD設立 PT.TAKAMORI INDONESIA設立",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：info@takamori-co.net",
+    "url": "https://www.takamori-co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "海外拠点（TAKAMORI SINGAPORE PTE.LTD、PT.TAKAMORI INDONESIA、TAKAMORI (HK)CO.,LTD、TAKAMORI CHINA METAL FACTORY）",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.takamori-co.jp/",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "履歴書と職務経歴書をメールまたは郵送でお送りください",
+    "url": "https://www.takamori-co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：info@takamori-co.net",
+    "url": "https://www.takamori-co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "[contact-form-7 404 \"Not Found\"]",
+    "url": "https://takamori-web.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - 株式会社タカモリ — 会社情報 - 株式会社タカモリ 株式会社タカモリ https://www.takamori-co.jp > company",
+    "url": "https://www.takamori-co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社タカモリ ｜【長野】製造加工職（豊丘村）の求人 情報 — 株式 会社タカモリ ｜【長野】製造加工職（豊丘村）の求人 情報 workport.co.jp https://www.workport.co.jp > 求人一覧",
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社タカモリ の中途採用・転職・求人 情報 — 株式 会社タカモリ の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/g4081/",
+    "pass": 3
+   },
+   {
+    "quote": "タカモリ | 企業 情報 | イプロスものづくり — タカモリ | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2083230/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社タカモリ - 全国企業データベース — 株式 会社タカモリ - 全国企業データベース 全国企業データベース https://companydata.tsujigawa.com > company2",
+    "url": "https://companydata.tsujigawa.com/company2/6100001023067/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社タカモリ — お問い合わせ - 株式会社タカモリ 株式会社タカモリ https://www.takamori-co.jp > contact",
+    "url": "https://www.takamori-co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 学生衣料 タカモリ — お問い合わせ | 学生衣料 タカモリ 学生衣料 タカモリ https://gakuseiiryoutakamori.com > contact",
+    "url": "https://gakuseiiryoutakamori.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 タカモリ — お問い合わせ | 株式会社 タカモリ takamori-web.co.jp https://takamori-web.co.jp > contact",
+    "url": "https://takamori-web.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜有限会社 タカモリ 製作所｜茨城県水戸市の金属 ... — お問い合わせ ｜有限会社 タカモリ 製作所｜茨城県水戸市の金属 ... 有限会社タカモリ製作所 https://takamori-seisakusyo.com > ホーム > お問い合わせ",
+    "url": "https://takamori-seisakusyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "各種 お問い合わせ - 株式会社NGNタカモリ — 各種 お問い合わせ - 株式会社NGNタカモリ takamori.d2.r-cms.jp http://takamori.d2.r-cms.jp > inquiry_list",
+    "url": "http://takamori.d2.r-cms.jp/inquiry_list/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "金属材料の無料相談室｜ タカモリ - note 金属材料の無料相談室｜ タカモリ - note note https://note.com > 科学・テクノロジー > 金属・鉱学",
+    "url": "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "pass": 3
+   },
+   {
+    "quote": "「金属材料の無料相談室」の開設｜ タカモリ - note 「金属材料の無料相談室」の開設｜ タカモリ - note note https://note.com > 科学・テクノロジー > 金属・鉱学",
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "pass": 3
+   },
+   {
+    "quote": "心の問題の解決策｜ タカモリ - note 心の問題の解決策｜ タカモリ - note note https://note.com > タカモリ",
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "材料選定・熱処理・接合・損傷・トラブル原因と対策などについて、",
+    "url": "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "pass": 3
+   },
+   {
+    "quote": "材料選定・熱処理・溶接・割れ・腐食などを無料で相談。金属以外の疑問・トラブルもご相談ください。",
+    "url": "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "pass": 3
+   },
+   {
+    "quote": "metal-chiebukuro-si.cuwelding.chatgpt.site",
+    "url": "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "pass": 3
+   },
+   {
+    "quote": "金属材料に関する疑問やトラブルについて相談・質問を受け付けるサイトを作りました。",
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "pass": 3
+   },
+   {
+    "quote": "この「金属材料の無料相談室」には、相談者が質問を書くページと回答者が質問に回答するページを設けました。",
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "pass": 3
+   },
+   {
+    "quote": "そして、相談者の質問は回答者だけに表示され、回答者の回答は相談者だけに表示されるよう設計しました。",
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "pass": 3
+   },
+   {
+    "quote": "金属材料のことで相談したい人はここからお入りください。",
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "pass": 3
+   },
+   {
+    "quote": "解決策は、ただ、ストレス、不安、恐怖、苦痛などをそのまま耐え忍んで、心を今するべきことに向かわせ、自分を顧みないで、ひたすら生活の目的に向かって、邁進することです。",
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "pass": 3
+   },
+   {
+    "quote": "このようにして、はじめて、ストレス、不安、恐怖、苦痛などから解放されるのです。",
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "pass": 3
+   },
+   {
+    "quote": "メルカリ、メルカリShops、ヤフオクなどで入手できます。",
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "pass": 3
+   },
+   {
+    "quote": "「あるがままの世界」著者：宇佐晋一・木下勇作",
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "新星 タカモリ (@tak_shinsei) / X 新星 タカモリ (@tak_shinsei) / X X https://x.com > tak_shinsei",
+    "url": "https://x.com/tak_shinsei",
+    "pass": 3
+   },
+   {
+    "quote": "タカモリ (@takamori99999) / X タカモリ (@takamori99999) / X X https://x.com > takamori99999",
+    "url": "https://x.com/takamori99999",
+    "pass": 3
+   },
+   {
+    "quote": "鷹森(洋裁店 タカモリ ) (@takamori_shige) / X 鷹森(洋裁店 タカモリ ) (@takamori_shige) / X X https://x.com > takamori_shige",
+    "url": "https://x.com/takamori_shige",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "100+ \" タカモリ \" profiles - LinkedIn 100+ \" タカモリ \" profiles - LinkedIn LinkedIn https://www.linkedin.com > pub > dir > タカモリ",
+    "url": "https://www.linkedin.com/pub/dir/+/%E3%82%BF%E3%82%AB%E3%83%A2%E3%83%AA",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "イタリア料理 タカモリ | Togane-shi Chiba - Facebook イタリア料理 タカモリ | Togane-shi Chiba - Facebook Facebook https://www.facebook.com > ... > イタリアンレストラン",
+    "url": "https://www.facebook.com/touganetakamori/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "ダスキン タカモリ (@duskintakamori) - Facebook ダスキン タカモリ (@duskintakamori) - Facebook Facebook https://www.facebook.com > duskintakamori",
+    "url": "https://www.facebook.com/duskintakamori/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タカモリ (@takamori.web) - Facebook 株式会社 タカモリ (@takamori.web) - Facebook Facebook https://www.facebook.com > takamori.web > albums",
+    "url": "https://www.facebook.com/takamori.web/albums/745974530184921/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takamori-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takamori-co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takamori-co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takamori-co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.workport.co.jp/details/711500059/407525980/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/g4081/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gakuseiiryoutakamori.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takamori-web.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/metallon/n/n2126fa2e629a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mo_ta294/n/n56996af25b8e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tak_shinsei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takamori99999",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takamori_shige",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/+/%E3%82%BF%E3%82%AB%E3%83%A2%E3%83%AA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/touganetakamori/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/duskintakamori/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/takamori.web/albums/745974530184921/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タカモリ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.xeffect.com/small/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.zen.co.jp/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://www.takamori-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "タカモリ 会社概要 事業内容",
+   "results": [
+    "https://www.takamori-co.jp/company/",
+    "https://www.workport.co.jp/details/711500059/407525980/",
+    "https://www.r-agent.com/company/g4081/",
+    "https://mono.ipros.com/company/detail/2083230/",
+    "https://companydata.tsujigawa.com/company2/6100001023067/",
+    "https://indonesia.fact-link.com/home/pt-takamori/",
+    "https://atcompany.jp/takamori-saiyo/",
+    "https://compalyze.co.jp/company/6100001023067",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000805991/",
+    "https://www.takamori-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タカモリ お問い合わせ メール",
+   "results": [
+    "https://www.takamori-co.jp/contact/",
+    "https://gakuseiiryoutakamori.com/contact/",
+    "https://takamori-web.co.jp/contact/",
+    "https://takamori-seisakusyo.com/contact/",
+    "http://takamori.d2.r-cms.jp/inquiry_list/",
+    "https://takamori-kohkishop.com/inquiry",
+    "https://www.town.kumamoto-takamori.lg.jp/ques/questionnaire.php?openid=2",
+    "https://www.town.nagano-takamori.lg.jp/inquiry/",
+    "https://duskintakamori.com/contact",
+    "https://nikumori.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com タカモリ",
+   "results": [
+    "https://note.com/metallon/n/n480150d650cc",
+    "https://note.com/mo_ta294/n/nc23c58f9daeb",
+    "https://note.com/metallon/n/n2126fa2e629a",
+    "https://note.com/mo_ta294/n/n56996af25b8e",
+    "https://note.com/metallon/n/n227598e00af2",
+    "https://note.com/takamokicks/n/na297821a7f5f",
+    "https://note.com/metallon/n/n0f679d46e621",
+    "https://note.com/ymd880/n/nc214836dda9b",
+    "https://note.com/metallon/n/n7ae746bc2852",
+    "https://note.com/metallon/n/ne8d2fa6b63ff"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com タカモリ",
+   "results": [
+    "https://x.com/Tencho_no_mask",
+    "https://x.com/tak_shinsei",
+    "https://x.com/takamori99999",
+    "https://x.com/takamori_shige",
+    "https://x.com/NeaAdminpr/status/1966058727901114641",
+    "https://x.com/JWebtube",
+    "https://x.com/takamori_tomoko",
+    "https://x.com/shinkaron4",
+    "https://x.com/NeaAdminpr/status/1965332816763519173",
+    "https://x.com/Tencho_no_mask/status/2061757918811500837"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com タカモリ",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E3%82%BF%E3%82%AB%E3%83%A2%E3%83%AA",
+    "https://jp.linkedin.com/in/nikumori",
+    "https://jp.linkedin.com/pub/dir/+/Takamori",
+    "https://www.linkedin.com/news/story/%E4%BD%95%E3%82%92%E3%82%84%E3%82%8B%E3%81%8B%E3%82%88%E3%82%8A%E4%BD%95%E3%82%92%E3%82%84%E3%82%89%E3%81%AA%E3%81%84%E3%81%8B-5615522/",
+    "https://www.linkedin.com/pub/dir/+/Takamori",
+    "https://www.linkedin.com/pub/dir/%E3%81%B2%E3%82%8D/%E3%82%82%E3%82%8A",
+    "https://www.linkedin.com/pub/dir/Katsuhiro/+/jp-7687-Within-23-wards,-Tokyo,-Japan",
+    "https://www.linkedin.com/in/sakura-watanabe-design/ja",
+    "https://jp.linkedin.com/posts/nikumori_%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%E3%81%A7%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E9%96%93%E9%81%95%E3%81%88%E3%81%A6%E7%BE%BD%E7%94%B0%E9%B9%BF%E5%85%90%E5%B3%B6%E3%81%AE%E8%88%AA%E7%A9%BA%E5%88%B8%E3%82%92%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7-activity-7526915326270373888-DFah",
+    "https://www.linkedin.com/pub/dir/+/タカモリ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com タカモリ",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%9F%E3%81%8B%E3%82%82%E3%82%8A-100057699390293/",
+    "https://www.facebook.com/touganetakamori/?locale=ja_JP",
+    "https://www.facebook.com/duskintakamori/?locale=ja_JP",
+    "https://www.facebook.com/takamori.web/albums/745974530184921/",
+    "https://www.facebook.com/amigurumi.net/",
+    "https://www.facebook.com/NorthEasternArmy/posts/%E3%83%96%E3%83%AA%E3%83%A5%E3%83%8D%E3%82%BF%E3%82%AB%E3%83%A2%E3%83%AA25-%E4%BB%8F%E9%99%B8%E8%BB%8D%E3%81%A8%E3%81%AE%E5%AE%9F%E5%8B%95%E8%A8%93%E7%B7%B4%E3%83%96%E3%83%AA%E3%83%A5%E3%83%8D%E3%82%BF%E3%82%AB%E3%83%A2%E3%83%AA25%E3%81%AB%E5%8F%82%E5%8A%A0%E4%B8%AD%E3%81%AE%E6%9D%B1%E5%8C%97%E6%96%B9%E9%9D%A2%E9%9A%8A%E3%81%AE%E7%AC%AC21%E6%99%AE%E9%80%9A%E7%A7%91%E9%80%A3%E9%9A%8A%E7%A7%8B%E7%94%B0%E3%81%AF%E5%AF%BE%E3%82%B2%E3%83%AA%E3%83%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%A6%E4%BD%9C%E6%88%A6%E3%81%AB%E4%BF%82%E3%82%8B%E7%B7%8F%E5%90%88%E8%A8%93%E7%B7%B4%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E4%BB%8F%E9%99%B8%E8%BB%8D%E3%81%A8%E3%81%A8%E3%82%82/1188105116683930/",
+    "https://www.facebook.com/takamori.web/",
+    "https://www.facebook.com/p/%E3%81%93%E3%81%9F%E3%81%8B%E3%82%82%E3%82%8A-61576945184328/",
+    "https://www.facebook.com/duskintakamori/posts/1434897635297540/",
+    "https://www.facebook.com/takamoli.ltd/posts/1976333517038605/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "タカモリ note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/takafumitakamori",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "タカモリ X 投稿",
+   "results": [
+    "https://x.com/Tencho_no_mask",
+    "https://x.com/Tencho_no_mask/reposts",
+    "https://www.instagram.com/takamori.tencyo/",
+    "https://shonenjumpplus.com/episode/17106371852949406914",
+    "https://tabelog.com/chiba/A1205/A120503/12038682/",
+    "https://www.pixiv.net/tags/takamori",
+    "https://www.youtube.com/@katakata-takamori",
+    "https://p-town.dmm.com/shops/nagano/5642",
+    "https://x.com/takamo_r1",
+    "https://x.com/hashtag/タカモリ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部17頁・検索9回）"
+ }
+}

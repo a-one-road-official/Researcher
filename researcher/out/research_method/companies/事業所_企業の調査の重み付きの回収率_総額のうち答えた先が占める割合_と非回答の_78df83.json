@@ -8,9 +8,575 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-09T17:50:52.883046+00:00",
+ "researched_at": "2026-12-01T06:07:03.684689+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "Nonresponse Bias Analysis for",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Nonresponse rates and Nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "risk of nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "decisions. Nonresponse bias analyses must be",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "suggest the potential for bias to occur.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Guideline 1.3.4: Plan for a nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Guideline 1.3.5: Plan for a nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "nonresponse bias with an assessment of",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• For a sample mean, an estimate of the bias of the",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Nonresponse bias analyses can include:",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Overview of Nonresponse Bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. Nonresponse bias for estimates based on",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "evaluate bias due to nonresponse in the survey",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "other data source is an indicator of bias (both",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indication of the bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Nonresponse Bias Analysis for",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Nonresponse rates and Nonresponse bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "risk of nonresponse bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "decisions. Nonresponse bias analyses must be",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "suggest the potential for bias to occur.",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Guideline 1.3.4: Plan for a nonresponse bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Guideline 1.3.5: Plan for a nonresponse bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "nonresponse bias with an assessment of",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• For a sample mean, an estimate of the bias of the",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Nonresponse bias analyses can include:",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Overview of Nonresponse Bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2. Nonresponse bias for estimates based on",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "evaluate bias due to nonresponse in the survey",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "other data source is an indicator of bias (both",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "indication of the bias",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Best Practices for Nonresponse Bias Reporting",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Prepared by the Nonresponse Bias Subcommittee of the",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "SM, Fakhouri THI, Piscopo KD. 2023. Best Practices for Nonresponse Bias Reporting, FCSM-23-01",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Nonresponse Bias Subcommittee, Federal Committee on Statistical Methodology. June 2023.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Nonresponse Bias Subcommittee",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Best Practices for Nonresponse Bias Reporting June 2023 1",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "GUIDANCE FOR DEVELOPING A NONRESPONSE BIAS REPORT ..................................... 10",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Best Practice 1: Describe the survey that is the subject of the nonresponse bias analysis ............. 10",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the nonresponse bias analysis......................................................................................................... 13",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonresponse bias ................................................................................................................................. 14",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Guideline 2.7. Discuss the potential for nonresponse bias given weighted response rates,",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Best Practice 3: Describe the plan for evaluating and quantifying nonresponse bias and any",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Guideline 3.1. Describe and justify all nonresponse bias evaluation methods used .................. 21",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Guideline 3.2. Describe the analysis plan for comparing and assessing nonresponse bias levels",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Best Practices for Nonresponse Bias Reporting June 2023 2",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2.4 Relative Bias ................................................................................................................................ 19",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "survey. The 2021 ABS, for example, covers the reference year 2020. This nonresponse bias analysis is",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Statistical Quality Standards (census.gov) and is the motivation for this nonresponse bias analysis.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "According to the Census Bureau quality standard sub-requirement D3-3.6, nonresponse bias analysis is",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and nonrespondents. The study also researches the potential biases due to nonresponse in the survey.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "estimates. A substantial amount of nonresponse could create substantial nonresponse bias in the",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "being measured for responding units. Nonresponse bias for a sample mean is the product of",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "suggests that a high rate of nonresponse does not necessarily imply a large bias, nor does a low rate of",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonresponse necessarily imply a small bias. The nonresponse rate is easy to calculate, while its impact is",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "rate may only decrease the risk of nonresponse bias, investigating or estimating bias must be done in an",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "concludes by looking at the relative bias based on the mean differences between the respondents and",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "RDIT are R&D activity and innovation. We cannot directly measure nonresponse bias for these key items",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and a frame variable, we can analyze the nonresponse bias of the frame variable as a proxy for the key",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "sections, we will consider weighted estimates when investigating if non-response bias is impacting our",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "predictors of DCB key items and will not be used to evaluate nonresponse bias in the DCB estimates.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "context of a nonresponse bias analysis study.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "– statistical collection procedures and methods",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "statistical methods (broadly defined)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "process, survey methodology, and statistics",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "use the data and how the methods chosen",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "– Weighting methods may include poststratification, raking,",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Each method of studying nonresponse",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Multiple methods are needed",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Federal Committee on Statistical Methodology",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measurement, response rate trends, methods to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "trends. In Section III, we examine methods that the BLS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In the 1980’s, BLS developed a framework for",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BLS-wide framework. Using the response rates",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This section presents BLS’s framework and definitions,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "collection methods (Ferguson, et.al, 2003).",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1985) recommended a framework of accountability",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This proposed framework supports the following",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "could support this framework. Managers supported the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "surveys modernized and updated their methodologies",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ASA Section on Survey Research Methods",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response rates based upon the DCTF methodology",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "used by the Economic Directorate’s methodologists,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Economic Processing System, referred to as StEPS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS calculates response measures similar to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);",
     "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
@@ -349,6 +915,174 @@
    }
   ],
   "実例": [
+   {
+    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• C = completed cases or sufficient partials;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ci = 1 if the ith case is completed;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ri = 1 if the ith case is a refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based on all sample cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on respondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on the nonrespondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• n = the number of cases in the sample;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• nnr= the number of nonrespondent cases.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "rates, and provide examples of response rates and",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "cases that provide a response, where an attempted case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is a case for which data collection has been attempted.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "disaggregated levels—for example, disaggregated by",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "in quality to respondent-provided data. In this case, the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS maintain tracking information indicating if a case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is active, if the case has responded, and if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "processing. StEPS stores a status code for each case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indicating if the case is active or inactive. StEPS also",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "stores a “coverage code” for each case that specifies a",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "reason why StEPS handles the case the way it does",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "coverage codes for active cases, and the third column",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "lists the coverage codes for inactive cases.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response code for each case indicating if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "classification of a case as a “hard refusal,” in which the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "selected surveys and provide examples of how agencies calculate and present response rates. We also",
     "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
@@ -716,407 +1450,163 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "一次情報の探し方": [
+  "突き合わせ・推定": [
    {
-    "quote": "https://aapor.org/wp-content/uploads/2023/05/Standards -Definitions-10th-edition.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "• e = estimated proportion of sample units of unknown eligibility",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://www.bls.gov/osmr/research -papers/2016/pdf/st160020.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "• e = estimated proportion of sample units of unknown eligibility that",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "https://www.fcsm.gov/assets/files/docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "• wi = the proportion of the key estimate for the ith sample unit.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.fcsm.gov/assets/files/docs/DataQualityAssessmentTool.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.whitehouse.gov/wp-content/uploads/2021/04/standards_stat_surveys.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://www.fcsm.gov/assets/files/docs/Transparent_Reporting_FCSM_19_01_092719.pdf",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "surveys/sbo/methodology/2007/sbo_nonresponse_analysis.pdf. Accessed 12 Aug. 2022.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "act/standards_and_guidelines_for_statistical_surveys_-_omb_-_sept_2006.pdf. Accessed",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "standards-apr2022.pdf. Accessed 17 Sept. 2024.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Nonresponse Bias Analysis for",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Nonresponse rates and Nonresponse bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "risk of nonresponse bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "decisions. Nonresponse bias analyses must be",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "suggest the potential for bias to occur.",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Guideline 1.3.4: Plan for a nonresponse bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Guideline 1.3.5: Plan for a nonresponse bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "nonresponse bias with an assessment of",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
     "quote": "• For a sample mean, an estimate of the bias of the",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• Nonresponse bias analyses can include:",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "quote": "– Use information to estimate characteristics of",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Overview of Nonresponse Bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "quote": "1. Comparison to other estimates",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
     "quote": "2. Nonresponse bias for estimates based on",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "evaluate bias due to nonresponse in the survey",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "quote": "Estimates -- Benchmarking",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "other data source is an indicator of bias (both",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "quote": "• Data or estimates from another source that are",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "indication of the bias",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "quote": "closely related to respondent estimates used to",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Best Practices for Nonresponse Bias Reporting",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "may contain estimates of variables similar to those",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Prepared by the Nonresponse Bias Subcommittee of the",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "• Difference between estimates from survey and",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "SM, Fakhouri THI, Piscopo KD. 2023. Best Practices for Nonresponse Bias Reporting, FCSM-23-01",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "• Characteristics are estimated for respondents by",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Nonresponse Bias Subcommittee, Federal Committee on Statistical Methodology. June 2023.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "estimate characteristics of nonrespondents",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Nonresponse Bias Subcommittee",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "weights are correlated with the estimate.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Best Practices for Nonresponse Bias Reporting June 2023 1",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "included in the actual survey estimates. Both the Update",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "GUIDANCE FOR DEVELOPING A NONRESPONSE BIAS REPORT ..................................... 10",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "all in-scope sampled units. The PPI cannot estimate the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Best Practice 1: Describe the survey that is the subject of the nonresponse bias analysis ............. 10",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "of an estimated total (not necessarily the published total)",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "the nonresponse bias analysis......................................................................................................... 13",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "T = the estimated (weighted) total of the variable t over",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "nonresponse bias ................................................................................................................................. 14",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "press releases and in the “Reliability of the Estimates”",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Guideline 2.7. Discuss the potential for nonresponse bias given weighted response rates,",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "errors in published estimates. Imputation rates are easily",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Best Practice 3: Describe the plan for evaluating and quantifying nonresponse bias and any",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "discussed in connection with the published estimates for",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Guideline 3.1. Describe and justify all nonresponse bias evaluation methods used .................. 21",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "discussed in connection with the published estimates.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Guideline 3.2. Describe the analysis plan for comparing and assessing nonresponse bias levels",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "Response Rate Number 2) in its estimates and variances",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Best Practices for Nonresponse Bias Reporting June 2023 2",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "quote": "included in the published estimate. For surveys that use",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "2.4 Relative Bias ................................................................................................................................ 19",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "quote": "potential impact on estimates. Both agencies undertake",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
-   {
-    "quote": "survey. The 2021 ABS, for example, covers the reference year 2020. This nonresponse bias analysis is",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Statistical Quality Standards (census.gov) and is the motivation for this nonresponse bias analysis.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "According to the Census Bureau quality standard sub-requirement D3-3.6, nonresponse bias analysis is",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and nonrespondents. The study also researches the potential biases due to nonresponse in the survey.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "estimates. A substantial amount of nonresponse could create substantial nonresponse bias in the",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "being measured for responding units. Nonresponse bias for a sample mean is the product of",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "suggests that a high rate of nonresponse does not necessarily imply a large bias, nor does a low rate of",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "nonresponse necessarily imply a small bias. The nonresponse rate is easy to calculate, while its impact is",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "rate may only decrease the risk of nonresponse bias, investigating or estimating bias must be done in an",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "concludes by looking at the relative bias based on the mean differences between the respondents and",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "RDIT are R&D activity and innovation. We cannot directly measure nonresponse bias for these key items",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and a frame variable, we can analyze the nonresponse bias of the frame variable as a proxy for the key",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "sections, we will consider weighted estimates when investigating if non-response bias is impacting our",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "predictors of DCB key items and will not be used to evaluate nonresponse bias in the DCB estimates.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "context of a nonresponse bias analysis study.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
    {
     "quote": "Total estimated quanity for all eligible reporting units",
     "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
@@ -1561,23 +2051,146 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "refiling survey for a few states and one national survey,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://aapor.org/wp-content/uploads/2023/05/Standards -Definitions-10th-edition.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.bls.gov/osmr/research -papers/2016/pdf/st160020.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.fcsm.gov/assets/files/docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.fcsm.gov/assets/files/docs/DataQualityAssessmentTool.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.whitehouse.gov/wp-content/uploads/2021/04/standards_stat_surveys.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.fcsm.gov/assets/files/docs/Transparent_Reporting_FCSM_19_01_092719.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "surveys/sbo/methodology/2007/sbo_nonresponse_analysis.pdf. Accessed 12 Aug. 2022.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "act/standards_and_guidelines_for_statistical_surveys_-_omb_-_sept_2006.pdf. Accessed",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "standards-apr2022.pdf. Accessed 17 Sept. 2024.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.e-stat.go.jp/stat-search/files?iroha=12&toukei=00200551&result_page=1&page=1",
+    "url": "https://www.verizon.com/business/resources/ja/reports/2024-dbir-data-breach-investigations-report.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sekisuichemical.com/ir/docs/annual/SC_IR2026_ALL_J_ja.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200600_001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nomuraholdings.com/jp/investor/library/ar/main/0113/teaserItems2/0/linkList/0/link/all.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/service/detail/dun-report.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
+    "url": "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
     "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/6772/",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
+    "url": "https://www.stat.go.jp/data/kojinke/qa-2.html",
     "status": "ok",
     "method": "http"
    },
@@ -1587,115 +2200,227 @@
     "method": "pdf"
    },
    {
-    "url": "https://research-skills.com/glossary/response-rate/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
    },
    {
-    "url": "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf",
+    "url": "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2016/jp-kpi19.pdf.coredownload.inline.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rinya.maff.go.jp/j/keikaku/keieikanri/attach/pdf/sinrinkeieikanriseido-75.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jnsa.org/result/surv_mrk/2009/2009-002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200551",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files?iroha=12&toukei=00200551&result_page=1&page=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nces.ed.gov/fcsm/pdf/A_Systematic_Review_of_Nonresponse_Bias_Studies_Federally_Sponsored_SurveysFCSM_20_02_032920.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bls.gov/osmr/response-rates/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://aapor.org/wp-content/uploads/2025/12/Standard-Definitions-for-Establishment-Surveys-12-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
  "search_log": [
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.verizon.com/business/resources/ja/reports/2024-dbir-data-breach-investigations-report.pdf",
+    "https://www.sekisuichemical.com/ir/docs/annual/SC_IR2026_ALL_J_ja.pdf",
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200600_001.pdf",
+    "https://www.nomuraholdings.com/jp/investor/library/ar/main/0113/teaserItems2/0/linkList/0/link/all.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://www.rinya.maff.go.jp/j/keikaku/keieikanri/attach/pdf/sinrinkeieikanriseido-75.pdf",
+    "https://jnsa.org/result/surv_mrk/2009/2009-002.pdf",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://note.com/dynatajp/n/n0f5b20f7fcea"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） note",
    "results": [
-    "https://www.e-stat.go.jp/stat-search/files?iroha=12&toukei=00200551&result_page=1&page=1",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://research-skills.com/glossary/response-rate/",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf",
-    "https://www.meti.go.jp/statistics/toppage/topics/minkan/21-22kikatsu_jyokyo.pdf"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "https://www.tsr-net.co.jp/service/detail/dun-report.html",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.issoh.co.jp/column/details/6772/",
+    "https://www.stat.go.jp/data/kojinke/qa-2.html",
+    "https://www.soumu.go.jp/main_content/000837057.pdf",
+    "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） 事例",
    "results": [
-    "https://www.e-stat.go.jp/stat-search/files?iroha=12&toukei=00200551&result_page=1&page=1",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://research-skills.com/glossary/response-rate/",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.sekisuichemical.com/ir/docs/annual/SC_IR2026_ALL_J_ja.pdf",
+    "https://www.verizon.com/business/resources/ja/reports/2024-dbir-data-breach-investigations-report.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200600_001.pdf",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2016/jp-kpi19.pdf.coredownload.inline.pdf",
+    "https://www.rinya.maff.go.jp/j/keikaku/keieikanri/attach/pdf/sinrinkeieikanriseido-75.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://jnsa.org/result/surv_mrk/2009/2009-002.pdf",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "weighted response rate establishment survey nonresponse categories FCSM",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "https://nces.ed.gov/fcsm/pdf/A_Systematic_Review_of_Nonresponse_Bias_Studies_Federally_Sponsored_SurveysFCSM_20_02_032920.pdf",
+    "https://www.bls.gov/osmr/response-rates/",
+    "https://aapor.org/wp-content/uploads/2025/12/Standard-Definitions-for-Establishment-Surveys-12-2025.pdf",
+    "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "site:note.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
-    "https://note.com/s_o_0517/n/n127e12eaff87",
+    "https://note.com/loyal_ivy9071/n/n9f8ac4bd7d24",
     "https://note.com/qiqumo/n/nadbd52e18bdd",
     "https://note.com/nikkei_r_finsol/n/n5239ecd1ef9c",
-    "https://note.com/shijochosa_labo/n/n3485647e8b20",
     "https://note.com/macromill/n/nece8dd35b34e",
+    "https://note.com/dynatajp/n/n0f5b20f7fcea",
+    "https://note.com/shijochosa_labo/n/n3485647e8b20",
     "https://note.com/baas/n/n2969505d7d12",
-    "https://note.com/dynatajp/n/n0f5b20f7fcea"
+    "https://note.com/dynatajp/n/n8353c2f7ea6d"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
     "https://x.com/kawara777/status/2118537911234941361",
     "https://x.com/meti_chusho/status/2069692007153324352",
-    "https://x.com/meti_chusho/status/1805057314682273853",
-    "https://x.com/atarasiiyuza0/status/2080066794530947555",
-    "https://x.com/wmtax/status/2072455214389481557",
     "https://x.com/HoreiGis/status/2069575250153783380",
-    "https://x.com/nikkei_OPINION/status/2080417981696524321"
+    "https://x.com/meti_chusho/status/1805057314682273853",
+    "https://x.com/ayuyuu_smeca/status/2126931312162537706",
+    "https://x.com/meti_chusho/status/2117089317697069093",
+    "https://x.com/atarasiiyuza0/status/2080066794530947555"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
-    "https://jp.linkedin.com/pulse/unlocking-efficient-ar-forecasting-mohan-chandiramani-ynnaf?tl=ja",
+    "https://www.linkedin.com/posts/wataru-matsumura-b309b02a6_03の重み-東京商工リサーチの結果では-100年超の企業は4559社で全体-activity-7300865223488352257-llyn",
     "https://jp.linkedin.com/posts/hiroyukiarai_新規事業が息絶えるとき競合に負けたというより自ら広げすぎた固定費や組織の重みで-activity-7507156920298975232-DBKX",
     "https://jp.linkedin.com/posts/kohei-ueda-48662483_私の所属する世界銀行エンタープライズサーベイチームは現在日本で企業調査wbes-activity-7338940936468488192-y7Ak",
-    "https://www.linkedin.com/posts/wataru-matsumura-b309b02a6_03の重み-東京商工リサーチの結果では-100年超の企業は4559社で全体-activity-7300865223488352257-llyn",
-    "https://www.linkedin.com/jobs/重みづけ改善率とは？という説明をパワポに入れたいです。簡潔に短くまとめてください-jobs",
+    "https://www.linkedin.com/posts/kei-eto-470463146_損保調査すり抜けた情報漏洩重み増す金融庁の監督責任損保ひずむ経営情報漏洩250-activity-7237297960760328192-v7Fm",
+    "https://jp.linkedin.com/posts/ipsos-in-japan_イプソス日本は世界銀行企業調査を実施しています調査に関するご連絡がありましたら-activity-7339099694695886848-ll5V",
     "https://jp.linkedin.com/posts/kpmg-jp_企業報告-統合報告書-activity-7323964541162135552-YYtt",
-    "https://jp.linkedin.com/posts/ipsos-in-japan_イプソス日本は世界銀行企業調査を実施しています調査に関するご連絡がありましたら-activity-7339099694695886848-ll5V"
+    "https://jp.linkedin.com/learning/corporate-financial-statement-analysis-2/2878179"
    ],
    "engines": [
     "ddgs:google"
@@ -1705,12 +2430,12 @@
   {
    "query": "site:facebook.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
-    "https://www.facebook.com/japanwsj/posts/投資先企業の収益見通しを知る上で人的資源のデータは重みを増しているだが投資家はほとんどその情報を受け取っていない/10158660352912546/",
-    "https://www.facebook.com/PRI.MOF.Japan/photos/12月1日-法人企業統計調査-令和7年79月期の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧くださいhttpswwwm/1271725918328971/",
+    "https://www.facebook.com/tochokoho/posts/回答はお済みですか令和8年経済センサス活動調査全国すべての事業所企業が対象ですご協力いただいた事業所の皆様ありがとうございました回答がお済みでない事業所は回答を/1344329904547037/",
     "https://www.facebook.com/horei.gis/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1653107256686060/",
-    "https://www.facebook.com/dnpjp.official/posts/100年以上続く長寿企業の経営実態を調査持続的成長の秘訣は守り続けることではなく時代にあわせて変化し続けることdnpは企業の持続的成長について長寿企業に関する経/1459784552835891/",
     "https://www.facebook.com/nihon.horei/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1585815203548328/",
+    "https://www.facebook.com/PRI.MOF.Japan/photos/12月1日-法人企業統計調査-令和7年79月期の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧くださいhttpswwwm/1271725918328971/",
     "https://www.facebook.com/sanroclover/posts/調査回答ご協力のお願い2025年度第49回教育研修費用の実態に関する調査実施中ただいま企業と人材編集部にて2025年度第49回教育研修費用の実態に関する調査を行/1270628055066729/",
+    "https://www.facebook.com/dnpjp.official/posts/100年以上続く長寿企業の経営実態を調査持続的成長の秘訣は守り続けることではなく時代にあわせて変化し続けることdnpは企業の持続的成長について長寿企業に関する経/1459784552835891/",
     "https://www.facebook.com/tsrnet/posts/tsrデータインサイトしまなみ債権回収再生事業部-インタビュー地域に根差した再生系サービサーによるソーシングと企業支援コロナ禍を経てゼロゼロ融資などの制度融資で/1130275701609198/"
    ],
    "engines": [
@@ -1721,44 +2446,635 @@
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） note 社長",
    "results": [
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.e-stat.go.jp/stat-search/files?iroha=12&toukei=00200551&result_page=1&page=1",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
+    "https://www.issoh.co.jp/column/details/6772/",
+    "https://www.stat.go.jp/data/kojinke/qa-2.html",
     "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf",
-    "https://www.meti.go.jp/statistics/toppage/topics/minkan/21-22kikatsu_jyokyo.pdf"
+    "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） X 投稿",
    "results": [
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "https://www.issoh.co.jp/column/details/6772/",
+    "https://www.stat.go.jp/data/kojinke/qa-2.html",
     "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.cas.go.jp/jp/seisaku/kouteki_kakaku_hyouka/dai7/sankou2.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "weighted response rate establishment survey nonresponse categories FCSM site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/in/elise-christopherphd",
+    "https://www.linkedin.com/in/adam-safir-86599a3",
+    "https://www.linkedin.com/in/brett-mcbride-2a33a98",
+    "https://www.linkedin.com/in/rachel-hansen-56b80b83",
+    "https://www.linkedin.com/in/jenniferhunterchilds",
+    "https://www.linkedin.com/in/steve-mance-4256603",
+    "https://www.linkedin.com/in/leannamoron",
+    "https://www.linkedin.com/in/sarah-konya-68aaa978",
+    "https://www.linkedin.com/in/sixia-chen-64075a34",
+    "https://www.linkedin.com/in/paul-c-beatty-9981b49"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 5,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "Nonresponse Bias Analysis for",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Nonresponse rates and Nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "risk of nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "decisions. Nonresponse bias analyses must be",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "suggest the potential for bias to occur.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Guideline 1.3.4: Plan for a nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Guideline 1.3.5: Plan for a nonresponse bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "nonresponse bias with an assessment of",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• For a sample mean, an estimate of the bias of the",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Nonresponse bias analyses can include:",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Overview of Nonresponse Bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. Nonresponse bias for estimates based on",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "evaluate bias due to nonresponse in the survey",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "other data source is an indicator of bias (both",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indication of the bias",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "– statistical collection procedures and methods",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "statistical methods (broadly defined)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "process, survey methodology, and statistics",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "use the data and how the methods chosen",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "– Weighting methods may include poststratification, raking,",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Each method of studying nonresponse",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Multiple methods are needed",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Federal Committee on Statistical Methodology",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measurement, response rate trends, methods to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "trends. In Section III, we examine methods that the BLS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In the 1980’s, BLS developed a framework for",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BLS-wide framework. Using the response rates",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This section presents BLS’s framework and definitions,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "collection methods (Ferguson, et.al, 2003).",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1985) recommended a framework of accountability",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This proposed framework supports the following",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "could support this framework. Managers supported the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "surveys modernized and updated their methodologies",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ASA Section on Survey Research Methods",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response rates based upon the DCTF methodology",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "used by the Economic Directorate’s methodologists,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Economic Processing System, referred to as StEPS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS calculates response measures similar to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• C = completed cases or sufficient partials;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ci = 1 if the ith case is completed;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ri = 1 if the ith case is a refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based on all sample cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on respondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on the nonrespondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• n = the number of cases in the sample;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• nnr= the number of nonrespondent cases.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "rates, and provide examples of response rates and",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "cases that provide a response, where an attempted case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is a case for which data collection has been attempted.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "disaggregated levels—for example, disaggregated by",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "in quality to respondent-provided data. In this case, the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS maintain tracking information indicating if a case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is active, if the case has responded, and if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "processing. StEPS stores a status code for each case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indicating if the case is active or inactive. StEPS also",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "stores a “coverage code” for each case that specifies a",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "reason why StEPS handles the case the way it does",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "coverage codes for active cases, and the third column",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "lists the coverage codes for inactive cases.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response code for each case indicating if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "classification of a case as a “hard refusal,” in which the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "• e = estimated proportion of sample units of unknown eligibility",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• e = estimated proportion of sample units of unknown eligibility that",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• wi = the proportion of the key estimate for the ith sample unit.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• For a sample mean, an estimate of the bias of the",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "– Use information to estimate characteristics of",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. Comparison to other estimates",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. Nonresponse bias for estimates based on",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Estimates -- Benchmarking",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Data or estimates from another source that are",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "closely related to respondent estimates used to",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "may contain estimates of variables similar to those",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Difference between estimates from survey and",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Characteristics are estimated for respondents by",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimate characteristics of nonrespondents",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "weights are correlated with the estimate.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "included in the actual survey estimates. Both the Update",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "all in-scope sampled units. The PPI cannot estimate the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of an estimated total (not necessarily the published total)",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "T = the estimated (weighted) total of the variable t over",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "press releases and in the “Reliability of the Estimates”",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "errors in published estimates. Imputation rates are easily",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "discussed in connection with the published estimates for",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "discussed in connection with the published estimates.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Response Rate Number 2) in its estimates and variances",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "included in the published estimate. For surveys that use",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "potential impact on estimates. Both agencies undertake",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "refiling survey for a few states and one national survey,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 6,
  "first_researched_at": "2026-11-08T05:02:44.872734+00:00"
 }

@@ -1,0 +1,933 @@
+{
+ "name": "Branch8",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:46:18.315365+00:00",
+ "official_url": "https://www.branch8.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$42,000",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "18-Aug-2015 $120K $120K  Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "16 Cheung Yue St, Unit B & D, 11/F, Gee Hing Chang Ind. Building, Lai Chi Kok, HK",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2015",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We provide dedicated managed teams for e-commerce operations, CRM, and digital platform management across Asia-Pacific. Our specialists run your Shopify, Adobe Commerce, Salesforce, and HubSpot platforms daily — so you get results from day one without hiring overhead.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Team Leads & Project Managers",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop managing multiple vendors and freelancers. We provide fully-staffed, managed teams with the exact mix of specialists, coordinators, and leadership needed to execute your strategy completely.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike traditional BPO providers, we have deep platform expertise. We can build your Salesforce instance, optimize your Shopify store, or develop custom integrations—then manage the daily operations seamlessly.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our pre-trained specialists start delivering value within days. No months-long hiring processes, no painful onboarding. Just immediate impact.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality Without Compromise",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our specialists match or exceed the performance you’d expect from local hires—with rigorous training, real-time monitoring, and continuous improvement.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Launch and scale your online business with dedicated teams managing the complete operation: platform management, product merchandising, inventory coordination, order processing, marketplace operations, and promotional campaigns.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn data into decisions with analysts building dashboards, tracking KPIs, analyzing customer behavior, and providing strategic recommendations.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM & Marketing Automation",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Salesforce Sales Cloud • Salesforce Marketing Cloud • HubSpot • Marketo • Pardot • ActiveCampaign • Klaviyo",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operations & Project Management",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We recruit, train, and onboard your dedicated team. You’ll meet every specialist and approve the team structure.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your team starts delivering immediately while we monitor performance, gather feedback, and continuously refine processes.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Branch8 doesn’t feel like a vendor—they’re an extension of our team. Their operational specialists handle everything from Salesforce administration to campaign execution to customer data management. The quality matches what we’d expect from internal hires.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Client Retention Rate",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Migrated a Hong Kong fashion brand from Magento to Shopify Plus across HK, TW, and SG. Multi-currency checkout with ECPay and PayMe integration. Launched in 10 weeks with zero organic traffic loss. Result: 35% conversion rate improvement within 3 months.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Implemented HubSpot CRM for a B2B distributor with 200+ sales reps across APAC. Migrated from spreadsheets, built custom deal pipeline, integrated with ERP. Training in Cantonese and English. Result: 60% reduction in lead response time.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Managed marketplace operations for a consumer electronics brand across 5 SEA markets. Catalog management, advertising optimization, and customer service. Result: 120% GMV growth in 6 months, ROAS improved from 2.1x to 4.8x.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Built n8n + Claude-powered customer service automation for a DTC brand handling 500+ daily queries across WhatsApp and email. AI agent handles order status, returns, and product questions. Result: 70% of queries resolved without human intervention, 4-minute average response time.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your business and we will scope a plan within 48 hours. No commitment, no generic proposals.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Co-Founder, Second Talent — #1 Global Hiring on G2",
+    "url": "https://branch8.com/posts/taiwan-ecommerce-japan-export-logistics-customs-comparison-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Former Vice President, HSBC",
+    "url": "https://branch8.com/posts/taiwan-ecommerce-japan-export-logistics-customs-comparison-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Empowering Digital Experiences with Adobe AEM Precision.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 helped to backup previous store data and ensure the smooth migration to Magento 2. The migration allows processing 40% more order per hour, 70% faster add-to-cart and a 50% increase in page loading speed.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 provides dedicated resources on an ongoing basis to support any continuous development and ad-hoc requests.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "We improve the e-commerce store through SEO and performance enhancement, so that consumers can easily find our clients with fast page speed and loading time.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "We take pride in seeing our designs displayed side by side with top brands and enterprises in Hong Kong and internationally.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide data and analytics drawn from the website to ensure the right decisions are made to new feature improvements.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Medium to Enterprise businesses",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Large to Enterprise businesses",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Multiple Discount is an add-on that allows you to easily manage your discount on your Shopify store. With intuitive design and single page structure, you can quickly add, edit and prioritize your promotions for specific products and even your target customers.",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8.com has approximately",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of an online portal designed to manage product listings in multiple e-commerce marketplaces.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8’s primary industry is IT Consulting and Outsourcing.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Is Branch8 a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 helps sellers to list and manage products on e-commerce marketplaces.",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by brands that demand operational excellence.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how we help brands across Hong Kong, Singapore, Taiwan, and Southeast Asia grow their e-commerce, streamline operations, and automate workflows. Every case study includes measurable outcomes.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Deliver world-class service with trained teams managing your customer communications across all channels—email, chat, phone, social.",
+    "url": "https://branch8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built n8n + Claude-powered customer service automation for a DTC brand handling 500+ daily queries across WhatsApp and email. AI agent handles order status, returns, and product questions. Result: 70% of queries resolved without human intervention, 4-minute average response time.",
+    "url": "https://branch8.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Branch8 — Managed Teams for E-Commerce & CRM in APAC — Branch8 provides dedicated managed teams for e-commerce operations and CRM across APAC. Salesforce, HubSpot, Shopify, Adobe Commerce. Start in 2–3 weeks.",
+    "url": "https://branch8.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 — 2 days ago · Prior to founding Branch8, Matt served as Vice President of Mid-Market Enterprises at HSBC. He serves as Vice Chairman of the Hong Kong E-Commerce Business Association (HKEBA). A self-taught software engineer, Matt graduated from the University of Toronto with a Bachelor of Commerce in Finance and Economics.",
+    "url": "https://branch8.com/posts/taiwan-ecommerce-japan-export-logistics-customs-comparison-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8.com - E-commerce technology enabler that builds and ... — Branch8.com is an e-commerce technology enabler. We focus building and enhancing e-commerce websites for brands on Shopify, Adobe Commerce (Magento) and Salesforce. Brands such as Evisu, Francfranc, Li & Fung, GP Batteries (KEF), Clarks, Lululemon, HKBN, etc. We are the only Authorized Partner that holds partnerships with all 3 plat",
+    "url": "https://deepenrich.com/company/f6b0/branch8-com-0011jagyt",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 - Your Ecommerce Expert — Work with our market leading ecommerce team to launch, promote and optimize your online store on Shopify, Magento and Salesforce",
+    "url": "https://www.branch8.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Shopify Plus Managed Services: Dedicated APAC Ops Team | Branch8 — Dedicated Shopify Plus operations team: catalog management, checkout optimization, Shopify Flow maintenance, performance reporting. Deploy in 2-3 weeks.",
+    "url": "https://branch8.com/managed-services-shopify-plus",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8.com Revenue, Funding & Valuation - prospeo.io — Branch8.com has revenue of $1,000,000, estimated valuation of $3,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 2026 Company Profile: Valuation, Funding & Investors ...Branch – Company Insights & Financial Strength – 2026Branch Metrics Revenue 2024: $125M, $667.1M Raised - LATKABranch8 Revenue 2024: $2.8M Est. - getlatka.comBranch8 – Valuation, Revenue & Market Scope – 2026Branch Revenue, Funding & Valuation - prospeo.io — Branch8 FAQs When was Branch8 founded? Branch8 was founded in 2015. Where is ",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 Revenue 2024: $2.8M Est. - getlatka.com — Oct 17, 2024 · Branch8 2024 estimated revenue: $2.8M (up from $2M in 2023). 18 employees. Industry: E-Commerce Software. Founded 2015. Updated Oct 17, 2024.",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 – Valuation, Revenue & Market Scope – 2026 — Branch8 thrives with estimated revenue of $2.1M, team of around 20+ employees from Lai Chi Kok, playing a strong role in its market space.",
+    "url": "https://compworth.com/company/branch8",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Branch8.com Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8.com Revenue",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Branch8.com",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Branch8.com?",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8.com generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Branch8.com have?",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 has 4 total employees.",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "What is Branch8’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Branch8 is",
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 Revenue 2024: $2.8M Est.",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 revenue",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 has not published its revenue. GetLatka estimates it at about $2.8M a year (October 2024).",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 CEO, founders & employees",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Matt Li founded Branch8 in 2015 and runs it as CEO. Branch8 had 18 employees (October 2024, LinkedIn), up from 17 a year earlier.",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "What is Branch8's revenue?",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Branch8's revenue at about",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Branch8 have?",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/branch8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Branch8 Limited (@branch8_hk) / X eCommerce expert Hello, I am matt.edu and I’m an Open Campus ID holder. I just minted for free on @ opencampus_xyz and earned my first #OCPoints. Join me in the future of decentralized education Comment below for a referral code!",
+    "url": "https://x.com/branch8_hk",
+    "pass": 3
+   },
+   {
+    "quote": "Josh Branch (@branch8_josh) / Posts / X Josh Branch (@branch8_josh) - Posts - | X (formerly Twitter) branch8_josh Joined: Dec 5, 2015 5Posts 513Following 249Followers Josh Branchbranch8_josh Dec 5 #dontjudgechallenge 0 💬0 🔄1 🤍15 0 📎 Josh Branchbranch8_josh Dec 5 Never let nobody get between you and the person you love 💗😍 #real 💬0 🔄0 🤍1 0 📎 Josh Branchbranch8_josh Dec 5 Looking for a lady😍😍💦😍 ...",
+    "url": "https://x.com/branch8_josh",
+    "pass": 3
+   },
+   {
+    "quote": "Tristan (@tristan_branch8) / Posts / X Tristan (@tristan_branch8) - Posts - | X (formerly Twitter) tristan_branch8 Joined: May 11, 2017 2Posts 11Following 0Followers",
+    "url": "https://x.com/tristan_branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Charlie Branch (@CharlieBranch8) / Posts / X Charlie Branch (@CharlieBranch8) - Posts - MSU 26 #jucobandit | X (formerly Twitter)",
+    "url": "https://x.com/CharlieBranch8",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 Limited (@branch8_hk) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia Branch8 Limited @branch8_hk Jan 22, 2024",
+    "url": "https://x.com/branch8_hk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Branch8.com - LinkedIn Branch8.com is an e-commerce technology enabler. We focus building and enhancing e-commerce websites for brands on Shopify, Adobe Commerce (Magento) and Salesforce. Brands such as Evisu, Francfranc, Li & Fung, GP Batteries (KEF), Clarks, Lululemon, HKBN, etc. We are the only Authorized Partner that holds partnerships with all 3 platforms: Shopify, Adobe Commerce and Salesfor",
+    "url": "https://hk.linkedin.com/company/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Matt Li - Branch8.com | LinkedInBranch - LinkedInBranch8 (YCS15) - LinkedInBranch - LinkedInBianca Balista - Director / Owner Branch8 | LinkedIn鄭守倫 - Branch8 (YCS15) | LinkedIn Experience: Branch8.com · Education: University of Toronto · Location: Hong Kong SAR · 500+ connections on LinkedIn. View Matt Li’s profile on LinkedIn, a professional community of 1 billion members. Branch | 21,400 followe",
+    "url": "https://hk.linkedin.com/in/mattcsli",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 (YCS15) - LinkedIn Branch8 (YCS15) | 902 位 LinkedIn 關注者。Branch8是一間軟體開發公司，專門為客戶提供適切的軟體開發服務及自主開發電商相關的軟體產品 | Branch8是一間軟體開發公司，專門為客戶提供適切的軟體開發服務，包括使用Magento、Shopify 等平台架設網店、串連電商後台系統及開發中小企業需用的各種應用。Branch8 ...",
+    "url": "https://tw.linkedin.com/company/branch8",
+    "pass": 3
+   },
+   {
+    "quote": "Matt Li - Branch8.com | LinkedInnote 社長｜加藤貞顕氏と歴代社長の一覧8maki｜note経営チーム｜note株式会社Branch8 CEO, Founder, Key Executive Team, Board of Directors ...加藤貞顕 - Wikipedia Experience: Branch8.com · Education: University of Toronto · Location: Hong Kong SAR · 500+ connections on LinkedIn. View Matt Li’s profile on LinkedIn, a professional community of 1 billion members. Oct 26, 2026 · noteの歴代社長。現社長は加藤貞顕氏（2011年就任",
+    "url": "https://hk.linkedin.com/in/mattcsli",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Branch8 - FacebookBranch8 Australia - FacebookFacebook - log in or sign upBranch 8 Singapore - FacebookBranch8 Australia - FacebookNALC Branch 8 | FacebookBranch8 SG | Singapore Singapore - Facebook Apr 25, 2016 · Branch8. 152 followers. Branch8 is a website that helps online sellers list their products to multiple eCommerce marketplaces in Asia Branch8 ... Branch8 Australia. 5 followers. Branch 8",
+    "url": "https://www.facebook.com/branch8/",
+    "pass": 3
+   },
+   {
+    "quote": "Branch8 Australia - Facebook Branch8 Australia. 5 followers. Branch 8 is an e-commerce technology enabler that builds and enhances e-commerce websites for brands on Shopify, Magento & Salesforce.",
+    "url": "https://www.facebook.com/p/Branch8-Australia-61572009783989/",
+    "pass": 3
+   },
+   {
+    "quote": "Branch 8 Singapore - Facebook Branch 8 Singapore. 1 follower. Branch 8 is an e-commerce technology enabler that builds and enhances e-commerce websites for brands on Shopify, Magento & Salesforce.",
+    "url": "https://www.facebook.com/p/Branch-8-Singapore-61581458111063/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://branch8.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://branch8.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://branch8.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://branch8.com/posts/taiwan-ecommerce-japan-export-logistics-customs-comparison-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deepenrich.com/company/f6b0/branch8-com-0011jagyt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.branch8.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/branch8-com-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/121941-19",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/branch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/branch8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/branch8_hk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/branch8_josh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tristan_branch8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CharlieBranch8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/branch8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/mattcsli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/company/branch8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/branch8/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Branch8-Australia-61572009783989/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Branch-8-Singapore-61581458111063/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/mattcsli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/branch8_hk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/branch8_josh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Branch8 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Branch8 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Branch8 Japan",
+   "results": [
+    "https://branch8.com/",
+    "https://branch8.com/posts/taiwan-ecommerce-japan-export-logistics-customs-comparison-2026",
+    "https://deepenrich.com/company/f6b0/branch8-com-0011jagyt",
+    "https://www.branch8.co/",
+    "https://branch8.com/managed-services-shopify-plus",
+    "https://branch8.com/managed-services-marketplace",
+    "https://branch8.com/implementation-marketing-automation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Branch8 manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Branch8 white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Branch8 founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/branch8-com-revenue",
+    "https://pitchbook.com/profiles/company/121941-19",
+    "https://getlatka.com/companies/branch",
+    "https://getlatka.com/companies/branch8",
+    "https://compworth.com/company/branch8",
+    "https://prospeo.io/c/branch-revenue",
+    "https://compworth.com/company/branchfurniturecom"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Branch8",
+   "results": [
+    "https://note.com/branch_note",
+    "https://note.com/branch_note/n/n104d224dd8f2",
+    "https://note.com/kind_human1130/n/n3e8e5d0fc5e6?hl=en",
+    "https://tales.note.com/dr_branch1012/w6xjiu14wpvcf/episodes/ekp050v8yr8rq",
+    "https://note.com/merry_lupine226/n/n541dc0afaa16",
+    "https://note.com/shima3/n/n139827ffd8a7?hl=en",
+    "https://note.com/goodbranch_575/n/n193c8a726ec9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Branch8",
+   "results": [
+    "https://x.com/branch8_hk",
+    "https://x.com/branch8_josh",
+    "https://x.com/tristan_branch8",
+    "https://x.com/CharlieBranch8",
+    "https://x.com/usebranchcash",
+    "https://x.com/branch",
+    "https://x.com/Branche_sc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Branch8",
+   "results": [
+    "https://hk.linkedin.com/company/branch8",
+    "https://hk.linkedin.com/in/mattcsli",
+    "https://www.linkedin.com/company/branchfurniture/",
+    "https://tw.linkedin.com/company/branch8",
+    "https://au.linkedin.com/in/bianca-balista-80447b125",
+    "https://tw.linkedin.com/in/glenn-cheng",
+    "https://www.linkedin.com/company/branch-metrics/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Branch8",
+   "results": [
+    "https://www.facebook.com/branch8/",
+    "https://www.facebook.com/p/Branch8-Australia-61572009783989/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Branch-8-Singapore-61581458111063/",
+    "https://www.facebook.com/profile.php/?id=61572009783989",
+    "https://www.facebook.com/61572261980997/",
+    "https://www.facebook.com/Branch8NALC/posts/1129323356143334/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Branch8 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://branch8.com/",
+    "https://hk.linkedin.com/in/mattcsli",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/8maki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cbinsights.com/company/branch8/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Branch8 X 投稿",
+   "results": [
+    "https://x.com/branch8_hk",
+    "https://x.com/branch8_josh",
+    "https://branch8.com/",
+    "https://branch8.com/posts/hubspot-hong-kong-black-friday-marketing-automation-scheduling-tutorial",
+    "https://fung.branch8.com/",
+    "https://www.branch8.co/zh",
+    "https://www.sirbr8.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

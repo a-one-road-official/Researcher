@@ -1,0 +1,948 @@
+{
+ "name": "Nexus Integra",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T07:16:44.355003+00:00",
+ "official_url": "https://nexusintegra.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Increase your profitability with an IIoT proven solution",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is the integrated operational platform that will allow you to unleash the digital transformation of your organisation. You will be able to connect all your assets and information systems, processing them with the use of Big Data technology and obtaining a single operations framework for control, management and analysis.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "2. Data processing",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "It standardises, structures and unifies acquired data, providing a single data body that allows for information exploitation in a transversal way.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Exploit and obtain value from data thanks to Nexus Integra’s native applications. This include Smart SCADA, dashboards, a comprehensive alarm manager, comprehensive reports, Advanced Analytics, Machine Learning and other third-party applications, all of them accessible through our API Rest.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "maintenance and production.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Metering for water, gas or specific data for controlling the production environment requires an Industrial IoT solution with a common Operational Platform. Main Industrial Sensors are already integrated in Nexus Integra.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From Global Analytics to preventive and predictive analysis. Nexus Integra provides an open and standard API to develop and dynamically train advanced algorithms based on ML.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "They save time, have improved their profitability and the production capacity of their business",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Unit for Machines and Process Control at ITC",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose Nexus Integra platform as the infrastructure for the Ceramic Brain project due to its flexibility and ease of use. The outstanding results on this project rely significantly on these features",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have chosen Nexus Integra thanks to all the possibilities it offers us in all our IoT projects. It is simple, agile, versatile and it eliminates all the complexities in any integration. We believe it is the platform of the future and we have decided to integrate it in all our projects.”",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is an open framework that provides sonnected services.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your footpring (scope of application or action) by being part of a leader technological ecosystem.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra will guide you through the installation process, finding the best way to introduce our software to extract the full potential of your data. Start unleashing the digital transformation of your company as soon as possible.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Sure you can. Nexus Integra offers a complete response to the digital transformation process in any of the sectors.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra provides data-governance for all production processes. Any MES solution can be fed by Nexus Integra to have real-time traceability production performance analysis.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is an open platform used to manage and operate production processes. It offers a capability to connect specific SW solutions like MES or CMMS to have a centralized production data governance center.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra does not require a big amount of processing resources. The platform can be virtualized on existing customer servers.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra does not replace SCADA systems. In case there are existing SCADA systems, Nexus Integra will manage all of them in a centralized Control Center. In case no SCADA is available, you can configure easily your process layout thanks to the CANVAS model and combine this model with existing SCADA systems.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The Nexus Integra partner ecosystem consists of a set of products and software solutions that can",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "cover all layers of the digital transformation process,",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you fit the Partner profile?",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enriching your value proposition by adding Nexus Integra’s capabilities to your services.",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Specialised second-level support by Nexus Integra professionals.",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "To provide and sell advanced SW solutions in different sectors based on a proven IoT Big Data Platform",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase the profitability of your commercial actions",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Possibility of offering turnkey projects thanks to Nexus Integra’s Partner ecosystem.",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Offer “turnkey” projects thanks to the Nexus Integra platform and its ecosystem of Partners",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Participate in global projects thanks to the synergies generated between Partners and Nexus Integra",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "These are the common advantages for all Partner profiles",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Presence on the Nexus Integra website",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Joint promotional events",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Unit for Machines and Process Control at ITC",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose Nexus Integra platform as the infrastructure for the Ceramic Brain project due to its flexibility and ease of use. The outstanding results on this project rely significantly on these features.”",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have chosen Nexus Integra thanks to all the possibilities it offers us in all our IoT projects. It is simple, agile, versatile and it eliminates all the complexities in any integration. We believe it is the platform of the future and we have decided to integrate it in all our projects.”",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Omnium is a business group with 125 years of experience in water management, recognized as a national and international reference company with presence in more than 400 cities in Europe, South America and the Middle East, where",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is a proven solution capable of leading this industrial revolution thanks to our wide experience in different sectors, both in public and private companies.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to provide organisations with the transversal platform for the total digitisation of all their operational processes, so that they can translate their data into knowledge and integrate that value into their business model.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Honesty in our projects and in our relationships with both clients and staff are the basis of our business success. We understand that value creation requires ethical, transparent and socially responsible behaviour.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The main objective is to consolidate the portfolio of integrated solutions that accompany us in the digitalisation of the three main areas where we provide value:",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team is composed by a group of highly qualified and experienced people, including software developers, product designers, project managers, and also experts in marketing and business development.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "They choose Nexus Integra because of proven customer success, commitment and support through an open architecture and the cost-effective scalability of the platform. Our customers rely on Nexus Integra because of:",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "It enables a global operations environment by integrating all process data, digitising it and adding value to it.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Develop your career successfully. Join our project!",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "6 Coatbank Business Centre, Coatbridge, North Lanarkshire ML5 3AG, GB",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Fire Alarm Systems, Access Control, Cctv, Emergency Lighting, Security Lighting, Nurse Call Systems, Intruder Alarm Systems, Fire Alarm Maintenance, Video Entry Systems, Electronic Fire And Security, Electronic Security Maintenance",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited are a independent service provider for the installation, maintenance and monitoring of electronic security and fire alarm systems. Based in central Scotland established in 2012 Nexus has quickly built a reputation for quality services.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited has approximately",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Smart Metering for water, gas or specific data for controlling the production environment requires an Industrial IoT solution with a common Operational Platform. Main Industrial Sensors are already integrated in Nexus Integra.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is a technological company, pioneer in the implementation of Industrial IoT, which aims to help other companies from different sectors to",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra is a proven solution capable of leading this industrial revolution thanks to our wide experience in different sectors, both in public and private companies.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "1. Data acquisition",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of large data volumes regardless its source, allowing interoperability with other corporate information systems.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "It standardises, structures and unifies acquired data, providing a single data body that allows for information exploitation in a transversal way.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how to be part of our ecosystem. Get ready to grow your solutions thanks to the Nexus Integra platform.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The platform has been designed to offer a standard and open operations environment where to develop value-added services thanks to the new disruptive technologies that are now part of the Nexus Integra technology ecosystem.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your footpring (scope of application or action) by being part of a leader technological ecosystem.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of the benefits of being part of the Nexus Integra’s partners network.",
+    "url": "https://nexusintegra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Saving development and maintenance costs by getting a functional data acquisition method quickly.",
+    "url": "https://nexusintegra.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With more than 10 years of experience, we are part of one of the largest corporate groups in Spain, Global Omnium, with more than 3,000 employees and 3.5 million customers.",
+    "url": "https://nexusintegra.io/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Nexus Integra Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited Revenue",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nexus Integrated Limited",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nexus Integrated Limited?",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nexus Integrated Limited have?",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nexus Integra | Integrated Operations Platform — Nexus Integra will guide you through the installation process, finding the best way to introduce our software to extract the full potential of your data. Start unleashing the digital transformation of your company as soon as possible.",
+    "url": "https://nexusintegra.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra | Integrated Operations Platform — Nexus Integra is an open platform with a native rest API service that offers a complete ecosystem of standardised and specific solutions. This is mainly due to our alliances with experts in different vertical sectors.",
+    "url": "https://nexusintegra.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Industries & Market Sectors | Nexus Integra — Our specialists will answer your questions and advise you on the implementation of Nexus Integra. Nexus Integra allows the organised centralisation and data modeling of production processes applicable to different industries and sectors.",
+    "url": "https://nexusintegra.io/industry/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra - LinkedIn — Nexus Integra is the ultimate Big Data Industrial IoT platform that helps companies transform their business ecosystem. It allows you to increase your profitability with a proven solution.",
+    "url": "https://www.linkedin.com/company/nexusintegra",
+    "pass": 3
+   },
+   {
+    "quote": "Colorker Case Study | Nexus Integra — Fill in the form to access the complete case study: Colorker a company in the ceramic industry, is committed to staying at the forefront of creativity and technology.",
+    "url": "https://nexusintegra.io/colorker-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Use Cases | Nexus Integra — Our specialists will solve your doubts and will advise you on the implementation of Nexus Integra. Discover the power of Nexus Integra with the use cases of our customers.",
+    "url": "https://nexusintegra.io/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra 2026 Company Profile: Valuation, Funding ...Nexus Integra - 2025 Company Profile, Team, Funding ... - TracxnNexus Integra Stock Price, Funding, Valuation, Revenue ...Nexus Integrated Limited Revenue, Funding & ValuationNexus Integra - Crunchbase Company Profile & FundingIntegra Funding Solutions Revenue, Funding & ValuationIntegra - 2026 Company Profile, Team, Funding, Competitors ..",
+    "url": "https://pitchbook.com/profiles/company/288139-60",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra - 2025 Company Profile, Team, Funding ... - Tracxn — Nexus Integra is a funded company based in Valencia (Spain), founded in 2018 by Pablo Alcoriza Vento. It operates as a Provides IIoT and big data analytics platform.",
+    "url": "https://tracxn.com/d/companies/nexus-integra/__BYqL3EuXK3GTaKzH_EvosaAPeOdaPsFel-zQ365nUOE",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra Stock Price, Funding, Valuation, Revenue ... — See Nexus Integra funding rounds, investors, investments, exits and more. Evaluate their financials based on Nexus Integra's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integrated Limited Revenue, Funding & Valuation — Nexus Integrated Limited are a independent service provider for the installation, maintenance and monitoring of electronic security and fire alarm systems. Based in central Scotland established in 2012 Nexus has quickly built a reputation for quality services.",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra - Crunchbase Company Profile & FundingIntegra Funding Solutions Revenue, Funding & ValuationIntegra - 2026 Company Profile, Team, Funding, Competitors ... — With more than 10 years of experience, we are part of one of the largest corporate groups in Spain, Global Omnium, with more than 3,000 employees and 3.5. million customers. Integra Funding Solutions was founded in 2011, making i",
+    "url": "https://www.crunchbase.com/organization/nexus-integra",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nexus Integra (@nexusintegra) / X Discover Nexus Integra, the operational platform that will allow you to unleash the #digitaltransformation of your organisation. Contact with us and our specialists will answer your questions and advise you on the implementation of Nexus Integra📲",
+    "url": "https://x.com/nexusintegra",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Nexus Integra (@nexusintegra) / X Nuestro COO Salvador Herrando habló a los asistentes de los casos de éxito de @ nexusintegra y cómo Nexus ha ayudado a empresas de distintos sectores en la #TransformacionDigital de su proceso productivo.",
+    "url": "https://x.com/nexusintegra/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra on X: \"¿Te imaginas aprender #chino a través de ... Sep 10, 2018 · Nexus Integra on X: \"¿Te imaginas aprender #chino a través de la #InteligenciaArtificial? Descúbrelo aquí: https://t.co/QEFpPSopLf Vía: @ThinkBig_open Nexus Integra: https://t.co/DJD0bI8Owd #innovacion #robotica #Cultura #BigData\"",
+    "url": "https://x.com/nexusintegra/status/1039062200156147714",
+    "pass": 3
+   },
+   {
+    "quote": "The whole @nexusintegra team wishes you all the best for 2020 ... Dec 24, 2019 · Nexus Integra (@nexusintegra). 4 likes. The whole @nexusintegra team wishes you all the best for 2020 at both professional and personal levels, we hope to continue helping you through your #DigitalTransformation process in the best possible way.",
+    "url": "https://x.com/nexusintegra/status/1209394205065437185",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nexus Integra - LinkedIn Nexus Integra is the ultimate Big Data Industrial IoT platform that helps companies transform their business ecosystem. It allows you to increase your profitability with a proven solution.",
+    "url": "https://www.linkedin.com/company/nexusintegra",
+    "pass": 3
+   },
+   {
+    "quote": "2 \"Nexus Integra\" profiles | LinkedIn There are 2 professionals named \"Nexus Integra\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/Nexus/Integra",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Bocaling - Integra Nexus Inc. and Integra Chain Inc ...Nexus Solusi Integra | LinkedInOptimize your company’s production with Nexus Integra ...Gemma Campos - Head of Operations | Project Manager | Scrum ...Fernanda Terreiro - CEO & Founder da Nexus | Tecnologia e ... As Founder and CEO of Integra Nexus, he directs the development of sovereign blockchain, AI, and data-center systems that d",
+    "url": "https://ph.linkedin.com/in/jonathan-bocaling-a21b389a",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Solusi Integra | LinkedIn PT Nexus Solusi Integra adalah perusahaan konsultan di Purwokerto yang memadukan layanan keuangan, pajak, dan teknologi informasi dalam satu atap. Banyak bisnis mengurus pembukuan, pajak, dan...",
+    "url": "https://id.linkedin.com/company/nexusolusi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nexus Integra | Valencia - Facebook May 6, 2022 · Nexus Integra is the digital transformation enabler based on #IIoT and #BigData technologies. We analyse your specific needs, giving you the effective solution to move towards the complete digitisation of processes and operations.",
+    "url": "https://www.facebook.com/nexusintegra1/",
+    "pass": 3
+   },
+   {
+    "quote": "Integra Nexus Inc. | Taguig - Facebook Nov 13, 2024 · Integra Nexus Inc. , Taguig. 6 followers. Integra Nexus Inc. delivers a modern solution for digital tax collection through the Digital Tax Clea",
+    "url": "https://www.facebook.com/people/Integra-Nexus-Inc/61569077690129/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra - FacebookNexus Integra - FacebookIntegra Nexus | Maricá RJ - FacebookNexus Integra - FacebookNexus Integra - NEW POST Improve the #CMMS ... - Facebook Oct 26, 2018 · Nexus Integra. 16 likes. Nexus Integra es la plataforma tecnológica de Industria 4.0 que garantiza una absoluta transformación digital, integrando todo... Nexus Integra is on Facebook. Join Facebook to connect with Nexu",
+    "url": "https://www.facebook.com/nexusintegra/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexus Integra - Facebook Nexus Integra is on Facebook. Join Facebook to connect with Nexus Integra and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/61564524140555/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nexusintegra.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexusintegra.io/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexusintegra.io/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexusintegra.io/partners/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://car-repo.jp/blog-entry-2026-honda-new-acura-integra-type-s-japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bicyclenet.jp/acura-integra-type-s-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integralife.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.blue-nexus.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nxs.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nexus-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nexusintegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.integralife.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nexusdata.global/category/case-study-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexgintegra.com/portfolio/smart-mfg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/288139-60",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nexus-integra/__BYqL3EuXK3GTaKzH_EvosaAPeOdaPsFel-zQ365nUOE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/nexus-integra/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nexusintegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nexusintegra/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nexusintegra/status/1039062200156147714",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nexusintegra/status/1209394205065437185",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nexusintegra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/Nexus/Integra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/jonathan-bocaling-a21b389a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://id.linkedin.com/company/nexusolusi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nexusintegra1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Integra-Nexus-Inc/61569077690129/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nexusintegra/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61564524140555/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nexusintegra",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nexus Integra 日本 導入",
+   "results": [
+    "https://nexusintegra.io/",
+    "https://car-repo.jp/blog-entry-2026-honda-new-acura-integra-type-s-japan.html",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://bicyclenet.jp/acura-integra-type-s-japan/",
+    "https://www.webcartop.jp/2026/09/1873659/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://nexus-jp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.integralife.jp/",
+    "https://www.blue-nexus.co.jp/en/",
+    "https://nxs.com/",
+    "https://www.nexus-inc.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://zenmutech.com/partner-list/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra Japan",
+   "results": [
+    "https://nexusintegra.io/",
+    "https://nexusintegra.io/industry/",
+    "https://www.linkedin.com/company/nexusintegra",
+    "https://www.integralife.jp/",
+    "https://nexusjapan.io/",
+    "https://www.nexusintegrainc.com/",
+    "https://nexus-jp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra manufacturing customer case study",
+   "results": [
+    "https://nexusintegra.io/colorker-case-study/",
+    "https://nexusintegra.io/use-cases/",
+    "https://nexusdata.global/category/case-study-manufacturing/",
+    "https://nexgintegra.com/portfolio/smart-mfg",
+    "https://integranxt.com/case-studies/",
+    "https://www.casestudies.com/company/biz4group/case-study/integra-customer-case-study",
+    "https://innovationhublive.com/nexus-manufacturing-s-2024-ai-transformation/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra white label OR reseller OR partner program",
+   "results": [
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/288139-60",
+    "https://tracxn.com/d/companies/nexus-integra/__BYqL3EuXK3GTaKzH_EvosaAPeOdaPsFel-zQ365nUOE",
+    "https://www.cbinsights.com/company/nexus-integra/financials",
+    "https://prospeo.io/c/nexus-integrated-limited-revenue",
+    "https://www.crunchbase.com/organization/nexus-integra",
+    "https://prospeo.io/c/integra-funding-solutions-revenue",
+    "https://tracxn.com/d/companies/integra/__AQx4WVbiQwLrgdiKXYy57riRMS8vRk6TBkN791PzZO0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nexus Integra",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nexus Integra",
+   "results": [
+    "https://x.com/nexusintegra",
+    "https://x.com/nexusintegra/with_replies",
+    "https://x.com/nexusintegra/status/1039062200156147714",
+    "https://x.com/nexusintegra/status/1209394205065437185",
+    "https://x.com/Integra_Global",
+    "https://x.com/nexusintegra/status/1629074277323444226",
+    "https://x.com/nexusintegra/status/1043103261996277761"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nexus Integra",
+   "results": [
+    "https://www.linkedin.com/company/nexusintegra",
+    "https://www.linkedin.com/pub/dir/Nexus/Integra",
+    "https://ph.linkedin.com/in/jonathan-bocaling-a21b389a",
+    "https://id.linkedin.com/company/nexusolusi",
+    "https://es.linkedin.com/posts/nexusintegra_artificialintelligence-smartfactory-digitaltransformation-activity-6991666880700665856-yYpp",
+    "https://br.linkedin.com/in/fernanda-terreiro-b530a539",
+    "https://es.linkedin.com/in/gemmacampos/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nexus Integra",
+   "results": [
+    "https://www.facebook.com/nexusintegra1/",
+    "https://www.facebook.com/people/Integra-Nexus-Inc/61569077690129/",
+    "https://www.facebook.com/nexusintegra/",
+    "https://www.facebook.com/61564524140555/",
+    "https://www.facebook.com/p/Integra-Nexus-61574307184515/",
+    "https://www.facebook.com/pages/Nexus-Integra/2101456536532807/",
+    "https://www.facebook.com/nexusintegra1/posts/new-post-improve-the-cmms-productivity-with-an-integrated-operational-platformdi/168002521998094/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://nexusintegra.io/",
+    "https://www.cbinsights.com/company/nexus-integra/people",
+    "https://www.nexusintegrainc.com/",
+    "https://www.crunchbase.com/person/jaime-barba-sevillano",
+    "https://jp.linkedin.com/company/nexusintegra",
+    "https://note.com/nexus126"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nexus Integra X 投稿",
+   "results": [
+    "https://x.com/nexusintegra",
+    "https://nexusintegra.io/",
+    "https://x.com/Integra_Global",
+    "https://nexusintegra.io/product/",
+    "https://www.integranexus.net/zh/",
+    "https://www.integranexus.net/",
+    "https://demo.nexusintegra.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

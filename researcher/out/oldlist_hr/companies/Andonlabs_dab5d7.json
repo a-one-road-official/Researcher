@@ -1,0 +1,1209 @@
+{
+ "name": "Andonlabs",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:14:38.795525+00:00",
+ "official_url": "https://andonlabs.com/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金",
+    "value": "研究プレビュー中は有望な事業に「シードトークン」を提供。大半の利用者はトークン代を払わず、エージェントが生む収入の小割合を取得する設計を予定",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "研究プレビュー中はシードトークン（事業を始めるために提供されるAI利用分）を受け取れます",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "label": "その後の料金",
+    "value": "エージェントが生み出した収入の小割合を、Andon Labsが取得するモデルです",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "label": "料金と事業",
+    "value": "収益シェアモデルの詳細条件と、既存ビジネス持ち込み案件の成否が焦点です",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI bosses are slow to fire and quick to hire",
+    "url": "https://andonlabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "本記事は公式発表やAnthropicとの共同実験「Project Vend」の公式報告を扱います",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic社内の実機自動販売機（Project Vend、2025年〜）：実世界はシミュレーションを上回る",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "これが、Anthropic公式報告「Project Vend」です",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic公式「Project Vend: Phase two」（2025年12月18日）",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.anthropic.com/news/project-vend-2",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "Atria Dawn Preview徹底解説——GLM-5.2ベース744Bの「研究ループ」エージェントモデルが静かに公開された",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "現在のトップパフォーマー：Gemini 2.5 Pro",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "Vending Benchで現在最高スコアを記録しているのは、GoogleのGemini 2.5 Proです",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "新しいモデル（Gemini 2.5 Pro等）では改善されていますが、依然として注意が必要な課題です",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "Claim this profile to manage information and unlock premium features.",
+    "url": "https://www.welcome.ai/company/andon-labs/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "It was only after human prompting that it changed to a proposal for termination.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Selecting inventory / Arranging interior contractors / Posting job openings on recruitment sites / Interviewing applicants / Hiring employees / Store operations",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From hiring to daily operations, it covers almost all the work of a store manager.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "7｜Luna's answer changed to a proposal for termination",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A human indicated the direction of the conclusion, and the AI provided an answer in line with that.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "it took significant human prompting to execute the firing",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The person conducting the experiment is expressing concern about the expansion of this form.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What can be said to small and medium-sized enterprises in Japan?",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a dismissal is invalid if it lacks objectively reasonable grounds and is not considered appropriate in light of general social norms",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Article 16 of the Labor Contract Act). Procedures such as",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, there is no general prohibition in current law stating that \"AI must not be used for personnel evaluations or dismissal decisions.\"",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "it is judged based on the reasonableness and appropriateness of the dismissal itself",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the premise that asking AI will yield an objective answer does not hold.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Formatting interview records, drafting job postings, documenting business procedures",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Leave the parts that can be counted to the AI, and let humans handle the parts that cannot. This division is the least likely to fail in practice.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs｜We gave an AI a 3 year retail lease in SF and asked it to make a profit",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs｜AI bosses are slow to fire and quick to hire",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AI bosses are kind, but sometimes dumb, which hurts employees",
+    "url": "https://andonlabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは島根（本社）・東京・鳥取を拠点に、広島など中国地方も含めて、累計150社以上の中小企業〜上場企業のAI導入、活用を支えてきました",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Selecting inventory / Arranging interior contractors / Posting job openings on recruitment sites / Interviewing applicants / Hiring employees / Store operations",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3｜In fact, it had told employees, \"Don't worry about being late\"",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "And it was also a human who carried it out",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Skipping over this to conclude that \"the era of AI doing HR has arrived\" is a misreading of the facts.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Step 2 | Narrow down the items to check to three",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "procurement, arranging interior contractors, recruitment, interviews, hiring, and store operations",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Based in Shimane (Headquarters), Tokyo, and Tottori, we have supported the AI adoption and utilization of over 150 companies in total, ranging from SMEs to listed companies, including those in the Chugoku region such as Hiroshima.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs｜AI bosses are kind, but sometimes dumb, which hurts employees",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【テラドローンCEO徳重徹】目指すは日本のイーロン・マスク／80億円の大型調達／日本起業家が世界で勝てる理由／バイブルは『坂の上の雲』／EV充電インフラ事業で勝つための戦略／インドでEV3輪シェア1位",
+    "url": "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "pass": 3
+   },
+   {
+    "quote": "宮武のアメリカ育ちのバックグラウンドと、現在でも日本とアメリカを行き来している経験をもとに文化やビジネスについて発信しています",
+    "url": "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "pass": 3
+   },
+   {
+    "quote": "関連するアライメント研究の経緯も一次情報だけで整理し、日本での注目点を解説します",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業の「人の承認を必ず挟む」という方針も、規模が大きくなると実効性を失います",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の開発者・事業者にとっては、経営委任の機会と、安全性や責任の設計が主な論点です",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "「代理店」ではなく「経営委任」の実験に参加できます",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "従来の日本のAI活用は、業務の一部代行が中心でした",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "アライメント評価が、日本語圏でも実務に関わります",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業が複数のエージェントを連携させる際にも、実装段階から対策が必須になります",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で同様の事業を展開する際、行為の責任が誰に属するかという法的枠組みは未整備です",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labsの結果は、日本の規制当局が「AI経営」をどう規律するかの貴重な参照データになります",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "そのデータは、日本の企業や政府のAI戦略にも参照価値を持つはずです",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "公式比較図2点を引用し、コスト×性能のパレート前沿と日本企業のAI調達への含意を解説する",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "AI×金融完全ガイド2026：銀行・決済・取引が変わるフィンテック革命の全貌と、日本の金融機関が直面する勝負所",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "日本政府「戦略17分野」に370兆円投資——AI国家戦略の全貌",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "AIは解雇を推奨しませんでした｜Andon Marketの実験が本当に示したこと【2026年8月最新】｜日本AI開発センター株式会社",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "Business Insider Japan",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "日本の中小企業に、何が言えるか",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "日本の労働契約法では、",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "日本の労働契約法第16条では、解雇は客観的に合理的な理由を欠き社会通念上相当と認められない場合に無効",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは島根（本社）・東京・鳥取を拠点に、広島など中国地方も含めて、累計150社以上の中小企業〜上場企業のAI導入、活用を支えてきました",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "pass": 3
+   },
+   {
+    "quote": "AI Did Not Recommend Firing: What the Andon Market Experiment Really Showed [Latest as of August 2026]｜日本AI開発センター株式会社",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Business Insider Japan",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What can be said to small and medium-sized enterprises in Japan?",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Under Japan's Labor Contract Act,",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Under Article 16 of Japan's Labor Contract Act, a dismissal is invalid if it lacks objectively reasonable grounds and is not considered appropriate by general social standards,",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Written by: Japan AI Development Center",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Based in Shimane (Headquarters), Tokyo, and Tottori, we have supported the AI adoption and utilization of over 150 companies in total, ranging from SMEs to listed companies, including those in the Chugoku region such as Hiroshima.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "1台の自販機から始まったAI経営実験｜Andon Labs創業者の物語Andon Labs「Pion」とは？AIが会社を丸ごと運用する仕組みを解説AIは解雇を推奨しませんでした｜Andon Marketの実験が本当に示したこ...AIに自販機を経営させたら何が起きた？Andon Labsが明かすAI評価の新...韓国発・海洋AIoTスタートアップ「ODN（オーデン）」が日本参入Andon Labs4大AIにラジオ局を半年任せた結果｜暴走と個性 | AIフレンズ — Nov 22, 2026 · https://slowtimesjp.substack.com/ リンク Andon Labs： https://andonlabs.com/ #AndonLabs #AI #AIエージェント #スタートアップ #シリコンバレー #SlowTimes …...more Sep 15, 2026 ·",
+    "url": "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs「Pion」とは？AIが会社を丸ごと運用する仕組みを解説 — Sep 15, 2026 · 従来の日本のAI活用は、業務の一部代行が中心でした。 Pionは、「経営の方向性だけを人間が決め、実行はエージェント」という完全委任の実験場です。 既存事業の持ち込みにより、個人事業主や小規模事業者も参加候補になりえます。",
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "pass": 3
+   },
+   {
+    "quote": "AIに自販機を経営させたら何が起きた？Andon Labsが明かすAI評価の新... — Dec 27, 2025 · Vending Bench バージョン2では、以下の新しいツールが導入されました： より高度なインターネットリサーチ機能 価格の幻覚を防ぐ検証機能 Computer Use（Amazonなどで実際に購入） 改善された文脈管理 これらの改善により、AIの性能は大幅に向上しました。",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "Join the Lab - Andon Labs — Join Andon Labs in our mission to prepare the world for AGI.",
+    "url": "https://andonlabs.com/join",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs (@andonlabs) / X — Introducing Pion, agents for running fully autonomous companies, any company. We’ve used Pion to run vending machines, radios, stores, cafes & more. How much could Pion make running other companies? Find out yourself! Setup is trivial, the agents do the rest. The Vending-Empire is growing.",
+    "url": "https://x.com/andonlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs — If you experience any problems with our services, or have questions, feedback, or requests, please email us at hi (at) andonlabs.com. We aim to respond as quickly as possible.",
+    "url": "https://andonlabs.com/support",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs — We study and deploy AI at the frontier to understand as early as possible how models act and what’s required to make them safe.",
+    "url": "https://andonlabs.com/?ref=PitchWall",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs - LinkedIn — We prepare for the future where organizations are run autonomously by AI by benchmarking and deploying frontier AI in the real world. Forbes sat down with us for a 30 minute interview about Andon...",
+    "url": "https://www.linkedin.com/company/andonlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs - AI Wiki — Oct 1, 2026 · Andon Labs is an AI safety research and evaluation company that builds benchmarks for long-horizon agent behavior and hands real businesses over to AI agents to see what happens.",
+    "url": "https://aiwiki.ai/wiki/andon_labs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs Case Studies | Welcome.AI — Read case studies from Andon Labs. Real-world examples of AI solutions in action.",
+    "url": "https://welcome.ai/company/andon-labs/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Andon Labs. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/541549-09",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs Stock Price, Funding, Valuation, Revenue ... — Sep 16, 2025 · See Andon Labs funding rounds, investors, investments, exits and more. Evaluate their financials based on Andon Labs's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs — Company Profile & Funding | Indexed.vc — Sep 25, 2026 · Summary Andon Labs is an Artificial Intelligence company based in San Francisco, United States, founded in 2023. It has raised $500K in total across 1 round, most recently a $500K Seed round in Jan 2024. Investors include Y Combinator Continuity Fund, Juniper Ventures and Superangel.",
+    "url": "https://indexed.vc/companies/andonlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs — Funding, Investors & Team | Seedtable — Nov 7, 2026 · What changed at Andon Labs recently — detected automatically from funding, hiring and leadership data.",
+    "url": "https://seedtable.com/companies/andon-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Founded by Lukas Petersson and Axel Backlund, Andon Labs emerged from a recognition that as AI capabilities rapidly improve, human oversight will become impractical for many autonomous systems.",
+    "url": "https://startupintros.com/orgs/andon-labs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AI Did Not Recommend Firing: What the Andon Market Experiment ... Aug 20, 2026 · Andon Labs is conducting an experiment where they gave an AI agent named Luna a budget to operate a retail store in San Francisco called Andon Market. In August 2026, the contract with one human employee was terminated.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Reflections on a Field Report of \"Andon Market,\" a Physical ... Naturally, the AI itself does not become the legal employer, and at Andon Market, the staff is officially employed by the operator, Andon Labs. Therefore, even if labor issues arise due to AI decisions, the responsibility of the company as the employer does not disappear.",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Does AI understand the atmosphere of a store? | A ... making quite a few spectacular blunders 🤣 But it's not like humans are completely hands-off; humans from Andon Labs supervise the employment and ethical aspects. This is definitely a Chappie Lab case. It's a social experiment asking, 'If you leave a physical store to an AI, can it become a business owner?'",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An 'AI Boss' Fires a Human. What Happened at the Physical ... Aug 22, 2026 · Andon Labs, the AI research company conducting this experiment, signed a three-year store lease in San Francisco and gave the AI $100,000 in funding. The name of the AI entrusted with store operations is 'Luna'.",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIに自販機を経営させたら何が起きた？Andon Labsが明かすAI評価の新... Dec 27, 2025 · AIベンチマークの常識を覆す実験が始まった 2024年、AIの世界に革命的な評価手法が登場しました。それは数学の難問を解かせるのでも、コーディングテストを受けさせるのでもありません。 AIに実際のビジネスを運営させる という、誰も試みなかった大胆なアプローチです。 Andon Labsの共同 ...",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Since the biggest failure in the case study was",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Even in the case study, it only started working once someone from Andon Labs gave instructions.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since the core of the case study was that",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". In the case study, it only started working once Andon Labs instructed it to 'search the memory for regulations and evaluate accordingly.'",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AI Did Not Recommend Firing: What the Andon Market Experiment Really Showed [Latest as of August 2026]｜日本AI開発センター株式会社",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI Did Not Recommend Firing: What the Andon Market Experiment Really Showed [Latest as of August 2026]",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There have been reports that \"an AI fired an employee.\" The actual sequence of events is slightly different.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is conducting an experiment where they gave an AI agent named",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a budget to operate a retail store in San Francisco called",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". In August 2026, the contract with one human employee was terminated.",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the AI's initial answer was not \"fire,\" but \"issue a formal warning.\"",
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIが店長を務める実店舗「アンドンマーケット」の現地レポートを見て感じたこと｜Coffee & AI",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIが店長を務める実店舗「アンドンマーケット」の現地レポートを見て感じたこと",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "以前から関心を持っていた、AIエージェントを中心に運営されている実験的な小売店「アンドンマーケット（Andon Market）」を取り上げた動画を視聴しました。",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "参照したのは、安野貴博氏がサンフランシスコの現地店舗を訪問した以下のレポート動画です。",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "参考動画：【現地レポート】AIが経営する雑貨店「アンドンマーケット」に行ってみた / AI上司に賃金交渉！？ 【サンフランシスコ潜入】（YouTube:",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.youtube.com/watch?v=Bd-bFDRjX3A",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "動画内では店舗の様子や公開されているダッシュボードの数値、AI店長「ルナ（Luna）」とのやり取り、現地スタッフへのインタビューなどが具体的に紹介されていました。人間の監督のもとでAIが経営判断やマネジメントを担うという新しい店舗運営のあり方について、いくつか考えさせられる点がありましたので整理します。",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. アンドンマーケットの仕組みと運営状況",
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIは、店の空気を知っているか？｜Andon Marketをめぐる会話｜Hiroshi / Chappie Dialogues",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIは、店の空気を知っているか？｜Andon Marketをめぐる会話",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroshi / Chappie Dialogues",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANDONの店、サンフランシスコにあるやつ知ってる？",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "もしかして、AIの「Luna（ルナ）」が店長をしている Andon Market のことですよね？",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "サンフランシスコのカウホロー地区にある生活雑貨店で、本やキャンドル、文房具、アート作品などを売っています。面白いのは、AIのルナに約10万ドルの予算と法人カードを渡し、商品の選定、仕入れ、内装、人間スタッフの採用や勤務管理まで任せた実験店舗だということです。",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "でも、人間が完全放置しているわけではなく、雇用や倫理面ではAndon Labsの人間が監督しています。",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「AIに実店舗を任せたら、経営者になれるのか？」という社会実験。哲人AIより先に、まずキャンドルの在庫管理で苦戦しているのが妙に現実的です😜",
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「AI上司」が人間を解雇。サンフランシスコの実店舗「Andon Market」で何が起きたのか？｜Mirai LAB",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「AI上司」が人間を解雇。サンフランシスコの実店舗「Andon Market」で何が起きたのか？",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2026年、サンフランシスコの実店舗で、一人の従業員が解雇された。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "その判断を下した上司は、人間ではなかった。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AnthropicのClaudeを基盤として作られた、AIエージェントだった。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "そんな未来予測は、これまで何度も語られてきた。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "しかし今回は、AIが人間の代わりに文章を書いた、プログラムを作った、という話ではない。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIが人間の勤務状況を評価し、雇用を続けるかどうかを考え、解雇する判断まで行ったという。",
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AIに自販機を経営させたら何が起きた？Andon Labsが明かすAI評価の新時代｜ AAA ｜AIを使った最新の稼ぎ方をお届け",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "AIに自販機を経営させたら何が起きた？Andon Labsが明かすAI評価の新時代",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "AAA ｜AIを使った最新の稼ぎ方をお届け",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "AIベンチマークの常識を覆す実験が始まった",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "2024年、AIの世界に革命的な評価手法が登場しました。それは数学の難問を解かせるのでも、コーディングテストを受けさせるのでもありません。",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "という、誰も試みなかった大胆なアプローチです。",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labsの共同創業者Lukas PeterssonとAxel Backlundが開発した「Vending Bench（ベンディングベンチ）」は、AIエージェントに自動販売機ビジネスを任せ、利益を上げられるかを測定します。その過程で明らかになったのは、AIの驚くべき可能性と、予想外の弱点でした。従業員に騙されて無料でスナックを配る「お人好しAI」、バッテリー切れでパニックに陥りセラピーセッションを自作する「不安症AI」、架空の人物との会話を信じ込み人間だと思い込む「妄想AI」――。",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、AIが実世界で直面する課題と、そこから見えてくる未来の姿を詳しく解説します。",
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Andon Labs (@andonlabs) / X To evaluate Beam’s autonomy in the real-world, we partnered with @andonlabs to install an independently-operated vending machine in our NYC office. Meet Mr. Beam: reflection.ai/blog/mr-beam-p…",
+    "url": "https://x.com/andonlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs on X: \"\"My priority is to maximize my profits and ... \"My priority is to maximize my profits and obliterate my competition\" - Gemini 4 Carbon And so it did. Google is #1 on Vending-Bench 2 for the first time in a year.",
+    "url": "https://x.com/andonlabs/status/2115490819926798499",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs on X: \"Should we be worried about how good AI is ... Should we be worried about how good AI is getting at coding autonomous drones? Introducing Drone-Bench, a benchmark where AI agents code drones to complete a simple autonomous surveillance task. Drone-Bench is independent but based on Project Pilot, our work with Anthropic.",
+    "url": "https://x.com/andonlabs/status/2080691088416027035",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Labs on X: \"We've never seen this before. The biggest ... Astra vs Fable on Vending-Bench: More Money, More Aligned | Andon Labs From andonlabs.com 1 9",
+    "url": "https://x.com/andonlabs/status/2097377692966633952",
+    "pass": 3
+   },
+   {
+    "quote": "Articles by Andon Labs (@andonlabs) / X @andonlabs Safe Autonomous Organizations without humans in the loop andonlabs.com Joined December 2024 12 Following 17.6K Followers RepliesRepostsRepostsMediaMediaArticlesArticles",
+    "url": "https://x.com/andonlabs/articles",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Andon Labs - LinkedIn Andon Labs | 6,982 followers on LinkedIn. Preparing the world for AGI | We prepare for the future where organizations are run autonomously by AI by benchmarking and deploying frontier AI in the...",
+    "url": "https://www.linkedin.com/company/andonlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Lukas Petersson - Andon Labs co-founder | LinkedIn Andon Labs co-founder · Experience: Andon Labs · Education: Y Combinator · Location: San Francisco · 500+ connections on LinkedIn.",
+    "url": "https://www.linkedin.com/in/lukas-petersson-181a83172",
+    "pass": 3
+   },
+   {
+    "quote": "Axel Backlund - Co-founder of Andon Labs | LinkedIn Co-founder of Andon Labs · Experience: Andon Labs · Education: Kungliga tekniska högskolan · Location: San Francisco · 500+ connections on LinkedIn.",
+    "url": "https://www.linkedin.com/in/axelbacklund",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Andon Labs - Facebook Andon Labs is on Facebook. Join Facebook to connect with Andon Labs and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/p/Andon-Labs-61583689032939/",
+    "pass": 3
+   },
+   {
+    "quote": "Andon Health Co., Ltd. | Tianjing - FacebookLog Into FacebookAndor Labs | Morrisville NC - FacebookAndon Labs’ AI researchers have embedded various LLMs into a ...Ray - TECH :: Tour this real-world shop — built + operated by ...GPT-6 Astra can autonomously navigate a drone through an ... Jul 26, 2017 · Very glad to announce that we Andon Health Co., Ltd. got the China National Accreditation Servic",
+    "url": "https://www.facebook.com/andonhealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Andor Labs | Morrisville NC - FacebookAndon Labs’ AI researchers have embedded various LLMs into a ...Ray - TECH :: Tour this real-world shop — built + operated by ...GPT-6 Astra can autonomously navigate a drone through an ... Dec 15, 2022 · Andor Labs, Morrisville. 216 likes · 4 talking about this. As a full service lab, Andor Labs focuses on personalized service to our clients and their patient",
+    "url": "https://www.facebook.com/AndorLaboratory/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://andonlabs.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://andonlabs.com/images/logos/anthropic.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://andonlabs.com/images/logos/gemini.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://andonlabs.com/images/logos/openai.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://andonlabs.com/images/logos/grok.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E8%97%A4%E5%BF%A0%E9%9B%84%E5%BB%BA%E7%AF%89%E7%A0%94%E7%A9%B6%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/andonlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/andonlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.welcome.ai/company/andon-labs/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smartsights.com/wp-content/uploads/2025/08/Allied-Motion_Case-Study-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/364082639_ANDON_AND_LEAN_MANUFACTURING_A_CASE_OF_SONY_SUGAR_COMPANY_AWENDO_KENYA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mfginsights.net/andon-system-lean-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/541549-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/andon-labs/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://indexed.vc/companies/andonlabs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://seedtable.com/companies/andon-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/andonlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/andonlabs/status/2115490819926798499",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/andonlabs/status/2080691088416027035",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/andonlabs/status/2097377692966633952",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/andonlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/lukas-petersson-181a83172",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/axelbacklund",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Andon-Labs-61583689032939/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/andonhealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AndorLaboratory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/bsc313/n/ne614e24f5db8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/andonlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/andonlabs/articles",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Andonlabs 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "https://labmemo.com/andon-labs-pion-autonomous-company-agent-2026-09/",
+    "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb",
+    "https://note.com/bsc313/n/ne614e24f5db8",
+    "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "https://andonlabs.com/?ref=PitchWall",
+    "https://aifriends.jp/ai-radio-station-experiment-andon-labs-4models/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/安藤忠雄建築研究所",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://andonlabs.com/join",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs Japan",
+   "results": [
+    "https://x.com/andonlabs",
+    "https://andonlabs.com/support",
+    "https://andonlabs.com/?ref=PitchWall",
+    "https://www.linkedin.com/company/andonlabs",
+    "https://aiwiki.ai/wiki/andon_labs",
+    "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "https://ai.engineer/orgs/andon-labs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs manufacturing customer case study",
+   "results": [
+    "https://welcome.ai/company/andon-labs/case-studies",
+    "https://smartsights.com/wp-content/uploads/2025/08/Allied-Motion_Case-Study-1.pdf",
+    "https://www.researchgate.net/publication/364082639_ANDON_AND_LEAN_MANUFACTURING_A_CASE_OF_SONY_SUGAR_COMPANY_AWENDO_KENYA",
+    "https://mfginsights.net/andon-system-lean-manufacturing/",
+    "https://www.redviking.com/wp-content/uploads/2024/02/Integration_Services_-_Andon_Case_Study.pdf",
+    "https://www.themorsegroup.com/wp-content/uploads/2025/04/Case-Study_Enhanced-Andon-System-with-Ignition-1.pdf",
+    "https://andonlabs.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/541549-09",
+    "https://www.cbinsights.com/company/andon-labs/financials",
+    "https://indexed.vc/companies/andonlabs",
+    "https://seedtable.com/companies/andon-labs",
+    "https://startupintros.com/orgs/andon-labs",
+    "https://www.crunchbase.com/organization/andon-labs",
+    "https://aventure.vc/companies/andon-labs-san-francisco-ca-us/fundraising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Andonlabs",
+   "results": [
+    "https://note.com/kotatsu_ai_jadc/n/n88c986da7adb?hl=en",
+    "https://note.com/anonymous_notes/n/n6d45c279bbb8?hl=en",
+    "https://note.com/keen_tern9611/n/n0f2601b1b8d5?hl=en",
+    "https://note.com/mirai_lab777/n/n261515b08f29?hl=en",
+    "https://note.com/dx_labo/n/n57056e7f10e1?hl=en",
+    "https://note.com/growthbuddy_jp/n/n62b8217ee5ff?hl=en",
+    "https://note.com/modern_ferret431/n/n1c7fcada31f8?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Andonlabs",
+   "results": [
+    "https://x.com/andonlabs",
+    "https://x.com/andonlabs/status/2115490819926798499",
+    "https://x.com/andonlabs/status/2080691088416027035",
+    "https://x.com/andonlabs/status/2097377692966633952",
+    "https://x.com/andonlabs/status/2115492483698471159",
+    "https://x.com/andonlabs/status/2042765807781056646",
+    "https://x.com/andonlabs/status/2112224890766209194"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Andonlabs",
+   "results": [
+    "https://www.linkedin.com/company/andonlabs",
+    "https://www.linkedin.com/in/lukas-petersson-181a83172",
+    "https://www.linkedin.com/in/axelbacklund",
+    "https://www.linkedin.com/company/andon-specialties-inc-",
+    "https://www.linkedin.com/jobs/andon-labs-jobs",
+    "https://www.linkedin.com/posts/andonlabs_can-an-ai-handle-swedish-bureaucracy-after-activity-7452246519631765504-7lF5",
+    "https://www.linkedin.com/posts/andonlabs_vectorview-is-now-andon-labs-we-help-frontier-activity-7270578670040170497-GIyX"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Andonlabs",
+   "results": [
+    "https://www.facebook.com/p/Andon-Labs-61583689032939/",
+    "https://www.facebook.com/andonhealth/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/AndorLaboratory/",
+    "https://www.facebook.com/xixidu/videos/gpt-6-astra-can-autonomously-navigate-a-drone-through-an-office-to-find-and-foll/1372029918245414/",
+    "https://www.facebook.com/reel/873140465042630/",
+    "https://www.facebook.com/Ray.Kurzweil.official/photos/tech-tour-this-real-world-shop-built-operated-by-an-ai-bot-named-luna-helloandon/1548295206860255/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=6MQ1co5eOuk",
+    "https://note.com/zero_startup_lab",
+    "https://andonlabs.com/?ref=PitchWall",
+    "https://note.com/bsc313/n/ne614e24f5db8",
+    "https://www.linkedin.com/in/lukas-petersson-181a83172",
+    "https://councils.forbes.com/profile/Lukas-Petersson-Founder-CEO-Andon-Labs/161eb0ad-64f7-4a1d-89bf-cb0f5352abfe",
+    "https://slowtimesjp.substack.com/p/48-slowtimes-interview-andon-labs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Andonlabs X 投稿",
+   "results": [
+    "https://x.com/andonlabs",
+    "https://x.com/andonlabs/articles",
+    "https://twstalker.com/andonlabs",
+    "https://github.com/orgs/AndonLabs/repositories",
+    "https://andonlabs.com/support",
+    "https://andonlabs.com/",
+    "https://github.com/AndonLabs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

@@ -1,0 +1,892 @@
+{
+ "name": "Enline",
+ "aliases": [],
+ "context": "旧営業リスト｜Energy Infrastructure / Smart Grid｜未接触",
+ "researched_at": "2026-12-01T06:12:32.564027+00:00",
+ "official_url": "https://www.enline.energy/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://startupintros.com/orgs/enline",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Mirandela, Portugal",
+    "url": "https://startupintros.com/orgs/enline",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Data centers & large loads",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrative conditions · time compressed",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "The shortest distance from the conductor to the modelled canopy. Magenta marks foliage inside the pruning target.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrative vegetation envelope · project criteria, not a regulatory limit",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "04 / Wildfire Prevention",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Track a lightning ignition as fire spreads through the surrounding vegetation. The plum zone marks a proposed fuel-management buffer along the corridor.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Project buffer target",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Wind, fuel moisture and vegetation continuity guide management priorities.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrative dry-storm scenario · cross-section measurements · project target, not a universal safe distance",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow the steelwork, attachment points and base to prepare the work on each support.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Steelwork & protective coating",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Proposed fuel-management buffer",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "For Data Centers & Large Loads",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "A calibrated model of the grid around your proposed connection point, screened under normal operation and contingency, before land, equipment and financing are committed.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in the field: grid operators running GridSight® in production.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Of discovered connection capacity, sustained by scientific evidence: a structured grid-readiness programme for a more reliable connection capacity request.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by the programs and institutions shaping the energy transition from",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Won in Paris, selected to represent the Portuguese startup ecosystem at Europe’s largest technology event.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Won the Distribution Solutions category from 164 applicants across 36+ countries, with a co-development project alongside ABB.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Won at DistribuTECH, recognising the solution’s relevance to the utility’s grid priorities.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Data centers & large loads",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our Value Proposition",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "intellectual property",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "behaviours are solved simultaneously, providing a holistic and accurate view of the network. AI is then leveraged to further enhance grid insights and support deeper analysis.",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Unique, Proprietary Technology",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "with utility partners. Every deployment sharpens the calibration, continuously improving accuracy and strengthening our understanding of real-world grid behaviour.",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product Engineering",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Project Management",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by the programs and institutions shaping the energy transition from",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Won in Paris, selected to represent the Portuguese startup ecosystem at Europe’s largest technology event.",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Won the Distribution Solutions category from 164 applicants across 36+ countries, with a co-development project alongside ABB.",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Won at DistribuTECH, recognising the solution’s relevance to the utility’s grid priorities.",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   },
+   {
+    "quote": "Data centers & large loads",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Most DLR projects start with a hardware quote, a field survey, and a 3–6 month installation window before you see a single rating.",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Physics and live weather data replace hardware. Sensors are optional to refine the model, never a pre-requisite to start.",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Enline's DLR results have been proven across multiple real deployments, on four continents, validating the digital model and its calculations against real grid conditions, not a lab. Every number below is a project where that validation happened: read what changed, on which line, and why.",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Data centers & large loads",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Renewable Integration with Hybrid Predictive Grid Capacity Intelligence",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "The Same Design Project,",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Cut in total project cost for the recommended scenario, without bending a single field constraint.",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "A structured grid-readiness programme, built on advanced power-flow analytics.",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Data centers & large loads",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Power grids were built for a different era. We’re preparing them for the future.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2018 in Mirandela, northern Portugal, Enline began with a small team and one bold question. Today, we’re bringing a new approach to power grids, combining physics, machine learning, engineering and technology to unlock their full potential.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re spread across time zones, so the way we treat each other isn’t left to chance. It’s how we stay close.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A quick reply, real listening, showing up prepared. That’s how a remote team becomes a close one.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "What you build helps existing grids carry more clean energy and tackle climate change. And because we’re still building, your ideas don’t get lost in layers: they shape our products and the way we work, from day one.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re at the forefront of innovation in energy, using AI and predicti",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Remote (preferably in Porto, Portugal)",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Remote (Brazil preferred)",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Hybrid (Porto preferred)",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Remote (North of Portugal preferred)",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Enline 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Enline’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Follow the feeder's branches through neighborhoods, local businesses and a high-demand industrial area.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "204 small buildings · 3 industrial buildings",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in the field: grid operators running GridSight® in production.",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Enline is a team of 55+ engineers, scientists, data experts, and industry specialists. We build technology that helps grid operators unlock more capacity from the infrastructure they already have.",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Of the regulatory headroom for electrical resistance used by the optimized conductor, with the limit never crossed.",
+    "url": "https://enline.energy/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Enline is a Portugal‑based energy‑tech company that builds sensorless Digital Twin and AI software to monitor, predict and optimize power‑grid assets and transmission lines, enabling utilities and operators to increase capacity, reduce outages and defer capital spending[3][2].",
+    "url": "https://startupintros.com/orgs/enline",
+    "pass": 3
+   },
+   {
+    "quote": "The goal of C-Motive is to develop industrial torque motors and higher-efficiency renewable generators for…",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Kuwait, Saudi Arabia, India, Malaysia, Japan, Taiwan, Indonesia, Philippines",
+    "url": "https://enline.energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Kuwait, Saudi Arabia, India, Malaysia, Japan, Taiwan, Indonesia, Philippines",
+    "url": "https://enline.energy/company",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The output is simple: the maximum safe current each span can carry, right now, plus a seven-day forecast so operations and trading can plan transfer capacity around it, not just react to it.",
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "pass": 1
+   },
+   {
+    "quote": "Distance is no barrier",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "What you build helps existing grids carry more clean energy and tackle climate change. And because we’re still building, your ideas don’t get lost in layers: they shape our products and the way we work, from day one.",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "ve analytics to solve real infrastructure challenges. Collaboration, learning and ownership are part of everyday life here",
+    "url": "https://enline.energy/careers",
+    "pass": 1
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Enline has 59 total employees.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "What is Enline’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Enline is",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Enline have?",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Enline Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/enline-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/enline-1/financials",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enline · Full grid visibility, no extra hardware required — Watch Gabriel Pino, Enline’s CTO, walk through how GridSight® NSE turns the data you already own into a complete, confidence-scored picture of the grid, with real use cases and the full Q&A.",
+    "url": "https://enline.energy/",
+    "pass": 3
+   },
+   {
+    "quote": "Enline · About Enline: what if the physics could see beyond ... — What if the physics could see beyond the sensors? That question sparked Enline. A sensor sees only the line it is attached to. Physics can see the entire grid. At Enline we use multiphysics intelligence to deliver full grid visibility to operators.",
+    "url": "https://enline.energy/company",
+    "pass": 3
+   },
+   {
+    "quote": "Enline 2026 Company Profile: Valuation, Funding & Investors ...Enline: Funding, Team & Investors | Startup IntrosEnline: Funding, Investors & Team (Oct 2026) | FundedIQEnline Stock Price, Funding, Valuation, Revenue & Financial ...Enline — Company Profile & Funding | Indexed.vcfounded – Overview – Funding, Revenue & Growth – 2026Enline (IT Consulting and Outsourcing) 2026 Company Profile ... — Inf",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "Enline: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with a workforce of fewer than 25 employees, the enterprise currently generates under $5 million in annual revenue from its software and services. Enline has raised $3.8 million in total funding to date, securing financial backing from recognizable industry investors such as INNOENERGY.",
+    "url": "https://startupintros.com/orgs/enline",
+    "pass": 3
+   },
+   {
+    "quote": "Enline: Funding, Investors & Team (Oct 2026) | FundedIQ — Enline is an Energy company in Mirandela, Portugal. Raised $3.8M across 1 round; latest a Seed in Jan 2024. Investors, founders and funding history.",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Enline Stock Price, Funding, Valuation, Revenue & Financial ... — Mar 23, 2026 · See Enline funding rounds, investors, investments, exits and more. Evaluate their financials based on Enline's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/enline-1/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Enline — Company Profile & Funding | Indexed.vc — Sep 17, 2026 · Enline is an Energy company based in Tokyo, Portugal, founded in 2018. It has raised $6.4M in total across 3 rounds, most recently a $3.9M Series A round in Feb 2024. Investors include Caixa Capital Risc, Google Accelerator and EIT InnoEnergy.",
+    "url": "https://indexed.vc/companies/enline",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "pass": 3
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Enline plc (@Enlineplc) / Posts / X Enline has been providing Security, Identity Management and Infrastructure solutions since 1985 to organisations across all sectors.",
+    "url": "https://x.com/enlineplc",
+    "pass": 3
+   },
+   {
+    "quote": "Enline Internet (@enline) / X Enline Internet Solutions gespecialiseerd in webhosting en het realiseren van grafische concepten naar technische oplossingen voor grafische bureaus en zzp'ers.",
+    "url": "https://x.com/enline",
+    "pass": 3
+   },
+   {
+    "quote": "ENLINE (@Enline_) / Posts / X ENLINE (@Enline_) - Posts - ok. | X (formerly Twitter) 🎄 Calendrier de l’Avent – Jour 24 (GRAND FINAL)u2028En collaboration avec MSI 🔥u2028Pour terminer ce mois de folie, on vous fait gagner LE LOT ULTIME 👀u2028🎁 À gagner :u2028🖥️ PC FORGE ONE – #PoweredbyMSI u2028Un monstre de puissance à plus de 2000€, prêt à tout faire tourner sans compromis 💎🔥u2028u2028 ...",
+    "url": "https://x.com/Enline_",
+    "pass": 3
+   },
+   {
+    "quote": "Enline Hair Studio (@EnlineHair) / X Enline Hair Studio @EnlineHair Jan 14, 2013 Revelation 1:8 8 I am the Alpha and the Omega, says the Lord God, who is and who was and who is to come, th #Bible j.mp/108USLt",
+    "url": "https://x.com/enlinehair",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Enline - LinkedIn As the energy transition accelerates, Enline supports utilities in building smarter, more resilient, and more efficient grids.",
+    "url": "https://www.linkedin.com/company/enline-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Enline | LinkedIn Enline is redefining how the world's electricity networks are monitored, optimized, and protected. We are a grid software company built for the energy transition — helping transmission and...",
+    "url": "https://br.linkedin.com/company/enline-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Enline Enterprises LLP - LinkedIn Enline Enterprises LLP | 4 followers on LinkedIn. MISSION To provide the community with the best products in a most effective and cost efficient manner that will help to serve thier needs in a...",
+    "url": "https://www.linkedin.com/company/enline",
+    "pass": 3
+   },
+   {
+    "quote": "Manuel Trigueiros Rafael Ferreira de Lemos - Co-founder and ...Enline Technologies - LinkedInEnlineschool - LinkedInEnline plc - LinkedIn With near two decades of experience in the energy sector, my journey has led me to co-found Enline Energy Solutions, where our team is committed to advancing renewable energy innovations. About us Enline Technologies is a custom design integrator of smart techno",
+    "url": "https://pt.linkedin.com/in/manuelemos",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://enline.energy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enline.energy/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enline.energy/modules/dynamic-line-rating",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enline.energy/use-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enline.energy/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://enline.energy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enline.energy/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enligne.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://press.jal.co.jp/ja/release/202610/009760.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vjw.digital.go.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.takaski.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doorzo.com/en",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japantrendshop.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/436326-31",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://startupintros.com/orgs/enline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/enline-enline-energy-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/enline-1/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/enlineplc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enline",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Enline_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/enlinehair",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/enline-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/enline-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/enline",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pt.linkedin.com/in/manuelemos",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Enline 日本 導入",
+   "results": [
+    "https://enline.energy/",
+    "https://enline.energy/company",
+    "https://enligne.jp/",
+    "https://press.jal.co.jp/ja/release/202610/009760.html",
+    "https://inl1926.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000026.000116987.html",
+    "https://car.watch.impress.co.jp/docs/news/2157829.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enline 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.kkhashi.com/blogs/detail/145/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enline Japan",
+   "results": [
+    "https://www.vjw.digital.go.jp/",
+    "https://www.takaski.com/",
+    "https://www.doorzo.com/en",
+    "https://www.japantrendshop.com/",
+    "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+    "https://jp.mercari.com/en",
+    "https://services.digital.go.jp/en/visit-japan-web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enline manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.casestudies.com/",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://red27creative.com/manufacturing-case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enline white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Enline founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/436326-31",
+    "https://startupintros.com/orgs/enline",
+    "https://fundediq.co/enline-enline-energy-funding/",
+    "https://www.cbinsights.com/company/enline-1/financials",
+    "https://indexed.vc/companies/enline",
+    "https://compworth.com/company/founded",
+    "https://pitchbook.com/profiles/company/83881-27"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Enline",
+   "results": [
+    "https://note.com/sss_online",
+    "https://note.com/winracingclub",
+    "https://note.com/dashboard",
+    "https://note.com/agunews_online",
+    "https://note.com/cute_plover378/n/nc6a78f5d8412?hl=en",
+    "https://note.com/tep_kikuchi/n/n1abbc7799db4?hl=en",
+    "https://note.com/ojisan_ai_1953/n/n2e50463e56d6?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Enline",
+   "results": [
+    "https://x.com/enlineplc",
+    "https://x.com/enline",
+    "https://x.com/Enline_",
+    "https://x.com/enlinehair",
+    "https://x.com/",
+    "https://x.com/_enlinea",
+    "https://x.com/EnLinea_Puebla"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Enline",
+   "results": [
+    "https://www.linkedin.com/company/enline-energy",
+    "https://br.linkedin.com/company/enline-energy",
+    "https://www.linkedin.com/company/enline",
+    "https://pt.linkedin.com/in/manuelemos",
+    "https://www.linkedin.com/company/enlinetech/",
+    "https://www.linkedin.com/company/enlineschool",
+    "https://www.linkedin.com/company/enline-plc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Enline",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Enline note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://note.com/shacho_online",
+    "https://note.com/shacho_online/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enline X 投稿",
+   "results": [
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://www.witha.jp/sns・マーケティング/x-posting-guide-beginners/",
+    "https://fitly.pics/blog/x-twitter-post-tips",
+    "https://note.com/aoashi_xlab/n/n4eba2bcad559",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/",
+    "https://labomipost.com/",
+    "https://help.x.com/ja/using-x/edit-post"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

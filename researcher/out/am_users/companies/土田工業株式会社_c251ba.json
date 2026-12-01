@@ -1,0 +1,409 @@
+{
+ "name": "土田工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T06:09:18.356594+00:00",
+ "official_url": "http://www.tsuchidakogyo.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "ご住所",
+    "value": "例）土田工業 選択してください 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 例）ｘｘ市ｘｘ町２−４−１２",
+    "url": "https://www.tsuchidakogyo.jp/inq.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　　土田　淳平",
+    "url": "https://www.tsuchidakogyo.jp/out.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "12名",
+    "url": "https://www.tsuchidakogyo.jp/out.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "→鉄・ステンレス・アルミ・チタン・真鍮 他",
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "土田工業株式会社では、プレス、板金、熔接、研磨加工にて単品から量産品などあらゆるご要望に短納期・高品質でお応えさせていただきます",
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 土田工業 株式会社 新潟県燕市 金属什器のプロ — 会社概要 土田工業 株式会社 新潟県燕市 金属什器のプロ 土田工業株式会社 https://www.tsuchidakogyo.jp > out",
+    "url": "https://www.tsuchidakogyo.jp/out.html",
+    "pass": 3
+   },
+   {
+    "quote": "土田工業 | 企業 情報 | イプロスものづくり — 土田工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社土田工業 採用サイト — 有限 会社土田工業 採用サイト イツザイ（it'szai） https://clients.itszai.jp > ...",
+    "url": "https://clients.itszai.jp/4d5463784d7a453d",
+    "pass": 3
+   },
+   {
+    "quote": "求人案内｜ 土田工業 株式 会社 — 求人案内｜ 土田工業 株式 会社 tsuchida-industry.co.jp https://www.tsuchida-industry.co.jp > recruit",
+    "url": "https://www.tsuchida-industry.co.jp/recruit/",
+    "pass": 3
+   },
+   {
+    "quote": "土田工業 の企業 情報 | バフェット・コード — 土田工業 の企業 情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/90owpiigoc/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ 土田工業 株式会社 新潟県燕市 金属什器のプロ — お問合せ 土田工業 株式会社 新潟県燕市 金属什器のプロ 土田工業株式会社 https://www.tsuchidakogyo.jp > inq",
+    "url": "https://www.tsuchidakogyo.jp/inq.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 土田工業 株式会社 — お問い合わせ ｜ 土田工業 株式会社 tsuchida-industry.co.jp https://www.tsuchida-industry.co.jp > contact",
+    "url": "https://www.tsuchida-industry.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜土田工業株式会社-三重県の土木工事、エクステリア工事、外構工事",
+    "url": "https://www.tsuchida-industry.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは下記のフォームから送信下さい",
+    "url": "https://www.tsuchida-industry.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "土田工業 株式会社 (@tsuchidakogyo) - About | Facebook 土田工業 株式会社 (@tsuchidakogyo) - About | Facebook Facebook https://www.facebook.com > ... > 土田工業株式会社",
+    "url": "https://www.facebook.com/tsuchidakogyo/about/",
+    "pass": 3
+   },
+   {
+    "quote": "土田工業 株式会社 | Tsubame-shi Niigata - Facebook 土田工業 株式会社 | Tsubame-shi Niigata - Facebook Facebook https://www.facebook.com > ... > 商業・工業 > 製造業",
+    "url": "https://www.facebook.com/tsuchidakogyo/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 土田工業 - Página inicial | Facebook 株式会社 土田工業 - Página inicial | Facebook Facebook https://pt-pt.facebook.com > pages > 株式会社土田工業",
+    "url": "https://pt-pt.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 土田工業 - Startseite | Facebook 株式会社 土田工業 - Startseite | Facebook Facebook https://de-de.facebook.com > pages > 株式会社土田工業",
+    "url": "https://de-de.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tsuchidakogyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuchidakogyo.jp/inq.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuchidakogyo.jp/out.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tsuchidakogyo.jp/top/out2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuchidakogyo.jp/top/menu/gaiyo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2049028/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clients.itszai.jp/4d5463784d7a453d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuchida.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuchida-industry.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/tsuchidakogyo/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tsuchidakogyo/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pt-pt.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de-de.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "土田工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://shinko56.com/trial.html",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.tsuchida-chem.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "土田工業 会社概要 事業内容",
+   "results": [
+    "https://www.tsuchidakogyo.jp/out.html",
+    "https://mono.ipros.com/company/detail/2049028/",
+    "https://clients.itszai.jp/4d5463784d7a453d",
+    "https://www.tsuchida-industry.co.jp/recruit/",
+    "https://www.buffett-code.com/company/90owpiigoc/",
+    "https://compalyze.co.jp/company/2290002005330",
+    "https://salesnow.jp/db/companies/jcbe2f63frmaam130",
+    "https://townwork.net/viewjob/jobid_25eccbf91dfcfe11/",
+    "https://tsukulink.net/hiroshima/city_341053/128320",
+    "https://ja.wikipedia.org/wiki/津田工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "土田工業 お問い合わせ メール",
+   "results": [
+    "https://www.tsuchida.co.jp/contact/",
+    "https://www.tsuchidakogyo.jp/inq.html",
+    "https://www.tsuchida-industry.co.jp/contact/",
+    "https://www.tsuchida-net.co.jp/pages/4/",
+    "https://www.tsuchidagomu.jp/contact/",
+    "https://factarium.jp/factory/tsuchidakogyo/",
+    "https://tsuchida-welding.jp/pages/contact",
+    "https://tsubame-koba.link/company/forging/%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD%E3%80%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=2332",
+    "https://www.tsudaindustrial.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 土田工業",
+   "results": [
+    "https://note.com/tsuchisaka/n/n8eb21a1ad9a9",
+    "https://note.com/willdriven/n/nb2b748cf2427",
+    "https://note.com/sankituushin/n/nb0f060dac147",
+    "https://note.com/shirasagiknit_tm/n/ndc474f77813d",
+    "https://note.com/sankituushin/n/nbbfb0e1da4fa",
+    "https://note.com/bluefieldenergy/n/na799fa642cc2",
+    "https://note.com/jukifandom/n/ne1dcdfb28a76",
+    "https://note.com/maastechjapan/n/n5f3ece98c4ad",
+    "https://note.com/shironishi/n/ncc2588b5e9cb",
+    "https://note.com/tagamachinet/n/nffd90e804ec9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 土田工業",
+   "results": [
+    "https://x.com/maigo_1986/status/486051176597557248",
+    "https://x.com/tsutida_body",
+    "https://x.com/NIKKOICEBUCKS/status/2117814807642706375",
+    "https://x.com/heso1242/status/2055877445241409629",
+    "https://x.com/AIST_JP/status/2043162250685317315",
+    "https://x.com/tsuchidahamono/status/2036229591992508723",
+    "https://x.com/tsuchidahamono/status/2054357573504250304",
+    "https://x.com/keihin_panel/status/2033435938559533193",
+    "https://x.com/JRFUMedia/status/2060630967618842933",
+    "https://x.com/tsuchidaminori"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 土田工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E5%9C%9F%E7%94%B0",
+    "https://www.linkedin.com/pub/dir/%E6%B8%85%E4%B9%85/+",
+    "https://www.linkedin.com/pub/dir/Takayuki/Tsuchida",
+    "https://lr.linkedin.com/jobs/view/%EF%84%B8%E5%81%A5%E5%BA%B7%E4%BA%8B%E6%A5%AD%E6%89%80%E5%AE%A3%E8%A8%80-at-%EF%BC%88%E6%A0%AA%EF%BC%89%E5%9C%9F%E7%94%B0%E7%94%A3%E6%A5%AD-4431954506?position=11&pageNum=0&refId=32e4uNnjLekacPd7QqucAg%3D%3D&trackingId=pC3CZpOC3iWoWDIRGK%2BSQw%3D%3D",
+    "https://jp.linkedin.com/in/yosuke-tsuchida-%E5%9C%9F%E7%94%B0%E9%99%BD%E4%BB%8B-0711b1154",
+    "https://www.linkedin.com/pub/dir/%E4%B9%8B%E5%88%A9/+",
+    "https://www.linkedin.com/pub/dir/Tsuchida/+",
+    "https://www.linkedin.com/pub/dir/%E6%B3%B0%E8%BC%94/+",
+    "https://www.linkedin.com/pub/dir/%E9%82%A6%E5%8D%9A/+",
+    "https://jp.linkedin.com/in/隼登-土田-96309a187"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 土田工業",
+   "results": [
+    "https://www.facebook.com/tsuchidakogyo/about/",
+    "https://www.facebook.com/tsuchidakogyo/?locale=ja_JP",
+    "https://pt-pt.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://de-de.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://fi-fi.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://tl-ph.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://tr-tr.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://www.facebook.com/tsuchidakogyo/posts/%E7%82%8A%E3%81%8D%E5%87%BA%E3%81%97%E7%94%A8%E9%8D%8B%E3%81%8C%E3%83%87%E3%82%AB%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E9%81%8B%E6%90%AC%E6%99%82%E3%81%AE%E6%B1%81%E6%BC%8F%E3%82%8C%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%82%E8%A7%A3%E6%B6%88%E3%81%A7%E3%81%99%E7%AC%91/3513813108660012/",
+    "https://ar-ar.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%9C%9F%E7%94%B0%E5%B7%A5%E6%A5%AD/106173474294215",
+    "https://www.facebook.com/media/set/?vanity=tsutidabodykogyo&set=a.533707915223105"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "土田工業 note 社長",
+   "results": [
+    "https://note.com/daishin_inc/n/n1d905637731a",
+    "https://note.com/bluefieldenergy/n/na799fa642cc2",
+    "https://note.com/tsuchi_take/n/nf9a0a9ef2d52",
+    "https://www.instagram.com/p/DaXZvyBpoGt/",
+    "https://note.com/takumigiken/m/m549b80e867c0",
+    "https://note.com/nob_yoshimoto/n/n5df8d4b416d9",
+    "https://tsuchidakogyo.com/",
+    "https://www.nikkan.co.jp/articles/view/706422",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.tsuchidakogyo.jp/out.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "土田工業 X 投稿",
+   "results": [
+    "https://x.com/tsuchida_kit",
+    "https://www.instagram.com/tsuchida.kogyo/",
+    "https://factarium.jp/factory/tsuchidakogyo/",
+    "https://tsuchidakogyo.com/",
+    "https://www.tiktok.com/@tsuchidakogyo.move",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=2332",
+    "https://www.facebook.com/tsuchidakogyo/",
+    "https://www.tsuchida-industry.co.jp/works/",
+    "https://tsuchidakogyo.com/blog/",
+    "https://www.instagram.com/tsuchida.kogyo/reels/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部11頁・検索9回）"
+ }
+}

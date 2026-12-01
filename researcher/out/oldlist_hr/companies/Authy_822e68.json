@@ -1,0 +1,1265 @@
+{
+ "name": "Authy",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:59:47.680751+00:00",
+ "official_url": "http://authy.com",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数（MAU）",
+    "value": "250 名（うち 200 名が毎月アクティブ）",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Go beyond the password and protect yourself from hackers and account takeovers. Download our free app:",
+    "url": "https://www.authy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Two-factor authentication (2FA) is the best way to protect yourself online.",
+    "url": "https://www.authy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Defeat cyber criminals & avoid account takeovers with stronger security, for free! Watch the video below to learn more about why you should enable 2FA for your accounts.",
+    "url": "https://www.authy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Relying on just usernames and passwords to secure your online accounts is no longer considered safe. Data breaches occur daily and hackers are always inventing new ways to take over your accounts. Protect yourself by enabling two-factor authentication (2FA). This blocks anyone using your stolen data by verifying your identity through your device. Enable 2FA now to protect your accounts online.",
+    "url": "https://www.authy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Luckily, it’s easy for businesses to add an extra level of protection to user accounts in the form of two-factor authentication, also commonly referred to as 2FA.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "that has left them exposed. And it’s not just user trust that can be damaged. All types of organizations—global companies, small businesses, start-ups, and even non-profits—can suffer severe financial and reputational loss.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "For consumers, the after-effects of targeted hack or identity theft can be devastating. Stolen credentials are used to secure fake credit cards and fund shopping sprees, which can damage a victim’s credit rating. And entire bank and cryptocurrency",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly, online sites and apps must offer tighter security. And, whenever possible, consumers should get in the habit of protecting themselves with something that’s stronger than just a password. For many, that extra level of security is two-factor authentication.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": ". Soon enough, students figured out that they could hack the system, print out the passwords, and hog more computer time.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite this, and the fact that there are much more secure alternatives, usernames and passwords remain the most common form of user authentication. The general rule of thumb is that a password should be something only you know while being difficult for anyone else to guess. And while using passwords is better than having no protection at all, they’re not foolproof. Here’s why:",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "To protect themselves, some consumers try to make it harder for attackers by creating more complex passwords and passphrases. But with so many data breaches flooding the dark web with user information, many just give up and",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "2FA is an extra layer of security used to make sure that people trying to gain access to an online account are who they say they are. First, a user will enter their username and a password. Then, instead of immediately gaining access, they will be required to provide another piece of information. This second factor could come from one of the following categories:",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": ": This category is a little more advanced, and might include biometric pattern of a fingerprint, an iris scan, or a voice print",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "With 2FA, a potential compromise of just one of these factors won’t unlock the account. So, even if your password is stolen or your phone is lost, the chances of a someone else having your second-factor information is highly unlikely. Looking at it from another angle, if a consumer uses 2FA correctly, websites and apps can be more confident of the user’s identity, and unlock the account.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "are in use today; some may be stronger or more complex than others, but all offer better protection than passwords alone. Let’s look at the most common forms of 2FA.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "Probably the oldest form of 2FA,",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "are small, like a key fob, and produce a new numeric code every 30-seconds. When a user tries to access an account, they glance at the device and enter the displayed 2FA code back into the site or app. Other versions of hardware tokens automatically transfer the 2FA code when plugged into a computer’s USB port.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "The most popular form of two-factor authentication (and a preferred alternative to SMS and voice) uses a software-generated time-based, one-time passcode (also called",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "approve or deny access with a single touch",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "Biometric 2FA, authentication that treats the user as the token, is just around the corner. Recent innovations include verifying a person’s identity via fingerprints",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "retina patterns, and facial recognition. Ambient noise, pulse, typing patterns, and vocal prints are also being explored. It’s only a matter of time before one of these 2FA methods takes off…and for",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": ". Unfortunately, passwords are still the main (or only) way many companies protect their users. The good news is that cybercrime is in the news so much that 2FA awareness is quickly growing and usres are demanding that the companies they do business with have improved security. We agree: “",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": ": Rather than building 2FA themselves, many businesses find that it’s smarter and more cost-effective to partner with an expert. Twilio offers a comprehensive suite of",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "NordPassの有料プラン（Premium・Family）には認証コード（TOTP）を保存する機能があり、パスワードと一緒に管理できます",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "PCで認証コードを確認したい場合は、1PasswordやBitwarden（Premium）などパスワードマネージャーの内蔵TOTP機能を検討してください",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の掲載価格を必ず参照してください（例: Twilio日本向けSMS価格 https://www.twilio.com/sms/pricing/jp）",
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "ベンダーにDPA（Data Processing Agreement）とサブプロセッサ一覧の提供を要求します",
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy Enterprise (MAU ベース)",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.twilio.com/authy/pricing",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "/protected/json/verify/{authy_id}",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "// Express + Passport の例",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "`https://api.authy.com/protected/json/onetouch/${userInfo.authy_id}`,",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "{ headers: { 'X-Authy-API-Key': process.env.AUTHY_API_KEY } }",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "process.env.JWT_SECRET,",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "userName = $u.UserPrincipalName",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "emails = @(@{ value=$u.Mail; primary=$true })",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "-Headers @{ Authorization=\"Bearer $token\"; \"Content-Type\"=\"application/json\" } `",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Write-Warning \"[$($u.UserPrincipalName)] SCIM エラー: $_\"",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "- 409（Conflict）や 422（Unprocessable Entity）が返った場合は、ユーザーが既に存在するか属性不備です",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Applications",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "userPrincipalName (UPN)",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "/protected/json/audit",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy Enterprise MAU 単価",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy Enterprise の見積もり取得（MAU と API Add‑on）",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "for security tokens, and users must register an account with a phone number prior to using the app.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "startup accelerator program in late 2011.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "from April 2014 until the deprecation of the Chrome App platform in 2020.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "impacting 209 of Twilio's client organizations, after which the hackers compromised 93 Authy accounts and linked them to their own devices.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "\"A Group Of High-Profile Investors Is Making A $3 Million Bet On A Startup That's Trying To Kill Passwords\"",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "Lardinois, Frederic (April 28, 2014).",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "\"Twilio says breach compromised Authy two-factor app users\"",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "Is Authy Safe in Japan? Privacy Laws & Security 2026",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy analysis under APPI",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ". Authy has typical privacy practices for its category. Collects standard data for service operation and may share with partners. Users in Japan may have additional rights regarding data access and deletion.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "📜 Japan Privacy Laws & Authy",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ", which govern how Authy can collect, process, and store your personal data.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of certain data processing",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Depending on Authy's infrastructure, your data may be stored in data centers outside {c_name}, which affects legal jurisdiction and data protection.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "An icon of a outbound link arrow",
+    "url": "https://www.authy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and found that most were embarrassingly simple. Among the worst are “111111,” “123456,” “123456789,” “qwerty,” and “password.” While these are easy to remember, any decent hacker could crack these simple passwords in no time.",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発元であるTwilio Inc.（米国・サンフランシスコ）は、企業向けコミュニケーションAPIで知られる上場企業です",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "：Twilioは上場企業ですが、サービスの廃止や買収による影響が完全にゼロであるとは限りません",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": ". Originally released in 2012 by Authy Inc., the app was acquired by American communications firm",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "acquired Authy Inc. in February 2015 and indicated that Authy would be integrated with Twilio's API.",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "Twilio employees were targeted by an",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "\"Twilio Buys Authy in Its First Acquisition\"",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "2015 mergers and acquisitions",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "An icon of a right arrow",
+    "url": "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For a low-risk online activity, authentication by text or voice may be all you need. But for websites that store your personal information — like utility companies, banks, or email accounts —",
+    "url": "https://www.authy.com/what-is-2fa/",
+    "pass": 1
+   },
+   {
+    "quote": "emails = @(@{ value=$u.Mail; primary=$true })",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "emails[0].value",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to see how we can help you reach your next big goals.",
+    "url": "https://www.nextpr.com/case-study/authy",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "検索の傾向を見ても、日本ではGoogle AuthenticatorやMicrosoft Authenticatorに比べてAuthyの検索はかなり少なく、",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではAuthyの知名度はまだ低いことがうかがえます",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "世界的にはAuthyも広く利用されていますが、日本語情報の少なさが普及の壁になっているようです",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の場合、国番号として +81 を選択してください",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本国内での知名度は低いという認識も必要です",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "検索の傾向を見ても、日本ではGoogle Authenticatorに比べてAuthyの検索はかなり少なくなっています",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "KeePassの使い方【日本語化・完全ガイド】無料ツールの限界とクラウド型への乗り換え方法を解説",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではキャリア差とMVNO課題をPoCで確認してください",
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の掲載価格を必ず参照してください（例: Twilio日本向けSMS価格 https://www.twilio.com/sms/pricing/jp）",
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Authy Safe in Japan? Privacy Laws & Security 2026",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Authy Safe in Japan?",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, Authy must comply with",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": ". Authy has typical privacy practices for its category. Collects standard data for service operation and may share with partners. Users in Japan may have additional rights regarding data access and deletion.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Score for Japan Users",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "📜 Japan Privacy Laws & Authy",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "📊 How Authy Handles Japan User Data",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy collects the following data from Japan users:",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "🔒 Encryption & Security for Japan",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan users should review local security standards.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "電話番号を国番号（日本の場合には“+81”）から入力し、Eメールアドレスを記載し、その電話番号の正当な所有者であることを確認するための操作を行います",
+    "url": "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "pass": 3
+   },
+   {
+    "quote": "Authy を起動すると以下の画面が表示されるので、日本の国番号「Japan(+81)」を選択して、携帯電話の電話番号を入力して「OK」をタップします",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Authyの使い方・設定・バックアップ完全ガイド【Google Authenticator... — Oct 23, 2026 · 公式サイト（authy.com）でも無料アプリとして案内されています（2026年6月確認）。 本記事では、Authyの導入方法を網羅的に解説しています。 インストールや初期設定の手順に加え、バックアップとマルチデバイス同期の設定方法も確認します。",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy導入ガイド：認証方式・運用・コスト - アプリの達人 — May 15, 2026 · Authy導入に必要な認証方式の比較（プッシュ／TOTP／SMS／音声）、運用設計、価格算出の実務ポイント、SSO/SCIM連携やAPI実装の注意点、PoCから本番までの段階的手順を整理したガイドです",
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】2段階認証アプリ「Authy（オーシー）」の使い方と機種... — Oct 20, 2025 · セキュリティを強化するために欠かせない「2段階認証」。 今回は人気の認証アプリ Authy（オーシー） の使い方を、初心者にもわかりやすく解説します。 最後に「機種変更時の引き継ぎ手順」もまとめています。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "Authy 多要素認証導入ガイド：企業のゼロトラスト対応と段階的ローン... — 運用ヒント - Authy の Audit Log API (/protected/json/audit) を定期的に取得し、Power BI や Grafana で可視化すると経営層への報告がスムーズです。 - Azure Sentinel の「Authy MFA Failure」テンプレートをインポートすれば、即座に検知ルールが有効になります。",
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Twilio AuthyのAPIとアプリについて、Twilio AuthyとVerifyについて — Oct 12, 2021 · APIとしてのAuthyとアプリとしてのAuthyを明確に区別いただくため、表形式の比較記載を用意いたしました。 ぜひご確認ください。 なお、Authyに係るデータは弊社クラウドインフラの米国データセンターに所在します。",
+    "url": "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - Wikipedia — Authy discontinued its Windows, macOS, and Linux applications in August 2024. [5][16] Because Authy did not include a data export feature, users who switched to another two-factor authentication (2FA) app had to disable 2FA on each of their accounts before re-enabling it with the new app. [5][17]",
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "pass": 3
+   },
+   {
+    "quote": "Authyの使い方・設定・バックアップ完全ガイド【Google Authenticator... — Oct 23, 2026 · Authyは無料で利用できるTOTP対応の認証アプリですが、Google Authenticatorと比較すると、「クラウドバックアップ機能」と「マルチデバイス同期」の面で明確な違いがあります。",
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Authy Safe in Japan? Privacy Laws & Security 2026 — In Japan, Authy must comply with APPI. Authy has typical privacy practices for its category. Collects standard data for service operation and may share with partners. Users in Japan may have additional rights regarding data access and deletion.",
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Next PR Case Study: Authy – Authy - Customer Case Study ... — Authy partnered with Next PR (Public Relations and Communications) to solve key challenges. \"Authy - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/next-pr/case-study/authy-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Authy Uses Software & Services — Explore case studies featuring Authy as the customer — learn how vendors and partners helped Authy solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/authy",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - nextpr.com — The wave of coverage led to several new enterprise customers for Authy, one of which was the most successful pre-IPO tech startup in the country, Twilio. Less than two months later, Twilio acquired Authy in its first and only acquisition to date.",
+    "url": "https://www.nextpr.com/case-study/authy",
+    "pass": 3
+   },
+   {
+    "quote": "Real-Case Analysis #25: Twilio's Authy App Suffers Major Data ... — Case Studies - The Authy data breach exposed 33 million phone numbers as a result of an insecure API endpoint, teaching both companies and customers important lessons about API security, data protection, timely patching, user attentiveness, incident response, and third-party risk management. 2 min read.",
+    "url": "https://www.cyberinfoblog.com/blog/real-case-analysis-25-twilios-authy-app-suffers-major-data-breach-affecting-33m-users",
+    "pass": 3
+   },
+   {
+    "quote": "Authy 2026 Company Profile: Valuation, Investors, Acquisition ...Authy - $10.5 M Revenue, Employees & Growth | Kona EquityAuthy - 2026 Company Profile, Team, Funding & Competitors ...Authy: Acquired by Twilio, $3.77M Funding & 3 Employees | MandosAuthy - Company Profile, Full Acquisitions List, Funding and ...Authy Stock Price, Funding, Valuation, Revenue & Financial ...Authy - Products, Competito",
+    "url": "https://pitchbook.com/profiles/company/54918-28",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - $10.5 M Revenue, Employees & Growth | Kona Equity — Authy, has an estimated annual revenue of $10.5 M, with approximately 48 employees, headquartered in San Francisco, CA, operating in the Information Technology and Services industry, founded in 2012.",
+    "url": "https://www.konaequity.com/company/authy-4391212169/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - 2026 Company Profile, Team, Funding & Competitors ...Authy: Acquired by Twilio, $3.77M Funding & 3 Employees | MandosAuthy - Company Profile, Full Acquisitions List, Funding and ...Authy Stock Price, Funding, Valuation, Revenue & Financial ...Authy - Products, Competitors, Financials, Employees ... — Jul 1, 2026 · Authy is an acquired company based in San Francisco (United States), founded",
+    "url": "https://tracxn.com/d/companies/authy/__WyLBKXDy2MtvT220IgZQdvTU4uvtKn2lsUsmAcPYldA",
+    "pass": 3
+   },
+   {
+    "quote": "Authy: Acquired by Twilio, $3.77M Funding & 3 Employees | Mandos — Nov 15, 2026 · Authy is a cybersecurity company specializing in IAM, founded in 2011 and headquartered in San Francisco, United States. It has raised $3.77M in equity across 3 priced rounds, employs about 3 people, and was acquired by Twilio in 2015.",
+    "url": "https://mandos.io/data/companies/authy",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - Company Profile, Full Acquisitions List, Funding and ... — Explore its full acquisitions history, funding rounds, investors, key people and contacts.",
+    "url": "https://acquirezy.com/organization/authy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【初心者向け】2段階認証アプリ「Authy（オーシー）」の使い方と機種... Oct 20, 2025 · セキュリティを強化するために欠かせない「2段階認証」。 今回は人気の認証アプリ Authy（オーシー） の使い方を、初心者にもわかりやすく解説します。 最後に「機種変更時の引き継ぎ手順」もまとめています。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年決定版】「Authy」は捨てろ、Googleも疑え。デジタル資産を死... Feb 1, 2026 · しかし2024年3月、彼らは突如としてWindows、macOS、Linux向けのデスクトップアプリのサポートを完全廃止しました。 さらに最悪なことに、Authyはセキュリティを口実に「他アプリへのデータ移行（エクスポート機能）」を頑なに拒絶し続けています。",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "2段階認証アプリAuthyのすすめ｜fnya Dec 25, 2020 · Authy はパスワードで暗号化して2段階認証用の情報をクラウドに保存しているので、スマートフォンが起動しなくなった場合でも、別のスマートフォンですぐに使うことができます。 数百万人のユーザーに Authy は使用されているので安心感もあります。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "[초보자용] 2단계 인증 앱 'Authy (오시)' 사용법 및 기기 변경 시 절... 요약 Authy는 2단계 인증을 '안전하고 편리하게' 관리할 수 있는 앱입니다 클라우드 백업으로 기기 변경도 원활하게 여러 기기에서 관리할 수 있어 스마트폰 분실 시에도 안심 Authy를 사용하면 SNS나 클라우드 서비스의 보안을 대폭 강화할 수 있습니다.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【初心者向け】2段階認証アプリ「Authy（オーシー）」の使い方と機種変更時の手順｜REGOLITH🌙",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】2段階認証アプリ「Authy（オーシー）」の使い方と機種変更時の手順",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "セキュリティを強化するために欠かせない「2段階認証」。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "の使い方を、初心者にもわかりやすく解説します。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "最後に「機種変更時の引き継ぎ手順」もまとめています。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "は、2段階認証（Two-Factor Authentication／2FA）を簡単に管理できるアプリです。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "Google Authenticator と似ていますが、Authyは以下の点で優れています。",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドバックアップ機能がある（復元が簡単）",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年決定版】「Authy」は捨てろ、Googleも疑え。デジタル資産を死守するAuthenticatorアプリの「最終結論」｜タイぴょん",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年決定版】「Authy」は捨てろ、Googleも疑え。デジタル資産を死守するAuthenticatorアプリの「最終結論」",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新版】あなたの「鍵」はもう錆びている。デジタル・アイデンティティを守るAuthenticatorアプリ完全移行・防衛マニュアル（完全版）",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：あなたの「鍵」は、実はもう錆びついている",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "「2段階認証（2FA）を設定しているから大丈夫」 「とりあえず、みんなが使っているGoogleのアプリを使っているから安全だろう」",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "「AuthyならPCでもスマホでも同期できるから最高だ」",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "現在、2026年5月。私たちのデジタルライフを取り巻く環境は、過去数年間でかつてないほどの激変を迎えました。生成AIを駆使した文脈完璧な高度フィッシング詐欺、携帯キャリアを騙るSIMスワップ攻撃の常態化、そして闇市場で数百円で売買される「InfoStealer（情報窃取マルウェア）」の猛威。",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "かつて「鉄壁」と言われたセキュリティ神話は音を立てて崩れ去り、私たちが長年「安全だ」と信頼してきたツールの多くが、その牙を抜かれるか、あるいは牙を剥いてユーザー自身に襲いかかるようになりました。",
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "pass": 3
+   },
+   {
+    "quote": "２段階認証アプリAuthyのすすめ｜fnya",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンの２段階認証用アプリといえば、Google Authenticator が有名ですが、Google Authenticator はスマートフォンが起動しなくなった場合になにもできなくなるという欠点があります。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "をおすすめします。Authy は iPhone や iPad, Android などのスマートフォンで使える２段階認証用のアプリです。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "Authy はパスワードで暗号化して２段階認証用の情報をクラウドに保存しているので、スマートフォンが起動しなくなった場合でも、別のスマートフォンですぐに使うことができます。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "数百万人のユーザーに Authy は使用されているので安心感もあります。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "欠点があるとすると、英語アプリということですが、簡単な英語なので問題なく使用できるでしょう。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、iPhone での Authy を使用する方法を解説します。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "Android も基本的な操作は変わりません。",
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "pass": 3
+   },
+   {
+    "quote": "[초보자용] 2단계 인증 앱 'Authy(오시)' 사용법 및 기기 변경 시 절차｜REGOLITH🌙",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "[초보자용] 2단계 인증 앱 'Authy(오시)' 사용법 및 기기 변경 시 절차",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "보안을 강화하기 위해 필수적인 '2단계 인증'.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "사용법을 초보자도 알기 쉽게 설명해 드립니다.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "마지막으로 '기기 변경 시 계정 이전 절차'도 정리했습니다.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "는 2단계 인증(Two-Factor Authentication/2FA)을 간편하게 관리할 수 있는 앱입니다.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Google Authenticator와 비슷하지만, Authy는 다음과 같은 점에서 뛰어납니다.",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "클라우드 백업 기능이 있음(복원이 간편함)",
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Authy (@Authy) / X Everything you need to know in order to implement Two-factor authentication in a Symfony application using the Authy app to add an extra level of authentication to the traditional login form.",
+    "url": "https://x.com/authy",
+    "pass": 3
+   },
+   {
+    "quote": "Authy Help (@AuthyHelp) / X @Skurul_ @Authy Hi, thanks for contacting us. We're sorry to hear you are running into this issue. As we'll need to review sensitive information in order to help with your case, we'll need you to please send in a support ticket to support.authy.com.",
+    "url": "https://x.com/AuthyHelp",
+    "pass": 3
+   },
+   {
+    "quote": "Authy on X: \"25% of recent poll respondents say they have ... Authy on X: \"25% of recent poll respondents say they have reset passwords once a month or more because they forgot them. Looking for a better two-factor? Give our free 2FA app a try. iOS, Android, MacOS, Win32, Win64 & Linux > https://t.co/ojeziDZKzI\" Authy @Authy",
+    "url": "https://x.com/Authy/status/1278781090006740998",
+    "pass": 3
+   },
+   {
+    "quote": "Authy (@AuthyArch) / Posts / X Authy (@AuthyArch) - Posts - Gladly | X (formerly Twitter) Happy Birthday Trigger | Silent Observer \"Target spotted meeting up! Tactical strategy: Keep your head down and keep slurping those noodles!\" \"Not sure why we're spying on them... but it's always a wise move to listen to the Captain!\" \"Yah-hoh~ Wagging Golden Tail is letting her guard down completely today~\" ",
+    "url": "https://x.com/AuthyArch",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Authy - LinkedIn Authy | 2,083 followers on LinkedIn. Simple & secure two-factor authentication via mobile & desktop app that's free to users.",
+    "url": "https://www.linkedin.com/company/authy",
+    "pass": 3
+   },
+   {
+    "quote": "Authy - LinkedIn Authy | Two-factor authentication (2FA) adds an additional layer of protection beyond passwords. Download our free app today and follow our easy to use guides to protect your accounts and...",
+    "url": "https://www.linkedin.com/products/authy/",
+    "pass": 3
+   },
+   {
+    "quote": "Nathan Authy - Étudiant (e) à Université d'Angers | LinkedIn Étudiant (e) à Université d'Angers · Formation : Université d'Angers · Lieu : Le Puy-Saint-Bonnet. Consultez le profil de Nathan Authy sur LinkedIn, une communauté professionnelle d’un milliard...",
+    "url": "https://fr.linkedin.com/in/nathan-authy-898089359",
+    "pass": 3
+   },
+   {
+    "quote": "Daniel Palacio - Self | LinkedIn Founded Authy (Acquired by Twilio (NYSE:TWLO). Led Authy at Twilio. · Experiencia: Self · Educación: YCombinator · Ubicación: Panamá · Más de 500 contactos en LinkedIn. Ver el perfil de Daniel...",
+    "url": "https://pa.linkedin.com/in/danielpalacio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Authy | San Francisco CA - FacebookWhat Is Authy App - FacebookArtworks by AUTHY - FacebookAuthy Backup and Recovery - FacebookAuthy Bell - FacebookAuthy - Good to know: for initialization & restoration of ...Is Authy Free? - Facebook Jul 31, 2020 · Security experts warn against using SMS or biometrics for 2FA and instead recommend using an authenticator app such as Authy. Read more in WhichUK's a",
+    "url": "https://www.facebook.com/authysec/",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Authy App - Facebook 50 people talking about this Authy is a free 2-factor authentication app by Twilio that generates secure 6-digit codes for your online accounts. It works offline, syncs across multiple devices like phone and PC, and offers encrypted cloud backups so you don't lose access if you lose your phone.",
+    "url": "https://www.facebook.com/fb-answers/what-is-authy-app/",
+    "pass": 3
+   },
+   {
+    "quote": "Artworks by AUTHY - Facebook Messed up her face in the process, hence the messy situation there🙃 But on a brighter note, trying to get back doing arts again. Water colour on paper Insta: authy_draws Here's a watercolour painting of a place that is very close to my heart. It's the roof the current building i live in. A place that healed me.",
+    "url": "https://www.facebook.com/authydraws/",
+    "pass": 3
+   },
+   {
+    "quote": "Authy Backup and Recovery - Facebook 48 people talking about this Authy offers encrypted cloud backups so you can restore 2FA codes to a new device with your backup password. If you lose your phone, you can still access codes on another device like your PC, but you’ll need that password to recover.",
+    "url": "https://www.facebook.com/fb-answers/authy-backup-and-recovery/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.authy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.authy.com/what-is-2fa/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app-tatsujin.com/authy-mfa-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Authy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/next-pr/case-study/authy-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/authy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nextpr.com/case-study/authy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cyberinfoblog.com/blog/real-case-analysis-25-twilios-authy-app-suffers-major-data-breach-affecting-33m-users",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/54918-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/authy-4391212169/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/authy/__WyLBKXDy2MtvT220IgZQdvTU4uvtKn2lsUsmAcPYldA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mandos.io/data/companies/authy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/taipyon_note/n/n30049215dcfe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rhirano/n/neb59b3f782d4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/authy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AuthyHelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Authy/status/1278781090006740998",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/authy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/authy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/nathan-authy-898089359",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pa.linkedin.com/in/danielpalacio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/authysec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/what-is-authy-app/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/authydraws/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/authy-backup-and-recovery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/authy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AuthyArch",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Authy 日本 導入",
+   "results": [
+    "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "https://app-tatsujin.com/authy-mfa-guide/",
+    "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "https://app-tatsujin.com/authy-mfa-enterprise-guide/",
+    "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "https://excesssecurity.com/authy/",
+    "https://www.itreview.jp/products/authy/profile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Authy",
+    "https://passwordmanager.jp/2026/10/23/authy-guide/",
+    "https://privacydefend.com/pages/is-authy-safe-in-japan/",
+    "https://www.twilio.com/ja-jp/blog/authy-app-and-api-jp",
+    "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "https://www.authy.com/",
+    "https://www.authy.com/download/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/next-pr/case-study/authy-customer-case-study",
+    "https://www.casestudies.com/customer/authy",
+    "https://www.nextpr.com/case-study/authy",
+    "https://www.cyberinfoblog.com/blog/real-case-analysis-25-twilios-authy-app-suffers-major-data-breach-affecting-33m-users",
+    "https://auth0.com/customers",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "https://www.authy.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/54918-28",
+    "https://www.konaequity.com/company/authy-4391212169/",
+    "https://tracxn.com/d/companies/authy/__WyLBKXDy2MtvT220IgZQdvTU4uvtKn2lsUsmAcPYldA",
+    "https://mandos.io/data/companies/authy",
+    "https://acquirezy.com/organization/authy",
+    "https://www.cbinsights.com/company/authy/financials",
+    "https://www.cbinsights.com/company/authy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Authy",
+   "results": [
+    "https://note.com/regolith_1027/n/n3c3f7f04330d",
+    "https://note.com/taipyon_note/n/n30049215dcfe",
+    "https://note.com/rhirano/n/neb59b3f782d4",
+    "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=ko",
+    "https://note.com/regolith_1027/n/ne6bcc9ef8944?hl=ko",
+    "https://note.com/regolith_1027/n/n3c3f7f04330d?hl=en",
+    "https://note.com/regolith_1027/n/ne6bcc9ef8944?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Authy",
+   "results": [
+    "https://x.com/authy",
+    "https://x.com/AuthyHelp",
+    "https://x.com/Authy/status/1278781090006740998",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/authygamer/status/2108373360203759886",
+    "https://help.x.com/en/managing-your-account/two-factor-authentication",
+    "https://help.x.com/ko/managing-your-account/two-factor-authentication"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Authy",
+   "results": [
+    "https://www.linkedin.com/company/authy",
+    "https://www.linkedin.com/products/authy/",
+    "https://fr.linkedin.com/in/nathan-authy-898089359",
+    "https://pa.linkedin.com/in/danielpalacio",
+    "https://bd.linkedin.com/in/subrina-sayed-authy-51721a434/bn",
+    "https://fr.linkedin.com/pulse/authy-authentification-2fa-navila-migue",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Authy",
+   "results": [
+    "https://www.facebook.com/authysec/",
+    "https://www.facebook.com/fb-answers/what-is-authy-app/",
+    "https://www.facebook.com/authydraws/",
+    "https://www.facebook.com/fb-answers/authy-backup-and-recovery/",
+    "https://www.facebook.com/authy.bell/",
+    "https://www.facebook.com/authysec/posts/good-to-know-for-initialization-restoration-of-authy-2fa-backup-keys-all-encrypt/1180010845512591/",
+    "https://www.facebook.com/fb-answers/is-authy-free/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Authy X 投稿",
+   "results": [
+    "https://x.com/authy",
+    "https://www.instagram.com/_authy.x/",
+    "https://www.instagram.com/_authy.x/reels/",
+    "https://x.com/AuthyArch",
+    "https://www.authy.com/phones/change/",
+    "https://x.com/AuthyHelp",
+    "https://www.authy.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索12回）"
+ }
+}

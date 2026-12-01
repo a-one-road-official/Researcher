@@ -1,0 +1,456 @@
+{
+ "name": "株式会社キャドソン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:09:27.007602+00:00",
+ "official_url": "http://www.cadson.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒391-0013 長野県茅野市宮川5923番地 地図",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "五十嵐 幹夫",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "14名",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密試作・プレス金型・順送金型設計製作販売",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "精密試作・金型設計製作販売のキャドソン【長野県茅野市】",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・金型設計製作販売のことならキャドソンへ",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作金型をはじめ、精密試作、プレス金型、設計・製作販売を手がけるメーカーです",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工で確立した条件のもとに量産順送型の設計製作販売まで一貫して対応しております",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少数精鋭体制で短納期にも対応！試作品1つから寸法、公差、外観に至るまで高度な技術を駆使し、丁寧に仕上げます",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型・精密板金のキャドソン 会社概要 【長野県茅野市】",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・金型設計製作販売のことならキャドソンへ",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・プレス金型・順送金型設計製作販売",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種金型の試作・精密板金のことならキャドソンへ",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キャドソンは金属プレス製品の試作専門メーカーとして携帯電話・家電製品・自動車部品・宇宙産業等の各種試作品の製作を行っています",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "一般の試作会社の不得意な絞り加工・冷間鍛造の試作にも対応しており、外観・精度ともに量産品と同等の内容です",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "○精密板金・試作金型・プレス金型・関連部品・設計・試作",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密試作・金型設計製作販売のキャドソン【長野県茅野市】",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・金型設計製作販売のことならキャドソンへ",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作金型をはじめ、精密試作、プレス金型、設計・製作販売を手がけるメーカーです",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な要求品質に対応するため鍛造技術を駆使し、金属の特性を最大限に引き出すべくより強度な金型を提供すると共に、型設計から出荷までの品質管理を徹底強化しております",
+    "url": "http://www.cadson.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型・精密板金のキャドソン 会社概要 【長野県茅野市】",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・金型設計製作販売のことならキャドソンへ",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作・プレス金型・順送金型設計製作販売",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種金型の試作・精密板金のことならキャドソンへ",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キャドソンは金属プレス製品の試作専門メーカーとして携帯電話・家電製品・自動車部品・宇宙産業等の各種試作品の製作を行っています",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "○精密板金・試作金型・プレス金型・関連部品・設計・試作",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キャドソンは金属プレス製品の試作専門メーカーとして携帯電話・家電製品・自動車部品・宇宙産業等の各種試作品の製作を行っています",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "キャドソン | 企業情報 | イプロスものづくり — キャドソン | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型・精密板金の キャドソン 会社概要 【長野県茅野市】 — 試作金型・精密板金の キャドソン 会社概要 【長野県茅野市】 株式会社キャドソン http://www.cadson.co.jp > company",
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社キャドソン の転職・企業 概要 - doda — 株式 会社キャドソン の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10128207670",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10128207670/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 キャドソン （長野県）の 会社概要 ・役員 - Compalyze — 株式会社 キャドソン （長野県）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/1100001020011",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 キャドソン の 会社概要 ・製品情報 | Metoree — 株式会社 キャドソン の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/1011078/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型・精密板金の キャドソン お問い合せ 【長野県茅野市】 — 試作金型・精密板金の キャドソン お問い合せ 【長野県茅野市】 株式会社キャドソン http://www.cadson.co.jp > otoiawase",
+    "url": "http://www.cadson.co.jp/otoiawase/index.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.cadson.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.cadson.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.cadson.co.jp/company/menu1_n_image.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.cadson.co.jp/company/menu3_n_image.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.cadson.co.jp/menu1_n_image.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.cadson.co.jp/menu3_n_image.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2035991/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10128207670/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://cathkidston.jp/pages/contact?srsltid=AY6E960ZBLUBlYtsd0-498LyGU1LK1dWxpCUNMfmDL61mNPajJQdQ75D",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dot-st.com/cathkidston/info/news/?news_id=3426&brand_id=",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "キャドソン 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://kakounosusume.com/product/epomold/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.techno-labo.com/",
+    "https://www.xeffect.com/small/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "http://www.cadson.co.jp/seihin/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "キャドソン 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2035991/",
+    "http://www.cadson.co.jp/company/index.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10128207670/",
+    "https://compalyze.co.jp/company/1100001020011",
+    "https://metoree.com/companies/1011078/",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=670",
+    "http://www.cadson.co.jp/",
+    "https://mono.ipros.com/product/detail/2000153364/",
+    "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%BB%E3%82%AD%E3%83%83%E3%83%89%E3%82%BD%E3%83%B3",
+    "https://eigyo-mfg.com/service/navi/company/w3E0MbgMKxe1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "キャドソン お問い合わせ メール",
+   "results": [
+    "https://cathkidston.jp/pages/contact?srsltid=AY6E960ZBLUBlYtsd0-498LyGU1LK1dWxpCUNMfmDL61mNPajJQdQ75D",
+    "http://www.cadson.co.jp/otoiawase/index.html",
+    "https://www.dot-st.com/cathkidston/info/news/?news_id=3426&brand_id=",
+    "https://cathkidston.jp/pages/faq?srsltid=AY6E963KgObZO7g6VWOFnbbI872uhSmjhvbQp_oFQ2t0JdFSk3MIF-wT",
+    "https://caddi.com/ja-jp/company/contact/others/",
+    "https://worldnet-pro.com/bag_repair/kidston_repair/",
+    "https://works.cadish.co.jp/contact/",
+    "https://www.cateye.com/jp/contact/",
+    "https://cadxchange.net/ja/contact",
+    "https://www.donaldson.com/ja/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com キャドソン",
+   "results": [
+    "https://note.com/i_am_sekai/n/n7caa6fcb203d",
+    "https://note.com/kaukaukun/n/nea09fbde2c73",
+    "https://tales.note.com/",
+    "https://note.com/tama2026_/n/n64fe92df340c",
+    "https://note.com/ryo1sawasaki/n/n36be69e1afa4",
+    "https://note.com/mameta_sann222/n/nfcb53e2c4219",
+    "https://note.com/tender_clover951/n/nee99a2cc247c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com キャドソン",
+   "results": [
+    "https://x.com/CathKidstonJPN",
+    "https://x.com/CathKidstonJPN/status/2032048973649702928",
+    "https://x.com/CathKidstonJPN/status/2093654904862539984",
+    "https://x.com/CathKidstonJPN/status/2108875199584358467",
+    "https://x.com/CathKidstonJPN/status/2038571941658050820",
+    "https://x.com/CathKidstonJPN/status/2096191618751639698",
+    "https://x.com/CathKidstonJPN/status/2070311086688239909"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com キャドソン",
+   "results": [
+    "https://jp.linkedin.com/company/cadenas-web2cad",
+    "https://uk.linkedin.com/in/hilmar-eggertsson",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://za.linkedin.com/in/elton-makovere-47548922",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com キャドソン",
+   "results": [
+    "https://www.facebook.com/TakashiNumazawaOfficial/videos/james-gadson-playing-world-keeps-going-around/1464651567012831/",
+    "https://www.facebook.com/cathkidstonjp/",
+    "https://www.facebook.com/cadnets/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/61564393140754/posts/cath-kidston-wallace-gromit-ヤカンを火にかけてお茶の準備をしましょう️cath-kidstonとウォレスとグルミットが贈るどこか懐か/122219296790479771/",
+    "https://www.facebook.com/cathkidstonjp/posts/ディズニー-キャス-キッドソン-ジャングルブック-オリジナルプリントデザイン壁紙プレゼントコラボレーションコレクションの発売を記念してスマートフォンで使える壁紙/2777690458925241/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "キャドソン note 社長",
+   "results": [
+    "https://note.com/tag/%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%AD%E3%83%83%E3%83%89%E3%82%BD%E3%83%B3",
+    "https://note.com/yushirodesu",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/i_am_sekai/n/nf0049093bbdd",
+    "https://caddiinc.com/all",
+    "https://www.instagram.com/popular/%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%AD%E3%83%83%E3%83%89%E3%82%BD%E3%83%B3-%E3%83%8E%E3%83%BC%E3%83%88/",
+    "https://note.jp/n/n74286403604f",
+    "https://note.com/castem",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "キャドソン X 投稿",
+   "results": [
+    "https://x.com/CathKidstonJPN/highlights",
+    "https://cathkidston.jp/pages/archive-art?srsltid=AY6E962v9PfLlR5Km3OmLswFw5TH24kmGsky4YzG3oHaZ51hTKWhZJy6",
+    "https://www.instagram.com/p/Dbfrpb6DRDh/",
+    "https://twitter.com/cathkidstonjpn/status/2021874081524552123",
+    "https://x.com/CathKidstonJPN",
+    "https://www.costco.co.jp/c/CATH-KIDSTON-BODY-MIST-100mL-x-2/p/31561",
+    "https://spiral2007.exblog.jp/15113122/",
+    "http://www.cadson.co.jp/",
+    "https://x.com/Ka_____d/status/2125987814626214175",
+    "https://idolmaster-official.jp/news/01_20261"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部7頁・検索9回）"
+ }
+}

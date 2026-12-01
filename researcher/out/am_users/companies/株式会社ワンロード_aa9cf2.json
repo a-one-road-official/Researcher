@@ -1,0 +1,830 @@
+{
+ "name": "株式会社ワンロード",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:25:48.576526+00:00",
+ "official_url": "http://www.oneroad.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-1102　新潟県三条市福島新田乙158番地1",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "18名",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "【各種金型の設計、製作】【鍛造金型（鉄鍛造、アルミ鍛造型）】【各種部品製作】 【アルミ鋳造（重力・低圧・高圧鋳造、シェル中子型）（スクイズダイキャスト）】",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第一工場",
+    "value": "815㎡ 第二工場（恒温室）:191㎡ 第三工場:100㎡",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社ワンロード | 金属加工、金型モデルの3Dデータ化・鍛造金型・鋳造金型を高い技術で提供",
+    "url": "http://www.oneroad.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、当社では金型製造を主体とし、営業をしてきました",
+    "url": "http://www.oneroad.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ある時、お取引企業様から「金型作っているなら複雑な部品加工も出来るよね？」とのご相談をいただき、ご対応させていただくと「金型屋だから品質は問題無いね",
+    "url": "http://www.oneroad.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、部品加工や金型製作を承っております",
+    "url": "http://www.oneroad.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型屋の検査体制で、品質保証",
+    "url": "http://www.oneroad.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ワンロード | 部品加工実績 | 金属加工、金型モデルの3Dデータ化・鍛造金型・鋳造金型を高い技術で提供",
+    "url": "http://www.oneroad.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ワンロード | 会社概要 | 金属加工、金型モデルの3Dデータ化・鍛造金型・鋳造金型を高い技術で提供",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "【各種金型の設計、製作】【鍛造金型（鉄鍛造、アルミ鍛造型）】【各種部品製作】",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密小物金型から最大8,000tonプレスの鍛造金型、及び1,000tonクラスのHVSC鋳造金型の加工実績がある",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造金型の受注、製造を開始",
+    "url": "http://www.oneroad.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ワンロード | 事業案内 | 金属加工、金型モデルの3Dデータ化・鍛造金型・鋳造金型を高い技術で提供",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた金型加工技術で、アルミ合金や構造用鋼のシンプルな加工から、銅や高硬度材の多面加工など様々な部品加工の実績があります",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属の素材を金型などで圧力を加えて塑性流動させて成形します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下に、『アルミ鋳鍛造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『グラビティ鋳造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『ロープレッシャー鋳造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『ダイキャスト金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『スクイズキャスト金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "見方を変えればこの日、日本の自動車産業のヒエラルキーが再構築された瞬間でもある",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "車だけでなく、空（航空）や海（マリン）を含む「移動の総合ブランド」への転換",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "日本の自動車産業は、",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "電動化の時代、自動車産業がとる「新しいサブスクビジネス」とは？",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "以下に、『アルミ鋳鍛造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造に使用する型のことを鋳型（いがた）といい、鋳造でできた製品のことを鋳物（いもの）といいます",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『グラビティ鋳造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『ロープレッシャー鋳造金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『ダイキャスト金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "『スクイズキャスト金型』の代表的な製品を紹介します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作や少ロットをメインに、フライス加工や旋盤加工、ワイヤー放電加工など社内加工だけでなく加工ネットワークも活用し、お客様のご要望にお応え致します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンコンポジット系の中小Tier1や町工場、試作開発系企業が“モノづくりの頂点案件”に再び関わる機運を持ち始めている",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "認証・安全型式認証：欧州少量生産基準（公道適合想定）",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "データ編集後、CAD/CAMの次工程に流します",
+    "url": "http://www.oneroad.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "Tamra 8 HYとは、かつて40年前に断絶したグループC伝説へのトリビュートとして設計される、公道走行可能なロードゴーイングカーである",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "必然的に誰かがその座に座る――その可能性を、Tamraは静かに形にしようとしている",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "The path left instead was \"small-volume, high-value-added.\" Ferrari, Lamborghini, and Pagani elevated workshop culture into a brand, and together with furniture, fashion, and tourism resources, they built the nation's cash points. Tourism accounts for approximately 13% of Italy's GDP. It is not mass production, but \"brands\" and \"experiences\" that support the national economy.",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Just as Ferrari and Lamborghini are symbols of their nations, a hypercar can become a 'flagship' that consolidates a nation's technology, aesthetics, and culture.",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An ultra-luxury hypercar manufacturer like Tamra takes on the role of reconstructing the cultural layer that Japan has been missing. Having honed its mass-production technology, the next step for Japan is to create 'symbolic goods with the world's highest added value in small quantities.'",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through its post-war choices, Japan became a nation of mass production and built the world's second-largest economy on that model. However, due to population decline and changes in the structure of international competition, that path is no longer sustainable. Like Italy, Japan must inevitably move toward an 'Italianization'—living through high added value, branding, and tourism.",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tamra is conceived not merely as a sports car brand, but as an entity that anticipates Japan's future industrial model. That is why starting to cultivate the soil for ultra-luxury now is essential for the Japan of the future.",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ワンロード | 金属加工、金型モデルの3Dデータ化・鍛造金型・... — 部品加工でお悩みなら、「ワンロード」へご相談を！ ”金型職人の作る部品”をお試しください。 当社では、部品加工や金型製作を承っております。 加工実績サイズ 金型屋の加工技術で部品加工 当社の強力な加工ネットワーク 金型屋の検査体制で、品質 ...",
+    "url": "http://www.oneroad.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワンロード | 組織概要 | 金属加工、金型モデルの3Dデータ化... — ワンロードを支える各部署、「製造部」「生産管理部」「品質管理部」「営業部・総務部」のご紹介です。 それぞれが単独で稼動するのではなく、お互いに力を合わせ、連携したチームプレイを取る事により、ワンロードの\"可能性\"を広げます。",
+    "url": "http://www.oneroad.jp/org.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワンロード｜宅地造成・給排水衛生設備工事・舗装工事・エク... — 株式会社ワンロード > ホーム 〒330-0843 埼玉県さいたま市大宮区吉敷町 1丁目73-3F 〒339-0044 埼玉県さいたま市岩槻区 大字真福寺771 tel. 048-797-8925 fax.048-797-8926",
+    "url": "https://www.one-road.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワンロード - 会社概要 — 株式会社ワンロードの事業概要 各種金型の設計、製作 鍛造金型 （鉄鍛造型、アルミ鍛造型） アルミ鋳造 （重力・低圧・高圧鋳造、ロストワックス、シェル中子型） （スクイズダイキャスト）",
+    "url": "https://www.atengineer.com/pr/oneroad/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワンロード 会社案内 ワンロード | イプロスものづくり — ものづくりの情熱と先端技術への飽くなき好奇心で、ワンロードは精密金型の可能性や次世代金型への挑戦を続けています。 航空機、自動車、建設機械、家電などの様々な産業の金型に携わっており、お客様への利益に繋がる提案も行なっております。",
+    "url": "https://mono.ipros.com/product/detail/2000564579/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ワンロード｜宅地造成・給排水衛生設備工事・... — 株式会社ワンロード ホーム > お問い合わせ 〒330-0843 埼玉県さいたま市大宮区吉敷町 1丁目73-3F 〒339-0044 埼玉県さいたま市岩槻区 大字真福寺771 tel. 048-797-8925 fax.048-797-8926",
+    "url": "https://www.one-road.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワンロード |お問合せ | 金属加工、金型モデルの3Dデータ化・... — 各種金型の設計・製作のご依頼、ご相談、その他各種お問い合わせは、以下のフォームより受け付けております。 各項目をご入力のうえ、最下部の「確認」ボタンをクリックして下さい。 ※印の付いている項目は、入力必須項目です。 入力フォーム",
+    "url": "http://www.oneroad.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 株式会社ワンロード｜宅地造成・給排水衛生設備工事・舗装工事・エクステリア等の土木関連工事はワンロードへご相談ください",
+    "url": "https://www.one-road.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 宅地造成、給排水衛生設備工事、舗装工事、エクステリアについてはさいたま市の株式会社ワンロードにお任せください",
+    "url": "https://www.one-road.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "やることは単純で、採用企業に対してメールや問い合わせフォームで営業をかける",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "なぜ、AI時代こそ営業なのか？｜田村一馬・エーワンロード CEO Dec 17, 2025 · エーワンロード株式会社 | AIで縁の下の走りを支える AIを活用したDX支援や、検査業務向けRAGの研究開発を行っています。 a-oneroad.com ご相談はこちら↓ Salesstone (セールスストン)AI駆動型営業チーム アウトバウンド、インバウンド対応。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "日本の頂上ブランドが再定義される日｜田村一馬・エーワンロード CEO Nov 1, 2025 · Tamra 8 HYとは、かつて40年前に断絶したグループC伝説へのトリビュートとして設計される、公道走行可能なロードゴーイングカーである。 主要諸元（概略） パワートレインエンジン形式：V型12気筒・吸気方式非公開 排気量：非公開",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "Why Japan Needs an Ultra-Luxury Domain, and Why Its Flagship ... Sep 28, 2025 · #日本 #経済 #イタリア #ブランド #社会課題 #人口減少 #GDP #グローバルビジネス #スーパーカー #高級品 #文化輸出 この記事は noteマネー にピックアップされました RACE Ferrari N.V. 7203 トヨタ自動車 6758 ソニーグループ すべての関連銘柄を表示 田村一馬・エーワンロード CEO",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "田村一馬・エーワンロード CEOの記事一覧｜note（ノート） 田村一馬・エーワンロード CEOさんの記事一覧です。",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "なぜ、AI時代こそ営業なのか？｜田村一馬・エーワンロード CEO",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "※今回の記事は、弊社提供営業支援サービス「セールスストン」のPR記事となっています。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介会社の一番しんどい仕事は、採用企業への新規開拓だ。新しい取引先を増やせないと、候補者がいても紹介先が足りない。紹介先が足りないと決まらない。決まらないと売上が増えない。増えないと採用もできない。要するに、入口が増えないと全部止まる。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "でも現実は、採用企業への営業は地味で重い。断られる。無視される。フォームも長い。担当者も見つからない。送っても返ってこない。返ってきても「今は間に合ってます」で終わる。ここに時間を突っ込むと、紹介の品質管理や候補者対応が崩れる。だから多くの会社は、既存の取引先を回して何とかしようとする。でもそれだと天井が見える。新規が増えない限り、伸びない。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "このサービスは、その新規開拓を代行する。やることは単純で、採用企業に対してメールや問い合わせフォームで営業をかける。大量に、ちゃんとやる。人間が日々コツコツやると死ぬ作業を、こちらが代わりにやる。返事が来たところを拾う。商談につながるところを拾う。あなたの会社は、返事が来たところだけ対応すればいい。面倒で成果が出にくい部分を、こちらが肩代わりする。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介会社にとって、新規の採用企業が増えると何が起きるか。まず、紹介できる先が増える。候補者に「出せる案件」が増える。候補者が動きやすくなる。推薦の数が増える。決まる数が増える。決まる数が増えれば、当然売上が増える。営業の努力が報われる形になる。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "このサービスが助けるのは、営業担当の稼働だ。採用企業への新規開拓は、成果が出るまでに時間がかかる。断られたり無視されたりで、精神も削られる。忙しい月ほど新規開拓は後回しになりやすい。後回しにすると数ヶ月後に案件が枯れる。枯れてから慌てても遅い。だから、日々の営業を回し続ける仕組みが必要になる。ここを代行で外に出せると、社内の負担が減る。負担が減ると、キャリアアドバイザーは候補者対応に集中できる。管理職は面談や推薦の質を上げる方に時間を使える。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "このサービスが助けるのは、採用企業の獲得数だ。採用企業は増えれば増えるほど強い。候補者の属性に合わせて紹介先を選べる。採用企業側の条件が厳しくても、代替案が出せる。交渉もしやすくなる。採用企業が少ない会社は、ひとつの企業に依存して苦しくなる。依存すると、条件を飲むしかなくなる。飲むしかなくなると、決まりにくくなって疲弊する。採用企業が増えると、この状況が変わる。単純に動かしやすくなる。",
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "pass": 3
+   },
+   {
+    "quote": "日本の頂上ブランドが再定義される日｜田村一馬・エーワンロード CEO",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月29日、Japan Mobility Show 2025（JMS）のプレスデーで、トヨタ・ホンダ・日産の三社がそろって「高級車ブランド戦略」を刷新した。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "見方を変えればこの日、日本の自動車産業のヒエラルキーが再構築された瞬間でもある。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれの発表内容を丁寧に整理すると、いま日本市場には“意図的に空けられた一席”が存在することがわかる。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "その空白は、単なる価格帯や馬力の差ではなく、「文化・技術・象徴性」が交わる領域――つまり、ハイパーカーメーカーが生まれるための余白である。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "1. トヨタが動いた。「センチュリー＝文化の頂点」構想",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタはこれまで、レクサスを最上位ブランドとしてきた。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "だが今回、豊田章男会長の決断でその上に「センチュリー」を再定義し、レクサスは“技術と体験”を軸に進化することが明らかになった。",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "Why Japan Needs an Ultra-Luxury Domain, and Why Its Flagship Must Be a Hypercar Manufacturer｜田村一馬・エーワンロード CEO",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why Japan Needs an Ultra-Luxury Domain, and Why Its Flagship Must Be a Hypercar Manufacturer",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Japan's Historical Choices and Omissions",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After World War II, Japan was prohibited from having an aircraft industry under the U.S. occupation policy. The engineers who designed the Zero fighter did not move into the development of automobiles or sports cars, but were instead absorbed into railways and civil aviation. As a result, the Shinkansen, which opened in time for the 1964 Tokyo Olympics, became a \"symbol of national prestige,\" and ",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, the situation was different in Italy and Germany, which were also defeated nations. Aircraft engineers turned directly to the design of sports cars and racing cars, and specialized manufacturers such as Ferrari, Porsche, and Lamborghini became the representative brands of the postwar period. In other words, Japan was a \"country that chose the Shinkansen instead of hypercars,\" an",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2. Why Italy Created Brands",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So why did supercar culture take root in Italy? It is because \"they were not blessed.\" Although Italy is located in the center of the EU, it did not receive large-scale special procurement from the U.S. after the war. While Germany took on precision manufacturing and mass production, France took on aviation and nuclear power, and Switzerland prospered through finance, there was no room for Italy t",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The path left instead was \"small-volume, high-value-added.\" Ferrari, Lamborghini, and Pagani elevated workshop culture into a brand, and together with furniture, fashion, and tourism resources, they built the nation's cash points. Tourism accounts for approximately 13% of Italy's GDP. It is not mass production, but \"brands\" and \"experiences\" that support the national economy.",
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "田村一馬・エーワンロード CEOの記事一覧｜note",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "フィレンツェの工房と東インド会社。狂気のモノづくりが資本に殺される瞬間を避ける方法",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "誰もが「逆走」だと笑う道こそが、150年の歴史を救う最短ルートだった",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "非理系起業家がディープテック技術を使うとき、どうすればいいのか考えてみた。",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "世界を知り、それでも日本でクルマを作ると決めた理由。",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "電動化の時代、自動車産業がとる「新しいサブスクビジネス」とは？",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "人が集まる場とブランドの作り方を、サンフランシスコの車文化の発信地「Race Service」からひもとく",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   },
+   {
+    "quote": "F1ビジネス：モータースポーツのマネタイズエンジン徹底分析",
+    "url": "https://note.com/kazumat/all",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "パネル素材：CNT複合材（外装部品・空力デバイス）",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   },
+   {
+    "quote": "ブレーキ：カーボンセラミック・ベンチレーテッド（6ポッド）",
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "田村一馬/ Tamra (@kazma_9) / X エーワンロード(株)代表取締役 自動車/グローバル/製造業/プロジェクト/事業について発信。 日本を技の国から美の国へ ...",
+    "url": "https://x.com/kazma_9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DiveOneRoad 西表島 | Yaeyama-gun Okinawa - FacebookLog into Facebookワンロード 現代アボリジニ・アートの世界Log Into FacebookOne Road LLC | Ulaanbaatar - FacebookKazuma Tamura (@kazumatamuras) • Facebook, Connect with friendsOne for the Road Mobile Bar Rental - Facebook Nov 23, 2026 · DiveOneRoad 西表島, Yaeyama-gun. 1,352 followers · 330 talking about this. 西表島の小さなダイビング店 Email or mobile number Password May 1, 2017 · 「ワンロー",
+    "url": "https://www.facebook.com/diveoneroad/",
+    "pass": 3
+   },
+   {
+    "quote": "ワンロード 現代アボリジニ・アートの世界Log Into FacebookOne Road LLC | Ulaanbaatar - FacebookKazuma Tamura (@kazumatamuras) • Facebook, Connect with friendsOne for the Road Mobile Bar Rental - Facebook May 1, 2017 · 「ワンロード 現代アボリジニ・アートの世界」北海 道・釧路展のオープニングの模様をオーストラリア大 使館@AustraliaInJPN のFacebookでご紹介いただきました。 Log into Facebook to start sharing and connecting with your friends, family, and people you know. Nov 19, 2026 · ",
+    "url": "https://www.facebook.com/oneroadaboriginalart/",
+    "pass": 3
+   },
+   {
+    "quote": "One Road LLC | Ulaanbaatar - FacebookKazuma Tamura (@kazumatamuras) • Facebook, Connect with friendsOne for the Road Mobile Bar Rental - Facebook Nov 19, 2026 · 📚 Хичээл, хөгжилтэй мөчүүд, шинэ найзууд, дурсамж гээд суралцах аялалынхаа хором бүрийг хамтдаа бүтээцгээе~ 💚 🇰🇷 Солонгос хэлийг ONE ROAD-той хамт! 💚 БОЛОМЖИЙГ НЭЭЖ, БОЛОВСРОЛЫГ ТҮГЭЭНЭ ... Yokohama, Kanagawa · エーワンロード株式会社 · 駒場学園高校 · 立教大学 ",
+    "url": "https://www.facebook.com/oneroadllc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.oneroad.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.oneroad.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.oneroad.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.oneroad.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.oneroad.jp/img/product/banner.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round1_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round3_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round4_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round5_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round6_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round7_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round8_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round9_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round10_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round11_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.oneroad.jp/img/product/round/round12_1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/small_lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.one-road.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.one-road.jp/information/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.one-road.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazumat/n/n488a8719dd51",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazumat/n/ne2f89036e157",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kazma_9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/diveoneroad/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/oneroadaboriginalart/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/oneroadllc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kazumat/all",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワンロード 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.few.co.jp/small-lot/",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://www.h-k-k.co.jp/small_lot/",
+    "https://mono.ipros.com/cg2/小ロット量産/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kouno-ss.com/small-lot/",
+    "https://jp.arrk.com/service/package/package-デザイン-設計-試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワンロード 会社概要 事業内容",
+   "results": [
+    "http://www.oneroad.jp/",
+    "http://www.oneroad.jp/org.html",
+    "https://www.one-road.co.jp/",
+    "https://www.atengineer.com/pr/oneroad/company",
+    "https://mono.ipros.com/product/detail/2000564579/",
+    "https://webdb.tsjiba.or.jp/main/company/00000077/show",
+    "https://a-oneroad.com/about-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワンロード お問い合わせ メール",
+   "results": [
+    "https://www.one-road.jp/information/contact/",
+    "https://www.one-road.co.jp/contact/",
+    "http://www.oneroad.jp/contact.html",
+    "https://onesroad.co.jp/contact.html",
+    "https://www.oneland.co.jp/contact",
+    "https://www.load.co.jp/contact/",
+    "https://www.one-line.com/ja/local-information/jp/jp-contact-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ワンロード",
+   "results": [
+    "https://note.com/kazumat/n/n488a8719dd51",
+    "https://note.com/kazumat/n/n5cf63bfb46a6?hl=en",
+    "https://note.com/kazumat/n/ne2f89036e157",
+    "https://note.com/kazumat/n/n57d523c342c1?hl=en",
+    "https://tales.note.com/famous_cosmos822",
+    "https://tales.note.com/utno_sakura/w7inr74h3gfb3",
+    "https://note.com/kazumat/n/n06485f9cf9ef"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワンロード",
+   "results": [
+    "https://x.com/",
+    "https://x.com/kazma_9",
+    "https://x.com/oneoreight__",
+    "https://x.com/oneoreight__/status/2127598570606051737",
+    "https://x.com/T41_odin/status/2110194333437858008",
+    "https://x.com/retroriron/status/2030239499758731437",
+    "https://x.com/xseized_/status/2126968207806271622"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワンロード",
+   "results": [
+    "https://www.linkedin.com/company/oneroadgroup",
+    "https://jp.linkedin.com/in/kazuma-tamura-0a38b916a/en",
+    "https://www.linkedin.com/company/epsystems-oneload",
+    "https://jp.linkedin.com/in/kazuma-tamura-0a38b916a",
+    "https://ae.linkedin.com/in/chenling-zhang-53521160",
+    "https://au.linkedin.com/company/one-road-wealth",
+    "https://au.linkedin.com/company/one-for-the-road-enterprise"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワンロード",
+   "results": [
+    "https://www.facebook.com/diveoneroad/",
+    "https://www.facebook.com/oneroadaboriginalart/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/oneroadllc/",
+    "https://www.facebook.com/kazumatamuras/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/onefortheroadrental/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワンロード note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/kazumat/all",
+    "https://note.com/ceo_blog/all",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://a-oneroad.com/about-us",
+    "https://x.com/kazma_9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワンロード X 投稿",
+   "results": [
+    "http://www.oneroad.jp/",
+    "https://fs.bk.mufg.jp/webasp/mufg/fund/detail/m03122220.html",
+    "https://www.one-road.co.jp/",
+    "https://x.com/flag60min/status/2124514447939248151",
+    "https://x.com/",
+    "https://xorgasmo.com/search/Russian++",
+    "https://liberty-net.jp/toukou/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像12件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像12件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像12件／外部14頁・検索9回）"
+ }
+}

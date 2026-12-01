@@ -1,0 +1,1286 @@
+{
+ "name": "Cambio",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Automation / Software｜未接触",
+ "researched_at": "2026-12-01T06:37:08.021851+00:00",
+ "official_url": "https://www.cambio.ai/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$2,778,000",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$150,000",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Manhattan, New York, United States",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "From spreadsheets to AI powered data management",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Surface ROI-ranked retrofit opportunities and coordinate implementation across asset management, property management, building engineering, and consultancies",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Unleash the power of building data trapped in thousands of PDFs and spreadsheets",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to thousands of utility providers, EnergyStar Portfolio Manager, and your corporate data lake via API",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically collect data from key stakeholders, approve decisions, and collaborate on shared outcomes",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest building data from across investments, asset management, property management and sustainability",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "LP, GP, JV, equity, credit, development or all of the above? No problem - we’ve got you covered.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We are former investors and operators from across Goldman Sachs, KKR, JPMorgan, BGO, CBRE, Oxford Properties Group and many more. We get it.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We breathe real estate operations into the heart of our product. Cambio combines best-in-class Silicon Valley grade tech with a world class team of real estate professionals and consultants, so you don’t have to choose.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cambio is committed to meeting the highest standards for security, privacy, and regulatory compliance",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We safeguard personal data through robust technical and organizational measures designed to meet GDPR requirements.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Data quality improvement after switching to Cambio, as identified by third-party audit & assurance",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Real Estate",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cambio caught mistakes in my data in just one week that my advisors or existing provider didn’t find across months.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cambio just gets it. They take on more of the ethos of an institutional JV-partner than a software provider, probably because their team comes from industry.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We talked to everyone - our RFP included 25 vendors - and didn’t expect to find a group who would be best-in-class across both data management and capex recommendations. We were shocked, but thrilled, when Cambio swept both RFP processes.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An operations platform for real estate, built by real estate professionals.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "We built Cambio with one mission: to decarbonize commercial real estate by proving out the investment rationale. With investor DNA, we understand that sustainability, operations, and ROI all go hand in hand.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Leon leads engineering for Cambio, bringing over 12 years of software engineering expertise to the team. Before Cambio, Leon spent four years at Faire, joining as the fourth backend engineer. He helped grow Faire to a $12Bn company and led Faire's international expansion efforts through its period of hypergrowth. Leon holds a Bachelor of Computer Science from the University of Waterloo.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Who we are and the principles that guide us",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our Partner Strategy team acts like an extension-of-staff, not vendors—bringing tailored playbooks, proactive check-ins and deal-by-deal guidance so clients feel like they have a true institutional JV partner sitting on their side of the table.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "How we live it: we prototype new AI models and product features constantly—testing everything from retrofit ranking algorithms to data quality checks. We are at the frontier of technological innovation, bringing the best of Silicon Valley to the commercial real estate industry.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Join our world-class team of software engineers, data scientists, building engineers, and professionals working together to decarbonize the commercial real estate industry.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Join our world-class team of software engineers, data scientists, building engineers, and professionals working together to decarbonize the commercial real estate industry.",
+    "url": "https://www.cambio.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded Job Board Test",
+    "url": "https://www.cambio.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Who we are and the principles that guide us",
+    "url": "https://www.cambio.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our Partner Strategy team acts like an extension-of-staff, not vendors—bringing tailored playbooks, proactive check-ins and deal-by-deal guidance so clients feel like they have a true institutional JV partner sitting on their side of the table.",
+    "url": "https://www.cambio.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How we live it: we prototype new AI models and product features constantly—testing everything from retrofit ranking algorithms to data quality checks. We are at the frontier of technological innovation, bringing the best of Silicon Valley to the commercial real estate industry.",
+    "url": "https://www.cambio.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 8, 2026",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "GRESB season is officially underway with the portal opening on April 1. But for most real estate teams, the work started months ago.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "For GRESB participants, that translates directly into hundreds of hours spent chasing utility bills, corralling tenant data, and populating spreadsheets — time that could be spent actually driving performance.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "This is the problem Cambio was built to solve. We’ve been working with our clients to solve this for years. Now, as an official GRESB partner, we're committed to making that solution available to more participants than ever.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "Collecting and reporting data is the prerequisite — but it’s not the goal. The teams that lead are not those who treat collection as a checkbox or hit 100% coverage; they're the ones who use that coverage as a foundation for genuine performance improvements.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": ". Cambio identifies high-impact opportunities at the asset level, quantifies projected energy savings and NOI impact, and tracks realized results after implementation — all aligned with GRESB's Technical Building Assessment (RA2) requirements. If you're focused on the performance side of your score, that piece is worth a read.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "Cambio is now an official GRESB partner — not just a platform that supports the submission process, but a recognized part of the GRESB ecosystem. For clients, that means tighter alignment between Cambio and GRESB, and confidence that the outputs feeding your submission meet the standard's expectations today and as it evolves.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "GRESB's requirements are more rigorous each year — increasing emphasis on data verification, energy performance improvement, and transparency of methodology. Cambio is built to stay ahead of that curve, so your team doesn't have to.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "【CAMBIO(カンビオ)】【予約販売5月上旬～中旬入荷】Leopard Print Drawcord Half Sleeve Shirt シャツ(MIU-271-011)",
+    "url": "https://www.cambio.co.jp/c/brand/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "【CAMBIO(カンビオ)】【予約販売5月上旬～中旬入荷】Leopard Print Balloon Rib Pants バルーンリブパンツ(MIU-271-010)",
+    "url": "https://www.cambio.co.jp/c/brand/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "【CAMBIO(カンビオ)】Precious Fox Big Watch フォックスワッチキャップ(NF-262-BO002)",
+    "url": "https://www.cambio.co.jp/c/brand/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.submit.ne.jp/contentsrecommend",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "¿Nuevo en Xe? Tus primeras 3 transferencias obtienen una tarifa especial.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Cuando comparas Xe con los principales bancos y proveedores, la diferencia es evidente. Los tipos de cambio competitivos y la ausencia de comisiones ocultas aumentan el valor de cada transferencia.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Durante los últimos 7 días, JPY a EUR se movieron entre 0,0057 y 0,0057. El promedio fue 0,0057 con 0,35% volatilidad.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "En los últimos 30 días, JPY a EUR movido entre 0,0056 y 0,0057. El promedio fue 0,0056 con 0,31% volatilidad.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "En los últimos 90 días, JPY a EUR movido entre 0,0053 y 0,0057. El promedio fue 0,0056 con 0,38% volatilidad.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Xe hace que las transferencias internacionales de dinero sean sencillas.Consulta todos los precios por adelantado, obtén estimaciones de entrega fiables y realiza un seguimiento de cada transferencia en tiempo real. Envía a más de 190 países en más de 130 monedas.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Pagos empresariales globales simplificados",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Tanto si necesitas realizar pagos transfronterizos como soluciones de gestión de riesgos cambiarios, tenemos todo lo que necesitas. Programa transferencias internacionales en 130 monedas en más de 190 países.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Preguntas frecuentes sobre JPY a EUR",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "A partir de las 6:38 UTC, el tipo de cambio de JPY a EUR del mercado medio es ¥1 = €0.0057. La tasa media del mercado es el punto medio entre los precios de compra y venta en los mercados de divisas globales.Para ver cuánto costaría esta transferencia con Xe, visita nuestra",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "1 JPY es igual a 0,006 EUR utilizando el tipo de cambio medio actual del mercado de €0.0057. Si quieres enviar 1 JPY a EUR, comprueba si Xe podría ahorrarte dinero en tu transferencia. Obtén una cotización en tiempo real en nuestra",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "y ve el precio completo por adelantado.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": ", selecciona tu par de divisas preferido, introduce tu importe y ve el tipo de cambio medio del mercado en tiempo real.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Yardi is dedicated to the design, development, and support of real estate investment management and property management software. They offer full business solutions for every real estate market, including multifamily, …",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "MRI Software is a leading provider of innovative software solutions for the global real estate industry. MRI delivers a comprehensive and truly configurable solution, from property-level management and accounting to …",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Measurabl has become the world’s fastest growing sustainability software for the built environment. Their automation tools make it easy for more than 6 billion square feet of commercial property across …",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are former investors and operators from across Goldman Sachs, KKR, JPMorgan, BGO, CBRE, Oxford Properties Group and many more. We get it.",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "CalSTRS-backed industrial fund",
+    "url": "https://www.cambio.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end retrofitting, compliance, and reporting across global portfolios — powered by building data and trusted by institutional investors.",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Built by former real estate investors, operators, and AI experts",
+    "url": "https://www.cambio.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "1 Cambio Case Study, Success Story, & Customer Story | FeaturedCustomers",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Cambio is now an official GRESB partner — not just a platform that supports the submission process, but a recognized part of the GRESB ecosystem. For clients, that means tighter alignment between Cambio and GRESB, and confidence that the outputs feeding your submission meet the standard's expectations today and as it evolves.",
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "pass": 1
+   },
+   {
+    "quote": "1 JPY a EUR - Yenes japoneses a Euros Tipo de Cambio",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Utilizamos el tipo de cambio medio del mercado para nuestro convertidor. Esto es solo para fines informativos. No recibirá este tipo de cambio al enviar dinero.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Inicie sesión para ver los tipos de cambio de envío",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "tipos de cambio de JPY a EUR hoy",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Seguir tipo de cambio",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Cuando comparas Xe con los principales bancos y proveedores, la diferencia es evidente. Los tipos de cambio competitivos y la ausencia de comisiones ocultas aumentan el valor de cada transferencia.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Tipos obtenidos el 11/30/2026",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Nuestras clasificaciones de divisas muestran que el tipo de cambio de Yen japonés más popular es de JPY a USD. El código de la divisa Yenes japoneses es JPY. El símbolo de esta divisa es ¥.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Nuestras clasificaciones de divisas muestran que el tipo de cambio de Euro más popular es de EUR a USD. El código de la divisa Euros es EUR. El símbolo de esta divisa es €.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "¿Cuál es el tipo de cambio de JPY a EUR hoy?",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "A partir de las 6:38 UTC, el tipo de cambio de JPY a EUR del mercado medio es ¥1 = €0.0057. La tasa media del mercado es el punto medio entre los precios de compra y venta en los mercados de divisas globales.Para ver cuánto costaría esta transferencia con Xe, visita nuestra",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "1 JPY es igual a 0,006 EUR utilizando el tipo de cambio medio actual del mercado de €0.0057. Si quieres enviar 1 JPY a EUR, comprueba si Xe podría ahorrarte dinero en tu transferencia. Obtén una cotización en tiempo real en nuestra",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": ", selecciona tu par de divisas preferido, introduce tu importe y ve el tipo de cambio medio del mercado en tiempo real.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "e ingresa tus datos en el cotizador en vivo. Obtendrás tipos de cambio en tiempo real, tiempos de entrega estimados y todas las tarifas que se muestran por adelantado antes de comenzar tu transferencia.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio has 69 total employees.",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "What is Cambio’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Cambio is",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cambio",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cambio?",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cambio have?",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Roasters® Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Roasters® Revenue",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Cambio Roasters®",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Cambio Roasters®?",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Roasters® generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Cambio Roasters® have?",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "海外からの購入者に向けてもユーザーフレンドリーに！ | 株式会社イー・エージェンシーグループのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "“おもてなしを科学する”株式会社イー・エージェンシー（本社：東京都千代田区、代表取締役：甲斐真樹）が提供する自社プロダクトブランド【さぶみっと！】の１つである、Webサイト多言語化ツール「shutto（シュット）翻訳」を、株式会社CAMBIO （本社：東京都西東京市、代表取締役 高田裕也 代表取締役 宮﨑将）さまのオンラインショップに導入いただきました！この度2022年7月27日（水）に事例公開をいたしましたのでお知らせいたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "shutto翻訳とは、株式会社イー・エージェンシーが提供する、自社プロダクト「さぶみっと！」の１つとなる、Webサイトを簡単・高品質に多言語化できる、Webサイト多言語化ツールです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "対応言語：日本語 →英語, 中国語（簡体字）, 中国語（繁体字）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：〒100-0006 東京都千代田区有楽町1-9-4 蚕糸会館4階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒100-0006 東京都千代田区有楽町1-9-4 蚕糸会館4階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区有楽町1-9-4",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CAMBIO様｜ご利用事例｜shutto翻訳｜さぶみっと！",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CAMBIO 宮崎様、遠藤様",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イー・エージェンシー 遠藤、東",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "：数年前から株式会社ジグザグの提供している WorldshoppingBIZ を利用した越境EC対応は行っていました",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "shutto翻訳のサービス概要や機能、導入事例などをご紹介いたします",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "email ：translation_support@dragon.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CAMBIO カンビオ|メンズファッション通販サイト — メンズファッション通販サイトCAMBIO/カンビオ 雑誌掲載の注目アイテムからインポートブランドまで、メンズの旬なファッションを通販。 NOID、glambなど感性の高いメンズファッションを取り揃えた総合メンズファッション通販サイトです。",
+    "url": "https://www.cambio.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【CAMBIO(カンビオ)】 通販| CAMBIO カンビオ — 【CAMBIO(カンビオ)】の通販サイト。CAMBIO（カンビオ）では新作アイテムなどメンズブランドアイテムを多数掲載",
+    "url": "https://www.cambio.co.jp/c/brand/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "メンズブランドを集めたセレクトブランドの総合通販サイト『CAMBIO』... — Jul 27, 2022 · メンズブランドを集めたセレクトブランドの総合通販サイト『CAMBIO』公式オンラインショップで【shutto翻訳】を導入。海外からの購入者に向けて ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CAMBIO様｜ご利用事例｜shutto翻訳｜さぶみっと！ — 『CAMBIO』というオリジナルブランドを中心にメンズブランドを集めたセレクトブランドの総合通販サイト『CAMBIO』公式オンラインショップで、shutto翻訳をご利用いただいております！ shutto翻訳とInstagram広告で海外からの売上が月平均300％UP!!という嬉しいお話を伺うことが出来ました。",
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBIO (カンビオ)の評判は？ダサい？どこの国のブランド？店舗や芸能... — CAMBIOの商品をAmazonでチェック CAMBIO (カンビオ)はどこの国のブランド？運営会社は？ 「CAMBIO」って名前、ちょっと海外っぽい響きですよね。どこの国のブランドなのでしょうか？ CAMBIO は日本のブランドです！ 実は、 CAMBIO は 日本生まれ、日本の会社が運営しているブランド（通販サイト） なん ...",
+    "url": "https://www.muji-nobita.com/entry/n/n200126e81b97",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBIO カンビオ|メンズファッション通販サイト — メンズファッション通販サイトCAMBIO/カンビオ 雑誌掲載の注目アイテムからインポートブランドまで、メンズの旬な ...",
+    "url": "https://www.cambio.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1 JPY a EUR - Yenes japoneses a Euros Tipo de Cambio - Xe — Obtén la tasa más reciente de 1 Yen japonés a Euro GRATIS con el Conversor Universal de Divisas original. Configura alertas de tipo de cambio para JPY a EUR y aprende más sobre Yenes japoneses y Euros con XE - la Autoridad en Divisas.",
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio de divisas para Japón | JNTO - Travel Japan — Si no deseas cambiar tu divisa al yen japonés antes de viajar, puedes hacerlo cuando llegues en oficinas de cambio y en cajeros automáticos.",
+    "url": "https://www.japan.travel/es/plan/currency/",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio B2B Case Studies & Customer Successes — See how Cambio solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "1 Cambio Case Study, Success Story, & Customer Story — Discover how other companies use Cambio, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Cambio Roasters as the Customer — Explore case studies featuring Cambio Roasters as the customer — learn how vendors and partners helped Cambio Roasters solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/cambio-roasters",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio by Windfall Case Study — Why Cambio? “We loved the wide range of materials to choose from and how the product could really be curated to our client's branding.",
+    "url": "https://windfall.design/wp-content/uploads/2026/07/OTF-Office_Cambio_-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Roasters | Case Study | Source Approach — Cambio Roasters was caught in a cycle of sales and marketing failures. Their internal team were experts on their product but not eCommerce, while outsourced agencies and freelancers were slow, delivered poor sales, and failed to understand the brand or customer.",
+    "url": "https://www.sourceapproach.com/case-studies/cambio-roasters/",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio 2026 Company Profile: Valuation, Funding & Investors ...Cambio - 2026 Company Profile, Team, Funding & Competitors ...Cambio Revenue, Funding & Valuation - prospeo.ioCambio Roasters® Revenue, Funding & ValuationCambio – Company Profile & Market Insights – 2026 – ChicagoCambioML 2026 Company Profile: Valuation, Funding & Investors ...Cambio — company profile, headcount and funding | Inven — ",
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio - 2026 Company Profile, Team, Funding & Competitors ...Cambio Revenue, Funding & Valuation - prospeo.ioCambio Roasters® Revenue, Funding & ValuationCambio – Company Profile & Market Insights – 2026 – ChicagoCambioML 2026 Company Profile: Valuation, Funding & Investors ...Cambio — company profile, headcount and funding | Inven — Oct 21, 2026 · Cambio - About the company Cambio is a series A ",
+    "url": "https://tracxn.com/d/companies/cambio/__xjYb-LoeBivlimf4PHAUrILOhY5ayJC6FFFey_FF74w",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Revenue, Funding & Valuation - prospeo.io — Cambio has revenue of $150,000,000, estimated valuation of $480,000,000, $150,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Roasters® Revenue, Funding & Valuation — Cambio Roasters® has revenue of $684,440, estimated valuation of $2,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio – Company Profile & Market Insights – 2026 – Chicago — Cambio is known for estimated revenue of $1.8M, team of around 10+ employees, centered in Chicago, with growing brand presence.",
+    "url": "https://compworth.com/company/cambio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "cambio (@cambio) / X Where can you find fashion, beauty, inspiration, tech AND Taylor Swift? Cambio. Tweets by @danielledatu | Snapchat: cambiosnap",
+    "url": "https://x.com/cambio",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio Center (@CambioCenter) / Posts / X Bill McKelvey shares his reflections on the meaningful connections made and valuable insights gained from understanding the challenges faced by new immigrants at the Cambio de Colores Conference.",
+    "url": "https://x.com/CambioCenter",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio de Michoacán (@Cambiomichoacan) / X Cuenta oficial del periódico digital Cambio de Michoacán",
+    "url": "https://x.com/Cambiomichoacan",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBIO (@estoescambio) / X 🚨 CAMBIO conoció el borrador de reglamento del primer congreso nacional del Pacto Histórico y encontró que reunirá 5.000 delegados. Le contamos cómo se repartirán los cupos y se elegirán los representantes.",
+    "url": "https://x.com/estoescambio",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBIO (@Cambioweb) / Posts / X Dec 23, 2021 · CAMBIO (@Cambioweb) - Posts - Epicentro de la actualidad global. Cambio es tu fuente confiable para noticias de última hora y aler... | X (formerly Twitter)",
+    "url": "https://x.com/Cambioweb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cambio - LinkedIn Cambio is the AI-powered commercial real estate operations platform for asset managers, sustainability leaders, investors and property managers. Our suite of products automatically collects ...",
+    "url": "https://www.linkedin.com/company/cambioai",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio - LinkedIn Cambio is the AI-powered commercial real estate operations platform for asset managers, sustainability leaders, investors and property managers. Our suite of products automatically collects building data to empower mission critical workflows like capital planning and compliance. Cambio uses LLMs and agentic AI to reason across thousands of pages of unstructured data, run multi-st",
+    "url": "https://uk.linkedin.com/company/cambioai",
+    "pass": 3
+   },
+   {
+    "quote": "Elise Kiland, PE - Founding Building Engineer at Cambio ...Cambio | LinkedInCambio Software - LinkedInMinera Cambio S.A. | LinkedInCambio Hoje | LinkedIn Founding Building Engineer at Cambio · I'm a licensed Mechanical Engineer with extensive experience in design-build construction, specializing in energy-efficient building systems. I joined ... Cambio | 602 followers on LinkedIn. A modern recruit",
+    "url": "https://www.linkedin.com/in/elisekiland",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio | LinkedIn Cambio | 602 followers on LinkedIn. A modern recruiting platform designed to match diverse talent to opportunities quickly and efficiently! | Cambio is a multi-faceted recruiting platform designed to match candidates to opportunity, spotlight diversity, increase ATS efficiency, and highlight analytics, bias and human experience. For job seekers: Cambio allows you to create a 360 ",
+    "url": "https://in.linkedin.com/company/cambio-opportunities",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "cambio - Facebook Nov 9, 2026 · cambio. 2,542,069 followers · 540 talking about this. Where can you find fashion, beauty, inspiration, tech AND Taylor Swift? Cambio.",
+    "url": "https://www.facebook.com/cambioconnect/",
+    "pass": 3
+   },
+   {
+    "quote": "Cambio - FacebookSuperNintendo cambios ,ventas y truekes | FacebookUtp - FacebookSan Jorge Money Exchange Baja California Sur - FacebookOil Change Center | San José del Cabo - FacebookCambio Roasters - Facebook Nov 12, 2026 · Cambio. 276,886 followers · 189,467 talking about this. La verdad siempre #EstoEsCambio Suscríbase aquí: https://cambiocolombia.com/suscribirse 3 days ago · las reglas son si",
+    "url": "https://www.facebook.com/estoescambio/",
+    "pass": 3
+   },
+   {
+    "quote": "SuperNintendo cambios ,ventas y truekes | Facebook 3 days ago · las reglas son simples .. especificar si es venta o cambio ..respetar precios y publicaciones ..sólo publicar juegos de cartuchos y accesorios...y respeto a los miembros del grupo sobre todo ..Bienvenidos y gracias",
+    "url": "https://business.facebook.com/groups/2752893638300262/",
+    "pass": 3
+   },
+   {
+    "quote": "Utp - Facebook 1 day ago · VISIÓN Ser reconocida como la Asociación de Estudiantes de Administración y Negocios y gestora de cambio en nuestra Universidad Tecnologica del Peru. MISIÓN Promover una cultura de innovación y emprendimiento a través actividades académicas y culturales que permitan el desarrollo y diferenciación de Administración y Negocios de la UTP.",
+    "url": "https://business.facebook.com/groups/226454447458293/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cambio.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cambio.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cambio.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cambio.ai/news/gresb-season-is-here",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/69529b416d7eeb2f87b10f95/69540059bbe8773f071ac4f2_carmel-partners-logo.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69529b416d7eeb2f87b10f95/695809a7caded0b472f61a2a_carmel-partners-logo.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69529b416d7eeb2f87b10f95/695809aff62951a5266150c8_beacon-logo.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/69529b416d7eeb2f87b10f95/695809f11bb266d0cca47276_clarion-logo.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.cambio.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cambio.co.jp/c/brand/cambio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cambio.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/plan/currency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-travel-kit.com/guides/money/currency-exchange-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cambio",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cambio-roasters",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://windfall.design/wp-content/uploads/2026/07/OTF-Office_Cambio_-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507264-85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cambio/__xjYb-LoeBivlimf4PHAUrILOhY5ayJC6FFFey_FF74w",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/cambio-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cambio-roasters-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cambio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CambioCenter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Cambiomichoacan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/estoescambio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cambioai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/cambioai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/elisekiland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/cambio-opportunities",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cambioconnect/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/estoescambio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/2752893638300262/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/226454447458293/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cambio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Cambioweb",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cambio 日本 導入",
+   "results": [
+    "https://www.cambio.co.jp/",
+    "https://www.cambio.co.jp/c/brand/cambio",
+    "https://prtimes.jp/main/html/rd/p/000000142.000036705.html",
+    "https://www.submit.ne.jp/shutto-translation/showcase/cambio",
+    "https://www.muji-nobita.com/entry/n/n200126e81b97",
+    "https://prtimes.jp/main/html/rd/p/000000015.000061051.html",
+    "https://japan.zdnet.com/release/31051157/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://cambio.itembox.design/item/company/index.html",
+    "https://ejje.weblio.jp/content/総代理店",
+    "https://kotobank.jp/word/輸入総代理店制度-1603714"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Cambio Japan",
+   "results": [
+    "https://www.cambio.co.jp/",
+    "https://www.xe.com/es-es/currencyconverter/convert/?Amount=1&From=JPY&To=EUR",
+    "https://www.japan.travel/es/plan/currency/",
+    "https://www.japan-travel-kit.com/guides/money/currency-exchange-japan",
+    "https://www.xe.com/currencyconverter/convert/?From=EUR&To=JPY",
+    "https://wise.com/mx/currency-converter/jpy-to-usd-rate",
+    "https://japanauthentic.com/es/blog/currency-exchange-japan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/cambio",
+    "https://www.featuredcustomers.com/vendor/cambio/case-studies",
+    "https://www.casestudies.com/customer/cambio-roasters",
+    "https://windfall.design/wp-content/uploads/2026/07/OTF-Office_Cambio_-Case-Study.pdf",
+    "https://www.sourceapproach.com/case-studies/cambio-roasters/",
+    "https://windfall.design/wp-content/uploads/2026/07/Altitude-_15_Cambio_Case_Study.pdf",
+    "https://www.mckinsey.com/about-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/507264-85",
+    "https://tracxn.com/d/companies/cambio/__xjYb-LoeBivlimf4PHAUrILOhY5ayJC6FFFey_FF74w",
+    "https://prospeo.io/c/cambio-revenue",
+    "https://prospeo.io/c/cambio-roasters-revenue",
+    "https://compworth.com/company/cambio",
+    "https://pitchbook.com/profiles/company/534535-84",
+    "https://www.inven.ai/data/companies/cambio-ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cambio",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/haissu/n/n4880465861ae",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/sikakusiken/n/n5a35f88034a3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cambio",
+   "results": [
+    "https://x.com/cambio",
+    "https://x.com/CambioCenter",
+    "https://x.com/Cambiomichoacan",
+    "https://x.com/estoescambio",
+    "https://x.com/Diario_Cambio",
+    "https://x.com/DiarioCAMBIO22",
+    "https://x.com/_RevistaCambio"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cambio",
+   "results": [
+    "https://www.linkedin.com/company/cambioai",
+    "https://uk.linkedin.com/company/cambioai",
+    "https://www.linkedin.com/in/elisekiland",
+    "https://in.linkedin.com/company/cambio-opportunities",
+    "https://lk.linkedin.com/company/cambio-software",
+    "https://pe.linkedin.com/company/minera-cambio-s-a",
+    "https://br.linkedin.com/company/cambio-hoje"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cambio",
+   "results": [
+    "https://www.facebook.com/cambioconnect/",
+    "https://www.facebook.com/estoescambio/",
+    "https://business.facebook.com/groups/2752893638300262/",
+    "https://business.facebook.com/groups/226454447458293/",
+    "https://www.facebook.com/cambioroasters/",
+    "https://www.facebook.com/dsj.bcs/",
+    "https://www.facebook.com/oilchangecenter1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cambio X 投稿",
+   "results": [
+    "https://x.com/cambio",
+    "https://x.com/Cambioweb",
+    "https://x-cambio.com/",
+    "https://www.cambio.co.jp/",
+    "https://cambio.de/",
+    "https://app.cambio.ai/signin",
+    "https://akiguard.com/post-929/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

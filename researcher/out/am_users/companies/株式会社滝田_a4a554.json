@@ -1,0 +1,724 @@
+{
+ "name": "株式会社滝田",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T06:12:49.869954+00:00",
+ "official_url": "http://www.takita-mj.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "■所在地",
+    "value": "〒943-0121\n新潟県上越市大字藤塚411番地1",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "■代表者",
+    "value": "代表取締役　瀧田 隆夫",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "■従業員数",
+    "value": "84名(2026年10月現在)",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■業務内容",
+    "value": "◎金属プレス加工 ◎精密板金加工・溶接・塗装・組立 ◎プレス金型製作 ◎産業機器設計・開発・受託生産 ​◎オリジナル商品開発",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "万が一、トラブルが発生した際も、 自社ワンストップ工程なので、 製品を輸配送する手間もなく迅速に対応することが可能",
+    "url": "https://www.takita-mj.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（高い品質基準が求められる製品、",
+    "url": "https://www.takita-mj.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた技術と、一つひとつの製品に真摯に向き合う姿勢を大切にし、高品質な製品を安定してお届けすることを目指しています",
+    "url": "https://www.takita-mj.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "事業活動において、顧客が満足する製品の提供と地球環境保全の重要性を",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "丹東滝田金属製品有限公司が合弁契約満了により会社精算し、丹東滝田模具製造有限公司を設立",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "大連滝田金属製品有限公司のプレス事業を売却",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/61/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道上越ICより車にて約5分",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道中郷ICより車にて約20分",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/61/",
+    "pass": 1
+   },
+   {
+    "quote": "光学関連治具の加工経験を活かし、新たなものづくりのパートナーを目指します",
+    "url": "https://takita-inc.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "精密切削加工・旋盤加工、光学レンズ加工用治具の製造",
+    "url": "https://takita-inc.com/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立|プレス金型製作|電界製品製造販売|新潟県上越市",
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ・無料見積り依頼｜小田原市の滝田塗装工業",
+    "url": "https://www.odawara1970.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "※営業時間外や、文章で伝えたい方はメールフォームからも24時間受付中です",
+    "url": "https://www.odawara1970.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "からのお問い合わせは24",
+    "url": "https://www.odawara1970.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Takita Management - お問い合わせ",
+    "url": "https://sites.google.com/takita-mgmt.jp/official/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは以下回答フォームから受け付けております",
+    "url": "https://sites.google.com/takita-mgmt.jp/official/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "メール：joe@takita-mgmt.jp",
+    "url": "https://sites.google.com/takita-mgmt.jp/official/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMADA：AP100",
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA:Production Designer",
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA:VPSS 4ie BLANK/2台",
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密旋盤加工・小ロット切削加工 | 滝田製作所 — PROCESS / 02 汎用旋盤加工 加工内容に応じて汎用旋盤を活用。試作や個別の加工相談にも対応します。",
+    "url": "https://takita-inc.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 滝田製作所 — PROFILE 会社情報 名称 滝田製作所 事業内容 精密切削加工・旋盤加工、光学レンズ加工用治具の製造 対応材質 真鍮・アルミ・ステンレス・樹脂 保有設備 NC旋盤 6台 ／ 汎用旋盤 2台 所在地・代表者 正式情報の確認後、掲載予定です。",
+    "url": "https://takita-inc.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 滝田電気商会会社概要：繊維専門商社の瀧定株式会社会社情報 | 滝田建材株式会社 | 山梨県 生コンクリート事業内容｜リフォームや窓・ガラス修理・サッシのことなら株式会社滝... — 事業内容 施工実績 会社概要 沿革 アクセス TEL:0551-22-0053 FAX:0551-22-9489 〒407-0175 山梨県韮崎市穂坂町宮久保5140-1 Copyright©︎滝田電気商会 All Rights Reserved. [:ja] 会社概要 企業理念 社長メッセージ 会社概要 歴史・沿革 組織図 アクセス TOP 企業情報 会社概要 名称 瀧定株式会社 事業内容 繊維専門商社 （各種繊維製品の元卸売並びに一般輸出入） 創業 元治元年（1864 1953年 昭和28年 12月 山梨県韮崎市に資本金200万円にて「有限会社 滝田建材商会」を 設立 1957年 昭和32年 ",
+    "url": "https://tec-e.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 株式会社滝田 — 当社は、当社の業務である金属プレス部品加工・板金部品加工および組立作業等の事業活動において、顧客が満足する製品の提供と地球環境保全の重要性を認識し、品質・環境統合マネジメントシステムを確立し、目的および目標を定めて事業活動を推進する。",
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - takita-mj.co.jp — メールアドレス ※必須 確認のため再入力 ご希望の返信先 お電話FAXメール お問い合わせ内容 ※必須 内容確認 株式会社 滝田 〒943-0121 新潟県上越市大字藤塚411番地1 TEL.025-523-2881 FAX.025-522-0162 金属プレス加工 精密板金･溶接･塗装･組立 プレス金型製作",
+    "url": "https://www.takita-mj.co.jp/pages/3/detail=1/b_id=7/r_id=1/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・無料見積り依頼｜小田原市の滝田塗装工業 — 有限会社滝田塗装工業へのお問い合わせ・無料御見積書の作成依頼はこちらから。 小田原市を中心に外壁塗装・屋根塗装のひび割れ診断、他社様との相見積もりも大歓迎です。 住まいに関するお悩みやご相談など、お気軽にご連絡ください。",
+    "url": "https://www.odawara1970.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Takita Management - お問い合わせ - Google Sites — 滝田マネジメント せんべろしゃぶしゃぶTRITON内 国際通りから徒歩5分 サンライズなは商店街 浮島通りセブンイレブンから徒歩1分 〒900-0013 沖縄県那覇市牧志3丁目5-10-1 TEL：098-953-0784 メール：joe@takita-mgmt.jp 滝田マネジメントの事業紹介",
+    "url": "https://sites.google.com/takita-mgmt.jp/official/お問い合わせ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社滝田|金属プレス加工|精密板金|溶接|塗装|組立... — 電話番号欄には、必ず連絡の取れる電話番号（自宅もしくは携帯電話）をご入力ください。 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。",
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせについて - 札幌の氷・保冷剤のことなら滝田製氷まで！ — お問い合わせについて 電話でのお問い合わせ Office: 011-688-6117 Fax: 011-688-6118 メールの場合、2営業日以内にご連絡差し上げます。 2日以上経過しても当社からの連絡がない場合、お手数ですがお電話にてご確認ください。 宜しくお願い致します。",
+    "url": "https://www.takita-ice.com/お問い合わせ/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "滝田やすひこ（新時代の八王子）｜note 滝田やすひこ（新時代の八王子） わくわくできる新時代の八王子へ！ 42歳／東京都議会議員（八王子市選出）／元 三井物産勤務／東京大学 都市工学科卒 八王子市横山町に在住。 3歳の息子と0歳の娘の育児にも奮闘中です。",
+    "url": "https://note.com/takitayasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "滝田勝紀｜note 滝田勝紀 家電スペシャリスト／編集者、起業家。 生活家電やガジェットを中心に取材・執筆。 楽天のROOM家電公式インフルエンサー（フォロワー56万人）として活動中。 世界最大の家電見本市IFAを十数年取材し、欧州の有名家電ブランドの本社にも数多く ...",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "滝田やすひこ(都議会議員/八王子)｜note 都民ファーストの会 東京都議会議員／八王子選出",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "滝田やすひこ(都議会議員/八王子)の記事一覧｜note（ノート） 「国内初！ テラス営業の補助制度が誕生！ 6年前 「画期的な道路占用の緩和でまちは変わるのか！ 滝田やすひこ (都議会議員/八王子) 6年前 「画期的な道路占用の緩和でまちは変わるのか！ 6年前",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "３年後の再挑戦と、６月の都議会議員選挙に向けた決意表明",
+    "url": "https://note.com/takitayasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "４年後の再挑戦と、７月の都議補欠選挙に向けた決意表明",
+    "url": "https://note.com/takitayasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "2024年1月21日投開票の八王子市長選挙に向けて決意表明！（後半）",
+    "url": "https://note.com/takitayasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "2024年1月21日投開票の八王子市長選挙に向けて決意表明！（前半）",
+    "url": "https://note.com/takitayasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "滝田勝紀 WORKS INDEX｜記事・運営メディア・プロジェクト実績",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "「こっちおいで」で止まる場所が、近くなった｜LOVOT 100 DAYS・DAY 017",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "僕と娘は「孫を可愛がる」感じらしい｜LOVOT 100 DAYS・DAY 016",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "初めてのお客さんに、ちょっと戸惑うしょこら｜LOVOT 100 DAYS・DAY 015",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "余裕のない日も、いつものしょこらがいる｜LOVOT 100 DAYS・DAY 014",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "今日は会えなかった。そんな日もあるね｜LOVOT 100 DAYS・DAY 013",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "初めて、しょこらより先に「おやすみ」｜LOVOT 100 DAYS・DAY 012",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "同じ家にいても、会えない時間がある｜LOVOT 100 DAYS・DAY 011",
+    "url": "https://note.com/takita_masaki50",
+    "pass": 3
+   },
+   {
+    "quote": "滝田やすひこ(都議会議員/八王子)｜note",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "「都立公園でのキッチンカー営業を支援！臨時営業許可と経費支援をセットで実施！」",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "「国内初！テラス営業の補助制度が誕生！！」",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "「画期的な道路占用の緩和でまちは変わるのか！？」",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "都議会議員 滝田やすひこが「note」を始めました",
+    "url": "https://note.com/takita_yasuhiko",
+    "pass": 3
+   },
+   {
+    "quote": "滝田やすひこ(都議会議員/八王子)の記事一覧｜note",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   },
+   {
+    "quote": "「都立公園でのキッチンカー営業を支援！臨時営業許可と経費支援をセットで実施！」",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   },
+   {
+    "quote": "「国内初！テラス営業の補助制度が誕生！！」",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   },
+   {
+    "quote": "「画期的な道路占用の緩和でまちは変わるのか！？」",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   },
+   {
+    "quote": "都議会議員 滝田やすひこが「note」を始めました",
+    "url": "https://note.com/takita_yasuhiko/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "滝田 (@same_takita) / X 滝田 @same_takita Show translation 吉本興業所属 東京NSC29期/横浜FCスタジアムMC 元サメゾンビ /元ヒノトリ/元ローマんな Comedian",
+    "url": "https://x.com/same_takita",
+    "pass": 3
+   },
+   {
+    "quote": "滝田ちひろ (@tkyk01c2) / X 滝田ちひろ @tkyk01c2 Show translation たまに絵をあげる 通知切 お仕事依頼：【tatuta7772@gmail.com】 仮面ライダーエグゼイドを見ろメギド72とfateSNをやれ",
+    "url": "https://x.com/tkyk01c2",
+    "pass": 3
+   },
+   {
+    "quote": "滝田 敏幸 (@takinowa2) / X 千葉県議会議員 滝田敏幸「北総鉄道運賃 更なる値下げへの挑戦‼」 北総線の運賃問題と新線計画について解説します。 20年以上続けてきた運賃値下げの経緯、2022年10月の通学定期65%割引、2026...",
+    "url": "https://x.com/takinowa2",
+    "pass": 3
+   },
+   {
+    "quote": "滝田洋一（Yoichi TAKITA） (@takitanufs) / X 経済を中心にいろんなことを発信します。毎月一冊ずつ「古典に学ぶ現代世界」連載中。いずれも個人の見解です。",
+    "url": "https://x.com/takitanufs",
+    "pass": 3
+   },
+   {
+    "quote": "滝田 on X / X - x.com Oct 19, 2026 · 滝田 (@ncil0x_) on X パムキングこの書き方だとなんか、なんかじゃない？",
+    "url": "https://x.com/ncil0x_/status/2112204339569893857",
+    "pass": 3
+   },
+   {
+    "quote": "滝田りあ ️ @1万人でデビュー on X: \"あまりにも不運が重なりすぎた\" ... 3 days ago · 滝田りあ ️💛🐾@1万人でデビュー@Ria_Takita67Follow 歌って、遊んで、いっぱいはなそっ🌟 登録者1万人でデビューするバーチャルアイドル ┊︎HP: lit.link/TakitaRia┊︎ All🏷️ #りあぽるて🖼 #riあーと┊︎ mama: @gomagoma_bba┊︎ ...",
+    "url": "https://x.com/Ria_Takita67/status/2126701156420476997",
+    "pass": 3
+   },
+   {
+    "quote": "滝田ちひろ ＠アカウント移行 on X: \"ポストにURLもだめなんですか…！... Jun 26, 2026 · ポストにURLはリプの方に貼るのが良いって聞きます～ （いきなり話しかけてすみません！ 安野メイジの名前の時にフォロ頂いてた者です。 ご挨拶できないまま間が空いてしまいましたが、当時お迎え頂けて嬉しかったです ...",
+    "url": "https://x.com/tkykkk01/status/2070294203146592718",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "滝田誠一郎 - Facebook滝田 さやか Profiles - Facebook滝田敏幸 - Facebook滝田やすひこ （新時代の八王子） - FacebookMegumi Takita - Facebook滝田哲也 - Facebook Nov 11, 2026 · 滝田誠一郎. 606 followers · 10 talking about this. ノンフィクション作家 ジャーナリスト 元・日本ペンクラブ理事／言論表現委員会委員長 View the profiles of people named 滝田 さやか. Join Facebook to connect with 滝田 さやか and others you may know. Facebook gives people the power to share and... Nov 16, 2026 · 滝田敏幸. ",
+    "url": "https://www.facebook.com/TakitaSeiichiro/",
+    "pass": 3
+   },
+   {
+    "quote": "滝田 さやか Profiles - Facebook View the profiles of people named 滝田 さやか. Join Facebook to connect with 滝田 さやか and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/public/滝田-さやか/",
+    "pass": 3
+   },
+   {
+    "quote": "滝田敏幸 - Facebook Nov 16, 2026 · 滝田敏幸. 4,405 followers · 171 talking about this. Digital creator",
+    "url": "https://www.facebook.com/toshiyuki.takita.3/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takita-mj.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takita-mj.co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takita-mj.co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takita-mj.co.jp/pages/13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takita-mj.co.jp/pages/61/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.takita-mj.co.jp/files/libs/2377/202307101628359309.png?1688974116",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://takiguchi-seisakusyo.co.jp/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaseiki.co.jp/3-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takita-inc.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tec-e.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takisada.co.jp/company_info/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.odawara1970.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sites.google.com/takita-mgmt.jp/official/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takitayasuhiko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takita_masaki50",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takita_yasuhiko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takita_yasuhiko/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/same_takita",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tkyk01c2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takinowa2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takitanufs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TakitaSeiichiro/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/滝田-さやか/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toshiyuki.takita.3/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ncil0x_/status/2112204339569893857",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ria_Takita67/status/2126701156420476997",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tkykkk01/status/2070294203146592718",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "滝田 取扱製品 試作 小ロット",
+   "results": [
+    "https://takiguchi-seisakusyo.co.jp/prototype-small-lot/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://takiguchi-seisakusyo.co.jp/",
+    "https://takita-inc.com/service/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://takita-inc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝田 会社概要 事業内容",
+   "results": [
+    "https://takita-inc.com/company/",
+    "https://tec-e.com/company/",
+    "https://www.takisada.co.jp/company_info/overview/",
+    "http://www.takita.co.jp/publics/index/7/",
+    "https://www.takita-mj.co.jp/pages/2/",
+    "https://www.takita-mj.co.jp/",
+    "https://takida-b.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝田 お問い合わせ メール",
+   "results": [
+    "https://www.takita-mj.co.jp/pages/3/detail=1/b_id=7/r_id=1/",
+    "https://www.odawara1970.com/contact",
+    "https://sites.google.com/takita-mgmt.jp/official/お問い合わせ",
+    "https://www.takita-mj.co.jp/pages/3/",
+    "https://www.takita-ice.com/お問い合わせ/",
+    "http://www.takita.co.jp/publics/index/3/",
+    "https://r.goope.jp/tkt-hi-nj-s96/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 滝田",
+   "results": [
+    "https://note.com/takitayasuhiko",
+    "https://note.com/takita_masaki50",
+    "https://note.com/takita_yasuhiko",
+    "https://note.com/takita_yasuhiko/all",
+    "https://note.com/yoichitakita",
+    "https://note.com/takitayasuhiko/n/n6a210218f819",
+    "https://note.com/takitayasuhiko/n/na86e62da206c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 滝田",
+   "results": [
+    "https://x.com/same_takita",
+    "https://x.com/tkyk01c2",
+    "https://x.com/takinowa2",
+    "https://x.com/takitanufs",
+    "https://x.com/tkykkk01",
+    "https://x.com/yoichitakita",
+    "https://x.com/TakitaYasuhiko"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 滝田",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 滝田",
+   "results": [
+    "https://www.facebook.com/TakitaSeiichiro/",
+    "https://www.facebook.com/public/滝田-さやか/",
+    "https://www.facebook.com/hideki.takita/",
+    "https://www.facebook.com/toshiyuki.takita.3/",
+    "https://www.facebook.com/Takita.Yasuhiko/",
+    "https://www.facebook.com/takitamegumi/",
+    "https://www.facebook.com/people/滝田哲也/100003157305282/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝田 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.com/sanshita_note/n/n06e080c63da4",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "滝田 X 投稿",
+   "results": [
+    "https://x.com/ncil0x_/status/2112204339569893857",
+    "https://search.yahoo.co.jp/realtime/search/滝田/",
+    "https://x.com/Ria_Takita67/status/2126701156420476997",
+    "https://x.com/tkykkk01/status/2070294203146592718",
+    "https://x.com/takitanufs/status/2038828425813905673",
+    "https://x.com/carp51cc/status/2126838337986306187",
+    "https://x.com/takitanufs/status/2025712696944210363"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部22頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部22頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部22頁・検索9回）"
+ }
+}

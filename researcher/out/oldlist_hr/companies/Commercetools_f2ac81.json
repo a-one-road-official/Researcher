@@ -1,0 +1,1782 @@
+{
+ "name": "Commercetools",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜NG",
+ "researched_at": "2026-12-01T06:34:27.800811+00:00",
+ "official_url": "https://commercetools.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$162.1M",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Talk through your use case and pricing.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Powering commerce for the world’s fastest-growing enterprises.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See why enterprises switch to commercetools to drive measurable growth",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The platform where humans set the rules and AI executes. Define pricing, compliance and workflow logic, then choose how much to automate, from exceptions to end-to-end.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven at enterprise scale, globally",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "500+ enterprise customers in 50+ countries trust commercetools to handle mission-critical operations. And, for seven consecutive years, commercetools has been named a Leader in the Gartner Magic Quadrant for Digital Commerce Platforms.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PROVEN ACROSS ALL INDUSTRIES",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OUR PRODUCTS & CAPABILITIES",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All the building blocks for enterprise commerce",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As the inventor and leader of headless commerce, our mission is to provide a future-proof commerce platform to our customers. Today our APIs enable the digital commerce experiences used by hundreds of millions of shoppers every day. We enable our customers to run outstanding shopping experiences for any touchpoint on one single platform - powering both the human and agentic buying journeys.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernize store operations with a flexible, enterprise-grade POS that unifies online and in-store experiences on a single commerce platform.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The enterprise platform for autonomous commerce",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sphere is a headless, modular and AI-native platform for enterprise commerce, built to support the most demanding operations and enable any level of autonomy.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fueling growth for enterprises that don’t stand still",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading enterprises in 50+ countries trust commercetools to handle billions of transactions annually.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Chemist Warehouse achieved a 36% lift in promotional sales with scalable eCommerce",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how L.L.Bean future-proofed its $1 billion USD digital channel with composable commerce",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Bang & Olufsen unified all their brands in one online store while bringing the same premium in-store experience into the digital world.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Insights for teams building and scaling enterprise commerce.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pivotal Trends and Predictions in B2B Digital Commerce in 2027",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This annual report reveals the top trends and predictions for B2B digital commerce in 2027. Download now!",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join 500+ enterprises already running on commercetools.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get to know our customers and how we help them to improve their digital commerce business",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Learn why analysts recommend commercetools as the leader in enterprise commerce",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The proof behind the platform - customer success stories, a global partner ecosystem and independent analyst recognition",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sphere is the leading enterprise commerce infrastructure that enables digital commerce across all touchpoints for the world's leading companies. The cloud-native and API-first technology helps our customers grow revenue while reducing operational frictions of traditional software",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Meet our secure agent ecosystem that lets you build, run and manage your AI workforce",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Model, manage and publish product data across every channel",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Price by customer, channel, market and contract",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Search & Product Discovery",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Semantic and keyword search for product discovery",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Full featured commerce for consumer brands and retailers at enterprise scale",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Book a training session with our experienced team or visit our self-learning center",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Talk through your use case and pricing.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise growth in action",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how global enterprises stay ahead with commercetools.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Read the press release",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Arturia designs and manufactures electronic musical instruments and software that provide musicians with an inspiring sonic experience that’",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Bausch + Lomb has been developing contact lenses, eye care products and surgical devices for over 170 years.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "BIC is a global leader in stationery, lighters and shavers, renowned for its innovative, high-quality products and commitment to simplicity",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "BMW Group is the world’s leading manufacturer of premium automobiles and motorcycles.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Bravobike refurbishes and resells premium used bicycles and e-bikes from its base in Munich.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Drive new growth opportunities with AI-powered commerce experiences that improve discovery, conversion and engagement.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The platform where humans set the rules and AI executes. Define pricing, compliance and workflow logic, then choose how much to automate, from exceptions to end-to-end.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Join 500+ enterprises already running on commercetools.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest from commercetools: product updates, new features and commerce insights, delivered to your inbox.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Get to know our customers and how we help them to improve their digital commerce business",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Learn why analysts recommend commercetools as the leader in enterprise commerce",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The proof behind the platform - customer success stories, a global partner ecosystem and independent analyst recognition",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sphere is the leading enterprise commerce infrastructure that enables digital commerce across all touchpoints for the world's leading companies. The cloud-native and API-first technology helps our customers grow revenue while reducing operational frictions of traditional software",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Meet our secure agent ecosystem that lets you build, run and manage your AI workforce",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Model, manage and publish product data across every channel",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Price by customer, channel, market and contract",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Search & Product Discovery",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Semantic and keyword search for product discovery",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Full featured commerce for consumer brands and retailers at enterprise scale",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Book a training session with our experienced team or visit our self-learning center",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Talk through your use case and pricing.",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join a global ecosystem of leading agencies, consultants, and technology providers helping enterprises move faster and build better commerce experiences.",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "From retail commerce to grocery and automotive, healthcare and manufacturing, commercetools enables the commerce operations legacy platforms can’t handle.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI has changed how brands, distributors and manufacturers sell, operate and build.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As the inventor and leader of headless commerce, our mission is to provide a future-proof commerce platform to our customers. Today our APIs enable the digital commerce experiences used by hundreds of millions of shoppers every day. We enable our customers to run outstanding shopping experiences for any touchpoint on one single platform - powering both the human and agentic buying journeys.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Craft outstanding shopping experiences with the solution for digital storefronts trusted by leading brands worldwide.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Chemist Warehouse achieved a 36% lift in promotional sales with scalable eCommerce",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Track and allocate stock across warehouses, stores and channels",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "A leading manufacturer and distributor in the oral surgery space, with a specialization in bone grafts.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "B&O is a manufacturer of high-end audio equipment and television sets.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "BMW Group is the world’s leading manufacturer of premium automobiles and motorcycles.",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Track and allocate stock across warehouses, stores and channels",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "GEAR is Valtech’s AI-ready B2B commerce accelerator for manufacturers, distributors and technical wholesalers, supporting customer-specific pricing, quoting, approvals, PunchOut procurement, recurring ordering and equipment-driven spare parts commerce.",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial and General Business",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Commerce for Industrial Manufacturers | commercetools",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B COMMERCE BUILT FOR INDUSTRIAL MANUFACTURERS",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A webshop alone is not enough. Industrial manufacturers need a flexible commerce foundation that orchestrates workflows across products, systems and channels, today and as your business changes.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Where industrial manufacturers grow digital revenue",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Request a personalized demo for your manufacturing business",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how commercetools fits your manufacturing business.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B manufacturers that modernized with commercetools saw results like these",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve helped hundreds of large-scale industrial manufacturers modernize their commerce platforms with a practical, low-risk approach. The results: Lower operating costs, improved purchasing experiences and higher revenue.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From Machine to Marketplace: 4 Predictions for Industrial Manufacturing in 2027",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Join commercetools and Google Cloud to explore four predictions for industrial manufacturing in 2027",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B eCommerce for industrial manufacturers: The complete guide",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "B2B eCommerce in industrial manufacturing requires managing complex products, pricing and systems. Learn key challenges, platform needs and use cases success.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Digitizing product catalogs: Unlocking hidden revenue in spare parts eCommerce for manufacturers",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How digitizing product catalogs helps industrial manufacturers unlock spare parts revenue, reduce complexity and enable structured, searchable B2B eCommerce.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What are the key eCommerce requirements of industrial manufacturing companies?",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Digital commerce in industrial manufacturing environments typically includes configurable products, contract-based pricing, multi-step approvals and large-scale catalogs that must be managed through flexible systems.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Can commercetools integrate with ERP and manufacturing systems?",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Manufacturers can create tailored experiences for distributors, dealers and partners using a single unified platform.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing and automotive to healthcare and retail,",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Carrer del Pintor Sorolla 5, Planta 6, 46002 Valencia",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/why-commercetools",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Request a personalized demo for your manufacturing business",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "See how commercetools fits your manufacturing business.",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing and automotive to healthcare and retail,",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Request a personalized demo for your manufacturing business",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "See how commercetools fits your manufacturing business.",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. commercetools supports software-based medical products, including SaMD, digital therapeutics and subscription services, without requiring traditional inventory or warehouse logic.",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing and automotive to healthcare and retail,",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Give customers confidence to buy with accurate product availability across stores, warehouses, dark stores and fulfillment locations.",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Request a personalized demo for your manufacturing business",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "See how commercetools fits your manufacturing business.",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. commercetools supports contract pricing, multi-location accounts and automated replenishment workflows for B2B manufacturers, distributors and wholesalers in the food and beverage sector.",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing and automotive to healthcare and retail,",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive & Auto Parts eCommerce Platform | commercetools",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "COMMERCETOOLS FOR AUTOMOTIVE",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Reach new buyers, increase revenue, run leaner and ship faster.",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased revenue year on year",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue unlocked by 100+ enhancements",
+    "url": "https://commercetools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sphere is the leading enterprise commerce infrastructure that enables digital commerce across all touchpoints for the world's leading companies. The cloud-native and API-first technology helps our customers grow revenue while reducing operational frictions of traditional software",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Increase revenue in the age of AI",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sphere is the leading enterprise commerce infrastructure that enables digital commerce across all touchpoints for the world's leading companies. The cloud-native and API-first technology helps our customers grow revenue while reducing operational frictions of traditional software",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Where industrial manufacturers grow digital revenue",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve helped hundreds of large-scale industrial manufacturers modernize their commerce platforms with a practical, low-risk approach. The results: Lower operating costs, improved purchasing experiences and higher revenue.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Incremental revenue generated",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Digitizing product catalogs: Unlocking hidden revenue in spare parts eCommerce for manufacturers",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How digitizing product catalogs helps industrial manufacturers unlock spare parts revenue, reduce complexity and enable structured, searchable B2B eCommerce.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Matt is an operational and financial strategist with a track record of scaling high-growth companies, including ventures acquired by Publicis, Rapid7, and Nielsen. He specializes in building efficient systems that support long-term growth.Texas Tech alum, outdoors enthusiast, and aspiring coach for his three boys’ youth sports teams.",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Shiri is a visionary product leader with two decades of experience scaling global B2B platforms. With a track record of driving innovation and revenue at companies like HiBob and HP Indigo, she leads commercetools’ product strategy with clarity, velocity, and fierce.",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "John is an experienced enterprise revenue leader with deep expertise in scaling global go-to-market organizations in complex, highly technical environments. He partners closely with customers and teams to drive predictable growth, expand enterprise adoption, and translate commercetools’ platform capabilities into clear commercial outcomes.",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Carrer del Pintor Sorolla 5, Planta 6, 46002 Valencia",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "boost in revenue just one month after implementation",
+    "url": "https://commercetools.com/why-commercetools",
+    "pass": 1
+   },
+   {
+    "quote": "All employees and contractors complete confidentiality agreements and receive regular security and privacy training to ensure awareness and adherence to best practices.",
+    "url": "https://commercetools.com/commerce-platform/security-compliance",
+    "pass": 1
+   },
+   {
+    "quote": "Employees, partners and third parties can report suspected legal or policy violations through our secure, external incident reporting system. This includes concerns related to misconduct, safety or security.",
+    "url": "https://commercetools.com/commerce-platform/security-compliance",
+    "pass": 1
+   },
+   {
+    "quote": "The same product carries different prices per country, currency, channel and customer group at the same time. The platform picks the right one during the cart calculation. Expansion becomes a data task rather than an architecture project, and pricing teams change prices without an engineering ticket.",
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "pass": 1
+   },
+   {
+    "quote": "A single product variant can carry up to 50,000 different prices: every country, currency, channel, customer group, all tied to the same SKU. Prices are stored and queried separately from product data, so adding more of them doesn't slow anything down.",
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "pass": 1
+   },
+   {
+    "quote": "Volume pricing carried by the price itself",
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "pass": 1
+   },
+   {
+    "quote": "How many prices can one variant carry?",
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Scalable eCommerce for revenue growth",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how unified commerce drives revenue growth, cuts costs and improves CX with data-backed insights and benchmarks with real-world data.",
+    "url": "https://commercetools.com/solutions/for-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Dawn Foods digitized sales for bakeries with self-service capabilities, thereby increasing revenue.",
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Support vehicle subscriptions, feature-on-demand upgrades, connected services and recurring revenue models without rebuilding your commerce stack.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Launch AI shopping on your existing tech stack. Go live in days and convert AI discovery into revenue fast.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "commercetools helps automotive enterprises deliver seamless buying, ownership and service experiences that drive revenue, loyalty and growth across every channel",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Digitizing product catalogs: Unlocking hidden revenue in spare parts eCommerce for manufacturers",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "How digitizing product catalogs helps industrial manufacturers unlock spare parts revenue, reduce complexity and enable structured, searchable B2B eCommerce.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Automotive OEMs can use commercetools to launch and manage vehicle subscriptions, feature-on-demand upgrades, digital services and other recurring revenue models. The platform’s modular architecture makes it easier to introduce new mobility offerings without replacing existing systems.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a mobile operator, MVNO, broadband provider or enterprise telco, commercetools provides the flexibility to support new digital revenue models and accelerate time-to-market.",
+    "url": "https://commercetools.com/solutions/for-telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Explore spare parts sales, dealer portals and self-service ordering to unlock new revenue.",
+    "url": "https://commercetools.com/solutions/for-telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "How telecom carriers use composable commerce to power up the CX, maximize growth opportunities, boost loyalty and grow in a cost-effective way.",
+    "url": "https://commercetools.com/solutions/for-telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "We build strong, inclusive teams where different perspectives are valued and collaboration thrives. We take responsibility for the impact we have on each other and the communities we’re part of, and we support continuous learning and development for everyone.",
+    "url": "https://commercetools.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our interview process is tailored to each role and typically includes a combination of the following stages: Conversation with a Talent Acquisition Partner, skillset interview, Guiding Stars interview and collaborative interview. If your application moves forward, your Talent Acquisition Partner will walk you through each stage in detail during your initial conversation.",
+    "url": "https://commercetools.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We follow a hybrid-first approach, with employees near our offices working together in person three days per week. While we have remote colleagues around the world, we are focusing on hiring in selected hubs to strengthen collaboration and connection.",
+    "url": "https://commercetools.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer visa sponsorship for select roles and locations. If applicable, your Talent Acquisition Partner will guide you through the process during the hiring journey.",
+    "url": "https://commercetools.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, for most technical roles, an assessment is part of the process. Your Talent Acquisition Partner will share all relevant details, as requirements vary by role.",
+    "url": "https://commercetools.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "With a single storefront supporting six currencies and operations in over 100 countries, the platform caters to over 150 B2B customers, with hundreds of business units (BUs) acting as separate ordering entities. BIC successfully went live in March 2024 in the MEA region, which accounts for approximately 7% of their revenue, and plans to launch in the US — its largest market — sometime next year.",
+    "url": "https://commercetools.com/customer-stories/bic",
+    "pass": 1
+   },
+   {
+    "quote": "The switch to commercetools has empowered BIC to streamline its digital operations, improve customer engagement and open new revenue streams — all while staying true to its legacy of quality and innovation. As David aptly put it, “Composable commerce is our light in the tunnel. It allows us to dream, to create without being held back by the limitations of legacy systems.”",
+    "url": "https://commercetools.com/customer-stories/bic",
+    "pass": 1
+   },
+   {
+    "quote": "// array to hold users",
+    "url": "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools, the digital commerce AI company, today announced that Destination XL Group (NASDAQ: DXLG), the largest specialty retailer of big and...",
+    "url": "https://www.prnewswire.com/news-releases/commercetools-uses-aws-to-accelerate-ecommerce-innovation-in-china-301831571.html",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Revenue 2024: $175M, $162.1M Raised",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools revenue",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools' annual revenue was $175M in December 2024, the most recent figure on record.",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools competes most directly with Shopify and BigCommerce. It is the smallest of the three by revenue.",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools CEO & employees",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "Dirk Hoerig is CEO of commercetools. commercetools has 642 employees (November 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is commercetools' revenue?",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools' annual revenue was",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does commercetools have?",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Join a global ecosystem of leading agencies, consultants, and technology providers helping enterprises move faster and build better commerce experiences.",
+    "url": "https://commercetools.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a pharma and medtech OEM, medical supplies distributor, consumer health brand or service provider, commercetools helps you unify commerce across channels, connect inventory in real time, and deliver secure, personalized experiences at scale.",
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Automotive OEMs can use commercetools to launch and manage vehicle subscriptions, feature-on-demand upgrades, digital services and other recurring revenue models. The platform’s modular architecture makes it easier to introduce new mobility offerings without replacing existing systems.",
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "pass": 1
+   },
+   {
+    "quote": ". As a fellow member of the MACH Alliance and a new addition to the AWS Retail Competency partner program, commercetools shares our mission of helping retailers better serve their customers with modern architecture and composable commerce,\"",
+    "url": "https://www.prnewswire.com/news-releases/commercetools-uses-aws-to-accelerate-ecommerce-innovation-in-china-301831571.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Turn emails, PDFs and spreadsheets into structured quotes and carts with AI-assisted order intake. Offer configurable products, digital quoting and self-service repeat ordering, and prepare for AI-assisted order intake, quoting and automated purchasing.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. commercetools is a modern commerce platform that supports AI-assisted configuration, automated quoting and agent-driven experiences. For example, commercetools provides the B2B Intake Agent, transforming unstructured order inputs like emails, PDFs and spreadsheets into structured quotes or carts.",
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "info@commercetools.com",
+    "url": "https://commercetools.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Within Normet's rolodex are customers that have had relationships with the company going back decades. During the purchasing phase, those relationships generally consisted of person-to-person interactions between sales reps and clients. Phone calls and emails were the primary choice for taking orders, but this was time-consuming and inefficient.",
+    "url": "https://commercetools.com/customer-stories/normet",
+    "pass": 1
+   },
+   {
+    "quote": "CONTACT US FOR MORE INFO ⋅",
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/commercetools",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Google Cloud Japan Team",
+    "url": "https://cloud.google.com/blog/ja/topics/retail/adopt-headless-commerce-with-commercetools-and-google-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "1-18-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "160-0023, Japan",
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetoolsのシステム開発のおすすめの開発会社/ベンダー6選と選び方｜株式会社ripla",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "●おすすめの開発会社・ベンダーは、株式会社riplaを含む6社で、標準機能と独自開発の境界、導入後の改善体制を確認して選べます",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社riplaは、commercetoolsのシステムを単なる業務効率化ツールではなく、事業成果を最大化する基盤として設計・開発するDX／開発支援会社です",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フューチャーショップは、ECプラットフォームの提供と、オンラインショップ運営を支援する会社",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社いつもは、EC事業の戦略、サイト運営、広告、制作を一気通貫で支援する会社",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ecbeingは、ECサイト構築・運用とマーケティングを支援する国内ECプラットフォーム企業",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コマース21",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コマース21は、大規模ECサイトの構築と運用を専門に支援する会社",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コマース21 公式サイト",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社電通デジタルは、コマース戦略、顧客データ活用、EC基盤の設計を支援する会社",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enterprise Commerce Platform | commercetools Sphere — Enterprise Commerce Platform | commercetools Sphere Commercetools https://commercetools.com > commer...",
+    "url": "https://commercetools.com/commerce-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Google Cloud と commercetools でヘッドレス コマースを ... — Google Cloud と commercetools でヘッドレス コマースを ... Google Cloud https://cloud.google.com > blog > topics > retail > adopt-h...",
+    "url": "https://cloud.google.com/blog/ja/topics/retail/adopt-headless-commerce-with-commercetools-and-google-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "ヘッドレスコマース型の小売ストアを Commercetools と統合 ... — ヘッドレスコマース型の小売ストアを Commercetools と統合 ... Amazon Web Services https://aws.amazon.com > blogs > news > how-to-integrat...",
+    "url": "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "pass": 3
+   },
+   {
+    "quote": "Commercetools ヘッドレスコマースソリューション - Kemana — Commercetools ヘッドレスコマースソリューション - Kemana Kemana https://kemana.com > platforms > commercetools",
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools - LinkedIn — commercetools - LinkedIn LinkedIn https://jp.linkedin.com > company > commercetools",
+    "url": "https://jp.linkedin.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "The Digital Commerce AI Company | commercetools — The Digital Commerce AI Company | commercetools Commercetools https://commercetools.com",
+    "url": "https://commercetools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a commercetools Partner — Become a commercetools Partner Commercetools https://commercetools.com > overview",
+    "url": "https://commercetools.com/partner-program/overview",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools - LinkedIn — commercetools - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Uses AWS to Accelerate eCommerce ... — commercetools Uses AWS to Accelerate eCommerce ... PR Newswire https://www.prnewswire.com > comm...",
+    "url": "https://www.prnewswire.com/news-releases/commercetools-uses-aws-to-accelerate-ecommerce-innovation-in-china-301831571.html",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Reviews & Product Details - G2 — commercetools Reviews & Product Details - G2 G2 https://www.g2.com > reviews",
+    "url": "https://www.g2.com/products/commercetools/reviews",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Customers : Get Inspired — commercetools Customers : Get Inspired Commercetools https://commercetools.com > custome...",
+    "url": "https://commercetools.com/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Implementing commercetools for Breville: Download Case Study — Implementing commercetools for Breville: Download Case Study Royal Cyber https://www.royalcyber.com > replatf...",
+    "url": "https://www.royalcyber.com/resources/case-studies/replatforming-breville-b2c-commerce-engine-with-commercetools/",
+    "pass": 3
+   },
+   {
+    "quote": "Kelly Goetsch, commercetools - YouTube — Kelly Goetsch, commercetools - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=c1g447tWKl4",
+    "pass": 3
+   },
+   {
+    "quote": "Companies using commercetools in 2026 | Landbase — Companies using commercetools in 2026 | Landbase Landbase Data https://data.landbase.com > technology",
+    "url": "https://data.landbase.com/technology/commercetools/",
+    "pass": 3
+   },
+   {
+    "quote": "Commercetools Partner | Developers & Headless Experts — Commercetools Partner | Developers & Headless Experts Krish TechnoLabs https://www.krishtechnolabs.com > co...",
+    "url": "https://www.krishtechnolabs.com/commercetools-partner/",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Revenue 2024: $175M, $162.1M Raised — commercetools Revenue 2024: $175M, $162.1M Raised GetLatka https://getlatka.com > commercetools",
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools : Revenue , Competitors, Alternatives - Growjo — commercetools : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > commercetools",
+    "url": "https://growjo.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "Commercetools's Competitors, Revenue , Number of ... - Owler — Commercetools's Competitors, Revenue , Number of ... - Owler Owler https://www.owler.com > company",
+    "url": "https://www.owler.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools signs $145 Million deal with Insight Partners — commercetools signs $145 Million deal with Insight Partners Commercetools https://commercetools.com > commer...",
+    "url": "https://commercetools.com/press-releases/commercetools-signs-145-million-deal-with-insight-partners-to-accelerate-global-growth",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Revenue , Valuation, Funding & Investors — commercetools Revenue , Valuation, Funding & Investors Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/commercetools",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "commercetools のシステム開発のおすすめの開発会社/ベンダー ... commercetools のシステム開発のおすすめの開発会社/ベンダー ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "commercetoolsのシステム開発のおすすめの開発会社/ベンダー6選と選び方｜株式会社ripla",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "commercetoolsのシステム開発のおすすめの開発会社/ベンダー6選と選び方",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "●commercetoolsのシステム開発では、Composableなサービスの責務とイベント連携を明確にし、フロントエンド・ERP・物流を組み合わせる設計力を見ます。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "●おすすめの開発会社・ベンダーは、株式会社riplaを含む6社で、標準機能と独自開発の境界、導入後の改善体制を確認して選べます。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "●commercetoolsのシステムは、Composable Commerce構成、商品・価格プロジェクション、注文状態機械などを支え、現場の判断と継続的な業務改善をつなぎます。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "●commercetoolsのシステムとは、API中心のコマースサービスを組み合わせ、商品、価格、注文、顧客、在庫の機能を必要なチャネルへ柔軟に提供するヘッドレスEC基盤です。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "業務の複雑化や顧客接点の多様化、データ活用の広がりを背景に、commercetoolsのシステムの整備を検討する企業が増えています。担当者ごとのExcelや個別ツールに情報が分かれていると、更新の遅れや判断のばらつきが生まれ、改善の優先順位もつけにくくなります。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   },
+   {
+    "quote": "commercetoolsのシステムとは、API中心のコマースサービスを組み合わせ、商品、価格、注文、顧客、在庫の機能を必要なチャネルへ柔軟に提供するヘッドレスEC基盤です。導入を成功させるには、機能の数だけでなく、誰がどのデータをいつ更新し、どの判断に使うのかを要件として言語化することが欠かせません。既存の基幹・SaaSとの連携、権限、障害時の復旧まで確認しておくと、稼働後の手戻りを抑えられます。",
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "commercetools - X commercetools - X X https://x.com > commercetools",
+    "url": "https://x.com/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools - X commercetools - X X https://x.com > @commercetools",
+    "url": "https://x.com/commercetools/status/1645683211396173825/photo/1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "commercetools - LinkedIn commercetools - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/commercetools",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools | LinkedIn commercetools | LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/commercetools/",
+    "pass": 3
+   },
+   {
+    "quote": "commercetools Composable Commerce for B2B - LinkedIn commercetools Composable Commerce for B2B - LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/commercetools-composable-commerce-for-b2b/",
+    "pass": 3
+   },
+   {
+    "quote": "Dirk Hoerig - Founder @ commercetools - LinkedIn Dirk Hoerig - Founder @ commercetools - LinkedIn LinkedIn https://www.linkedin.com > dirkhoerig",
+    "url": "https://www.linkedin.com/in/dirkhoerig",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "commercetools GmbH (@lifeatcommercetools) - Facebook commercetools GmbH (@lifeatcommercetools) - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/lifeatcommercetools/",
+    "pass": 3
+   },
+   {
+    "quote": "Commercetools App Ecosystem Evaluation - Facebook Commercetools App Ecosystem Evaluation - Facebook Facebook https://www.facebook.com > fb-answers > commercetools...",
+    "url": "https://www.facebook.com/fb-answers/commercetools-app-ecosystem-evaluation/",
+    "pass": 3
+   },
+   {
+    "quote": "Commerce Components by Shopify Vs Commercetools for ... Commerce Components by Shopify Vs Commercetools for ... Facebook https://www.facebook.com > fb-answers > commerce-com...",
+    "url": "https://www.facebook.com/fb-answers/commerce-components-by-shopify-vs-commercetools-for-composable-commerce/",
+    "pass": 3
+   },
+   {
+    "quote": "Commercetools new logo and identity by Styles Partners Commercetools new logo and identity by Styles Partners Facebook https://www.facebook.com > BrandNewByUCllc > posts",
+    "url": "https://www.facebook.com/BrandNewByUCllc/posts/these-tools-shall-pass-new-logo-and-identity-for-commercetools-by-styles-partner/933680061893910/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://commercetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-industrials-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/why-commercetools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/commerce-platform/security-compliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/products/pricing-management-capability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-food-grocery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-automotive-transportation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/solutions/for-telecommunications",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories/bang-olufsen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories/salling-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories/bic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories/jsw-one",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/customer-stories/normet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://commercetools.com/press-releases/etam-partners-with-commercetools",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://commercetools.com/cdn-assets/6a3ba191485a4fd2ae8e271e/6a477319f025e535e3a7bc44_carousel_industrials%20and%20manufacturing.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://commercetools.com/cdn-assets/6a3ba191485a4fd2ae8e271e/6ae07bd26f69ab1dcfa3a7e4_ID-5792%20%5BPR%5D%20ETAM_%20Banner.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://commercetools.com/cdn-assets/6a38f6b817cf6c8da550757a/6a58edbf9d2b2218cedab860_tab3_compliance_cloud%20service%20providers.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://commercetools.com/cdn-assets/6a3ba191485a4fd2ae8e271e/6a634e6c76b12ff51ae9cf83_69d18cc68e6591eaab63b74b_2023-blogpost-telco-b2b.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://cloud.google.com/blog/ja/topics/retail/adopt-headless-commerce-with-commercetools-and-google-cloud",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kemana.com/jp/platforms/commercetools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/commercetools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/commercetools-uses-aws-to-accelerate-ecommerce-innovation-in-china-301831571.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ariessolutions.io/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.royalcyber.com/resources/case-studies/replatforming-breville-b2c-commerce-engine-with-commercetools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=c1g447tWKl4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simvoly.com/website-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krishtechnolabs.com/commercetools-partner/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/commercetools.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/commercetools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/commercetools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ripla_business/n/n048ea5030944",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/commercetools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/commercetools/status/1645683211396173825/photo/1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/commercetools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/commercetools/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/commercetools-composable-commerce-for-b2b/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/dirkhoerig",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lifeatcommercetools/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/commercetools-app-ecosystem-evaluation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/commerce-components-by-shopify-vs-commercetools-for-composable-commerce/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BrandNewByUCllc/posts/these-tools-shall-pass-new-logo-and-identity-for-commercetools-by-styles-partner/933680061893910/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/commercetools",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Commercetools 日本 導入",
+   "results": [
+    "https://commercetools.com/commerce-platform",
+    "https://cloud.google.com/blog/ja/topics/retail/adopt-headless-commerce-with-commercetools-and-google-cloud",
+    "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "https://kemana.com/jp/platforms/commercetools",
+    "https://jp.linkedin.com/company/commercetools",
+    "https://docs.commercetools.com/api/general-concepts",
+    "https://note.com/ripla_business/n/n048ea5030944",
+    "https://www.21cloudbox.com/ja/support/commercetools-china.html",
+    "https://business.adobe.com/jp/blog/topic/digital-commerce/dx-commerce-japanese-ui-localekit-installation-guide",
+    "https://www.ripla.co.jp/blog/system/commercetools-complete-guide/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Commercetools 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://commercetools.com/",
+    "https://kemana.com/jp/platforms/commercetools",
+    "https://commercetools.com/partner-program/overview",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://jp.linkedin.com/pulse/where-agentic-commerce-actually-what-do-commercetools-2s4fe?tl=ja",
+    "https://note.com/ripla_business/n/n048ea5030944",
+    "https://www.jftc.go.jp/dk/soudanjirei/ryutsutorihiki/seigen/seigen4.html",
+    "https://b-seeds.com/",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Commercetools Japan",
+   "results": [
+    "https://commercetools.com/",
+    "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "https://www.linkedin.com/company/commercetools",
+    "https://www.prnewswire.com/news-releases/commercetools-uses-aws-to-accelerate-ecommerce-innovation-in-china-301831571.html",
+    "https://www.g2.com/products/commercetools/reviews",
+    "https://x.com/commercetools",
+    "https://en.wikipedia.org/wiki/Commercetools",
+    "https://kemana.com/jp/platforms/commercetools",
+    "https://product-league.com/en/articles/what-is-commercetools",
+    "https://jp.linkedin.com/company/commercetools"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Commercetools manufacturing customer case study",
+   "results": [
+    "https://commercetools.com/customer-stories",
+    "https://ariessolutions.io/case-studies/",
+    "https://www.royalcyber.com/resources/case-studies/replatforming-breville-b2c-commerce-engine-with-commercetools/",
+    "https://www.youtube.com/watch?v=c1g447tWKl4",
+    "https://data.landbase.com/technology/commercetools/",
+    "https://commercetools.com/blog/top-commercetools-customer-stories",
+    "https://www.casestudies.com/company/commercetools/case-study/how-digital-commerce-is-making-it-easier-and-faster-for-cepheid-to-deliver-healthcare-solutions-that-improve-patient-outcomes-across-the-globe",
+    "https://www.objectedge.com/case-studies",
+    "https://www.youtube.com/playlist?list=PL9GHW1s6-K4b7itagTQmIRUKm70B0Psbs",
+    "https://www.casestudies.com/customer/commercetools"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Commercetools white label OR reseller OR partner program",
+   "results": [
+    "https://commercetools.com/partner-program/overview",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://simvoly.com/website-reseller",
+    "https://www.krishtechnolabs.com/commercetools-partner/",
+    "https://vocal.media/journal/top-5-white-label-software-solutions-for-resellers",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://elioplus.com/profile/channel-partners/commercetools",
+    "https://www.youtube.com/watch?v=AMYjabw_oEA",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Commercetools founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/commercetools.com",
+    "https://growjo.com/company/commercetools",
+    "https://www.owler.com/company/commercetools",
+    "https://commercetools.com/press-releases/commercetools-signs-145-million-deal-with-insight-partners-to-accelerate-global-growth",
+    "https://multiples.vc/private-comps/commercetools",
+    "https://en.wikipedia.org/wiki/Commercetools",
+    "https://www.trueup.io/co/commercetools",
+    "https://tracxn.com/d/companies/commercetools/__SERzGLenrD_-P3K0nS0vAVQX03saOoUNU1eZaodWMLs",
+    "https://techcrunch.com/2025/02/26/commercetools-a-pioneer-in-headless-commerce-lays-off-dozens-of-staff/",
+    "https://compworth.com/company/commercetools"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Commercetools",
+   "results": [
+    "https://note.com/ripla_business/n/n048ea5030944",
+    "https://note.com/kaiyu06/n/n8808f66db801",
+    "https://note.com/tech_athletes/n/n6b8805883958",
+    "https://note.com/koki_okino/n/na8159ec0a64c",
+    "https://note.com/idigio_security/n/nab14706d194f?hl=en",
+    "https://note.com/ripla_business/n/n41c636a00602",
+    "https://note.com/docomo_v/n/nb35092091136",
+    "https://note.com/seki_neko/n/n4d526a00f37d",
+    "https://note.com/masayamori/n/n4a65a359c813",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Commercetools",
+   "results": [
+    "https://x.com/commercetools",
+    "https://x.com/dofornop/status/2124126478237401146",
+    "https://x.com/commercetools/status/1645683211396173825/photo/1",
+    "https://x.com/DisruptAfrica/status/2126240361400201691",
+    "https://x.com/_AfricanUnion/status/2107042863716708454",
+    "https://x.com/MACHAlliance",
+    "https://x.com/TalonOne/status/1564214149533630464",
+    "https://x.com/TheReference/status/1442466132175294465/photo/1",
+    "https://x.com/khusoko/status/2125641782545490122",
+    "https://x.com/commercetools/status/1641832867842891776"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com Commercetools",
+   "results": [
+    "https://www.linkedin.com/company/commercetools",
+    "https://www.linkedin.com/products/commercetools/",
+    "https://www.linkedin.com/products/commercetools-composable-commerce-for-b2b/",
+    "https://www.linkedin.com/in/dirkhoerig",
+    "https://mt.linkedin.com/company/commercetools?trk=products_details_guest_organization_image",
+    "https://www.linkedin.com/posts/ecommercestrategyconsulting_commercetools-ceo-out-so-whats-next-its-activity-7386731925958234112-QC8u",
+    "https://www.linkedin.com/jobs/commercetools-jobs",
+    "https://www.linkedin.com/products/commercetools-instore/",
+    "https://www.linkedin.com/company/commercetools/jobs",
+    "https://in.linkedin.com/company/commercetools"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Commercetools",
+   "results": [
+    "https://www.facebook.com/lifeatcommercetools/",
+    "https://www.facebook.com/fb-answers/commercetools-app-ecosystem-evaluation/",
+    "https://www.facebook.com/fb-answers/commerce-components-by-shopify-vs-commercetools-for-composable-commerce/",
+    "https://www.facebook.com/BrandNewByUCllc/posts/these-tools-shall-pass-new-logo-and-identity-for-commercetools-by-styles-partner/933680061893910/",
+    "https://www.facebook.com/flightlessbirdcreative/videos/another-spot-from-commercetools-new-naysayer-campaign-with-arnettwill/766350094774265/",
+    "https://www.facebook.com/squarespace/posts/turn-your-content-into-revenue-with-built-in-commerce-tools/1620021913492343/",
+    "https://developers.facebook.com/products/messenger/commerce/",
+    "https://www.facebook.com/squarespace/posts/with-squarespaces-all-in-one-commerce-tools-you-can-offer-your-servicesand-grow/1286880056806532/",
+    "https://www.facebook.com/61590491763257/posts/all-your-e-commerce-tools-in-one-place-save-time-work-smarter-and-grow-your-onli/122157434487349725/",
+    "https://www.facebook.com/fb-answers/where-can-brands-find-creator-commerce-tools-that-support-scalable-growth/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Commercetools note 社長",
+   "results": [
+    "https://commercetools.com/company/about",
+    "https://aws.amazon.com/jp/blogs/news/how-to-integrate-your-headless-commerce-retail-store-with-commercetools-part-1/",
+    "https://commercetools.com/press-releases/commercetools-appoints-revenue-and-partner-leaders",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Commercetools X 投稿",
+   "results": [
+    "https://x.com/commercetools",
+    "https://commercetools.com/press-releases/commercetools-kicks-off-nrf-2026",
+    "https://www.youtube.com/commercetools",
+    "https://www.contentstack.com/marketplace/commercetools",
+    "https://github.com/commercetools/commercetools-ai-plugins",
+    "https://www.youtube.com/watch?v=jJww5XBxE5k",
+    "https://docs.uniform.app/docs/integrations/commerce/commercetools",
+    "https://commercetools.com/",
+    "https://docs.commercetools.com/docs",
+    "https://commercetools.com/blog"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）"
+ }
+}

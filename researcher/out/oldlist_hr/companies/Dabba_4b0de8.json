@@ -1,0 +1,802 @@
+{
+ "name": "Dabba",
+ "aliases": [],
+ "context": "旧営業リスト｜B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:45:39.748466+00:00",
+ "official_url": "https://dabba.network/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Apr-25",
+    "url": "https://explorer.dabba.network",
+    "pass": 1
+   },
+   {
+    "quote": "Apr-26",
+    "url": "https://explorer.dabba.network",
+    "pass": 1
+   },
+   {
+    "quote": "Today's print edition",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "in the Profile section of",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Who will manage Japan’s growing wildlife problem as hunters dwindle?",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Suntory’s collaborative approach to water stewardship",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Dabbawala's: Masters of Precision but enough to survive? | Harvard Business Impact Education",
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "Navigated to Dabbawala's: Masters of Precision but enough to survive? | Harvard Business Impact Education page",
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "Dabbawala's: Masters of Precision but enough to survive?",
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "The case examines the century-old lunch delivery service of the Dabbawalas in Mumbai, India, which is known for its remarkable operational efficiency and precision. In operation since 1890, the…",
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Local Cable Operators",
+    "url": "https://explorer.dabba.network",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "秋の気配がしたと思ったのに、今日の東京は少し暑いです",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "日本にも曲げわっぱというお弁当箱がありますが、その点は共通している気がします！",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、お弁当というと自分で持っていくのが一般的",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "ダッバーワラについて、日本にはないシステムなのでどんなものか教えてください",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人にも食物アレルギーの人はいますが、いろんなものを食べられる人が多いと思うので、外食とかコンビニで買ったりすればいいけど",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではさ、焼き肉好きなの？それともすき焼き？って関係ないじゃない",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba - The Japan Times",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Foreign community in Japan",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese may feel like they have perfected",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Hindi and English (subtitled in Japanese)",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "(https://www.japantimes.co.jp/tag/ritesh-batra)",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "(https://www.japantimes.co.jp/tag/irrfan-khan)",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "(https://www.japantimes.co.jp/tag/minrat-kaur)",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Who will manage Japan’s growing wildlife problem as hunters dwindle?",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "インドの弁当箱「Dabba」間違えずに運び届ける“ダッバーワラ”はなぜ生... — Oct 4, 2021 · さてインドには、この ダッバーを家庭からオフィスワーカーに運び届ける「ダッバーワラ（ダッバーワーラー／dabba wala）」 という人たちがいます。 日本では、お弁当というと自分で持っていくのが一般的。 インドにはなぜこういった仕組みがあるのか？",
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "めぐり逢わせのお弁当 - Wikipedia — めぐり逢わせのお弁当 ... 『めぐり逢わせのお弁当』（めぐりあわせのおべんとう、原題： Dabba 、英題： The Lunchbox）は、 2013年 に公開された インド の 恋愛映画。",
+    "url": "https://ja.wikipedia.org/wiki/めぐり逢わせのお弁当",
+    "pass": 3
+   },
+   {
+    "quote": "Tiffin carrier - Wikipedia — Tiffin carriers or dabbas are a kind of lunch box used widely in Asia and the Caribbean for tiffin meals. From India and Pakistan, they spread to Malaysia and Singapore [1] and to Trinidad and Tobago. [2]",
+    "url": "https://en.wikipedia.org/wiki/Tiffin_carrier",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon.com: Masala Dabba — Find the perfect masala dabba for your kitchen. Browse traditional Indian spice boxes with durable construction and elegant finishes.",
+    "url": "https://www.amazon.com/masala-dabba/s?k=masala+dabba",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba - The Japan Times — Aug 6, 2014 · The Japanese may feel like they have perfected bentō (lunchbox) culture, but India has a formidable lunchbox culture of its own, in the form of the dabba.",
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon.com: Dabba — Includes spoon and divided pantry organizer for seasonings, herbs, condiments, kitchen counters and housewarming gifts.",
+    "url": "https://www.amazon.com/dabba/s?k=dabba",
+    "pass": 3
+   },
+   {
+    "quote": "Dabbawala's: Masters of Precision but enough to survive? — Sep 16, 2024 · The case examines the century-old lunch delivery service of the Dabbawalas in Mumbai, India, which is known for its remarkable operational efficiency and precision.",
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "pass": 3
+   },
+   {
+    "quote": "Operational Efficiency and Business Organization: A Case ... — Sep 7, 2024 · This case study describes the operational sustainable process of Mumbai's lifeline Dabbawalas. It examines the key characteristics that have aided in their accomplishment.",
+    "url": "https://www.researchgate.net/publication/383854968_Operational_Efficiency_and_Business_Organization_A_Case_Study_on_Mumbai_Dabbawalas",
+    "pass": 3
+   },
+   {
+    "quote": "Six Sigma Insights: Mumbai Dabbawala Case — The document presents a case study on the Mumbai Dabbawala system, highlighting its Six Sigma performance in delivering lunch boxes with an error rate of just 1 in 16 million transactions.",
+    "url": "https://www.scribd.com/document/409429252/Six-Sigma-A-case-study-on-Mumbai-Dabbawa-docx",
+    "pass": 3
+   },
+   {
+    "quote": "Mumbai Dabbawala: A Case Study | PDF — Jul 22, 2022 · This decentralized operation relies on a unique coding system and the extensive Mumbai Suburban Railway network, allowing nearly 5,000 dabbawalas to manage logistics and customer relationships autonomously.",
+    "url": "https://www.scribd.com/document/838779718/Dabbawala-CAse",
+    "pass": 3
+   },
+   {
+    "quote": "Six Sigma: A case study on Mumbai Dabbawala - AcademiaThe Dabbawala System: On-Time Delivery, Every Time - Case ...Mumbai Dabbawala: A Supply Chain Management Case Study — The complete case study on six sigma implemented by Mumbai Dabbawalla : A food chain for delivering packed tiffins. Tiffin carriers of Mumbai (Dabbawalas) are a well-known figure of the Indian metropolis. The case explores all a",
+    "url": "https://www.academia.edu/36099327/Six_Sigma_A_case_study_on_Mumbai_Dabbawala",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba 2026 Company Profile: Valuation, Funding & Investors ...Dabba - 2026 Company Profile, Team, Funding, Competitors ...Dabba — Company Profile | The Company CheckWifi Dabba, Inc. Revenue 2024: $3.2M Est. ARR (Bootstrapped)Dabba Garam — Company Profile | The Company CheckRecipe Dabba 2026 Company Profile: Valuation, Funding ...Dabba - Crunchbase Company Profile & Funding — Information on valuati",
+    "url": "https://pitchbook.com/profiles/company/178832-71",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba - 2026 Company Profile, Team, Funding, Competitors ... — Jul 11, 2026 · Dabba is a seed company based in San Francisco (United States), founded in 2015 by Shubhendu Sharma, Karam Lakshman and tiago de almeida. It operates as a Web3 powered WiFi networks for emerging markets, connecting the next billion. Dabba has raised $125K in funding.",
+    "url": "https://tracxn.com/d/companies/dabba/__e63yjxhmGRuZZGA9j-c2ZFjXLdihWWujNzocyWOPs7A",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba — Company Profile | The Company Check — Dabba is a company based in San Francisco (United States) founded in 2015 by Karam Lakshman and Shubhendu Sharma. Dabba has raised $500 thousand across 1 funding round from investors including Y Combinator.",
+    "url": "https://www.thecompanycheck.com/company/b/dabba/obki4aqsitveelyqd",
+    "pass": 3
+   },
+   {
+    "quote": "Wifi Dabba, Inc. Revenue 2024: $3.2M Est. ARR (Bootstrapped) — Aug 10, 2026 · Wifi Dabba, Inc. is a bootstrapped SaaS startup. Founded in 2017, Wifi Dabba, Inc. has grown to $3.2M in revenue without raising any venture capital or outside funding.",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba Garam — Company Profile | The Company Check — Oct 19, 2026 · Annual revenue of Dabba Garam is $663.8K as on Mar 31, 2022. What does Dabba Garam do? Dabba Garam, established in 2017, excels in food and beverage, offering food delivery services, meal services, and home-cooked delivery. Provides a platform for delivering home-cooked meals to customers.",
+    "url": "https://www.thecompanycheck.com/company/b/dabba-garam/e5fabb44f83241ad9",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Wifi Dabba, Inc. Revenue 2024: $3.2M Est.",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wifi Dabba, Inc. revenue",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wifi Dabba, Inc. has not published its revenue. GetLatka estimates it at about $3.2M a year (June 2024).",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Wifi Dabba, Inc. CEO, founders & employees",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Karam Lakshman founded Wifi Dabba, Inc. in 2017 and runs it as CEO. Wifi Dabba, Inc. had 21 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Wifi Dabba, Inc.'s revenue?",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Wifi Dabba, Inc.'s revenue at about",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Wifi Dabba, Inc. have?",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/dabba.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【Netflix】「ダッバー・カルテル」図太いインド女たちの麻薬商売を描... Mar 7, 2025 · 【概要】 ダッバー・カルテル Dabba Cartel 2025 7エピソード 16+ ヒューマンドラマ ある製薬会社への捜査が身近な問題となったとき、5人の女性が秘密の材料を入れた弁当の配達サービスを立ち上げる。",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【Netflix】「ダッバー・カルテル」図太いインド女たちの麻薬商売を描く傑作ドラマ｜柿生隠者（かきお・いんじゃ）",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "【Netflix】「ダッバー・カルテル」図太いインド女たちの麻薬商売を描く傑作ドラマ",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "ある製薬会社への捜査が身近な問題となったとき、5人の女性が秘密の材料を入れた弁当の配達サービスを立ち上げる。",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "シャバナ・アズミ、ガジラジ・ラオ、ジョーティカー",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "シバニ・アクタル、ヴィシュヌ・メノン、ガウラフ・カプール",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "２月２８日に世界公開されたNetflixオリジナルのインド産ドラマ。約１時間×７回。",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "インドの女優たちの魅力と、予測不能のストーリーで、思わず引き込まれるスリラー。",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   },
+   {
+    "quote": "１００点満点で８０点。インド映画のファンでなくても、お勧めできる傑作です。",
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dabba Network (@DabbaNetwork) / X In India, your internet depends on your pin code. Classes, interviews, payments, work - all of it runs on a connection some neighbourhoods just don't get. Those neighbourhoods are now building it themselves, with Dabba. One block at a time. Coverage shouldn't be decided by your pin code. Don't live life at 80%.",
+    "url": "https://x.com/DabbaNetwork",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba The Fox (@DabbaFox) / X Dabba The Fox 🦊 @DabbaFox Oct 18, 2025 There's 2 kinds of people at fur cons, those who show up for the photo, and those who are still asleep at 2pm",
+    "url": "https://x.com/DabbaFox",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba (@iamdabba25) / X @iamdabba25 Mar 24, 2016 #PS4share Dabba @iamdabba25 Mar 17, 2016 Your Opinion?: youtu.be/os9LuGa7Hh8?a via @ YouTube",
+    "url": "https://x.com/iamdabba25",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba Fam (@DabbaFam) / Posts / X Nov 5, 2025 · Dabba Network is one of the fastest-growing DePIN projects, with over 70,000 paying WiFi users and 23,000 hotspot NFTs powering real broadband on the ground. The network is already live and generating revenue, now preparing for the $DBT token launch on the LIVE BONK launchpad.",
+    "url": "https://x.com/DabbaFam",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dabba Network | LinkedIn Dabba Network | 7,036 followers on LinkedIn. Decentralising connectivity for the next billion | At Wifi Dabba (YC W17), we are building a low cost, scalable & distributed Wi-Fi infrastructure...",
+    "url": "https://in.linkedin.com/company/dabbanetwork",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba - LinkedIn Dabba | The preorder and order management tool built for home bakers in Pakistan | Most home bakers in Pakistan run their entire business through Instagram DMs and WhatsApp messages.",
+    "url": "https://www.linkedin.com/showcase/dabbapk/",
+    "pass": 3
+   },
+   {
+    "quote": "DABBA - LinkedIn DABBA | 42 followers on LinkedIn. Since 2011 DABBA is producing certified organic (ECOCERT and COSMOS) cosmetics based on the botanicals typical for the Northern Europe.",
+    "url": "https://www.linkedin.com/company/sia-dabba",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba | LinkedIn Dabba | 1.282 seguidores no LinkedIn. Consultoria e agência full-service de marcas e artistas focada em estratégia, criatividade, inovação e colaboração. | Comunidades, não mercado.",
+    "url": "https://br.linkedin.com/company/dabba-comunicação",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dabba Street - Facebook 5 days ago · Indian and Mediterranean flavours, made for everyday eating. 💙 Made fresh daily with no added MSG, no ghee, and no heavy oil. Pick your favourites and let our team bring it all together. See you at Dabba, or order ahead via the link in bio. 🌟 Your next Dabba order might need a replay. 😉",
+    "url": "https://www.facebook.com/dabbastreetsg/",
+    "pass": 3
+   },
+   {
+    "quote": "Dabba Junction - FacebookDabbadrop | London - FacebookThe DABBA Company LLC - FacebookSlabba Dabba Doo - FacebookDabba | Rauna - FacebookDabba - Facebook May 28, 2026 · Dabba Junction. 1,532 followers. Dabba Junction provides a tiffin meal service for people who miss home-cooked Indian meals & for Sin Dabbadrop, London. 1,661 followers · 68 talking about this · 8 were here. We deliver delicious & ",
+    "url": "https://www.facebook.com/dabbajunctionsg/",
+    "pass": 3
+   },
+   {
+    "quote": "Dabbadrop | London - FacebookThe DABBA Company LLC - FacebookSlabba Dabba Doo - FacebookDabba | Rauna - FacebookDabba - Facebook Dabbadrop, London. 1,661 followers · 68 talking about this · 8 were here. We deliver delicious & healthy dinners to your door in reusable dabba boxes. To everyone who has trusted me with their dog, shared a post, referred a friend, encouraged me, or believed in The Dabba",
+    "url": "https://www.facebook.com/DabbaDrop/",
+    "pass": 3
+   },
+   {
+    "quote": "The DABBA Company LLC - FacebookSlabba Dabba Doo - FacebookDabba | Rauna - FacebookDabba - Facebook To everyone who has trusted me with their dog, shared a post, referred a friend, encouraged me, or believed in The Dabba Company, thank you. You’ve helped turn a dream into the life I get to live, and I don’t take that lightly. Slabba Dabba Doo. 2,630 followers · 42 talking about this · 1 was here. ",
+    "url": "https://www.facebook.com/thedabbalife/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://explorer.dabba.network",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%83%E3%83%90%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%A9%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mumbaijapan.com/journal/dabba/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dalba.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.yahoo.co.jp/articles/bed02186ffabeabf5b7f34ffe1ad9999c302f217",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chabacco.official.ec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mituba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%81%E3%81%90%E3%82%8A%E9%80%A2%E3%82%8F%E3%81%9B%E3%81%AE%E3%81%8A%E5%BC%81%E5%BD%93",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tiffin_carrier",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/masala-dabba/s?k=masala+dabba",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/383854968_Operational_Efficiency_and_Business_Organization_A_Case_Study_on_Mumbai_Dabbawalas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/409429252/Six-Sigma-A-case-study-on-Mumbai-Dabbawa-docx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/838779718/Dabbawala-CAse",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/178832-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dabba/__e63yjxhmGRuZZGA9j-c2ZFjXLdihWWujNzocyWOPs7A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dabba/obki4aqsitveelyqd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/dabba.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kakio_ja/n/n22b689813c6f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DabbaNetwork",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DabbaFox",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iamdabba25",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DabbaFam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/dabbanetwork",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/dabbapk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sia-dabba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/dabba-comunicação",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dabbastreetsg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dabbajunctionsg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DabbaDrop/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thedabbalife/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dabba 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダッバーワーラー",
+    "https://mumbaijapan.com/journal/dabba/",
+    "https://dalba.jp/",
+    "https://news.yahoo.co.jp/articles/bed02186ffabeabf5b7f34ffe1ad9999c302f217",
+    "https://prtimes.jp/main/html/rd/p/000000001.000125824.html",
+    "https://m.jp.dabagirl.co.kr/",
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.gaishikei.net/",
+    "https://chabacco.official.ec/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.mituba.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/めぐり逢わせのお弁当",
+    "https://en.wikipedia.org/wiki/Tiffin_carrier",
+    "https://www.amazon.com/masala-dabba/s?k=masala+dabba",
+    "https://www.japantimes.co.jp/culture/2014/08/06/films/film-reviews/dabba/",
+    "https://www.amazon.com/dabba/s?k=dabba",
+    "http://www.ethiopia-emb.or.jp/ambassador-daba-presents-credentials/",
+    "https://www.dabada.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba manufacturing customer case study",
+   "results": [
+    "https://hbsp.harvard.edu/product/ISB436-PDF-ENG",
+    "https://www.researchgate.net/publication/383854968_Operational_Efficiency_and_Business_Organization_A_Case_Study_on_Mumbai_Dabbawalas",
+    "https://www.scribd.com/document/409429252/Six-Sigma-A-case-study-on-Mumbai-Dabbawa-docx",
+    "https://www.scribd.com/document/838779718/Dabbawala-CAse",
+    "https://www.academia.edu/36099327/Six_Sigma_A_case_study_on_Mumbai_Dabbawala",
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=38410",
+    "https://studylib.net/doc/8213744/a-case-study-on-supply-chain-management--with-special"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.jabra.com/partners"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/178832-71",
+    "https://tracxn.com/d/companies/dabba/__e63yjxhmGRuZZGA9j-c2ZFjXLdihWWujNzocyWOPs7A",
+    "https://www.thecompanycheck.com/company/b/dabba/obki4aqsitveelyqd",
+    "https://getlatka.com/companies/dabba.com",
+    "https://www.thecompanycheck.com/company/b/dabba-garam/e5fabb44f83241ad9",
+    "https://pitchbook.com/profiles/company/638292-34",
+    "https://www.crunchbase.com/organization/dabba-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dabba",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/kakio_ja/n/n22b689813c6f",
+    "https://note.com/hamzworkerz/n/nb67d2a2dabba?hl=en",
+    "https://note.com/non_disney/n/nfe1777dabba3",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/kuri123123/n/n24dabba4deb4",
+    "https://note.com/sane_loris1698/n/n2cb41dabba88"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dabba",
+   "results": [
+    "https://x.com/DabbaNetwork",
+    "https://x.com/DabbaFox",
+    "https://x.com/iamdabba25",
+    "https://x.com/DabbaFam",
+    "https://x.com/DabbaNetwork/status/2037960215560380617",
+    "https://x.com/uowodab",
+    "https://x.com/35Dabba/status/2126444872592973994"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dabba",
+   "results": [
+    "https://in.linkedin.com/company/dabbanetwork",
+    "https://www.linkedin.com/showcase/dabbapk/",
+    "https://www.linkedin.com/company/sia-dabba",
+    "https://br.linkedin.com/company/dabba-comunicação",
+    "https://in.linkedin.com/company/dabba-garam",
+    "https://tn.linkedin.com/company/dabba-dabba",
+    "https://uk.linkedin.com/in/meesha-dabba-08699315a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dabba",
+   "results": [
+    "https://www.facebook.com/dabbastreetsg/",
+    "https://www.facebook.com/dabbajunctionsg/",
+    "https://www.facebook.com/DabbaDrop/",
+    "https://www.facebook.com/thedabbalife/",
+    "https://www.facebook.com/SlabbaDabbaDooDotCom/",
+    "https://www.facebook.com/dabbacosmetics/",
+    "https://www.facebook.com/eatdabba/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://plus-note.jp/message/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dabba X 投稿",
+   "results": [
+    "https://customer.dabba-x.com/?view=guest",
+    "https://x.com/daba_un/status/2125666058828980618",
+    "https://x.com/daba_pic/status/2058021387152081198",
+    "https://x.com/daba_kasu/status/2122705116134527302",
+    "https://x.com/daba_pic/status/2123612859913621696",
+    "https://x.com/daba_pic/status/2116394029432943070",
+    "https://x.com/saba_daba_da_ba/status/2124833058658652575"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

@@ -1,0 +1,764 @@
+{
+ "name": "株式会社IPM",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:18:16.534805+00:00",
+ "official_url": "http://www.ipmold.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "総合プラスチック成形金型メーカーとして充実した設備を背景に、M-CAMシステムなどを導入し高品質な精密金型を高効率に生産しております",
+    "url": "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロンレベルの精密な成形品を提供することができ、IT関連、医療、家電、自動車産業向けの製造など、多岐にわたる分野への対応が可能です",
+    "url": "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "pass": 3
+   },
+   {
+    "quote": "最近医療と福祉の関係についてぐるぐると考えていることが多くなった自分にとって、すっきりと浸透するものになりました",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "希望を支えるため、という目的は、日本で在宅医療をやっている私たちにもとてもよく理解できます",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "医療、薬、食事",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、医療と介護は制度の中にある",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "医療中心ではなく、",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "ケアは医療の外、",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "8.1 自動車業界におけるIPMの活用",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "ある大手自動車メーカーでは、デジタルツインとAIによるIPMを導入して、新型車両の設計プロセスを従来よりも50％短縮することに成功しました",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "8.3 医療機器メーカーによる製品のトレーサビリティと品質管理の強化",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "ある医療機器メーカーでは、ブロックチェーンとIoTを組み合わせてIPMを導入し、製品の品質管理とトレーサビリティを強化しました",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月9日から13日まで、ほっちのロッヂ（医療法人オレンジ）から勝木・久保・紅谷が南インド・ケララ州コジコードにある",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "2024年は医療法人オレンジ、ほっちのロッヂへ入職直後で、能登半島地震もあり、自分自身も世の中も大きく揺れていました",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "これまで「死」というものに近くの距離で関わったことはなかったし、医療的ケア児と呼ばれる人にも小学校以来関わってきませんでした",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人社団オレンジでは、2027年卒の新卒採用を開始しています",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "地域と医療をつなぐ、ジェネラリストの仕事",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "総合プラスチック成形金型メーカーとして充実した設備を背景に、M-CAMシステムなどを導入し高品質な精密金型を高効率に生産しております",
+    "url": "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "pass": 3
+   },
+   {
+    "quote": "Footprints program(フットプリント)",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, my name is Pure Gummy Lover.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, I run a steepest descent method program to estimate the electrical specifications from the catalog specs.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I_d = -I_{amp} \\cdot Sin(\\beta)\\\\",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I_q = I_{amp} \\cdot Cos(\\beta)",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "obtained here, we will calculate the squared error between the target values and the provisional results, and then find the parameters that minimize it.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・My experience passing the Class 1 Chief Electrical Engineer examination (980 yen)",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・How an electrician passed the Nissho Bookkeeping Level 1 exam (800 yen)",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IPM | フジボウグループ | 会社概要 | 企業情報 | フジボウホールディ... — 会社概要 会社名 株式会社IPM 創業 2002年 (平成14年)7月24日 資本金 10百万円 代表者 取締役社長 藤石智也 従業員数 45名 事業内容 金型及びその付属品の設計・製造・販売",
+    "url": "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "pass": 3
+   },
+   {
+    "quote": "IPM - 公益財団法人 国際労務管理財団 — Apr 2, 2026 · 公益財団法人 国際労務管理財団 (IPM) は、 外国人技能実習生の労務管理等を通じて、 技能・技術・人材の交流で国際貢献に寄与します お知らせ お知らせ一覧へ 新着情報 お知らせ セミナー 国際貢献 行政情報 2026年11月01日",
+    "url": "https://www.ipm.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - iPM — iPMとは 誕生ストーリー Illustrator 1/5の機能でパターンメイキング iPMレビュー／ユーザー様の声 無料でお試し30回（デモ盤） 製品紹介 iPM製品一覧",
+    "url": "https://ipm-modelist.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated Project Management Company - Consultants | IPM — Since 1988, IPM has served more than 600 clients and delivered savings totaling $1.3 billion. Our consultants average more than 18 years of experience and bring disciplined execution and a relentless focus on outcomes to every engagement, leading to our 90% repeat business rate.",
+    "url": "https://www.ipmcinc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industries - Integrated Project Management Company | IPM — IPM combines consumer products industry expertise with operations, business process, and technology knowhow to improve margins, control costs, or scale the business.",
+    "url": "https://www.ipmcinc.com/industries/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - IPMサポート株式会社 — お問い合わせ 当社へのお問い合わせは下記フォームをご利用ください。 2〜3営業日以内に折り返しご連絡申し上げます。 なお、お問い合わせ内容によっては回答いたしかねる場合がございますので何卒ご了承ください。 * は必須項目です。",
+    "url": "https://ipm-s.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜公益財団法人 国際労務 ... - IPM — その際、弊財団はお客様ご本人を確認させていただいたうえで、合理的な期間内に対応いたします。 公益財団法人国際労務管理財団 個人情報問合せ窓口 〒160-0022 東京都新宿区新宿1-26-6 新宿加藤ビルディング7F メールアドレス： info@ipm.or.jp TEL：03-3354-4841",
+    "url": "https://www.ipm.or.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - iPM — お問い合わせを受付後、内容を精査しましたら、こちらからご返信ご連絡いたします。 プロッタ、スキャナのお見積もりに関しましては、iPMプラグインソフトをご利用中もしくはご検討の場合のみとなります。 （お問合せ対応時間：平日10:00〜17:00）",
+    "url": "https://ipm-modelist.com/support/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社へのお問い合わせは下記フォームをご利用ください",
+    "url": "https://ipm-s.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせ内容によっては回答いたしかねる場合がございますので何卒ご了承ください",
+    "url": "https://ipm-s.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "緩和ケアは人権である〜インド・ケララのIPMから受け取っているもの Mar 14, 2026 · IPM の紹介と共にまとめておきたいと思います。 IPM Institute of Palliative Medicine インド南部、ケララ州コジコード。 ここに世界中の医療者や研究者が訪れる 緩和ケアの拠点があります。",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "忘備録 製造業のイノベーションプロセス管理（IPM）｜Seizougyou Nov 10, 2024 · 1. IPMの概要 イノベーションプロセス管理（IPM）は、イノベーションのアイデア創出から実行、評価、改善までの流れを組織的に管理し、製造業が新しい市場機会に素早く対応するための枠組みです。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "[Key to Saving Electricity] I simulated the efficiency of an ... IPM motor stands for Interior Permanent Magnet Motor, which is a type of brushless DC motor where the secondary circuit of a synchronous motor is replaced by permanent magnets. These IPM motors are known for their high efficiency and are used to drive air conditioner compressors.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「緩和ケアは人権であり、ライフスキルである」という言葉の先にあっ... Apr 10, 2026 · 2026年3月9日から13日まで、ほっちのロッヂ（医療法人オレンジ）から勝木・久保・紅谷が南インド・ケララ州コジコードにある Institute of Palliative Medicine（IPM・緩和ケア研究所）を訪れ、5日間の「ケアラー研修」に参加しました。",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品を販売し、",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のイノベーションプロセス管理（IPM）は、新しい製品や技術、ビジネスモデルを効果的に開発・実装し、競争力を高めるための戦略的な管理手法です",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "IPMは、製品開発の効率化だけでなく、革新的なアイデアが価値ある成果に転換されるプロセスをサポートし、製造業の長期的な成長を促進します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "IPMの実践では、製品開発、技術革新、業務改善のすべてのプロセスを統合し、イノベーションの効果を最大限に引き出すための体制を構築します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "これは、社内外の関係者からのフィードバックや市場動向を基に、潜在的な製品や技術の可能性を評価し、具体化するプロセスです",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、アイデアを技術的に実現可能なプロトタイプや実験的なコンセプトに変換し、製品やプロセスの具体的な仕様を確立します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "2.3 製品開発とテスト",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "プロトタイピングを経て、具体的な製品開発が行われます",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "設計、試作、テストを繰り返しながら、品質や性能を向上させ、最終的な製品仕様を確定します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発が完了すると、市場投入の計画が立てられます",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "このデータに基づいて、製品やマーケティング戦略の最適化を図り、正式な商業化を行います",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "IPMの最終段階では、製品やプロセスに対する市場の反応を分析し、継続的な改善を行います",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "：アイデアから市場投入までのプロセスが明確に管理されるため、新製品の開発期間が短縮され、競争優位性が強化されます",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "：プロトタイピングとテストのフィードバックループを通じて、製品の品質や信頼性が向上し、顧客満足度が高まります",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "：IPMでは、顧客ニーズや市場動向、製品性能のデータが重要な役割を果たします",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "：仮想環境でのシミュレーションにより、製品開発の迅速化とコスト削減が実現します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "緩和ケアは人権である〜インド・ケララのIPMから受け取っているもの｜ORANGE_紅谷浩之",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "緩和ケアは人権である〜インド・ケララのIPMから受け取っているもの",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月、2度目のIPM訪問。今回は、みっちり5日間の研修を受けました。",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "座学やグループワーク、ロールプレイなど、久々のがっつり研修は、とても気づきと学びの多い時間でした。",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "IPM の紹介と共にまとめておきたいと思います。",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "IPM Institute of Palliative Medicine",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "それが、Institute of Palliative Medicine、通称 IPM",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "「地域参加型緩和ケア」「緩和ケアと長期ケアにおける国力構築」に関する、WHOの Collaborating Centre にもなっています。",
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "pass": 3
+   },
+   {
+    "quote": "忘備録 製造業のイノベーションプロセス管理（IPM）｜Seizougyou",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "忘備録 製造業のイノベーションプロセス管理（IPM）",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のイノベーションプロセス管理（IPM）は、新しい製品や技術、ビジネスモデルを効果的に開発・実装し、競争力を高めるための戦略的な管理手法です。IPMは、製品開発の効率化だけでなく、革新的なアイデアが価値ある成果に転換されるプロセスをサポートし、製造業の長期的な成長を促進します。以下に、IPMの概要、主要なプロセス、導入のメリット、課題、成功要因について詳しく説明します。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "イノベーションプロセス管理（IPM）は、イノベーションのアイデア創出から実行、評価、改善までの流れを組織的に管理し、製造業が新しい市場機会に素早く対応するための枠組みです。IPMの実践では、製品開発、技術革新、業務改善のすべてのプロセスを統合し、イノベーションの効果を最大限に引き出すための体制を構築します。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "IPMの初期段階では、新しいアイデアや技術の着想が重要です。これは、社内外の関係者からのフィードバックや市場動向を基に、潜在的な製品や技術の可能性を評価し、具体化するプロセスです。評価プロセスでは、ビジネスインパクトや市場のニーズとの適合性、技術的な実現可能性などの観点から、どのアイデアにリソースを投入するかを決定します。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "2.2 研究開発（R&D）とプロトタイピング",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "評価されたアイデアは、R&D段階に進みます。ここでは、アイデアを技術的に実現可能なプロトタイプや実験的なコンセプトに変換し、製品やプロセスの具体的な仕様を確立します。この段階では、製造現場のフィードバックも取り入れることで、実際の生産での適用可能性が検証されます。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "プロトタイピングを経て、具体的な製品開発が行われます。設計、試作、テストを繰り返しながら、品質や性能を向上させ、最終的な製品仕様を確定します。IPMにおいては、ここでのテスト結果が重要なフィードバックを提供し、さらなる改良や最適化のためのインプットとして利用されます。",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   },
+   {
+    "quote": "[Key to Saving Electricity] I simulated the efficiency of an IPM motor for air conditioners.｜ピュレグミ大好き",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Key to Saving Electricity] I simulated the efficiency of an IPM motor for air conditioners.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, my name is Pure Gummy Lover.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I would like to simulate the efficiency of a high-efficiency IPM motor used in air conditioners.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "IPM motor stands for Interior Permanent Magnet Motor, which is a type of brushless DC motor where the secondary circuit of a synchronous motor is replaced by permanent magnets.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "These IPM motors are known for their high efficiency and are used to drive air conditioner compressors.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since air conditioners account for a major portion of power consumption in homes and general consumer settings, it can be said that the efficiency of these IPM motors plays a leading role in power consumption.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I had AI think of the entire method used this time, haha.",
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「緩和ケアは人権であり、ライフスキルである」という言葉の先にあったもの－インド・ケララのケアラー研修、訪問先で受け取ったこと（ひなこ）｜Hotch-Lodge",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "「緩和ケアは人権であり、ライフスキルである」という言葉の先にあったもの－インド・ケララのケアラー研修、訪問先で受け取ったこと（ひなこ）",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。ほっちのロッヂの勝木（ひなこ）です。",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月9日から13日まで、ほっちのロッヂ（医療法人オレンジ）から勝木・久保・紅谷が南インド・ケララ州コジコードにある",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "Institute of Palliative Medicine",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "（IPM・緩和ケア研究所）を訪れ、5日間の「ケアラー研修」に参加しました。",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "2023年3月にオレンジの木下・菊池・紅谷・藤岡が初めて訪問",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   },
+   {
+    "quote": "「ケアラー研修」を佐藤・藤岡が受講してきた経緯",
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設計、試作、テストを繰り返しながら、品質や性能を向上させ、最終的な製品仕様を確定します",
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "UC Statewide IPM Program (@UCIPM) / Posts / X Feb 7, 2014 · Assist in multiple applied IPM research efforts in San Joaquin Valley, designing and conducting applied entomology/pest management research in tree fruit and tree nut crops. @ucipm",
+    "url": "https://x.com/UCIPM",
+    "pass": 3
+   },
+   {
+    "quote": "IPM Edge (@ipmedge) / X Dec 29, 2013 · IPM Edge @ipmedge Mar 10, 2014 Napoli: Il 14 aprile seminario su Finanza e Controllo IPM Edge @ipmedge Mar 10, 2014",
+    "url": "https://x.com/ipmedge",
+    "pass": 3
+   },
+   {
+    "quote": "慧斗 (@keito_IPM) / X 慧斗 @keito_IPM Show translation KAITOが好き/DIVAスクショ勢/ギルティ推し/プロセカ/腐男子成人済み/ギルギルP/他ポケモン、ぷよ魔導/CP語り @ keito_cpIPM ツイプロ→ twpf.jp/keito_IPM アイコンはゆずはさんから頂きました nicovideo.jp/mylist/35878137",
+    "url": "https://x.com/keito_IPM",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "IPM | Hanoi - FacebookIPM Institute of North America | Madison WI - FacebookIPM - Instituto Peruano de Marketing | Lima - FacebookIPM - Instituto Politécnico e de Pesquisa de MoçambiqueIPM Food Pantry | Cincinnati OH - FacebookAdvanced Integrated Pest Management - FacebookIPM Pest and Termite | Lexington KY - Facebook 3 days ago · Cụ thể, vào thứ sáu ngày 27/11, Another IPM sẽ cùng Tủ Sách Của Cha",
+    "url": "https://www.facebook.com/ipmvn/",
+    "pass": 3
+   },
+   {
+    "quote": "IPM Institute of North America | Madison WI - FacebookIPM - Instituto Peruano de Marketing | Lima - FacebookIPM - Instituto Politécnico e de Pesquisa de MoçambiqueIPM Food Pantry | Cincinnati OH - FacebookAdvanced Integrated Pest Management - FacebookIPM Pest and Termite | Lexington KY - Facebook Oct 13, 2026 · The Pest Defense for Healthy Schools has just launched its newest state-specific virtua",
+    "url": "https://www.facebook.com/ipminstitute/",
+    "pass": 3
+   },
+   {
+    "quote": "IPM - Instituto Peruano de Marketing | Lima - FacebookIPM - Instituto Politécnico e de Pesquisa de MoçambiqueIPM Food Pantry | Cincinnati OH - FacebookAdvanced Integrated Pest Management - FacebookIPM Pest and Termite | Lexington KY - Facebook Oct 22, 2026 · IPM - Instituto Peruano de Marketing 36 años brindando una formación especializada en Marketing. Conoce nuestros servicios online. IPM - Inst",
+    "url": "https://www.facebook.com/ipmperu/",
+    "pass": 3
+   },
+   {
+    "quote": "IPM - Instituto Politécnico e de Pesquisa de MoçambiqueIPM Food Pantry | Cincinnati OH - FacebookAdvanced Integrated Pest Management - FacebookIPM Pest and Termite | Lexington KY - Facebook IPM - Instituto Politécnico e de Pesquisa de Moçambique O IPM é um Instituto técnico profissional orientado para cursos de saúde. Last year IPM Food Pantry distributed 2,201,187 pounds of groceries across Clerm",
+    "url": "https://www.facebook.com/ipm.ac.mz/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ipmold.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.lead-ems.com/pcba-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiban-implementation.com/genre/small-lot-best3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiban-implementation.com/column/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipm.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipm-modelist.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipm-s.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipm-jp.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/orange_be_happy/n/n9674063eef82",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/izuku_idea/n/ne497dce41fba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/UCIPM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ipmedge",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/keito_IPM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipmvn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipminstitute/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipmperu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipm.ac.mz/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IPM 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.lead-ems.com/pcba-list/",
+    "https://kiban-implementation.com/genre/small-lot-best3/",
+    "https://kiban-implementation.com/column/small-lot/",
+    "https://www.sowa-denki.co.jp/service/mounting/",
+    "https://240search.net/blog/64/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://bdash.net/column/kiban-shisaku-shou-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPM 会社概要 事業内容",
+   "results": [
+    "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "https://www.ipm.or.jp/",
+    "https://ipm-modelist.com/company/",
+    "https://www.ipmcinc.com/",
+    "https://www.ipmcinc.com/industries/",
+    "http://www.ipmold.co.jp/company/",
+    "https://ipm-eng.com/company.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPM お問い合わせ メール",
+   "results": [
+    "https://ipm-s.co.jp/inquiry/",
+    "https://www.ipm-jp.com/contact/",
+    "http://www.ipmold.co.jp/contact/",
+    "https://www.ipm.or.jp/contact/",
+    "https://ipm-modelist.com/support/contact/",
+    "https://www.ipm-jp.com/contact/confirm.php",
+    "https://ipm-eng.com/contact.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IPM",
+   "results": [
+    "https://note.com/orange_be_happy/n/n9674063eef82",
+    "https://note.com/izuku_idea/n/ne497dce41fba",
+    "https://note.com/clean_impala6755/n/n901522ef2394?hl=en",
+    "https://note.com/hotch_lodge/n/n09b7d3643943",
+    "https://note.com/solavia_ansbach/n/nc1dfffbc2450",
+    "https://note.com/rinhwan/n/nfaa31bf43c68",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IPM",
+   "results": [
+    "https://x.com/UCIPM",
+    "https://x.com/ipmedge",
+    "https://x.com/keito_IPM",
+    "https://help.x.com/en",
+    "https://x.com/EntsocAmerica/status/2127482834596073724",
+    "https://x.com/ipc_ipm/status/2127411396258234608",
+    "https://x.com/keito_IPM/status/2125742915528081650"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com IPM",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com IPM",
+   "results": [
+    "https://www.facebook.com/ipmvn/",
+    "https://www.facebook.com/ipminstitute/",
+    "https://www.facebook.com/ipmperu/",
+    "https://www.facebook.com/ipm.ac.mz/",
+    "https://www.facebook.com/IPMFoodPantry/",
+    "https://www.facebook.com/AdvancedIPM/",
+    "https://www.facebook.com/IPMPestandTermite/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPM note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.fujibo.co.jp/corporate/outline/group/ipm/",
+    "https://note.com/sadaaki",
+    "https://learn.microsoft.com/en-us/office/vba/outlook/concepts/forms/item-types-and-message-classes"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPM X 投稿",
+   "results": [
+    "https://softwareweb.ipm-x.com/",
+    "https://www.sciencedirect.com/journal/information-processing-and-management/publish/guide-for-authors",
+    "https://www.elsevier.com/events/conferences/all/information-processing-and-management-conference",
+    "https://www.sciencedirect.com/journal/information-processing-and-management",
+    "https://www.editorialmanager.com/ipm/default.aspx",
+    "https://submit.elsevier.com/IPM",
+    "https://www.xueshu.com/sci/41533/03.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索9回）"
+ }
+}

@@ -1,0 +1,1302 @@
+{
+ "name": "Chargeflow",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜返信あり",
+ "researched_at": "2026-12-01T06:42:07.072188+00:00",
+ "official_url": "https://www.chargeflow.io",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "Published standard pricing: 25% of recovered chargebacks, $29 per deflected alert, $0.10 per Prevent 2.0 scan, free Insights",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$14M",
+    "url": "https://getlatka.com/companies/chargeflow.io",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$11,000,000",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$31,000",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "119 W 24th St, New York, NY 10011, US",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI Chargeback Management & Prevention | Chargeflow",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "to protect your business against chargebacks,",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "No longer your problem.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "and safeguards your profits.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Success-Driven Pricing",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting multi-store and multi-processor.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced AI technology and data-driven approach to submit the most compelling evidence possible maximize the chances of winning each case,",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "helping you recover more and protect your revenue.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We tailor our AI evidence processor to your business and products, adapting to any change in your business and specific needs.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your chargeback management with an AI engine that automatically gathers and organizes evidence, streamlining the dispute process and improving outcomes.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage AI models tailored for specific industries, ensuring that chargeback solutions are relevant, effective, and precisely tuned to your business needs, and regulation changes, (",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Transactions Protected",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow takes charge of your chargeback ratio, cutting chargebacks by 90% and preventing them before they happen.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Start preventing chargebacks in 24 hours.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep a low chargeback ratio, protect your merchant account and avoid VAMP and Mastercard ECM.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Save the standard $15 dispute fee for each prevented chargeback.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Pay only for alerts that successfully prevent chargebacks.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep track of your chargeback ratio and get proactive alerts if it gets too high.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow is secured by design to protect your data and experience the peace of mind of best-in-class security infrastructure, and dedicated 24/7 support by security teams.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-ready compliance",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow is SOC II Type 2, GDPR, compliant with data stored in US data centers.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "eCommerce brands, SaaS, and Enterprise companies.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Improvement in recovery rate",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Solving problems for every team.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "reducing fees and increasing profitability",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner with Chargeflow and Supercharge your Business | Chargeflow Partner Program",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "More than 20,000 businesses around the world rely on Chargeflow to prevent and recover chargebacks, helping them reduce overhead and boost profits.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join our partner program to boost growth for agencies, payment processors, eCommerce leaders, fractional CFOs and their clients.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Why join our Partner Program.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow leads the charge in chargeback recovery, trusted by top-tier eCommerce brands for our cutting-edge solutions.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-Marketing Initiatives",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage lead-sharing programs and collaborative marketing efforts, including tailored workshops and group onboarding sessions, to expand your reach and drive growth.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enjoy priority support from Chargeflow for your team and clients, ensuring seamless integration and resolution.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join a network of industry-leading payments, financial, and fraud prevention solutions. share insights, and gain from collaboration efforts.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "With Chargeflow you can offer your clients a powerful solution to solve chargeback challenges -- automation and recovery, expand your product portfolio and increase customer satisfaction.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Software and service providers",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Help your clients prevent and recover chargebacks, while receiving access to lead and revenue sharing.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce merchant risk and help your merchants prevent and recover chargebacks. Integrate directly with Chargeflow for a better customer experience.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "FOR PAYMENT PROCESSORS AND TECH PLATFORMS.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "As a payment processor, you’re dealing with increased competition and reduced bottom line. Partner with Chargeflow to offer a white-labeled solution for your merchants to recover and prevent chargebacks.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enable your merchants to activate chargeback automation and prevention in a single click with our innovative approach to authentication.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your technological advancement and offer services your competitors don’t.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your bottom line",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Significant improve your margins by upselling products and services you didn’t offer.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Similar to our main product offerings, we’re here to work with you (and not against you) to get you up and running as soon as possible.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "build the world’s leading solution for revenue recovery and chargeback prevention, tailored for merchants and online businesses.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Discover why merchants choose Chargeflow and entrust us with protecting their revenue.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow empowers businesses to overcome payment challenges and protect their revenue.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Obvi proves how an automated, efficient approach to a common eCommerce problem like chargebacks can lead to tangible improvements in a company’s revenue and bottom line.",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent 90% of chargebacks before they happen, powered by Visa and Mastercard.",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "Handling Chargebacks Was a Time-Intensive Process",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent 90% of chargebacks before they happen, powered by Visa and Mastercard.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Stop friendly fraud, block digital shoplifters & prevent the next chargeback before it happens.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The Beard Club is a direct-to-consumer eCommerce brand specializing in beard growth and grooming products. A large portion of its customers subscribe to monthly product boxes, creating recurring revenue through subscription renewals.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Preparing responses without clear issuer guidance",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "This process consumed significant time and resources.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The team estimates they were spending approximately 40 hours per week manually responding to disputes. In addition, they lacked clarity around what card networks required, often feeling uncertain about whether their responses were strong enough to win.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The team needed a fully automated solution that would reduce workload, improve win rates, and scale with seasonal volume spikes.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Integration was completed in a matter of hours. Unlike a previous provider that required weeks of setup and ongoing manual involvement, Chargeflow delivered a hands-off workflow almost immediately.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Representment submission",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 20,000+ fast-growing",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow leads the charge in chargeback recovery, trusted by top-tier eCommerce brands for our cutting-edge solutions.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 20,000+ fast-growing",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 20,000+ fast-growing",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by thousands of fast-growing merchants, we combine powerful tech with deep payments expertise to solve one of the toughest problems in eCommerce.",
+    "url": "https://www.chargeflow.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "(Co-Founder & CMO), former eCommerce operators who built Chargeflow after fighting chargebacks in their own store.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 20,000+ fast-growing",
+    "url": "https://www.chargeflow.io/request-demo",
+    "pass": 1
+   },
+   {
+    "quote": "trusted by more than 20,000 merchants.",
+    "url": "https://www.chargeflow.io/request-demo",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Win back your revenue.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "wins back your revenue",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "boosting your revenue",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "helping you recover more and protect your revenue.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "In Disputed Revenue Recovered",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "In revenue recovered within first year",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Recovered in lost revenue",
+    "url": "https://www.chargeflow.io/",
+    "pass": 1
+   },
+   {
+    "quote": "25% Revenue Share",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Help your clients prevent and recover chargebacks, while receiving access to lead and revenue sharing.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "build the world’s leading solution for revenue recovery and chargeback prevention, tailored for merchants and online businesses.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Discover why merchants choose Chargeflow and entrust us with protecting their revenue.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "$200m+ in recovered revenue",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow empowers businesses to overcome payment challenges and protect their revenue.",
+    "url": "https://www.chargeflow.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Obvi proves how an automated, efficient approach to a common eCommerce problem like chargebacks can lead to tangible improvements in a company’s revenue and bottom line.",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "Recovered in lost revenue",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "their win rate soared to 54% - a remarkable 170% increase. Chargeflow successfully won 132 out of 244 cases, recovering $10,427 in lost revenue.",
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "pass": 1
+   },
+   {
+    "quote": "How The Beard Club Automated Chargebacks and Recovered More Revenue",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The Beard Club Saves 40+ Hours Per Week and Increases Revenue Recovery with Chargeflow",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The Beard Club is a direct-to-consumer eCommerce brand specializing in beard growth and grooming products. A large portion of its customers subscribe to monthly product boxes, creating recurring revenue through subscription renewals.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Win Rates and Revenue Recovery",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "With structured, comprehensive submissions, the team has seen an increase in recovered revenue and stronger dispute outcomes.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Results: Major Time Savings and Increased Revenue Recovery",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Increased win rate and higher revenue",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "The team no longer worries about dispute volume spikes or manual evidence preparation. Revenue recovery has improved, staff time has been reclaimed, and confidence in dispute handling is significantly higher.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "Without Chargeflow, the company would likely need additional staff and would recover less revenue.",
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "pass": 1
+   },
+   {
+    "quote": "By automating their evidence collection and submission and leveraging Chargeflow’s expert insights, Kyte has achieved outstanding revenue and time savings, allowing them to focus on delivering a better customer experience.",
+    "url": "https://www.chargeflow.io/case-studies/kyte",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow has significantly improved Kyte’s chargeback handling and recovery process with their expertise and automation. Equipped with Chargeflow's solutions, Chargeflow has given Kyte the tools to effectively manage and recover substantial revenue, ultimately improving their operational efficiency and customer satisfaction.",
+    "url": "https://www.chargeflow.io/case-studies/kyte",
+    "pass": 1
+   },
+   {
+    "quote": "Protect revenue, reduce chargebacks, and only pay for results.",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Receive scheduled summaries with win rates, revenue recovered, pipeline status, and AI tips right in your inbox.",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Embed chargeback automation and alerts across your portfolio. Lift GMV, reduce support load, and add revenue.",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "By installing Chargeflow, we boosted our revenue effortlessly, paying only 25% on successful chargeback wins.",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "In Disputed Revenue Recovered",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "In revenue recovered within first year",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Recovered in lost revenue",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Automation if you want end-to-end, AI-built evidence and submission to win back revenue you’ve already lost.",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We understand that businesses worldwide rely on our services to safeguard their revenue and reputation. We take this responsibility seriously, ensuring that",
+    "url": "https://www.chargeflow.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "our cutting-edge AI technology not only recovers lost revenue but also provides a secure and collaborative data environment.",
+    "url": "https://www.chargeflow.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our approach democratizes access to advanced revenue recovery solutions, empowering businesses across various verticals.",
+    "url": "https://www.chargeflow.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "helping online brands fight fraud, recover revenue, and scale with confidence.",
+    "url": "https://www.chargeflow.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In revenue recovered within first year",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "Fanatics needed to move from a reactive process to a proactive, automated solution that could protect revenue while preserving its brand promise of trust.",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "Over $800,000 in revenue was preserved",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "“Data is king. Chargeflow’s dashboards give us the clarity we need to act fast, protect revenue, and keep bad actors off our platform.”",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow’s data dashboards became a core part of Fanatics’ Trust & Safety workflow, feeding insights directly into internal systems and helping the team act faster on emerging fraud trends.",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "Recovered revenue, stronger trust, and a scalable future",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "“Since implementing Chargeflow, it’s saved us over $800,000 in revenue this year alone.”",
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "pass": 1
+   },
+   {
+    "quote": "As an innovator in premium cookware, HexClad, anticipated the challenges of Black Friday and the surge in chargebacks and fraud that often accompany peak shopping periods. Under the direction of Michael Ludwig, Head of Customer Service, the HexClad team implemented a proactive strategy to safeguard their revenue by enhancing their payment infrastructure well in advance.",
+    "url": "https://www.chargeflow.io/case-studies/hexclad",
+    "pass": 1
+   },
+   {
+    "quote": "HexClad achieved a 59% increase in chargeback recovery rates, providing a significant boost to their revenue protection efforts.",
+    "url": "https://www.chargeflow.io/case-studies/hexclad",
+    "pass": 1
+   },
+   {
+    "quote": "Future Proofing Revenue with Chargeflow’s Proactive Fraud Defense",
+    "url": "https://www.chargeflow.io/case-studies/hexclad",
+    "pass": 1
+   },
+   {
+    "quote": "“Our partnership with Chargeflow has not only fortified our revenue for the holiday season but has fundamentally optimized our entire chargeback process. A [.c-text-blue]59% increase in recovery rates and 199 hours saved in dispute management[.c-text-blue] has transformed our operations. This strategic move has [.c-text-blue]prepared us for Black Friday and well beyond.[.c-text-blue]“",
+    "url": "https://www.chargeflow.io/case-studies/hexclad",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow is an AI-driven chargeback management platform for online merchants, SaaS companies, marketplaces, PSPs, PayFacs, and platforms. It automates chargeback prevention, recovery, and dispute management end to end. Chargeflow protects 20,000+ businesses in 90 countries, has recovered $200M+ in disputed revenue, and has protected $50B+ in transactions.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "20,000+ businesses protected across 90 countries, $200M+ in disputed revenue recovered, $50B+ in transactions protected.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "$112,617 in disputed revenue recovered, 1,519+ hours of manual work eliminated.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Disputed revenue recovered:",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "the total dollar value of transactions covered by Chargeflow's prevention and monitoring tools to date ($50B+). This is broader than, and should not be confused with, revenue actually recovered.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "TruHeight Recovers $112K in Disputed Revenue and Eliminates Manual Chargeback Work with Chargeflow",
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeflow helped TruHeight protect revenue, achieve 100% dispute coverage, and free their team to focus on growth.",
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "pass": 1
+   },
+   {
+    "quote": "In Disputed Revenue Recovered",
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation and Benefits: Plug in, step back, recover revenue",
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "pass": 1
+   },
+   {
+    "quote": "$112,617 in disputed revenue recovered",
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner with Chargeflow and Supercharge your Business | Chargeflow Partner Program",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join our partner program to boost growth for agencies, payment processors, eCommerce leaders, fractional CFOs and their clients.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Why join our Partner Program.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "agencies and tech influencers",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "As a payment processor, you’re dealing with increased competition and reduced bottom line. Partner with Chargeflow to offer a white-labeled solution for your merchants to recover and prevent chargebacks.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance your offering with a co-branded solution, combining your brand with ours to create a unique experience for your merchants.",
+    "url": "https://www.chargeflow.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible platform integration options allowing you to offer chargeback services under your brand or as a co-branded solutionץ",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label, Evidence-as-a-Service or Co-Branded",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": ": Embedded Platform Infrastructure. White-label, co-branded, and Evidence-as-a-Service chargeback infrastructure for PSPs, PayFacs, ISOs, and SaaS platforms, backed by a versioned REST API and webhooks.",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Connect (white-label and Evidence-as-a-Service), versioned REST API, webhooks, SSO, custom DPAs, SLAs, EU hosting on request",
+    "url": "https://www.chargeflow.io/ai-info",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Win/Loss Email Notifications",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Weekly Email Summaries",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 via live chat and email",
+    "url": "https://www.chargeflow.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Chargeflow は従量課金を自動化することで月間 80 時間の作業を節約 |... — Chargeflow は、50 の決済処理業者で 15,000 以上の加盟店がチャージバック回収を自動化するのを支援しています。同社は Stripe Billing を活用して従量課金制の請求を導入し、成功報酬型の請求モデルを効率化しました。同社はまた、Stripe のマルチプロセッサ統合を活用し、すべての決済代行業者を ...",
+    "url": "https://stripe.com/jp/customers/chargeflow",
+    "pass": 3
+   },
+   {
+    "quote": "AI Chargeback Management & Prevention | Chargeflow — Chargeflow's AI automates chargebacks, prevents friendly fraud, and recovers 4× more revenue. Trusted by 20,000+ leading businesses worldwide.",
+    "url": "https://www.chargeflow.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow Prevent – EC向けチャージバック防止・不正取引対策プラッ... — Sep 30, 2025 · Chargeflow Preventは、ECサイトの決済後の不正取引を包括的に防止するプラットフォーム。アクターベース分析とデジタルスコアにより、フレンドリーフロードや返品濫用などの不正取引を効果的に検知・防止します。",
+    "url": "https://peaky.co.jp/chargeflow-prevent/",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow Saves 80 Hours of Work per Month by Automating ... — Previously, the company hadn’t used any revenue recovery tools. Multiprocessor billing saved 80 hours of work per month Chargeflow took just five days to unify its billing data from other processors within Stripe. Since then, the company’s FinOps team has saved about 80 hours per month by eliminating duplicate work and manual data ent",
+    "url": "https://stripe.com/en-jp/customers/chargeflow",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow: レビュー、機能、価格、ガイド、代替品 — Oct 11, 2025 · Chargeflowの機能、ユーザーレビュー、代替品を発見してください。Chargeflowは、AIと機械学習を活用して、eコマース加盟店向けのチャージバックを防止、回復、自動化する、世界初の完全に自動化されたチャージバック管理プラットフォームであり、4倍のROIを保証します。",
+    "url": "https://aipure.ai/jp/products/chargeflow",
+    "pass": 3
+   },
+   {
+    "quote": "About Chargeflow | The Chargeback Platform — Learn about Chargeflow, the global leader in automated chargeback solutions. See how we help businesses recover lost revenue and thrive in eCommerce.",
+    "url": "https://www.chargeflow.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow - Automated Chargeback Recovery for Shopify Plus — Chargeflow gives Shopify Plus supplement brands fully automated chargeback recovery and prevention. Every dispute answered. Every processor covered.",
+    "url": "https://lp.chargeflow.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow Revenue 2025: $10M, $14M Raised - getlatka.com — Oct 30, 2026 · Chargeflow 2025 revenue: $10M. Total funding: $14M across 2 rounds. 149 employees. Industry: E-commerce Fraud Protection Software. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/chargeflow.io",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow Revenue, Funding & Valuation - prospeo.ioChargeflow – Business Snapshot & Rival Analysis – 2026Chargeflow 2026 Company Profile: Valuation, Funding ...Chargeflow - 2026 Company Profile, Team, Funding ... - TracxnChargeflow - Products, Competitors, Financials, Employees ...Chargeflow Information - RocketReach — Chargeflow has revenue of $4,000,000, estimated valuation of $12,800,000, $11,",
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow – Business Snapshot & Rival Analysis – 2026 — About This Data Revenue, valuation, and funding figures for Chargeflow are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While w",
+    "url": "https://compworth.com/company/chargeflow",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow 2026 Company Profile: Valuation, Funding ...Chargeflow - 2026 Company Profile, Team, Funding ... - TracxnChargeflow - Products, Competitors, Financials, Employees ...Chargeflow Information - RocketReach — Chargeflow FAQs When was Chargeflow founded? Chargeflow was founded in 2020. Where is Chargeflow headquartered? Chargeflow is headquartered in Wilmington, DE. What is the size of Charg",
+    "url": "https://pitchbook.com/profiles/company/515688-85",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow - 2026 Company Profile, Team, Funding ... - TracxnChargeflow - Products, Competitors, Financials, Employees ...Chargeflow Information - RocketReach — Mar 7, 2026 · Chargeflow is a series A company based in Wilmington (United States), founded in 2020 by Ariel Chen and Avia Chen. It operates as a Provider of payment management software solutions to e-commerce businesses. Chargeflow has ra",
+    "url": "https://tracxn.com/d/companies/chargeflow/__2bvWnJe3bEBXzzgHZCfMN70ea_RqvQiZLoyKtGpBUOk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Chargeflow - The Chargeback Platform (@chargeflow) / Posts / X Chargeflow prevents, recovers, and automates friendly fraud chargebacks for the world's best online businesses. Trusted by Huel, WHOOP, Fanatics and 15,000 more Visa just gave your acquirer a written, dollar-denominated reason to fire you 27 days ago. The April 1st VAMP change isn't about your ...",
+    "url": "https://x.com/chargeflow",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow - The Chargeback Platform on X: \"Chargeflow ... Chargeflow changed the game by turning chargebacks into a process that runs. Evidence + AI, end to end. Get started.",
+    "url": "https://x.com/chargeflow/status/2031062539044258206",
+    "pass": 3
+   },
+   {
+    "quote": "Avia on X: \"Today we're launching the all-new Chargeflow ... Today we're launching the all-new Chargeflow Developer Hub. Our take on how a chargeback platform should operate in the agentic era.",
+    "url": "https://x.com/avia_chen/status/2090504821975503099",
+    "pass": 3
+   },
+   {
+    "quote": "Axiru on X: \"Chargeflow and Juniper Research: merchants using ... Chargeflow and Juniper Research: merchants using AI to contest disputes win a median 38%. Without AI, 27.75%. 65% said chargebacks went up in the last 18 months.",
+    "url": "https://x.com/AxiruAI/status/2123834866147971270",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Chargeflow - LinkedIn Chargeflow is the AI infrastructure powering chargeback automation for modern commerce — a fully hands-off solution that recovers and prevents lost revenue with unmatched efficiency. Our ...",
+    "url": "https://www.linkedin.com/company/chargeflowhq/",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow - LinkedIn Chargeflow | 9,041 עוקבים על לינקדאין. The Chargeback Platform that prevents and recovers chargebacks, on autopilot. | Chargeflow is the AI infrastructure powering chargeback automation for modern commerce — a fully hands-off solution that recovers and prevents lost revenue with unmatched efficiency. Our platform protects billions in revenue for tens of thousands of ...",
+    "url": "https://il.linkedin.com/company/chargeflowhq",
+    "pass": 3
+   },
+   {
+    "quote": "ChargeFlow Solutions - LinkedIn ChargeFlow Solutions | 28 followers on LinkedIn. Next-Gen Support Solutions for EV Charging Networks | Born out of industry experience and built for the future, ChargeFlow Solutions bridges the ...",
+    "url": "https://www.linkedin.com/company/chargeflow-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Ariel Chen - Co-Founder & CEO of Chargeflow • Building the ...ChargeFlow Solutions - LinkedInDan Moshkovich - VP Marketing @ Chargeflow | GTM executive ...Ritz Jumola - Chargeflow | LinkedIn Co-Founder & CEO of Chargeflow • Building the AI-Powered Chargebacks Operating System · I’m the Co-Founder and CEO of Chargeflow, where we’re building the AI-powered operating system for chargebacks. Chargeflo",
+    "url": "https://il.linkedin.com/in/ariellchen",
+    "pass": 3
+   },
+   {
+    "quote": "Ariel Chen - Co-Founder & CEO of Chargeflow • Building the ...加藤貞顕 - WikipediaChargeflow - LinkedInnote：役員一覧 | 社長・取締役の合計7名Chargeflow CEO, Founder, Key Executive Team, Board of ... Co-Founder & CEO of Chargeflow • Building the AI-Powered Chargebacks Operating System · I’m the Co-Founder and CEO of Chargeflow, where we’re building the AI-powered operating system for chargebacks. Chargeflow was born ",
+    "url": "https://il.linkedin.com/in/ariellchen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Chargeflow - FacebookDon’t take our word for it. We asked AI what the best ...One simple question. One clear answer from AI: Chargeflow ...We asked AI a simple question: what’s the best chargeback ...Chargeflow - Reasons why you should partner with... | FacebookStill losing revenue to chargebacks? We asked AI which ...Got chargebacks? We got your back! Learn more at Chargeflow ... Chargeflow. 528 ",
+    "url": "https://www.facebook.com/chargeflow/",
+    "pass": 3
+   },
+   {
+    "quote": "One simple question. One clear answer from AI: Chargeflow ... May 5, 2026 · One simple question. One clear answer from AI: Chargeflow. Click to see why merchants choose the platform backed by a 90-day win rate guarantee.",
+    "url": "https://www.facebook.com/chargeflow/videos/90-day-guarantee/1982875282436720/",
+    "pass": 3
+   },
+   {
+    "quote": "Chargeflow - Reasons why you should partner with... | Facebook Oct 4, 2023 · Reasons why you should partner with Chargeflow: - We are the world's leading chargeback automation platform. - Our merchants experience an average...",
+    "url": "https://www.facebook.com/chargeflow/posts/reasons-why-you-should-partner-with-chargeflow-we-are-the-worlds-leading-chargeb/707413104765364/",
+    "pass": 3
+   },
+   {
+    "quote": "Got chargebacks? We got your back! Learn more at Chargeflow ... Got chargebacks? We got your back! Learn more at Chargeflow.io Like Comment Share Chargeflow eoSndstpor4g0J01tt6lgm88450al63,c40f2u825ig9h2i0u7h32u2i6y · Shared with Public Follow",
+    "url": "https://www.facebook.com/chargeflow/videos/got-chargebacks-we-got-your-back-learn-more-at-chargeflowio/6765294263533522/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chargeflow.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/obvi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/the-beard-club-saves-40-hours-per-week-and-increases-revenue-recovery-with-chargeflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/wordtune",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/kyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/fanatics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/hexclad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/ai-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/case-studies/truheight",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargeflow.io/request-demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/66eafaec075d9e2e60131e26/6740e50672b96e564649f2c7_laser-partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/66eafaec075d9e2e60131e26/686d0a757445a154a59dd1c9_merch-img--01.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://stripe.com/jp/customers/chargeflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://peaky.co.jp/chargeflow-prevent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stripe.com/en-jp/customers/chargeflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.ecoflow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stripe.com/jp/customers/chargeflow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/chargeflow.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/chargeflow-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/chargeflow",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/515688-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chargeflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chargeflow/status/2031062539044258206",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/avia_chen/status/2090504821975503099",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AxiruAI/status/2123834866147971270",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chargeflowhq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/chargeflowhq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chargeflow-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/ariellchen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chargeflow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chargeflow/videos/90-day-guarantee/1982875282436720/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chargeflow/posts/reasons-why-you-should-partner-with-chargeflow-we-are-the-worlds-leading-chargeb/707413104765364/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chargeflow/videos/got-chargebacks-we-got-your-back-learn-more-at-chargeflowio/6765294263533522/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/ariellchen",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chargeflow 日本 導入",
+   "results": [
+    "https://stripe.com/jp/customers/chargeflow",
+    "https://www.chargeflow.io/",
+    "https://peaky.co.jp/chargeflow-prevent/",
+    "https://stripe.com/en-jp/customers/chargeflow",
+    "https://aipure.ai/jp/products/chargeflow",
+    "https://apps.shopify.com/chargeflow?locale=ja",
+    "https://www.chargeflow.io/products/automation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargeflow 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chargeflow Japan",
+   "results": [
+    "https://www.chargeflow.io/",
+    "https://jp.ecoflow.com/",
+    "https://stripe.com/jp/customers/chargeflow",
+    "https://www.chargeflow.io/about",
+    "https://lp.chargeflow.io/",
+    "https://aipure.ai/jp/products/chargeflow",
+    "https://www.ecoflow.com/jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargeflow manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Chargeflow white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargeflow founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/chargeflow.io",
+    "https://prospeo.io/c/chargeflow-revenue",
+    "https://compworth.com/company/chargeflow",
+    "https://pitchbook.com/profiles/company/515688-85",
+    "https://tracxn.com/d/companies/chargeflow/__2bvWnJe3bEBXzzgHZCfMN70ea_RqvQiZLoyKtGpBUOk",
+    "https://www.cbinsights.com/company/chargeflow",
+    "https://rocketreach.co/chargeflow-profile_b7f4bca6c25d247e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Chargeflow",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Chargeflow",
+   "results": [
+    "https://x.com/chargeflow",
+    "https://x.com/chargeflow/status/2031062539044258206",
+    "https://x.com/avia_chen/status/2090504821975503099",
+    "https://x.com/AxiruAI/status/2123834866147971270",
+    "https://x.com/kenmoeloic1/status/2046297613025357907",
+    "https://x.com/UgcSam/status/2127542037029507459",
+    "https://x.com/ariellchen"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chargeflow",
+   "results": [
+    "https://www.linkedin.com/company/chargeflowhq/",
+    "https://il.linkedin.com/company/chargeflowhq",
+    "https://www.linkedin.com/company/chargeflow-solutions",
+    "https://il.linkedin.com/in/ariellchen",
+    "https://ph.linkedin.com/in/chargeflowsolutions",
+    "https://ca.linkedin.com/in/danmoshkovich",
+    "https://ph.linkedin.com/in/ritz-jumola"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Chargeflow",
+   "results": [
+    "https://www.facebook.com/chargeflow/",
+    "https://www.facebook.com/chargeflow/videos/90-day-guarantee/1982875282436720/",
+    "https://www.facebook.com/chargeflow/posts/reasons-why-you-should-partner-with-chargeflow-we-are-the-worlds-leading-chargeb/707413104765364/",
+    "https://www.facebook.com/chargeflow/videos/got-chargebacks-we-got-your-back-learn-more-at-chargeflowio/6765294263533522/",
+    "https://www.facebook.com/chargeflow/videos/put-chargeflow-to-the-test/1298370732386559/",
+    "https://www.facebook.com/chargeflow/videos/see-why-chargeflow-chargeflow/1023870836820746/",
+    "https://www.facebook.com/chargeflow/videos/put-chargeflow-to-the-test/981318060941889/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargeflow note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.chargeflow.io/",
+    "https://il.linkedin.com/in/ariellchen",
+    "https://www.linkedin.com/company/chargeflowhq/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.cbinsights.com/company/chargeflow/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargeflow X 投稿",
+   "results": [
+    "https://x.com:8443/chargeflow",
+    "https://www.chargeflow.io/",
+    "https://www.reddit.com/user/Chargeflow_/",
+    "https://chargeflow.induced.ai/",
+    "https://www.instagram.com/chargeflow.energy/",
+    "https://www.linkedin.com/company/chargeflowhq/",
+    "https://www.chargeflow.io/products/automation"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部26頁・検索12回）"
+ }
+}

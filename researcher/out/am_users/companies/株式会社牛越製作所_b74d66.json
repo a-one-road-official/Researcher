@@ -1,0 +1,694 @@
+{
+ "name": "株式会社牛越製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:41:23.289642+00:00",
+ "official_url": "http://www.ushikoshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "牛越 弘彰",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役　牛越　弘彰",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "牛越　弘彰 Hiroaki USHIKOSHI",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒394-0031 長野県岡谷市田中町2丁目8番11号",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒612-8429 京都府京都市伏見区竹田西段川原町119",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "岡谷市田中町2-8-11",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "諏訪市大字中洲5568-18",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "茅野市仲町22-13",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "諏訪市湖岸通り5-17-26",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "長野県 岡谷市田中町２丁目８－１１",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒394-0031長野県岡谷市田中町２丁目８番１１号",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "試作・研究部品 新素材開発・加工 印刷関連 センサー関連部品 専用機器部品 組立用治具",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・工場で動いている機械の部品や新製品の開発に必要な部品を製造しています。また、特殊なロボット（原発の廃炉、線路維持）部品、飛行機やロボットの組立や検査する道具も製造しています。",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "精密加工部品製造販売 ■半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数 ■設計からマシニング加工、NCフライス加工、旋盤加工、ワイヤー加工等各種加工、組立まで一貫して製造 【機械加工】 ◇マシニング加工 ◇複合旋盤加工 ◇NC旋盤加工 ◇汎用旋盤加工 ◇フライス加工 ◇ワイヤー放電加工 ◇平面研削加工 ◇各種研磨加工 ◇3次元データ・加工対応",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社アスリートFA エビデント･インスペクション･テクノロジーズ･ジャパン株式会社 オリエンタルモーター株式会社 オリンパス株式会社 ギガフォトン株式会社 サムコ株式会社 芝浦メカトロニクス株式会社 シンクサイト株式会社 新光電気工業株式会社 セイコーエプソン株式会社 株式会社全備 THKプレシジョン株式会社 株式会社ディスコ 東北エプソン株式会社 東洋精機工業株式会社 日本アビオニクス株式会社 株式会社ハーモニック･ドライブ･システムズ ミクナスファインエンジニアリング株式会社 ミネベアミツミ株式会社 ヤマハロボティクス株式会社 横河電機株式会社 横河マニュファクチャリング株式会社 他 敬称略・五十音順",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "八十二長野銀行 岡谷支店 三井住友銀行 諏訪支店",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "【参加グループ】 NEXT（岡谷市次世代経営者研究会）",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "工場名",
+    "value": "株式会社牛越製作所 京都工場",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "三次元測定器 (第二工場)",
+    "value": "東京精密 XYZAX AXCEL RDS 1000x1500x800 1台",
+    "url": "https://www.ushikoshi.co.jp/head_office",
+    "pass": 1
+   },
+   {
+    "label": "三次元測定器 (第二工場)",
+    "value": "東京精密 SVFNEX 600x500x300 1台",
+    "url": "https://www.ushikoshi.co.jp/head_office",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "60名",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "単体：62人 連結：-",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "89名",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "11億円",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品になるまで、製品になったあとも、",
+    "url": "https://www.ushikoshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、半導体検査装置部品、各種試作品、航空関連部品、光学部品など多数の製品実績があります",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "また、近郊にて熱処理、表面処理など加工も行うことにより短納期で製品をお届けいたします",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "長時間の高耐食性により長時間開発され、抗菌・温鈍・時計部品などタ端な製品展開を実現しました",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、釣具屋やメリーゴーランドなど幅広い送業分野に使用されており、カム曲線の打合せから製品完成まで承ります",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "・工場で動いている機械の部品や新製品の開発に必要な部品を製造しています",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工,開発・設計・試作,金属製品",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数の製品実績があります",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄やステンレス、アルミなどの金属を中心に、チタンなどの難削材や、各種特殊鋼にも対応しております",
+    "url": "https://www.ushikoshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "◇難削材（チタン、モリブデン、タングステン、インコネル、スーパーインバー）",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "◇樹脂（PEEK、POM、アクリル） 他",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "長年培った技術と知識をもとにコンサルタントとして、材料調達から各種パーツの製造に至るまで、最適な工程・材質を考慮し、品質・コストパフォーマンスを向上させる為にしっかりとした打ち合わせを致します",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「実現可能かわからない」「まずは試作品を」「コストをもっと抑えられないだろうか」…そんなお悩みは是非、牛越製作所へご相談ください",
+    "url": "https://www.ushikoshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な設備を取り揃えておりますので、試作から中量産までお任せいただけます",
+    "url": "https://www.ushikoshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、半導体検査装置部品、各種試作品、航空関連部品、光学部品など多数の製品実績があります",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作・研究、組立用治具、光学関連、センサー関連機器、航空関連",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "洗練された職人の技術力とそのノウハウで、試作品を通常価格、短納期で対応いたします",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "若手社員中心の職場で、最先端の試作品等のどんな加工にも挑戦し、自己・組織の成長を求めて日々の業務に励んでおります",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "quote": "多品種の試作品など形にとらわれずどんな加工も挑戦して社会に役立てるような「ものづくり」の研究をしています",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "quote": "■半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工,開発・設計・試作,金属製品",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "難加工も、試作も、量産も「出来る」を増やす加工会社",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数の製品実績があります",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "試作・研究部品、精密加工部品、各種（組立・検査・加工用）治具、半導体検査装置治具・部品、光学部品、センサ関連部品、等",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※FAX、お問い合わせフォームからは",
+    "url": "https://www.ushikoshi.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は、半導体検査装置部品、各種試作品、航空関連部品、光学部品など多数の製品実績があります",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作・研究、組立用治具、光学関連、センサー関連機器、航空関連",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット部品、医療機器、印刷関連、半導体検査装置、精密加工部品",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "強度を整わせ、マシニングの多く複作したアルミの複雑形状品、様々な座所の削り加工により担配が困難でしたが、加工時の自白の治具を考案、リムインを偶様になれることで、ワイヤカットを使用せずに複雑形状を完成させました",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、釣具屋やメリーゴーランドなど幅広い送業分野に使用されており、カム曲線の打合せから製品完成まで承ります",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "高所作業用ロボット操澄多機能付き専用のロボットハンドです",
+    "url": "https://www.ushikoshi.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "また、特殊なロボット（原発の廃炉、線路維持）部品、飛行機やロボットの組立や検査する道具も製造しています",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "quote": "■半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は半導体検査装置部品、各種試作品、航空関連部品、光学部品等多数の製品実績があります",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "試作・研究部品、精密加工部品、各種（組立・検査・加工用）治具、半導体検査装置治具・部品、光学部品、センサ関連部品、等",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 ～中量産 - 株式会社 牛越製作所 — 試作 ～中量産 - 株式会社 牛越製作所 株式会社牛越製作所 https://www.ushikoshi.co.jp > proud2",
+    "url": "https://www.ushikoshi.co.jp/proud2",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式 会社牛越製作所 — 会社 案内 - 株式 会社牛越製作所 株式会社牛越製作所 https://www.ushikoshi.co.jp > company",
+    "url": "https://www.ushikoshi.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社牛越製作所 - シューカツNAGANO — 株式 会社牛越製作所 - シューカツNAGANO シューカツNAGANO https://www.shukatsu-nagano.jp > 企業情報 > 諏訪エリア",
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社牛越製作所 の中途採用・転職・求人 情報 — 株式 会社牛越製作所 の中途採用・転職・求人 情報 パソナキャリア https://www.pasonacareer.jp > ... > 機械・精密機器",
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社牛越製作所 ／【長野・岡谷市】＜機械加工から品質を ... — 株式 会社牛越製作所 ／【長野・岡谷市】＜機械加工から品質を ... doda https://doda.jp > ... > 株式会社牛越製作所の求人情報",
+    "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016016638/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社牛越製作所 | 京都ものづくり企業ナビ — 株式 会社牛越製作所 | 京都ものづくり企業ナビ 京都ものづくり企業ナビ https://www.monodukuri-kyoto.jp > 企業名検索",
+    "url": "https://www.monodukuri-kyoto.jp/company/4796/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 牛越製作所 — お問い合わせ - 株式会社 牛越製作所 株式会社牛越製作所 https://www.ushikoshi.co.jp > contact",
+    "url": "https://www.ushikoshi.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 牛越製作所 様 — 株式会社 牛越製作所 様 EPRESS DESIGN https://www.epress-iflag.jp > 株式会社　牛越製作所",
+    "url": "https://www.epress-iflag.jp/designsample/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%9B%E8%B6%8A%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 牛越製作所 - 諏訪圏工業メッセ2026 — 株式会社 牛越製作所 - 諏訪圏工業メッセ2026 諏訪圏工業メッセ https://suwamesse.jp > hitowaza2026 > shutten",
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 牛越製作所 - BIZMAPS（ビズマップ） — 株式会社 牛越製作所 - BIZMAPS（ビズマップ） BIZMAPS（ビズマップ） https://biz-maps.com > item > qKYMmdvVYg",
+    "url": "https://biz-maps.com/item/qKYMmdvVYg",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 牛越製作所 | NAGANOものづくり 諏訪圏企業ガイド — 株式会社 牛越製作所 | NAGANOものづくり 諏訪圏企業ガイド NAGANOものづくり諏訪圏ガイド https://suwa.monozukuri.or.jp > detail",
+    "url": "https://suwa.monozukuri.or.jp/detail/00291/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "牛越製作所 (@ushikoshimani) / Posts / X 牛越製作所 (@ushikoshimani) - Posts - 長野県岡谷市にある精密加工メーカーです。 設計から加工、組立まで一貫生産、短納期でお応えします！ | X (formerly Twitter)",
+    "url": "https://x.com/ushikoshimani",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ushikoshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushikoshi.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushikoshi.co.jp/head_office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushikoshi.co.jp/kyoto_factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushikoshi.co.jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ushikoshi.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pasonacareer.jp/company/80437233/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.epress-iflag.jp/designsample/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%9B%E8%B6%8A%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ushikoshimani",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "牛越製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.ushikoshi.co.jp/proud2",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://shinko56.com/plastic.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.ushikoshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "牛越製作所 会社概要 事業内容",
+   "results": [
+    "https://www.ushikoshi.co.jp/company",
+    "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "https://www.pasonacareer.jp/company/80437233/",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016016638/",
+    "https://www.monodukuri-kyoto.jp/company/4796/index.html",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=1100001020548",
+    "https://www.jobs-go.jp/jobs/company/226886",
+    "https://shachomeikan.jp/industry_article/5224",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "https://www.ushikoshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "牛越製作所 お問い合わせ メール",
+   "results": [
+    "https://www.ushikoshi.co.jp/contact",
+    "https://www.epress-iflag.jp/designsample/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%9B%E8%B6%8A%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "https://biz-maps.com/item/qKYMmdvVYg",
+    "https://suwa.monozukuri.or.jp/detail/00291/",
+    "https://kigyo.city.kyoto.lg.jp/kyomachi/company/single/4530.php",
+    "https://kyobusi.kyoto/company/3420-1601058244/",
+    "https://www.ushikoshi.co.jp/",
+    "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "https://ja.nc-net.or.jp/company/78784/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 牛越製作所",
+   "results": [
+    "https://note.com/jibunhatsu_jlab/m/mfc0ad23b55cd/hashtag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+    "https://note.com/jibunhatsu_jlab/m/mfc0ad23b55cd/hashtag/%E9%AB%98%E6%A0%A1%E7%94%9F",
+    "https://note.com/jibunhatsu_jlab/n/n5d54f853606b",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/jibunhatsu_jlab/n/n3cae8b2c99dc",
+    "https://note.com/ushikoshi_toru/m/m55f69cd23e04",
+    "https://note.com/ushikoshi_toru",
+    "https://note.com/jibunhatsu_jlab/m/mfc0ad23b55cd",
+    "https://note.com/jibunhatsu_jlab/n/nded23c2fc466",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 牛越製作所",
+   "results": [
+    "https://x.com/itsuki_imazaki/status/2092151026069729409",
+    "https://x.com/uind_soundlogo",
+    "https://x.com/ushikoshimani",
+    "https://x.com/kounotori1590",
+    "https://x.com/kyousuke526",
+    "https://x.com/7_djd",
+    "https://x.com/ginga_tajiri",
+    "https://x.com/ushikoshi_kouen",
+    "https://x.com/ginga_tajiri/reposts"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 牛越製作所",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/Hiroaki/+/jp-7657-Greater-Matsumoto-Nagano-Area",
+    "https://jp.linkedin.com/in/%E6%99%BA-%E4%B8%89%E6%97%A5%E5%B0%BB-9a9542161",
+    "https://jp.linkedin.com/in/taku-murayama-441a541b5",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E4%B9%8B-%E5%B3%B6%E7%94%B0-02495018b",
+    "https://jp.linkedin.com/directory/people/x-4",
+    "https://jp.linkedin.com/in/%E4%BC%8A%E7%B9%94-%E5%BF%97%E6%9D%91-2792a5204",
+    "https://jp.linkedin.com/in/弘彰-牛越-473160a0",
+    "https://jp.linkedin.com/in/由浩-牛越-054b62275",
+    "https://www.linkedin.com/pub/dir/越/牛",
+    "https://za.linkedin.com/company/mibfa"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com 牛越製作所",
+   "results": [
+    "https://www.facebook.com/higashishinshu/posts/%E3%83%A9%E3%82%B8%E3%82%B3%E3%83%B3%E5%BC%8F%E8%8D%89%E5%88%88%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E5%AE%9F%E7%94%A8%E5%8C%96%E6%94%AF%E6%8F%B4%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A8%E3%81%97%E3%81%A6%E4%B8%8A%E7%94%B0%E5%B8%82%E5%A1%A9%E7%94%B0%E5%9C%B0%E5%9F%9F%E3%81%A7%E3%83%87%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E6%9D%B1%E4%BF%A1%E5%B7%9E%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AB%E3%81%AF%E6%A3%9A%E7%94%B0%E3%81%AA%E3%81%A9%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%A8%E3%81%97%E3%81%9F%E6%80%A5%E5%82%BE%E6%96%9C%E5%9C%B0%E3%81%8C%E5%A4%9A%E3%81%8F%E8%8D%89%E5%88%88%E4%BD%9C%E6%A5%AD%E3%81%AE%E8%B2%A0%E6%8B%85/654619305018524/",
+    "https://www.facebook.com/100027965935741/posts/-%E3%82%B9%E3%83%AF%E3%82%B3%E3%82%A8%E3%82%A4%E3%83%88%E3%83%94%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%9F%E3%83%89%E3%83%AB%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%B9%E3%83%AD%E3%83%B32022-%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%B2%A1%E8%B0%B7%EF%BD%85%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E9%81%B8%E6%89%8B%E6%A8%A9%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%92%E5%B2%A1%E8%B0%B7%E5%B8%82%E6%B0%91%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8%E3%82%B9%E3%83%AF%E3%83%B3%E3%83%89%E3%83%BC%E3%83%A0%E5%90%8C%E6%99%82%E9%96%8B%E5%82%AC%E4%B8%AD%E5%BC%8A%E7%A4%BE%E6%A0%AA%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%82%A4%E3%83%99%E3%83%B3/912889922986530/",
+    "https://www.facebook.com/p/Sonae%E3%81%9D%E3%81%AA%E3%81%88%E9%98%B2%E7%81%BD%E9%98%B2%E7%8A%AF%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E5%82%99%E3%81%88-100063716988789/",
+    "https://www.facebook.com/p/JIBUN-%E7%99%BA-%E6%97%85%E3%81%99%E3%82%8B%E3%83%A9%E3%83%9C-100068497982339/",
+    "https://www.facebook.com/p/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%83%8F%E3%82%A6%E3%82%B9-hirameki%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D-100027965935741/",
+    "https://www.facebook.com/ochaopera2018/?locale=ja_JP",
+    "https://www.facebook.com/artnewsjapan/videos/%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AB%E8%A6%8B%E3%81%9F%E3%81%84%E3%82%A2%E3%83%BC%E3%83%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%B4%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%83%E3%82%BB%E3%83%B3%E3%81%8C%E6%8E%A2%E3%82%8B%E5%A4%89%E8%BA%AB%E3%81%A8%E5%A5%B3%E6%80%A7%E6%80%A7%E5%8F%B0%E6%B9%BE%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%A2%E3%83%80%E3%83%8B%E3%82%BA%E3%83%A0%E3%81%AE%E4%BA%A4%E5%B7%AE%E7%80%A7%E5%8F%A3%E4%BF%AE%E9%80%A0-%E6%9B%B8%E3%81%8F%E3%81%93%E3%81%A8%E3%81%A8%E6%8F%8F%E3%81%8F%E3%81%93%E3%81%A8%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%BE%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8-104%E7%80%A7%E5%8F%A3%E4%BF%AE%E9%80%A0%E7%84%A1%E9%A1%8C/966809389800156/",
+    "https://www.facebook.com/hirobumi.inoue/posts/%E9%81%B8%E6%8C%99talk%E4%BB%8A%E5%9B%9E%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8B%E3%81%A8%E6%82%A9%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E6%96%B9%E3%81%AB%E6%94%BF%E5%85%9A%E3%81%A8%E3%81%AE%E7%9B%B8%E6%80%A7%E8%A8%BA%E6%96%AD%E3%82%B5%E3%82%A4%E3%83%88%E3%81%8C%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E3%81%A7%E3%81%99%E6%9C%AC%E5%BD%93%E6%97%A5%E7%B5%8C%E3%81%AE%E6%94%BF%E5%85%9A%E3%83%9E%E3%83%83%E3%83%81%E5%BA%A6%E3%81%A7%E3%81%AF%E5%85%B1%E7%94%A3%E5%85%9Aor%E5%8F%82%E6%94%BF%E5%85%9Aor%E5%9B%BD%E6%B0%91%E6%B0%91%E4%B8%BB%E5%85%9A%E4%BB%96%E3%81%AE%E7%9B%B8%E6%80%A7%E8%A8%BA%E6%96%AD%E3%81%A7%E3%81%AF%E8%87%AA%E6%B0%91%E5%85%9A/10234142051305731/",
+    "https://www.facebook.com/seimitsu.koma/",
+    "https://www.facebook.com/obanzaitenka/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "牛越製作所 note 社長",
+   "results": [
+    "https://www.ushikoshi.co.jp/",
+    "https://shachomeikan.jp/industry_article/5224",
+    "https://www.shukatsu-nagano.jp/company_info/33784.html",
+    "https://note.com/jibunhatsu_jlab/m/mfc0ad23b55cd/hashtag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10125441804/",
+    "https://suwa.monozukuri.or.jp/detail/00291/",
+    "https://cocolomy.com/navi/nanikore-6-ushikoshi/",
+    "https://www.youtube.com/watch?v=ptxsDFKB_4A",
+    "https://www.ushikoshi.co.jp/president",
+    "https://jp.linkedin.com/in/弘彰-牛越-473160a0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "牛越製作所 X 投稿",
+   "results": [
+    "https://www.ushikoshi.co.jp/",
+    "https://cocolomy.com/navi/nanikore-6-ushikoshi/",
+    "https://www.youtube.com/channel/UCcrwTvaCS2eSuXj0eJXQoyw/about",
+    "https://suwa.monozukuri.or.jp/detail/00291/",
+    "https://www.youtube.com/watch?v=rrlC9lnhm0k",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=291",
+    "https://www.monodukuri-kyoto.jp/company/4796/index.html",
+    "https://shachomeikan.jp/industry_article/5224",
+    "https://www.shukatsu-nagano.jp/company_info/33784.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部8頁・検索9回）"
+ }
+}

@@ -1,0 +1,1230 @@
+{
+ "name": "株式会社都筑製作所 本社・工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T06:18:52.009446+00:00",
+ "official_url": "https://www.tsuzuki-mfg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒389-0681　長野県埴科郡坂城町坂城6649-1 TEL：0268-82-2800　FAX：0268-82-1734",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒389-0681 長野県埴科郡坂城町坂城6649-1 TEL：0268-82-2800 FAX：0268-82-1734",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社<カラワン工場> JL.Harapan Raya Lot JJ.Blok 3B.Kawasan Industri KIIC, Karawang, jawa Barat 41361 Indonesia TEL : 001-62-267-8634902-04　　FAX：001-62-267-8634905 <スルヤチプタ工場> JL.Surya lestari kav. 1-2B Kawasan industri Suryacipta,Ciampel,karawang, Jawa Barat 41361 Indonesia TEL : 001-62-267-440-026　　 FAX：001-62-267-440-027",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "700/603 Moo 7 Tambon Don Hua Roh, Amphur Muang, Chonburi, Chonburi, 20000 THAILAND TEL:001-66-38-047-071　FAX:001-66-38-047-076",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "Plot No. 16, Street No.-2, Sector 7A, Reliance MET Village Yakubpur Jhajjar 124103",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社・工場/〒379-2211　群馬県伊勢崎市市場町2丁目1008番地 TEL: 0270-63-1011　FAX：0270-63-0795",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "丸子工場 〒386-0402 長野県上田市藤原田39-7 TEL：0268-42-0588　FAX：0268-42-0577 青木工場 〒386-1602 長野県小県郡青木村大字村松41-1 TEL：0268-49-2760　FAX：0268-49-2761",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "四輪車、二輪車及び船外機の機能部品の製造（足回り重要保安部品、高精度ミッション部品） 建設機械用の各種油圧機器、エンジン部品の製造及び機能保証",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   },
+   {
+    "label": "※登録事業所",
+    "value": "本社工場、丸子工場、青木工場",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "四輪車及び二輪車の機能部品の製造（足回り重要保安部品、高精度ミッション部品、変速機構部品）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "建設機械用の油圧機器の製造（パイロットバルブ） 四輪車（ﾄﾗｯｸ）部品の製造　（ミッションケース、ブラケット） 二輪車部品の製造（ピボットプレート）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "四輪車部品の製造（足回り重要保安部品）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "四輪車及び二輪車用機能部品の製造 （足回り部品、エンジン部品、ミッション部品、シャーシー部品） 建設機械用油圧機器の組立",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　栗田 有樹",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "547名（2026年4月）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "本田技研工業 株式会社 株式会社 小松製作所 東芝産業機器システム株式会社 川崎重工業株式会社 株式会社IHI",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社 都筑製作所｜自動車、油圧機器、軸物・シャフトの中空軽量化やミッション、バルブ、ポンプの部品加工",
+    "url": "https://www.tsuzuki-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な自動車部品の部品加工技術や高効率・高生産性を確保しながらの油圧機器製造など、安定供給する生産技術をご紹介します",
+    "url": "https://www.tsuzuki-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な自動車のミッション部品やシャフトなど、加工から組立、塗装まで一貫して提供する建機の油圧機器などをご紹介します",
+    "url": "https://www.tsuzuki-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「シャフト」「自動車部品」「航空機部品」の製造・加工について資料をまとめました",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 1
+   },
+   {
+    "quote": "高効率、高生産性、安定品質な自動車部品を世界と戦うコストで提供しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "「シャフト」「自動車部品」「航空機部品」の製造・加工について資料をまとめました",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージングはハンマー（金型）によって中空シャフト・中空軸の径方向から力をかけ塑性させる加工方法の鍛造機です",
+    "url": "https://www.tsuzuki-mfg.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージングはハンマー（金型）によって中空シャフト・中空軸の径方向から力をかけ塑性させる加工方法の鍛造機です",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "小型金型で小ロットでも高いコストパフォーマンス",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "中空シャフト・中空軸は軸受やクランクなどで活用され、部品軽量化が求められる電気自動車（EV）の分野でも注目されています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "年間100万台以上の自動車部品を生産する都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所は長年、国内の自動車メーカーに年間100万台以上の部品を供給してきた信頼と実績があります",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "製造部品はナックル、ロアアーム、ダンパーフォーク、ステーターシャフト、デフキャリア、ローターシャフト、リアハブキャリア、センサホルダ等と多岐に渡りますが、中でも、シャフト・軸物の製造加工は自動車市場を超え、様々な業種業態でのニーズが広がっています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "電気自動車やハイブリッド車などエンジンの代わりに駆動力を発生させるモーターの回転軸",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "「ラジアルフォージング」「自動車部品」の資料をご用意いたしました",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "FCV（燃料電池自動車）の電動過給機シャフト",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "軽自動車用シャフト、大型車用シャフト、ハウブリッド車用シャフト",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・建機部品の製造を中心にお客様の「QCD」に応えて都筑製作所は、今求められている、難削材の加工や航空・宇宙、医療分野にも挑戦していきます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "要求仕様に沿った付加価値提案こそが存在価値」を信条として、これまで積み重ねた自動車部品、建設機械用部品の豊富な量産加工経験を踏まえたVE提案を行っています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージングの基礎知識（産業用・自動車用シャフトの中空加工）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "電気自動車（EV）を想定した軽量車載モーターシャフト量産への取り組み",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用シャフトの軽量化などお気軽にご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "中空シャフト・中空軸は軸受やクランクなどで活用され、部品軽量化が求められる電気自動車（EV）の分野でも注目されています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "モーターシャフト（モーター軸）にも多用され、電気自動車のみならず、これからのIoT（Internet of Things：「モノのインターネット化」）領域に置いて、幅広く活用されることが想定されます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージングはハンマー（金型）によって中空シャフト・中空軸の径方向から力をかけ塑性させる加工方法の鍛造機です",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車トランスミッション系部品のシャフト中空化",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機・鉄道・自動車・医療など広い分野で中空シャフトによる付加価値向上を実現いたします",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "「ラジアルフォージング」「自動車部品」のダウンロード資料をご活用ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "電気自動車（EV）を想定した軽量車載モーターシャフト量産への取り組み",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる自動化を図り、全ラインとも、一度の取り付けで全ての加工が完了し、省人化と高精度を両立しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は日本、タイ、インドネシアに工場を構え、自動車と建設機械用の部品を主に製造しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品ではサスペンション、エンジン・ミッション部品で高い耐久性・安全性・加工精度を実現しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所では高精度な加工装置と熟練の技術者の組み合わせで自動車、建設機械産業での製品要求を実現してまいりました",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "年間100万台以上の自動車部品を生産する",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所は長年、国内の自動車メーカーに年間100万台以上の部品を供給してきた信頼と実績があります",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライバーの感覚をダイレクトに伝える、自動車の重要な機能部品を、高い生産技術による加工効率の向上と柔軟なライン設計により、お客様が求める最適な「QCD」を提供しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用シャフトの軽量化などお気軽にご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージングの基礎知識（産業用・自動車用シャフト、軸物の中空加工・軽量化）",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "電気自動車（EV）を想定した軽量車載モーターシャフト量産への取り組み",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "「ラジアルフォージング」「自動車部品」のダウンロード資料をご活用ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "10種以上の自動車部品を1つのラインで1,500個／1日以上生産しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "高効率、高生産性、安定品質な自動車部品を世界と戦うコストで提供しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod2/",
+    "pass": 1
+   },
+   {
+    "quote": "高効率、高生産性、安定品質な自動車部品を世界と戦うコストで提供しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "pass": 1
+   },
+   {
+    "quote": "また、お客様のニーズに素早くお応えすることはもとより、自動車部品・建設機械用部品の製造を通じて地域社会への貢献及び環境保全などの社会的責任を果たすと共に、人々の豊かな生活文化の創造に貢献できる企業を目指してまいります",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/president/",
+    "pass": 1
+   },
+   {
+    "quote": "四輪車（ﾄﾗｯｸ）部品の製造 （ミッションケース、ブラケット）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "quote": "北関東自動車道『伊勢崎IC』から 車で 約3分",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "quote": "「シャフト」「自動車部品」「航空機部品」の製造・加工について資料をまとめました",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品加工｜資料ダウンロード｜都筑製作所LP",
+    "url": "https://www.tsuzuki-mfg.co.jp/material-for-car-parts-processing",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所『自動車部品加工』の資料をダウンロードいただけます",
+    "url": "https://www.tsuzuki-mfg.co.jp/material-for-car-parts-processing",
+    "pass": 1
+   },
+   {
+    "quote": "試作のご相談フォーム｜都筑製作所｜自動車関連部品、油圧機器の製造、精密加工",
+    "url": "https://www.tsuzuki-mfg.co.jp/trial-production-form",
+    "pass": 1
+   },
+   {
+    "quote": "航空・宇宙の取り組み（部品加工） | ソリューション（部品加工）｜株式会社 都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "航空･宇宙･防衛 品質マネジメントシステム",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所では航空･宇宙･防衛品質マネジメントシステム「JIS Q 9100」を2017年に取得",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "また、飯田航空宇宙プロジェクトのワーキンググループである「エアロスペース飯田」にも参加いたしました",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "航空･宇宙･防衛産業への取り組み （部品加工）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "川崎重工様 航空機部品加工トライアルに参加",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "H3ロケット部品の試作（『エアロスペース飯田（AI）』経由）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛部品の試作（『エアロスペース飯田（AI）』経由）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "川崎重工様 航空機エンジン部品のトライ品の試加工予定",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "『国際航空宇宙展2018東京』に出展",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "インドネシアに PT. TSUZUKI & ASAMA MANUFACTURING（T&A） 設立",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "（P.T TSUZUKI & ASAMA MANUFACTURING → PT.TSUZUKI INDONESIA MANUFACTURING）",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD／CAMシステムとYASDA5軸マシニングセンタを活用し、最少工程での超精密加工を実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "JL.Surya lestari kav. 1-2B Kawasan industri Suryacipta,Ciampel,karawang, Jawa Barat 41361 Indonesia",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   },
+   {
+    "quote": "Tambon Don Hua Roh, Amphur Muang, Chonburi,",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "都筑製作所が開発する『次世代型シャフト』｜オートモーティブ ワールド 2022 出展製品｜株式会社都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "製品・マンドレル・ハンマーの位置を制御し切削加工では不可能な内径形状のシャフトが実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "SUS材の削りにくさを克服し、同軸度・真円度の高さを実現した製品です",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "様々な材質の材料から製品形状に従って削り出しが可能",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部門では仕様の異なる5軸マシニングセンタをラインナップし、高難易度加工も取り組んでいます",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "切削・干渉シミュレーションにより試作加工のスピードアップと量産性への仕様反映を行うことで、量産性を考慮しつつ、更なる高品質への提案を製品開発の段階からさせていただきます",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品精度0.001mm",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な加工装置と熟練の技術者が生み出すμレベル（0.001mm）の製品精度",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所では高精度な加工装置と熟練の技術者の組み合わせで自動車、建設機械産業での製品要求を実現してまいりました",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "シャフト、ミッション、ナックルなどの四輪車用部品の製造加工｜製品情報｜株式会社 都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "pass": 1
+   },
+   {
+    "quote": "建機用部品（油圧機器）｜製品情報｜株式会社 都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod2/",
+    "pass": 1
+   },
+   {
+    "quote": "二輪車・船外機用部品｜製品情報｜株式会社 都筑製作所",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "pass": 1
+   },
+   {
+    "quote": "耐久性と低コストを極めた我社の製品は、オンロード・オフロードのあらゆるバイクに採用されています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS材の削りにくさを克服し、同軸度・真円度の高さを実現した製品です",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "pass": 1
+   },
+   {
+    "quote": "長くなるほど製品の同軸度、真円度の要求精度は高くなります",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "pass": 1
+   },
+   {
+    "quote": "プロジェクトは終了いたしましたが、この取り組みで培った知見と厳しい規格環境のエッセンスを活用し、当社の全製品における品質向上に役立てていきます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "初回製品納入までお客様からは、マネジメントリスク評価、品質マネジメントシステム監査、FAI立会検査などで、ご指導とアドバイスをいただきました",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・マンドレル・ハンマーの位置を制御し切削加工では不可能な内径形状のシャフトが実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "SUS材の削りにくさを克服し、同軸度・真円度の高さを実現した製品です",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や寸法精度により冷間はもちろん、温間、熱間温度域での鍛造が可能です",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "製品をクランプしている軸や芯金（マンドレル）軸もNC制御されているため、それらを効率的に使用することで、ワンチャックで複雑な形状の中空形状を製作することが可能になります",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "部材と芯金（マンドレル）の位置を制御することで、外径に沿った内径を持つ複雑な製品形状を実現することが可能になります",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "製品を動かしながら成形するため、一般プレス鍛造の金型にあたるハンマーが小さく段取りも容易なことから、小ロットの対応も低価格、短納期で可能になる",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "製品画像の一部はGFM Steyr様より提供いただいています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "製品の組立はバーコード照合によるピッキングシステムで1台ずつ部品を集結し、トレサビリティーを確立",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech1/",
+    "pass": 1
+   },
+   {
+    "quote": "加工・組立・性能テスト・塗装までの一貫機能保証体制を熟成させるため、製品の流れ、人の動きの整流化と効率化を高めた、生産ラインレイアウトを実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech1/",
+    "pass": 1
+   },
+   {
+    "quote": "部品から製品までのモノと進捗の見える化を図り、管理の質を高めました",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech1/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の求める最適なQCDを実現し、製品競争力をイノベートする「海外生産ソリューション」で、御社の海外戦略をサポートします",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech1/",
+    "pass": 1
+   },
+   {
+    "quote": "4ケのハンマーで製品の外周方向（Radial）から鍛造（Forging）する塑性加工",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/14",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(13)",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の軽量化・高強度化・コストダウンに貢献するほか、中空化によって付加機能を持たせることも可能です",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多段加工を1工程で行え、製品の軽量化・高強度化・コストダウンに貢献",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "μレベルの製品精度精度を実現した自動車用部品、自動二輪車用部品、 船外機用部品！1日10,000個の製品を作り出します！",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "都筑製作所は、自動車用部品、自動二輪車用部品、 船外機用部品、建設機械用各種油圧機器を主体とした、実に1,000種類を超える製品に対応",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熟練した生産技術と高度な加工装置を組み合わせた20本を超える自動化量産ラインにより、1日10,000個の製品を作り出しています",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品精度は、高精度な加工装置と熟練の技術者が生み出すμレベル(0.001mm)を実現",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "各工程における確実な製品検査により高い品質を約束します",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■1日10,000個の製品を作り出す",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■1,000種類を超える製品に対応",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品制度精度0.001mm",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "異なる材質を摩擦圧接で接合しつつ、歪のない長尺シャフトを実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "シャフトの材料は、鉄・ステンレス鋼・真鍮・銅・アルミ・ハイス鋼・ニッケルクロム鋼・クロムモリブデン鋼・クロム鋼・高炭素クロム軸受鋼・マンガン鋼・クロムモリブデン鋼や特殊な物では、難削材ではニッケル基の超合金、チタン等が使われます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化：アルミ、チタン",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な材質の材料から製品形状に従って削り出しが可能",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "異なる材質を摩擦圧接で接合しつつ、歪のない長尺シャフトを実現",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "加工技術情報についてご案内！中実シャフトの材質・材料素材・加工方法などを紹介",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■車載用モータージェネレーターシャフトの材質",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■削り出しから型物素材まで様々な材質・精度に対応可能",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "シャフトの試作はこちらからご相談いただけます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "小型金型で小ロットでも高いコストパフォーマンス",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "加工メーカーならではの視点で、試作から量産に至る様々な場面でローターシャフトの提案ができます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "pass": 1
+   },
+   {
+    "quote": "当社は「量産を前提とした部品」の開発・設計段階の試作において絶対の自信を持っています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所ではシャフト加工の試作にお応えします",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作開発・難削材加工でお困りの方」「量産での製造コストを改善したい方」はぜひご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部門では仕様の異なる5軸マシニングセンタをラインナップし、高難易度加工も取り組んでいます",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "切削・干渉シミュレーションにより試作加工のスピードアップと量産性への仕様反映を行うことで、量産性を考慮しつつ、更なる高品質への提案を製品開発の段階からさせていただきます",
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "pass": 1
+   },
+   {
+    "quote": "1日で10台から1,000台、10機種以下から200機種を超える部品の多種少量生産に対応しています",
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod2/",
+    "pass": 1
+   },
+   {
+    "quote": "試作のご相談フォーム｜都筑製作所｜自動車関連部品、油圧機器の製造、精密加工",
+    "url": "https://www.tsuzuki-mfg.co.jp/trial-production-form",
+    "pass": 1
+   },
+   {
+    "quote": "「量産」に最適化したコストパフォーマンスの高い試作開発",
+    "url": "https://www.tsuzuki-mfg.co.jp/trial-production-form",
+    "pass": 1
+   },
+   {
+    "quote": "H3ロケット部品の試作（『エアロスペース飯田（AI）』経由）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛部品の試作（『エアロスペース飯田（AI）』経由）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "国内大手重工様 航空機エンジン部品試作／納入",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジアルフォージング製作例（モーターカットモデル、各種試作品展示）",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "小型金型で小ロットでも高いコストパフォーマンス",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "加工メーカーならではの視点で、試作から量産に至る様々な場面でローターシャフトの提案ができます",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "pass": 1
+   },
+   {
+    "quote": "製品を動かしながら成形するため、一般プレス鍛造の金型にあたるハンマーが小さく段取りも容易なことから、小ロットの対応も低価格、短納期で可能になる",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "設計, 試作, 少量, 量産, 組立, 製造",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "「試作開発・難削材加工でお困りの方」「量産での製造コストを改善したい方」はぜひご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "pass": 1
+   },
+   {
+    "quote": "「試作開発・難削材加工でお困りの方」「量産での製造コストを改善したい方」はぜひご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/swaging",
+    "pass": 1
+   },
+   {
+    "quote": "都筑製作所ではシャフトの試作にお応えします",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/14",
+    "pass": 1
+   },
+   {
+    "quote": "「試作開発・難削材加工でお困りの方」「量産での製造コストを改善したい方」はぜひご相談ください",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/14",
+    "pass": 1
+   },
+   {
+    "quote": "当社は様々なモーターに使われるローターシャフトを試作から量産まで",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "加工技術を駆使した緻密な試作検証を実施！量産に向けた適切なご提案をさせていただきます",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙防衛部品について試作加工時点から対応が可能です",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「量産」に適したコストパフォーマンスの高い試作開発も",
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※土･日･祝日、または営業時間外にいただいたメールへのお返事は",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "pass": 1
+   },
+   {
+    "quote": "自動返信メールにて資料ダウンロードURLをお送りいたします",
+    "url": "https://www.tsuzuki-mfg.co.jp/material-for-car-parts-processing",
+    "pass": 1
+   },
+   {
+    "quote": "昨今の自動車EV化の流れに合わせ、当社においてもローターシャフトについてのお問い合わせが大変多くなっています",
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/14",
+    "pass": 1
+   },
+   {
+    "quote": "昨今の自動車EV化の流れに合わせ、当社においてもシャフト軽量化のお問い合わせが大変多くなっています",
+    "url": "https://www.tsuzuki-mfg.co.jp/download-materials-for-radial-forging",
+    "pass": 1
+   },
+   {
+    "quote": "自動返信メールにて資料ダウンロードURLをお送りいたします",
+    "url": "https://www.tsuzuki-mfg.co.jp/download-materials-for-radial-forging",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要・アクセス｜会社情報｜株式会社 都筑製作所会社情報｜株式会社 都筑製作所会社概要・アクセス｜会社情報｜株式会社 都筑製作所 | サイトマップ...㈱都筑製作所 – 企業ガイドながの2027株式会社都筑製作所 事業紹介 都筑製作所 | イプロスものづくり株式会社都筑製作所（長野県）の会社概要・役員 | Compalyze(株)都筑製作所の会社概要 | マイナビ2028 — 会社概要・アクセス 会社概要 ... アクセス 本社 〒389-0681 長野県埴科郡坂城町坂城6649-1 TEL：0268-82-2800 FAX：0268-82-1734 ... 大きいマップで見る（Googleマップ） 株式会社都筑製作所 本社・工場 〒389-0681 長野県埴科郡坂城町坂城6649-1 TEL/ 0268-82-2800 FAX/0268-82-1734 お問い合わせ プライバシーポリシ",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社 都筑製作所 — 株式会社都筑製作所 本社・工場 〒389-0681 長野県埴科郡坂城町坂城6649-1 TEL/ 0268-82-2800 FAX/0268-82-1734 お問い合わせ プライバシーポリシー サイトマップ",
+    "url": "https://www.tsuzuki-mfg.co.jp/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/shaft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/radialforging/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/products/prod3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/idea/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/2035/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/president/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/company/list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/material-for-car-parts-processing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/trial-production-form",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/aviation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/automotive-world-2023",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/swaging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/technology/tech1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/solution/blog/14",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/download-materials-for-radial-forging",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/parts-automobiles.jpg?width=490&height=523&name=parts-automobiles.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/construction-parts.jpg?width=490&height=523&name=construction-parts.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/motors-parts.jpg?width=490&height=523&name=motors-parts.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/one-million-parts.jpg?width=360&height=171&name=one-million-parts.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/cvt-stator-shaft.jpg?width=313&height=226&name=cvt-stator-shaft.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/cvt-stator-shaft-light-vehicles.jpg?width=313&height=226&name=cvt-stator-shaft-light-vehicles.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/front-knuckle-long.jpg?width=313&height=226&name=front-knuckle-long.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/front-knuckle-short.jpg?width=313&height=226&name=front-knuckle-short.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/lower-arm.jpg?width=313&height=226&name=lower-arm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/lower-arm-aluminum.jpg?width=313&height=226&name=lower-arm-aluminum.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hs-fs/hubfs/tsuzuki/common/images/products/prod1/damper-fork.jpg?width=313&height=226&name=damper-fork.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsuzuki-mfg.co.jp/hubfs/tsuzuki/common/images/products/prod1/chart.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2068458/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.izumi-craft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsdpm.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%83%BB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E4%BC%9A%E7%A4%BE%E6%83%85%E5%A0%B1%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E9%83%BD%E7%AD%91%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apanclub.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "都筑製作所 本社・工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tsuzuki-mfg.co.jp/",
+    "https://mono.ipros.com/company/detail/2068458/category/",
+    "https://www.izumi-craft.com/",
+    "https://mono.ipros.com/company/detail/2068458/catalog/",
+    "https://www.ipros.com/company/detail/2068458/category/",
+    "https://www.ipros.com/company/detail/2068458/catalog/",
+    "https://www.tsuzuki-mfg.co.jp/solution2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "都筑製作所 本社・工場 会社概要 事業内容",
+   "results": [
+    "https://www.tsuzuki-mfg.co.jp/company/info/",
+    "https://www.tsuzuki-mfg.co.jp/company/",
+    "https://tsdpm.com/会社概要・アクセス会社情報株式会社-都筑製作所/",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co123/",
+    "https://mono.ipros.com/product/detail/2000369056/",
+    "https://compalyze.co.jp/company/9100001011515",
+    "https://job.mynavi.jp/28/pc/search/corp88250/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "都筑製作所 本社・工場 お問い合わせ メール",
+   "results": [
+    "https://www.tsuzuki-mfg.co.jp/contact/",
+    "https://www.tsuzuki-mfg.co.jp/",
+    "https://www.apanclub.co.jp/contact",
+    "https://www.itoseisakusho.co.jp/contact/",
+    "https://www.daito-mfg.co.jp/contact/",
+    "http://www.ochiai-seisaku.co.jp/contact",
+    "https://iharamfg.co.jp/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 都筑製作所 本社・工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 都筑製作所 本社・工場",
+   "results": [
+    "https://x.com/wand530544/status/2109454130372915334",
+    "https://x.com/BoschJapan",
+    "https://x.com/BoschJapan/status/1775716195242774546",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/tz_yokohama/status/2108439107378799039",
+    "https://x.com/dainichi_pro/status/2126555777318191467",
+    "https://x.com/otaka_ss_mold/status/2077741872454513052"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 都筑製作所 本社・工場",
+   "results": [
+    "https://jp.linkedin.com/company/（株）都筑製作所",
+    "https://jp.linkedin.com/in/正明-宮内-139928134",
+    "https://www.linkedin.com/in/diego-sarabia-654409353",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://za.linkedin.com/in/fatima-missi-22314ab2",
+    "https://it.linkedin.com/in/youssef-siher-aa6a8213b",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 都筑製作所 本社・工場",
+   "results": [
+    "https://www.facebook.com/株式会社都筑製作所-174666092970659/",
+    "https://www.facebook.com/都筑製作所-1080888182016697/",
+    "https://www.facebook.com/pages/中家製作所+本社工場/128308690374450/",
+    "https://www.facebook.com/kitadaiseisakusho/",
+    "https://www.facebook.com/bosch.co.jp/videos/ボッシュ新本社着工から竣工までの変遷-横浜市都筑区のボッシュ新本社は2年を経て2024年9月の竣工しすでに半年以上が経過しました新本社は建築とデザインの両面にお/1790164915254125/",
+    "https://www.facebook.com/bosch.co.jp/posts/横浜市都筑区に本社を移転-ボッシュは横浜市都筑区に建設中の新社屋の完成に伴い2024年5月27日月以降渋谷の拠点より新本社にて業務を開始予定です東京横浜エリアに/443033408088396/",
+    "https://www.facebook.com/seoseisakusyo/photos/1383320768797131/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "都筑製作所 本社・工場 note 社長",
+   "results": [
+    "https://www.tsuzuki-mfg.co.jp/company/president/",
+    "https://www.tsuzuki-mfg.co.jp/company/",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co123/",
+    "https://compalyze.co.jp/company/9100001011515",
+    "https://uchibori-yokohama.co.jp/company/",
+    "https://the-shashi.com/tse/6432/executives/ceo/takeuchi-akio/",
+    "https://www.tsuzuki.co.jp/company/message.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "都筑製作所 本社・工場 X 投稿",
+   "results": [
+    "https://www.tsuzuki-mfg.co.jp/",
+    "https://www.tsuzuki-mfg.co.jp/company/",
+    "https://www.jobs-go.jp/jobs/detail/7288",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co123/",
+    "https://tsuzuki.co.in/ja/company-information/",
+    "https://x.com/fm_tsuzuki/status/2127196456016855220",
+    "https://go-factory.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像12件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式26頁／PDF・画像12件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,982 @@
+{
+ "name": "株式会社イケダ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:25:39.688338+00:00",
+ "official_url": "http://www.kk-ikeda.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "池田 政彦",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒389-0603 長野県埴科郡坂城町大字南条4910-8（テクノさかき工業団地） TEL：0268-82-1700　FAX：0268-82-1701",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械部品切削加工・試作品切削加工・ダイカストの後工程加工",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "label": "環境保全型事業の推進",
+    "value": "総合力を活かし、環境保全型事業を推進し、社会の環境負荷の低減に貢献する。",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "国内大手自動車部品メーカー・国内大手半導体製造装置メーカー・国内航空機部品メーカー・国内大手造船会社・国内医療機器メーカー・国内家電・弱電機メーカー・レーシングパーツメーカー、大学研究所等 ※機密事項案件取扱いのため、具体的企業名は非掲載",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "マグネシウム・FCD・チタンの総削り出し・5軸加工｜長野県坂城町の精密切削 株式会社イケダ",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミはもちろん、チタン・マグネシウム・インコネル・SUS・鉄・鋳物・樹脂など、何でも削ります",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "難削材と呼ばれる材質にも向き合い、様々な削り出しを実現することがイケダの伝統です",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "発火性があり加工業者が限られるマグネシウム、ススが出て刃物が傷みやすい鋳物",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "実用金属で最も軽く、比強度に優れるマグネシウム合金",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステンレス・マグネシウム・鋳物・難削材まで、19の加工例を材質・業界・サイズ・精度・製作期間つきで掲載しています",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工例｜アルミ・ステンレス・マグネシウム・鋳物・チタンの精密切削 株式会社イケダ",
+    "url": "https://www.kk-ikeda.com/examples",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、ステンレス、マグネシウム、鋳物、その他難削材等、多様な素材と加工領域",
+    "url": "https://www.kk-ikeda.com/examples",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム（2）",
+    "url": "https://www.kk-ikeda.com/examples",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム切削加工｜AZ31の総削り出し・試作 株式会社イケダ（長野県坂城町）",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "加工業者が限られるマグネシウム合金の切削を、永年の実績で",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "「マグネシウム合金材」は省力化・軽量化等のメリットが多いため、各業界から需要の大きい素材です",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、永年マグネシウム材の切削加工を手掛け実績を培う中、お客様からも高い評価を頂戴して参りました",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "材料転換や機能性向上に、マグネシウムの切削加工をご検討の際は、是非お問合せください",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウムは、実用金属中最も軽い素材で、地球上で6番目に豊富な金属だと言われています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "今まで鉄などの「重い」金属が利用されていた多くの分野で、部品をマグネシウム加工品に置き換えて軽量化することにより、省エネルギーや事故防止、使用感や安全性の向上などを可能としています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "また、軽い一方で、比強度・比剛性が鉄やアルミニウムより優れているのが、マグネシウムの最大の特徴となります",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "※純マグネシウムの比重：「AZ31が1.78」「AZ91が1.82」",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "これはアルミニウムの2/3、チタンの1/3、鉄の1/4に当たります",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金は、加工硬化率が高い性質を持っています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "携帯電話やデジタルカメラなど、小型家電にマグネシウム合金は最適な材料として使用されています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "振動を嫌うハードディスク・CD・MD等にマグネシウム合金は最適な材料です",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "またマグネシウム合金は、振動吸収性が良いので、自動車のホイールやステアリング等にも使用されています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金は、30〜200MHzの帯域で、90〜110dBの安定したシールド効果を発揮します",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "パソコンやPDPからの電磁波遮断などに、マグネシウム合金は最適です",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金は、「比熱が小さい」「加熱されやすく、冷めやすい」といった性質があります",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "また、マグネシウム合金は、寸法安定性にも優れており、150℃100時間の過熱でも変化量は6×10",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金は、切削抵抗が小さく、機械加工時間を短縮することで動力を節約し、工具寿命を延ばします",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金：1.0 ／ アルミニウム合金：1.8 ／ 銅：6.3",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "当社は難削材と呼ばれる材質にも豊富な実績と長年積み重ねてきた経験と実績を持ち、これまでも多くのお客様にお喜びの声を頂戴して参りました",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "特にマグネシウム加工やFCD削り出しを得意としており、チタン板の研削加工についても20年以上の実績があります",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "またこのほか、アルミはもちろん、インコネル・SUS・鉄・鋳物・樹脂など、何でも削ります！",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "5軸加工・試作",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの試作品や少ロットにも対応します",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機械部品切削加工・試作品切削加工・ダイカストの後工程加工",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/examples",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "自動車やバイクに関しては量産車両の試作も行いますが、レース部品の製作も行っております",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム切削加工｜AZ31の総削り出し・試作 株式会社イケダ（長野県坂城町）",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの試作品や少ロットでの対応も行っており、多岐にわたる業界での実績もあります",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来30年以上、難削材加工・三次元形状加工・試作品等の加工案件を通し、多種多様な業界の製品を手掛けてきました",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "光学製品・半導体製造装置部品・自動車関連部品・ゴルフ製品・設備機器・パソコンきょう体・ロボット関連パーツなど、1個の試作〜数千個の量産対応まで、お客様と共に歩んできた実績があります",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から数千個の量産まで",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "キャリパー・ロボット用部品・医療機器部品など9例",
+    "url": "https://www.kk-ikeda.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社イケダは社会生活環境や生活文化に多大な影響を与え得る企業の皆様に、飽くなき追求により培った最先端技術と絶対にへこたれないマンパワーを駆使して製造した半導体、自動車関連部品、医療機器などの精密開発部品を提供することにより、素晴らしく快適な製品が市場に送り出され、それらを手にしたお客様に幸福感を与える一翼を担うことを使命とします",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "国内大手自動車部品メーカー・国内大手半導体製造装置メーカー・国内航空機部品メーカー・国内大手造船会社・国内医療機器メーカー・国内家電・弱電機メーカー・レーシングパーツメーカー、大学研究所等",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道「坂城I.C.」より約6分",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、自動車、二輪車関連部品及び医療分野の精密機械加工部品の製造",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "自動車やバイクに関しては量産車両の試作も行いますが、レース部品の製作も行っております",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "またマグネシウム合金は、振動吸収性が良いので、自動車のホイールやステアリング等にも使用されています",
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "pass": 1
+   },
+   {
+    "quote": "光学製品・半導体製造装置部品・自動車関連部品・ゴルフ製品・設備機器・パソコンきょう体・ロボット関連パーツなど、1個の試作〜数千個の量産対応まで、お客様と共に歩んできた実績があります",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "イケダでは、食品包装や医療機器包装の利用を前提とした、高い衛生管理体制を整えています",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "金型で様々な形に型抜きをして仕上げる変形袋です",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "奇跡と一体になるロボット——例の高額ロボット上半身が届いたら、歴戦の勇者にしか許されない遊びが待っていた",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "株式会社イケダは社会生活環境や生活文化に多大な影響を与え得る企業の皆様に、飽くなき追求により培った最先端技術と絶対にへこたれないマンパワーを駆使して製造した半導体、自動車関連部品、医療機器などの精密開発部品を提供することにより、素晴らしく快適な製品が市場に送り出され、それらを手にしたお客様に幸福感を与える一翼を担うことを使命とします",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求と期待を的確に理解し、その要求に応えるために工夫・進歩することにより高度な技術力を培い、優れた品質の製品を提供することにより社会に貢献し、品質の改善活動を継続的に行うことにより、さらなる品質向上を実現する",
+    "url": "https://www.kk-ikeda.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "自分が作った製品が、実際のレースや展示会で使われる仕事です",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "自分が作った製品が実際のレースや展示会で使用されるところを目で見ることができ、大変夢のある仕事です",
+    "url": "https://www.kk-ikeda.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "そういった部品を、デザイン・強度・精度を保ち切削していくために、製品の削り出しによる一体化や薄肉へのトライも行います",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に高品質な製品をスピーディに提供していきます",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来30年以上、難削材加工・三次元形状加工・試作品等の加工案件を通し、多種多様な業界の製品を手掛けてきました",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "光学製品・半導体製造装置部品・自動車関連部品・ゴルフ製品・設備機器・パソコンきょう体・ロボット関連パーツなど、1個の試作〜数千個の量産対応まで、お客様と共に歩んできた実績があります",
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "pass": 1
+   },
+   {
+    "quote": "パッケージという製品はお客様の商品の一部である",
+    "url": "https://eikeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "イケダのものづくりの品質は、製品の良さだけでなく、生産システム、設備、提案力、フットワーク、従業員の知恵や心構えにも支えられています",
+    "url": "https://eikeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "イケダは単に製品を包み販売につなげるためのニーズを満足させるだけでなく、消費者にとってより安全で安心できる商品を提供するために、ISO.9001認証を取得しました",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発・生産技術の改善と品質管理の推進に積極的に取り組んでおります",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "また、軟包装衛生協議会の認定工場として、異物混入・衛生管理対策を徹底した衛生的な環境で安全な製品をご提供しています",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "製造工程の各所に検査機を設置し、製品の品質を常に厳しくチェックしています",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "また、随時製品の抜き取り検査を行い、強度や残留臭などについても厳しい確認を怠りません",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "万が一、製品に不具合が発生した場合、お客さまへのご迷惑を最小限にするため、フィルム等の材料投入工程から、作業履歴が追跡できるトレーサビリティを導入しています",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "また、印刷自動欠点画像表示装置は、製品に対するクレームの事前防止を強化しています",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "製品化された品物を抜き取り検査し、強度・残留臭などに関して厳しいチェックが行われます",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "加工された製品は、出荷工程で段ボールなどに梱包されます",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "基板実装・組立｜小ロット・多品種少量対応｜双和電機株式会社FCD削り出し | 株式会社イケダ単品・試作など小ロットの加工が得意 | 株式会社テラダの加工技術 | 8... — 双和電機は、プリント基板の実装・組立を小ロットから対応しています。 年間約4,000機種、平均ロット約20台の多品種少量生産に特化し、SMT・挿入実装など幅広いニーズに対応します。 業界ごとに違う特有の形状・品質等にも実績で応え続け、多品種小ロット製品を数多く手掛けることで培った技術があります。 デザイン性の高い製品から強度にこだわった製品まで、その仕様も様々です。 当社はあらゆるに案件に挑戦します。 テラダは、ありがたいことに日々数多くの単品加工の問い合わせを頂戴しており、それらの多くが1製品1個という最小構成の御注文です。 単品加工のご依頼に対し、安定的な生産を実現する為に、テラダでは独自の生産管理システムを導入",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "FCD削り出し | 株式会社イケダ — 業界ごとに違う特有の形状・品質等にも実績で応え続け、多品種小ロット製品を数多く手掛けることで培った技術があります。 デザイン性の高い製品から強度にこだわった製品まで、その仕様も様々です。 当社はあらゆるに案件に挑戦します。",
+    "url": "https://www.kk-ikeda.com/technical-3",
+    "pass": 3
+   },
+   {
+    "quote": "イケダ株式会社 — 安全・安心なものづくりを追求し、愛ある「i」とイケダ・ブランドで培った強みを生かし、お客さまの満足を実現します。 イケダは透明包装資材の歴史とともに70余年、『時代のニーズに最適なパッケージ』を追求してきました。",
+    "url": "https://eikeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | イケダ株式会社 — イケダではデザインから製版・製袋を本社工場で、印刷からスリットまでを廿日市工場で担っています。 最新機器を導入しつつ、徹底した衛生管理のもと、経験豊富な職人たちの厳しい目と技で、より良いものづくりを心がけています。",
+    "url": "https://eikeda.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社イケダ | 機械工具総合商社 — TOP お問い合わせ 会社案内 代表メッセージ・経営方針 会社概要 事業内容 事業所一覧 設備 製品情報 取扱品目・メーカー 特殊治工具 電着工具 採用情報 © 1999 IKEDA Inc.",
+    "url": "https://www.ikedaco.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イケダ | 会社概要 — 社名 株式会社 イケダ 所在地 大阪府堺市南区土佐屋台1577-1-103 代表取締役 池田 典隆 設立 2023年10月2日設立 登録番号 T5120101068317 取引銀行 りそな銀行 (00101） 泉北支店 (227) 事業内容 電気製品全般 主に空調機器、LED照明、制御機器、太陽光設備、省エネ ...",
+    "url": "https://www.n-ikeda.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イケダ | 機械工具総合商社事業内容 - イケダ産業会社概要｜株式会社イケダ（長野県埴科郡坂城町・テクノさかき工業団... — TOP お問い合わせ 会社案内 代表メッセージ・経営方針 会社概要 事業内容 事業所一覧 設備 製品情報 取扱品目・メーカー 特殊治工具 電着工具 採用情報 © 1999 IKEDA Inc. 土木・建築 快適な住環境や生産現場をプロデュース 生活空間から生産現場において、環境・省エネをキーワードに高機能な商品・サービスを提供しています。 一般建設業 広島県知事許可（般-3）第15267号 機械器具設置工事業 建具工事業 他 株式会社イケダは社会生活環境や生活文化に多大な影響を与え得る企業の皆様に、飽くなき追求により培った最先端技術と絶対にへこたれないマンパワーを駆使して製造した半導体、自動車関連部品、医療機器などの精密開発部品を提供することにより ...",
+    "url": "https://www.ikedaco.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "イケダ｜note イケダ 「血統は言語だ！ 」と謎の主張をしている競馬ファン。 血統とジョッキーのタイプを予想に落とし込むスタイル。 🎯2026年アイビスSDにて三連単46万円越え的中🎯 血統講義、G1予想、今週の注目馬を公開していきます。 ※予想記事は全て無料。",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "イケダの記事一覧｜note（ノート） イケダ 「血統は言語だ！ 」と謎の主張をしている競馬ファン。 血統とジョッキーのタイプを予想に落とし込むスタイル。 🎯2026年アイビスSDにて三連単46万円越え的中🎯 血統講義、G1予想、今週の注目馬を公開していきます。 ※予想記事は全て無料。",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "イケダトモミ｜note イケダトモミ ライター、エディター、大学非常勤講師。 東京大学大学院博士課程修了。 博士（学術）。 イギリス留学時はオーケストラ部と熱気球部所属。 夫はクレイジーおもちゃオタクな小説家。",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【🎯３連単４６万円越え大的中🎯】アイビスSD回顧",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【豪華メンバーでも冷静な取捨選択を】JAPAN CUP2026予想 （マイルCS馬単🎯）",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【エルデナリの取捨選択がカギ】マイルCS 予想",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【重馬場巧者重視と有力馬混戦の取捨選択】エリザベス女王杯予想",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "私が競馬を好きになった理由を考察してみる。",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【ロブチェンは三冠を取れる】菊花賞予想（先週10万越え的中🎯）",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【良馬場想定、内枠信仰は罠】凱旋門賞２０２６予想",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【荒れた中山馬場研究の集大成】スプリンターズステークス徹底予想‼️",
+    "url": "https://note.com/family_line1",
+    "pass": 3
+   },
+   {
+    "quote": "【🎯３連単４６万円越え大的中🎯】アイビスSD回顧",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【豪華メンバーでも冷静な取捨選択を】JAPAN CUP2026予想 （マイルCS馬単🎯）",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【エルデナリの取捨選択がカギ】マイルCS 予想",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【重馬場巧者重視と有力馬混戦の取捨選択】エリザベス女王杯予想",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "私が競馬を好きになった理由を考察してみる。",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【ロブチェンは三冠を取れる】菊花賞予想（先週10万越え的中🎯）",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【良馬場想定、内枠信仰は罠】凱旋門賞２０２６予想",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "【荒れた中山馬場研究の集大成】スプリンターズステークス徹底予想‼️",
+    "url": "https://note.com/family_line1/all",
+    "pass": 3
+   },
+   {
+    "quote": "6万円の使い方——夫の趣味を「なぜ許せるんですか？」と聞かれて考えたこと",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "ダイアクロン司令官・ケイカさんが語る、基地遊びとシルバニアファミリーの共通点（オタクの人に聞いてみよ！ 第2回）",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "嵐のコンサートの裏で、たった一人に会いに行く",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "水鉄砲BBQ主宰・FTSさんが語る、焚き火を極める楽しさと、肉をふるまう喜び（オタクの人に聞いてみよ！ 第1回）",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "やっぱり、寝かしつけはできるようにならなかった",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "拝啓 サンタクロース様——サンタ代行の秘密を娘に明かした日",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   },
+   {
+    "quote": "隕石 [名詞] 持て余すほど大きな玩具を他人の自宅に送りつけること",
+    "url": "https://note.com/tomomiikeda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "イケダ (@TUKIAGE_) / X Mention Follow PostsPosts RepliesReplies RepostsReposts MediaMedia イケダ @TUKIAGE_ Nov 22",
+    "url": "https://x.com/TUKIAGE_",
+    "pass": 3
+   },
+   {
+    "quote": "イケダ (@souvenir878) / X 池田 聡、初の写真集 『虹の欠片が刺さったままで』 おかげさまで発売から半年で、 700部のうち562冊が、 皆さまの元へ旅立ちました。 残り138冊。 まだ手に取っていない方にも、 届いてくれたら嬉しいです。 よろしくお願いします！ ご購入は↓のリンクから",
+    "url": "https://x.com/souvenir878",
+    "pass": 3
+   },
+   {
+    "quote": "イケダ (@TUKIAGE_) / X 【投稿告知】 【激ムズ】うろ覚えの鼻歌でボカロ曲を当てるクイズ を投稿しました！ ！！！ 歌い手なら”うろ覚えの超適当な鼻歌”でも なんのボカロ曲か当てるはず‼‼‼ 今までの知識をここに集約させるぞ👓👃🎶 #せいだん",
+    "url": "https://x.com/TUKIAGE_",
+    "pass": 3
+   },
+   {
+    "quote": "イケダ (@souvenir878) / X 夜中に起きて、この投稿を見て嬉しくて目が覚めました。 おちゅりさんありがとうございます！ 精一杯生きるのって本当に難しいけど、写真は人生を写すから、そこに真摯に向き合っていきたいと、いつも願っています。",
+    "url": "https://x.com/souvenir878",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by イケダ (@ikeda7347) / X \\7種類のアイスからランダムで無料券がもらえるチャンス♪／ 【応募方法】 ① @ akiko_lawson をフォロー ② この投稿をリポスト ③ ↓の画像をクリック。",
+    "url": "https://x.com/ikeda7347/reposts",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Daisaku Ikeda - Facebook株式会社イケダ照明 / Ikeda Lighting | Tokorozawa-shi Saitama株式会社 イケダ工務店 - FacebookIkeda Seiji - Facebook株式会社 イケダコーポレーション | Osaka Osaka無垢杢工房 株式会社イケダ | Utsunomiya-shi Tochigi Nov 6, 2026 · In 1971, Daisaku Ikeda wrote a poem honoring mothers who dedicate their lives to the happiness and peace of those around them—a tribute born from his own deep gratitude for his mother. Dec 16, 2025 ",
+    "url": "https://www.facebook.com/daisakuikeda.official/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イケダ照明 / Ikeda Lighting | Tokorozawa-shi Saitama株式会社 イケダ工務店 - FacebookIkeda Seiji - Facebook株式会社 イケダコーポレーション | Osaka Osaka無垢杢工房 株式会社イケダ | Utsunomiya-shi Tochigi Dec 16, 2025 · 株式会社イケダ照明 / Ikeda Lighting is at 株式会社イケダ照明 / Ikeda Lighting. Filotto 《 KOSO Table 》 イタリア トスカーナ生まれのFilottoは、 色彩豊かで遊び心溢れる照明です。 ユーモアを凝縮させたデザインは、 空間を明るく楽しい表情に変えてくれます。 Feb 27, 2025 · イケダ工務店の建築はいくつものケーススタディを経 て現代の暮らしとお客様の暮らしを最適",
+    "url": "https://www.facebook.com/IkedaLighting/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イケダ工務店 - FacebookIkeda Seiji - Facebook株式会社 イケダコーポレーション | Osaka Osaka無垢杢工房 株式会社イケダ | Utsunomiya-shi Tochigi Feb 27, 2025 · イケダ工務店の建築はいくつものケーススタディを経 て現代の暮らしとお客様の暮らしを最適なカタチで共 存させ木造ならではの木の質感を最大限活かした人の 心に響く建築です。 Nov 11, 2026 · 【池田農園新米発売のご案内（3）】 三男悠人が単身愛媛の実家に移り住んで13回目の米 作りとなりました。 土壌にも一切化学物質のない完全無農薬・無化学肥料 のお米です。 是非安全そして滋養の高いお米で口養生に役立てて頂 ければと思います。 2026年も、共に。 今年もイケダコーポレーションは、素材・思想・現場 をつなぐ存在として挑戦を続けます",
+    "url": "https://www.facebook.com/ikeda.koumuten.cojp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イケダコーポレーション | Osaka Osaka 2026年も、共に。 今年もイケダコーポレーションは、素材・思想・現場 をつなぐ存在として挑戦を続けます。 さまざまな企画の場で、皆さまとお会いできることを 楽しみにしております。 どうぞ、乞うご期待ください。",
+    "url": "https://www.facebook.com/ikeco.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kk-ikeda.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/examples",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/technical/magnesium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/technical/strengths",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-ikeda.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.el-okamoto.co.jp/tech20251021/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikeda.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikeda.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikedaco.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/family_line1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/family_line1/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomomiikeda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TUKIAGE_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/souvenir878",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daisakuikeda.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IkedaLighting/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikeda.koumuten.cojp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikeco.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TUKIAGE_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/souvenir878",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ikeda7347/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イケダ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.el-okamoto.co.jp/tech20251021/",
+    "https://www.sowa-denki.co.jp/service/mounting/",
+    "https://www.kk-ikeda.com/technical-3",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kouno-ss.com/small-lot/",
+    "https://terada-lathing.jp/technique/technique_challenge_01.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イケダ 会社概要 事業内容",
+   "results": [
+    "https://eikeda.jp/",
+    "https://eikeda.jp/business/",
+    "https://www.ikedaco.jp/company/",
+    "https://www.n-ikeda.com/company.html",
+    "https://www.ikedaco.jp/",
+    "https://www.kk-ikeda.com/company",
+    "https://www.ikeda21thc.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イケダ お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com イケダ",
+   "results": [
+    "https://note.com/family_line1",
+    "https://note.com/s_ikeda",
+    "https://note.com/family_line1/all",
+    "https://note.com/tomomiikeda",
+    "https://note.com/ikedaikemi",
+    "https://tales.note.com/rira_ikeda/w2kmafeyrsa4z/episodes/exzo88d9ijxw0",
+    "https://note.com/ikeda_nantokanda/n/n218338c81b61"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com イケダ",
+   "results": [
+    "https://x.com/TUKIAGE_",
+    "https://x.com/souvenir878",
+    "https://x.com/sikeda23",
+    "https://x.com/iKeda_music_",
+    "https://x.com/ikeda_0121",
+    "https://x.com/IHayato",
+    "https://x.com/ikeda2ug"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com イケダ",
+   "results": [
+    "https://www.linkedin.com/company/ikedagroup",
+    "https://sg.linkedin.com/company/ikedagroup",
+    "https://jp.linkedin.com/in/hideakiikeda1980",
+    "https://jp.linkedin.com/in/英樹-池田-61193a271",
+    "https://in.linkedin.com/company/finkeda",
+    "https://kz.linkedin.com/in/hiroshi-ikeda-a2a32069",
+    "https://www.linkedin.com/company/ikeda-corp-of-america"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com イケダ",
+   "results": [
+    "https://www.facebook.com/daisakuikeda.official/",
+    "https://www.facebook.com/IkedaLighting/",
+    "https://www.facebook.com/ikeda.koumuten.cojp/",
+    "https://www.facebook.com/ikeco.jp/",
+    "https://www.facebook.com/mukumokukoubou/",
+    "https://www.facebook.com/people/RS-IKEDA/100027943046655/",
+    "https://www.facebook.com/ikeda.seiji/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イケダ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/s_ikeda",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イケダ X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/イケダ/",
+    "https://x.com/TUKIAGE_",
+    "https://x.com/souvenir878",
+    "https://x.com/ikeda7347/reposts",
+    "https://x.com/ikeda_ai5h/status/2127219839244853568",
+    "https://x.com/plusumeda_ikeda/status/2111100175074947581",
+    "https://x.com/mitch_ikeda/status/2097211155785875628"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部18頁・検索9回）"
+ }
+}

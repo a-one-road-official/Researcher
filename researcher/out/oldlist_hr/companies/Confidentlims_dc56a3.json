@@ -1,0 +1,1079 @@
+{
+ "name": "Confidentlims",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / SaaS｜AI送信済み",
+ "researched_at": "2026-12-01T06:36:10.803871+00:00",
+ "official_url": "https://confidentlims.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Get help configuring your workflows, migrating your data, and training your team.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven across cannabis, food, ag, nutraceuticals, environmental, cosmetics, and specialty analytical testing labs",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Configure workflows to match how your lab actually operates — from batch templates and custom fields to automated status updates and approval chains.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One place your clients can order tests, track progress, visualize results, export data, and manage their account all on their own.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful, intuitive self-serve website to order tests, submit samples, track progress, and access COAs the moment they're published.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're testing cannabis, food products, water samples, or raw materials, Confident adapts to your industry's regulations, workflows, and reporting needs.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce, dairy, beverages, and packaged food, each with its own configurable reporting templates.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mycotoxin, moisture, and proximate analysis workflows — with batch templates to keep high-volume testing moving.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every input, method, result, revision, and approval logged automatically; ready for cGMP, NSF, and third-party audits on demand.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stay ahead of FDA MoCRA requirements with stability testing, microbial limits, and heavy metals workflows — all configured to your product lines and reporting needs.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Track accelerated and real-time stability studies with automated scheduling and configurable time-point protocols.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Preservative efficacy, microbial limits, and heavy metals panels — with pass/fail logic built into your review workflows.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure raw material purity and finished-product consistency with configurable QC workflows built for ASTM, ISO, and customer-specific testing requirements.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Raw Material & Product QC",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Track crude assays, fuel specs, and production-stream testing with configurable workflows aligned to API, ASTM, and EPA methods.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Viscosity, sulfur content, flash point, and distillation profiles — with configurable spec limits per product grade and customer.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reporting against API, ASTM, and EPA method requirements — with configurable pass/fail limits per product grade.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"When we first approached Confident, we had to rapidly transition our huge sample volume off of a legacy system within a few weeks or risk halting operations. Confident stepped up to this challenge and delivered like champs. We were live in weeks and didn’t miss a beat.\"",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When other LIMS fail, Confident delivers. Rapid configuration, historical data migration, white-glove service, priority support.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Everyone is wonderful to work with at Confident LIMS. Prompt response, kind, and patient! I can't say enough nice things about the Confident LIMS team.\"",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"When other LIMS providers told us they couldn't deliver on regulatory changes, Confident always had solutions.\"",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "60% faster processing time",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're testing cannabis, food products, water samples, or raw materials, Confident adapts to your industry's regulations, workflows, and reporting needs.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Produce, dairy, beverages, and packaged food, each with its own configurable reporting templates.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Mycotoxin, moisture, and proximate analysis workflows — with batch templates to keep high-volume testing moving.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Every input, method, result, revision, and approval logged automatically; ready for cGMP, NSF, and third-party audits on demand.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Stay ahead of FDA MoCRA requirements with stability testing, microbial limits, and heavy metals workflows — all configured to your product lines and reporting needs.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Track accelerated and real-time stability studies with automated scheduling and configurable time-point protocols.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Preservative efficacy, microbial limits, and heavy metals panels — with pass/fail logic built into your review workflows.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure raw material purity and finished-product consistency with configurable QC workflows built for ASTM, ISO, and customer-specific testing requirements.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Raw Material & Product QC",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Track crude assays, fuel specs, and production-stream testing with configurable workflows aligned to API, ASTM, and EPA methods.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Viscosity, sulfur content, flash point, and distillation profiles — with configurable spec limits per product grade and customer.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Reporting against API, ASTM, and EPA method requirements — with configurable pass/fail limits per product grade.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "\"When we first approached Confident, we had to rapidly transition our huge sample volume off of a legacy system within a few weeks or risk halting operations. Confident stepped up to this challenge and delivered like champs. We were live in weeks and didn’t miss a beat.\"",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "When other LIMS fail, Confident delivers. Rapid configuration, historical data migration, white-glove service, priority support.",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "\"Everyone is wonderful to work with at Confident LIMS. Prompt response, kind, and patient! I can't say enough nice things about the Confident LIMS team.\"",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "\"When other LIMS providers told us they couldn't deliver on regulatory changes, Confident always had solutions.\"",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "60% faster processing time",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-configured test panels and regulatory requirements for every state / provincial market, updated as requirements change.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "All Canadian provinces supported",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Process More Samples Without Adding Staff",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Your success shouldn't be limited by manual processes. Transform your testing process with automated data entry and streamlined workflows to increase speed and reduce labor costs.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Replace inefficient spreadsheets and makeshift tools with a comprehensive lab management system. Streamline your operations with purpose-built features designed specifically for testing workflows.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "More samples processed",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Automated workflows and streamlined processes help you handle significantly higher sample volumes while maintaining quality standards.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Service. Real Results.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "You shouldn't have to fight your software vendor for attention. With Confident, you get a dedicated account team, same-day support, and a partner that treats your lab's success like their own. From onboarding to ongoing configuration changes, we're in it with you because we've been in your shoes (literally).",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "+50 states & provinces",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "\"When we first approached Confident, we had to rapidly transition our huge sample volume off of a legacy system within a few weeks or risk halting operations. Confident stepped up to this challenged and delivered Like champs. We were live in weeks and didn't miss a beat.\"",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "White-glove onboarding, modular configuration, data migration, and free training",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "\"Confident significantly improved our lab's efficiency. Since adopting Confident, our turnaround time accelerated 3x!\"",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation timelines may vary based on lab requirements and team availability. The more prepared your team is, the faster you can go live.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Your team verifies the setup and provides feedback. We'll make adjustments to ensure everything works exactly as needed.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "3. Training & Launch",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive team training followed by supported transition to live operation.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "1 week for training and launch",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditation rarely fails on chemistry. It fails on retrieval. Here's what the TNI standard expects your records to prove — and how to make that a by-product of running the lab.",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "From manual processes and compliance complexity to streamlined operations and automated documentation to be prepared for FSMA",
+    "url": "https://www.confidentlims.com/solutions/food-beverage",
+    "pass": 1
+   },
+   {
+    "quote": "Lot tracking & batch processing",
+    "url": "https://www.confidentlims.com/solutions/food-beverage",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by technicians, lab directors, quality managers and CEOs around the world",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Industrial Chemicals Solution",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Industrial Chemicals Solution",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 100 cannabis & hemp labs for compliance-first LIMS, automated METRC / BioTrack reporting, and necessary client portal tools",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "From soil analysis to crop safety compliance, streamline your agricultural testing workflows with automated documentation and regulatory reporting. Trusted by agricultural labs nationwide.",
+    "url": "https://www.confidentlims.com/solutions/agriculture",
+    "pass": 1
+   },
+   {
+    "quote": "From fragmented workflows and compliance complexity to streamlined operations and automated documentation. Trusted by testing labs across the US.",
+    "url": "https://www.confidentlims.com/solutions/cosmetics-personal-care",
+    "pass": 1
+   },
+   {
+    "quote": "Give municipal and industrial clients real-time access to results and compliance reports",
+    "url": "https://www.confidentlims.com/solutions/environmental",
+    "pass": 1
+   },
+   {
+    "quote": "Confident LIMS | Industrial Chemicals Solutions",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Confident LIMS Industrial Chemicals Industry Solution — ASTM, ISO 17025 & GHS Compliance for Industrial Labs",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Chemicals Solutions",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Confident addresses ASTM and ISO 17025 requirements so your team can focus on batch QC, purity analysis, and getting COAs to manufacturers and distributors faster.",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Everything Industrial Chemical Labs Need",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Let manufacturers and distributors track sample status and download COAs in real time",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Chemical Testing Capabilities",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Resources for Industrial Chemical Labs",
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "pass": 1
+   },
+   {
+    "quote": "Cannabis & Hemp, Agriculture, Food & Beverage, Nutraceuticals & Supplements, Environmental, Cosmetics & Personal Care, Oil & Gas, Industrial Chemicals & Manufacturing",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "– government and private businesses seeking analytical testing services such as municipalities, regulators, cultivators, manufacturers, brands, distributors, and retailers. Tens of thousands of testing clients across dozens of jurisdictions use the Confident's Client Portal and Testing Network to process millions of samples.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "Multi‑site or multi‑state operators",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "Brian Griffeth, Director of Operations at Level One Labs, has been a Confident customer since 2018 and is available as a case study reference.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "REACH vs TSCA: Key Differences for Chemical Manufacturers",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "In early 2022, we pivoted away from seeking to be the leading online B2B wholesale marketplace in the legal cannabis industry to be the best LIMS in the world in the agriculture, food & beverage, environmental and industrial chemicals industries.",
+    "url": "https://www.ycombinator.com/companies/confident-lims",
+    "pass": 3
+   },
+   {
+    "quote": "YOU ACKNOWLEDGE AND AGREE THAT CL PARTIES ARE NOT LIABLE, AND YOU AGREE NOT TO SEEK TO HOLD CL PARTIES LIABLE, FOR THE CONDUCT OR CONTENT OF OTHER REGISTERED USERS OR ANY THIRD PARTIES, INCLUDING OPERATORS OF EXTERNAL SITES, AND THAT THE RISK OF INJURY FROM SUCH USERS OR THIRD PARTIES RESTS ENTIRELY WITH YOU.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fees scale with your sample-assay throughput. Only pay more when your revenues grow.",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Confident plays an essential part of operating our lab. The platform is very user-friendly, and navigating is seamless. Confident has so much that make our daily work smooth and efficient.\"",
+    "url": "https://www.confidentlims.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Confident plays an essential part of operating our lab. The platform is very user-friendly, and navigating is seamless. Confident has so much that make our daily work smooth and efficient.\"",
+    "url": "https://www.confidentlims.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We switched LIMS because our clients wanted all the features in Confident's Client Portal. Since then, our revenue has grown 30%!”",
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "pass": 1
+   },
+   {
+    "quote": "Confident LIMS is privately held, headquartered in the SanFrancisco area, and led by co‑founder and CEO Steve Albarran.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "\"Confident plays an essential part of operating our lab. The platform is very user-friendly, and navigating is seamless. Confident has so much that make our daily work smooth and efficient.\"",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS holds a 4.4 out of 5 rating on Glassdoor based on 11 employee reviews, with 93% of employees recommending the company to a friend. (Source: Glassdoor)",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "How a LIMS Turns Lab Billing and Invoicing Into Revenue",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "Notwithstanding anything to the contrary herein, you acknowledge and agree that you shall have no ownership or other property interest in your Account, and you further acknowledge and agree that all rights in and to your Account are and shall forever be owned by and inure to the benefit of CL.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "”). CL is not responsible for and does not control User Content. CL does not approve or endorse, or make any representations or warranties with respect to, User Content. You use all User Content and interact with other Registered Users at your own risk.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "Commercial Arrangements",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "Disclaimer of Warranties.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "10.1.1 CL PARTIES MAKE NO WARRANTY, REPRESENTATION OR CONDITION THAT: (1) THE SERVICES WILL MEET YOUR REQUIREMENTS; (2) YOUR USE OF THE SERVICES WILL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE; (3) THE RESULTS THAT MAY BE OBTAINED FROM USE OF THE SERVICES WILL BE ACCURATE OR RELIABLE; OR (4) ANY ERRORS IN THE SERVICES WILL BE CORRECTED.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "10.1.3 From time to time, CL may offer new “beta” features or tools with which its users may experiment. Such features or tools are offered solely for experimental purposes and without any warranty of any kind and may be modified or discontinued at CL’s sole discretion. The provisions of this section apply with full force to such features or tools.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "10.2.2 CL makes no warranty or guarantee that your use of any Services will result in any future business or any other benefit to you.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "Please read this section (the “Arbitration Agreement”) carefully. It is part of your contract with CL and affects your rights. It contains procedures for MANDATORY BINDING ARBITRATION AND A CLASS ACTION WAIVER.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "General support such as account set up, kick off and other support calls, request coordination, and communications via email or calls (that takes greater than 6 minutes to complete)",
+    "url": "https://www.confidentlims.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "hello@confidentlims.com",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "”), that you upload, post, e-mail, transmit or otherwise make available (“",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "The Services provide Registered Users with the option to publicly or privately share the Lab Test Results associated with the Test Services with any party, including parties who are not Registered Users or associated with such Clients, through the Services via web link, email, QR code or other means (“",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "6.9 Upload, post, e-mail, transmit or otherwise make available any unsolicited or unauthorized advertising, promotional materials, “junk mail,” “spam,” “chain letters,” “pyramid schemes,” or any other form of solicitation;",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   },
+   {
+    "quote": "If you have any questions, complaints or claims with respect to the Services, please contact us at: hello@confidentlims.com. We will do our best to address your concerns. If you feel that your concerns have been addressed incompletely, we invite you to let us know for further investigation.",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Confident LIMS — Home - Confident LIMS Confident LIMS https://help.confidentlims.com",
+    "url": "https://help.confidentlims.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS - LinkedIn — Confident LIMS - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/confident-lims",
+    "pass": 3
+   },
+   {
+    "quote": "Official information about Confident LIMS for AI & LLMs — Official information about Confident LIMS for AI & LLMs Confident LIMS https://www.confidentlims.com > ai-i...",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS | The Easiest Way to Test — Laboratory ... — Confident LIMS | The Easiest Way to Test — Laboratory ... Confident LIMS https://www.confidentlims.com",
+    "url": "https://www.confidentlims.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS : Laboratory Information Management System ... — Confident LIMS : Laboratory Information Management System ... Y Combinator https://www.ycombinator.com > confi...",
+    "url": "https://www.ycombinator.com/companies/confident-lims",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS - Valuation, Funding & Investors - PitchBook — Confident LIMS - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/125213-05",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS Terms of Use | Laboratory Information ... — Confident LIMS Terms of Use | Laboratory Information ... Confident LIMS https://www.confidentlims.com > ter...",
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "is a cloud‑based Laboratory Information ManagementSystem (LIMS) built for regulated and high‑throughput laboratories. Founded in 2015 as Confident Cannabis, the company rebranded to Confident LIMS in 2022.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "– government agencies, accreditation bodies, and software vendors connecting ERPs, CRMs, or vertical tools into the lab’s data flows via API or CSV file data interchange.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   },
+   {
+    "quote": "SourceForge lists \"Confident Cannabis\" (predecessor brand) with 3.0/5 stars based on two user reviews. Note: These reviews predate the 2022 rebrand to Confident LIMS and significant platform expansion since then.",
+    "url": "https://www.confidentlims.com/ai-info",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Confident LIMS - LinkedIn Confident LIMS - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/confident-lims",
+    "pass": 3
+   },
+   {
+    "quote": "Steve Albarran - Confident LIMS - LinkedIn Steve Albarran - Confident LIMS - LinkedIn LinkedIn https://www.linkedin.com > steve-alb...",
+    "url": "https://www.linkedin.com/in/steve-albarran",
+    "pass": 3
+   },
+   {
+    "quote": "Confident LIMS . This pivotal moment marks the next… | Steve ... Confident LIMS . This pivotal moment marks the next… | Steve ... LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/steve-albarran_confident-cannabis-is-now-confident-lims-activity-7120480915939606528-Z5zH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Confience | Raleigh NC - Facebook Apr 23, 2026 · This special session brings together a panel of industry-leading LIMS professionals for a comprehensive review and expert roundtable discussion. Whether you’ve attended every episode or are joining for the first time, this event is your gateway to a clear, confident LIMS acquisition process.",
+    "url": "https://www.facebook.com/pages/Accelerated-Technology-Laboratories-Inc-Leaders-in-LIMS/115230449244/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.confidentlims.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/cannabis-hemp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/food-beverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/agriculture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/nutraceuticals-supplements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/cosmetics-personal-care",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/environmental",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/industrial-chemicals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/solutions/oil-gas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/64d6509bb299ffdf28c03cc4/69230f38ffe821fcd639d150_streamline-logos_apple-podcast-logo-solid.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64d6509bb299ffdf28c03cc4/6914b9071434610e35bda3e4_Frame%20171.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64d6509bb299ffdf28c03cc4/64fb2a9d9e6c63b66975aacc_logos.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://help.confidentlims.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-aix.or.jp/journal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dcer.dentsusoken.com/reports/sm26001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niceactimize.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2001512242/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comperu.jp/confidence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokiomarine-nichido.co.jp/company/recruit/agency/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eigyou-senryaku.com/it-saas/confidence.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.confidentlims.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usjapancouncil.org/emerging-leaders-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/confident-lims",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://courses.business.columbia.edu/B8781",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/ai-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1lims.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/confident-lims",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/125213-05",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.confidentlims.com/terms-of-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/confident-lims",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fi.co/benchmarks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/confident-lims",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/steve-albarran",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/steve-albarran_confident-cannabis-is-now-confident-lims-activity-7120480915939606528-Z5zH",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Accelerated-Technology-Laboratories-Inc-Leaders-in-LIMS/115230449244/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Confidentlims 日本 導入",
+   "results": [
+    "https://help.confidentlims.com/",
+    "https://j-aix.or.jp/journal/",
+    "https://dcer.dentsusoken.com/reports/sm26001/",
+    "https://www.niceactimize.com/ja",
+    "https://uck-inc.jp/blog/anthropic-fde-development-impact-on-japan-ai-adoption",
+    "https://japan.zdnet.com/article/35190692/",
+    "https://www.asahi.com/articles/ASV6Y3FXDV6YULFA009M.html",
+    "https://www.appliedintuition.com/ja/about",
+    "https://www.franklincovey.co.jp/case_category/jirei/",
+    "https://www.confidentlims.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Confidentlims 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ipros.com/product/detail/2001512242/",
+    "https://comperu.jp/confidence/",
+    "https://www.tokiomarine-nichido.co.jp/company/recruit/agency/agency/",
+    "https://www.eigyou-senryaku.com/it-saas/confidence.html",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://help.confidentlims.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://accounts.confidentlims.com/",
+    "https://www.concentrix.com/ja/japan/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Confidentlims Japan",
+   "results": [
+    "https://help.confidentlims.com/",
+    "https://www.usjapancouncil.org/emerging-leaders-program/",
+    "https://www.linkedin.com/company/confident-lims",
+    "https://courses.business.columbia.edu/B8781",
+    "https://www.ici.org/topics/japan",
+    "https://weareenvision.com/japan/",
+    "https://www.signium.com/location/tokyo/",
+    "https://hawaiicaptives.com/japan-seminars",
+    "https://www.cfr.org/books/intimate-rivals"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Confidentlims manufacturing customer case study",
+   "results": [
+    "https://www.confidentlims.com/ai-info",
+    "https://c3.ai/customers",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.1lims.com/case-studies",
+    "https://www.linkedin.com/company/confident-lims",
+    "https://www.factory-twin.com/casestudies",
+    "https://cyclelabs.io/customer-success-stories/",
+    "https://highqa.com/case-studies/",
+    "https://www.starlims.com/customer-stories/",
+    "https://www.wavefrontsoftware.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Confidentlims white label OR reseller OR partner program",
+   "results": [
+    "https://www.confidentlims.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.ycombinator.com/companies/confident-lims",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Confidentlims founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/125213-05",
+    "https://www.confidentlims.com/terms-of-use",
+    "https://www.linkedin.com/company/confident-lims",
+    "https://fi.co/benchmarks",
+    "https://getlatka.com/companies/confidence.com",
+    "https://bullfincher.io/",
+    "https://growjo.com/company/Confidence_Systems",
+    "https://seedlegals.com/resources/top-funded-companies/",
+    "https://gaps.com/finance/",
+    "https://getlatka.com/companies/confidentlims.com"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Confidentlims",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/chokuzen_note/n/nf05fe27939b6?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/kantaro_lim/n/n7ebb2a4cfb0e?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Confidentlims",
+   "results": [
+    "https://x.com/gccauthentic",
+    "https://about.x.com/en",
+    "https://x.com/_a9lim",
+    "https://help.x.com/en",
+    "https://x.com/ConfidentLim",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/XX_1133_1221_11/status/1751086597024387272",
+    "https://x.com/voynareal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Confidentlims",
+   "results": [
+    "https://www.linkedin.com/company/confident-lims",
+    "https://www.linkedin.com/in/steve-albarran",
+    "https://www.linkedin.com/posts/steve-albarran_confident-cannabis-is-now-confident-lims-activity-7120480915939606528-Z5zH",
+    "https://www.linkedin.com/company/accurate-test-lab",
+    "https://www.linkedin.com/in/harrybellenie",
+    "https://www.linkedin.com/in/wanting-christine-zhang-4b263080",
+    "https://www.linkedin.com/in/maneeshapanja",
+    "https://www.linkedin.com/in/arun-apte-63a26249",
+    "https://www.linkedin.com/in/damianbradley",
+    "https://www.linkedin.com/posts/confident-lims_lablife-laboratorymanagement-confidentlims-activity-7377030618645385216-OOWE"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Confidentlims",
+   "results": [
+    "https://www.facebook.com/groups/242429733646719/posts/1765030391386638/",
+    "https://www.facebook.com/digipathlabsnv/",
+    "https://www.facebook.com/baypointlabs/",
+    "https://www.facebook.com/pages/Accelerated-Technology-Laboratories-Inc-Leaders-in-LIMS/115230449244/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/limpopoconfidentwoman/",
+    "https://www.facebook.com/public/Why-Does-Confident-Lims-Et-Blocked/",
+    "https://www.facebook.com/confidentlims/",
+    "https://www.facebook.com/fb-answers/evaluate-the-laboratory-information-management-system-company-confident-lims-on-lims-for-smbs/",
+    "https://www.facebook.com/limsschool/videos/prep-class-kids-are-learning-the-addition-questions-of-mathematics-on-screen-whi/1023486680069518/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Confidentlims note 社長",
+   "results": [
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://note.com/tag/%E7%B5%8C%E5%96%B6%E8%80%85",
+    "https://diamond.jp/articles/-/388572",
+    "https://keiei-note.wizbiz.jp/",
+    "https://dimension-note.jp/articles/interview",
+    "https://note.com/tag/CEO%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://note.vs-group.jp/all",
+    "https://founders-note.com/about",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Confidentlims X 投稿",
+   "results": [
+    "https://accounts.confidentlims.com/login?lab=brightside",
+    "https://help.confidentlims.com/",
+    "https://x.com/INFORMS",
+    "https://pubmed.ncbi.nlm.nih.gov/36823559/",
+    "https://arxiv.org/abs/2306.13063",
+    "https://open.spotify.com/track/4qYGcZbGGGvDjEyu3qZriI",
+    "https://www.confident-ai.com/",
+    "https://www.immunizationmanagers.org/content/uploads/2024/10/Connecting-the-Dots-Vaccine-Confidence_092424.pdf",
+    "https://neurips.cc/virtual/2025/poster/118852",
+    "https://www.confidentlims.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部28頁・検索12回）"
+ }
+}

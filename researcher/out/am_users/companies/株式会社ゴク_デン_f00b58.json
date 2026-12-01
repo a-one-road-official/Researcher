@@ -1,0 +1,1356 @@
+{
+ "name": "株式会社ゴク・デン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:04:22.732919+00:00",
+ "official_url": "http://www.gok-den.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社／工場",
+    "value": "〒812-0892 福岡市博多区東那珂2丁目19番39号 TEL:092-431-3470(代)　FAX:092-413-0444",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 御供田 清",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種プラスチック総合試作製作・NC精密機械加工・各種試作モデル製作、デザイン、設計 大手、各社メーカーの新商品開発において、設計・デザイン・試作・量産までをトータルにサポートする仕事です。 車部品・家電製品・OA機器・通信機器等々の開発・企画・設計まで行い、樹脂・金属等で試作品を製作いたします。",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社ゴクデン GOKDEN | 工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密 加工・真空注型品",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、簡易金型、真空注型などによる試作品製作、企画・デザイン・設計の開発から量産まで“ものづくり”に関するご相談に幅広く対応！製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や微細な製品の成形には精度の高い金型が必要です",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "光学50倍相当「±0.1μｍ」の超高精度、且つ非接触で製品等の寸法精度を正確に測定可能となりました",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や自動車部品、電子部品、医療部品等、高精度・高精密な加工技術の要求にお応えし、徹底した品質管理体制のもと、安心・安全・高品質な製品を提供します",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現行製品の問題点・改善点の抽出を起点に、より良い試作の創出に努め、続く製品化に向けた流れをしっかりサポートしていきます",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜樹脂その他特殊材加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や自動車部品、電子部品、医療部品等、高精度・高精密な加工技術の要求にお応えし、徹底した品質管理体制のもと、安心・安全・高品質な製品を提供させていただいております",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企業概要｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "1979年（昭和54年）から試作業一筋に務めてきた御供田を代表に、1992年（平成4年）に設立され、現在では車用部品や家電製品、OA機器、通信機器、医療機器などの開発から、企画、設計に至る幅広い業務に従事",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計・製品設計・金型設計2社",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜事業理念・代表あいさつ｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "近年、先端産業における製品開発のサイクルの短縮化が進む一方、お客様からのニーズの細分化、多様化も顕著になってきています",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "そしてそれに従って、製品開発のために製作する「試作模型」に対する要求も、年々厳しく、かつ高水準なものとなってきているのが現状です",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "職場環境や福利厚生といった社員を取り巻く環境が、製品の品質に影響を与えるとの考えから、快適な職場環境や待遇の充実にも常に気を配っています",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "今後とも、高い技術力の継承と人材を社の財産としながら、より良い製品を生み出し、社会に貢献していきたいと考えています",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発の充実を図りつつ、業務を拡大",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜組織図・沿革｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜採用情報｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "車部品・家電製品・OA機器・通信機器等々の開発・企画・設計まで行い、樹脂・金属等で試作品を製作いたします",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "①機構・機械・製品設計の経験者 ②各種工作機械の経験者 ③CADオペレーションの経験者",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜金属加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜設備一覧｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "私たちゴクデンは、日々研究開発力・製品品質そして生産性の向上に努めています",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム製品 | 株式会社ゴクデン GOKDEN",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作 | 株式会社ゴクデン GOKDEN",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "金型と同じように樹脂を加工して製作しますのでアンダーカット形状が有る製品でも入れ子でスライドして成形できます",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企画デザイン・設計｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "現行製品の問題点・改善点の抽出を起点に、より良い試作の創出に努め、続く製品化に向けた流れをしっかりサポートしていきます",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "現行製品の問題点の抽出／使用環境の取材／商品企画検討／競合他社製品検討",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の市場投入までを、先進の設備とエンジニアの高い技術力で",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・TC4 チタン類",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "・Ti6A17Nb チタン類",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "・Ti6AI4V チタン類",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、現在、半導体製造部品装置に使用される樹脂部品をはじめ、今後は医療・食品関連の部品製作においても高い生産性を実現できるよう取り組んでいます",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型・3Dスキャン・光造形・粉末造形・3Dプリンター・真空注型・樹脂型によるシリコンゴム製作・他",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜樹脂その他特殊材加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "◦プラスチック樹脂全般◦切削加工◦半導体関係樹脂の切削加工◦テフロンその他◦デザインモックアップ◦ワーキングモデル◦シリコンゴム◦ウレタンゴム◦発泡樹脂",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "温度変化による収縮が激しい材質ですが、工場内の温度を一定に保つことによって、収縮による寸法変化が出ない様に加工しております",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデンは、樹脂全般・金属を始めとする多種多様な素材を用いて試作品の製作を行う”モノづくり”の会社です",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、自動車部品などの検査治具の設計・製作～半導体部品・樹脂部品・金属部品・開発案件の設計製作を手がけている会社です",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "車部品・家電製品・OA機器・通信機器等々の開発・企画・設計まで行い、樹脂・金属等で試作品を製作いたします",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "（金属・樹脂部品）検査治具の切削加工を中心とした作業です",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂その他特殊材加工 (8)",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作 | 株式会社ゴクデン GOKDEN",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "金型と同じように樹脂を加工して製作しますのでアンダーカット形状が有る製品でも入れ子でスライドして成形できます",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "［樹脂加工］樹脂全般及び半導体材料（G入り含む）",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂型によるシリコンゴム製品の製作",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "（株）ゴク・デンは、樹脂加工・金属加工・治具製作・開発品の試作品を制作するプロが集まった会社です！",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "型材質：PMMAアクリル 加工方法：マシニング加工",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "材質：PBTガラス３０％加工方法：マシニング加工",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形可能材料：チタン合金、アルミ合金、高温合金、コバルトクロム合金、金型鋼、ステンレス、銅合金",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社ゴクデン GOKDEN | 工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密 加工・真空注型品",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、簡易金型、真空注型などによる試作品製作、企画・デザイン・設計の開発から量産まで“ものづくり”に関するご相談に幅広く対応！製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "［試作品］アルミ造形品（Alsi10Mg）",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "開発品の設計や試作モデル、金型の製作を手掛ける弊社は、近年ニーズの増大する海外調達にも対応",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "品質精度にこだわりつつ、少量から量産化に至るさまざまなご相談を承ります",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工部品の高い良品率を確保し、少量多品種にも対応できるように、X軸700mm × Y軸400mm × Z軸330mmのテーブルを導入しました",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや黄銅、スチール等、多様な金属加工を1点の試作から大量生産まで実現",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現行製品の問題点・改善点の抽出を起点に、より良い試作の創出に努め、続く製品化に向けた流れをしっかりサポートしていきます",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜樹脂その他特殊材加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企業概要｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデンは、樹脂全般・金属を始めとする多種多様な素材を用いて試作品の製作を行う”モノづくり”の会社です",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "1979年（昭和54年）から試作業一筋に務めてきた御供田を代表に、1992年（平成4年）に設立され、現在では車用部品や家電製品、OA機器、通信機器、医療機器などの開発から、企画、設計に至る幅広い業務に従事",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜事業理念・代表あいさつ｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "そしてそれに従って、製品開発のために製作する「試作模型」に対する要求も、年々厳しく、かつ高水準なものとなってきているのが現状です",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "また、この移り変わる産業界の状況を踏まえ、試作製作会社としての社会的信用を確立し、そして品質の信頼性を高めていくために、社員一同、柔軟な発想を持つこと、より高い技術の習得に力を注ぐことにも努めています",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "今後とも、新規取引先の拡大を見据えた営業展開に力を入れていくことはもちろん、近接するアジア諸国をも視野に入れながら、試作から量産に至る開発の充実を図っていきたいと考えております",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "安定した高品質の試作を生み出すために、職場環境を整備",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "試作の製作は、商品開発のリスク軽減と開発時間の短縮を図る上で、大変有効な手段であります",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "そしてその役割を担うためにも、試作には確かな品質が求められます",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜組織図・沿革｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "福岡県福岡市にて、金型製作・試作業等を行うことを目的として業務を開始",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜採用情報｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "各種プラスチック総合試作製作・NC精密機械加工・各種試作モデル製作、デザイン、設計",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "大手、各社メーカーの新商品開発において、設計・デザイン・試作・量産までをトータルにサポートする仕事です",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "車部品・家電製品・OA機器・通信機器等々の開発・企画・設計まで行い、樹脂・金属等で試作品を製作いたします",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "大手業界のメーカー各社が進めている、研究開発品・新商品開発の製作に携わり、3DCAD／CAMを用いて試作品を製作する仕事です！",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜金属加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや黄銅、スチール等、多様な金属加工を1点の試作から大量生産まで実現",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜設備一覧｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "実績紹介 ジレット シェーバー デモ機試作",
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "実績紹介 ジレット シェーバー デモ機試作",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "実績紹介 ジレット シェーバー デモ機試作",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企画デザイン・設計｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "現行製品の問題点・改善点の抽出を起点に、より良い試作の創出に努め、続く製品化に向けた流れをしっかりサポートしていきます",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "［開 発］企画・デザイン・設計・試作・量産",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作、企画・デザイン・設計の開発から量産まで“ものづくり”に関する",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）ゴク・デンは、樹脂加工・金属加工・治具製作・開発品の試作品を制作するプロが集まった会社です！",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ゴクデン GOKDEN | 工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密 加工・真空注型品",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、簡易金型、真空注型などによる試作品製作、企画・デザイン・設計の開発から量産まで“ものづくり”に関するご相談に幅広く対応！製品の市場投入までを、最新の設備とエンジニアの高い技術力でサポートしてまいります",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SLM方式金属3Dプリンター【金型製造に最適】",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの切削、ロストワックス、金型製作に比べ、より安価で短納期での製作を実現いたします",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "取引実績のある海外協力工場を通じて金型・成型品の海外調達をお手伝いします",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "開発品の設計や試作モデル、金型の製作を手掛ける弊社は、近年ニーズの増大する海外調達にも対応",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社と一貫して長年の取引実績のある台湾・韓国の協力工場にて、日本仕様の金型製作から成形・塗装・印刷・組み立て・梱包までの工程を行います",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品（スライド部品）の加工手配も可能です",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また台湾を経由した、ベトナム・フィリピン・タイ・インドネシアなど第三国への金型の輸出にも対応",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "本金型・簡易金型・射出成形・プレス金型・アルミダイカスト鋳造・金型スライド部品・ブロー成型",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "精度の高い金型の製作を必要とするグラファイト電極加工の製作受け付けます！",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や微細な製品の成形には精度の高い金型が必要です",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その仕上げ工程で使用される、小物金型部品や加工で使用する高精度なグラファイト電極の製作が可能です",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、現在、半導体製造部品装置に使用される樹脂部品をはじめ、今後は医療・食品関連の部品製作においても高い生産性を実現できるよう取り組んでいます",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や自動車部品、電子部品、医療部品等、高精度・高精密な加工技術の要求にお応えし、徹底した品質管理体制のもと、安心・安全・高品質な製品を提供します",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車内外装部品等の検査治具を設計から製作・組立までフルサポート！製作時には成型品のデータと勘合物のデ ータ、検査治具の仕様書を支給していただければ対応可能です",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型・3Dスキャン・光造形・粉末造形・3Dプリンター・真空注型・樹脂型によるシリコンゴム製作・他",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜樹脂その他特殊材加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や自動車部品、電子部品、医療部品等、高精度・高精密な加工技術の要求にお応えし、徹底した品質管理体制のもと、安心・安全・高品質な製品を提供させていただいております",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "◦プラスチック樹脂全般◦切削加工◦半導体関係樹脂の切削加工◦テフロンその他◦デザインモックアップ◦ワーキングモデル◦シリコンゴム◦ウレタンゴム◦発泡樹脂",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の三軸のマシニングセンターで、治具を駆使して制作しております",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "金型の確認・部品コスト・生産性のチェック・技術開発の実験用に商品化される商品と同じ操作可能なプロトタイプのワーキングモデルを制作致します",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企業概要｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "1979年（昭和54年）から試作業一筋に務めてきた御供田を代表に、1992年（平成4年）に設立され、現在では車用部品や家電製品、OA機器、通信機器、医療機器などの開発から、企画、設計に至る幅広い業務に従事",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "常に高品質・高付加価値を追求することを心に、開発技術力を駆使し、工業デザインモデル製作から金型量産まで総合的なプロデュースを行っています",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・成形工場5社",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計・製品設計・金型設計2社",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜事業理念・代表あいさつ｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "九州地区における近年の自動車産業の進展と共に、弊社も2005年（平成17年）より自動車内装部品の成形品を検査する治具製作で参入",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "従来のお得意先様の業務を大切にしつつ、この新たな自動車産業についても設計・製作・組立・検査等の一貫した業務で力を発揮させていただいております",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜組織図・沿革｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "福岡県福岡市にて、金型製作・試作業等を行うことを目的として業務を開始",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "出展者名「高齢者にやさしい自動車開発推進知事連合」",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜採用情報｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、自動車部品などの検査治具の設計・製作～半導体部品・樹脂部品・金属部品・開発案件の設計製作を手がけている会社です",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "①検査治具設計スタッフ（経験者はスキルにより優遇致します",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "•3次元CAD(CATIA)を使用し、検査治具を立体的に設計します",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具及び半導体部品の製造品の測定、仕上げを中心とした作業",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "（金属・樹脂部品）検査治具の切削加工を中心とした作業です",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜金属加工｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜設備一覧｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具製作 (2)",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "金型と同じように樹脂を加工して製作しますのでアンダーカット形状が有る製品でも入れ子でスライドして成形できます",
+    "url": "https://gok-den.com/archives/593",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴクデン｜企画デザイン・設計｜工業製品試作品・検査治具・プラスチック加工・金型・試作品・設計・製作・精密加工・真空注型品",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   },
+   {
+    "quote": "［樹脂加工］樹脂全般及び半導体材料（G入り含む）",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "［検査治具］車部品用治具・組立用受け治具等々設計から致します",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ゴク・デンは、切削加工、簡易金型、真空注型などによる",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）ゴク・デンは、樹脂加工・金属加工・治具製作・開発品の試作品を制作するプロが集まった会社です！",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "SLM方式金属3Dプリンター 【金型製造に最適】",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形可能材料：チタン合金、アルミ合金、高温合金、コバルトクロム合金、金型鋼、ステンレス、銅合金",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "金属３Dプリンター受託造形サービス",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SLM方式金属3Dプリンター【金型製造に最適】",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、新たに金属3Dプリンター受託造形サービスを開始しました",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "［試作品］アルミ造形品（Alsi10Mg）",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "造形積層：0.05mm",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "造形精度：100mm以下の場合±0.2mm 100mm以上の場合±0.2%×L",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型・3Dスキャン・光造形・粉末造形・3Dプリンター・真空注型・樹脂型によるシリコンゴム製作・他",
+    "url": "https://gok-den.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大手業界のメーカー各社が進めている、研究開発品・新商品開発の製作に携わり、3DCAD／CAMを用いて試作品を製作する仕事です！",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター3Dスキャナー受託サービス",
+    "url": "https://gok-den.com/archives/540",
+    "pass": 1
+   },
+   {
+    "quote": "SLM方式金属3Dプリンター 【金型製造に最適】",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形可能材料：チタン合金、アルミ合金、高温合金、コバルトクロム合金、金型鋼、ステンレス、銅合金",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形サイズ：250*250*300",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形積層厚：20μｍ〜100μｍ",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   },
+   {
+    "quote": "造形効率：25cm³/h；50cm³/h (理論値）",
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/corporate",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/history",
+    "pass": 1
+   },
+   {
+    "quote": "下記エントリーフォームにてお問い合わせ頂くか、またはお電話の上、履歴書（写真貼付）持参でお越し下さい",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォームをご利用の前にご覧下さい",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "フォーム内容を送信後、自動返信メールにて受け付け完了のお知らせをお送りします",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "数時間経過しても自動返信メールの返信が届かない場合、メールアドレスが間違っているか、または何らかの障害によりメールが届いてない場合がございます",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "携帯電話のメールアドレスで会員登録されている方で、弊社からの返信メールが届かないとのご連絡をいただくことがあります",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "原因としては、ご登録のメールアドレスに誤りがあるか、携帯電話のメールフィルタリング（受信拒否設定）設定で、パソコンからのメールが拒否されるよう設定されていることが考えられます",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "受信拒否が設定されている場合は、「gok-den.com」からのメールを受信できるように設定をしてください",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/metal",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/archives/635",
+    "pass": 1
+   },
+   {
+    "quote": "各種お問い合わせ、ご相談、ご質問等につきましては、下記「お問い合わせフォーム」をご利用ください",
+    "url": "https://gok-den.com/design",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ゴク ・ デン | 企業情報 - イプロス ものづくり — ゴク ・ デン | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ゴク ・ デン の求人・中途採用情報 - doda — 株式 会社ゴク ・ デン の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10047196634",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10047196634/",
+    "pass": 3
+   },
+   {
+    "quote": "（株） ゴク ・ デン - ザ・ビジネスモール — （株） ゴク ・ デン - ザ・ビジネスモール ザ・ビジネスモール https://www.b-mall.ne.jp > CompanyDetail-EYbqCQfwCT...",
+    "url": "https://www.b-mall.ne.jp/CompanyDetail-EYbqCQfwCTks.aspx",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://gok-den.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/philosophy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://gok-den.com/wp/wp-content/uploads/2024/04/3d_print_service_aluminum.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://gok-den.com/archives/category/%E6%A8%B9%E8%84%82%E3%81%9D%E3%81%AE%E4%BB%96%E7%89%B9%E6%AE%8A%E6%9D%90%E5%8A%A0%E5%B7%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/archives/635",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/archives/593",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/archives/540",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://gok-den.com/wp/wp-content/uploads/2018/11/12-300x300.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://gok-den.com/wp/wp-content/uploads/2018/11/12-360x225.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22300%22%20viewBox%3D%220%200%20400%20300%22%3E%3C%2Fsvg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://gok-den.com/small-lot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.jugem.jp/?cid=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gok-den.com/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072338/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kengu.jp/corporate",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ゴク・デン 取扱製品 試作 小ロット",
+   "results": [
+    "https://gok-den.com/small-lot",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.xeffect.com/small/",
+    "https://www.kojundo.co.jp/solutions/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ゴク・デン 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2072338/",
+    "https://gok-den.com/corporate",
+    "https://gok-den.jugem.jp/?cid=1",
+    "https://gok-den.com/recruit",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10047196634/",
+    "https://eigyo-mfg.com/service/navi/company/D2bjNfheYSqx",
+    "https://baseconnect.in/companies/c295da87-48b2-40fc-80e1-93bb28c61443",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8290001013130",
+    "https://www.b-mall.ne.jp/CompanyDetail-EYbqCQfwCTks.aspx",
+    "https://www.koden-electronics.co.jp/corporate/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ゴク・デン お問い合わせ メール",
+   "results": [
+    "https://gok-den.com/inquiry",
+    "https://mono.ipros.com/company/detail/2072338/",
+    "https://kengu.jp/corporate",
+    "https://gok-den.com/recruit",
+    "https://www.b-mall.ne.jp/CompanyDetail-EYbqCQfwCTks.aspx",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10047196634/",
+    "https://www.fukuden.co.jp/contact/",
+    "https://www.fukuden.info/contact/",
+    "https://www.facebook.com/k.k.gokden/?locale=ja_JP",
+    "https://kengu.jp/inquiry"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ゴク・デン",
+   "results": [
+    "https://note.com/sasayan338/n/na8a3eb191d20",
+    "https://note.com/double_k/n/n58b063ff6b28",
+    "https://note.com/sasayan338/n/n4f14aba1aa9e",
+    "https://note.com/nutsbookstand/n/nbe7fe61477aa?hl=en",
+    "https://note.com/remoon1215/n/n0673b363ca90",
+    "https://note.com/dtl_hotline/n/n809a994562ae",
+    "https://note.com/sakatukukoujo/n/n9bc3349b0811",
+    "https://note.com/bukyouan/n/n974680154a35",
+    "https://note.com/kuragetton/n/nb911b232e9fa",
+    "https://note.com/takaakinakajima/m/m0c2168c98e46/archive/2026-06"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ゴク・デン",
+   "results": [
+    "https://x.com/vgz083/status/1431271485235073030",
+    "https://x.com/FortuneKK0327/status/1987148205545693572",
+    "https://x.com/db_legends_jp/status/2075528086188400901",
+    "https://x.com/Oto_Oto01003/status/1719304391516373431",
+    "https://x.com/shaft_aidragons/status/2126073516592386096",
+    "https://x.com/mysteryguide/status/1936348364490334581",
+    "https://x.com/gullamishinomak/status/2117475306357559441",
+    "https://x.com/gokuo_official",
+    "https://x.com/look1015love/status/2120857827321459032",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ゴク・デン",
+   "results": [
+    "https://it.linkedin.com/in/luca-pasqualini-a3b32052",
+    "https://de.linkedin.com/in/detlef-wiesner-0a04aaa5",
+    "https://no.linkedin.com/in/per-idar-rod",
+    "https://www.linkedin.com/\"",
+    "https://jp.linkedin.com/in/ゴク-トゥイ-グェン-38210218b",
+    "https://au.linkedin.com/in/ed-gilmartin-736b21224",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ゴク・デン",
+   "results": [
+    "https://www.facebook.com/k.k.gokden/",
+    "https://www.facebook.com/media/set/?vanity=k.k.gokden&set=a.1696446440483180",
+    "https://www.facebook.com/k.k.gokden/videos/%E3%82%B2%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88%E6%B2%BB%E5%85%B7%E8%87%AA%E5%8B%95%E6%A9%9F/1475021185959041/",
+    "https://www.facebook.com/k.k.gokden/posts/%E3%83%9A%E3%83%97%E3%82%B7%E3%83%9E%E3%83%B3%E3%81%AE%E3%83%9C%E3%83%88%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97%E3%82%92%E5%BD%93%E7%A4%BE%E3%81%A7%E8%A9%A6%E4%BD%9C%E3%81%93%E3%81%93%E3%81%8B%E3%82%89%E3%83%9C%E3%83%88%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E5%95%86%E5%93%81%E3%82%92%E9%A3%BE%E3%82%8B%E6%B5%81%E8%A1%8C%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7%E3%81%99%EF%BD%81%EF%BD%8D%EF%BD%85%EF%BD%92%EF%BD%89%EF%BD%83%EF%BD%81%EF%BD%8E%E3%81%AE%E3%83%98%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97%E3%82%82%E8%A9%A6%E4%BD%9C%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/1113101092151054/",
+    "https://www.facebook.com/p/%E7%A6%8F%E5%B2%A1%E7%9C%8C%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E6%8E%A8%E9%80%B2%E4%BC%9A%E8%AD%B0-100066608384821/",
+    "https://www.facebook.com/groups/412991628884990/posts/2891659271018201/",
+    "https://www.facebook.com/groups/412991628884990/posts/2433938130123653/",
+    "https://www.facebook.com/groups/434024614992314/posts/1683693546692075/",
+    "https://www.facebook.com/groups/796511287404487/posts/3410552562667000/",
+    "https://secure.facebook.com/login/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ゴク・デン note 社長",
+   "results": [
+    "https://note.com/searchfield/m/md777a13925e9",
+    "https://www.gogyofuku.co.jp/kan/2020/08/note.html",
+    "https://note.com/genda_jp/n/n5dcc77971a5f",
+    "https://19unltd.co.jp/news/20220112/",
+    "https://note.jp/n/nc42fbeeaf10d",
+    "https://note.com/genda_jp/n/nb661d357bfb1",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10047196634/",
+    "https://note.com/hakuten_corp/n/n997ae01232fe",
+    "https://note.gaudiy.com/m/m4f4a0e76f1c1",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ゴク・デン X 投稿",
+   "results": [
+    "https://x.com/IBGDRGN",
+    "https://kengu.jp/regulation",
+    "https://x.com/hashtag/G%C3%B6kdeniz?src=hashtag_click",
+    "https://www.instagram.com/reel/CwWtpnIps0y/",
+    "https://www.ekiten.jp/shop_4903006/",
+    "https://www.youtube.com/watch?v=iqTgFx1mw48",
+    "https://x.com/dokkan_global",
+    "https://schauspielschule-zerboni.de/shops/answers/euxbialmyulj272",
+    "https://ja.wikipedia.org/wiki/淫獄団地",
+    "https://x.com/rUbbish_hEap_09/status/2122288610766676055"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部9頁・検索9回）"
+ }
+}

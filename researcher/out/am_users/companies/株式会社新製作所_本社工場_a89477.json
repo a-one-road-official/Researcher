@@ -1,0 +1,288 @@
+{
+ "name": "株式会社新製作所 本社工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T06:11:11.336703+00:00",
+ "official_url": "http://www.arata-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "友野 週二",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "〒385-0051 長野県佐久市中込3671 TEL.0267-63-0005 FAX.0267-63-0009 本社工場",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "猿久保工場",
+    "value": "〒385-0011 長野県佐久市猿久保619-1 TEL.0267-68-7001 FAX.0267-68-7003 猿久保工場",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場設備",
+    "value": "本社工場　　敷地：2,145㎡　建物：1,386㎡ 猿久保工場　敷地：4,000㎡　建物：1,200㎡ 根々井工場　敷地：1,980㎡　建物：851㎡（貸工場・倉庫 165㎡～330㎡、50坪～100坪）",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "30名",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "2．製品を通じ、少しでも世の中のお役に立とう",
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "五面加工機、門型マシニング、横中ぐりフライス盤で加工した製品です",
+    "url": "https://www.arata-ss.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "縦型・横型マシニングセンタで加工した製品です",
+    "url": "https://www.arata-ss.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の高度化のニーズにお応えすべく、確実・安心の製品をお",
+    "url": "https://www.arata-ss.co.jp/facility.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "10,000回転以上5台、NC旋盤・ターニングセンタ等10台）で半導体製",
+    "url": "https://www.arata-ss.co.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "造装置・検査装置・医療機器などの重要部品、冶具など数の少ない難易",
+    "url": "https://www.arata-ss.co.jp/facility.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMシステム WIN MAX 他 タクテックス 1",
+    "url": "https://www.arata-ss.co.jp/img/file2.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arata-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arata-ss.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arata-ss.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arata-ss.co.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arata-ss.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.arata-ss.co.jp/img/file2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sinko-fh.co.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinko-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinko-ss.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zennezi.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkoss.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新製作所 本社工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "新製作所 本社工場 会社概要 事業内容",
+   "results": [
+    "https://www.sinko-fh.co.jp/company/",
+    "https://www.shinko-ss.co.jp/company/",
+    "http://www.arata-ss.co.jp/company.html",
+    "https://zennezi.jp/会社概要/",
+    "https://sankyo-seisakusho.co.jp/company/outline/",
+    "https://www.shinjo-mfg.co.jp/company-info-2/",
+    "https://shinseiauto.com/japanese/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新製作所 本社工場 お問い合わせ メール",
+   "results": [
+    "https://www.shinko-ss.co.jp/contact/",
+    "https://zennezi.jp/お問い合わせ/",
+    "https://www.shinkoss.co.jp/contact/",
+    "https://www.asahi-ss.jp/contact/",
+    "https://www.arai-s.jp/inquiry/",
+    "https://www.itoseisakusho.co.jp/contact/",
+    "https://www.atengineer.com/pr/arata/inquiry"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新製作所 本社工場",
+   "results": [
+    "https://note.com/sankituushin/n/n48d6ad1e8830",
+    "https://note.com/sankituushin/n/n65d0bb6cfa9b",
+    "https://note.com/thomasfa/n/ne15223ccbb78",
+    "https://note.com/shoeiseiki/n/n7c6e9a5e712d",
+    "https://note.com/sankituushin/n/ndac2b0ebeb5d",
+    "https://note.com/semiconnavi/n/nf4ec82d1c253",
+    "https://note.com/semiconnavi/n/nf11eeffc1f45"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新製作所 本社工場",
+   "results": [
+    "https://x.com/nikkeikansai/status/1836163338981515571",
+    "https://x.com/komorojin/status/2022615102047093101",
+    "https://x.com/dtofuku/status/2052434996758229492",
+    "https://x.com/fujishin_jp",
+    "https://x.com/pr_hikari",
+    "https://x.com/thisistanaka/status/1456167251959173121",
+    "https://x.com/infobahn_pr/status/2127221150660927599"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新製作所 本社工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 新製作所 本社工場",
+   "results": [
+    "https://www.facebook.com/city.komoro/posts/2026214株式会社-高橋製作所-本社工場竣工式井子区精密板金製缶機械加工を一貫して手がける高橋製作所様の新工場竣工式に出席しましたレーザー切断や厚板曲げマシ/932949779239914/",
+    "https://www.facebook.com/pages/中家製作所+本社工場/128308690374450/",
+    "https://www.facebook.com/machidafactory/posts/新本社工場の完成に伴い2024年8月20日に竣工式を執り行いました式には前橋市長の小川晶様や前橋市議会議員の中林章様をはじめとする地域関係者工場建設に携わってい/1043855487445850/",
+    "https://www.facebook.com/horiba.jp/posts/horibaのグローバル新本社を建設horibaグループはさらなる成長に向けた事業基盤強化のため京都市南区の現本社敷地内にグローバル新本社を建設します2025年/1342923531192839/",
+    "https://www.facebook.com/horiba.jp/photos/horibaのグローバル新本社を建設horibaグループはさらなる成長に向けた事業基盤強化のため京都市南区の現本社敷地内にグローバル新本社を建設します2025年/1342923477859511/",
+    "https://www.facebook.com/cassette.mold/photos/弊社は業務拡大のため工場を移転することになりましたたくさんのお祝いメッセージやお花も本当にありがとうございます今後とも宜しくお願い致します本社および新工場名-称/715713341135777/",
+    "https://www.facebook.com/DENSOCorporation/posts/善明製作所に新工場を建設-english-below-デンソーは愛知県西尾市にある善明製作所の敷地を拡張し新たな工場を建設します25年度上期に着工し2027年1/1018286180090721/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新製作所 本社工場 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/林新之助",
+    "https://www.japanmetaldaily.com/articles/-/270491",
+    "https://x.com/ishiss_co_jp/status/2058698556199027153",
+    "https://seizougenba.com/node/13916",
+    "https://takagi-mfg.co.jp/news/new-ceo-announcement",
+    "https://www.shinwaseisakusyo.co.jp/",
+    "https://shinseiauto.com/japanese/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新製作所 本社工場 X 投稿",
+   "results": [
+    "https://x.com/nikkeikansai/status/1836163338981515571",
+    "https://www.e-hasegawa.co.jp/新本社工場/",
+    "https://x.com/Hitachi_Japan",
+    "https://shinkiseisakujo.com/",
+    "https://www.nl-s.co.jp/",
+    "https://www.shinfactory.com/",
+    "https://www.instagram.com/p/DYno87EBZr_/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,580 @@
+{
+ "name": "Cmdzero",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Security｜状態なし",
+ "researched_at": "2026-12-01T06:13:04.836143+00:00",
+ "official_url": "https://www.cmdzero.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ". Every investigation step visible, auditable, and reproducible.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Command Zero is an autonomous and AI-assisted SOC platform that runs the full investigation lifecycle from alert through verdict. It applies Governed AI and a Question-based method so every step is visible, auditable, and reproducible. No playbooks. No data migration.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The SOC has a math problem.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Average daily alerts in enterprise SOCs",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Training data required",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Day-one expert content",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Triage & Prioritization",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What site access requests were approved in Microsoft 365 SharePoint or OneDrive?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand and monitor approved SharePoint site access requests for identifying security risks and ensuring compliance with organizational policies.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand the user's activities or actions of a potentially compromised account by analyzing downloaded files.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What properties of this group were updated in Microsoft Entra ID?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The specific properties of a user group that were updated in Microsoft Entra ID to assess the security implications of those changes.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What previously deleted users were restored in Microsoft Entra ID?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Which user accounts that had been previously deleted have been restored in Microsoft Entra ID, in order to identify potential security issues.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The process of identifying emails sent by a delegate from a user's Microsoft 365 Exchange mailbox to assess potential security risks.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What service principals were added in Microsoft Entra ID?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect potential security breaches and understand the context of new service principal additions in Microsoft Entra.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Decompose phishing campaigns end-to-end. Headers, links, payloads, user impact, all in one workflow.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Go beyond endpoint. Correlate across identity providers, SaaS, cloud, and on-prem.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No data pipelines to build. No training period. Connect to your existing tools and run investigations in under an hour.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every investigation makes the next one better. Best practices are reusable. Expertise doesn’t walk out the door.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Command Zero takes the normal process of analyzing alerts and incident information and flips it on its head.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Groundbreaking product for us. We have a very cyber mature multi-$B organization. This solution really helped us close some critical gaps.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Command Zero has saved us countless hours on day-to-day investigations while providing insight into questions we may not have discovered otherwise.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI is transforming the world, Command Zero is leading the charge on reforming security operations. This platform empowers SecOps teams with the expertise, automation and best practices to achieve superior results at scale. This fresh approach leads to significant cost savings and reduced risk.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Employees at largest deployment",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Guide analysts on how to investigate and determine the legitimacy of email forwarding rules that could be part of a BEC attack.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Mergers & Acquisitions",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Day-one visibility into acquired environments. No data migration, no integration delays.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "What email forwarding rules were created for mailboxes in Microsoft 365 Exchange?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Guide analysts on how to investigate and determine the legitimacy of email forwarding rules that could be part of a BEC attack.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What emails were sent by a delegate from this user's Microsoft 365 Exchange mailbox?",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The process of identifying emails sent by a delegate from a user's Microsoft 365 Exchange mailbox to assess potential security risks.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Somebody built a rule so a director would never see two people's email. Here is how I took it apart, step by step.",
+    "url": "https://www.commandzero.ai/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ui.cmdzero.io - Cmd0 Console — ui.cmdzero.io - Cmd0 Console ... Cmd0 Console",
+    "url": "https://ui.cmdzero.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Command Zero | Funding Rounds & Investor Information (Global ... — 出典・生成情報 本ページの企業情報は、公式サイト（https://www.cmdzero.io/）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。",
+    "url": "https://en.firstcvc.jp/global/cmdzero.io",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Eric Hulse (@phn1x) / Posts / X Eric Hulse (@phn1x) - Posts - Product Research leader @cmdzero_io , USAF veteran. | X (formerly Twitter)",
+    "url": "https://x.com/phn1x",
+    "pass": 3
+   },
+   {
+    "quote": "Dov Yoran (@DovYoran) / Posts / X Excited to take @cmdzero_io out of stealth after 2 years of building an exceptional team, kick ass platform and cadre of early adopters. thanks to my family, friends, the CMDØ team, especially @deanzero and @alfredhuger now the fun begins!",
+    "url": "https://x.com/DovYoran",
+    "pass": 3
+   },
+   {
+    "quote": "@cmdzero_io | X The latest posts from @cmdzero_io",
+    "url": "https://x.com/cmdzero_io",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Introducing Command Zero & Why focusing on tier-2+ is the ... Introducing Command Zero & Why focusing on tier-2+ is the best investment for security operations cmdzero.io 7 1 Comment",
+    "url": "https://www.linkedin.com/posts/command-zero_introducing-command-zero-why-focusing-on-activity-7219371171090223104-bLAg",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.commandzero.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ui.cmdzero.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.commandzero.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carview.yahoo.co.jp/article/detail/e7ad0f5bf18b7d4cb4b021c08933ad0e3dcb4050/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.firstcvc.jp/global/cmdzero.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.commandzero.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kmd-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ui.cmdzero.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.firstcvc.jp/global/cmdzero.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.commandzero.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/command-zero",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://zerocases.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/viridian-geeks/case-study/cmd-group-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bmc.com/customers/customer-stories.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/493749-55",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/commandzero/__qnkliC3olflajHzEg502AZ6xj6LTbKZwRwYLwP36Tv8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/command-zero",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/command-zero/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/phn1x",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DovYoran",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/command-zero_introducing-command-zero-why-focusing-on-activity-7219371171090223104-bLAg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cmdzero_io",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cmdzero 日本 導入",
+   "results": [
+    "https://ui.cmdzero.io/",
+    "https://www.commandzero.ai/",
+    "https://carview.yahoo.co.jp/article/detail/e7ad0f5bf18b7d4cb4b021c08933ad0e3dcb4050/",
+    "https://en.firstcvc.jp/global/cmdzero.io",
+    "https://toyotatimes.jp/toyota_news/1119.html",
+    "https://global.toyota/jp/newsroom/corporate/43749686.html",
+    "https://pitchbook.com/profiles/company/493749-55"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.commandzero.ai/",
+    "https://www.kmd-s.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://ui.cmdzero.io/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero Japan",
+   "results": [
+    "https://ui.cmdzero.io/",
+    "https://en.firstcvc.jp/global/cmdzero.io",
+    "https://www.commandzero.ai/",
+    "https://www.linkedin.com/company/command-zero",
+    "https://www.insightpartners.com/ideas/command-zero-emerges-from-stealth-with-21-million-in-funding-to-resolve-the-most-significant-bottleneck-in-security-operations/",
+    "https://www.youtube.com/channel/UCP4H3M4CrlByozwGb5WYwcQ",
+    "https://www.cbinsights.com/company/command-zero"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero manufacturing customer case study",
+   "results": [
+    "https://zerocases.com/",
+    "https://www.casestudies.com/company/viridian-geeks/case-study/cmd-group-customer-case-study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.bmc.com/customers/customer-stories.html",
+    "https://www.cbinsights.com/company/command-zero",
+    "https://www.commandzero.ai/",
+    "https://www.gartner.com/reviews/product/command-zero-1855627314"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/493749-55",
+    "https://tracxn.com/d/companies/commandzero/__qnkliC3olflajHzEg502AZ6xj6LTbKZwRwYLwP36Tv8",
+    "https://www.cbinsights.com/company/command-zero",
+    "https://www.cbinsights.com/company/command-zero/financials",
+    "https://indexed.vc/companies/command-zero",
+    "https://startupintros.com/orgs/command-zero",
+    "https://compworth.com/company/command-zero"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cmdzero",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hashtag/python",
+    "https://note.com/winracingclub",
+    "https://note.com/unikoukokun/n/n941b6996334f?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cmdzero",
+   "results": [
+    "https://jf.x.com/images/media-preview/2097332100525588648",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/phn1x",
+    "https://x.com/DovYoran",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cmdzero",
+   "results": [
+    "https://www.linkedin.com/company/command-zero",
+    "https://ca.linkedin.com/company/command-zero",
+    "https://www.linkedin.com/posts/command-zero_introducing-command-zero-why-focusing-on-activity-7219371171090223104-bLAg",
+    "https://ca.linkedin.com/in/dean-manchul-6261bbb",
+    "https://www.linkedin.com/posts/command-zero_fuel-cyber-investigations-with-expert-questions-activity-7219331920504008704-AUev",
+    "https://www.linkedin.com/in/deandebeer",
+    "https://pe.linkedin.com/posts/saintx_im-thrilled-to-share-that-im-starting-a-activity-6910206580214894592-Uzp5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cmdzero",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/CMDX-Inc-104486577614884/videos/cmdxero-training-for-phase-1-and-2/236461234846654/",
+    "https://www.facebook.com/mtzero261/videos/please-make-a-donation-to-cmd-food-share/618437544555717/",
+    "https://www.facebook.com/cmdenterprises/videos/cmd-leds-new-c-64-autosync-two-wires-zero-control-system-zero-hassle-/1706251737094131/",
+    "https://www.facebook.com/zerocosttech/videos/-you-can-actually-install-almost-any-software-using-just-a-single-command-line-s/1152042317300845/",
+    "https://www.facebook.com/cmdenterprises/videos/battech-zero-gravity-cmd-enterprises-led-lighting-package/1657653831141637/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/zero_startup_lab/all",
+    "https://note.com/zero_startup_lab",
+    "https://www.cbinsights.com/company/command-zero/people",
+    "https://www.commandzero.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cmdzero X 投稿",
+   "results": [
+    "https://x.com/cmdzero_io",
+    "https://ui.cmdzero.io/",
+    "https://www.reddit.com/user/cmdzero/",
+    "https://github.com/zerocmd/recipes",
+    "https://www.commandzero.ai/",
+    "https://tatap.jp/knowledge/x-search-commands/",
+    "https://x.com/ZZZ_JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

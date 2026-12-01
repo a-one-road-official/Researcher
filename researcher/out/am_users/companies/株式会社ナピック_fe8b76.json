@@ -1,0 +1,481 @@
+{
+ "name": "株式会社ナピック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:51:44.110952+00:00",
+ "official_url": "https://napic.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "平林 正光",
+    "url": "https://napic.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒392-0131 長野県諏訪市湖南3729-3",
+    "url": "https://napic.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25名（男性20名／女性5名）",
+    "url": "https://napic.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "一つひとつの製品に責任を持ち、各工程での品質確認と出荷前検査を徹底",
+    "url": "https://napic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダー加工とは異なる曲げ技術を活かし、様々な形状の製品づくりに対応します",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "美しい肌ツヤは女性の魅力を引き立てますが、それは金属製品も同じです",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "品性を備えた製品づくりにこだわって、スキンケアは怠りません",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "社内に塗装棟を完備して一貫生産による短納期化を可能とし、美観はもとより、素材保護にも配慮した製品寿命の延命も図ります",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい社内基準による寸法検査・外観検査を行い、自信を持ってハイクオリティ製品を提供いたします",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品がお客様の手元に届くまで、仕上がりのクオリティを損なわぬよう、丁寧な包装・梱包を行った上で出荷いたします",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "ウィング機構型架装ボディのトラックを保有していますので、大型製品も社内監理の範囲でお客様の軒先までお届けする事が可能です",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の技術と曲げ加工設備を活かし、小物部品から最大加工巾3000mmの大型製品まで幅広く対応",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダーによる曲げ加工に加え、ロールベンダーによるロール曲げ加工（曲面加工）にも対応し、製品の形状や材質に応じた高精度かつ安定した曲げ加工を実現します",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "板金製品からフレーム・タンク類まで、幅広い溶接加工に対応",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー溶接・TIG溶接・CO2溶接を使い分け、製品の形状や材質に応じた最適な溶接方法で、高品質な仕上がりを実現します",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "図面1枚から試作・量産まで、一貫してご対応いたします",
+    "url": "https://napic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・低コスト・短納期の3つを軸に、多品種少量から量産品まで幅広く対応しております",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "METACAM 3D",
+    "url": "https://napic.co.jp/machine/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ベンダーによる曲げ加工に加え、ロールベンダーによるロール曲げ加工（曲面加工）にも対応し、製品の形状や材質に応じた高精度かつ安定した曲げ加工を実現します",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー溶接・TIG溶接・CO2溶接を使い分け、製品の形状や材質に応じた最適な溶接方法で、高品質な仕上がりを実現します",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・形状・数量などの条件により、別途ご相談が必要となる場合があります",
+    "url": "https://napic.co.jp/technology/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせフォーム（ご用件「採用について」）またはお電話でご連絡ください",
+    "url": "https://napic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォームのご用件で「採用について」をお選びください",
+    "url": "https://napic.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ナピック｜加工から、価値へ。 — 長野県諏訪市の精密板金加工、株式会社ナピック。 設計・プログラムから抜き・曲げ・溶接・塗装、検査・出荷まで一貫したワンストップ体制で、図面1枚からの試作・量産に短納期でお応えします。",
+    "url": "https://napic.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内｜株式会社ナピック - Napic — トップ 事業案内 01 設計・ プログラム 02 レーザー加工・ ターレットパンチ加工 03 ベンダー加工 04 ロール曲げ加工 05 切削加工 06 溶接加工 07 研磨加工・ 洗浄加工 08 塗装加工 09 品質検査 10 包装・ 梱包 11 運搬・ 納品 12 生産管理",
+    "url": "https://napic.co.jp/enterprise/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・見積もり｜株式会社ナピック — お名前 必須 メールアドレス 必須 電話番号 任意 お問い合わせ内容 必須 ファイル添付 任意 図面・写真（PDF／JPG／PNG／DXF、1ファイル10MBまで） プライバシーポリシー ご連絡先のみの入力でも結構です 確認画面へ進む",
+    "url": "https://napic.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【ウィズダフネ】価値が大きく変化した一般冒険者｜ｺﾞﾗｲﾇ＠娯楽... Apr 27, 2025 · 潜在はキナピック。 種族特性で魔法効果を強めやすいがMPは少ないので微妙。 継承用でいい。 オススメ：潜在継承 【魔術師】 アーシャ：転職先は「僧侶」、継承はカティノ 潜在はバティガレフ。 習得していくのが火属性なので一人育成してもいいかも。",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【ウィズダフネ】価値が大きく変化した一般冒険者｜ｺﾞﾗｲﾇ＠娯楽の犬小屋",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "【ウィズダフネ】価値が大きく変化した一般冒険者",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "❤をぽちって下さるだけでも励みになります。",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "さて少し間が空いてしまいましたが今回は「一般冒険者」です。",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "前回のアプデで大きく価値が変わったのでそれらに関して。",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "どのあたりが変わったかと言うと極稀という確率で",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "スキル継承の選択肢が増えるようになりました。",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   },
+   {
+    "quote": "直接育成してもいいですが、他キャラへのスキル継承に使う場合",
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "マサヒト@河童252号 on X: \"株式会社ナピックさん\" / X 株式会社ナピックさん 12 Nov 2026 02:18:31",
+    "url": "https://x.com/masaosi/status/2120702753563701525",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KAPIC 鹿児島県アジア太平洋農村研修センター (カピックセンター） | ...えくすて家napick 松戸店 | Matsudo-shi Chiba - Facebookオーディオ | ベリーズナピックスにお別れに大阪から名古屋に来ていま...NewsPicks（ニューズピックス） | Chiyoda-ku Tokyo お弁当をも ってきて木陰でのんびりするのもおすすめです。 カピックセンターの玄関ホールでは引き続きインドの 文化紹介をしております。 インド文化クイズも設置し ていますよ〜🇮🇳 #kapic #カピックセンター #インド文化 えくすて家napick 松戸店, Matsudo-shi. 143 likes · 76 were here. えくすて専門店 えくすて家napickの松戸店です！ 主にヘアエクステ、まつ Nov 2, 2019 · 全体的に音の厚さが増しますが、",
+    "url": "https://www.facebook.com/kapiccenter/",
+    "pass": 3
+   },
+   {
+    "quote": "オーディオ | ベリーズナピックスにお別れに大阪から名古屋に来ていま... Nov 2, 2019 · 全体的に音の厚さが増しますが、特にシンバルなどの 高音の深みや解像度が上がったサウンドでとてもダイ ナミックに聴こえます。 劇的変化ではないにしろ、満足のいく結果となって、 今回のCDトランスポーター導入は大成功といったとこ ろでしょうか。",
+    "url": "https://www.facebook.com/groups/233899196696841/posts/2626436337443103/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://napic.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://napic.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://napic.co.jp/enterprise/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://napic.co.jp/machine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://napic.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://napic.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://napic.co.jp/wp-content/uploads/2026/11/str3-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-moroto.com/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navick.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navic-n.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navic-n.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nabick.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/masaosi/status/2120702753563701525",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kapiccenter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/233899196696841/posts/2626436337443103/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/masaosi/status/2120702753563701525",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナピック 取扱製品 試作 小ロット",
+   "results": [
+    "https://napic.co.jp/",
+    "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "https://3d-moroto.com/prototype/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://www.nip.co.jp/products/sisaku_top.html",
+    "https://suwa.monozukuri.or.jp/hitowaza/03301/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナピック 会社概要 事業内容",
+   "results": [
+    "https://napic.co.jp/",
+    "https://navick.co.jp/company/",
+    "https://www.navic-n.co.jp/company/outline/",
+    "https://napic.co.jp/enterprise/",
+    "https://www.nabic.biz/company.html",
+    "https://nabic.biz/company2.html",
+    "https://www.navic-n.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナピック お問い合わせ メール",
+   "results": [
+    "https://www.navic-n.co.jp/contact/",
+    "https://napic.co.jp/contact/",
+    "https://nabick.co.jp/contact/",
+    "http://nabic.biz/contact.html",
+    "https://www.navic.cc/contact",
+    "https://navic-print.com/370-2/",
+    "https://napic.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ナピック",
+   "results": [
+    "https://note.com/gorakunoinugoya/n/n84041cff84ee",
+    "https://note.com/namenaname/n/ne1ba192a7ba3",
+    "https://note.com/shinizumi/n/n86b5808dbd45",
+    "https://note.com/lol_yunika/n/n87f5b14992bd",
+    "https://note.com/fujitsu_pr/n/n1464904f2fe7",
+    "https://note.com/alive_murre3591/n/ne4854ad19fcb",
+    "https://note.com/whaltreel/n/nef939263aec9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ナピック",
+   "results": [
+    "https://x.com/masaosi/status/2120702753563701525",
+    "https://x.com/",
+    "https://x.com/t_m_god/status/2106428750988800214",
+    "https://x.com/Coronaria1013_X",
+    "https://x.com/masaosi",
+    "https://x.com/teapick_teapick",
+    "https://x.com/Uenpo_me"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ナピック",
+   "results": [
+    "https://www.linkedin.com/check/en",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/company/nalux",
+    "https://jp.linkedin.com/",
+    "https://au.linkedin.com/company/login-nl",
+    "https://kr.linkedin.com/pulse/ai-marketing-2027-6-tools-7-predictions-every-kamatham-premaswini-bbq1f?tl=ko",
+    "https://ae.linkedin.com/in/gulrezalam1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ナピック",
+   "results": [
+    "https://www.facebook.com/pages/えくすて家napick/278595892207710/",
+    "https://www.facebook.com/kapiccenter/",
+    "https://www.facebook.com/napick.m/photos/",
+    "https://www.facebook.com/groups/233899196696841/posts/2626436337443103/",
+    "https://www.facebook.com/rio.tomita.33/posts/株式会社addictと戦略的パートナーシップを締結しました-addictはナハトのグループ会社で美容領域特化のsnsマーケティングカンパニーです日韓の美容メーカ/1690488826014852/",
+    "https://www.facebook.com/61557518889836/videos/774294455558754/",
+    "https://www.facebook.com/NewsPicks/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナピック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://napic.co.jp/社長/",
+    "https://note.com/s_nikagi",
+    "https://napic.co.jp/coo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナピック X 投稿",
+   "results": [
+    "https://x.com/masaosi/status/2120702753563701525",
+    "https://napic.co.jp/",
+    "https://x.com/mangala_763okyo/status/2125583502053900581",
+    "https://labomipost.com/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部11頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部11頁・検索9回）"
+ }
+}

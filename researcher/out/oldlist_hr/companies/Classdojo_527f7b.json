@@ -1,0 +1,832 @@
+{
+ "name": "Classdojo",
+ "aliases": [],
+ "context": "旧営業リスト｜Education Technology｜未接触",
+ "researched_at": "2026-12-01T06:17:53.992070+00:00",
+ "official_url": "https://www.classdojo.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$34,000",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$125,000,000",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "735 Tehama Street, San Francisco, CA 94103, US",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2011",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With Stories, teachers can securely share photos, videos and updates on a private feed so parents can see the classroom magic for themselves ✨",
+    "url": "https://www.classdojo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Love using @ClassDojo to practice mindfulness! What a great way to start the day",
+    "url": "https://www.classdojo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "😍 Thank you @ClassDojo for providing opportunities for scholars to not only complete lessons, but give us teachers some love!",
+    "url": "https://www.classdojo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how we protect our community of teachers, families, and students",
+    "url": "https://www.classdojo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ClassDojo Privacy Center",
+    "url": "https://www.classdojo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build stronger school-home connections to boost attendance, improve learning outcomes, and ensure teachers feel supported.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Private, student-facing views that help middle and high schoolers stay in the loop, without losing district oversight.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Track positive behavior trends, spot school-level progress, and reinforce your behavior framework across every school and student group districtwide.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade monitoring to support student safety and compliance, including optional CSAM and keyword scanning.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Social media integration",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "One centralized calendar to promote district events, family nights, and key dates.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover real stories from customers, the measurable impact they've achieved, and the latest press and articles exploring how we're moving the industry forward.",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring ISD School District",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Bryan Prybil unified 13 schools and doubled family engagement",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "ClassDojo is a global community of more than 50 million teachers and families who come together to share kids’ most important learning moments, in school and at home—through photos, videos, messages, and more.",
+    "url": "https://www.classdojo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From Marketing to Data Science to Design",
+    "url": "https://www.classdojo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Here at Dojo, with our ambition to give every kid on earth an education they love, we often talk about how we are working on the most important problem in the world. There is no shortage of impactful work to do, and we strive to make a real difference for kids, teachers, and families.",
+    "url": "https://www.classdojo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "When I look back at the past few years, it’s impressive how much we’re able to accomplish with such a small team. Everyone is empowered to ship and to make decisions—and we trust each other to do what is right for our community.",
+    "url": "https://www.classdojo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Behind the scenes is a hardworking team with strong principles that evolve for every phase along the way.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect downtime and sustainable pace, because burnout isn’t a badge.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Limit work in progress and take work all the way to users, because “almost done” is still not done.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Agree on the problem before splitting it up, mob on the hard parts, and keep each other unblocked.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Get work in front of real people early — prototypes, dogfooding, experiments, metrics. Recovering fast matters more than never breaking.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement > Continuous Output",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Retros, post-mortems, and real time for tooling and docs. Improvement is scheduled work — “try harder next time” is not a strategy.",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "If the embedded board is blocked by browser privacy settings,",
+    "url": "https://www.classdojo.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo has approximately",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ClassDojo is used by teachers and families in 90% of U.S. schools, so there's no rollout, no new apps, and no per-student fees. Set up once, and you're live with a platform your families already trust.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Buffalo Public Schools Case Study",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "ClassDojo is used by teachers and families in 90% of U.S. schools, so there's no rollout, no new apps, and no per-student fees. Set up once, and you're live with a platform your families already trust.",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Send one message across email, SMS, and automated voice messages.",
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "See how Jennifer Wagner turned 31 languages from a barrier into a bridge — connecting 7,900 families to their schools",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "What is something you do that's embarrassing to keep your students engaged? Breaking down how she uses Dojo Points.",
+    "url": "https://www.classdojo.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ClassDojo Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ClassDojo",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ClassDojo?",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ClassDojo have?",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ClassDojo | ClassDojo — ClassDojo connects K-12 teachers with families. Free classroom communication, behavior tracking, and student portfolios. Used in 95% of US schools.",
+    "url": "https://www.classdojo.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新しいClassDojoのご紹介 | ClassDojo — 参加する前に、メールアドレスと新しい認証用デバイスを登録しておいてください。 ClassDojoはCOPPA、FERPA、GDPRに準拠しています。 Learn more",
+    "url": "https://www.classdojo.com/ja-jp/sayhello/",
+    "pass": 3
+   },
+   {
+    "quote": "クラス全体をひとつにつなぐアプリ | ClassDojo — 詳しくはこちら。 自分の学校や学区に導入してもらうには、どうすればよいですか？ スクール・リーダーや学区の責任者に、ClassDojoを学校全体または学区全体で導入すると何ができるかを見てもらいましょう。",
+    "url": "https://www.classdojo.com/ja-jp/teachers/",
+    "pass": 3
+   },
+   {
+    "quote": "楽しい学校生活はClassDojoで始まります | ClassDojo — 学校がClassDojo schoolwideを採用すると、事前にアカウントを作成してClassDojoを利用していた教職員は、自分の作成済みアカウントからお気に入りにアクセスできるようになります。",
+    "url": "https://www.classdojo.com/ja-jp/schools/",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojoアプリを無料でダウンロード | ClassDojo — お子様の教室からのメッセージや写真を見逃さないようにしましょう。 ClassDojoモバイルアプリをダウンロードし、お子様が最高の自分になるお手伝いをしましょう。",
+    "url": "https://www.classdojo.com/ja-jp/download/",
+    "pass": 3
+   },
+   {
+    "quote": "クラス全体をひとつにつなぐアプリ | ClassDojo — ロスタリング対応の学校とは、Student Information System（SIS）をClassDojoにコネクトしてロスタリングを有効にしている学校のことです。 この同期により、生徒、クラス／在籍情報、教職員、保護者の情報が自動で取り込まれ、常に最新の状態に保たれます。",
+    "url": "https://www.classdojo.com/ja-jp/teachers/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちについて | ClassDojo — ClassDojoは、5,000万人以上の先生とご家族が集まり、子どもたちの学校やおうちでのいちばん大切な学びの瞬間を、写真や動画、メッセージなどを通して共有するための、世界的なコミュニティです。",
+    "url": "https://www.classdojo.com/ja-jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | ClassDojo for Districts | ClassDojo — Discover real stories from customers, the measurable impact they've achieved, and the latest press and articles exploring how we're moving the industry forward.",
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo - Customer Case Study — ClassDojo (Internet) partnered with STRV to solve key challenges. \"ClassDojo - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/strv/case-study/classdojo-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo B2B Case Studies & Customer Successes — See how ClassDojo solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/classdojo",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo | ClassDojo — ClassDojo connects K-12 teachers with families. Free classroom communication, behavior tracking, and student portfolios. Used in 95% of US schools.",
+    "url": "https://www.classdojo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "20 ClassDojo Case Studies, Success Stories, & Customer ... — Narrow down 20 case studies by company size & industry to find out how ClassDojo works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/classdojo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo – Funding, Acquisitions & Key Rivals – 2026 — ClassDojo's estimated annual revenue is currently $74.7M per year. The estimated revenue per employee at ClassDojo is $148.8K. To date, ClassDojo has raised $221M in funding. ClassDojo's estimated valuation is believed to be around $1.3B. The current employee count at ClassDojo is approximately 500+.",
+    "url": "https://compworth.com/company/classdojo",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo - 2026 Company Profile, Funding & Investors | The ... — Oct 17, 2026 · ClassDojo is a Media & Entertainment company based in San Francisco, United States, founded in 2011. It has raised $221.2M across 9 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/classdojo/xfqnzz0zo19z7g7la",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo Revenue, Funding & Valuation - prospeo.io — ClassDojo has revenue of $16,000,000, estimated valuation of $51,200,000, $125,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo - 2026 Company Profile, Team, Funding & Competitors ...ClassDojo: Revenue, Competitors, Alternatives - GrowjoClassDojo 2026 Company Profile: Valuation, Funding ...ClassDojo Revenue 2023: $51.9M Est., $231M Raised - LATKA — Jul 21, 2026 · ClassDojo is a series D company based in San Francisco (United States), founded in 2011 by Liam Don and Sam Chaudhary. It operates as a Classroom behavi",
+    "url": "https://tracxn.com/d/companies/classdojo/__vmj61u8rVaGiykJZq1nONoWLxGNi28-gj6IfTMUvfH4",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo: Revenue, Competitors, Alternatives - Growjo — ClassDojo’s first eight years as an edtech consumer startup could look like failure: zero revenue; no paid users; and a team that hasn’t aggressively grown in years.",
+    "url": "https://growjo.com/company/ClassDojo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ClassDojo (@ClassDojo) / X One of the major systems we use to run ClassDojo, Amazon Web Services (AWS), is currently experiencing a widespread outage. Because of this, parts of the app or website may be loading slowly or not at all.",
+    "url": "https://x.com/classdojo",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo (@ClassDojo) / Posts and Replies / X You can now share your Canva designs directly to ClassDojo – no more downloading and re-uploading files. That means classroom updates, newsletters, and announcements can go straight to families in just a few clicks. 🙌",
+    "url": "https://x.com/ClassDojo/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojoEngineering (@ClassDojoEng) / Posts / X Ed tech startup ClassDojo spent 11 years winning over teachers with its classroom app, today reaching 51 million kids.Now valued at $1.25B by Tencent, ClassDojo's unveiling its next act: an ambitious virtual world it claims will come parent-approved.",
+    "url": "https://x.com/ClassDojoEng",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo (@ClassDojo) / Posts and Replies / X - x.com Jun 12, 2011 · You can now share your Canva designs directly to ClassDojo – no more downloading and re-uploading files. That means classroom updates, newsletters, and announcements can go straight to families in just a few clicks. 🙌",
+    "url": "https://x.com/ClassDojo/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo on X: \"Teachers, there’s only ONE WEEK LEFT to ... Aug 24, 2026 · Post your video, tag @ classdojo, and use #ClassDojoBTS to enter. Just make sure your post is public so we can see it! ⏰ Only one week left. Don’t wait to enter!",
+    "url": "https://x.com/ClassDojo/status/2092028401184047424",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ClassDojo - LinkedIn ClassDojo’s flagship app is the #1 communication app connecting K-8 teachers, children, and families, globally. They use it to share what’s happening throughout the day through photos, videos ...",
+    "url": "https://www.linkedin.com/company/classdojo",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo - LinkedIn About ClassDojo connects teachers with students and parents to build amazing classroom communities.",
+    "url": "https://www.linkedin.com/products/classdojo",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo for Districts - LinkedIn ClassDojo for Districts is designed for pre-K through high school, offering seamless single sign-on, automatic rostering, full message histories, 24/7 support, and industry-leading privacy and ...",
+    "url": "https://www.linkedin.com/company/classdojofordistricts",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo: Jobs | LinkedIn We started by building a network that connects teachers, children, and families. ClassDojo’s flagship app is the #1 communication app connecting K-8 teachers, children, and families, globally.",
+    "url": "https://www.linkedin.com/company/classdojo/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Chaudhary - ClassDojo | LinkedIn犬社長｜noteClassDojo CEO, Founder, Key Executive Team, Board of ...Sam Chaudhary - Co-Founder & CEO at ClassDojo | The Org About Building ClassDojo. Goal is to help humanity flourish, by giving every child on Earth an… noteは「書きたいことを書く」だけじゃ伸びない。 私が“戦略的に書く”と決めた理由 好決算の罠？ なぜ期待は裏切られるのか？ 狙うべき銘柄とは？ 【続編】2026版らっこ氏の手法を応用した実践ロードマップを作ってみた！ Explore {ClassDojo's key management p",
+    "url": "https://www.linkedin.com/in/samchaudhary",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ClassDojo - FacebookClassDojo Teacher Community - FacebookClassDojo Help Center - FacebookClassDojo - Winter has arrived in Dojo Islands!!! ️ ...Using ClassDojo Without the App - FacebookClassDojo - Formative assessment tools come in many... | FacebookClassDojo - This. Is. HUGE! If you’ve been ... - Facebook Aug 26, 2026 · Introducing Canva inside ClassDojo 🎨 Your entire Canva library is now acces",
+    "url": "https://www.facebook.com/classdojo/",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo Teacher Community - Facebook ClassDojo is an always FREE school communication platform that teachers, students, and families use every day to build close-knit communities by sharing what’s being learned through photos, videos, and messages.",
+    "url": "https://www.facebook.com/groups/classdojoteachers/",
+    "pass": 3
+   },
+   {
+    "quote": "ClassDojo Help Center - Facebook 51 people talking about this ClassDojo is a free classroom communication app that lets teachers, parents, and students share updates, messages, and behavior feedback in real time. The basic version costs nothing, while extra features like tutoring are part of a paid subscription you can skip.",
+    "url": "https://www.facebook.com/fb-answers/classdojo-help-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Using ClassDojo Without the App - Facebook You can use ClassDojo without the app by accessing it through the website at classdojo.com on a computer or browser. The free version works for most parent-teacher communication, and you don’t have to pay the $10.99/month or $70/year Plus subscription to get updates and messages.",
+    "url": "https://www.facebook.com/fb-answers/class-dojo-without-app/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.classdojo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.classdojo.com/districts/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.classdojo.com/districts/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.classdojo.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.classdojo.com/jobs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/strv/case-study/classdojo-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/classdojo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/classdojo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/classdojo/xfqnzz0zo19z7g7la",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/classdojo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/classdojo/__vmj61u8rVaGiykJZq1nONoWLxGNi28-gj6IfTMUvfH4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/classdojo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClassDojo/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClassDojoEng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/classdojo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/classdojo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/classdojofordistricts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/classdojo/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/classdojo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/classdojoteachers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/classdojo-help-center/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/class-dojo-without-app/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/samchaudhary",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/classdojo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClassDojo/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClassDojo/status/2092028401184047424",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Classdojo 日本 導入",
+   "results": [
+    "https://www.classdojo.com/ja-jp/",
+    "https://www.classdojo.com/ja-jp/sayhello/",
+    "https://www.classdojo.com/ja-jp/teachers/",
+    "https://www.classdojo.com/ja-jp/schools/",
+    "https://www.classdojo.com/ja-jp/download/",
+    "https://www.classdojo.com/ja-jp/learnmore/",
+    "https://claude.com/ja/customers/classdojo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://news.mynavi.jp/techplus/article/20261008-5094951/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo Japan",
+   "results": [
+    "https://www.classdojo.com/ja-jp/",
+    "https://www.classdojo.com/ja-jp/teachers/",
+    "https://www.classdojo.com/ja-jp/about/",
+    "https://www.classdojo.com/ja-jp/download/",
+    "https://www.classdojo.com/ja-jp/sayhello/",
+    "https://www.classdojo.com/ja-jp/remotelearning/",
+    "https://student.classdojo.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo manufacturing customer case study",
+   "results": [
+    "https://www.classdojo.com/districts/customer-stories/",
+    "https://www.casestudies.com/company/strv/case-study/classdojo-customer-case-study",
+    "https://www.casestudies.com/company/classdojo",
+    "https://www.classdojo.com/",
+    "https://www.featuredcustomers.com/vendor/classdojo/case-studies",
+    "https://trophy.so/blog/classdojo-gamification-case-study",
+    "https://www.etiennelawlor.com/work/classdojo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.classdojo.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/classdojo",
+    "https://www.thecompanycheck.com/company/b/classdojo/xfqnzz0zo19z7g7la",
+    "https://prospeo.io/c/classdojo-revenue",
+    "https://tracxn.com/d/companies/classdojo/__vmj61u8rVaGiykJZq1nONoWLxGNi28-gj6IfTMUvfH4",
+    "https://growjo.com/company/ClassDojo",
+    "https://pitchbook.com/profiles/company/55004-32",
+    "https://getlatka.com/companies/classdojo.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Classdojo",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/____kunnn/n/n022361343c96",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kentabright/n/nb116f899a6ac",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Classdojo",
+   "results": [
+    "https://x.com/classdojo",
+    "https://x.com/ClassDojo/with_replies",
+    "https://x.com/ClassDojoEng",
+    "https://jf.x.com/images/media-preview/2124769676437905778",
+    "https://x.com/weaverfuck/status/2127338344627548458",
+    "https://x.com/EISDofSA/status/2127523135570239562",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Classdojo",
+   "results": [
+    "https://www.linkedin.com/company/classdojo",
+    "https://www.linkedin.com/products/classdojo",
+    "https://www.linkedin.com/company/classdojofordistricts",
+    "https://www.linkedin.com/company/classdojo/jobs",
+    "https://www.linkedin.com/company/class-dojo",
+    "https://www.linkedin.com/in/samchaudhary",
+    "https://www.linkedin.com/in/liamdon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Classdojo",
+   "results": [
+    "https://www.facebook.com/classdojo/",
+    "https://www.facebook.com/groups/classdojoteachers/",
+    "https://www.facebook.com/fb-answers/classdojo-help-center/",
+    "https://www.facebook.com/fb-answers/class-dojo-without-app/",
+    "https://www.facebook.com/classdojo/posts/formative-assessment-tools-come-in-many-different-shapes-and-forms-one-of-our-fa/846222025443562/",
+    "https://www.facebook.com/classdojo/posts/this-is-huge-if-youve-been-wanting-mojo-to-visit-your-school-win-scholarships-fo/1011310574358676/",
+    "https://www.facebook.com/classdojo/posts/winter-has-arrived-in-dojo-islands-kids-can-explore-penguin-hockey-ice-dragons-c/1274661114690286/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.classdojo.com/",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://www.linkedin.com/in/samchaudhary",
+    "https://note.com/kiyosan14",
+    "https://www.cbinsights.com/company/classdojo/people",
+    "https://theorg.com/org/classdojo/org-chart/sam-chaudhary"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Classdojo X 投稿",
+   "results": [
+    "https://x.com/classdojo",
+    "https://x.com/ClassDojo/with_replies",
+    "https://www.classdojo.com/",
+    "https://x.com/ClassDojo/status/2092028401184047424",
+    "https://www.classdojo.com/ja-jp/schools/",
+    "https://help.classdojo.com/hc/en-us/articles/360022857031-Post-to-a-Student-Portfolio",
+    "https://www.classdojo.com/resources/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

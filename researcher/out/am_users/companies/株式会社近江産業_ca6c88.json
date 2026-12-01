@@ -1,0 +1,652 @@
+{
+ "name": "株式会社近江産業",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T06:18:19.219291+00:00",
+ "official_url": "http://oumisg.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-2825 新潟県胎内市坂井2632-55",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　田村　昇",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "9名（他役員5名）",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "材質は鉄、SUS、アルミ、銅などがメインです",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質もAL・SUS・Fe薄板や厚板など様々な製品にお応えします",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社は、1990年に先代社長が新発田市で創業し、1998年現在の胎内市坂井工業団地に移転し自然豊かな場所で産業機械部品、金型部品を中心にモノづくりしてきました",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールまたはFAXにて、お客様より図面を送付いただいた後、お見積を発行します",
+    "url": "http://oumisg.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "近江産業へのお問い合わせ・見積りのご依頼は、",
+    "url": "https://www.ohmi-sangyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "近江テクノメタル お問い合わせ | 近江産業株式会社",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal-contact/",
+    "pass": 3
+   },
+   {
+    "quote": "近江テクノメタルへのお問い合わせ・見積りのご依頼は、",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal-contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 近江産業 新潟県 胎内市",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "材料調達から設計、加工、製品量産まで",
+    "url": "https://www.ohmi-sangyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "材質もAL・SUS・Fe薄板や厚板など様々な製品にお応えします",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は図面通りの製品を作るだけではなく、今までに培ったノウハウを基に試作段階から参入させていただき、",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "塗装・組立・検査・パイプ加工など最終製品の工程もお任せいただけます",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "1. 法規制及び社会的要求事項を遵守し、当社の製品を安心して使って頂けるようにする",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼メーカーから直接母材を受取れる専用岸壁を有し、コイル製品・厚板製品はもとより、",
+    "url": "https://www.ohmi-sangyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "板金製品をはじめ各種加工品に到るまで、関係会社機能を駆使した幅広い製品のラインナップと機能の守備範囲の広さで、",
+    "url": "https://www.ohmi-sangyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も総合金属製品のサプライヤーとしての近江産業にご期待ください",
+    "url": "https://www.ohmi-sangyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "さまざまな製品の外側部分を手掛けるフォックさんに、来日までの経緯や異国の地で働く上での苦労、仕事の魅力などについて聞いた",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "「お客さまからいただいた製品の図面を、より製作しやすくコストも掛からないよう板金加工用に作り直しています",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "基本的に、太陽光発電の蓄電池ボックスや灰皿、制御盤など、さまざまな製品の外側部分の設計です」",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "――フォックさんが設計・開発した自社製品のトラック昇降台は、「積み込みが楽になった」「踏板が可動式なので駐車しやすい」と運転手から好評だ",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "「お客さまが求める製品の設計を、これからも一緒に進めていきたいです",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "仕切り板というものを組んで行くのですが、1人で1つの製品を作ると達成感があります",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "「小柄だからか、割と小さな製品の溶接を任されることが多いです",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "でも、もっと大きな製品の溶接にもどんどんチャレンジしてみたい",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット・多品種・量産の生産まで高品質・短納期で対応",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は図面通りの製品を作るだけではなく、今までに培ったノウハウを基に試作段階から参入させていただき、",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまと設計内容のヒアリングを行うたびに手直しを進め、試作に取り掛かるまで1年掛かりました",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TOP | 近江産業株式会社 — FAX : 06-4394-3700 近江産業の強み 近江テクノメタル お問い合わせ 金属加工メニュー レベラー加工 スリット加工 レーザー加工 製品企画・設計 抜き・曲げ・プレス・溶接 塗装・組立・検査・パイプ加工 お問い合わせ 会社情報 会社概要 事業部案内 沿革 企業 ...",
+    "url": "https://www.ohmi-sangyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "近江テクノメタル | 近江産業株式会社 — 近江産業の板金部門として、商品開発から 小ロット・多品種・量産の生産まで高品質・短納期で対応。 材質もAL・SUS・Fe薄板や厚板など様々な製品にお応えします 近江テクノメタルの社名は、金属材料から完成品までの一貫生産をめざす近江産業の板金部門として、その一員であることを明確 ...",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 近江産業|新潟県胎内市小ロットから大ロットまでお客様のニーズに応える製造体制 ｜ 近江鍛...試作・小ロット・量産の製作体制 – MIXER近江電子工業（株） — SERVICE 事業案内 金属精密機械加工 CNC旋盤、マシニングセンタ、ワイヤー、放電、平研磨などの加工機による、主に産業機械部品の金属加工を行っています。 多品種小ロット単品～量産まで対応します。 材質は鉄、SUS、アルミ、銅などがメインです。 高品質な製品を低コストで安定的に供給します 本社工場の自動生産ライン、長崎工場の自動生産ラインは高い生産力を持っています。 それにより、高品質な製品を、低コストでの提供を実現しています。 品質管理について Strength.01 小ロットから大ロットまで MIXER / PRODUCTION-SYSTEM 試作・小ロット・量産の製作体制 仕上がりまで見据えて工程を組み立てる",
+    "url": "http://www.oumisg.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 近江産業株式会社 — 会社概要 社名 近江産業株式会社 所在地 本社・鶴浜鉄鋼センター 〒551-0023 大阪市大正区鶴町4丁目13番13号 map 四ツ橋オフィス 〒550-0013 大阪市西区新町1丁目4番24号 大阪四ツ橋新町ビル6階 map TEL / FAX 総務部：TEL：06-4394-3500 (代) FAX：06-4394-3700 営業部：TEL：06-4394 ...",
+    "url": "https://www.ohmi-sangyo.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 近江産業株式会社 — FAX : 06-4394-3700 近江産業の強み 近江テクノメタル お問い合わせ 金属加工メニュー レベラー加工 スリット加工 レーザー加工 製品企画・設計 抜き・曲げ・プレス・溶接 塗装・組立・検査・パイプ加工 お問い合わせ 会社情報 会社概要 事業部案内 沿革 企業 ...",
+    "url": "https://www.ohmi-sangyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 近江産業|新潟県胎内市会社概要｜株式会社近江産業近江産業株式会社 - 大阪府・製造業界の企業情報 | Baseconnect近江産業株式会社（大阪府）の会社概要・役員 | Compalyze会社概要 ｜ 近江鍛工株式会社 — COMPANY 会社概要 ... この度は、弊社ホームページにアクセスして頂き誠にありがとうございます。 弊社は、1990年に先代社長が新発田市で創業し、1998年現在の胎内市坂井工業団地に移転し自然豊かな場所で産業機械部品、金型部品を中心にモノづくりしてき ... 株式会社近江産業 滋賀県長浜市八幡東町48-1 TEL：0749-62-6299 近江産業株式会社（大阪府大阪市）の企業情報ページ。製造業界の会社・従業員数104名。事業内容・役員・連絡先をBaseconnectで確認できます。 事業概要 近江産業株式会社は、鉄鋼材料の流通加工を主軸とする総合金",
+    "url": "https://oumisg.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社近江産業近江産業株式会社 - 大阪府・製造業界の企業情報 | Baseconnect近江産業株式会社（大阪府）の会社概要・役員 | Compalyze会社概要 ｜ 近江鍛工株式会社 — 株式会社近江産業 滋賀県長浜市八幡東町48-1 TEL：0749-62-6299 近江産業株式会社（大阪府大阪市）の企業情報ページ。製造業界の会社・従業員数104名。事業内容・役員・連絡先をBaseconnectで確認できます。 事業概要 近江産業株式会社は、鉄鋼材料の流通加工を主軸とする総合金属製品サプライヤーです。 同社は大阪湾に面した鶴浜鉄鋼センターに1,000t級の船が接岸可能な専用岸壁を保有し、鉄鋼メーカーから直接母材を調達できる強みを持っています。 会社概要 Overview ... 会社概要 OVERVIEW 代表挨拶 MESSAGE 沿革 HISTORY 事業所紹介・ネット",
+    "url": "https://www.kensetumap.com/company/330848/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "近江産業株式会社 - 大阪府・製造業界の企業情報 | Baseconnect — 近江産業株式会社（大阪府大阪市）の企業情報ページ。製造業界の会社・従業員数104名。事業内容・役員・連絡先をBaseconnectで確認できます。",
+    "url": "https://baseconnect.in/companies/a5d4daf8-ab1a-48b3-bd1b-453d69b07d41",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 近江産業株式会社 — 近江産業へのお問い合わせ・見積りのご依頼は、 下記電話番号 / FAXより受け付けております。",
+    "url": "https://www.ohmi-sangyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "近江テクノメタル お問い合わせ | 近江産業株式会社 — 近江テクノメタルへのお問い合わせ・見積りのご依頼は、 下記電話番号 / FAXより受け付けております。",
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal-contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 近江産業 新潟県 胎内市 — 株式会社 近江産業へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - トポス Produce 近江産業 — 0749-62-6299 ＊受付時間 営業時間 9：00〜17：00 定休日 土・日曜日 FAXでのお問い合わせ 0749-62-6304 ＊受付時間 24時間365日受付 メールでのお問い合わせ info@topos-omi.co.jp ＊受付時間 24時間365日受付",
+    "url": "http://www.topos-oumi.com/Contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "鉄鋼業界で働く／グローバル人材編／インタビュー／鉄利用の多彩さに... Oct 15, 2021 · 鉄鋼業界のさまざまなシーンでグローバル人材が活躍している。近江産業（本社＝大阪市大正区、水口哲社長）開発部で働くグエン・タン・フォックさんは、技術力の高い日本で仕事に挑戦したいという憧れを持ち、2008年、ベトナムから来日。同年2月に入社以降、正社員として、CADなどの ...",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界で働く／ ―女性工場職編― インタビュー／工程超えた多能工目... Jun 14, 2021 · 鉄鋼業界で働く女性が増えている。関西地区のコイルセンター、近江産業（本社＝大阪市大正区、水口哲社長）のグループ会社で板金加工などを行う近江テクノメタル（本社＝兵庫県尼崎市、中倉孝社長）では、製造2課の松本美奈子さんが、溶接作業を日々行っている。鉄鋼業界に飛び込んだ ...",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "鉄鋼業界で働く／グローバル人材編／インタビュー／鉄利用の多彩さに驚き｜日刊産業新聞",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界で働く／グローバル人材編／インタビュー／鉄利用の多彩さに驚き",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界のさまざまなシーンでグローバル人材が活躍している。近江産業（本社＝大阪市大正区、水口哲社長）開発部で働くグエン・タン・フォックさんは、技術力の高い日本で仕事に挑戦したいという憧れを持ち、2008年、ベトナムから来日。同年2月に入社以降、正社員として、ＣＡＤなどのソフトを使用し日々設計の仕事に取り組んでいる。さまざまな製品の外側部分を手掛けるフォックさんに、来日までの経緯や異国の地で働く上での苦労、仕事の魅力などについて聞いた。",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "――日本に対してどんな印象を持っていましたか。",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "「小さなころから、ソニーやパナソニックなど多くの日本企業がベトナムでも知られていて、技術力の高い国という印象がありました。大学では機械系の学部で学んだのですが、その際にも日本の技術水準の高さを知る機会が多かったです。また、ベトナム人は日本が好きですし、同じアジア人だから親しみも持っていますよ」",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "「大学卒業後、3年ほどベトナムの企業で噴水や自動散水機の設計に携わっていました。それまで海外渡航の経験がなく、24歳くらいのころ、『海外に行ってみたい。技術の優れた日本で仕事にチャレンジしてみたい』という気持ちが高まり、海外採用エージェントに登録しました。若いから失敗しても大丈夫、という気持ちがあり、若かったからこそできた行動ですね」",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "――採用エージェントのマッチングで出会ったのが近江産業だった。",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "「日本で働くと決意し、日本語を2―3カ月ほど学んだ段階で、07年に入社試験を受けました。面接で緊張してしまい、ほとんど話せなかったのを覚えています…。指定された図面通りのデータを作る設計の試験は、経験者ということもあり問題なくこなせました」",
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界で働く／ ―女性工場職編― インタビュー／工程超えた多能工目指す｜日刊産業新聞",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界で働く／ ―女性工場職編― インタビュー／工程超えた多能工目指す",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼業界で働く女性が増えている。関西地区のコイルセンター、近江産業（本社＝大阪市大正区、水口哲社長）のグループ会社で板金加工などを行う近江テクノメタル（本社＝兵庫県尼崎市、中倉孝社長）では、製造2課の松本美奈子さんが、溶接作業を日々行っている。鉄鋼業界に飛び込んだきっかけや仕事の魅力について聞いた。",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "「前職はケーキ店に勤務し、ケーキ作りに携わっていました。姉がビスを研磨する工場で働いており、仕事の話を聞いたり、姉の職場の皆さんとレクリエーションでお会いしたりする機会などを持つ中で、私も工場で働いてみたいと思い、21歳の時に入社しました。ケーキ店もそうですが、“モノづくり\"が好きなのかもしれません」",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "「前工程作業や別部門の溶接業務を経て、現在は電車の電源ボックスの溶接作業をメインに担当しています。今日も、海外の新幹線向け電源ボックスの溶接を行っていたんですよ」",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "「図面を読んで形にしていくのがとても楽しいです。仕切り板というものを組んで行くのですが、1人で1つの製品を作ると達成感があります。作業で汚れたり汗をかいたりするのも苦ではなく、むしろ仕事をした感じがして好きですね」",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "――実際の生活に密着しているものを数多く製作している。",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   },
+   {
+    "quote": "「テレビなどで電車の特集を見ると、『もしかしたら自分の作った電源ボックスが搭載された車両かもしれない』とモチベーションが上がります。東京ディズニーリゾートのモノレール向け電源ボックスや、大手コンビニエンスストアのコピー機の一部にも携わりました」",
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "鉄鋼新聞 / Japan Metal Daily on X: \"熱延CCの近江産業／グループ2社... 熱延CCの近江産業／グループ2社とシナジー創出／包括的な二・三次加工展開 https://t.co/yQbfiUudLB 05 Oct 2026 22:05:00",
+    "url": "https://x.com/TEKKOSHIMBUN/status/2107230601753313291",
+    "pass": 3
+   },
+   {
+    "quote": "JFE商事株式会社 on X: \"大阪/薄板・ブリキ室は、10月7日～9日開催の... 大阪/薄板・ブリキ室は、10月7日～9日開催の「ものづくりワールド大阪」に出展しました📣 JFEグループの素材力と、近江産業・和信産業との連携による設計、加工、組立までの一貫ソリューションをご覧いただきました💁♀️ 会期中は約200社がブースへ来訪。 今後もお客様への価値提供に ...",
+    "url": "https://x.com/JFE_shoji/status/2114552710867603926",
+    "pass": 3
+   },
+   {
+    "quote": "JFE商事株式会社 on X: \"\\本日開幕 ／ 10月7日～9日、インテックス大... 出展情報📣 大阪/薄板・ブリキ室は、10月7日～9日に開催される「ものづくりワールド大阪」に出展します！ コイルセンター機能と二次加工機能を併せ持つ近江産業・和信産業と共同で、データセンター向けソリューションやEV急速充電器関連製品などをご紹介📷ぜひブースへお立ち寄り ...",
+    "url": "https://x.com/JFE_shoji/status/2107630913077264894",
+    "pass": 3
+   },
+   {
+    "quote": "お暑うございます。 こまめに水分を摂って、 熱中症対策を万全に行な... お暑うございます。こまめに水分を摂って、熱中症対策を万全に行なってください。今日も1日ご安全に！面取り機 近江産業 SPN-505D 100V岩井マシンセンター茨城県岩井市岩井2258 ℡0297-47-5920 💬0 🔄1 🤍22 📊221 📎",
+    "url": "https://x.com/onuma_mc/status/1677123106568310785",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 近江産業 | Tainai-shi Niigata - Facebook May 18, 2017 · 株式会社 近江産業, Tainai. 2 likes. 金属精密機械加工。 鉄、アルミ、ステンレス、銅など NC旋盤、マシニング、放電、ワイヤー加工 単品～量産まで。",
+    "url": "https://www.facebook.com/p/株式会社-近江産業-100071615467167/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社近江産業 | Takashima-shi Shiga - Facebook 有限会社近江産業, Takashima. 高島市のふるさと納税楽天版に早起き鳥（近江産業）の高島ちぢみシリー",
+    "url": "https://www.facebook.com/people/有限会社近江産業/100064520539618/",
+    "pass": 3
+   },
+   {
+    "quote": "近江産業 (株) - Facebook 近江産業 (株)",
+    "url": "https://www.facebook.com/近江産業株-284801101611567/",
+    "pass": 3
+   },
+   {
+    "quote": "近江産業 - Facebook 近江産業 - Facebook ... 近江産業",
+    "url": "https://www.facebook.com/近江産業-130563920397085/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://oumisg.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://oumisg.jp/2026-2027.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://oumisg.jp/SDGs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmikasei.com/keyword/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal-contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/64008/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sangyo_web/n/nf44f1295d435",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TEKKOSHIMBUN/status/2107230601753313291",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JFE_shoji/status/2114552710867603926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JFE_shoji/status/2107630913077264894",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/onuma_mc/status/1677123106568310785",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-近江産業-100071615467167/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/有限会社近江産業/100064520539618/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/近江産業株-284801101611567/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/近江産業-130563920397085/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TEKKOSHIMBUN/status/2107230601753313291",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "近江産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ohmi-sangyo.co.jp/",
+    "https://www.ohmikasei.com/keyword/prototype-small-lot/",
+    "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal/",
+    "http://www.oumisg.jp/",
+    "https://www.omitanko.co.jp/about/strength1",
+    "https://mixercoltd.com/production-system/",
+    "https://ohmi-ele.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "近江産業 会社概要 事業内容",
+   "results": [
+    "https://www.ohmi-sangyo.co.jp/company/overview/",
+    "https://www.ohmi-sangyo.co.jp/company/",
+    "https://oumisg.jp/",
+    "https://www.kensetumap.com/company/330848/profile.php",
+    "https://baseconnect.in/companies/a5d4daf8-ab1a-48b3-bd1b-453d69b07d41",
+    "https://compalyze.co.jp/company/2120001076133",
+    "https://www.omitanko.co.jp/company/overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "近江産業 お問い合わせ メール",
+   "results": [
+    "https://www.ohmi-sangyo.co.jp/contact/",
+    "https://www.ohmi-sangyo.co.jp/ohmi-techno-metal-contact/",
+    "https://ja.nc-net.or.jp/company/64008/inquiry/",
+    "http://www.topos-oumi.com/Contact.html",
+    "https://oumi-kogyo.jp/contact/",
+    "https://www.omi-mining.co.jp/contact/",
+    "https://www.omitanko.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 近江産業",
+   "results": [
+    "https://note.com/shineheart/n/n08b5114a5d30",
+    "https://note.com/sangyo_web/n/n7f2aea8d32e9",
+    "https://note.com/sangyo_web/n/nf44f1295d435",
+    "https://note.com/mobio_osaka/n/n5587e63fa197",
+    "https://note.com/teco20201247/n/nbe6d917589f3",
+    "https://note.com/dac/n/nfbf3a9643b45",
+    "https://note.com/shigatoco/n/n09bcf723a70d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 近江産業",
+   "results": [
+    "https://x.com/TEKKOSHIMBUN/status/2107230601753313291",
+    "https://x.com/JFE_shoji/status/2114552710867603926",
+    "https://x.com/JFE_shoji/status/2107630913077264894",
+    "https://x.com/onuma_mc/status/1677123106568310785",
+    "https://x.com/akakit/status/2063082387169505358",
+    "https://x.com/BiwakoOhmiLove/status/2127524321413542253",
+    "https://x.com/JFE_shoji"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 近江産業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 近江産業",
+   "results": [
+    "https://www.facebook.com/p/株式会社-近江産業-100071615467167/",
+    "https://www.facebook.com/people/有限会社近江産業/100064520539618/",
+    "https://www.facebook.com/近江産業株-284801101611567/",
+    "https://www.facebook.com/近江産業-130563920397085/",
+    "https://www.facebook.com/近江産業株式会社-218115402939074/",
+    "https://www.facebook.com/hayaokidori.co.jp/",
+    "https://www.facebook.com/omijofu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "近江産業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "近江産業 X 投稿",
+   "results": [
+    "https://www.ohmi-sangyo.co.jp/",
+    "https://x.com/TEKKOSHIMBUN/status/2107230601753313291",
+    "https://www.ohmi-sangyo.co.jp/company/",
+    "https://x.com/ouminoko",
+    "https://www.instagram.com/p/DgXW-XCBSCs/",
+    "https://www.syakouba.com/album/album.php?u=a/774ca7af1f",
+    "https://search.yahoo.co.jp/realtime/search/近江鉄道/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部19頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部19頁・検索9回）"
+ }
+}

@@ -1,0 +1,1873 @@
+{
+ "name": "Clau",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T06:42:19.994239+00:00",
+ "official_url": "https://clau.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "アンソロピックのClaude、日本の導入企業10倍に IPO資金でアジア開拓 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "米ナスダック市場に上場した米アンソロピックが日本でも存在感を高めている",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本はサプライチェーンやロボティクスなどで幅広い知見を持っており、AIが経済を変革していく上で大きな役割を担うだろう」",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトバンクG、サイバー防御もOpenAI全振り 日本で陣営づくり急ぐ",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "アンソロピック、日本で狙う「Claude」ドミノ ソフト開発を自動化",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が恋した日本の広告 「SATO 2531」（2025年）",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude（クロード）総合支援サービス〜導入も活用もお任せください | クラスメソッド株式会社 | クラウド・生成AI技術支援",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業として初めてパートナーイノベーションアライアンスに参画",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "AWS Summit Tokyoのクラスメソッドブースでのメーカー登壇、共催セミナー開催も実現",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Pro/Max/Teamについて、代理店（クラスメソッド）から購入したいのですが可能ですか？",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語でのお問い合わせ対応（メール・チャット）",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude日本版が登場へ Anthropicが秋に日本事務所を開設 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "L.L.Bean日本支社、27年2月に事業終了 店舗は閉店",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "H3と並ぶ日本の宇宙輸送の柱へ 小型ロケット「イプシロンS」飛行再開への道筋",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claude日本版が登場へ Anthropicが秋に日本事務所を開設",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "生成AIの「Claude」を展開するAnthropicは25日、2025年秋に東京にアジア太平洋地域(APAC)で初めてとなる事務所を開設し、AIアシスタント「Claude(クロード)」の日本語版をリリースすると発表した",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "APAC初拠点として日本を選んだ背景には、日本企業におけるClaudeの急速な普及と、パナソニックや楽天といった大手企業との戦略的提携が挙げられている",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後展開するClaudeの日本語版は、スマートフォン、ウェブ、デスクトップなどのプラットフォーム上で完全にローカライズされた日本語対応が可能で、自然な日本語でClaudeと対話できるようになる",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "25日に開催された「AWS Summit Japan」で、Anthropicの収益統括責任者のKate Jensen(ケイト・ジェンセン)氏が、東京の事務所開設準備が最終段階にあり、今秋の稼働を予定していることを発表した",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "ジェンセン氏は、「Anthropic(アンソロピック)の日本進出は、先進的で信頼性の高いAI技術を求める企業のニーズに応えるもの",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業は、Claude 4における世界屈指のコーディングや推論能力から、日本でのビジネスに不可欠な文化的ニュアンスの理解度の高さまで、Claudeの多機能性を評価し、採用に動いている",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではこの1年でClaudeの導入が着実に進んでおり、専任チームを立ち上げて日本の顧客にサポートを提供している」と述べている",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "現時点でも、テクノロジー、金融、製造業などの幅広い分野の日本企業が、Amazon Bedrock、Google Cloud Vertex AI、Anthropic APIを通じてClaudeを導入済み",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropicが日本に拠点を置く理由 StripeがAIとステーブルコインを説明",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic、安全と文化理解を強みに日本展開",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "「安全は競争力」 Anthropicと日本に求められる安全なAI",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claudeの特徴として、まず挙げられるのが、人間が書いたような自然で流暢な日本語の文章力です",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本語に換算すると、分厚い専門書を何冊もまとめて読み込めるほどの情報量に相当します",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "自然な日本語作成、長大なドキュメント分析、自律的コーディング、PC操作",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "全データは暗号化され、日本国内リージョンのサーバーで安全に保存されるため、社外秘の情報も安心してAIに入力できます",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "長文の読み込みや文書分析、自然な日本語の文章作成、エージェント型のコーディングではClaudeに定評があります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Codeで広告代理店・広告業務を自動化した事例5選 - YouTube",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Codeで広告代理店・広告業務を自動化した事例5選",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "2021年にシンゲキ株式会社を創業し、",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "2025年にAIを中心に企業活動を支援する株式会社GENAIを新設",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Japan. | クロードジャパン株式会社",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ARE CLAUDE JAPAN | MAKE BRAND | LOVE FIKA",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "partner brands to the Japanese market.",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude JAPAN Co. Ltd.",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3-22-5 Shin-Yokohama, Kohoku, Yokohama, Kanagawa JAPAN 2220033",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社が国内総代理店として取り扱うアメリカ BOC社の The Folding Cot が、現在ご好評につき約２～３カ月のご予約待ちとなっております",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "クロードジャパン株式会社のコーポレートサイトへお越し頂き、有難う御座います",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "japan-claude.com · 平台界面预览",
+    "url": "https://japan-claude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT「Dots」対抗の「Claude Duet」が日本上陸 メールや予定をAIが先回りして確認 - CNET Japan",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "Continue to CNET Japan",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT「Dots」対抗の「Claude Duet」が日本上陸 メールや予定をAIが先回りして確認",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "米Anthropicは、メールやスケジュールを確認し、その日に対応すべきことを知らせてくれるAIアプリ「Claude Duet」の試験提供を日本にも広げた",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonのアソシエイトとして、CNET Japanは適格販売により収入を得ています",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "CNET Japanの記事を毎朝メールでまとめ読み（無料）",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "Another Christmas Eve has arrived, a night when the words 'Santa Claus is a Christian thing and doesn't fit in Japan' are repeated like a curse in Twitterland. This is the last Christmas of the Heisei era.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Santa Claus in Japan is a 'Santa for children,' a 'Santa that helps with Christmas sales,' and a 'Santa that livens up dates for lovers.' In other words, it can be said that he is truly using his original powers as Santa.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The custom of parents dressing up as Santa Claus is truly Japanese.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the first place, Buddhism is a foreign religion. The theory that it was introduced in 538 is influential. There are many households that have a Buddhist altar. And as for Christianity, it was introduced in 1549. Since it has been 469 years, it is not strange for Christian concepts to be mixed into Japanese life.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, such world religions don't matter. Santa Claus as a yokai has already secured a firm position as a yokai. In the first place, it is an ancient Japanese folk custom for humans to dress up as gods and act on their behalf.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Therefore, I think that Santa Claus has already become one of the yokai of Japan.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the Taisho era, Santa Claus was depicted in Japan just as he was in America. It is a nice touch that he is properly hanging stockings by the fireplace, but one wonders how many households in Japan could actually do this.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "これをわかっている人間が、今の日本に何人いるか",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "書いたのは日本語のテキストファイルだけです",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "アンソロピックのClaude、日本の導入企業10倍に IPO資金でアジア開拓 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "米ナスダック市場に上場した米アンソロピックが日本でも存在感を高めている",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "【経理業務をまるごと代行】AI BPOで実現する“暗黙知”のナレッジ化と経理AX／野良Excelがいらない仕組みの構築／IPO準備企業の活用事例／承認業務をアウトソース／数千万円のコスト削減",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "Allows partners/resellers to rebrand and issue or manage licenses, track their account quota, and administer downstream clients. Expert in multi-tenant partner ecosystems and revenue sharing.",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve shipped a lot in PartnerPortal over the past month — including three genuinely new capabilities: you can now connect your own AI assistant to your portal, capture revenue natively from Xero, and run true reseller programs alongside referral partners. Here’s the roundup, and what each change means for your partner program.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Ask “which partners drove the most revenue last quarter?”, “show me every lead still pending approval,” or “register a new lead for this partner,” and your assistant does it against your real portal — no exports, no dashboards to hunt through. A few things that make it safe and practical:",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Until now, PartnerPortal was built around referral partners who earn a commission on revenue. It now supports",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "— build partner tiers on revenue, lead count, or deal count (not revenue alone), with a preview of exactly which partners move before you save.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Every level of your program can now be set to Referral (the partner earns a commission on revenue) or Reseller (the partner earns the margin between a wholesale and retail price). PartnerPortal tracks the margin either way, including cases where the reseller collects payment directly.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. PartnerPortal has a native Xero integration that captures customer payments from Xero, matches them to partner-sourced leads, and uses that revenue to generate partner commissions and payouts. It's read-only and never changes anything in your Xero organisation.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "PartnerPortal's partner tiers now work per partner group, can require certifications, and can count revenue over a rolling window. Here's everything partner tiers and commissions can do.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "It has been less than three years since Anthropic earned its first dollar in revenue. Today, our run-rate revenue is $14 billion, with this figure growing over 10x annually in each of those past three years.",
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Code represents a new era of agentic coding, fundamentally changing how teams build software. Claude Code was made available to the general public in May 2025. Today, Claude Code’s run-rate revenue has grown to over $2.5 billion; this figure has more than doubled since the beginning of 2026. The number of weekly active Claude Code users has also doubled since January 1. A recent",
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "pass": 3
+   },
+   {
+    "quote": "Business subscriptions to Claude Code have quadrupled since the start of 2026, and enterprise use has grown to represent over half of all Claude Code revenue. The same capabilities that make Claude exceptional for coding are also unlocking other new categories of work:",
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "pass": 3
+   },
+   {
+    "quote": "Rogo, Hebbia Revenue Rises as Claude Finance Threat Looms | Dealroom News",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   },
+   {
+    "quote": "Rogo, Hebbia Revenue Rises as Claude Finance Threat Looms",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   },
+   {
+    "quote": "Hard ARR, headcount, raise and valuation refresh for Rogo and Hebbia, plus named enterprise win (Morgan Stanley) and foundation-model competitive risk for Dealroom finance-AI coverage.",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   },
+   {
+    "quote": "Chart of the day: Since 2020, companies founded by informatics olympiad medalists reach $100M revenue far more often than YC companies",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   },
+   {
+    "quote": "India tops global IPO market as Jio's $3.27B listing leads $4.9B October",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   },
+   {
+    "quote": "Another Christmas Eve has arrived, a night when the words 'Santa Claus is a Christian thing and doesn't fit in Japan' are repeated like a curse in Twitterland. This is the last Christmas of the Heisei era.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "His most famous legend is that he heard of the plight of three daughters in a family that had lost its fortune and could not marry due to a lack of dowry, leaving them with no choice but to become prostitutes, so he secretly threw bags of gold coins into their home in the middle of the night.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Claude Partner Network Preferred パートナー ｜ AWSプレミアティアサービスパートナー",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "に対応しています（Claude Enterprise/Pro/Max/TeamはAnthropic直接契約のため対象外）",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Preferred パートナーとして Claude Partner Network に参画したことで、Anthropic のサポートのもと、その取り組みをさらに拡大してまいります",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Partner Network「Preferred ローンチパートナー」認定",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Enterprise グループ全体1,000人規模で導入",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Enterprise グループ全体導入シート数",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "（Claude Enterprise/Pro/Max/Teamは対象外）",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Enterprise（データが学習に使用されない設定が標準）",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Enterprise等のプランはAnthropicとの直接契約（ISV直）となります",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Pro/Max/Teamについて、代理店（クラスメソッド）から購入したいのですが可能ですか？",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Pro/Max/Teamの再販・請求代行・アカウント取得代行は、",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Pro/Max/Teamについて個別に問い合わせをしたいのですが可能ですか？",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Enterprise、Claude API（Bedrock）、Claude Cowork、Claude Codeの違いは何ですか？",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "MCP（Model Context Protocol）：",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude日本版が登場へ Anthropicが秋に日本事務所を開設 - Impress Watch",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impress Watch をフォローする",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impress Watchシリーズ 人気記事",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impress Business Library",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impress Group Publication Information",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropicは2026年4月、このクラス最初のモデル「Claude Mythos Preview」を発表しました",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "こちらは一般には提供されておらず、Anthropicの招待制プログラム「Project Glasswing」に参加する組織に限定して提供されています",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claudeには、個人向けのFree・Pro・Maxと、法人向けのTeam・Enterpriseがあります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務で毎日使うのであれば、実質的にPro以上が前提になります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "個人が毎日の業務で使うならPro、上限に頻繁に当たるならMax、複数人で使い管理者が必要ならTeam以上、というのが基本の流れです",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "最上位のFable 5を日常的に使いたい場合は、Proでは別料金になるためMax以上が候補になります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proの5倍または20倍の利用量",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "最上位モデルのFable 5は、Maxでは週ごとの利用上限の範囲内でプランに含まれ、Proでは従量制のクレジットを購入して利用します",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claudeの場合、個人向けのFree・Pro・Maxは",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "これに対して法人向けのTeamとEnterpriseは、",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、社員が個人アカウントの無料版やProを業務で使っている状態は、コスト以前に情報の取り扱いの面でリスクがあります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "より高度な推論が必要な場面では、契約プランの上限の範囲内でClaude Sonnet 5、GPT-5.6 Terra、Gemini 3.6 Flash、Gemini 3.1 Pro、Grok 4.5を選択できます",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに画像生成モデル（Nano Banana Pro、Nano Banana 2、GPT-Image-2）も搭載されているため、テキストから画像まで幅広い業務ニーズに対応します（搭載モデルは変更される場合があるため、最新は公式サイトでご確認ください）",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務で毎日使うのであれば、実質的にPro以上が前提になります（2026年8月17日時点）",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "個人向けのFree・Pro・Maxはオプトアウト方式で、利用者自身が設定を変更しないかぎり学習に使われる可能性があります",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "これに対して法人向けのTeamとEnterpriseは、既定で入力内容をモデルの学習に使用しません",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Maxと、Teamプランの上位ライセンスでは追加費用なく利用でき、Claude Proでは従量制のクレジットを購入して利用します",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "一方のMythos 5は一般には提供されておらず、Anthropicの招待制プログラム「Project Glasswing」に参加する組織に限定されています（2026年8月17日時点",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://genai-ai.co.jp/ai-kanri/pricing/",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "products and wholesale business to",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We sell the products of our partner",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "introduce the products of our oversea",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Establishment：April,2013",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pro の 5 倍の使用量",
+    "url": "https://claude.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Pro の 10 倍の使用量",
+    "url": "https://claude.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Claude には Free、Pro、Max、Ultra、Team、Enterprise の 6 つの料金プランがあります",
+    "url": "https://claude.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "随時リストを#product-teamに投稿",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "8:00 AM · Product",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "12:00 PM · Product",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "TeamおよびEnterpriseの管理ツール",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "— Claudeアカウント、またはご自身のクラウドプロバイダーをご利用ください：Amazon Bedrock、Gemini Enterprise Agent Platform、またはMicrosoft Foundry経由でClaudeにアクセスできます",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Team および Enterprise plan でベータ公開中",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Pro、Max、Ultra、Team plan では追加設定なしで利用できます",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise plan では、この機能を利用できます",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPTの「Dots」や、Grokの「Bot」、Metaの「Muse」に対抗する機能で、Claudeの有料プラン「Pro」「Max」「Ultra」を契約している国内ユーザーは、",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Code for Enterprise",
+    "url": "https://claude.com/ja/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Claude for Nonprofits",
+    "url": "https://claude.com/ja/customers",
+    "pass": 3
+   },
+   {
+    "quote": "人道支援に AI がもたらす可能性：Prosper Global に聞く",
+    "url": "https://claude.com/ja/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Prosper Global、Claude を活用し、世界各地の人道支援で地域から寄せられる声への対応を迅速化",
+    "url": "https://claude.com/ja/customers",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partner Programme — Claude CMS",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アンソロピックの Claude 、 日本 の 導入 企業10倍に IPO資金で ... — アンソロピックの Claude 、 日本 の 導入 企業10倍に IPO資金で ... 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude （クロード）総合支援サービス〜 導入 も活用もお任せ ... — Claude （クロード）総合支援サービス〜 導入 も活用もお任せ ... クラスメソッド株式会社 https://classmethod.jp > services > claude",
+    "url": "https://classmethod.jp/services/claude/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude日本 版が登場へ Anthropicが秋に 日本 事務所を開設 — Claude日本 版が登場へ Anthropicが秋に 日本 事務所を開設 Impress Watch https://www.watch.impress.co.jp > docs > news",
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新AI】 Claude (クロード)とは？料金や使い方を ... — 【2026年最新AI】 Claude (クロード)とは？料金や使い方を ... NTTドコモビジネス https://www.ntt.com > bizon > claude",
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic、 日本 進出を発表-- Claude日本 語版をリリース — Anthropic、 日本 進出を発表-- Claude日本 語版をリリース ZDNET Japan https://japan.zdnet.com > CIO／経営",
+    "url": "https://japan.zdnet.com/article/35234702/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Codeで広告 代理店 ・広告業務を自動化した事例5選 — Claude Codeで広告 代理店 ・広告業務を自動化した事例5選 YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Japan. | クロードジャパン株式会社 — Claude Japan. | クロードジャパン株式会社 クロードジャパン株式会社 https://chapeauclaude.com",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "問題解決者のための AI - Claude by Anthropic — 問題解決者のための AI - Claude by Anthropic claude.com https://claude.com > ...",
+    "url": "https://claude.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Claude （クロード）とは｜Anthropic の AI アシスタント — Claude （クロード）とは｜Anthropic の AI アシスタント japan-claude.com https://japan-claude.com",
+    "url": "https://japan-claude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "仕事をサポートする AI アシスタント - Claude — 仕事をサポートする AI アシスタント - Claude claude.com https://claude.com > product > overview",
+    "url": "https://claude.com/ja/product/overview",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT「Dots」対抗の「 Claude Duet」が 日本 上陸 メール ... — ChatGPT「Dots」対抗の「 Claude Duet」が 日本 上陸 メール ... CNET Japan https://japan.cnet.com > ニュース > 製品・サービス",
+    "url": "https://japan.cnet.com/article/35255496/",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Duetが 日本 も対象に！Web・スマホでの始め方と - AI — Claude Duetが 日本 も対象に！Web・スマホでの始め方と - AI note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/kazu_t/n/n2d44706bde8e",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories | Claude by Anthropic — Customer stories | Claude by Anthropic claude.com https://claude.com > customers",
+    "url": "https://claude.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partner Programme — Claude CMS — White Label Partner Programme — Claude CMS Claude CMS https://claudecms.com > white-label",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partner Licensing Agent - Claude Cowork Guide — White Label Partner Licensing Agent - Claude Cowork Guide claudecowork.im https://claudecowork.im > resources",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Portal Updates: AI and Claude Support, Native Xero ... — Partner Portal Updates: AI and Claude Support, Native Xero ... PartnerPortal.io https://www.partnerportal.io > news",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Rogo, Hebbia Revenue Rises as Claude Finance Threat Looms — Rogo, Hebbia Revenue Rises as Claude Finance Threat Looms Dealroom https://dealroom.co > news > info-mv...",
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail : contactus@chapeauclaude.com",
+    "url": "https://chapeauclaude.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Run the admin area on a subdomain such as admin.yoursite.com, or on one dedicated domain for all your clients. We check the DNS, add the security certificate and email you when it’s live.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Clients connect their own email",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Each client can connect Google, Microsoft 365 or SMTP email for their own site, so form and store emails go out from their address. You never see their logins.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "We reply by email to talk through branding and how your clients get set up.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Tell us a little about your business and we’ll reply by email.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Customizable partner emails",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "You can now customize the wording of the transactional emails PartnerPortal sends your partners — welcome and invitation emails, lead and opportunity notifications, announcements, and more — from the",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Can I customize the emails PartnerPortal sends to partners?",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Portal owners can override the subject and body of the system emails PartnerPortal sends — welcome, invitations, lead and opportunity notifications, and more — from the Enablement → Email screen, while the branded layout stays consistent.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Check your inbox — we’ve emailed you a link to verify your account and set your password.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White Label Partner Programme — Claude CMS",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "For agencies, freelancers and web designers who build sites for clients. For sites we host, white label is included at no extra cost: we link the admin area to the domain of your choice, and each client seat is",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "You look after your clients’ technology and want websites you can offer under your own brand, hosted and kept running by us.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Everything is set up from the White Label area of your Claude CMS account. Your clients log in to your admin area, on your domain, and only see the sites you give them.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand, start to finish",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Clients connect Claude at your domain, for example admin.yoursite.com/mcp, and the Claude sign-in screen shows your brand, not ours.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "White label is for sites hosted with us, at no extra fee. Client seats are charged monthly, and the access manager comes with them.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Offer Claude CMS to your clients under your own brand, at no extra cost on every site we host for you.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "We link the admin area to the domain of your choice, with your logo and colours, so your clients see your brand rather than ours.",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "Register as a white label partner",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "We only use these details to talk to you about the partner programme. See our",
+    "url": "https://claudecms.com/white-label",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partner Licensing Agent — Claude skill / plugin install guide | Claude Cowork Guide",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Partner Licensing Agent",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Allows partners/resellers to rebrand and issue or manage licenses, track their account quota, and administer downstream clients. Expert in multi-tenant partner ecosystems and revenue sharing.",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Copy the subagent file from the repository into ~/.claude/agents/<name>.md. The filename must match the subagent name (e.g. white-label-partner-licensing-agent.md).",
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Portal Updates: AI and Claude Support, Native Xero, Reseller Support, and More — PartnerPortal.io",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve shipped a lot in PartnerPortal over the past month — including three genuinely new capabilities: you can now connect your own AI assistant to your portal, capture revenue natively from Xero, and run true reseller programs alongside referral partners. Here’s the roundup, and what each change means for your partner program.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Reseller support: margin, not just commission",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Does PartnerPortal support resellers, not just referral partners?",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. Every level of your program can now be set to Referral (the partner earns a commission on revenue) or Reseller (the partner earns the margin between a wholesale and retail price). PartnerPortal tracks the margin either way, including cases where the reseller collects payment directly.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Three ways to launch your partner program.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "Get a portal tailored to your brand within 24 hours.",
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "pass": 3
+   },
+   {
+    "quote": "The Santa Claus painted by New York artist Robert Walter Weir around 1838 is in the pose described in Moore's poem, and he also looks like a dwarf (though before that, he just looks like a thief).",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The advertisement in question is a series using paintings of Santa Claus by Haddon Sundblom that appeared in December 1931, which is also said to have been inspired by the aforementioned poem by Moore. Unfortunately, the original oil painting does not exist today.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ブラジル実験音楽の周縁から生まれた声の地図—— Clau Aniz ... ブラジル実験音楽の周縁から生まれた声の地図—— Clau Aniz ... note https://note.com > 音楽 > 音楽全般",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "Kyoko Matsuoka's 'Santa Claus's Room'｜十年一刷舎 - note Kyoko Matsuoka's 'Santa Claus's Room'｜十年一刷舎 - note note https://note.com > genial_allium272",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Santa Claus a Yokai?｜モトタキ - note Is Santa Claus a Yokai?｜モトタキ - note note https://note.com > 人文・思想 > 民俗学",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The History of Santa Claus ｜影踏丸 - note The History of Santa Claus ｜影踏丸 - note note https://note.com > 人文・思想 > 宗教",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ひとり 社長 の Claude 帳 - note ひとり 社長 の Claude 帳 - note note https://note.com > open_liger4311",
+    "url": "https://note.com/open_liger4311",
+    "pass": 3
+   },
+   {
+    "quote": "非エンジニアおっさん一人 社長 が「 Claude Code」を初めて ... 非エンジニアおっさん一人 社長 が「 Claude Code」を初めて ... note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "「 社長 はAIを使うな」—— Claude Code使いの第一人者が語る 「 社長 はAIを使うな」—— Claude Code使いの第一人者が語る note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "【全手順公開】 Claude Codeで“AI社員5人”の note 運営チーム ... 【全手順公開】 Claude Codeで“AI社員5人”の note 運営チーム ... note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ブラジル実験音楽の周縁から生まれた声の地図——Clau Aniz『Mácula』｜インディ・ミュージック・レヴュー",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "ブラジル実験音楽の周縁から生まれた声の地図——Clau Aniz『Mácula』",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "Clau Anizはサンパウロを拠点に、即興音楽、サウンド・アート、コンテンポラリー・ダンス、演劇など、さまざまな領域を横断してきた声の表現者だ。彼女の名前が広く知られるようになったきっかけのひとつが、Grupo Um以降のブラジル前衛ジャズを継承するサックス奏者Thiago Françaとの協働だった。Françaが率いるA Espetacular Charanga do FrançaやMetá Metá周辺のミュージシャンとも交流を重ね、アフロ・ブラジリアンのリズム、フリー・ジャズ、即興演奏、サンパウロのアンダーグラウンド文化が交差する現場の一員として活動してきた。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "その一方で、Clau Anizの関心は常に「声」そのものに向けられていた。言葉を伝えるための歌唱ではなく、呼吸、囁き、叫び、うなり声、ノイズ。ブラジル北東部の民俗音楽から現代音楽、フリー・インプロヴィゼーションまでを参照しながら、声を身体の延長として扱う。そのアプローチは、Meredith MonkやJaap Blonkを思わせる瞬間もあるが、アフロ・ブラジリアン文化の身体性やポルトガル語の響きが強く刻み込まれている点で独自のものになっている。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "『Mácula』は、そうした彼女のキャリアの集大成というより、現在地を確認するような作品だ。タイトルの「Mácula」は、ポルトガル語で「染み」「痕跡」「傷跡」などを意味する。ブラジル社会に刻まれた植民地主義や人種差別の記憶、個人の身体に残る経験の痕跡を想起させる言葉でもあるが、本作はそうしたテーマを説明的には扱わない。むしろ、声や音の質感そのものを通じて、「身体に残るもの」を表現しようとしているように聴こえる。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "音楽的には、フリー・インプロヴィゼーション、ブラジルの伝統音楽、現代音楽が緩やかに混ざり合っている。打楽器の反復、断片的な管楽器、環境音のような電子音。その上をClau Anizの声が行き来する。いわゆる「歌もの」としてのメロディは少ないが、完全な抽象音楽でもない。ときおり現れる民謡のようなフレーズが、音楽を再び地上へ引き戻していく。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "ここ数年、ブラジルの実験音楽は国外でも注目を集めている。Metá MetáやJuçara Marçalがアフロ・ブラジリアンの伝統を前衛的に再構築し、SessaがMPBを静かに更新し、Thiago França周辺はジャズと政治性を結びつけてきた。Clau Anizもまた、その流れの一部として位置づけられるだろう。ただし、彼女の関心は共同体の祝祭性よりも、よりミクロな身体の記憶へ向かっている。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "また、本作にはサウンド・アート的な感覚も強い。音と音の隙間、呼吸のノイズ、声が発せられる直前の気配。そうした通常は背景に退くものが前景化される。そのため、一度聴いただけでは全体像を掴みにくい。しかし、繰り返し耳を傾けると、即興の中にも確かな構成感覚があることが分かってくる。",
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "pass": 3
+   },
+   {
+    "quote": "The Benefits of Santa Claus - Kyoko Matsuoka's 'Santa Claus's Room'｜十年一刷舎",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Benefits of Santa Claus - Kyoko Matsuoka's 'Santa Claus's Room'",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Doesn't teaching children that Santa Claus exists mean lying to them?\"",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I was an assistant to a professor of child welfare, I often accompanied her to local parenting seminars where she served as a lecturer.",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since she often introduced picture books featuring Santa Claus during the Christmas season, parents attending the seminars would occasionally ask this question.",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "These were all sincere and serious questions born of concern for their own children, and each time, the professor would answer, \"No, it's perfectly fine,\" and introduce Kyoko Matsuoka's book, 'Santa Claus's Room'.",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kyoko Matsuoka, 'Santa Claus's Room: On Children and Books'",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At the beginning of this book, the following passage is introduced as \"a sentence that appeared in an American journal of children's literature criticism.\"",
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Santa Claus a Yokai?｜モトタキ",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Santa Claus a Yokai?",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Another Christmas Eve has arrived, a night when the words 'Santa Claus is a Christian thing and doesn't fit in Japan' are repeated like a curse in Twitterland. This is the last Christmas of the Heisei era.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mototaki, a yokai enthusiast who keeps a close eye on the trends in Twitterland, talks about Santa Claus in his own way.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To put it simply, Santa Claus is a yokai.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is a yokai? There are several definitions, but let's try applying the definition of yokai by Kunio Yanagita. Roughly speaking, it is defined as 'a yokai if its name is fixed, the time and place it appears are fixed, and what it does is fixed.'",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The name is Santa Claus. The time of appearance is fixed as the night of December 24th, and the place is a house with children. And he gives gifts to good children. According to the definition, all the necessary elements to be a yokai are perfectly present.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Therefore, Santa Claus is a yokai.",
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The History of Santa Claus｜影踏丸",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The History of Santa Claus",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The prototype of Santa Claus is, of course, the Christian saint Saint Nicholas (270-343).",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "St. Nicholas. Rostov. First half of 14th c.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Saint Nicholas was from Patara, a port city in Lycia in southwestern Asia Minor, and served as the Bishop of Myra. He is said to have performed numerous miracles, but since there are no records from his lifetime and the earliest mention of him dates to about 200 years after his death, it is difficult to separate historical fact from legend in his life.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "His most famous legend is that he heard of the plight of three daughters in a family that had lost its fortune and could not marry due to a lack of dowry, leaving them with no choice but to become prostitutes, so he secretly threw bags of gold coins into their home in the middle of the night.",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gentile da Fabriano, Quaratesi Polyptych, c.1425",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Saint Nicholas is also the patron saint of children, which stems from an episode during a famine where a wicked butcher kidnapped and killed children to sell them as salted meat, but Saint Nicholas saw through the crime and brought the children back to life (this is said to have been added much later in the late Middle Ages).",
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Claudeへの頼み方は、毎回書かずに「手順書」に。直した内容が積み上がっていく仕組みを作る",
+    "url": "https://note.com/open_liger4311",
+    "pass": 3
+   },
+   {
+    "quote": "AIに渡す「方針メモ」の書き方。いちばん難しかったのは“さじ加減”だった",
+    "url": "https://note.com/open_liger4311",
+    "pass": 3
+   },
+   {
+    "quote": "お客さんごとの「個別プラン」作りに毎週5時間。Claudeに下書きを任せたら、自分の時間が戻ってきた話",
+    "url": "https://note.com/open_liger4311",
+    "pass": 3
+   },
+   {
+    "quote": "非エンジニアおっさん一人社長が「Claude Code」を初めて導入した日の話｜Hack",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "非エンジニアおっさん一人社長が「Claude Code」を初めて導入した日の話",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "今日、人生で初めてターミナルというものをまともに触った。（もちろん少し触ってみたことはあるが・・・）",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "という声が聞こえてきそうだが、笑。そう、無料プランでずっとやってた。",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "をケチるつもりだったわけじゃなくて、無料でも十分すごかったから。でも今日、踏み切った。",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "AIバーチャルカンパニーを作ると決めた以上、道具は本物を使わないと話にならない。「とりあえずやってみよう」が口癖の自分に、もう迷う理由などなかった。",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "簡単に言うと、AIに直接Macを操作させられるツールだ。",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "今まではこのチャット画面でClaudeとやりとりして、出てきたテキストを自分でコピペしていた。Claude Codeが入ると、Claudeが直接ファイルを作ったり、フォルダを読んだり、コードを実行したりできるようになる。",
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "pass": 3
+   },
+   {
+    "quote": "「社長はAIを使うな」——Claude Code使いの第一人者が語る、これからの経営と採用の本質｜高野秀敏/キープレイヤーズ/東北大学特任教授（客員）/REALVALUE MAFIA",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "「社長はAIを使うな」——Claude Code使いの第一人者が語る、これからの経営と採用の本質",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "高野秀敏/キープレイヤーズ/東北大学特任教授（客員）/REALVALUE MAFIA",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "川崎さんとの対談で、頭をぶん殴られた。 「社長がAIを使うのは馬鹿げてる」 最初に聞いた時、意味がわからなかった。AIを誰よりも使いこなしている川崎さんが、なぜそんなことを言うのか。 聞いていくうちに、全部つながった。",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Codeの本領は「ターミナル」にある、でもそれも半年後には消える",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "川崎さんはClaude Codeをターミナル（文字を打ち込んでコンピューターを操作する黒い画面のこと）で動かしている。ブラウザやチャット画面でAIを「使っている」レベルと、Claude Codeをターミナルで動かして自律的なエージェントを走らせるレベルでは、できることの次元が違う。これをわかっている人間が、今の日本に何人いるか。 だが、川崎さんはこう言った。 「今のうちに『川崎さんすごい』と言ってくれるのはありがたいけど、半年後にはあんなの普通ですよ。大したことなかったな、って本当になります」 Movable Typeが出る前、HTMLを手打ちしていた人間が「すごい」と言われた時代があった。今、その話をする人間はいない。AIも同じだ。ターミナルで動かせることが差別化になる時代は、もうすぐ終わる。",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "税理士が事務員ゼロで60社を回す時代が、もう来ている",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "知人の税理士が、事務員を一人も雇わずに60社の顧問先を回している。普通はできない。AIでやっている。 川崎さんは自社の決算でこれを実証した。弥生会計のバックアップファイルをClaude Codeに読み込ませたら、開けた。「BS/PLとキャッシュフロー作って」と言ったら、作った。月次どころか、入力さえ追いつけば日次決算ができる。 「凡庸な経営者でも日次決算ができる。これは革命的です」 運送業界では黒字なのに資金繰りが追いつかずに倒産するケースが近年急増している。入金サイクルが崩れてもアラートが上がらない。月数万の顧問料の税理士に、そこまで求められない。でも経営者自身がClaude Codeと向き合えば、週次で締めて「来週どうするか」を考えられる。それだけで会社は潰れにくくなる。",
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "pass": 3
+   },
+   {
+    "quote": "【全手順公開】Claude Codeで“AI社員5人”のnote運営チームを組んでみた｜riri",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "【全手順公開】Claude Codeで“AI社員5人”のnote運営チームを組んでみた",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "一人でnoteを続けるのは、書くこと自体より「ネタ探し・構成・推敲・告知・数字の確認」を毎回ぜんぶ自分でやるのがしんどい。",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "を作りました。この記事は、その構成をそのまま公開する記録です。",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Code だけで「秘書・リサーチ・ライター・編集・マーケ」の5人体制を作るフォルダ構成",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれのAI社員をどう定義したか（設定ファイルの中身）",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "記事1本が「依頼」から「公開待ち」まで進む実際の流れ",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   },
+   {
+    "quote": "note と X で自動化してはいけない部分と、その回避策",
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Clau (@claupura) / X Clau (@claupura) / X X https://x.com > claupura",
+    "url": "https://x.com/claupura",
+    "pass": 3
+   },
+   {
+    "quote": "Clau Sketch   ⁺₊ ☁️ Comms open ☁️ ₊⁺ (@ClauSketch) / X Clau Sketch   ⁺₊ ☁️ Comms open ☁️ ₊⁺ (@ClauSketch) / X X https://x.com > ClauSketch",
+    "url": "https://x.com/ClauSketch",
+    "pass": 3
+   },
+   {
+    "quote": "Clau (@GxxClau) / X Clau (@GxxClau) / X X https://x.com > GxxClau",
+    "url": "https://x.com/GxxClau",
+    "pass": 3
+   },
+   {
+    "quote": "Clau (@The__ Clau ) / X Clau (@The__ Clau ) / X X https://x.com > The__Clau",
+    "url": "https://x.com/The__Clau",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Codeでの X 自動化の最適解はこれ。 X APIだけで 投稿 ... Claude Codeでの X 自動化の最適解はこれ。 X APIだけで 投稿 ... X https://x.com > @masahirochaen",
+    "url": "https://x.com/masahirochaen/status/2033100369509888128",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Clau Marin - Product Designer / AI Design Engineer - LinkedIn Clau Marin - Product Designer / AI Design Engineer - LinkedIn LinkedIn România https://ro.linkedin.com > clarru",
+    "url": "https://ro.linkedin.com/in/clarru",
+    "pass": 3
+   },
+   {
+    "quote": "Carlos García Clau - Associate Director, Senior Enterprise ... Carlos García Clau - Associate Director, Senior Enterprise ... LinkedIn https://www.linkedin.com > cgclau",
+    "url": "https://www.linkedin.com/in/cgclau",
+    "pass": 3
+   },
+   {
+    "quote": "Clau González, PhD - Shaping the Future of Work ... - LinkedIn Clau González, PhD - Shaping the Future of Work ... - LinkedIn LinkedIn https://www.linkedin.com > gonzalez...",
+    "url": "https://www.linkedin.com/in/gonzalezclau",
+    "pass": 3
+   },
+   {
+    "quote": "Clau Sganzerla, Ph.D. - Gordon Ford College of Business at ... Clau Sganzerla, Ph.D. - Gordon Ford College of Business at ... LinkedIn https://www.linkedin.com > clau-sgan...",
+    "url": "https://www.linkedin.com/in/clau-sganzerla-ph-d-970281102",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DJ Clau (@djclaubachata) - Facebook DJ Clau (@djclaubachata) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Artist",
+    "url": "https://www.facebook.com/djclaubachata/",
+    "pass": 3
+   },
+   {
+    "quote": "Clau ・ | Los Angeles CA - Facebook Clau ・ | Los Angeles CA - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Website",
+    "url": "https://www.facebook.com/claudesignla/",
+    "pass": 3
+   },
+   {
+    "quote": "clau .s.art (@ clau .s.artwork) - Facebook clau .s.art (@ clau .s.artwork) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Artist",
+    "url": "https://www.facebook.com/clau.s.artwork/",
+    "pass": 3
+   },
+   {
+    "quote": "Studio Clau (@Studi0. Clau ) - Facebook Studio Clau (@Studi0. Clau ) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Dancer",
+    "url": "https://www.facebook.com/Studi0.Clau/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://clau.com",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://classmethod.jp/services/claude/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntt.com/bizon/claude.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://chapeauclaude.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clown.co.jp/consulting/promotion/distributors.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qubo.jp/agency",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://claude.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan-claude.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claude.com/ja/product/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.cnet.com/article/35255496/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claude.com/ja/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Cs-3Yxpi11DrIAIEi7T3-Y3DWxmey0YowdgQpwDXa2DdIeLfu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claudecms.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clay.com/glossary/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/clay",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sacra.com/c/clay/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/archandroid/n/ned7874093889",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/claupura",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ClauSketch",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GxxClau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/The__Clau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ro.linkedin.com/in/clarru",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/cgclau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/gonzalezclau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/clau-sganzerla-ph-d-970281102",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/djclaubachata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/claudesignla/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clau.s.artwork/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Studi0.Clau/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/open_liger4311",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/masahirochaen/status/2033100369509888128",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Clau 日本 導入",
+   "results": [
+    "https://www.nikkei.com/article/DGXZQOUC205XI0Q6A121C2000000/",
+    "https://classmethod.jp/services/claude/",
+    "https://www.watch.impress.co.jp/docs/news/2025564.html",
+    "https://www.ntt.com/bizon/claude.html",
+    "https://japan.zdnet.com/article/35234702/",
+    "https://admina.moneyforward.com/jp/blog/what-is-claude",
+    "https://japan.cnet.com/article/35234715/",
+    "https://ledge.ai/articles/anthropic_tokyo_office_claude_japanese_release",
+    "https://localailab.org/claude-japan-enterprise-adoption-2026/",
+    "https://tufecompany.co.jp/blog/claude-donyu-jirei-2026"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Clau 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.youtube.com/watch?v=dQtD7QojouA",
+    "https://chapeauclaude.com/",
+    "https://www.clown.co.jp/consulting/promotion/distributors.php",
+    "https://www.qubo.jp/agency",
+    "https://www.auncon.co.jp/partner/",
+    "https://www.frantech.biz/15252478243969",
+    "https://hp.racoo.co.jp/partner/",
+    "https://www.bgent.net/",
+    "https://bakuraku.jp/partner/",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Clau Japan",
+   "results": [
+    "https://claude.com/ja",
+    "https://japan-claude.com/",
+    "https://claude.com/ja/product/overview",
+    "https://japan.cnet.com/article/35255496/",
+    "https://note.com/kazu_t/n/n2d44706bde8e",
+    "https://claudecode.blueai.jp/blog/claude-guide",
+    "https://cerebralvalley.ai/e/built-with-claude-japan2026",
+    "https://ja.wikipedia.org/wiki/CAD_Japan.com",
+    "https://www.tiktok.com/@clauinjapan",
+    "https://www.instagram.com/clau_japan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Clau manufacturing customer case study",
+   "results": [
+    "https://claude.com/customers",
+    "https://c3.ai/customers",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Cs-3Yxpi11DrIAIEi7T3-Y3DWxmey0YowdgQpwDXa2DdIeLfu",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.cleo.com/customer-stories",
+    "https://www.clay.com/customers",
+    "https://www.featuredcustomers.com/vendor/claude/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.qlik.com/us/resources/customer-stories",
+    "https://www.claudelyons.com/resource-centre/case-studies/manufacturing/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Clau white label OR reseller OR partner program",
+   "results": [
+    "https://claudecms.com/white-label",
+    "https://claudecowork.im/resources/white-label-partner-licensing-agent",
+    "https://www.clay.com/glossary/white-label",
+    "https://www.partnerportal.io/news/partner-portal-updates-ai-assistant-xero-reseller-and-more",
+    "https://omc.cloud/products/white-label-resellers",
+    "https://www.youtube.com/watch?v=_LRpFLGugFk",
+    "https://www.agent37.com/blog/white-label-openclaw-build-an-ai-agent-offer-without-building-a-cloud",
+    "https://insites.com/use-cases/resellers/",
+    "https://www.goodbarber.com/blog/7-best-app-builders-for-resellers-and-agencies-a1590/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Clau founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/clay",
+    "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "https://sacra.com/c/clay/",
+    "https://dealroom.co/news/info-mvrieu-rogo-hebbia-revenue-rises-as-claude-finance-threat-looms/",
+    "https://multiples.vc/public-comps/anthropic-valuation-multiples",
+    "https://getclair.com/about/news/100-million",
+    "https://www.caplight.com/company/flat-mx",
+    "https://www.linkedin.com/posts/hans-tung_clara-passed-100m-in-annualized-net-revenue-activity-7526063492756414464-0q14",
+    "https://www.theinformation.com/newsletters/ai-agenda/rogo-hebbia-revenue-rises-claude-finance-threat-looms"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Clau",
+   "results": [
+    "https://note.com/archandroid/n/ned7874093889",
+    "https://note.com/genial_allium272/n/ndf04eb5b841c?hl=en",
+    "https://note.com/motoyakito/n/nbcebad2866f8?hl=en",
+    "https://note.com/kagefumimaru/n/nbd1e4e64bb34?hl=en",
+    "https://note.com/coseyroom/n/n075286b8da62?hl=en",
+    "https://note.com/owlowl44/n/nbb7ebfceda36?hl=en",
+    "https://note.com/reading_monkey/n/n4572cd8ffbf4?hl=en",
+    "https://note.com/liguistroller/n/n7c41cc7ce46c?hl=en",
+    "https://note.com/hirok154/n/n7f1da6010ebb",
+    "https://note.com/sei225/n/n35f3e5866885"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Clau",
+   "results": [
+    "https://x.com/claupura",
+    "https://x.com/ClauSketch",
+    "https://x.com/GxxClau",
+    "https://x.com/The__Clau",
+    "https://x.com/ClauNYSims",
+    "https://x.com/claupura/status/2126683026985779571",
+    "https://x.com/Claudiu56059751",
+    "https://x.com/i/broadcasts/2MEezgreBMdvMV",
+    "https://help.x.com/ca/managing-your-account/two-factor-authentication",
+    "https://x.com/GETlTWRONG/status/2124601252109562167"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Clau",
+   "results": [
+    "https://ro.linkedin.com/in/clarru",
+    "https://www.linkedin.com/in/cgclau",
+    "https://www.linkedin.com/in/gonzalezclau",
+    "https://www.linkedin.com/in/clau-sganzerla-ph-d-970281102",
+    "https://mx.linkedin.com/company/abreclau",
+    "https://www.linkedin.com/company/claudecarlo",
+    "https://es.linkedin.com/in/ricardclau",
+    "https://ch.linkedin.com/in/claucajacob/en",
+    "https://uk.linkedin.com/in/clau-baldacchino",
+    "https://www.linkedin.com/showcase/claude/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Clau",
+   "results": [
+    "https://www.facebook.com/djclaubachata/",
+    "https://www.facebook.com/claudesignla/",
+    "https://www.facebook.com/clau.s.artwork/",
+    "https://www.facebook.com/Studi0.Clau/",
+    "https://www.facebook.com/public/Clau/",
+    "https://www.facebook.com/clau.cl1/",
+    "https://www.facebook.com/LaClauOficial/photos/",
+    "https://www.facebook.com/clau.danna/",
+    "https://www.facebook.com/claudia.carvajalalvarez.3/",
+    "https://www.facebook.com/quesabirrias.tia.clau/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Clau note 社長",
+   "results": [
+    "https://note.com/open_liger4311",
+    "https://note.com/ai_hacks_jp/n/nea6a6153d810",
+    "https://note.com/keyplayers/n/n45666fbfbd6a",
+    "https://note.com/eager_quokka6979/n/nd767d4f4218a",
+    "https://x.com/sadaaki",
+    "https://note.com/skillty0217/n/nb26f31bb3d57",
+    "https://note.com/ushi5432/n/n983096840043",
+    "https://www.youtube.com/watch?v=9bbO8RTEGVo",
+    "https://note.com/masato_nomad/n/nf1993b3343e8"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Clau X 投稿",
+   "results": [
+    "https://x.com/masahirochaen/status/2033100369509888128",
+    "https://zenn.dev/gappy/articles/claude-code-x-post",
+    "https://robinreach.com/post-to-twitter-with-claude",
+    "https://www.youtube.com/watch?v=vBqK2eVewCA",
+    "https://www.reddit.com/r/ClaudeCode/comments/1t4ffg6/i_built_an_mcp_server_that_gives_claude_access_to/?tl=ja",
+    "https://izanami.dev/post/454a309e-ff86-455a-b1e2-182f2ebee9f3",
+    "https://qiita.com/burai_gayo/items/271a5c306371276a8a8b",
+    "https://x.com/claudeai",
+    "https://x.com/GxxClau",
+    "https://x.com/claupura/status/2039906338457767976"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部45頁・検索12回）"
+ }
+}

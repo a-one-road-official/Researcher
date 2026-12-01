@@ -1,0 +1,712 @@
+{
+ "name": "株式会社テック長沢",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T06:15:16.861984+00:00",
+ "official_url": "http://www.tec-naga.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役　長沢 智信",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "145名",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "12億円",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒945-0114 新潟県柏崎市藤井1409番地1",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "テック長沢は、切削加工を中心とした金属部品製造技術により、幅広い産業へ高品質な製品を提供しています",
+    "url": "https://www.tec-naga.com:443/",
+    "pass": 1
+   },
+   {
+    "quote": "さらには、オリジナル製品として「電動ネジゲージ」を開発し、メーカーとして販売を開始しています",
+    "url": "https://www.tec-naga.com:443/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、自社製品として『電動ネジゲージ』の開発販売にも注力しています",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが製造する部品は、製品の安全性にかかわる重要な部品が多くあります",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "治具に手間をかけ、油圧や空圧を駆使することで、製品単価を抑える、トータルコストが抑えられます",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "蘇州長澤のスタッフが、出荷検査および承認した製品を出荷します",
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "pass": 1
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "これまで取り組んだ分野は、自動車、建設機械、農業機械、各種産業機械（ロボット、工作機械、樹脂成型機械、各種専用機）、半導体製造装置、印刷機械等々多岐にわたり、近年は、電池関連、水素関連といった、環境をキーワードにした案件が増えています",
+    "url": "https://www.tec-naga.com:443/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに取り組んだ分野は、自動車、建設機械、農業機械、各種産業機械（多関節ロボット、工作機械、樹脂成型機、各種専用機）、半導体製造装置、印刷機械等々、多岐にわたります",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "材質はマグネシウム以外の金属は何でもチャレンジ",
+    "url": "https://www.tec-naga.com:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "また、機械組立としては、工作機械、樹脂成型機械、印刷機械など多岐にわたる実績があります",
+    "url": "https://www.tec-naga.com:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "組立実績例）工作機械（キサゲ作業含む）、樹脂成型機、印刷機、伸線機 等々",
+    "url": "https://www.tec-naga.com:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "材質：鉄、非鉄金属",
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "pass": 1
+   },
+   {
+    "quote": "量産部門と単品精密加工部門の二つを軸に、４０年の歴史と豊富な実績から、硬軟あらゆる材質の機械加工を行います",
+    "url": "https://www.atengineer.com/pr/tec-naga/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "これまで取り組んだ分野は、自動車、建設機械、農業機械、各種産業機械（ロボット、工作機械、樹脂成型機械、各種専用機）、半導体製造装置、印刷機械等々多岐にわたり、近年は、電池関連、水素関連といった、環境をキーワードにした案件が増えています",
+    "url": "https://www.tec-naga.com:443/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テック長沢は、鋳・鍛造部品の中ロット量産切削加工を強みとし、月産数百個～数千個の量産ライン構築や治具設計製造を得意としてきました",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "近年は多関節ロボットを用いた大量生産の無人ラインの構築も可能になり、月産数万個におよぶ大量生産も行っています",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに取り組んだ分野は、自動車、建設機械、農業機械、各種産業機械（多関節ロボット、工作機械、樹脂成型機、各種専用機）、半導体製造装置、印刷機械等々、多岐にわたります",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "（半導体製造装置大型フレームの組立後同時加工による高精度化）",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの事業環境は、グローバル化がより一層進むとともに、自動車のEV化をはじめ様々なイノベーションによって急激に複雑に変化をしています",
+    "url": "https://www.tec-naga.com:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "治具を社内設計製作が可能なため、急な量産立ち上げも対応可",
+    "url": "https://www.tec-naga.com:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "NC円テーブル、油圧治具制御",
+    "url": "https://www.tec-naga.com:443/facility",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク脱着ロボット：MZ-07L(NACHI)、LR-Mate 200iD 7L(ファナック)",
+    "url": "https://www.tec-naga.com:443/facility",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク脱着ロボット：LR-Mate 200iD 7L(ファナック)",
+    "url": "https://www.tec-naga.com:443/facility",
+    "pass": 1
+   },
+   {
+    "quote": "脱着ロボット (NACHI) 2台 ウルトラファインバブル1台",
+    "url": "https://www.tec-naga.com:443/facility",
+    "pass": 1
+   },
+   {
+    "quote": "治具：自社設計製作なので、安価でスピード感が違います",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "治具を社内で設計製作しているから、数量や加工の内容に合わせて、最適な治具設計が可能です",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "ポイント１：治具コストを抑えてトータルコストの最適化",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "数量が少ない量産の場合、治具費が負担になることがあります",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "治具を手締めの簡単な治具にすることで治具費を抑え、トータルコストを抑えられます",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "治具に手間をかけ、油圧や空圧を駆使することで、製品単価を抑える、トータルコストが抑えられます",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の量産工場内の設備や治具の設計製作をいたします",
+    "url": "https://www.tec-naga.com:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "設計製作例）各種搬送装置、固定治具、プレス治具、切削加工治具、洗浄機、リークテスター、防錆油塗布機",
+    "url": "https://www.tec-naga.com:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "受け継いできた職人技術と最新鋭の加工機により、社内外の高精度な治具部品を1個から製作しています",
+    "url": "https://www.tec-naga.com:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "半導体設備部品 部品点数５８０点 各３～１８０個（日本に輸出）",
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品製造装置用の治具（メキシコに輸出）",
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・油圧機器部品・印刷機関連部品・その他各種部品",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "② 治具及び生産設備部品の提案・設計・製作",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "② 試作・量産ともに加工治具を自社で設計・製作致します",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD 2D・3D、CAM 同時5軸対応",
+    "url": "https://www.tec-naga.com:443/facility",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "2．少量量産にも対応できる混流ライン",
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの小ロット部品加工の専用部隊は、普通旋盤やフライス盤、各種研削盤の職人集団です",
+    "url": "https://www.tec-naga.com:443/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "数量 小ロット多品種、量産（数千個～数万個）と幅広く対応できます",
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "pass": 1
+   },
+   {
+    "quote": "① 金属部品の試作加工及び量産加工（切削・研削・組立）",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "③ 多品種混合ラインによる、あらゆるサイズに対応した小ロット量産加工",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "④ 旋盤職人・フライス職人・研磨職人による高品質・高精度な多品種単品加工",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "② 試作・量産ともに加工治具を自社で設計・製作致します",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "③ 試作と量産を同じ開発チームが担当することにより、試作.量産ともにハイスピードでの立ち上げが可能です",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "④ 試作時から量産を視野に入れたコストダウン提案が可能です",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "量産部門と単品精密加工部門の二つを軸に、４０年の歴史と豊富な実績から、硬軟あらゆる材質の機械加工を行います",
+    "url": "https://www.atengineer.com/pr/tec-naga/company",
+    "pass": 3
+   },
+   {
+    "quote": "3、冶具、試験装置等、多種少量品の精密加工・組立",
+    "url": "https://www.atengineer.com/pr/tec-naga/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "テック長沢 異形物加工・試作～量産・工程集約（株式会社テック長沢）... — テック長沢 異形物加工・試作～量産・工程集約 カタログのご案内です。 ・削り出し、異形物（鋳物・鍛造）加工を得意としています。 ・試作から量産まで一貫対応が可能です。 ・材質にこだわりません。 ・小さな部品から大きな部品まで対応可能です。",
+    "url": "https://www.aperza.com/catalog/page/5171/13905/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 | 柏崎機械金属団地協同組合試作部品加工のテクニカルプロデュースです自動車部品の鋳造品の切削加工 (試作～治具～量産) - 株式会社 テック...試作加工・生産小ロット｜金属加工から樹脂加工まで部品加工ならTECH-... — テック長沢三則 『信頼される品質』『確実な納期』『適正な価格』 を維持・発展させながら、お客様、各種お取引先様、社員、地域のすべての幸せを追求し、信頼No.1企業を目指します。 営業品目及び製品・主要加工品 私たちの仕事は、世の中に登場する前の製品の、デザイナーやエンジニアの思いを形にすること。 営業用サンプルは、実際の商品を上回る美しさが求められ、開発途上の技術検証用サンプルは、設計思想に基づいた忠実な部品製作が求められます。 自動車部品、建設機械部品等、鋳造品、鍛造品、ダイカスト品からの切削加工。鋳鉄～炭素鋼～アルミ～ステンレス。新潟県柏崎市",
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "pass": 3
+   },
+   {
+    "quote": "テック長沢ホームページ — 金属切削をコア技術とし、鋳造、鍛造、プレス、溶接、塗装、組立、表面処理、熱処理等々、様々な部品生産を一環でご提案いたします。 最も得意な分野は「素形材部品の中ロット量産切削加工」",
+    "url": "https://www.tec-naga.com/cms/",
+    "pass": 3
+   },
+   {
+    "quote": "テック長沢 - Wikipedia — 概要 本社所在地 - 新潟県 柏崎市 藤井1409-1 代表者 - 長沢智信（代表取締役） 資本金 - 20百万円 従業員数 - 160人 営業所 - 埼玉県坂戸市、愛知県名古屋市",
+    "url": "https://ja.wikipedia.org/wiki/テック長沢",
+    "pass": 3
+   },
+   {
+    "quote": "テック長沢ホームページ — 1963年から60年以上にわたり、金属切削加工技術をコア技術として、テック長沢三則「信頼される品質」「確実な納期」「適正な価格」を大切に、様々な金属部品を提供してまいりました。",
+    "url": "https://www.tec-naga.com/cms/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 - 会社概要 — 株式会社テック長沢の事業概要 量産部門と単品精密加工部門の二つを軸に、40年の歴史と豊富な実績から、硬軟あらゆる材質の機械加工を行います。 協力工場数社とのタイアップで一環生産体制を構築してい ます。 1、輸送機器関連部品の量産機械加工",
+    "url": "https://www.atengineer.com/pr/tec-naga/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 – 製造業マッチングサイト株式会社テック長沢の会社概要とプレスリリース株式会社 テック長沢 - 柏崎ものづくり企業ガイドテック長沢 - 百科事典 - ja.wikid.org — Aug 23, 2016 · テック長沢は、お客様のご希望に基づいて、社内外、海外問わず、もっとも適した製造をご提案致します。 当社の特徴は 小物から1000mmを超えるサイズまで、幅広く得意としています。 知識豊富な営業担当が、低コスト・高品質な製品作りにご協力致します。 法人概要 株式会社テック長沢（テックナガサワ）は、2015年設立の新潟県柏崎市大字藤井1409番地1に所在する法人です（法人番号: 1110001017444）。 日本のものづくりを支える金属部品メーカーとして、切削加工を中心に高精度な部品製造を行っています。 会社概要 ... 主要設備 ... 素形材部品の中ロット量産切",
+    "url": "https://p-compass.com/tec-naga/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢の会社概要とプレスリリース — 法人概要 株式会社テック長沢（テックナガサワ）は、2015年設立の新潟県柏崎市大字藤井1409番地1に所在する法人です（法人番号: 1110001017444）。 日本のものづくりを支える金属部品メーカーとして、切削加工を中心に高精度な部品製造を行っています。",
+    "url": "https://companydata.tsujigawa.com/company2/1110001017444/",
+    "pass": 3
+   },
+   {
+    "quote": "テック長沢ホームページ — Contact お問い合わせ ご質問、お見積り依頼など、どんなことでもお気軽にお問い合わせください。 折り返し、担当者よりご連絡を差し上げます。 【 受付時間 】 平日8:30〜17:00 土・日曜、祝日、夏季休暇や年末年始などはお休みをいただいております。",
+    "url": "https://www.tec-naga.com/cms/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 テック長沢 新潟県 柏崎市 — 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社 テック長沢 新潟県 柏崎市",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "新潟日報ニュース on X: \"新潟県経済の発展にこれからも貢献を！ 新潟... 新潟県経済の発展にこれからも貢献を！ 新潟市で県経済振興賞表彰式・プラスパッケージ、テック長沢、よね蔵グループ、エステーリンク、マルソーの5社 https://t.co/acTUNuRjTZ #新潟日報 #新潟日報デジタルプラス #新潟県 #ニュース",
+    "url": "https://x.com/i/status/1799006293514236314",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "長澤 博 - -- | LinkedIn長澤 智信 - 株式会社西山製菓の代表取締役 | LinkedIn10+ \"Hiroshi Nagasawa\" profiles | LinkedInNagasawa Manufacturing Co., Ltd. - LinkedInTomonobu Nagasawa - Tec Nagasawa CO ltd CEO | LinkedIn小林 一也 - 株式会社テック長沢 - 会社員 係長 | LinkedIn長沢 友之 - スチールプランテック（株） - 社員 | LinkedIn 経済団体、学会分科会、コンサルタントのWebフォーラムなど スキル ・中小企業におけるDX,セキュリティ ・切削加工の品質保証 ・IATF16949 (新規認証取得時の責任者） ・管理会計 · 職歴: 株式会社テック長沢 · 場所: 柏崎 · LinkedInのつな",
+    "url": "https://jp.linkedin.com/in/博-長澤-40bb29249",
+    "pass": 3
+   },
+   {
+    "quote": "長澤 智信 - 株式会社西山製菓の代表取締役 | LinkedIn10+ \"Hiroshi Nagasawa\" profiles | LinkedInNagasawa Manufacturing Co., Ltd. - LinkedInTomonobu Nagasawa - Tec Nagasawa CO ltd CEO | LinkedIn小林 一也 - 株式会社テック長沢 - 会社員 係長 | LinkedIn長沢 友之 - スチールプランテック（株） - 社員 | LinkedIn 株式会社西山製菓の代表取締役 · ナガサワグループ7社 株式会社ナガサワホールディングス 株式会社テック長沢 蘇州長澤貿易有限公司 株式会社越後みそ西 株式会社西山製菓 ネジテック株式会社 株式会社AKKプラス · 職歴: 株式会社西山製菓 · 学歴: 新潟 ... View the profiles o",
+    "url": "https://jp.linkedin.com/in/nagasawatomonobu",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社テック長沢 | Kashiwazaki-shi Niigata - Facebook株式会社テック長沢 - 株式会社テック長沢 社員専用トレーニングルー...Tomonobu Nagasawa - Facebook株式会社テック長沢 | Facebook株式会社テック長沢 - 関東営業所 移転開業のお知らせ このたび弊社 ...\\\\New！電動ネジゲージのご紹介！／／ねじ検査の常識が変わります。『...株式会社テック長沢 Reels - Facebook Sep 22, 2026 · テック長沢は、これからもものづくりを通じて地域に 貢献し、未来を担う子どもたちの挑戦を応援していき ます。 選手たちの熱戦の様子は、大会後にあらためてご紹介 します。 ランニングマシンをご寄贈いただきました。 Apr 21, 2026 · 株式会社テック長沢 社員専用トレーニングルーム 4月20日オー",
+    "url": "https://www.facebook.com/tec.naga.niigata/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 - 株式会社テック長沢 社員専用トレーニングルー... Apr 21, 2026 · 株式会社テック長沢 社員専用トレーニングルーム 4月20日オープン！ 仕事終わりや休憩時間に、自由に使える環境を整えました。 入退室はスマホ管理。 24時間利用できます。",
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/株式会社テック長沢社員専用トレーニングルーム4月20日オープン仕事終わりや休憩時間に自由に使える環境を整えました入退室はスマホ管理24時間利用できますパワーラッ/1605216024943994/",
+    "pass": 3
+   },
+   {
+    "quote": "Tomonobu Nagasawa - Facebook ぜひお越しくださーい！ #テック長沢 #機械要素技術展 #機械加工 #電動ネジゲージ #かき揚げ天玉そば活動 中央自動車道 屏風山PA 下り かき揚げそば720円＋生卵100円 細麺の冷凍そばはつゆに絡みやすく食べやすい。",
+    "url": "https://www.facebook.com/tomonobu.nagasawa/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 | Facebook Jan 3, 2023 · 8月1日、柏崎ソフトテニス連盟との共催で「第1回 テック長沢杯ソフトテニス大会」を開催しました。 中学生リーグとフレッシュリーグの選手が参加。 コー トでは、最後までボールを追う姿や、仲間に声援を送 る姿が多く見られ、活気のある大会となり ...",
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/617308770401396/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テック長沢 - 柏崎社長マン遊記 株式会社テック長沢編 スター... Oct 13, 2019 · 新潟県柏崎市の企業社長さんたちを紹介する「カシワザキ社長マン遊記」。 新章突入！ テック長沢・長沢智信社長編スタート！ カシワザキ社長マン遊記史上、最年少社長が登場！ 柏崎工業界のホープはいったいどんな人物... All reactions: 11 Like Comment Share",
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/柏崎社長マン遊記-株式会社テック長沢編-スタートです/2625984170821708/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tec-naga.com:443/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/service",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/facility",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/news/boxil-saas-award2023",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/news/youthyell2025",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/news/monisu2025",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/mass-machining",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/largescale-machining",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/equipment",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tec-naga.com:443/overseasproduction",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.aperza.com/catalog/page/5171/13905/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%83%E3%82%AF%E9%95%B7%E6%B2%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/tec-naga/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://naga-ss.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/i/status/1799006293514236314",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/博-長澤-40bb29249",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/nagasawatomonobu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tec.naga.niigata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/株式会社テック長沢社員専用トレーニングルーム4月20日オープン仕事終わりや休憩時間に自由に使える環境を整えました入退室はスマホ管理24時間利用できますパワーラッ/1605216024943994/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tomonobu.nagasawa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/617308770401396/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tec.naga.niigata/posts/柏崎社長マン遊記-株式会社テック長沢編-スタートです/2625984170821708/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テック長沢 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.aperza.com/catalog/page/5171/13905/",
+    "https://www.kashiwazaki-danchi.com/enterprise/ent_012/",
+    "https://www.tec-naga.com/cms/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://www.tech-journey.jp/service/about.html",
+    "http://tech-pro.co.jp/",
+    "https://ja.nc-net.or.jp/company/76108/product/detail/13235/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テック長沢 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/テック長沢",
+    "https://www.tec-naga.com/cms/",
+    "https://www.atengineer.com/pr/tec-naga/company",
+    "https://p-compass.com/tec-naga/",
+    "https://companydata.tsujigawa.com/company2/1110001017444/",
+    "https://www.mvc-kashiwazaki.jp/mono-guide/244",
+    "https://ja.wikid.org/テック長沢"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テック長沢 お問い合わせ メール",
+   "results": [
+    "https://www.tec-naga.com/cms/",
+    "https://ja.nc-net.or.jp/company/76108/inquiry/input/",
+    "https://naga-ss.com/contact/",
+    "https://www.nagasawa-mfg.co.jp/store/contact",
+    "https://www.tstech.co.jp/contact/",
+    "http://tankin-nagasawa.com/inquiry.html",
+    "https://daitonagasawa.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com テック長沢",
+   "results": [
+    "https://note.com/nagasawatsubasa/n/n7fcd82524538",
+    "https://note.com/tnagasawa",
+    "https://note.com/nagasawatsubasa",
+    "https://note.com/tomoya_nagasawa",
+    "https://note.com/tetsuyanagasawa",
+    "https://note.com/zero_foodloss/n/n87a8207c166b",
+    "https://note.com/nagasawatsubasa/n/n844d5a30d7e4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com テック長沢",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/i/status/1799006293514236314",
+    "https://x.com/eigyodenwa/status/2087436159014281341",
+    "https://x.com/eigyodenwa/status/2090262416819192201",
+    "https://x.com/techlib2025/status/2125740818984030553",
+    "https://x.com/weekendhero"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com テック長沢",
+   "results": [
+    "https://jp.linkedin.com/in/博-長澤-40bb29249",
+    "https://jp.linkedin.com/in/nagasawatomonobu",
+    "https://www.linkedin.com/pub/dir/Hiroshi/Nagasawa",
+    "https://www.linkedin.com/company/nagasawa-manufacturing",
+    "https://jp.linkedin.com/in/nagasawatomonobu/en",
+    "https://jp.linkedin.com/in/一也-小林-777191320",
+    "https://jp.linkedin.com/in/友之-長沢-82303b1a2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com テック長沢",
+   "results": [
+    "https://www.facebook.com/tec.naga.niigata/",
+    "https://www.facebook.com/tec.naga.niigata/posts/株式会社テック長沢社員専用トレーニングルーム4月20日オープン仕事終わりや休憩時間に自由に使える環境を整えました入退室はスマホ管理24時間利用できますパワーラッ/1605216024943994/",
+    "https://www.facebook.com/tomonobu.nagasawa/",
+    "https://www.facebook.com/tec.naga.niigata/posts/617308770401396/",
+    "https://www.facebook.com/tec.naga.niigata/posts/-関東営業所-移転開業のお知らせ-このたび弊社-株式会社テック長沢-関東営業所-は下記住所へ移転し新たに開業いたしました新拠点にてこれまで以上に皆さまのお役に立/1363219249143674/",
+    "https://www.facebook.com/tec.naga.niigata/reels/",
+    "https://www.facebook.com/tec.naga.niigata/videos/new電動ネジゲージのご紹介ねじ検査の常識が変わります作業性の向上判定基準の安定化検査時間の短縮作業時間が5-0-以上削減商品に関する詳細は株式会社テック長沢ま/383975514321693/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テック長沢 note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=U__DsUu1atM",
+    "https://www.kashiwazaki-leader.org/?p=1464",
+    "https://www.facebook.com/tec.naga.niigata/posts/柏崎社長マン遊記-株式会社テック長沢編-スタートです/2625984170821708/",
+    "https://www.youtube.com/watch?v=qKf4dLkHln4",
+    "https://www.nico.or.jp/sien/senmonka/35443/",
+    "https://tetsuya556.hatenablog.com/",
+    "https://tetsuya556.hatenablog.com/about"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テック長沢 X 投稿",
+   "results": [
+    "https://www.tec-naga.com/cms/",
+    "https://www.instagram.com/p/DawTu81j0oz/",
+    "https://bakusai.com/sch_thr_res/acode=4/word=テック長沢/",
+    "https://www.instagram.com/p/DO5IIHakqKq/",
+    "https://x.com/eigyodenwa/status/2096838721551335789",
+    "https://x.com/t_nagasaw/status/2083156781619085355",
+    "https://search.yahoo.co.jp/realtime/search/長沢/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

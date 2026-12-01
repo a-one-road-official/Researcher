@@ -1,0 +1,759 @@
+{
+ "name": "株式会社九州セミコンダクターKAW 山香工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:07:42.057112+00:00",
+ "official_url": "https://www.kyushu-semi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　後藤英二 代表取締役　　　野口青峰",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "北九州市小倉北区東篠崎3-6-27",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "（山香工場）大分県杵築市山香町大字内河野 4036 番地",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場・営業所",
+    "value": "山香工場／大分県杵築市山香町大字内河野4036番地　　TEL 0977-75-0200 日出工場／大分県速見郡日出町川崎15-10　　　　　　  TEL 0977-72-1342 熊本営業所／熊本県上益城郡益城町広崎1570（九州航空 熊本支店内）TEL 096-273-8080 大分事務所／大分県大分市豊海4-2-5（九州航空 大分物流倉庫 事務所棟3F）TEL 090-6990-4671",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "140名",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "適格請求書発行事業者 登録番号",
+    "value": "T6-2908-0101-6177",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "少量試作・開発・量産まで、成膜加工（CVD、スパッタリング）・フォトリソ・エッチング加工に関する受託加工のご相談をお受けいたします",
+    "url": "https://www.kyushu-semi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "8. 前各号の開発・試作",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作1枚から対応します",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州セミコンダクターKAWでは、半導体ウェハー加工受託として、少量試作・研究開発・量産まで、成膜、フォトリソ、エッチングなどの加工に関するご相談をお受けいたします",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の１点からでも、一部の工程でも、お見積り・ご注文を承っております",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発・量産まで、ウエハー加工に関する受託加工を行っております",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "基板上に絶縁膜や金属膜などの薄膜を形成する成膜を行っており、 試作・開発・量産まで受託加工サービスをご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、高精度・短納期・柔軟対応で開発・製造をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、幅広いニーズに応えます",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・開発・量産まで受託加工サービスをご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■高額な金型製作を必要としない為、試作や少量生産に最適",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "8. 前各号の開発・試作",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "これまでに培ってきた半導体の微細加工技術を活かしたマイクロ流路の開発段階から量産までをワンストップでご提供いたします",
+    "url": "https://www.kyushu-semi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多軸ロボットを使用した工場の自動化をご提案しており、設計・組立て・メンテナンスサポートまで、自動車関連や半導体関連、医療関連等への納品実績がございます",
+    "url": "https://www.kyushu-semi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "九州半導体産業展（9/30～10/1）に出展致します",
+    "url": "https://www.kyushu-semi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/wafer-case.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/mems-samples.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／熊本県上益城郡益城町広崎1570（九州航空 熊本支店内）TEL 096-273-8080",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "大分事務所／大分県大分市豊海4-2-5（九州航空 大分物流倉庫 事務所棟3F）TEL 090-6990-4671",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成22年4月1日（九州航空株式会社半導体事業部を分社化）",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "5. 半導体外観検査／電子機器の受託生産・検査",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州航空（株）より半導体事業部を分社化、株式会社九州セミコンダクターKAW発足",
+    "url": "https://www.kyushu-semi.co.jp/company-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/company-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・MEMS／先端パッケージ向け微細加工受託",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州セミコンダクターKAWでは、半導体ウェハー加工受託として、少量試作・研究開発・量産まで、成膜、フォトリソ、エッチングなどの加工に関するご相談をお受けいたします",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウェハーなどの基板上に絶縁膜や金属膜などの薄膜を形成するプロセス",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウェハーなどの基板上にマスクに描かれたパターンを転写しパターン形成を行う為のプロセス",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウェハーなどの基板上に形成された膜を化学反応で削り、数百ナノレベルのパターン形成を行うプロセス",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/wafer-pamphlet.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/corporate-philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/map-hiji.html",
+    "pass": 1
+   },
+   {
+    "quote": "東九州自動車道 大分農業文化公園ＩＣより15分",
+    "url": "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州自動車道益城熊本空港ICより3分",
+    "url": "https://www.kyushu-semi.co.jp/map-kumamoto.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/map-kumamoto.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/map-kumamoto.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/recruitment.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州航空株式会社 大分物流倉庫 事務棟3F",
+    "url": "https://www.kyushu-semi.co.jp/news/907.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊本営業所／〒861-2236 熊本県上益城郡益城町広崎1570（九州航空熊本支店内）TEL 096-273-8080 FAX 096-273-8081",
+    "url": "https://www.kyushu-semi.co.jp/news/907.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成22年4月1日（九州航空株式会社 半導体事業部を分社化）",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品分野におけるフォトリソグラフィー工程の受託加工サービスを提供しています",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■高額な金型製作を必要としない為、試作や少量生産に最適",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工程、製品組立工程から長年培った経験を元に、お客様の視点に立った物づくりに取り組みます",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多軸ロボットを使用した工場の自動化をご提案しております",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "単純作業の自動化、外観検査、自動搬送、複数工程の集約（多軸ロボットによる多能工）など",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・産業用ロボットを使用したソリューションの提案",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "九州セミコンダクターKAW 山香工場様 - 装置・治具設計がラクではやい IRONCAD",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "九州セミコンダクター KAW は、半導体事業と前工程（ダイボンディング、ワイヤーボンディング、ポッティング、テスト、出荷の検査という一連の作業）から組立工程まで行っています",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロン単位の精度を必要とする半導体事業で培われた技術とサービスで、お客様のご要望にお応えします",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "FA 部門では、自社の工程改善のほか、3D CAD を駆使して様々な分野の装置・治具の設計を行っています",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "縦横無尽なロボットの動作確認に3Dは必須",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "（山川氏）この工場は半導体の組立から始まりました",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体は精度、強度などの規格に厳しく、肉眼では見えないミクロン単位の世界です",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体で培われた職人技は我々の強みだと思います",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "まずプリンターのヘッドを作る事業、医療系や半導体系の製品を作る新製品事業、それから私が所属してるFA事業です",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "FA事業部は自社の工程改善はもちろん、自動車、医療、食品など分野を問わず、装置の設計から組み立てまで請け負っています",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "（山川氏）4、5 年前に、自社の半導体組立工程の効率化を図るために自動化推進課を作り、ライン工程の省略化や簡略化といった工程改善を手掛けたのがきっかけで、FA を事業化しました",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "2D で進めていたら、「こんな動きのロボットを作りたい」というイメージを確認するだけで相当時間がかかっていたでしょう",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットを作るだけなら 2D でも問題ありません",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "平成22年4月1日（九州航空株式会社 半導体事業部を分社化）",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "主要事業として、プリンターヘッド基盤の実装・検査、半導体の外観検査・テーピング・梱包を中心としつつ、近年はウェハー販売、ウェハー加工、MEMS関連の特殊加工、マイクロ流路チップの製造・販売及び受託サービスの半導体前工程、さらにファクトリーオートメーション機器の設計・組立・据付等、も含めて事業を展開しています",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "・半導体組立：ビジョンテーピング→外観検査までサポートします",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "4. FA装置 設計・組立・据付（各種ロボット対応）",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "5. 半導体外観検査／電子機器の受託生産・検査",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "これまで培ってきた加工実績とネットワークを活かし、お客様にご満足して頂ける製品をご提供いたします",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社九州セミコンダクターＫＡＷは、お客様に満足して頂ける品質の製品を提供する為、継続的に改善し社会に貢献して参ります",
+    "url": "https://www.kyushu-semi.co.jp/corporate-philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "1.お客様及び規格の要求事項に適合した製品を提供する為に、品質マネージメントシステムを構築し、継続的に維持改善を行います",
+    "url": "https://www.kyushu-semi.co.jp/corporate-philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "また2012年8月にSEC (米国証券取引委員会) が同法の最終規則を採択して以来、多くの得意先様から「弊社製品における紛争鉱物に関する情報提供」を求められております",
+    "url": "https://www.kyushu-semi.co.jp/corporate-philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州セミコンダクターKAWの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "九州セミコンダクターKAWの製品ラインアップ",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工程、製品組立工程から長年培った経験を元に、お客様の視点に立った物づくりに取り組みます",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   },
+   {
+    "quote": "まずプリンターのヘッドを作る事業、医療系や半導体系の製品を作る新製品事業、それから私が所属してるFA事業です",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "・受託製造：ODM、OEMでの受託製造パートナーとして確かな製品をお届けいたします",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (6)",
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ウェハー加工・お問い合わせから受注・納品までの流れ",
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ドライ・ウェット両方式に対応し、微細構造形成・膜除去・パターン加工など、多様なニーズにお応えします",
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "九州セミコンダクターKAW 山香工場 様 - 装置・治具設計が ... — 九州セミコンダクターKAW 山香工場 様 - 装置・治具設計が ... ironcad.jp https://www.ironcad.jp > 導入事例",
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "pass": 3
+   },
+   {
+    "quote": "山香工場 へのアクセス | (株) 九州セミコンダクターKAW — 山香工場 へのアクセス | (株) 九州セミコンダクターKAW 九州セミコンダクターKAW https://www.kyushu-semi.co.jp > map-yamaga",
+    "url": "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyushu-semi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/wafer-case.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/mems-samples.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/company-history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/wafer-information.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/wafer-pamphlet.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/corporate-philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/map-hiji.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/map-kumamoto.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/recruitment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/news/907.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kyushu-semi.co.jp/image/kyushusemiconductorkaw-pamphlet2025late.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyushu-semi.co.jp/img/topbn-tl-4.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2050319/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ironcad.jp/success-story/case005/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/44231/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2050319/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/44231/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "九州セミコンダクターKAW 山香工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2050319/category/",
+    "https://www.kyushu-semi.co.jp/",
+    "https://www.ironcad.jp/success-story/case005/",
+    "https://expo.semi.org/japan2025/public/eBooth.aspx?BoothID=662573&Task=Products",
+    "https://www.film-formation.com/list/kyushu-semi.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/company/detail/2050319/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.zen.co.jp/",
+    "https://mono.ipros.com/company/detail/2050319/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "九州セミコンダクターKAW 山香工場 会社概要 事業内容",
+   "results": [
+    "https://www.kyushu-semi.co.jp/company.html",
+    "https://metoree.com/companies/44231/",
+    "https://www.ipros.com/company/detail/2050319/",
+    "https://www.ironcad.jp/success-story/case005/",
+    "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "https://semi-net.com/exhibitor/com_631adcb140eb0",
+    "https://baseconnect.in/companies/a2117811-e194-47e7-b210-419ed97e24e4",
+    "https://medical-valley.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B9%9D%E5%B7%9E%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BCkaw/",
+    "https://jp.indeed.com/viewjob?jk=11f9d3642d12adc4",
+    "https://mono.ipros.com/company/detail/2050319/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "九州セミコンダクターKAW 山香工場 お問い合わせ メール",
+   "results": [
+    "https://www.kyushu-semi.co.jp/inquiry.html",
+    "https://www.ipros.com/company/detail/2050319/",
+    "https://metoree.com/companies/44231/",
+    "https://www.ironcad.jp/success-story/case005/",
+    "https://semi-net.com/exhibitor/com_631adcb140eb0",
+    "https://www.kyushu-semi.co.jp/map-yamaga.html",
+    "https://medical-valley.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B9%9D%E5%B7%9E%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BCkaw/",
+    "https://www.kigyokai.jp/member/%E6%A0%AA%E4%B9%9D%E5%B7%9E%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BCkaw/",
+    "https://baseconnect.in/branch_offices/4557a3db-370b-45ba-b024-0dcd352d181a",
+    "https://mono.ipros.com/company/detail/2050319/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:note.com 九州セミコンダクターKAW 山香工場",
+   "results": [
+    "https://note.com/semiconnavi/n/n726a29849ecb",
+    "https://note.com/clipcorporation/n/n4f5f1e00e6e6",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/semicontimes/n/n5b944dfd5cf7",
+    "https://note.com/kumafujidream/n/n53cc461c3675",
+    "https://note.com/news_knowledge/n/nd59201895134",
+    "https://note.com/semiconnavi/n/n8a56986012b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 九州セミコンダクターKAW 山香工場",
+   "results": [
+    "https://x.com/kanten_se/status/2125220394147684357",
+    "https://x.com/i/trending/2077928100088995970",
+    "https://x.com/got/status/2125502250382410174",
+    "https://x.com/i/trending/2077663335215178118",
+    "https://x.com/Niigata_Press/status/2122935144277250524",
+    "https://x.com/i/trending/2076950620192616947",
+    "https://x.com/Te23IronMan/status/2077663580942643302"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 九州セミコンダクターKAW 山香工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 九州セミコンダクターKAW 山香工場",
+   "results": [
+    "https://www.facebook.com/inouekagaku/photos/a.489657481046750/1138650989480726/",
+    "https://www.facebook.com/NECセミコンダクターズ九州-1024683650935161/",
+    "https://www.facebook.com/ルネサスセミコンダクター九州山口-384781454967760/",
+    "https://www.facebook.com/NECセミコンダクターズ九州山口-829974367129620/",
+    "https://www.facebook.com/OfficialHollywoodWalkofFame/",
+    "https://www.facebook.com/Sonyセミコンダクター九州熊本-809340705861406/",
+    "https://www.facebook.com/ルネサスセミコンダクターズ九州山口株-207003922737188/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州セミコンダクターKAW 山香工場 note 社長",
+   "results": [
+    "https://www.kyushu-semi.co.jp/",
+    "https://www.nikkei.com/nkd/company/?nik_code=0045959",
+    "https://www.kyushu-semi.co.jp/mems-research.html",
+    "https://note.com/smart_factory_dx/all",
+    "https://note.com/chaka689",
+    "https://note.com/tag/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://www.skymark.co.jp/ja/company/investor/120330_press.pdf",
+    "https://www.ironcad.jp/success-story/case006/",
+    "https://www.kyushu-semi.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2050319/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "九州セミコンダクターKAW 山香工場 X 投稿",
+   "results": [
+    "https://www.kyushu-semi.co.jp/news/873.html",
+    "https://expo.semi.org/japan2025/public/eBooth.aspx?BoothID=662573&Task=Products",
+    "https://www.kyushu-semi.co.jp/news/903.html",
+    "https://x.com/kogumakai_jp/media",
+    "https://expo.semi.org/japan2026/Public/eBooth.aspx?IndexInList=1389&FromPage=Exhibitors.aspx&ParentBoothID=&ListByBooth=true&BoothID=705972&Nav=False",
+    "https://www.youtube.com/shorts/q63rGtCjkfc",
+    "https://www.ironcad.jp/success-story/case010/",
+    "https://www.kyushu-semi.co.jp/mems-research.html",
+    "https://x.com/1p_semicon",
+    "https://www.kyushu-semi.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部6頁・検索9回）"
+ }
+}

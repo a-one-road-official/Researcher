@@ -1,0 +1,981 @@
+{
+ "name": "和の精密工業株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:37:49.671966+00:00",
+ "official_url": "http://wano-seimitsu.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役社長　森田 也寸志",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【経理事務所】〒815-0032　福岡県福岡市南区塩原3-22-24 【日本事務所】〒815-0034　福岡県福岡市南区南大橋2-13-16 【樹脂溶接・曲げ工場】〒815-0035　福岡県福岡市南区向野1-4-29 【中国支社】Building 3, Internet industrial park, no.14, songshan lake industrial west road,\n                            dongguan city, guangdong province, China 東莞市和至精密机械有限公司 【香港支社】FLAT/RM 408B-1 4/F LIPPO\n                            SUN PLAZA 28 CANTON ROAD TSIM SHA TSUI KL 香港泰和机械自動化役各有限公司",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "それが海を越えて人と人が繋がり、ひとつの製品を生み出します",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス（精密鋳造）や超精密金型部品製造・試作加工で、国内の主要メーカー様に高品質・高精度な製品をお届けしている「和の精密工業株式会社」",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "海外製品の不具合修正、海外生産で納期遅れが生じた場合などのフォロー（自社保有設備）",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を効果的に削減し、トータルコストに優れた製品づくりを可能に",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "人件費・材料費・金型費を抑えて、低コストによる製品づくりを可能に",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "自らが製造部隊を持ち、海外製品の品質も管理する和の精密工業の金型事業",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望の製品について納期や仕様（材質・精度）、数量などをお伺いしたうえで、適切な製造方法をお見積もりと併せご提案いたします",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト、ロストワックス、プレス、メタルインジェクション等、様々な量産金型の製品を試作加工します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望の製品について納期や仕様（材質・精度）、数量などをお伺いしたうえで、適切な製造方法をお見積もりと併せご提案いたします",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野から産業分野まで、幅広く世の中の製品をサポートします",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ほかにも、鋳造したままの製品表面が美しく、外観部品にも適していること、鉄からステンレス鋼までさまざまな材質のものが作れることなどが挙げられます",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/product/post-47/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/product/post-46/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品づくりについてよくある質問と答えはこちら",
+    "url": "http://www.wano-seimitsu.com/product/post-45/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂・マグネシウム・アルミ・ステンレス・他、多くの材料に対応しています",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂溶接・曲げ工場】〒815-0035 福岡県福岡市南区向野1-4-29",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂・チタン・カーボン・CFRP・石英など",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "サブミクロンオーダーの高精度が要求されるモノづくりの分野で、私たちはセラミックスをはじめとするより広範な材料への対応や、金型の長寿命化、リサイクルにも積極的に取り組んでいます",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂金型・プレス金型・ダイキャスト金型・コネクタ関係、あらゆる金型部品に実績を持っています",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望の製品について納期や仕様（材質・精度）、数量などをお伺いしたうえで、適切な製造方法をお見積もりと併せご提案いたします",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカストで多く使用されるマグネシウムやアルミの材料にも対応しています",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の射出成型、真空成型等の試作加工品も対応しています",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望の製品について納期や仕様（材質・精度）、数量などをお伺いしたうえで、適切な製造方法をお見積もりと併せご提案いたします",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "長年の豊富な経験知と技術力を活かし、大型の破砕機刃物から超小型精密のマウターピン、職人が作る樹脂の溶接・曲げ加工",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置に使われるFMプレートを使った溶接、曲げ加工から、汎用樹脂での看板製作まで",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリイミドやPEEKの高機能材の切削化加工から、POMやMCナイロンの汎用樹脂の切削加工まで",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "10年以上の樹脂加工経験で、あらゆる提案をさせて頂きます",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、世界的に価格上昇、材料枯渇が激しいフッ素樹脂は、和の精密工業独自ルートで材料成型から行います",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂の溶接、一体物の洗浄槽などフッ素樹脂の事なら和の精密工業へお尋ねください",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ほかにも、鋳造したままの製品表面が美しく、外観部品にも適していること、鉄からステンレス鋼までさまざまな材質のものが作れることなどが挙げられます",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型を製作する前に、試作品で嵌めあい試験をしたい",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "和の精密工業では、金型部品を提供する技術で、試作加工品に力を入れています",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作製作から、量産時の金型製作まで手掛けることにより、最終的な量産コストダウンにも貢献します",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス（精密鋳造）や超精密金型部品製造・試作加工で、国内の主要メーカー様に高品質・高精度な製品をお届けしている「和の精密工業株式会社」",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工品について｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品についてご説明します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "高価な金型を製作する前に、切削加工・光造形にて試作品を作り出すことでお客様のトータル的なコスト問題を解決します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト、ロストワックス、プレス、メタルインジェクション等、様々な量産金型の製品を試作加工します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "高価な金型製作で失敗しない為にも、試作加工は非常に重要な役割を果たします",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の射出成型、真空成型等の試作加工品も対応しています",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品には欠かせない装飾メッキも海外工場で対応可能です",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工品で当社が選ばれる理由｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品で当社が選ばれる理由についてご説明します",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品についてご説明します",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が運営する公式Webサイトです",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作する前に、試作品で嵌めあい試験をしたい",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "和の精密工業では、金型部品を提供する技術で、試作加工品に力を入れています",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作製作から、量産時の金型製作まで手掛けることにより、最終的な量産コストダウンにも貢献します",
+    "url": "http://www.wano-seimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・設備紹介｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が当社の企業情報（会社概要・沿革・設備など）をご案内します",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス（精密鋳造）や超精密金型部品製造・試作加工で、国内の主要メーカー様に高品質・高精度な製品をお届けしている「和の精密工業株式会社」",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型工場と提携し、事務所を工場内に移転",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "深セン～広州の金型メーカーの開拓と受入れ品証部に注力",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・鋳造・仕上げ加工・表面処理を一括で管理",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費を効果的に削減し、トータルコストに優れた製品づくりを可能に",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "人件費・材料費・金型費を抑えて、低コストによる製品づくりを可能に",
+    "url": "http://www.wano-seimitsu.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "事例紹介（一覧）｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が手がけた製作事例をご紹介します",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品製造、ロストワックスを駆使した部品製造、精密量産加工品など、「和の精密工業株式会社」が手がけた製作事例を一覧でご紹介します",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品14",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品13",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品12",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品11",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品10",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品9",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品8",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品7",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品6",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品5",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品4",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品3",
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "超精密加工技術と金型製作について｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、超精密加工技術と金型製作についてご説明します",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス製法と並んで「和の精密工業株式会社」の特色となっているのが、超精密加工とこれを駆使した超精密金型部品の製作です",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "サブミクロンオーダーの高精度が要求されるモノづくりの分野で、私たちはセラミックスをはじめとするより広範な材料への対応や、金型の長寿命化、リサイクルにも積極的に取り組んでいます",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂金型・プレス金型・ダイキャスト金型・コネクタ関係、あらゆる金型部品に実績を持っています",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "「金型メーカーは量産が苦手」という従来のイメージは、私たちには当てはまりません",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内第2工場は、金型の組立専用工場となります",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内・海外で精密金型部品を製作し、第2工場に部品を集結",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "そこからの組み立て、ミガキ、調整は専門の金型職人の手で行います",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在はまだ設計ができる環境までは整えておりませんので、お客様に金型部品一式の部品図面を頂いた上での金型一式の組立・調整・納品となります",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "自らが製造部隊を持ち、海外製品の品質も管理する和の精密工業の金型事業",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工品について｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品についてご説明します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "高価な金型を製作する前に、切削加工・光造形にて試作品を作り出すことでお客様のトータル的なコスト問題を解決します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト、ロストワックス、プレス、メタルインジェクション等、様々な量産金型の製品を試作加工します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "高価な金型製作で失敗しない為にも、試作加工は非常に重要な役割を果たします",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工品で当社が選ばれる理由｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品で当社が選ばれる理由についてご説明します",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "和の精密工業は数ミクロンを管理する金型メーカーです",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型メーカーが管理する加工品なので、高品質はもちろん、設計的なアドバイスをする事もできます",
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他 和の精密工業が得意なこと｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社が、試作加工品についてご説明します",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野から産業分野まで、幅広く世の中の製品をサポートします",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品のノウハウと量産加工のノウハウを活かし、量産・高精度・高品質をご提供します",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置に使われるFMプレートを使った溶接、曲げ加工から、汎用樹脂での看板製作まで",
+    "url": "http://www.wano-seimitsu.com/other/",
+    "pass": 1
+   },
+   {
+    "quote": "よくあるご質問｜精密金型部品×ロストワックス | 和の精密工業株式会社",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス・金型部品製造を行う和の精密工業株式会社がお客様から寄せられるご質問にお答えします",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "ここでは、主に超精密金型部品製造やロストワックス鋳造に関する内容、当社の対応などに関する話題を取り上げました",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "ただし、他製法と比べると金型費が非常に安価であることから、機械加工からのロストワックスへの切り替えで1個の製造でもコストダウンになった例もあります",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品素材は貴社で調達していただけますか？",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから金型を製作することは可能ですか？",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社所在地は福岡県福岡市ですが、金型の納品については航空便を利用していますので翌日配送が可能です",
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "なお、お問い合わせはお気軽に",
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "なお、お問い合わせはお気軽に",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "高価な金型を製作する前に、切削加工・光造形にて試作品を作り出すことでお客様のトータル的なコスト問題を解決します",
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.wano-seimitsu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/mold/parts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/prototype/parts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/prototype/trouble.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/about/question.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/post-47/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/post-46/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/post-45/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/other/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/48_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/41_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/40_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/39_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/13_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/1_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/15_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/20_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/21_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/22_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/23_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/product/_data/contribute/images/24_1_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2033666/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2033666/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/63e24fl7na/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.wano-seimitsu.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2033666/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashi.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "和の精密工業 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2033666/",
+    "http://www.wano-seimitsu.com/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.taiyoparts.co.jp/lostwax-navi/column/614.html",
+    "https://gijutsu-hyakka.com/companies/wano-seimitsu/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.protech-japan.jp/products/casting/lost_wax.html",
+    "https://mono.ipros.com/company/detail/2033666/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "和の精密工業 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2033666/",
+    "http://www.wano-seimitsu.com/about/",
+    "https://www.buffett-code.com/company/63e24fl7na/",
+    "https://sanwaseimitsu.co.jp/company/",
+    "https://gijutsu-hyakka.com/companies/wano-seimitsu/",
+    "https://sanwa-seimitsu.com/company/",
+    "https://eigyo-mfg.com/service/navi/company/4wK3PIeuI2xm",
+    "https://metoree.com/companies/51819/",
+    "http://www.wano-seimitsu.com/",
+    "http://www.waki-sk.co.jp/about.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "和の精密工業 本社 お問い合わせ メール",
+   "results": [
+    "http://www.wano-seimitsu.com/contact/",
+    "https://mono.ipros.com/company/detail/2033666/",
+    "https://www.musashi.co.jp/inquiry.html",
+    "https://www.seimitsu-kogyo.co.jp/cgi-bin/captmail/captmail.cgi",
+    "https://sanwaseimitsu.co.jp/contact/",
+    "https://www.nsk-cp.co.jp/recruit/senior_05.php",
+    "http://www.wano-seimitsu.com/mold/parts.html",
+    "http://www.kgsm.co.jp/bm.php?mode=pc",
+    "https://www.sanwapi.co.jp/company/",
+    "https://nagomikogyo.co.jp/?page_id=28"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 和の精密工業 本社",
+   "results": [
+    "https://note.com/ny_bird/n/nb062266afe75",
+    "https://note.com/horibe_yasushi/n/n177e82073aad",
+    "https://note.com/sharp/n/n507cfb9844e4",
+    "https://note.com/bostoncareer/n/na676cec8873e",
+    "https://note.com/nasakogyo/n/n08097ef7d433",
+    "https://note.com/intern385/n/n579e7d526e1e",
+    "https://note.com/takumigiken/n/n4b029c6a6d65",
+    "https://note.com/startuplog/m/m8bbfc5261f66",
+    "https://note.com/visavis_visit/n/n75030871a7f6",
+    "https://note.com/komaganeiju/n/n775d32940509"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 和の精密工業 本社",
+   "results": [
+    "https://x.com/nsk1949",
+    "https://x.com/musashiseimitsu/status/1922507707677868081",
+    "https://x.com/yuki_precision",
+    "https://x.com/sabonon/status/2115934615785660597",
+    "https://x.com/EBARA_OFFICIAL",
+    "https://x.com/MetalTechJapan",
+    "https://x.com/tc_koiwai",
+    "https://x.com/kappapa03/article/2091664412012880082",
+    "https://x.com/maeda_mss",
+    "https://x.com/hiraokakogyo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 和の精密工業 本社",
+   "results": [
+    "https://jp.linkedin.com/company/sumitomo-precision-products-co",
+    "https://jp.linkedin.com/showcase/mems-infinity/",
+    "https://jp.linkedin.com/company/%E6%97%A5%E6%9C%AC%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B7%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A2%E3%82%A4%E3%82%B7%E3%83%BC%E3%83%86%E3%82%A3%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/ibiden",
+    "https://jp.linkedin.com/in/takeshi-ninomiya-9593a761",
+    "https://jp.linkedin.com/company/htk-%E6%9C%AC%E5%A4%9A%E9%80%9A%E4%BF%A1%E5%B7%A5%E6%A5%AD",
+    "https://jp.linkedin.com/showcase/takasago-japan-flavors/",
+    "https://jp.linkedin.com/in/chie-inoue-547416164",
+    "https://jp.linkedin.com/company/microtracbel-corp",
+    "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E5%8D%94%E6%A0%84%E3%80%80kyouei"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 和の精密工業 本社",
+   "results": [
+    "https://www.facebook.com/kasseiken.kira/videos/%E6%9D%B1%E5%8C%97%E6%96%B0%E6%BD%9F%E3%81%AE%E3%82%AD%E3%83%A9-%E4%BC%81%E6%A5%AD%E3%81%A7%E3%81%AF%E3%83%80%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%88%E3%81%A8mim%E9%87%91%E5%B1%9E%E7%B2%89%E6%9C%AB%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%A7%E7%B2%BE%E5%AF%86%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E5%B2%A9%E6%A9%9F%E3%83%80%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%88%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%81%AE%E6%9C%AC%E7%A4%BE%E9%8B%B3%E9%80%A0%E8%AA%B2-%E8%8F%85%E5%8E%9F%E3%81%95%E3%82%93%E3%81%AB%E5%AF%86%E7%9D%80-%E8%8B%A5%E6%89%8B%E6%8A%80%E8%A1%93%E8%80%85%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA1%E6%97%A5/26806210509066405/",
+    "https://www.facebook.com/TodaSeimitsu1961/",
+    "https://www.facebook.com/kasseiken.kira/posts/%E6%9D%B1%E5%8C%97%E6%96%B0%E6%BD%9F%E3%81%AE%E3%82%AD%E3%83%A9%E4%BC%81%E6%A5%AD%E3%81%A7%E3%81%AF%E3%83%80%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%88%E3%81%A8mim%E9%87%91%E5%B1%9E%E7%B2%89%E6%9C%AB%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%A7%E7%B2%BE%E5%AF%86%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E5%B2%A9%E6%A9%9F%E3%83%80%E3%82%A4%E3%82%AB%E3%82%B9%E3%83%88%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%81%AE%E6%9C%AC%E7%A4%BE%E9%8B%B3%E9%80%A0%E8%AA%B2-%E8%8F%85%E5%8E%9F%E3%81%95%E3%82%93%E3%81%AB%E5%AF%86%E7%9D%80%E8%8B%A5%E6%89%8B%E6%8A%80%E8%A1%93%E8%80%85%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%EF%BC%91%E6%97%A5%E3%82%92%E3%83%81/1500930112051181/",
+    "https://www.facebook.com/DMGMORI.CO/posts/%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-dmg-mori-front-runner-cadcam-technology-and-process-integration-enhance/1499870848813414/",
+    "https://www.facebook.com/groups/471947389579419/posts/6356886581085441/",
+    "https://www.facebook.com/KoriyamaCity/posts/%E9%83%A1%E5%B1%B1%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E3%81%AB%E4%BC%81%E6%A5%AD%E3%81%8C%E9%80%B2%E5%87%BA%E3%81%97%E3%81%BE%E3%81%99-11%E6%9C%8827%E6%97%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%80%A7%E5%8F%A3%E8%A3%BD%E4%BD%9C%E6%89%80%E5%8F%8A%E3%81%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%AD%E3%82%B7%E3%82%B9%E7%B2%BE%E5%B7%A5%E3%81%A8%E9%83%A1%E5%B1%B1%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E3%81%AE%E5%9C%9F%E5%9C%B0%E5%A3%B2%E8%B2%B7%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%80%A7%E5%8F%A3%E8%A3%BD/2218386468173099/",
+    "https://www.facebook.com/100082647131834/posts/104%E5%9C%9F%E9%96%8B%E5%82%AC-%E7%AC%AC31%E5%9B%9E%E3%83%A0%E3%82%B5%E3%82%B7%E7%A7%8B%E7%A5%AD%E3%82%8Amusashiseimitsu10%E6%9C%884%E6%97%A5%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E6%A9%8B%E5%B8%82%E3%81%AE%E6%A4%8D%E7%94%B0%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%A6%E7%AC%AC31%E5%9B%9E%E3%83%A0%E3%82%B5%E3%82%B7%E7%A7%8B%E7%A5%AD%E3%82%8A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E3%81%8A%E5%BE%97%E3%81%AB%E6%A5%BD%E3%81%97%E3%82%81%E3%82%8B%E5%B1%8B%E5%8F%B0%E3%82%84%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/794466136651617/",
+    "https://www.facebook.com/kouno.shunji/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%BE%E5%B0%BE%E8%A3%BD%E4%BD%9C%E6%89%80%E6%9C%AC%E7%A4%BE%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E3%81%8C%E9%83%BD%E5%9F%8E%E5%B8%82%E9%83%BD%E5%9F%8E%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E7%A9%82%E4%B8%87%E5%9D%8A%E5%9C%B0%E5%8C%BA%E3%81%AB%E6%96%B0%E5%B7%A5%E5%A0%B4%E3%82%92%E6%95%B4%E5%82%99%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A8%E3%81%AA%E3%82%8A%E7%9C%8C%E5%BA%81%E3%81%A7%E7%AB%8B%E5%9C%B0%E8%AA%BF%E5%8D%B0%E5%BC%8F%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-5%E5%B9%B4%E9%96%93%E3%81%A7275%E4%BA%BA%E3%81%AE%E6%96%B0%E8%A6%8F%E9%9B%87%E7%94%A8%E3%82%92%E4%BA%88%E5%AE%9A/2635957159780302/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/2025%E5%B9%B4%E5%BA%A6%E3%81%AE%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%82%92%E6%8C%99%E8%A1%8C-%E6%96%B0%E5%B9%B4%E5%BA%A6%E3%82%92%E8%BF%8E%E3%81%88%E6%96%B0%E6%98%8E%E5%92%8C%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AF140%E5%90%8D%E3%82%92%E8%B6%85%E3%81%88%E3%82%8B%E6%96%B0%E5%8D%92%E3%81%AE%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1%E3%82%92%E8%BF%8E%E3%81%88%E5%90%84%E7%A4%BE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%A7%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%82%92%E5%9F%B7%E3%82%8A%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E6%98%A8%E6%97%A54%E6%9C%881%E6%97%A5%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%AE%9D%E5%A1%9A%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B/122210900384186943/",
+    "https://www.facebook.com/100054652680445/posts/%E5%89%B5%E6%A5%AD-%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B45%E6%9C%881%E6%97%A5-%E8%A8%AD%E7%AB%8B-%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B45%E6%9C%888%E6%97%A5-%E3%83%A9%E3%83%9C%E9%96%8B%E8%A8%AD-%E4%BB%A4%E5%92%8C%E5%85%83%E5%B9%B46%E6%9C%8810%E6%97%A5-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E9%A3%9F%E5%93%81%E6%A4%9C%E6%9F%BB%E7%A0%94%E7%A9%B6%E6%A9%9F%E6%A7%8B-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9-%E5%AE%89%E8%97%A4%E5%AD%9D-%E8%B3%87%E6%9C%AC%E9%87%91-800%E4%B8%87%E5%86%86-%E6%9C%AC%E7%A4%BE-%E5%AE%AE%E5%B4%8E%E5%B8%82%E7%A5%9E/2076289609347458/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "和の精密工業 本社 note 社長",
+   "results": [
+    "http://www.wano-seimitsu.com/about/",
+    "https://mono.ipros.com/company/detail/2033666/",
+    "https://note.com/castem/n/n1283645a2be3",
+    "https://note.com/sanwa_seimitsu/n/nef9081da77a9",
+    "https://gijutsu-hyakka.com/companies/wano-seimitsu/",
+    "https://sanwa-seimitsu.com/company/",
+    "http://www.wano-seimitsu.com/",
+    "https://www.youtube.com/watch?v=tT__ucZkJ1s",
+    "https://note.com/castem/n/nf3713a184a03",
+    "https://wano.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "和の精密工業 本社 X 投稿",
+   "results": [
+    "http://www.wano-seimitsu.com/about/",
+    "https://mono.ipros.com/company/detail/2033666/",
+    "https://x.com/musashiseimitsu",
+    "http://www.wano-seimitsu.com/",
+    "https://gijutsu-hyakka.com/companies/wano-seimitsu/",
+    "https://eigyo-mfg.com/service/navi/company/4wK3PIeuI2xm",
+    "https://www.seimitsu-kogyo.co.jp/topics/topics2023.html",
+    "https://metoree.com/companies/4714/",
+    "https://mono.ipros.com/product/detail/2000557562/",
+    "https://ja.wikipedia.org/wiki/武蔵精密工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

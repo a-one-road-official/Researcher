@@ -1,0 +1,1150 @@
+{
+ "name": "Buildzoom",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T06:41:34.164118+00:00",
+ "official_url": "https://www.buildzoom.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "16200 Ventura Blvd, Encino, CA 91436",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "2140 Bush St, San Francisco, CA 94115",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Tell us about your project",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out a quick form to help us understand your goals, budget, and personal preferences.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every project gets a dedicated project consultant. That means the same person will help you through the entire process: they’ll work with you to refine your project details, guide you through your meetings with each contractor, and help you hire the perfect fit.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your personal consultant will introduce you to contractors who are local, experienced, highly reviewed, and trustworthy. We look through over 160 million building permits, 7.5 million contractor licenses, and millions of other data points to find the best contractors for each unique project.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contractors will reach out to schedule meetings so they can put together formal estimates for your project. All your communications, notes, and documents with each contractor will be organized for you in one place on BuildZoom.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hire a contractor based on factors that are meaningful to you. We’ll provide you with unique insights you can’t get anywhere else, and your dedicated consultant will be there to help you make the final decision.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom Premium Service →",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond The Horizon Construction is known for its superior customer service and workmanship. They’re committed to providing clients with the utmost satisfaction in Greater San Francisco Bay Area.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Patterson Homes makes sure to go the extra mile for each client, no matter the project size. They offer high end service at competitive prices, and ensure you get nothing short of the best on your project.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spectrum Builders’ goal is to build your next dream home by using local craftsmen who take pride in their work, use only the highest quality materials, and keep open lines of communication. They also focus on daily onsite supervision.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Homes by Carousel was founded by Micah Clymer, a 3rd generation builder who learned his craft early working on his grandfather’s and uncle’s construction sites. They hope to provide the most enjoyable and stress-free experience possible.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Creation 7 is committed to developing luxury homes and high-end interior fit outs. They especially focus on luxury homes, apartments, penthouses, warehouses, commercial offices or hospitality projects.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tony Tran Construction’s goal is your complete satisfaction with high quality workmanship. They specialize in remodels, additions, commercial projects, and more. They’re excited about making your dreams come true.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BuiltSmart Construction provides the highest quality work for your construction needs. From bathroom upgrades to new construction, their team of highly skilled tradesmen and project managers will work on your project as if it was their own.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Egnatia Construction has completed projects in all 5 boroughs, from beautiful penthouses in Williamsburg, historical brownstones in Park Slope, to colonial homes in Staten Island.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Green Bay Remodeling has become a trustworthy business leader by completing projects within budget and given time frame. They keep in mind environmental factors and specific client needs.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Home Quality Remodeling was founded in 2004 and specializes in new homes and remodeling. As a boutique company, they take on only a few projects at a time to ensure personal care and communication with the customer.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Promodeling is a premium remodeling and renovation company. They have expert structure engineers, designers, and builders that maintain the highest quality in their residential and commercial projects.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lavie Construction is a home improvement company that provides high quality, full service consulting, design, and building solutions. They believe that their work is a partnership with clients.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "White House Construction believes in quality service and pride themselves on skilled craftsmanship and professionalism. They’ve served the community for over 5 years.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Valverde Co. specializes in build outs, general contractor services, design, property development, and project management in the Bay Area. Their versatile work ranges from restaurants to new homes to hotels.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KCB Construction has been servicing the Bay Area for over 30 years. They specialize in major additions and new construction, but also have extensive expertise in tenant improvements and commercial projects.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "P3 Construction operates in San Francisco and works on commercial projects, remodels, custom homes, flooring, and more.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Maryland, RLP Home Improvement works on everything from multi-room remodels to new patio construction to flooring.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We have profiles for over",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom helps property owners navigate the pre-construction process and find the best contractors for their projects.",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom helped connect me with reputable contractors in my area! They did their homework on the contractors which made it easier for me to feel comfortable with the process. The communication with BuildZoom along the way was great! I will use BuildZoom again on my next home improvement project.",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Personal project consultant for every project",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom helps property owners find the best contractors for their projects and helps them navigate the pre-construction process.",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom’s premium service for residential projects will empower you to reduce risks, make informed decisions, and save you money.",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom Premium for Residential Project >",
+    "url": "https://www.buildzoom.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Their original budget was $200,000 and, prior to coming to",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "over-budget. After signing up for BuildZoom Premium, Caleb & Stu",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "During bid comparison, BuildZoom Project Managers identified missing",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "project and ultimately saved them $45,000 on their buildout. Not",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "only that, the entire process took less than four weeks so Caleb &",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "When working on their own home, architects used BuildZoom to find an amazing contractor at the right price.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "To open his bubble tea cafe, entrepreneur worked with BuildZoom so he could focus on the rest of his business.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Homeowner hired BuildZoom and leveraged their experise to build his dream kitchen with peace of mind.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom worked with homeowners to reduce scope by $68k and identify an additional savings of $28k so that project could be completed within budget.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A.W. Puma grows its business with 17 projects and $2.3M from BuildZoom",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Commercial Franchise Build Avoids Pitfalls with BuildZoom Premium",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom saved me $200k on hiring a GC. Our designer introduced us to her favorite GC and quietly urged us to work with him vs. doing a whole bidding process… BuildZoom helped us start from a saner place! Thanks again!",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom’s premium service for residential projects will empower you to reduce risks, make informed decisions, and save you money.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom Premium for Residential Project >",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From engineering to design to marketing, we bring together the world’s top talent to shape the future of building.",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "World-class training program.",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Employee health, dental, and vision plan premiums paid for by the company.",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Creative problem solving",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Where there is a big problem, we see an even greater opportunity.",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Improving the remodeling experience for hundreds of millions of people is a huge task,",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our enormous, unique data engine provides us with new insights into the industry and is brimming with untapped possibilities.",
+    "url": "https://www.buildzoom.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "BuildZoom is a better way to remodel any type of property.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Share your project details and we'll reach out to",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "We'll also connect you with other vetted professionals who are a strong match for your project. That way, you can compare quotes, meet different contractors, and make the choice that feels right for you.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Location and Projects",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Lavie construction is fully licensed, bonded and insured general contractor and remodeling design company that strongly believes in adding value with quality remodeling and fair pricing, Let us guide you with our full-proof method of getting your project completed on time, correctly, the first time around.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Their license was verified as active when we last checked. If you are thinking of hiring Lavie Construction Inc, we recommend double-checking their license status with the license board and using our",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Start a project today:",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "We generally recommend hiring a contractor with a score higher than 95.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Creation 7 is committed to developing luxury homes and high-end interior fit outs. They especially focus on luxury homes, apartments, penthouses, warehouses, commercial offices or hospitality projects.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BuiltSmart Construction provides the highest quality work for your construction needs. From bathroom upgrades to new construction, their team of highly skilled tradesmen and project managers will work on your project as if it was their own.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ParsCo offers a full array of services for all your construction needs. They work on general contracting services, but also do cost engineering and offer construction consulting services.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lavie Construction Inc, 16200 Ventura Blvd, Encino, CA (Employees: Ami Doni Lavie, Rome Trujillo, and Ryan Marshall Eberle) holds a",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "By the way, Lavie finished my job about four months ago, but I still waiting on the warranty certificate .....",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "When a water damage mitigation company damaged part of my kitchen, it was Isaac who addressed and fixed all of their mistakes. My kitchen now looks better than it did when I moved in! I’m so happy knowing that I have an honest, knowledgable contractor who knows what he’s doing and streamlines the whole process. Issac Lew at Lavie Construction provides top-notch service.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Lavie Construction Inc Employees",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Does Lavie Construction Inc carry a valid contracting license?",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Contractors in California are required to carry workers' compensation insurance if they have employees and proof of liability insurance with the cumulative limit of $1 million for licensees with five or fewer persons, and an additional 100,000 for each additional member over five, not to exceed $5 million total.",
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "pass": 1
+   },
+   {
+    "quote": "Valverde Company, 2140 Bush St, San Francisco, CA (Owned by: David Valverde) holds a",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier remove: remodel e) counter bar to be accessible. no change in oiccupacny. e) restaurant to be remain. no structural fire sprinkler work. no exterior work. no mechanical & plumbing work",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   },
+   {
+    "quote": "Valverde Company Employees",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   },
+   {
+    "quote": "Does Valverde Company carry a valid contracting license?",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   },
+   {
+    "quote": "Contractors in California are required to carry workers' compensation insurance if they have employees and proof of liability insurance with the cumulative limit of $1 million for licensees with five or fewer persons, and an additional 100,000 for each additional member over five, not to exceed $5 million total.",
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "pass": 1
+   },
+   {
+    "quote": "先月1億2,500万ドル（150億円）の資金調達に成功したサンフランシスコのThumbtackをはじめ、シアトルのPro.comやPorch.com、アマゾンやアンジーズリストといった上場企業など、数多くの企業がしのぎを削っている",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom Revenue 2024: $16.1M Est.",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom has not published its revenue. GetLatka estimates it at about $16.1M a year (June 2024).",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom CEO, founders & employees",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "David Petersen founded BuildZoom in 2013 and runs it as CEO. BuildZoom had 108 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is BuildZoom's revenue?",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates BuildZoom's revenue at about",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BuildZoom have?",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "The trend of tech mega campuses continues to transform the face of Silicon Valley, thanks to companies with nearly unlimited pools of cash building palatial headquarters designed to keep employees within arm’s reach.",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Yコンビネータ支援の“ホームサービス”企業 BuildZoomが13億円調達 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "100年続くホテルが、100年先の森を育てる理由──「東京ステーションホテル」が未来へつなぐもの",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "上智大学×タキヒヨーの共創が生んだサステナブルTシャツ――「TOKYOエシカル」がつなぐ新たな可能性",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "アドビとSpark+が語る、AIとPDFによる日本の製造業の技術継承",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "東京摩天楼、新しい靴と鞄かばん─連載 Forbes JAPAN CIRCLE 30",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPAN1月号別冊『Trust by Design 信頼からの「新しい経済」がわかる37の論点』11月26日発売",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPANの最新のニュースをお届けします",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "※日本では、住宅の改修を「リフォーム」もしくは「リノベーション」と呼んでいますが、この2つの言葉には厳密な区別が設けられていません",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "競合のうちの1つ、Houzzは2015年に日本にも進出している",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "中でもHouzzは日本への進出も果たしており、月間ユニークユーザー数は世界で4,000万以上という数字を誇ります",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では住宅を改修することをリフォーム、もしくはリノベーションと呼びますが、アメリカではRemodelと呼びます",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカではこのRemodelの動きが非常に活発で、リフォーム産業新聞によると、アメリカのRemodel市場は約3000億ドル（35兆円）規模と言われており、これは日本の約7倍近い数字になります",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のGDPがアメリカの4分の1程度なことを考慮しても、非常に少ない数字と言えるでしょう",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本とアメリカにおける市場規模の差の理由は、不動産事情にあります",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "新築の家を買い、一生住み続けるという感覚が強い日本に比べ、アメリカでは7年に1回引越しをすると言われています",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本におけるリノベーション市場の拡大とサービスの充実は",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でもリノベーションという概念や、中古物件を見直す動きは高まりつつあります",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "国土交通省による民間推計では、2020年の東京オリンピックを皮切りに新築着工戸数は徐々に落ち込み、2030年には70.5万戸まで減少する見込みとなっています",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "現在日本で注目を集めているのはワンストップ型のリノベーションサービス",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業と世界のトップティアVCを繋ぐ CVCの現場経験から生まれたファンド・オブ・ファンズとは？ AT PARTNERS",
+    "url": "https://techblitz.com/startup-interview/buildzoom/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Yコンビネータ支援の“ホームサービス”企業 BuildZoomが13億円調達 | F... — Oct 21, 2015 · そんななか、10月14日、Formation 8をリードインベスターとした資金調達ラウンドで、サンフランシスコのBuildZoom（ビルドズーム）が1,060万ドル（約13億円）を調達し、競合ひしめくこの市場へ参入した。",
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "pass": 3
+   },
+   {
+    "quote": "リノベーション業者と依頼主をマッチング。独自の方法でより信頼度の... — Aug 30, 2019 · アメリカのベンチャー企業Buildzoomは、リノベーション業者と依頼主のマッチングサービスを提供しています。競合がひしめく中で差別化に成功した理由や、なぜアメリカでは業者仲介のディレクトリサービスが凌ぎを削るのか、解説しています。",
+    "url": "https://contech.jp/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "納得価格で最高のリフォーム体験を。大規模な改修工事向け仲介プラッ... — Jan 16, 2020 · BuildZoom は、住宅の改装・改修などの工事の発注者と受注者をマッチングするプラットフォームを提供している。同社は、自社の建設エンジニアチームが、行政が公開している建設業者の情報などに加え、独自で蓄積した過去の工事データを使い、発注者と受注者の双方にとって適正な取引に ...",
+    "url": "https://techblitz.com/startup-interview/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "目指すはリフォーム市場のデファクトソリューション... - エネがえる ... — 目指すはリフォーム市場のデファクトソリューション ―BuildZoomのビジネスモデルはどうなっていますか。 契約成立時に受注者から得る仲介手数料が当社の収益の約60％を占めます。また発注者からも利用料をいただいています。 例えば、50万ドルの契約では、受注者から当社が受け取る仲介 ...",
+    "url": "https://www.facebook.com/enegaeru/posts/目指すはリフォーム市場のデファクトソリューションbuildzoomのビジネスモデルはどうなっていますか-契約成立時に受注者から得る仲介手数料が当社の収益の約60/1084955061935376/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Office Service America | Torrance CA - BuildZoomFind local general contractors near you for free | BuildZoom納得価格で最高のリフォーム体験を。大規模な改修工事向け仲介プラッ...リノベーション業者と依頼主をマッチング。独自の方法でより信頼度の...JAPAN BUILD - International Building & Home WeekYコンビネータ支援の“ホームサービス”企業 BuildZoomが13億円調達 | F... — Sep 21, 2026 · Japan Office Service America Inc in Torrance, CA | Photos | Reviews | 105 building permits for $506,200. ",
+    "url": "https://www.buildzoom.com/contractor/japan-office-service-america-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Find local general contractors near you for free | BuildZoom — Your personal consultant will introduce you to contractors who are local, experienced, highly reviewed, and trustworthy. We look through over 160 million building permits, 7.5 million contractor licenses, and millions of other data points to find the best contractors for each unique project.",
+    "url": "https://www.buildzoom.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom Case Studies: Construction Stories — Read about our customers and the construction projects they’ve completed. Understand how our process set them up for success.",
+    "url": "https://www.buildzoom.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: BuildZoom achieves seamless photo uploads and ... — BuildZoom - Customer Case Study BuildZoom, a marketplace that connects homeowners with contractors through photo-driven project galleries, needed effortless multi-photo uploads and fast, dynamic image delivery across devices.",
+    "url": "https://www.casestudies.com/company/filestack/case-study/buildzoom-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How BuildZoom Uses Software & Services — Explore case studies featuring BuildZoom as the customer — learn how vendors and partners helped BuildZoom solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/buildzoom",
+    "pass": 3
+   },
+   {
+    "quote": "How BuildZoom Works: Small Projects — How much does it cost to use BuildZoom? BuildZoom's contractor sourcing and vetting service is completely free. Every project gets a dedicated project consultant who will help get things in place so you have the information you need to make an informed hiring decision.",
+    "url": "https://www.buildzoom.com/how-it-works/small-projects",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom Case Study: Filestack for Ecommerce Platforms — The Buildzoom Challenge Provide effortless picture upload to a wide audience and dynamic delivery of photos as a key value proposition of their service. Artem Kholodenko, Buildzoom’s Director of Front-End Engineering, is the person responsible for maintaining the important visual nature of the Buildzoom experience.",
+    "url": "https://www.filestack.com/case-studies/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom – Revenue Estimate & Market Landscape – 2026 — BuildZoom Revenue & Valuation BuildZoom reportedly generates an annual revenue of $53M. BuildZoom's estimated revenue per employee stands at $311.8K. BuildZoom has raised a total of $23.7M in funding.",
+    "url": "https://compworth.com/company/buildzoom",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom Revenue 2024: $16.1M Est. ARR (Bootstrapped) — Aug 10, 2026 · BuildZoom 2024 estimated revenue: $16.1M ARR. Bootstrapped (no outside funding). 108 employees. Founded 2013. HQ: United States Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom Employees, Funding & Data 2026 | Happierleads — BuildZoom company profile: 150 employees, $23.7M raised, founded 2013. Contractor marketplace for home remodeling. See decision-makers, tech stack, and contact data for BuildZoom.",
+    "url": "https://happierleads.com/companies/buildzoom-com",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom: Revenue, Competitors, Alternatives — Estimated Revenue & Valuation BuildZoom 's estimated annual revenue is currently $53M per year. (i) BuildZoom 's estimated revenue per employee is $ 311,750 BuildZoom 's total funding is $23.7M.",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom 2026 Company Profile: Valuation, Investors ...BuildZoom Information - RocketReachBuildZoom — Company Profile | The Company Check — Information on acquisition, funding, cap tables, investors, and executives for BuildZoom. Use the PitchBook Platform to explore the full profile. BuildZoom is a Construction, Home Improvement, and Business Intelligence (Bi) Software company located in Scottsd",
+    "url": "https://pitchbook.com/profiles/company/56341-36",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/BuildZoom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BuildZoom (@BuildZoom) / X BuildZoom helps you find the perfect contractor for any job, commercial or residential.",
+    "url": "https://x.com/buildzoom",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom News (@BuildZoomNews) / X BuildZoom News @BuildZoomNews Oct 7, 2017 BuildZoom's Report on Apple Park's Cost, covered by Construction Dive ow.ly/iTno30fHQ0X @CNNnewsroom @ CBSNews @ ForbesTech Construction Dive @constructdive Oct 7, 2017 Apple spent at least $1.15 billion on the construction of its new headquarters in Cupertino, CA: bit.ly/2gi1EvO BuildZoom News @BuildZoomNews Oct 7, 2017",
+    "url": "https://x.com/buildzoomnews",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by BuildZoom (@BuildZoom) / X Feb 8, 2010 · BuildZoom helps you find the perfect contractor for any job, commercial or residential.",
+    "url": "https://x.com/BuildZoom/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by BuildZoom (@BuildZoom) / X BuildZoom helps you find the perfect contractor for any job, commercial or residential.",
+    "url": "https://x.com/BuildZoom/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "\"#buildzoom\" - Results on X | Live Posts & Updates Results for \"#buildzoom\" on X (Twitter). Find the latest posts, discussions, and updates about #buildzoom. 20 results found.",
+    "url": "https://x.com/hashtag/buildzoom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BuildZoom - LinkedIn BuildZoom | 10,283 followers on LinkedIn. BuildZoom is a better way to remodel. We connect homeowners to the most reliable general contractors in their area and make remodeling simpler, cheaper ...",
+    "url": "https://www.linkedin.com/company/buildzoom",
+    "pass": 3
+   },
+   {
+    "quote": "Gryd by BuildZoom Data - LinkedIn The Construction Industry’s Trusted Source of Data. BuildZoom Data monitors construction activity for every licensed contractor in the US. We’ve collected data on over 350 million building ...",
+    "url": "https://www.linkedin.com/company/buildzoom-data",
+    "pass": 3
+   },
+   {
+    "quote": "Kerri Goldsilver - President at Gryd by BuildZoom Data CORA ... President at Gryd by BuildZoom Data CORA Group | Jonas Software | Constellation Software (TSX:CSU) · I’m passionate about building high-performing teams, inspiring growth, and driving impact through innovation. I thrive in fast-moving, high-growth environments where curiosity, collaboration, and purpose fuel results. My career has bee",
+    "url": "https://ca.linkedin.com/in/kerrigoldsilver",
+    "pass": 3
+   },
+   {
+    "quote": "Jon Schwartz - Gryd by BuildZoom Data | LinkedInTreacy E. - BuildZoom Data | LinkedInNoah Eslud Gajo - BuildZoom | LinkedInDavid Lee - BuildZoom | LinkedIn An ambitious dual American/Canadian citizen with an entrepreneurial spirit and passion… · Experience: Gryd by BuildZoom Data · Education: McGill University · Location: Greater Toronto Area, Canada · 500+ connections on LinkedIn. View Jon Schwar",
+    "url": "https://ca.linkedin.com/in/joncschwartz",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BuildZoom - Facebook Nov 27, 2023 · BuildZoom. 3,874 followers · 1 talking about this. We help millions of people save time, money, and stress when building or renovating their property.",
+    "url": "https://www.facebook.com/buildzoom/",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom - BuildZoom client and real estate developer ... Mar 15, 2021 · BuildZoom client and real estate developer talks about using BuildZoom to build a small multifamily development on a vacant lot.",
+    "url": "https://www.facebook.com/buildzoom/posts/buildzoom-client-and-real-estate-developer-talks-about-using-buildzoom-to-build/5502167506459982/",
+    "pass": 3
+   },
+   {
+    "quote": "How BuildZoom simplifies the construction process - Facebook A brief overview of how BuildZoom combines world class technology and unparalleled client service to streamline the construction process, enabling people to live and work in their ideal spaces.",
+    "url": "https://www.facebook.com/buildzoom/videos/how-buildzoom-simplifies-the-construction-process/2462309863821092/",
+    "pass": 3
+   },
+   {
+    "quote": "BuildZoom - Read the full review from Felix below: BuildZoom ... Nov 27, 2023 · BuildZoom - Read the full review from Felix below: BuildZoom is the best website to find the best and honest contractors. They categorized contractor profiles so you don't have to spend a lot of time to find the best one. | Facebook Photos BuildZoom Nov 27, 2023 · Public Read the full review from Felix below:",
+    "url": "https://www.facebook.com/buildzoom/photos/read-the-full-review-from-felix-below-buildzoom-is-the-best-website-to-find-the/873309254796998/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.buildzoom.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/contractor/lavie-construction-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/contractor/valverde-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildzoom.com/help",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contech.jp/buildzoom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/buildzoom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/enegaeru/posts/目指すはリフォーム市場のデファクトソリューションbuildzoomのビジネスモデルはどうなっていますか-契約成立時に受注者から得る仲介手数料が当社の収益の約60/1084955061935376/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.japan-build.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forbesjapan.com/articles/detail/9444",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/filestack/case-study/buildzoom-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/buildzoom",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/buildzoom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/buildzoom.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://happierleads.com/companies/buildzoom-com",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/BuildZoom",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/buildzoom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buildzoomnews",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/buildzoom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/buildzoom-data",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/kerrigoldsilver",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/joncschwartz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buildzoom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buildzoom/posts/buildzoom-client-and-real-estate-developer-talks-about-using-buildzoom-to-build/5502167506459982/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buildzoom/videos/how-buildzoom-simplifies-the-construction-process/2462309863821092/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buildzoom/photos/read-the-full-review-from-felix-below-buildzoom-is-the-best-website-to-find-the/873309254796998/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/buildzoom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildZoom/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildZoom/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/buildzoom",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Buildzoom 日本 導入",
+   "results": [
+    "https://forbesjapan.com/articles/detail/9444",
+    "https://contech.jp/buildzoom/",
+    "https://techblitz.com/startup-interview/buildzoom/",
+    "https://www.facebook.com/enegaeru/posts/目指すはリフォーム市場のデファクトソリューションbuildzoomのビジネスモデルはどうなっていますか-契約成立時に受注者から得る仲介手数料が当社の収益の約60/1084955061935376/",
+    "https://built.itmedia.co.jp/",
+    "http://www.kozosoft.co.jp/",
+    "https://build-app.jp/",
+    "https://built.itmedia.co.jp/bt/articles/2611/27/news097.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Buildzoom 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Buildzoom Japan",
+   "results": [
+    "https://www.japan-build.jp/",
+    "https://www.buildzoom.com/contractor/japan-office-service-america-inc",
+    "https://www.japan-build.jp/hub/en-gb.html",
+    "https://forbesjapan.com/articles/detail/9444",
+    "https://www.buildzoom.com/",
+    "https://techblitz.com/startup-interview/buildzoom/",
+    "https://contech.jp/buildzoom/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildzoom manufacturing customer case study",
+   "results": [
+    "https://www.buildzoom.com/case-studies",
+    "https://www.casestudies.com/company/filestack/case-study/buildzoom-customer-case-study",
+    "https://www.casestudies.com/customer/buildzoom",
+    "https://www.buildzoom.com/how-it-works/small-projects",
+    "https://www.filestack.com/case-studies/buildzoom/",
+    "https://creativertical.com/from-factory-floor-to-case-study-showcasing-your-manufacturing-success/",
+    "https://www.casestudies.com/company/goodhire/case-study/background-checks-raise-trust-without-razing-signups"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildzoom white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildzoom founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/buildzoom",
+    "https://getlatka.com/companies/buildzoom.com",
+    "https://happierleads.com/companies/buildzoom-com",
+    "https://growjo.com/company/BuildZoom",
+    "https://pitchbook.com/profiles/company/56341-36",
+    "https://rocketreach.co/buildzoom-profile_b5e0775af42e6845",
+    "https://www.thecompanycheck.com/company/b/buildzoom/venwp3v2i1rnz2t0c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Buildzoom",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Buildzoom",
+   "results": [
+    "https://x.com/buildzoom",
+    "https://x.com/buildzoomnews",
+    "https://about.x.com/en",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Buildzoom",
+   "results": [
+    "https://www.linkedin.com/company/buildzoom",
+    "https://www.linkedin.com/company/buildzoom-data",
+    "https://ca.linkedin.com/in/kerrigoldsilver",
+    "https://ca.linkedin.com/in/joncschwartz",
+    "https://ph.linkedin.com/in/treacyevangelista",
+    "https://ph.linkedin.com/in/noah-eslud-gajo-b8a35124b",
+    "https://www.linkedin.com/in/davidlee7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Buildzoom",
+   "results": [
+    "https://www.facebook.com/buildzoom/",
+    "https://www.facebook.com/buildzoom/posts/buildzoom-client-and-real-estate-developer-talks-about-using-buildzoom-to-build/5502167506459982/",
+    "https://www.facebook.com/buildzoom/videos/how-buildzoom-simplifies-the-construction-process/2462309863821092/",
+    "https://www.facebook.com/buildzoom/photos/read-the-full-review-from-felix-below-buildzoom-is-the-best-website-to-find-the/873309254796998/",
+    "https://www.facebook.com/buildzoom/posts/1216028935073882/",
+    "https://www.facebook.com/GrydHQ/",
+    "https://www.facebook.com/buildzoom/posts/the-buildzoom-score-helps-us-figure-out-who-to-recommend-and-incentivizes-contra/1176770705666372/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildzoom note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildzoom X 投稿",
+   "results": [
+    "https://x.com/buildzoom",
+    "https://x.com/BuildZoom/with_replies",
+    "https://x.com/BuildZoom/reposts",
+    "https://x.com/hashtag/buildzoom",
+    "https://www.instagram.com/buildzoom/",
+    "https://www.youtube.com/BuildZoom",
+    "https://x.com/_mohansolo/status/2127065492393431175"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

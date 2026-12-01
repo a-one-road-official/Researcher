@@ -1,0 +1,402 @@
+{
+ "name": "株式会社峰岸商会",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T06:29:45.548746+00:00",
+ "official_url": "https://tokusyuko-kakou.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業所名",
+    "value": "株式会社峰岸商会",
+    "url": "https://tokusyuko-kakou.com/company/27/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・金属特注プレート製造・販売 ・金属材料（丸棒等）の切断・販売",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　森　 克美 取締役　飯田 威仁",
+    "url": "https://tokusyuko-kakou.com/company/27/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　森 克美",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "峰岸　一郎",
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒400-0832山梨県甲府市増坪町74 TEL055-241-3151（代）　FAX055-241-8530　e-mail info@minegishi-web.co.jp",
+    "url": "https://tokusyuko-kakou.com/company/27/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "4000832 山梨県甲府市増坪町74",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒400-0832 山梨県甲府市増坪町74番地",
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "TEL055-241-3151（代） FAX055-241-8530 e-mail info@minegishi-web.co.jp",
+    "url": "https://tokusyuko-kakou.com/company/27/",
+    "pass": 1
+   },
+   {
+    "quote": "※条件等のお問い合わせは、お気軽にお電話ください",
+    "url": "https://tokusyuko-kakou.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAIL: jinji@minegishi-web.co.jp",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "の工程を経て金属プレート等の製品に仕上げる仕事です",
+    "url": "https://tokusyuko-kakou.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のサイズは、５センチ〜３０センチの大きさです",
+    "url": "https://tokusyuko-kakou.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "pass": 3
+   },
+   {
+    "quote": "永久磁石材料・軟質磁性材料・電子材料・応用製品",
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "オーダーメイドの為、毎日違うサイズの鉄を加工します",
+    "url": "https://tokusyuko-kakou.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金属特注プレートの製造や金属の丸棒を切断する仕事です",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社峰岸商会 – 特殊鋼鉄材料から工具部品製作まで全てお任せくだ... — 特殊鋼鉄材料から工具部品製作まで全てお任せください",
+    "url": "https://tokusyuko-kakou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "取り扱い商品 – 株式会社峰岸商会 — 特殊鋼鉄材料から工具部品製作まで全てお任せください",
+    "url": "https://tokusyuko-kakou.com/features_category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 株式会社 峰岸商会 山梨県 甲府市 — 特殊鋼・非鉄・金型部品・センタレス材（1）日立金属（株）YSS高級特殊鋼ヤスキハガネ高速度鋼・ダイス鋼・工具鋼・超耐熱・耐蝕合金・マルエージング鋼（2）日立磁性材料永久磁石材料・難質磁性材料・電子材料・応用製品（3）日立メタルプレシジョン・AFT精密",
+    "url": "https://ja.nc-net.or.jp/company/22231/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社峰岸商会 | 企業検索 | 求職者の方へ | 山梨県公式就職支援サ... — 株式会社峰岸商会 縁の下の材料屋さん 山梨県甲府市増坪町74 製造業（電子・機械・鉄鋼・金属） いいね！ 0 人がいいねしています 会社概要 採用情報 2027年卒 採用情報 中途採用（既卒） インターンシップ 就業体験 企業説明会・ イベント情報 外部研修 ...",
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社峰岸商会 - 会社概要 — 企業プロフィール 企業名 株式会社峰岸商会 企業名かな みねぎししょうかい 住所 〒400-0832 山梨県甲府市増坪町74番地 最寄り駅 南甲府駅 代表者名 峰岸 一郎 設立年月日 1967年02月01日 資本金 10000000 ホームページ 株式会社峰岸商会のホームページ",
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・会社沿革｜峰岸株式会社峰岸株式会社株式会社峰岸商会（山梨県）の会社概要・役員 | Compalyze — 会社概要・会社沿革｜峰岸株式会社 ... 峰岸株式会社 峰岸株式会社 豊富な実績に基づく工事 アンカー製品の販売 Aug 26, 2026 · 〒400-0832 山梨県甲府市に本社を置く株式会社峰岸商会の企業情報。株式会社峰岸商会は、1967年の創業以来、特殊鋼鉄材料の専門販売店として事業を開始し。製造業 (鉄鋼・金属)、1967年設立、社会保険被保険者数13名。代表者 森克美。登記2件・関係会社1件。掲載役員1名（退任含む）。",
+    "url": "http://minegishi.co.jp/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社峰岸商会（山梨県）の会社概要・役員 | Compalyze — Aug 26, 2026 · 〒400-0832 山梨県甲府市に本社を置く株式会社峰岸商会の企業情報。株式会社峰岸商会は、1967年の創業以来、特殊鋼鉄材料の専門販売店として事業を開始し。製造業 (鉄鋼・金属)、1967年設立、社会保険被保険者数13名。代表者 森克美。登記2件・関係会社1件。掲載役員1名（退任含む）。",
+    "url": "https://compalyze.co.jp/company/3090001002125",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 – 株式会社峰岸商会 — 特殊鋼鉄材料から工具部品製作まで全てお任せください",
+    "url": "https://tokusyuko-kakou.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社峰岸商会 — 金属材料のことなら 何でもお問い合わせ下さい 峰岸商会のホームページをご覧いただき、誠にありがとうございます。 お問い合わせやご相談、その他ご質問・ご意見などがございましたら、お気軽にお問い合わせください。",
+    "url": "https://tokusyuko-kakou.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜峰岸株式会社株式会社峰岸商会 – 特殊鋼鉄材料から工具部品製作まで全てお任せくだ...お問い合わせ｜峰岸株式会社お問い合わせ - 有限会社 峰岸商事お問い合わせ - 有限会社 峰岸商事お問い合わせ・お見積もり | 峯岸工業株式会社 — 峰岸株式会社は、お客様のプライバシーを尊重し、お客様の個人情報を大切に保護することを重要な責務と考えております。 当ウェブサイトでは、個人情報保護に関する法令を遵守するとともに、個人情報の取り扱いに関して、次のような姿勢で行動しています。 個人情報の利用目的 申込者の ... 特殊鋼鉄材料から工具部品製作まで全てお任せください 5．エアコン室内機取付施工の際、峰岸MA-1アンカーが最低5本以上使用される事。 6．申請の際は、峰岸ホームページにアクセスして、必要項目を記入し、写真添付してください。 7．お振込みにあたり、申請者又は勤務先の銀行口座",
+    "url": "https://www.minegishi.co.jp/inquiry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tokusyuko-kakou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/company/27/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/features_category/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/features_category/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/features/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tokusyuko-kakou.com/wp/wp-content/themes/minegishi-child/img/products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tokusyuko-kakou.com/wp/wp-content/uploads/2021/05/products_mv-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kouno-ss.com/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/minegishi-web/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://minegishi.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minegishi.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minegishi-shoji.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "峰岸商会 取扱製品 試作 小ロット",
+   "results": [
+    "https://morpha.co.jp/work/precision/",
+    "https://kouno-ss.com/small-lot/",
+    "https://tokusyuko-kakou.com/",
+    "https://tokusyuko-kakou.com/features_category/products/",
+    "https://ja.nc-net.or.jp/company/22231/product/",
+    "https://www.minegishi.co.jp/",
+    "https://www.minegishi.co.jp/center/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "峰岸商会 会社概要 事業内容",
+   "results": [
+    "https://yama-navi.pref.yamanashi.jp/applicant/companies/detail/65b79704-59a0-42ac-94c8-322cd8e088d5/",
+    "https://www.atengineer.com/pr/minegishi-web/company",
+    "http://minegishi.co.jp/company/history.html",
+    "https://compalyze.co.jp/company/3090001002125",
+    "https://tokusyuko-kakou.com/company/",
+    "https://tokusyuko-kakou.com/",
+    "https://www.minegishi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "峰岸商会 お問い合わせ メール",
+   "results": [
+    "https://tokusyuko-kakou.com/contact/",
+    "https://www.minegishi.co.jp/inquiry/",
+    "https://minegishi-shoji.co.jp/contact",
+    "https://minegishi-kogyo.jp/contact/",
+    "https://tokusyuko-kakou.com/",
+    "http://minegishi.co.jp/campaign/contact.html",
+    "https://minegishi-shoji.co.jp/contact/sendmail/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 峰岸商会",
+   "results": [
+    "https://note.com/orc_minegishi",
+    "https://note.com/minegishistar",
+    "https://note.com/minegishistar/all",
+    "https://note.com/mine_roto",
+    "https://note.com/",
+    "https://note.com/xyzero",
+    "https://note.com/brainy_roses7697/n/nbc19bc99de5d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 峰岸商会",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/hashtag/峯岸商会",
+    "https://x.com/minegishi_8_",
+    "https://x.com/yminegishi1",
+    "https://x.com/mizzy_st",
+    "https://x.com/minepon2010",
+    "https://x.com/minegisiclassic"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 峰岸商会",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/峰岸",
+    "https://jp.linkedin.com/in/淳一-峰岸-8b5331337",
+    "https://www.linkedin.com/pub/dir/。/峯岸",
+    "https://jp.linkedin.com/in/遼-峰岸-067976263",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 峰岸商会",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/p/峰岸昭子-100012091241104/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/mao.luck/",
+    "https://www.facebook.com/public/峰岸-純子/",
+    "https://www.facebook.com/p/峰岸-ふじこ-100009098579044/",
+    "https://www.facebook.com/minegishi21/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "峰岸商会 note 社長",
+   "results": [
+    "https://coki.jp/stakeholder/management/5596/",
+    "https://coki.jp/stakeholder/supplier/5987/",
+    "https://note.com/minegishistar",
+    "https://tokusyuko-kakou.com/company/",
+    "https://note.com/minegishistar/all",
+    "https://tokusyuko-kakou.com/",
+    "https://minegishi.co.jp/company/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "峰岸商会 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部7頁・検索9回）"
+ }
+}

@@ -1,0 +1,875 @@
+{
+ "name": "Credal",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜状態なし",
+ "researched_at": "2026-12-01T06:04:46.469866+00:00",
+ "official_url": "https://credal.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Credal is the enterprise platform where teams build and govern MCP servers, with curated context, tools, and cost-to-accuracy evals per workflow.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprises and scaling startups",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise connectors",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Over-provisioned agents are expensive and inaccurate for the same reason: too much context. Credal lets domain experts bundle just the right tools, data, and instructions into a governed MCP server for each team.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enforce tool parameters to deterministically limit what data the agent reads and what actions it can take",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Switch between Claude, ChatGPT, Gemini, or any model without reconfiguring a single permission or prompt.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "One shared skill instead of five teams rebuilding the same prompt. Scoped context shrinks token counts for every team using it.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "without compromising control",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Human-in-the-loop approvals",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Sensitive actions can require sign-off before they run, with a full audit trail of who approved what.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "People don't want to learn a new tool, they want AI in the tools they already use. Credal enforces the same identity, permissions, and approvals no matter where an agent shows up.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From fintech compliance to revenue operations, see how enterprises turn siloed expertise into governed MCPs their whole organization can use.",
+    "url": "https://credal.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprises and scaling startups",
+    "url": "https://credal.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Careers at Credal — Enterprise AI Jobs | Credal",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We accelerate the most complex, sophisticated operations of the most impactful institutions, while weaving security and governance into every part of our product. Our customers include the U.S. Dept of Health and Human Services, MongoDB, Comcast NBC Universal, Lattice, Wise (Transferwise), Checkr, and incident.io among others.",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "📍 Credal is in-person in our spacious NYC office with meals provided.",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Business Development Representative",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Read the principles that shape how we build together.",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Read our cultural principles",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Priced around your teams, data, and usage. Tell us what you're building and we'll scope a plan.",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "SOC 2 Type II, GDPR & CCPA",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Do you offer a pilot or proof of concept?",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Most customers start with a time-boxed pilot focused on a specific team or use case. We define success criteria upfront, and our onboarding team supports you throughout. Most pilots reach their first meaningful outcome within a few weeks.",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Credal supports cloud-hosted (multi-tenant), single-tenant cloud, and fully on-premises deployments. The right choice depends on your data residency requirements, existing cloud infrastructure, and internal security policies.",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Credal is SOC 2 Type II certified and supports HIPAA-compliant configurations. We offer GDPR-ready data processing agreements and full audit logging. Our",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Credal is model-agnostic. You can connect your own Azure OpenAI deployment, self-hosted open-source models, or use Credal's managed access to frontier models from OpenAI, Anthropic, and others. You're never locked into a single provider.",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Most teams are up and running within days. Connecting data sources and building initial workflows can happen in a single session. A full enterprise rollout including SSO and custom workflows typically takes a few weeks depending on scope.",
+    "url": "https://credal.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "人間による承認 (Human Approval): 契約書の発行や顧客データの更新など、重要度の高いアクションに対して、実行前に人間の承認ステップを必須に設定できます",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "図2: Credalのプラン別価格帯 (月額) 機能項目 Explore and Evaluate Small Companies / Teams Enterprise 月額料金 $0 - $500 $500〜 カスタム ユーザー数 少数 25〜 無制限 PIIマスキング ✅ ✅ ✅ 監査ログ ✅ ✅ ✅ 高性能モデル (GPT-4, Claude) ❌ (UIアクセスのみ) ✅ (UI &amp; API) ✅ Slackボット連携 ❌ ✅ ✅ エンタープライズデータ接続 限定的 ✅ ✅ オンプレミスデプロイ ❌ ❌ ✅ SSO ❌ ❌ ✅ 表1: Credalのプラン別機能比較 (2024年5月時点の情報に基づく) Credal vs. 競合製品：徹底比較分析 AIプラットフォームを選定する際、他の選択肢との違いを理解することは極めて重要です",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "一つはGoogle Vertex AIやIBM watsonxのような「広範なAI/ML開発プラットフォーム」、もう一つはBotpressのような「特化型チャットボット構築プラットフォーム」です",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "図3: Credalと主要競合製品の比較分析 比較軸 Credal Google Vertex AI IBM watsonx Botpress 主要な焦点 セキュアなAIエージェント実行環境 総合的なMLモデル開発・運用プラットフォーム ビジネス向けAIモデル構築・ガバナンス 対話型AI（チャットボット）構築 セキュリティとガバナンス 非常に強力（権限ミラーリング、承認フロー、監査） 強力だが、開発者による実装への依存度が高い 強力（watsonx.governanceで対応） 限定的（主にチャットの対話管理） エージェント機能 マルチエージェント連携、アクション実行に特化 Agent Builderを提供",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "vs. Botpress: Botpressは、顧客対応チャットボットなど、特定の対話シナリオを構築することに長けています",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "いわば、Botpressが「受付係」なら、Credalは「バックオフィス全体を動かすプロジェクトマネージャーチーム」と言えるでしょう",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "精度が求められる質問応答では「Precise」な設定がおすすめです",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "Promptの記述: エージェントの役割や振る舞いを定義するカスタムプロンプトを記述します",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "Model Context Protocol 仕様",
+    "url": "https://4agent.dev/ja/tools/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal AI Company Profile: Financials, Valuation, and Growth | PrivCo",
+    "url": "https://www.privco.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "No AI Training or Automated Data Extraction.",
+    "url": "https://www.privco.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Use of this page or any content or data made available by PrivCo for scraping, crawling, indexing, caching, extracting, copying, reproducing, storing, or for training or developing any artificial intelligence or machine learning system is strictly prohibited without prior written consent. All access to and use of this page and PrivCo's services are subject to the PrivCo Terms of Use:",
+    "url": "https://www.privco.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.privco.com/terms-of-use",
+    "url": "https://www.privco.com/company/credal-ai",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by enterprises and scaling startups",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprises and scaling startups",
+    "url": "https://credal.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We accelerate the most complex, sophisticated operations of the most impactful institutions, while weaving security and governance into every part of our product. Our customers include the U.S. Dept of Health and Human Services, MongoDB, Comcast NBC Universal, Lattice, Wise (Transferwise), Checkr, and incident.io among others.",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue is defined as new ARR only. PS and renewals are excluded.",
+    "url": "https://credal.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From fintech compliance to revenue operations, see how enterprises turn siloed expertise into governed MCPs their whole organization can use.",
+    "url": "https://credal.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Callum Batten, Senior Revenue Operations Manager, Guidewheel",
+    "url": "https://credal.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We accelerate the most complex, sophisticated operations of the most impactful institutions, while weaving security and governance into every part of our product. Our customers include the U.S. Dept of Health and Human Services, MongoDB, Comcast NBC Universal, Lattice, Wise (Transferwise), Checkr, and incident.io among others.",
+    "url": "https://credal.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Credal Revenue 2025: $1.5M Est.",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal has not published its revenue. GetLatka estimates it at about $1.5M a year (October 2025).",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal CEO, founders & employees",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Ravin Thambapillai founded Credal in 2022 and runs it as CEO. Credal has 14 employees (October 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Credal's revenue?",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Credal's revenue at about",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Credal have?",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of October 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "図10: AI時代に求められる新たなスキルセット Credalに関するよくある質問（FAQ） Q1: Credalは日本語に対応していますか？ A1: プラットフォームのUIは主に英語ですが、接続するLLM（GPT-4やClaudeなど）が日本語に対応しているため、日本語でのプロンプト入力や応答生成は問題なく行えます",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Credal を営業とマーケに配る6工程｜元の閲覧権限を保つ判断 — Credal を営業とマーケに配る6工程｜元の閲覧権限を保つ判断 株式会社デボノ https://debono.co.jp > media > credal-agent-kengen-kiban",
+    "url": "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "pass": 3
+   },
+   {
+    "quote": "CredalAI徹底解析：AI時代のスマート協業ツール - Skywork — CredalAI徹底解析：AI時代のスマート協業ツール - Skywork Skywork.ai https://skywork.ai > credalai-ai-smart-collaboration-tools",
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "pass": 3
+   },
+   {
+    "quote": "Credal ネットワークモデル - 百度百科 — Credal ネットワークモデル - 百度百科 百度百科 https://baike.baidu.com > item > Credalネットワークモデル",
+    "url": "https://baike.baidu.com/ja/item/Credal%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%A2%E3%83%87%E3%83%AB/7317855",
+    "pass": 3
+   },
+   {
+    "quote": "Credal .ai：AI エージェント向けの認証 - 4agent — Credal .ai：AI エージェント向けの認証 - 4agent 4agent.dev https://4agent.dev > ホーム > 認証",
+    "url": "https://4agent.dev/ja/tools/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal - LinkedIn — Credal - LinkedIn LinkedIn https://www.linkedin.com > credal-ai",
+    "url": "https://www.linkedin.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Get a Demo — See Credal's Governed MCP Platform — Get a Demo — See Credal's Governed MCP Platform credal.ai https://credal.ai > get-started",
+    "url": "https://credal.ai/get-started",
+    "pass": 3
+   },
+   {
+    "quote": "Credal aims to connect company data to LLMs 'securely' — Credal aims to connect company data to LLMs 'securely' TechCrunch https://techcrunch.com > 2023/10/26",
+    "url": "https://techcrunch.com/2023/10/26/credal-aims-to-connect-company-data-to-llms-securely/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Credal AI — Case Studies - Credal AI credal.ai https://credal.ai > case-studies",
+    "url": "https://credal.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Credal .ai - Crunchbase Company Profile & Funding — Credal .ai - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > credal-ai",
+    "url": "https://www.crunchbase.com/organization/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal - 2026 Company Profile, Team, Funding & Competitors — Credal - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/credal/__3wya0kl_wJ4BYMVVgfugxVOtuTJL8ISdNIjsdIVHBoU",
+    "pass": 3
+   },
+   {
+    "quote": "Credal Revenue 2025: $1.5M Est. - GetLatka — Credal Revenue 2025: $1.5M Est. - GetLatka GetLatka https://getlatka.com > credal",
+    "url": "https://getlatka.com/companies/credal.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal AI Company Profile: Financials, Valuation, and Growth — Credal AI Company Profile: Financials, Valuation, and Growth PrivCo https://www.privco.com > credal-ai",
+    "url": "https://www.privco.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Credal .ai: Context in, Accurate, cost-efficient agents out — Credal .ai: Context in, Accurate, cost-efficient agents out Y Combinator https://www.ycombinator.com > cred...",
+    "url": "https://www.ycombinator.com/companies/credal-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Credal .ai (@credal_ai) / X Credal .ai (@credal_ai) / X X https://x.com > credal_ai",
+    "url": "https://x.com/credal_ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Credal - LinkedIn Credal - LinkedIn LinkedIn https://www.linkedin.com > credal-ai",
+    "url": "https://www.linkedin.com/company/credal-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Ravin Thambapillai - Founder CEO at Credal - LinkedIn Ravin Thambapillai - Founder CEO at Credal - LinkedIn LinkedIn https://www.linkedin.com > ai-security",
+    "url": "https://www.linkedin.com/in/ai-security",
+    "pass": 3
+   },
+   {
+    "quote": "Xavier Warmerdam - Building @ Credal .ai - LinkedIn Xavier Warmerdam - Building @ Credal .ai - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/xavier-warmerdam-7b4051169",
+    "pass": 3
+   },
+   {
+    "quote": "Dae Lim Chung - Credal .ai - LinkedIn Dae Lim Chung - Credal .ai - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/dae-lim-chung-3b702b19a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Credal Construction - Home | Facebook Credal Construction - Home | Facebook Facebook https://www.facebook.com > ...",
+    "url": "https://www.facebook.com/211729662530105",
+    "pass": 3
+   },
+   {
+    "quote": "CREDAL - ホーム | Facebook CREDAL - ホーム | Facebook Facebook https://ja-jp.facebook.com > pages > CREDAL",
+    "url": "https://ja-jp.facebook.com/pages/CREDAL/109305952431894",
+    "pass": 3
+   },
+   {
+    "quote": "Credal Construction Inc offers the best in renovation in the ... Credal Construction Inc offers the best in renovation in the ... Facebook https://www.facebook.com > lkwdirectory > posts > credal...",
+    "url": "https://www.facebook.com/lkwdirectory/posts/credal-construction-inc-offers-the-best-in-renovation-in-the-ottawa-area-no-matt/948566868656303/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://credal.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://credal.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://credal.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://credal.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://credal.ai/images/customer-logos/Checkr.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://credal.ai/images/customer-logos/Guidewheel.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://credal.ai/images/customer-logos/Wise.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://credal.ai/images/customer-logos/MongoDB.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pc-webzine.com/article/3132",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://slack.com/intl/ja-jp/blog/news/mcp-real-time-search-api-now-available",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://coralcap.co/2022/01/partner-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ideacard.co.jp/sales-agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://credo-jp.net/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://4agent.dev/ja/tools/credal-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/credal-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961lu_Btbc_OmBZXqov7QAo8Lil8IMJl-NcwG0U77o0FVm0ekSot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/credal-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/credal/__3wya0kl_wJ4BYMVVgfugxVOtuTJL8ISdNIjsdIVHBoU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/credal.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/credal-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/credal_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/credal-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ai-security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/xavier-warmerdam-7b4051169",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/dae-lim-chung-3b702b19a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/211729662530105",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja-jp.facebook.com/pages/CREDAL/109305952431894",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lkwdirectory/posts/credal-construction-inc-offers-the-best-in-renovation-in-the-ottawa-area-no-matt/948566868656303/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Credal 日本 導入",
+   "results": [
+    "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "https://skywork.ai/skypage/ja/credalai-ai-smart-collaboration-tools/1985535239830556672",
+    "https://www.pc-webzine.com/article/3132",
+    "https://slack.com/intl/ja-jp/blog/news/mcp-real-time-search-api-now-available",
+    "https://baike.baidu.com/ja/item/Credal%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%A2%E3%83%87%E3%83%AB/7317855",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201902269032662318",
+    "https://www.toolai.io/ja/ai/molin-ai",
+    "https://debono.co.jp/media/warmly-houmonsha-tokutei/",
+    "https://learn.microsoft.com/ja-jp/microsoft-365-app-certification/teams/teams-apps",
+    "https://www.chinouken.com/tools/credal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Credal 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "https://coralcap.co/2022/01/partner-success/",
+    "https://ideacard.co.jp/sales-agent/",
+    "https://credo-jp.net/partner/",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://keding-global.com/ja/become-a-distributor/",
+    "https://bestfriend.tokyo/credo/",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Credal Japan",
+   "results": [
+    "https://debono.co.jp/media/credal-agent-kengen-kiban/",
+    "https://4agent.dev/ja/tools/credal-ai",
+    "https://www.linkedin.com/company/credal-ai",
+    "https://credal.ai/get-started",
+    "https://techcrunch.com/2023/10/26/credal-aims-to-connect-company-data-to-llms-securely/",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0957582021006959",
+    "https://www.mdpi.com/2073-4441/15/3/605",
+    "https://creal.jp/",
+    "https://credal.ai/",
+    "https://www.chinouken.com/tools/credal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Credal manufacturing customer case study",
+   "results": [
+    "https://credal.ai/case-studies",
+    "https://c3.ai/customers",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961lu_Btbc_OmBZXqov7QAo8Lil8IMJl-NcwG0U77o0FVm0ekSot",
+    "https://www.factbird.com/resources/case-studies",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://tryleverage.ai/case-study-manufacturing",
+    "https://rapidscale.com/customer-stories",
+    "https://www.frontlines.io/credals-inbound-secret-how-case-studies-drove-enterprise-growth-without-outbound-sales-for-a-year/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Credal white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://www.intermedia.com/resellers",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://sellful.com/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Credal founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/credal-ai",
+    "https://tracxn.com/d/companies/credal/__3wya0kl_wJ4BYMVVgfugxVOtuTJL8ISdNIjsdIVHBoU",
+    "https://getlatka.com/companies/credal.ai",
+    "https://www.privco.com/company/credal-ai",
+    "https://www.ycombinator.com/companies/credal-ai",
+    "https://www.linkedin.com/posts/ai-security_wow-what-a-month-for-credalai-for-the-activity-7258131275784368128-Yvgq",
+    "https://www.thesaasnews.com/news/credal-ai-raises-4-8-million-in-seed-round/",
+    "https://www.zoominfo.com/c/credalai-inc/5000001901",
+    "https://pitchbook.com/profiles/company/515848-33",
+    "https://compworth.com/company/credalai"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Credal",
+   "results": [
+    "https://note.com/gen_ai/n/nfad5938940d5",
+    "https://note.com/hikijinobutaka/n/nf13c2a1d282a",
+    "https://note.com/rrenzokutai/n/nc8c50d829a74",
+    "https://note.com/rrenzokutai/n/nc8c50d829a74?hl=ko",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Credal",
+   "results": [
+    "https://x.com/credal_ai",
+    "https://x.com/jessicatshen",
+    "https://x.com/Anviksiki/status/2022585221535928366",
+    "https://x.com/harari_yuval/status/2069793622296289327",
+    "https://x.com/VaticanNews/status/2092576541490192723",
+    "https://x.com/sgurumurthy/status/2118760291555324360",
+    "https://x.com/imbue_byte",
+    "https://x.com/RyanHaecker/status/2052027909750116495",
+    "https://x.com/jingyi_duan_/status/2012731597204934900"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Credal",
+   "results": [
+    "https://www.linkedin.com/company/credal-ai",
+    "https://www.linkedin.com/in/ai-security",
+    "https://www.linkedin.com/in/xavier-warmerdam-7b4051169",
+    "https://www.linkedin.com/in/dae-lim-chung-3b702b19a",
+    "https://www.linkedin.com/in/ria-balli",
+    "https://www.linkedin.com/in/cameron-gutterman",
+    "https://www.linkedin.com/posts/y-combinator_credal-aims-to-connect-company-data-to-llms-activity-7123346138904027140-aRxs",
+    "https://www.linkedin.com/posts/fabio-cuzzolin_llms-uncertainty-lora-activity-7499087789314048000-bHqU",
+    "https://www.linkedin.com/in/betsypu",
+    "https://www.linkedin.com/company/credal"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Credal",
+   "results": [
+    "https://www.facebook.com/Credal.be/",
+    "https://www.facebook.com/211729662530105",
+    "https://ja-jp.facebook.com/pages/CREDAL/109305952431894",
+    "https://www.facebook.com/lkwdirectory/posts/credal-construction-inc-offers-the-best-in-renovation-in-the-ottawa-area-no-matt/948566868656303/",
+    "https://www.facebook.com/groups/357240327815139/posts/3100450830160728/",
+    "https://www.facebook.com/credal.mx/",
+    "https://www.facebook.com/groups/2211562545/posts/10161986914222546/",
+    "https://ja-jp.facebook.com/pages/Credal-Construction/581857768546737",
+    "https://www.facebook.com/61560172784472/videos/is-hyderabads-property-market-really-slowing-down-in-this-conversation-we-share/2773846096349171/",
+    "https://www.facebook.com/entreprendreaveccredal/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Credal note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Credal X 投稿",
+   "results": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5dc9ff23fac4ed5b4b38ed6e40da1f3-Paper-Conference.pdf",
+    "https://en.wikipedia.org/wiki/Credal_network",
+    "https://www.emergentmind.com/topics/credal-sets",
+    "https://proceedings.mlr.press/v204/lienen23a/lienen23a.pdf",
+    "https://arxiv.org/html/2402.00957v1",
+    "https://openreview.net/forum?id=vBah12uVbD",
+    "https://www.youtube.com/watch?v=tbjmREtZvsc",
+    "https://www.alignmentforum.org/posts/rkhaRnAc6dLzQT2sJ/an-introduction-to-credal-sets-and-infra-bayes-learnability-1",
+    "https://x.com/credaldotai",
+    "https://credal.ai/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

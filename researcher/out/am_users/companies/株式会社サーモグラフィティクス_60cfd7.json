@@ -1,0 +1,570 @@
+{
+ "name": "株式会社サーモグラフィティクス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T06:04:49.456799+00:00",
+ "official_url": "http://www.thermo-graphitics.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "竹馬 克洋",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒551−0031 大阪市大正区泉尾6-2-29 テクノシーズ泉尾405 →アクセス TEL. 06-6556-9687 FAX. 06-6556-9689 お問合せメール: sales-contact@thermo-graphitics.com ※テクノシーズ泉尾：大阪市が造成した都市型賃貸工場",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社（営業/マーケティング）",
+    "value": "〒551－0031　大阪市大正区泉尾6-2-29 テクノシーズ泉尾405",
+    "url": "http://www.thermo-graphitics.com/access.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "東大阪事業所",
+    "value": "東大阪市荒本北1-4-1 クリエイションコア東大阪内",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "東京営業所",
+    "value": "〒110-0016 東京都台東区台東1-38-9 イトーピア清洲橋ビル５F",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "横浜営業所",
+    "value": "〒210-0025 神奈川県川崎市中原区木月2-17-5",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒110-0016 東京都台東区台東1-38-9 イトーピア清洲橋ビル５F",
+    "url": "http://www.thermo-graphitics.com/access.html",
+    "pass": 1
+   },
+   {
+    "label": "横浜営業所",
+    "value": "〒 211-0025 神奈川県川崎市中原区木月 2‐17‐5",
+    "url": "http://www.thermo-graphitics.com/access.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "業務拡大にあわせ製品群、要素技術の拡充、さらに設備増強を随時進めております",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "下記（English page)に新しい技術製品情報を追加しております",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス／製品一覧 - 株式会社サーモグラフィティクス",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス／製品一覧 - 株式会社サーモグラフィティクス",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドライ及びウェットめっきにによるグラファイトプレートに各種薄膜や厚幕を形成した製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラファイトとアルミを接合した複合体製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラファイトプレートとセラミックスを接合した複合体製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンポロイドSinは、アルミナや窒化アルミ等のセラミックス複合体製品群のなかでも代表作となっており、銅板を組み合わせたコンポロイドSiN/Cuは次世代の基板材料としてパワーエレクトロニクス業界から注目を浴びております",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラファイトプレートを高耐熱エポキシでモールディングして強固な結合を実現した複合体製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンポロイドシリーズにおいても薄さと強度を両立させた、比較的に初期に開発された製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンポロイド製品シリーズなかで最もコストパフォーマンスに優れるこの製品は再び脚光を集めつつあります",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "サービス／製品一覧 - 株式会社サーモグラフィティクス",
+    "url": "http://www.thermo-graphitics.com/service1.html",
+    "pass": 1
+   },
+   {
+    "quote": "中小企業優秀新技術・新製品賞」にて\"優秀賞\"を受賞しました",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社ブランドのコンポロイドだけでなく、高機能薄膜や基板設計サービス等お客様が単独で解決できない問題や新製品並びに付加価値を創造するコンサルティングサービスもご好評頂いております",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "2011年、第23回中小企業優秀新技術・新製品賞にて「優秀賞」を受賞したR&DベンチャーTGC！",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "多数のお客様との共同研究や研究開発の切磋琢磨の結果、201１年10月より超高熱伝導グラファイトの複合製品群をオリジナルブランドの“コンポロイド”として展開しております",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "- 超高熱伝導グラファイト複合材“COMPOROID （コンポロイド）”の開発・製品化（製造・販売）",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "- 超高熱伝導材料PYOIRD（パイロイド）HTの製品化（加工・販売）",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (12)",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "2026年 9月18日（金） 複合材料・カーボンフェア（大阪産業創造館）-",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・ニッケル・アルミ・金・銀・銅等のグラファイトのメタライズを実現化しています",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラファイトプレートとセラミックスを接合した複合体製品です",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "高放熱と絶縁の問題を同時に解決した画期的な素材で、微細加工や各種コーティングによる回路形成により高発熱デバイス向けのセラミックス高放熱基板が作製できます",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンポロイドSinは、アルミナや窒化アルミ等のセラミックス複合体製品群のなかでも代表作となっており、銅板を組み合わせたコンポロイドSiN/Cuは次世代の基板材料としてパワーエレクトロニクス業界から注目を浴びております",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂コーティング、ヘリサート挿入によ り締結部の強化も行います",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック基板とグラファイトを積層複合したものです",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "この技術は各種セラミックス、金属・・・多様な材料を”熱抵抗を限りなく低減し”複合化させることができます",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのような複合材の切断や微細加工等も行うことができます",
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス材料の素材販売、加工",
+    "url": "http://www.thermo-graphitics.com/service3.html",
+    "pass": 1
+   },
+   {
+    "quote": "・フィラー材や炭素繊維、さらには自社内の真空攪拌装置やホットプレスなどを活用し、CFPRでの提供も可能",
+    "url": "http://www.thermo-graphitics.com/service3.html",
+    "pass": 1
+   },
+   {
+    "quote": "- 超高熱伝導グラファイト複合材“COMPOROID （コンポロイド）”の開発・製品化（製造・販売）",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales-contact@thermo-graphitics.com",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社サーモグラフィティクス",
+    "url": "http://www.thermo-graphitics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "sales-contact@thermo-graphitics.com",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社サーモグラフィティクス",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "コンポロイドは販売開始2年以内に150社以上の試作実績を上げ、主に自動車・航空宇宙・医療機器・コンピューター業界のお客様よりご注目・ご支持を頂き、2012年3月より本格的量産が開始されます",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "コンポロイドは販売開始2年以内に150社以上の試作実績を上げ、主に自動車・航空宇宙・医療機器・コンピューター業界のお客様よりご注目・ご支持を頂き、2012年3月より本格的量産が開始されます",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "AlN（窒化アルミニウム）【自動車・航空・宇宙・造船用】",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "AlN（窒化アルミニウム）【電子部品・半導体・光学機器用】",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社 サーモグラフィティクス — 会社概要 - 株式会社 サーモグラフィティクス 株式会社サーモグラフィティクス http://www.thermo-graphitics.com > company",
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "サーモグラフィティクス | 企業 情報 - イプロス ものづくり — サーモグラフィティクス | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 化学",
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社サーモグラフィティクス - 中小企業基盤整備機構 — 株式 会社サーモグラフィティクス - 中小企業基盤整備機構 独立行政法人 中小企業基盤整備機構 https://www.smrj.go.jp > higashi-osaka > companylist",
+    "url": "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d.html",
+    "pass": 3
+   },
+   {
+    "quote": "サーモグラフィティクス 高熱伝導でハイサイクル【金型応援 ... — サーモグラフィティクス 高熱伝導でハイサイクル【金型応援 ... 金型新聞社 https://kanagata-shimbun.com > thermography-hicycle",
+    "url": "https://kanagata-shimbun.com/thermography-hicycle/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サーモグラフィティクス （大阪府）の 会社概要 ・役員 — 株式会社 サーモグラフィティクス （大阪府）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/3120001138642",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 サーモグラフィティクス — お問い合わせ - 株式会社 サーモグラフィティクス 株式会社サーモグラフィティクス http://www.thermo-graphitics.com > contact",
+    "url": "http://www.thermo-graphitics.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サーモグラフィティクス — 株式会社 サーモグラフィティクス 株式会社サーモグラフィティクス https://www.thermo-graphitics.com",
+    "url": "https://www.thermo-graphitics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サーモグラフィティクス — 株式会社 サーモグラフィティクス 独立行政法人 中小企業基盤整備機構 PDF https://www.smrj.go.jp > S2113_thermo_g",
+    "url": "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d-att/S2113_thermo_g.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nogami Yoshi - サーモグラフィティクス - 代表取締役 | LinkedIn Nogami Yoshi - サーモグラフィティクス - 代表取締役 | LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/nogami-yoshi-14b44584",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.thermo-graphitics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/service1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/service3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thermo-graphitics.com/sputter.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/407992/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/nogami-yoshi-14b44584",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サーモグラフィティクス 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.xeffect.com/small/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "http://www.thermo-graphitics.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サーモグラフィティクス 会社概要 事業内容",
+   "results": [
+    "http://www.thermo-graphitics.com/company.html",
+    "https://mono.ipros.com/company/detail/407992/",
+    "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d.html",
+    "https://kanagata-shimbun.com/thermography-hicycle/",
+    "https://compalyze.co.jp/company/3120001138642",
+    "https://baseconnect.in/companies/b85f5d13-7617-401f-8ca6-313a9defbd6f",
+    "https://www.thermo-graphitics.com/",
+    "https://www.buffett-code.com/company/fph4ws5pq7/",
+    "https://www.opt-bg.jp/company/index/691",
+    "http://www.thermo-graphitics.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "サーモグラフィティクス お問い合わせ メール",
+   "results": [
+    "http://www.thermo-graphitics.com/contact.html",
+    "http://www.thermo-graphitics.com/company.html",
+    "https://www.thermo-graphitics.com/",
+    "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d-att/S2113_thermo_g.pdf",
+    "https://www.thermofisher.com/phadia/jp/ja/contact-us.html",
+    "https://www.opt-v-expo.com/interopto/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9/",
+    "https://www.smrj.go.jp/incubation/higashi-osaka/contact/index.html",
+    "https://www.thermofisher.com/jp/ja/home/products-and-services/services/technical-services/inquiry.html",
+    "https://www.jsps.go.jp/j-ab/ab_list/list_r6.html",
+    "https://thermo-graphitics.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com サーモグラフィティクス",
+   "results": [
+    "https://note.com/nature_positive/n/n6f96d70d9d7d",
+    "https://note.com/uno36/n/naa667a364501",
+    "https://note.com/platypus2000jp/n/n91f9c7d393ca",
+    "https://note.com/aratama315/n/n628a7c9d6966",
+    "https://note.com/platypus2000jp/n/n76d04e534ca7",
+    "https://note.com/platypus2000jp/n/na6f88f3086c1",
+    "https://note.com/platypus2000jp/n/n068baa0d7d8b",
+    "https://note.com/platypus2000jp/n/n605a785e839f",
+    "https://note.com/platypus2000jp/n/n46ca67248599",
+    "https://note.com/platypus2000jp/n/n32f70de18031"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com サーモグラフィティクス",
+   "results": [
+    "https://x.com/15th_rock",
+    "https://x.com/JIEPx19980401/reposts",
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/cfa98290/status/2126658839437324538",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/oshikake41",
+    "https://x.com/fengraphitics",
+    "https://x.com/ThermoFisherJP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com サーモグラフィティクス",
+   "results": [
+    "https://jp.linkedin.com/in/nogami-yoshi-14b44584",
+    "https://www.linkedin.com/pub/dir/Nogami/+",
+    "https://jp.linkedin.com/in/tetsuya-watanabe-547506126",
+    "https://jp.linkedin.com/pulse/%E8%9B%8D%E5%85%89%E9%80%8F%E8%A6%96%E8%A3%85%E7%BD%AE%E3%81%AE%E5%9B%BD%E5%86%85%E8%AA%BF%E9%81%94%E5%85%88%E3%81%A8%E4%BE%9B%E7%B5%A6%E4%BC%81%E6%A5%AD-ekssos-ehb9e",
+    "https://jp.linkedin.com/pulse/%E4%B9%B3%E8%A3%BD%E5%93%81%E4%BB%A3%E6%9B%BF%E5%93%81%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB%E7%94%A3%E6%A5%AD%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%8A%E3%82%88%E3%81%B32033%E3%81%BE%E3%81%A7%E3%81%AE%E4%BA%88%E6%B8%AC-researchlytics-u97we"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com サーモグラフィティクス",
+   "results": [
+    "https://www.facebook.com/kenchikubankin.mie/photos/744574131001087/",
+    "https://www.facebook.com/ahcc.mongolia/videos/ahcc-manufacturer/670976228936318/",
+    "https://www.facebook.com/mirise.imizu823/videos/%E3%82%AB%E3%82%A4%E3%83%AD%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%B8%E3%83%A0-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%BE%E3%81%A7%E3%81%AB%E5%AF%86%E7%9D%80/391808875185997/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "サーモグラフィティクス note 社長",
+   "results": [
+    "https://note.com/tag/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%BC",
+    "https://www.thermo-graphitics.com/",
+    "https://mono.ipros.com/company/detail/407992/",
+    "https://www.smrj.go.jp/incubation/higashi-osaka/companylist/qsktgp0000006p6d.html",
+    "https://note.com/tag/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3",
+    "https://kanagata-shimbun.com/thermography-hicycle/",
+    "https://www.opt-bg.jp/company/index/691",
+    "https://compalyze.co.jp/company/3120001138642",
+    "https://note.com/jtechjapan/n/na01857a4c505",
+    "http://thermo-graphitics.com/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "サーモグラフィティクス X 投稿",
+   "results": [
+    "http://www.thermo-graphitics.com/company.html",
+    "https://j-net21.smrj.go.jp/special/webmagazine/enterprise/20200421.html",
+    "https://mono.ipros.com/company/detail/407992/",
+    "https://kanagata-shimbun.com/thermography-hicycle/",
+    "https://www.opt-v-expo.com/interopto/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9/",
+    "https://www.opt-bg.jp/company/index/691",
+    "https://rd.hitachi.co.jp/_ct/17776720",
+    "https://www.thermo-graphitics.com/",
+    "https://jpcb.jp/tool/?m=detail&tid=75"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}
