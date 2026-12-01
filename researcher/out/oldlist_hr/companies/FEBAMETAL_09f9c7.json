@@ -1,0 +1,719 @@
+{
+ "name": "FEBAMETAL",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T12:01:53.447441+00:00",
+ "official_url": "https://febametal.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Salta al contenuto principale",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Disponibili online e anche cartacei i nuovi cataloghi Horn aggiornati con tutte le novità di prodotto e organizzati per aree applicative.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "è un marchio mondiale, sinonimo di eccellenza nella foratura a inserti. La gamma T-A rappresenta le punte a cuspide più vendute al mondo.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Esperienza e competenza nell'alesatura di precisione",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "è un marchio di Scami, distribuito in Italia da Febametal S.p.A., che ne è garante per l’applicazione, il supporto tecnico, il servizio di vendita e di ripristino.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Utensili standard e speciali, massima affidabilità e ripetitività del prodotto.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Schede approfondite e file utili per guidare l'utente nella scelta dei prodotti.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nuove lavorazioni e nuovi prodotti.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le Novità HORN presentate alla AMB 2026",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "si è distinta mostrando ben 12 novità di prodotto. Clicca le immagini e scarica i relativi pdf!",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L'azienda tedesca Horn ha pubblicato il secondo numero 2026 della rivista online World of Tools. Il nuovo numero raccoglie le più recenti innovazioni tecnologiche, i prodotti all'avanguardia, le strategie di processo sviluppate dal gruppo HORN e le anteprime dai più importanti palcoscenici espositivi internazionali.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Paul Horn GmbH ha presentato la nuova geometria rompitruciolo 1A, sviluppata specificatamente per il collaudato sistema utensile 274 e ottimizzata per i torni a fantina mobile.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "soluzioni e prodotti all’avanguardia",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Velocità, qualità e precisione.",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Informativa privacy clienti e fornitori",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gen3sys XT Pro ST",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "barenatura di precisione",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "bilancia di precisione",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prolunghe per calettamento",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Salta al contenuto principale",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Le Novità HORN presentate alla AMB 2026",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "si è distinta mostrando ben 12 novità di prodotto. Clicca le immagini e scarica i relativi pdf!",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "L'azienda tedesca Horn ha pubblicato il secondo numero 2026 della rivista online World of Tools. Il nuovo numero raccoglie le più recenti innovazioni tecnologiche, i prodotti all'avanguardia, le strategie di processo sviluppate dal gruppo HORN e le anteprime dai più importanti palcoscenici espositivi internazionali.",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Paul Horn GmbH ha presentato la nuova geometria rompitruciolo 1A, sviluppata specificatamente per il collaudato sistema utensile 274 e ottimizzata per i torni a fantina mobile.",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "La foratura è l’operazione più comune nelle lavorazioni meccaniche, ma altrettanto complessa per via di variabili legate alla stabilità dimensionale, alle tolleranze strette, alla gestione del calore e soprattutto all'evacuazione del truciolo",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Precisione senza confini: le novità dal mondo Horn",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Il settore della meccanica di precisione non si ferma mai e il nuovo numero di",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Massimizzare l’efficienza nei processi di foratura non significa solo scegliere l’utensile giusto, ma anche saper interpretare i segnali che l’inserto ci invia durante la lavorazione. Un’usura prematura o insolita è spesso il sintomo di parametri di taglio non corretti o di criticità meccaniche che, se ignorate, possono portare alla rottura dell'utensile.",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Febametal presenta una novità AMEC che semplificherà il lavoro in officina: i mandrini Drill & Chamfer. Questi mandrini, presenti ora catalogo come utensili standard, uniscono foratura e smussatura in un unico passaggio, permettendo di preparare immediatamente la sede per la filettatura senza ulteriori lavorazioni.",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "soluzioni e prodotti all’avanguardia",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Velocità, qualità e precisione.",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Informativa privacy clienti e fornitori",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Gen3sys XT Pro ST",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "barenatura di precisione",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "bilancia di precisione",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "prolunghe per calettamento",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Barra anti-vibrante B224",
+    "url": "https://www.febametal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Barra anti-vibrante B224",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Febametal S.p.a. | Partner Globale per l'Asportazione del ... — Febametal S.p.a. | Partner Globale per l'Asportazione del ... Febametal S.p.a. https://www.febametal.com",
+    "url": "https://www.febametal.com/",
+    "pass": 3
+   },
+   {
+    "quote": "News | Febametal S.p.a. — News | Febametal S.p.a. Febametal S.p.a. https://www.febametal.com > news",
+    "url": "https://www.febametal.com/news",
+    "pass": 3
+   },
+   {
+    "quote": "Febametal S.p.A. | LinkedIn — Febametal S.p.A. | LinkedIn LinkedIn Italia https://it.linkedin.com > febametal-spa",
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Febametal | Grugliasco - Facebook — Febametal | Grugliasco - Facebook Facebook https://www.facebook.com > Febametal",
+    "url": "https://www.facebook.com/Febametal/",
+    "pass": 3
+   },
+   {
+    "quote": "Febametal S.p.a. (@ febametal ) · Grugliasco - Instagram — Febametal S.p.a. (@ febametal ) · Grugliasco - Instagram Instagram https://www.instagram.com > febametal",
+    "url": "https://www.instagram.com/febametal/",
+    "pass": 3
+   },
+   {
+    "quote": "FEBAMETAL - UCIMU-SISTEMI PER PRODURRE — FEBAMETAL - UCIMU-SISTEMI PER PRODURRE UCIMU-Sistemi per Produrre http://www.ucimu.it > febametal",
+    "url": "http://www.ucimu.it/catalogo/imprese/v/febametal/",
+    "pass": 3
+   },
+   {
+    "quote": "Febametal - YouTube — Febametal - YouTube YouTube https://www.youtube.com > Febametal",
+    "url": "https://www.youtube.com/user/Febametal",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Febametal S.p.A. | LinkedIn Febametal S.p.A. | LinkedIn LinkedIn Italia https://it.linkedin.com > febametal-spa",
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Federico Costa - Febametal SPA - LinkedIn Federico Costa - Febametal SPA - LinkedIn LinkedIn Italia https://it.linkedin.com > ...",
+    "url": "https://it.linkedin.com/in/federico-costa-55776b140",
+    "pass": 3
+   },
+   {
+    "quote": "Paolo Garella - Febametal SPA Politecnico di Torino - LinkedIn Paolo Garella - Febametal SPA Politecnico di Torino - LinkedIn LinkedIn Italia https://it.linkedin.com > paolo-garella...",
+    "url": "https://it.linkedin.com/in/paolo-garella-815330278",
+    "pass": 3
+   },
+   {
+    "quote": "Stefania Carbone - Tecnico-Commerciale - FEBAMETAL SPA Stefania Carbone - Tecnico-Commerciale - FEBAMETAL SPA LinkedIn Italia https://it.linkedin.com > stefania-carb...",
+    "url": "https://it.linkedin.com/in/stefania-carbone-52031762",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Febametal | Grugliasco - Facebook Febametal | Grugliasco - Facebook Facebook https://www.facebook.com > Febametal",
+    "url": "https://www.facebook.com/Febametal/",
+    "pass": 3
+   },
+   {
+    "quote": "La superfinitura in tornitura è una gioia per gli occhi | Febametal La superfinitura in tornitura è una gioia per gli occhi | Febametal Facebook https://www.facebook.com > ... > Febametal > Videos",
+    "url": "https://www.facebook.com/Febametal/videos/superfinitura-in-tornitura-utensili-horn-in-diamante/1962198440730587/",
+    "pass": 3
+   },
+   {
+    "quote": "Foratura profonda con punte a cuspide Amec - Febametal Foratura profonda con punte a cuspide Amec - Febametal Facebook https://www.facebook.com > Febametal > posts > foratura...",
+    "url": "https://www.facebook.com/Febametal/posts/foratura-profonda-con-punte-a-cuspide-amec-la-tecnologia-amec-%C3%A8-in-grado-di-prod/2387830681500692/",
+    "pass": 3
+   },
+   {
+    "quote": "Skiving Horn - Sistema a inserto intercambiabile S117 Skiving Horn - Sistema a inserto intercambiabile S117 Facebook https://www.facebook.com > ... > Febametal > Videos",
+    "url": "https://www.facebook.com/Febametal/videos/skiving-horn-sistema-a-inserto-intercambiabile-s117/770293320109570/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.febametal.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.febametal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.febametal.com/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kennametal.com/jp/ja/products/p.1623464.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.festo.com/jp/ja/a/197052",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.febametal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.febametal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962l7gXPrG8Yjq34P0Bj_ZT9M5EzIRky0fNvRE7xasioylnUbF0N",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/fe-fundinfo/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saastr.com/the-new-rule-500k-arr-per-employee-is-the-new-200k/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/federico-costa-55776b140",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/paolo-garella-815330278",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/stefania-carbone-52031762",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/videos/superfinitura-in-tornitura-utensili-horn-in-diamante/1962198440730587/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/posts/foratura-profonda-con-punte-a-cuspide-amec-la-tecnologia-amec-%C3%A8-in-grado-di-prod/2387830681500692/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/videos/skiving-horn-sistema-a-inserto-intercambiabile-s117/770293320109570/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/febametal-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Febametal/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FEBAMETAL 日本 導入",
+   "results": [
+    "https://www.febametal.com/",
+    "https://www.febametal.com/news",
+    "https://www.kennametal.com/jp/ja/products/p.1623464.html",
+    "https://www.festo.com/jp/ja/a/197052",
+    "https://www.nipponsteel.com/product/feluce/",
+    "https://www.skf.com/jp/productinfo/productid-13543",
+    "https://www.nachi-fujikoshi.co.jp/",
+    "https://hiraicompany.jp/news/detail?news_id=2933",
+    "https://meridiani.it/ja/conf/1426",
+    "https://www.thecompanycheck.com/company/b/febametal/ablvxxgid5nqrotxq"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FEBAMETAL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.febametal.com/",
+    "https://it.linkedin.com/company/febametal-spa",
+    "https://www.facebook.com/Febametal/",
+    "https://www.instagram.com/febametal/",
+    "http://www.ucimu.it/catalogo/imprese/v/febametal/",
+    "https://www.techmec.it/febametal-utensili-integrali-rotanti-in-metallo-duro-per-lavorazioni-meccaniche-complesse/",
+    "https://www.febametal.com/contatti",
+    "https://www.furoro.jp/agent/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4116",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FEBAMETAL Japan",
+   "results": [
+    "https://www.febametal.com/",
+    "https://it.linkedin.com/company/febametal-spa",
+    "https://www.instagram.com/febametal/",
+    "https://www.facebook.com/Febametal/",
+    "https://www.youtube.com/user/Febametal",
+    "http://www.ucimu.it/catalogo/imprese/v/febametal/",
+    "https://www.techmec.it/febametal-utensili-integrali-rotanti-in-metallo-duro-per-lavorazioni-meccaniche-complesse/",
+    "https://www.kennametal.com/ja/products/products/fam.5422-wrench-assembly.100020555.html",
+    "https://www.febametal.com/prodotti",
+    "https://www.thecompanycheck.com/company/b/febametal/ablvxxgid5nqrotxq"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FEBAMETAL manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962l7gXPrG8Yjq34P0Bj_ZT9M5EzIRky0fNvRE7xasioylnUbF0N",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://fathommfg.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.tmcoinc.com/blog/case-study-successful-projects-by-leading-custom-metal-fabricators/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FEBAMETAL white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://webinone.com/reseller-program",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://firstpromoter.com/solutions/white-label-affiliate-software",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FEBAMETAL founded funding employees revenue",
+   "results": [
+    "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "https://bullfincher.io/",
+    "https://www.reveliolabs.com/companies/fe-fundinfo/employees",
+    "https://www.saastr.com/the-new-rule-500k-arr-per-employee-is-the-new-200k/",
+    "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "https://amaaonline.com/deal-corner/",
+    "https://getlatka.com/companies/farziengineer.com",
+    "https://www.zippia.com/the-fechheimer-brothers-company-careers-41061/revenue/",
+    "https://finance.yahoo.com/markets/stocks/articles/significant-increase-revenue-strong-profitability-043000460.html",
+    "https://www.crunchbase.com/organization/febametal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com FEBAMETAL",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/きのこ書店",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://tales.note.com/menmennovel2/works"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FEBAMETAL",
+   "results": [
+    "https://x.com/RwandaTV/status/2008913979691712913",
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://x.com/LionelMedia/status/2125095821406278017",
+    "https://x.com/Marcel_LJ/status/2120570568160506320",
+    "https://x.com/lesbianlotuss/status/2113307573482934521"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com FEBAMETAL",
+   "results": [
+    "https://it.linkedin.com/company/febametal-spa",
+    "https://it.linkedin.com/in/federico-costa-55776b140",
+    "https://it.linkedin.com/in/paolo-garella-815330278",
+    "https://it.linkedin.com/in/stefania-carbone-52031762",
+    "https://it.linkedin.com/in/barbara-costa-369868112",
+    "https://it.linkedin.com/in/angelo-de-astis-65bb32a9",
+    "https://it.linkedin.com/in/giulio-costa-2771a67a",
+    "https://it.linkedin.com/in/gabriele-salvatore-08b22810a",
+    "https://www.linkedin.com/pub/dir/Andrea/Granata"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com FEBAMETAL",
+   "results": [
+    "https://www.facebook.com/Febametal/",
+    "https://www.facebook.com/Febametal/videos/superfinitura-in-tornitura-utensili-horn-in-diamante/1962198440730587/",
+    "https://www.facebook.com/Febametal/posts/foratura-profonda-con-punte-a-cuspide-amec-la-tecnologia-amec-%C3%A8-in-grado-di-prod/2387830681500692/",
+    "https://www.facebook.com/Febametal/videos/skiving-horn-sistema-a-inserto-intercambiabile-s117/770293320109570/",
+    "https://www.facebook.com/Febametal/videos/novita-in-fresatura-quando-si-usura-il-tagliente-in-pcd-%C3%A8-sempre-necessario-sost/1468630625375736/",
+    "https://www.facebook.com/Febametal/videos/inserti-a-sei-taglienti-horn-maggiore-profondit%C3%A0-maggiore-efficienza-maggior-ris/775161182202581/",
+    "https://www.facebook.com/Febametal/videos/ottone-senza-piombo-una-rivoluzione-necessarialeliminazione-del-piombo-dalle-leg/4092006404399410/",
+    "https://www.facebook.com/Febametal/videos/scanalature-frontali-con-utensili-horn/228698698073078/",
+    "https://www.facebook.com/Febametal/videos/sbavatura-dei-denti-degli-ingranaggi/267699668731076/",
+    "https://www.facebook.com/Febametal-353483204681724/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FEBAMETAL note 社長",
+   "results": [
+    "https://www.febametal.com/",
+    "https://it.linkedin.com/company/febametal-spa",
+    "https://www.instagram.com/febametal/",
+    "https://note.com/efalcon_ceo",
+    "https://www.facebook.com/Febametal/",
+    "https://note.com/feeg_hr_official/m/mb1f2c74d1091",
+    "http://www.ucimu.it/zh/catalog/companies/v/febametal/",
+    "https://www.techmec.it/aziende/febametal-spa/",
+    "https://www.frutafruta.com/blog/archives/7280",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FEBAMETAL X 投稿",
+   "results": [
+    "https://www.febametal.com/",
+    "https://it.linkedin.com/company/febametal-spa",
+    "https://www.facebook.com/Febametal/",
+    "https://www.youtube.com/user/Febametal",
+    "https://www.instagram.com/febametal/",
+    "https://x.com/FeFeElOriginal/status/1765350020721574155",
+    "https://www.febametal.com/user",
+    "https://takumi-senpai.com/blog/cutting-industry-x-usage/",
+    "http://www.twitter.com/febo86",
+    "https://x.com/UNIVERSAL_INTER/status/2009936211583057929"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

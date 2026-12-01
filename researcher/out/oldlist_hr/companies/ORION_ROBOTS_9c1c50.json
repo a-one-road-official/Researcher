@@ -1,0 +1,589 @@
+{
+ "name": "ORION ROBOTS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T12:39:29.004220+00:00",
+ "official_url": "https://orionrobots.org/about/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Explosion-proof quadruped",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Explosion-proof inspection robots",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "The rounds in explosive, subsea and remote sites are the jobs people should not have to do. Robots take them on, and a person approves every decision from a safe distance.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven on your site first",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Patrol A · Process units",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Heavy payloads in harsh terrain.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Cleanroom-grade precision.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Vision-guided precision farming.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Platforms for research and training.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove the fleet on your ground, under your conditions, before you commit.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Regulatory approvals carried through",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployments are taken through the approvals your industry demands.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "One team takes you from the first site walk to a fleet that runs every shift: scoped, built, proven on your ground and supported long after hand-over.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Field notes, product news and the thinking behind robots that take the risk.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry faces a projected shortfall of tens of millions of workers, and the hardest roles to fill are the most dangerous. Here is how explosion-proof, marine and aerial robots step into that gap without stepping people out of a job.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "President of OrionStar",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Vice President of China Young Entrepreneurs Association",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "is committed to creating the next generation of revolutionary products",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "It integrates product development capabilities and technical application",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "capabilities. OrionStar Robotics has released OrionStar LuckiBot, LuckiBot Pro, LuckiBot Pro Autodoor, LuckiBot Plus, GreetingBot Mini, GreetingBot Nova, and established OrionOS, an open platform for Orion robots, with the practice of concept \"really useful, really open\", it empowers more people with AI technology.",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial robotics & digital twins",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses · factories",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Long-range industrial connectivity for mines, farms and plants where cellular fails.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Built around your plant",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "From warehouses and cleanrooms to mines, airports and power grids, here is where each platform fits.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse & logistics",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Long-range industrial connectivity carries robot control, sensor backhaul and human oversight across kilometres of open terrain, pit walls and plant steel.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Closing the industrial labour gap: how field robots are changing hazardous industries",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Long-range industrial connectivity carries robot control, sensor backhaul and human oversight across kilometres of open terrain, pit walls and plant steel.",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Regulatory approvals carried through",
+    "url": "https://www.orionrobotics.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "array, Orion TTS, indoor navigation platform and seven-axis robotic arm,",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "companies in Silicon Valley, Japan, Beijing, Shenzhen, Taiwan, etc. OrionStar",
+    "url": "https://en.orionstar.com/about-us.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Orionrobots - LinkedIn Orionrobots | 128 followers on LinkedIn. Building robots, and creating content around the robotics discipline | Learning and content about building robots at home.",
+    "url": "https://www.linkedin.com/company/orionrobots",
+    "pass": 3
+   },
+   {
+    "quote": "OrionStar Robotics - LinkedIn Guided by our vision “Born for truly useful robots”, OrionStar is redefining the industry of service robotics, seamlessly integrating new AI technology into daily life to make the world...",
+    "url": "https://www.linkedin.com/company/orionstar",
+    "pass": 3
+   },
+   {
+    "quote": "ORION ROBOTICS - LinkedIn We build explosion-proof ground robots, marine and subsea systems, heavy-payload aerial platforms, and agricultural robotics that handle the physically risky work while your team stays in...",
+    "url": "https://au.linkedin.com/company/orion-robots",
+    "pass": 3
+   },
+   {
+    "quote": "Lily Q. - AI Empowered Service Robot - OrionStar | 领英 Focused on enhancing automation across various industries, we design intelligent robots that improve efficiency and productivity. Our AI-empowered solutions include delivery robots, service...",
+    "url": "https://cn.linkedin.com/in/lily-q-7145971b9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Orionrobots - FacebookOrionStar Robotics | Beijing - FacebookOrion Battlebot - FacebookÓRION ROBOT - FacebookOrion Primebots - A JOURNEY OF INNOVATION ... - FacebookORION STAR Global | Beijing - FacebookOrionrobots - After a session learning to deploy tiny ... Aug 24, 2026 · This book is for people who want to go beyond theory and start building real robots with Python, Raspberry Pi, MQTT, sensors",
+    "url": "https://www.facebook.com/orionrobots/",
+    "pass": 3
+   },
+   {
+    "quote": "OrionStar Robotics | Beijing - FacebookOrion Battlebot - FacebookÓRION ROBOT - FacebookOrion Primebots - A JOURNEY OF INNOVATION ... - FacebookORION STAR Global | Beijing - FacebookOrionrobots - After a session learning to deploy tiny ... Jul 30, 2026 · OrionStar Robotics is a leading global service robot solution company founded in 2016. Nov 28, 2025 · All our UK friends who we're meant to be in ",
+    "url": "https://www.facebook.com/OrionStarEN/",
+    "pass": 3
+   },
+   {
+    "quote": "Orion Battlebot - FacebookÓRION ROBOT - FacebookOrion Primebots - A JOURNEY OF INNOVATION ... - FacebookORION STAR Global | Beijing - FacebookOrionrobots - After a session learning to deploy tiny ... Nov 28, 2025 · All our UK friends who we're meant to be in Las Vegas filming Battlebots have been denied their waivers, meaning the teams can't meet up with their robots in the states. Dec 6, 2015 · Ó",
+    "url": "https://www.facebook.com/orionbattlebot/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.orionrobotics.com.au/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.orionstar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.orionstar.com/blog-cases.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000094.000110665.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000081.000110665.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%82%AA%E3%83%B3_(%E9%9B%BB%E6%A9%9F%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orionrobotics.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1424",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://oriontechnologygroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.orionstar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.orionstar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orionkikai.co.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.orionstar.com/about-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orionglobal.ai/manufacturing/cases.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/1123interactive/case-study/orion-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://orionfive.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.honeywell.com/us/en/insights/customer-stories/orion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/orion-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/orionlabs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/orion-labs-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/orion-labs/9t861knlfqzgyod5y",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/orionrobots",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/orionstar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/orion-robots",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/lily-q-7145971b9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/orionrobots/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OrionStarEN/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/orionbattlebot/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ORION ROBOTS 日本 導入",
+   "results": [
+    "https://jp.orionstar.com/",
+    "https://jp.orionstar.com/blog-cases.html",
+    "https://prtimes.jp/main/html/rd/p/000000094.000110665.html",
+    "https://prtimes.jp/main/html/rd/p/000000081.000110665.html",
+    "https://jet-mfg.com/contents/orionstar-robotics/",
+    "https://www.orionkikai.co.jp/information/20260828/",
+    "https://www.rapyuta-robotics.com/ja/2026/08/27/orion-pa-amr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/オリオン_(電機メーカー)",
+    "https://www.orionrobotics.com.au/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1424",
+    "https://oriontechnologygroup.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.orionkikai.co.jp/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS Japan",
+   "results": [
+    "https://jp.orionstar.com/",
+    "https://en.orionstar.com/",
+    "https://www.orionkikai.co.jp/english/",
+    "https://en.orionstar.com/about-us.html",
+    "https://www.youtube.com/@OrionStarRobotics_Japan",
+    "https://jp.orionstar.com/carry.html",
+    "https://www.orionkikai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS manufacturing customer case study",
+   "results": [
+    "https://www.orionglobal.ai/manufacturing/cases.html",
+    "https://www.casestudies.com/company/1123interactive/case-study/orion-customer-case-study",
+    "https://orionfive.ai/case-studies",
+    "https://www.honeywell.com/us/en/insights/customer-stories/orion",
+    "https://www.casestudies.com/company/dynam/case-study/orion-group-customer-case-study",
+    "https://www.orioninnovation.com/insights/case-studies/end-end-transformation-large-electronic-manufacturing-client/",
+    "https://onrobot.com/en/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partners.target.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/orion-labs",
+    "https://getlatka.com/companies/orionlabs",
+    "https://prospeo.io/c/orion-labs-revenue",
+    "https://www.thecompanycheck.com/company/b/orion-labs/9t861knlfqzgyod5y",
+    "https://compworth.com/company/orion-innovation",
+    "https://getlatka.com/companies/opentrons.com",
+    "https://tracxn.com/d/companies/orion/__-Fj2Q2m9AKg7TruaOX9EVjMaW3KMKhI4VcZv_2WBybs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ORION ROBOTS",
+   "results": [
+    "https://note.com/orionfield/n/n53a1d147f409?hl=en",
+    "https://note.com/orionstar_japan/n/n08f7c29f1f1e",
+    "https://note.com/urumaicizhi",
+    "https://note.com/",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ORION ROBOTS",
+   "results": [
+    "https://x.com/OrionX_Robotics/status/2054498157677949190",
+    "https://x.com/AIonBase_/status/2058818122623438925",
+    "https://x.com/kalkiorionrobot",
+    "https://x.com/oriontaur",
+    "https://x.com/SerendipitousOr/status/2092411015853945303",
+    "https://x.com/0xOrionVega",
+    "https://x.com/Em_Nomadic/status/2127437741612765689"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ORION ROBOTS",
+   "results": [
+    "https://www.linkedin.com/company/orionrobots",
+    "https://www.linkedin.com/company/orionstar",
+    "https://au.linkedin.com/company/orion-robots",
+    "https://cn.linkedin.com/in/lily-q-7145971b9",
+    "https://co.linkedin.com/in/daniel-f-lopez-e",
+    "https://in.linkedin.com/company/orioninnovation",
+    "https://www.linkedin.com/pulse/orionstar-robots-first-global-service-robot-integrate-chatgpt"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ORION ROBOTS",
+   "results": [
+    "https://www.facebook.com/orionrobots/",
+    "https://www.facebook.com/OrionStarEN/",
+    "https://www.facebook.com/orionbattlebot/",
+    "https://www.facebook.com/orionrobot/",
+    "https://www.facebook.com/OrionPrimeBots/posts/a-journey-of-innovation-perseverance-and-teamwork-the-orion-primebots-ais-roboti/1075418575335390/",
+    "https://www.facebook.com/OrionStarRobotics/",
+    "https://www.facebook.com/orionrobots/posts/after-a-session-learning-to-deploy-tiny-visual-processing-models-on-the-esp32-s3/1575598531235259/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/orion_editor",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/orionstar_japan/all",
+    "https://en.orionstar.com/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://jp.orionstar.com/gsjj.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ORION ROBOTS X 投稿",
+   "results": [
+    "https://x.com/OrionX_robotics",
+    "https://x.com/orion_robotics",
+    "https://orionxrobotics.xyz/",
+    "https://orion-x.org/",
+    "https://www.instagram.com/orionrobotics/",
+    "https://en.orionstar.com/",
+    "https://www.orionrobotics.com.au/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

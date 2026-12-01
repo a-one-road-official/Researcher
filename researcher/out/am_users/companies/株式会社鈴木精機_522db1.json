@@ -1,0 +1,640 @@
+{
+ "name": "株式会社鈴木精機",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:19:45.185951+00:00",
+ "official_url": "https://suzukiseiki-vvv.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 鈴木信孝",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒920-0059 石川県金沢市示野町リ-82",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒923-0832 石川県小松市若杉町2-80",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "22名",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先企業",
+    "value": "株式会社小松製作所 コマツ産機株式会社 コマツNTC株式会社 株式会社DNK IMV株式会社 株式会社トランテックス 株式会社なんつね",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属加工、産業機械設備および関連製品の製造",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "各種産業機械設備および関連製品の製造 株式会社鈴木精機（石川県金沢市）",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造はお任せください",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(株)鈴木精機は各種製品の製造を通して、品質と環境...",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造ならお任せください",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社鈴木精機は産業機械設備および関連製品の製造事業を行なっています",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各種産業機械設備および関連製品の製造 株式会社鈴木精機（石川県金沢市）",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造はお任せください",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "(株)鈴木精機は各種製品の製造を通して、品質と環境に優しいものづくりを追求し、顧客満足を向上させ、自然の営みを大切にした循環型社会の実現に貢献します",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の要求と期待を理解し、安定した品質の製品の供給により、顧客満足度の向上を目指す",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種産業機械設備および関連製品の製造 株式会社鈴木精機（石川県金沢市）",
+    "url": "https://suzukiseiki-vvv.com/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造はお任せください",
+    "url": "https://suzukiseiki-vvv.com/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種産業機械設備および関連製品の製造 株式会社鈴木精機（石川県金沢市）",
+    "url": "https://suzukiseiki-vvv.com/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、産業機械設備および関連製品の製造はお任せください",
+    "url": "https://suzukiseiki-vvv.com/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型部品のキャビティ製品部は、加工後に形状を確認しながら丁寧に手仕上げで磨き上げます",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "7台体制で高精度製品の短納期対応を実現します",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種ロボット溶接システムの製造、大型プレス部品の機械加工、産業機械設備（組立設備や溶接治具など）および関連製品の設計・製作",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社鈴木精機｜各種ロボット溶接システム製造、大型プレス部品機械加工｜石川県金沢市",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和41年の創業からの長年の経験で、建設機械製造用の治具や食品機械の加工など、幅広く対応してまいります",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット溶接システムの製造、大型プレス部品機械の加工はお任せください",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1966年創業以来、多分野の各種専用機・産業機械(組立設備、溶接治具など)の設計・製作を行ってきました",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜株式会社鈴木精機｜各種ロボット溶接システム製造、大型プレス部品機械加工｜石川県金沢市",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社鈴木精機｜石川県金沢市の各種ロボット溶接システム製造、大型プレス部品機械加工",
+    "url": "https://suzukiseiki-vvv.com/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "制作事例｜株式会社鈴木精機｜石川県金沢市の各種ロボット溶接システム製造、大型プレス部品機械加工",
+    "url": "https://suzukiseiki-vvv.com/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社鈴木精機 | ダイカスト金型部品・金型入子の高精度加工",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型部品を、",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県西尾市で、自動車向け",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県西尾市で、ダイカスト金型の入子・部品を加工しています",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "を中心に、複雑形状の金型入子加工へ対応します",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県西尾市を拠点に、全国の金型メーカー・商社様からのご相談に対応します",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "で、熱間金型鋼やSKD61改良鋼を加工しています",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "/ Vi50で、曲面や深い形状のある金型部品を加工します",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "を活用し、大きめのダイカスト金型部品も姿勢を変えながら安定して加工します",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型部品のキャビティ製品部は、加工後に形状を確認しながら丁寧に手仕上げで磨き上げます",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "を活用した、ダイカスト金型部品・入子加工への取り組みをご覧いただけます",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木精機は、愛知県西尾市にてダイキャスト金型部品加工を専門に行っております",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたり培った加工技術と品質管理体制により、 高精度な金型部品を安定して供給しております",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度な金型部品を安定して供給しております",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車株式会社（貞宝、上郷、衣浦、田原）",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "各種ロボット溶接システムの製造、大型プレス部品の機械加工、産業機械設備（組立設備や溶接治具など）および関連製品の設計・製作",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "建設機械用の治具から食品機械の加工まで、幅広い分野に対応",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "鈴木精機 代理店 | 鈴木精工 – 試作・少ロット部品・ゴム金型の課題解... — Mar 9, 2026 · 株式会社鈴木精機の設備紹介です。 金属加工、産業機械設備および関連製品の製造のことならお任せください。 平素は当社の製品をご愛顧いただき、誠にありがとうございます。",
+    "url": "https://teologanda.org/鈴木精機-代理店-鈴木精工-試作・少ロット部品・/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社鈴木精機｜各種ロボット溶接システム製造、大型プ...株式会社鈴木精機 | ダイカスト金型部品・金型入子の高精度加工会社概要・会社沿革 | 株式会社鈴木精機株式会社鈴木精機｜各種ロボット溶接システム製造、大型プレス部品機...会社概要 | 精密・複合加工技術による金型・プレス・めっき・成形・組...鈴木精機株式会社 - 会社概要有限会社 鈴木精機｜【川崎/業務用】空調機オーバーホール・熱交換器... — ①事業収益目標の設定と収益管理体制の強化 各期の売上・利益を設定し、事業戦略の策定と展開により達成に努める。 ②顧客満足度の向上 顧客の要求と期待を理解し、安定した品質の製品の供給により、顧客満足度の向上を目指す。 ABOUT US 鈴木精機とは 愛知県西尾市で、ダイカスト金型の入子・部品を加工しています。 材料手配から5軸加工、放電、研削、測定までを組み合わせ、 試作や単",
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木精機 | ダイカスト金型部品・金型入子の高精度加工 — ABOUT US 鈴木精機とは 愛知県西尾市で、ダイカスト金型の入子・部品を加工しています。 材料手配から5軸加工、放電、研削、測定までを組み合わせ、 試作や単品、小ロット・多品種のご依頼を受けています。 会社概要を見る",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・会社沿革 | 株式会社鈴木精機 — 株式会社鈴木精機は、愛知県西尾市にてダイキャスト金型部品加工を専門に行っております。 長年にわたり培った加工技術と品質管理体制により、 高精度な金型部品を安定して供給しております。",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木精機｜各種ロボット溶接システム製造、大型プレス部品機... — Jul 18, 2023 · ご案内 株式会社鈴木精機は産業機械設備および関連製品の製造事業を行なっています。 昭和41年の創業からの長年の経験で、建設機械製造用の治具や食品機械の加工など、幅広く対応してまいります。",
+    "url": "https://suzukiseiki-vvv.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 精密・複合加工技術による金型・プレス・めっき・成形・組...鈴木精機株式会社 - 会社概要有限会社 鈴木精機｜【川崎/業務用】空調機オーバーホール・熱交換器... — 高精度金型を追求し続ける創業80年超の金型メーカーです。信州須坂市を基点として中国は中山、インドネシアはカラワンから高品質なデバイスをグローバルにご提供いたします。高精度部品のトータルコーディネートを当社へお任せください。 鈴木精機株式会社の事業概要 医療用レントゲン装置及びCTスキャンの重要部品の機械加工 その他精密機械加工及組み立て 【有限会社 鈴木精機】神奈川県川崎市を拠点とする業務用空調メンテナンス専門会社です。 オーバーホール、熱交換器洗浄作業、空調機器リニューアル業務を専門とし、豊富な経験と確かな技術力をもとに機器の性能回復や省エネ対策をサポートします。",
+    "url": "https://www.suzukinet.co.jp/ja/company/gaiyo",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社 鈴木精機 — 【有限会社 鈴木精機】神奈川県川崎市を拠点とする業務用空調メンテナンス専門会社です。 オーバーホール、熱交換器洗浄作業、空調機器リニューアル業務を専門とし、豊富な経験と確かな技術力をもとに機器の性能回復や省エネ対策をサポートします。",
+    "url": "https://www.suzuki-seiki.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社鈴木精機｜各種ロボット溶接システム製造、大... — 送信内容を確認し[送信]ボタンをクリックでお問い合わせ完了となります。 下記フォームからのお問い合わせ内容につきましては、確認後に担当者よりご返答いたします。 内容によっては回答を差し上げるまでにお時間をいただく場合がございます。",
+    "url": "https://suzukiseiki-vvv.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社 鈴木精機 有限会社鈴木精機 — 山形県山形市長谷堂にて大型切削加工・機械装置のフレームや土台加工をしております。 企業名：㈲鈴木精機 住所：山形県山形市大字長谷堂4546-2",
+    "url": "https://www.big-advance.site/c/166/1770/contact",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質と形状に合わせて、切削・放電・研削の工程を組み合わせます",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "材料手配から5軸加工、放電、研削、測定までを組み合わせ、 試作や単品、小ロット・多品種のご依頼を受けています",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "この度、株式会社鈴木精機は事業承継問題の解決及び、長期的な経営戦略を模索する中で韓国本社の上場企業である「SEOAM機械工業株式会社」のグループのいち員として新たにスタートすることとなりました",
+    "url": "https://www.suzukiseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Siam Toyota Manufacturing Co., Ltd. （タイ）",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "SEOAM機械工業株式会社が株式会社鈴木精機の株式が90%を取得",
+    "url": "https://www.suzukiseiki.jp/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは、こちらのフォームまたはお電話・LINEにてご連絡ください",
+    "url": "https://www.suzuki-seiki.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "16. お問い合わせ",
+    "url": "https://www.suzuki-seiki.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "開示等のお申出、ご意見、ご質問、苦情のお申出その他個人情報の取扱いに関するお問い合わせは、下記の窓口まで電話にてお願い致します",
+    "url": "https://www.suzuki-seiki.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "地元石川県の基幹産業である建設機械（コマツ向けなど）の製造を、確... Jun 29, 2026 · 鈴木精機さんのような、最先端の測定器や加工機を揃え、採用にも力を入れている地場企業の姿は、まさにこの「両輪の経営」を体現しようとしているトップランナーの形と言えますね。",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "地元石川県の基幹産業である建設機械（コマツ向けなど）の製造を、確かな技術と設備で支えている企業｜徹底節電、もったいないおじさん",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "地元石川県の基幹産業である建設機械（コマツ向けなど）の製造を、確かな技術と設備で支えている企業",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "共有していただいたURLは、石川県金沢市にある",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "1966年（昭和41年）創業の歴史ある企業で、主に以下のような事業を手がけています。",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "各種ロボット溶接システムの製造、大型プレス部品の機械加工、産業機械設備（組立設備や溶接治具など）および関連製品の設計・製作",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "設計から加工、組立、設置までの一貫した製造技術。建設機械用の治具から食品機械の加工まで、幅広い分野に対応。",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "品質マネジメントシステム（ISO9001）および環境マネジメントシステム（ISO14001）を取得。",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブサイト内では、工場の設備紹介や実際の制作事例、求人情報（マシニングセンタや汎用機を使用した金属加工・組立など）が掲載されています。",
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "安田工業株式会社 (YASDA) on X: \"株式会社鈴木精機様にYBM Vi50の1号... 株式会社鈴木精機様にYBM Vi50の1号機を納入させていただきました。 翌日にはなんと！ アルミダイキャスト金型を加工していただいていました👀 https://t.co/9511dz40nL ＃鈴木精機 ＃安田工業 #YASDA",
+    "url": "https://x.com/YASDA_PR/status/1624960187235975168",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://suzukiseiki-vvv.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suzukiseiki-vvv.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suzukiseiki-vvv.com/facility.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suzukiseiki-vvv.com/works.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://teologanda.org/%E9%88%B4%E6%9C%A8%E7%B2%BE%E6%A9%9F-%E4%BB%A3%E7%90%86%E5%BA%97-%E9%88%B4%E6%9C%A8%E7%B2%BE%E5%B7%A5-%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%91%E3%83%AD%E3%83%83%E3%83%88%E9%83%A8%E5%93%81%E3%83%BB/",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z-J0KRBnbb4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.szk-rm.co.jp/maspro.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.suzukiseiki.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzukiseiki.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzuki-seiki.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzuseiki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/YASDA_PR/status/1624960187235975168",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鈴木精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://teologanda.org/鈴木精機-代理店-鈴木精工-試作・少ロット部品・/",
+    "https://www.youtube.com/watch?v=Z-J0KRBnbb4",
+    "https://www.szk-rm.co.jp/maspro.html",
+    "https://www.suzuseiki.com/",
+    "https://ja.nc-net.or.jp/company/63012/",
+    "https://gomu-kinzoku-shisaku.com/",
+    "https://ja.nc-net.or.jp/company/63012/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鈴木精機 会社概要 事業内容",
+   "results": [
+    "https://suzukiseiki-vvv.com/company.html",
+    "https://www.suzukiseiki.jp/",
+    "https://www.suzukiseiki.jp/company/",
+    "https://suzukiseiki-vvv.com/",
+    "https://www.suzukinet.co.jp/ja/company/gaiyo",
+    "https://www.atengineer.com/pr/ssk01/company",
+    "https://www.suzuki-seiki.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鈴木精機 お問い合わせ メール",
+   "results": [
+    "https://www.suzuki-seiki.com/contact",
+    "https://suzukiseiki-vvv.com/contact.html",
+    "https://www.suzuseiki.com/contact/",
+    "https://www.big-advance.site/c/166/1770/contact",
+    "https://www.szk-s.co.jp/cgi-bin/form/",
+    "https://www.szk-s.co.jp/contact_form/contact_form.html",
+    "https://suzuki-seiko.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 鈴木精機",
+   "results": [
+    "https://note.com/hideto_suzaki/n/n341dba78579b",
+    "https://note.com/sugimoto_seiki/n/n0293a424da7c?hl=en",
+    "https://note.com/witty_tern776/n/n79a671cbce8f",
+    "https://note.com/witty_tern776/n/n14fc044a3552",
+    "https://note.com/witty_tern776/n/ne36c44e1fa6a",
+    "https://note.com/witty_tern776/n/n504b8ccbf5c4",
+    "https://note.com/witty_tern776/n/n5c1d2973cb5b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 鈴木精機",
+   "results": [
+    "https://x.com/YASDA_PR/status/1624960187235975168",
+    "https://x.com/suzukikikai",
+    "https://x.com/takara_suzuki",
+    "https://x.com/suzuki_shikojo",
+    "https://x.com/yasudaseiki",
+    "https://x.com/daivax_jp",
+    "https://x.com/KS_1013"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 鈴木精機",
+   "results": [
+    "https://jp.linkedin.com/in/宏-鈴木-5718103b1",
+    "https://jp.linkedin.com/in/幸久-鈴木-594b5b10a",
+    "https://www.linkedin.com/pub/dir/慶/鈴木",
+    "https://www.linkedin.com/pub/dir/秀之/鈴木",
+    "https://br.linkedin.com/in/carlanesi",
+    "https://jp.linkedin.com/in/鈴木-淳一-441b71126",
+    "https://jp.linkedin.com/in/健司-鈴木-68062817b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 鈴木精機",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/suzukikikou/",
+    "https://www.facebook.com/suzukikougyou/",
+    "https://www.facebook.com/Suzukimanufacture/",
+    "https://www.facebook.com/p/鈴木大亮-100016208767365/",
+    "https://www.facebook.com/100063905029405/",
+    "https://www.facebook.com/toshifumi.suzuki.50/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鈴木精機 note 社長",
+   "results": [
+    "https://suzukiseiki-vvv.com/company.html",
+    "https://www.suzukiseiki.jp/company/",
+    "https://www.suzukiseiki.jp/news/business-succession-2025/",
+    "https://www.kawashima-pack.co.jp/news/鈴木精機製作所の株式取得に関するお知らせ/",
+    "https://note.com/suzukishacho/all",
+    "https://note.com/suzukishacho",
+    "https://www.szk-s.co.jp/company/message.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鈴木精機 X 投稿",
+   "results": [
+    "https://www.suzukiseiki.jp/news/",
+    "https://www.suzukiseiki.jp/",
+    "https://x.com/_sz__k",
+    "https://x.com/Szk_Ftb17/status/2127388774531559583",
+    "https://www.suzuseiki.com/news/",
+    "https://search.yahoo.co.jp/realtime/search/鈴木/",
+    "https://www.pixiv.net/artworks/152639808"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

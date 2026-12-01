@@ -1,0 +1,464 @@
+{
+ "name": "SWANCOR ROBOTECH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:12:45.473682+00:00",
+ "official_url": "https://www.swrobotech.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "No. 11, Industry South 6 Road, Nantou City, Nantou County, 540028 Taiwan (Factory)",
+    "url": "https://www.swancor.com/en/contact/info/3",
+    "pass": 3
+   },
+   {
+    "quote": "Aeraxa Aerospace Technology",
+    "url": "https://www.swancor.com/en/contact/info/3",
+    "pass": 3
+   },
+   {
+    "quote": "p/a Plant One Rotterdam B.V., Merseyweg 10, 3197 KG Botlek Rotterdam, Netherlands",
+    "url": "https://www.swancor.com/en/contact/info/3",
+    "pass": 3
+   },
+   {
+    "quote": "UAV / Aerospace Composites | Aeraxa Aerospace",
+    "url": "https://www.swancor.com/en/about/content/3",
+    "pass": 3
+   },
+   {
+    "quote": "Technology Aeraxa provides integrated capabilities in composite design, manufacturing, and system integration, advancing lightweight applications for UAVs, robotics, and high-performance components.",
+    "url": "https://www.swancor.com/en/about/content/3",
+    "pass": 3
+   },
+   {
+    "quote": "Establishment ofAeraxa Aerospace Technology Co., Ltd.",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Technology Aeraxa provides integrated capabilities in composite design, manufacturing, and system integration, advancing lightweight applications for UAVs, robotics, and high-performance components.",
+    "url": "https://www.swancor.com/en/about/content/3",
+    "pass": 3
+   },
+   {
+    "quote": "Awarded the JEC WORLD Product Innovation Award in the Sports and Leisure Sector in France - 【Recyclable Thermosetting Carbon Fiber Composite Bicycle】",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   },
+   {
+    "quote": "Awarded the JEC Innovation Product Award at the China Composites Exhibition - 【Recyclable Resin for Winding Hydrogen Cylinders]",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   },
+   {
+    "quote": "Awarded the 19th Taiwan National Innovation Award - Enterprise Innovation Award in the \"Environmental Science and Energy Application\" category - 【Recyclable Thermosetting Epoxy Resin】",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   },
+   {
+    "quote": "Awarded the Taiwan Chemical Industry Association - Industry Elite Award and Product Innovation Award - 【Recyclable Thermosetting Epoxy Resin]",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   },
+   {
+    "quote": "Offshore wind power-Taiwan’s first offshore wind farm officially started production",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Swancor Advanced Materials Co., Ltd. listed on Sci-Tech innovAtion boaRd",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   },
+   {
+    "quote": "Listed on the Taiwan Stock Exchange Corporation",
+    "url": "https://www.sw-regener.com/about/2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Giselle Chiu - Brand Marketing Director at Swancor Robotech ... Giselle Chiu - Brand Marketing Director at Swancor Robotech ... LinkedIn https://tw.linkedin.com > ...",
+    "url": "https://tw.linkedin.com/in/giselle-chiu-37a6b84b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.swrobotech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swrobotech.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swrobotech.com/stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swrobotech.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/161019handbook.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sinn-japan.jp/product/6033/technology.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC263DK0W4A420C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbiaruhi-group.jp/news/publicity/855",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swancor.com/en/contact/info/3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://servo-robot.com/distributors/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sasc-japan.com/maker.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/ja-jp/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/swancor-holding",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.swancor.com/en/about/content/3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sw-regener.com/about/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DZbdShvEt_W/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962UTa8z7uZBSqK7GN98FrvuCbpLJw0HeEiRDOYyQbboELPlA3U5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialrobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swancor.com/en/about/content/3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E963GzIYypa9_XDI3HKQ6hHfgW4inL6gZW3SbJ35pF83dzm_Zyufx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sw-regener.com/about/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taipeitimes.com/News/biz/archives/2020/11/23/2003747400",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.com/news/00cdccad-3544-4b7e-8105-fb96ccc33e08",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moomoo.com/stock/688585-SH/financials-revenue",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.swancor.com/en/ir/financial/monthly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/in/giselle-chiu-37a6b84b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SWANCOR ROBOTECH 日本 導入",
+   "results": [
+    "https://www.meti.go.jp/policy/mono_info_service/mono/robot/161019handbook.pdf",
+    "https://sinn-japan.jp/product/6033/technology.html",
+    "https://www.nikkei.com/article/DGXZQOUC263DK0W4A420C2000000/",
+    "https://www.sbiaruhi-group.jp/news/publicity/855",
+    "https://www.binzel-abicor.com/JP/jpn/products/robotic-systems/spool-welding-robot-swr/",
+    "https://www.robo-navi.com/document/hb26new.pdf",
+    "http://www.yazawa.co.jp/itemnews/20160628-2",
+    "https://www.anestiwata-corp.com/jp/news/2024-09-04",
+    "https://www.youtube.com/watch?v=8ZLo58Db96w",
+    "https://www.swancor.com/en/news/detail/Swancor-Enters-New-AI-Robotics-Frontier-with-Taiwan-Built-TaiDog"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SWANCOR ROBOTECH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.swancor.com/en/contact/info/3",
+    "https://servo-robot.com/distributors/?lang=ja",
+    "https://www.sasc-japan.com/maker.html",
+    "https://vericut.com/ja-jp/resellers",
+    "https://bbguide.jp/shop/",
+    "https://www.westech.co.jp/agency/index.html",
+    "https://www.edtc.com/ja/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%8A%E3%82%88%E3%81%B3%E5%96%B6%E6%A5%AD%E6%8B%85%E5%BD%93%E8%80%85/",
+    "https://swh-owners.jp/index.php",
+    "https://www.aokitech.co.jp/company_network_sales_agencies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SWANCOR ROBOTECH Japan",
+   "results": [
+    "https://www.linkedin.com/company/swancor-holding",
+    "https://www.swancor.com/en/about/content/3",
+    "https://www.sw-regener.com/about/2",
+    "https://www.instagram.com/p/DZbdShvEt_W/",
+    "https://www.digitimes.com/news/a20260330PD218/swancor-subsidiary-industrial-robot-adoption.html",
+    "https://www.youtube.com/watch?v=6dmyYiCX9W8",
+    "https://www.compositesworld.com/news/swancor-partners-with-siemens-gamesa-rwe-for-large-scale-recyclableblade-implementation",
+    "https://tw.linkedin.com/company/swancor-holding",
+    "https://www.swancor.com/en/news/detail/Swancor-Enters-New-AI-Robotics-Frontier-with-Taiwan-Built-TaiDog",
+    "https://www.linkedin.com/posts/swancor-holding_swancor-taiibot-intelligentrobotics-activity-7365926000263634945-0gJr"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SWANCOR ROBOTECH manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962UTa8z7uZBSqK7GN98FrvuCbpLJw0HeEiRDOYyQbboELPlA3U5",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.swancor.com/en/about/content/3",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E963GzIYypa9_XDI3HKQ6hHfgW4inL6gZW3SbJ35pF83dzm_Zyufx",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://markforged.com/resources/case-studies",
+    "https://www.skillsoft.com/customer-stories",
+    "https://www.sw-regener.com/file/output/1126/VE-Case-History_20250311.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SWANCOR ROBOTECH white label OR reseller OR partner program",
+   "results": [
+    "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "https://webinone.com/reseller-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.sw-regener.com/about/2",
+    "https://www.swancor.com/en/about/content/3",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E960TiRYs4bHLN_FRW0SM3Plk5QNe8rVmEz1jZoxe4e8_GHh3wjwx",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://simvoly.com/website-reseller"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SWANCOR ROBOTECH founded funding employees revenue",
+   "results": [
+    "https://www.taipeitimes.com/News/biz/archives/2020/11/23/2003747400",
+    "https://finance.biggo.com/news/00cdccad-3544-4b7e-8105-fb96ccc33e08",
+    "https://www.moomoo.com/stock/688585-SH/financials-revenue",
+    "https://www.swancor.com/en/ir/financial/monthly",
+    "https://bullfincher.io/",
+    "https://www.therobotreport.com/2016-best-year-ever-for-funding-robotics-startup-companies/",
+    "https://www.sourcery.vc/p/breaking-senra-raises-65m-series",
+    "https://multiples.vc/private-comps/robco",
+    "https://www.rob.co/resources/news/press/robco-series-c",
+    "https://www.robothub.app/en/companies/swancor"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com SWANCOR ROBOTECH",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/hirokimiyano",
+    "https://note.com/sudotadashi/n/nb36f20365fab",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SWANCOR ROBOTECH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com SWANCOR ROBOTECH",
+   "results": [
+    "https://tw.linkedin.com/company/swancor-holding",
+    "https://tw.linkedin.com/in/giselle-chiu-37a6b84b",
+    "https://tw.linkedin.com/in/tzu-ching-wen",
+    "https://cn.linkedin.com/company/swancor-holding",
+    "https://www.linkedin.com/pub/dir/%E9%BA%9F/%E4%BD%95/tw-0-%E5%8F%B0%E7%81%A3",
+    "https://www.linkedin.com/pub/dir/Giselle/Chiu",
+    "https://www.linkedin.com/pub/dir/Andie/Chen",
+    "https://tw.linkedin.com/in/peter-wu-260a22aa",
+    "https://www.linkedin.com/in/cody-chan"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com SWANCOR ROBOTECH",
+   "results": [
+    "https://www.facebook.com/wealthxsecurities/posts/%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81-one-humanoid-x-uh-%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-humanoid-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%9A%E0%B8%A7%E0%B8%87%E0%B8%88%E0%B8%A3-%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B9%88%E0%B9%8D%E0%B8%B2-%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A2/122147984799127451/",
+    "https://www.facebook.com/100091460487554/posts/%E0%A4%B0%E0%A5%8B%E0%A4%AC%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%AC%E0%A4%B9%E0%A5%82-%E0%A4%95%E0%A4%BE-%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%B5/938059865919354/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "SWANCOR ROBOTECH note 社長",
+   "results": [
+    "https://www.instagram.com/p/DZbdShvEt_W/",
+    "https://note.com/otl_sr/all",
+    "https://united.jp/ir/note/20251021_hayakawa.html",
+    "https://note.com/otl_sr/n/n12e47d04c03d",
+    "https://en.robotech-log.com/news_1/1794279930650902528.html",
+    "https://wts.com/global/publishing-article/20230515-mergers-acquisitions-newsletter-2-2023~publishing-article?document%5B____pimcore_cache_item__%5D=document_422&search%5Bterm%5D=robocon+japan",
+    "https://note.com/sawahotaru",
+    "https://note.com/otl_sr",
+    "https://note.com/sintech",
+    "https://twincn.com/item.aspx?no=60631478"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SWANCOR ROBOTECH X 投稿",
+   "results": [
+    "https://x.com/RobotechNews",
+    "https://robotech.com/",
+    "https://www.robotechx.com/",
+    "https://www.facebook.com/robotech/",
+    "https://www.facebook.com/robotech/videos/video-the-2026-sdcc-robotech-panel/1097991539227930/",
+    "https://www.sw-regener.com/about/2",
+    "https://www.facebook.com/robotech/videos/the-full-2026-wondercon-robotech-panel-video80s-anime-toys/936186175974052/",
+    "https://www.compositesworld.com/news/swancor-partners-with-siemens-gamesa-rwe-for-large-scale-recyclableblade-implementation",
+    "https://www.swancor.com/en/about/content/3",
+    "https://x.com/RobotechX"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

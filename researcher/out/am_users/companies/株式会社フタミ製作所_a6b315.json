@@ -1,0 +1,374 @@
+{
+ "name": "株式会社フタミ製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:03:33.481397+00:00",
+ "official_url": "http://www.futami-ss.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "加工・技術紹介 - 試作の開発・相談なら 株式会社 フタミ製作所 — 加工・技術紹介 - 試作の開発・相談なら 株式会社 フタミ製作所 株式会社 フタミ製作所 https://www.futami-ss.jp > technology",
+    "url": "https://www.futami-ss.jp/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 試作の開発・相談なら 株式会社 フタミ製作所 — お問い合わせ - 試作の開発・相談なら 株式会社 フタミ製作所 株式会社 フタミ製作所 https://www.futami-ss.jp > contact",
+    "url": "https://www.futami-ss.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フタミ製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 フタミ製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/7250/",
+    "pass": 3
+   },
+   {
+    "quote": "フタミ製作所 | 企業 情報 | イプロスものづくり — フタミ製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロホン、音響機器機器関連、試作関連の 事業 紹介 — マイクロホン、音響機器機器関連、試作関連の 事業 紹介 株式会社 フタミ製作所 https://www.futami-ss.co.jp > business",
+    "url": "https://www.futami-ss.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 フタミ製作所 - 品川区中小企業支援サイト — 株式 会社 フタミ製作所 - 品川区中小企業支援サイト 品川区中小企業支援サイト https://www.mics.city.shinagawa.tokyo.jp > cgi-bin > detail",
+    "url": "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/758",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フタミ製作所 （東京都）の 会社概要 ・役員 | Compalyze — 株式会社 フタミ製作所 （東京都）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/8010701008861",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フタミ製作所 | 導入事例 | 「Kairos3」 — 株式会社 フタミ製作所 | 導入事例 | 「Kairos3」 kairosmarketing.net https://www.kairosmarketing.net > 導入事例 > 業態 > BtoB",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "当社には、大手の音響メーカーが新しい製品を企画するときに製造の依頼がきます",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   },
+   {
+    "quote": "新しい製品の企画がないかをお伺いして、何かあれば仕事を依頼してもらえるような関係づくりをしていました",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   },
+   {
+    "quote": "私たちのような製造業は価格が決まった製品を扱っているのでなく、お客さまからの依頼内容に合わせたサービスを提供しています",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "マイクロホン・試作・部品加工ならフタミ製作所",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "創業50年にわたり、精密機器部品、医療用機器部品、通信機器部品(主にマイクロホン開発・組立)の試作から量産まで幅広い分野の製造に携わっており、技術とアイディアを顧客先に提供させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作部品、試作金型の設計・製造",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業50年にわたり、精密機器部品、医療用機器部品、通信機器部品(主にマイクロホン開発・組立)の試作から量産まで幅広い分野の製造に携わっており、技術とアイディアを顧客先に提供させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作部品、試作金型の設計・製造",
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メルマガを見たお客さまからすぐにお問い合わせがきて、２件の受注に繋がりました",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   },
+   {
+    "quote": "担当者の業務を軽減しながら、メール反応率が1.5倍、通話率が約2倍に",
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "フタミ製作所 (@23seisakujo) - Facebook フタミ製作所 (@23seisakujo) - Facebook Facebook https://www.facebook.com > ... > Brand > Games/toys",
+    "url": "https://www.facebook.com/23seisakujo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.futami-ss.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.futami-ss.jp/technology/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.futami-ss.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fact-link.com/mem_content.php?pl=jp&mem=00003089&page=00021202",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/7250/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2056856/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.futami-ss.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sb-futami-aj.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/23seisakujo/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フタミ製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.futami-ss.jp/technology/",
+    "https://www.futami-ss.jp/contact/",
+    "https://www.fact-link.com/mem_content.php?pl=jp&mem=00003089&page=00021202",
+    "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.fact-link.com/mem_content.php?pl=jp&mem=00003089&page=00013610",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mdfujimaki.com/archives/3767",
+    "https://www.futami-ss.co.jp/",
+    "http://futami-gear.co.jp/lot/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フタミ製作所 会社概要 事業内容",
+   "results": [
+    "https://metoree.com/companies/7250/",
+    "https://mono.ipros.com/company/detail/2056856/",
+    "https://www.futami-ss.co.jp/business/",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/758",
+    "https://compalyze.co.jp/company/8010701008861",
+    "https://sb-futami-aj.co.jp/company/outline/",
+    "https://eigyo-mfg.com/service/navi/company/4TFzcqxdYnX5",
+    "https://factorysearch.jp/interview/futamiseisakusyo",
+    "https://salesnow.jp/db/companies/jcbjdfr590kynt6yb",
+    "https://www.futami-ss.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "フタミ製作所 お問い合わせ メール",
+   "results": [
+    "https://www.futami-ss.jp/contact/",
+    "https://sb-futami-aj.co.jp/contact/",
+    "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "http://futami-gear.co.jp/inquiry/index.html",
+    "https://futamisupply.co.jp/smarts/index/5/",
+    "https://mono.ipros.com/company/detail/2056856/",
+    "https://metoree.com/companies/7250/",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/758",
+    "https://www.futawa-flange.com/contact",
+    "https://www.futami-ss.co.jp/sp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com フタミ製作所",
+   "results": [
+    "https://note.com/oath_inside/n/n1c30a002a0b6",
+    "https://note.com/mazurenkojapan/n/n82578f5336fc?hl=en",
+    "https://note.com/kanoda_note/n/n414f56d50553",
+    "https://note.com/elmosuke/n/n562d8392093c",
+    "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "https://note.com/good_gnu448/n/n657dc89405f8",
+    "https://note.com/sssssaya/n/n3db8f08d4da6",
+    "https://note.com/tag/%E3%81%93%E3%81%9D%E3%81%B0%E3%82%86%E3%81%84",
+    "https://note.com/pta_ryo/n/nea09db312e7a"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com フタミ製作所",
+   "results": [
+    "https://x.com/panamaru2/status/2048306975222772095",
+    "https://x.com/panamaru2/status/2069394907744399836",
+    "https://x.com/3upplement",
+    "https://x.com/progdence_hr/with_replies",
+    "https://x.com/xol_oykt",
+    "https://x.com/POTLUCKYAESU",
+    "https://x.com/Junya_1983ngsk/with_replies",
+    "https://x.com/syobon055",
+    "https://x.com/Raul_mogul",
+    "https://x.com/tami1anko"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com フタミ製作所",
+   "results": [
+    "https://jp.linkedin.com/in/shigeyuki-futami-016476196",
+    "https://www.linkedin.com/pub/dir/Yoshimoto/+",
+    "https://www.linkedin.com/pub/dir/%E3%82%8A/%E3%81%BF",
+    "https://jp.linkedin.com/pub/dir/Katsuko/+/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Katsuko/+/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/in/koichiro-yoshino-74a69a201",
+    "https://jp.linkedin.com/pub/dir/Hidetomo/+/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/in/xiaosong-wu-9ab395134",
+    "https://jp.linkedin.com/in/kaito-fujii-147135171"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com フタミ製作所",
+   "results": [
+    "https://www.facebook.com/23seisakujo/",
+    "https://www.facebook.com/100069877224877/posts/%E5%B9%B4%E6%9C%AB%E3%81%AE%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC%E4%B8%8B%E5%9C%B0%E7%A5%AD%E5%AE%8C%E4%BA%86-%E9%89%84%E9%AA%A8%E9%89%84%E9%AA%A8%E9%B3%B6-%E9%8D%9B%E6%B2%BB/455518250120745/",
+    "https://www.facebook.com/100081173628306/posts/%E3%81%86%E3%81%A1%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AB%E6%96%B0%E3%81%97%E3%81%84%E4%BB%B2%E9%96%93%E3%81%8C%E3%81%AF%E3%81%84%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%9Ekato-mr-130ri%EF%B8%8Ex%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AA%E3%82%AC%E3%83%BC%E3%81%A7%E3%81%84%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AF%E4%BB%8A%E3%81%BE%E3%81%A7%E3%81%A8%E4%B8%80%E7%B7%92%E3%81%A7%E3%81%99%E3%81%8C%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%B8%8E%E3%83%90%E3%83%B3%E3%83%91%E3%83%BC%E3%81%A8%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0/392686717546375/",
+    "https://www.facebook.com/61553920845731/posts/%E5%90%8C%E3%81%98%E4%BB%95%E4%BA%8B%E7%B5%82%E3%82%8F%E3%82%8A%E3%81%A7%E3%82%82-%E9%87%91%E6%9B%9C%E6%97%A5%E3%81%AE%E5%B8%B0%E3%82%8A%E9%81%93%E3%81%A3%E3%81%A6-%E3%81%AA%E3%82%93%E3%81%A8%E3%81%AA%E3%81%8F%E8%B6%B3%E5%8F%96%E3%82%8A%E3%81%8C%E8%BB%BD%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E6%98%8E%E6%97%A5%E3%81%AF%E4%BC%91%E3%81%BF-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%BA%E3%82%82-%E6%98%8E%E6%97%A5%E3%82%82%E4%BB%95%E4%BA%8B%E3%82%84-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%BA%E3%82%82-%E4%B8%80%E9%80%B1%E9%96%93%E3%81%AE%E5%8C%BA%E5%88%87%E3%82%8A%E3%81%8C%E8%A6%8B%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7/122290174406130694/",
+    "https://www.facebook.com/100090991070894/posts/%E6%9D%B1%E4%BA%AC%E3%81%AE%E9%81%93%E3%81%AF%E6%80%96%E3%81%84-%E3%81%A9%E3%81%93%E3%81%8B%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-%E6%9D%B1%E8%A5%BF%E5%8D%97%E5%8C%97%E3%82%82%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-google%E3%83%9E%E3%83%83%E3%83%97%E9%A0%BC%E3%81%BF-%E3%81%99%E3%81%90%E3%81%AB%E3%83%90%E3%82%A4%E3%83%B3-%E3%81%A8%E3%81%8B%E8%A8%80%E3%81%84%E3%81%AA%E3%81%8C%E3%82%89%E3%83%AB%E3%83%BC%E3%83%88%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E7%AC%91-%E5%BC%8A%E7%A4%BE%E5%BE%93%E6%A5%AD%E5%93%A1%E4%B8%80%E5%90%8C-%E6%9D%B1%E4%BA%AC%E3%81%AB%E3%81%AF%E4%BD%8F%E3%81%BF%E3%81%9F%E3%81%8F%E3%81%AA/1104100469299645/",
+    "https://www.facebook.com/SakuraiSeisaku/posts/jimtof2026%E3%81%AF%E6%98%8E%E6%97%A5%E3%81%BE%E3%81%A7%E6%A1%9C%E4%BA%95%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AF%E5%8D%974%E3%83%9B%E3%83%BC%E3%83%ABadditive-manufacturing-zone%E3%81%AB%E3%82%82%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%93%E3%81%A1%E3%82%89%E3%81%A7%E3%81%AF3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A7%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%9F%E5%A4%9A%E8%BB%B8/1397663055688101/",
+    "https://www.facebook.com/100069674822522/posts/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC-%E5%8B%9F%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%99%E7%B5%8C%E9%A8%93%E4%B8%8D%E5%95%8F-%E5%85%A5%E7%A4%BE%E5%BE%8C%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E8%B3%87%E6%A0%BC%E3%81%AE%E5%8F%96%E5%BE%97%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%BE%E3%81%99%E4%BB%95%E4%BA%8B%E5%86%85%E5%AE%B9%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E4%BD%9C%E6%A5%AD%E9%87%8D%E9%87%8F%E7%89%A9%E3%81%AE%E5%90%8A%E3%82%8A%E8%BE%BC%E3%81%BF%E6%89%B1%E3%81%86%E8%B3%87%E6%9D%90%E9%89%84%E7%AD%8B%E9%89%84%E9%AA%A8%E9%9B%BB%E6%9F%B1%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E7%A9%BA%E8%AA%BF%E6%A9%9F%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A/907370748262078/",
+    "https://www.facebook.com/100066892536540/photos/2449157251996591/",
+    "https://www.facebook.com/100064165923341/photos/370113968470798/",
+    "https://www.facebook.com/23futami/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フタミ製作所 note 社長",
+   "results": [
+    "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "https://factorysearch.jp/interview/futamiseisakusyo",
+    "https://www.mics.city.shinagawa.tokyo.jp/cgi-bin/recruit.php/1/detail/758",
+    "https://metoree.com/companies/7250/",
+    "https://mono.ipros.com/company/detail/2056856/",
+    "https://www.futami-ss.jp/news/?p=6",
+    "https://en-hyouban.com/company/10009260450/",
+    "https://note.com/factory_lab_jp/archives",
+    "https://eigyo-mfg.com/service/navi/company/4TFzcqxdYnX5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フタミ製作所 X 投稿",
+   "results": [
+    "https://www.kairosmarketing.net/kairos3/showcase/futami-ss",
+    "https://x.com/fujitsulabs/photo",
+    "https://news.nicovideo.jp/watch/nw11362523",
+    "https://sb-futami-aj.co.jp/",
+    "https://www.facebook.com/23seisakujo/",
+    "https://www.instagram.com/sb.futami.aj/",
+    "https://www.reddit.com/r/fujix/comments/bupr28/fujifilm_film_simulation_video_comparison_picture/?tl=ja",
+    "https://x.com/FujifilmJP_PR",
+    "https://www.futami-ss.co.jp/",
+    "https://www.futami-ss.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

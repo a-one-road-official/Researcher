@@ -1,0 +1,241 @@
+{
+ "name": "サイポート株式会社 Drone Port UAV Academy",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T12:36:21.543512+00:00",
+ "official_url": "https://www.cyport.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "Aichi/Naka-ku, Nagoya-shi/8th Floor, 56 Building, 2-8-14 Kamimaezu",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "Our domestically produced drones can be customized, and we will deliver them with sensors, cameras, and other components tailored to your needs.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "*The content will be the same on both days, so please choose the day that works best for you.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "If you are at all interested, please contact Yamauchi.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Apply: Please email Yamauchi.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "Aichi/ Naka-ku, Nagoya-shi/ 8th Floor, 56 Building, 2-8-14 Kamimaezu",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please feel free to contact us with your requests.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "If you are at all interested, please contact Yamauchi.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Apply: Please email Yamauchi.",
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cyport.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2104433/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2104433/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2104433/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://droneport-uav.com/?page_id=872",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サイポート Drone Port UAV Academy 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2104433/",
+    "https://www.cyport.co.jp/",
+    "https://mono.ipros.com/en/company/detail/2104433/",
+    "https://www.ipros.com/company/detail/2104433/category/",
+    "https://www.cyport.co.jp/business/school/",
+    "http://cyport.jp/droneservice/",
+    "https://drone-navigator.com/school/drone-port-uav-academy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サイポート Drone Port UAV Academy 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "サイポート Drone Port UAV Academy お問い合わせ メール",
+   "results": [
+    "https://www.cyport.co.jp/business/school/",
+    "https://mono.ipros.com/company/detail/2104433/",
+    "https://droneport-uav.com/?page_id=872",
+    "https://drone-navigator.com/school/drone-port-uav-academy",
+    "https://mono.ipros.com/en/company/detail/2104433/",
+    "https://www.ipros.com/en/company/detail/2104433/",
+    "https://www.cyport.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サイポート Drone Port UAV Academy",
+   "results": [
+    "https://note.com/uav_academy/",
+    "https://note.com/uav_academy/all",
+    "https://note.com/uav_academy/n/ndf3caa763ea0",
+    "https://note.com/uav_academy/n/n0bc2adf99308",
+    "https://note.com/asolab932/n/n3e3d5976732d?hl=en",
+    "https://note.com/uav_academy/n/ndf3caa763ea0?hl=en",
+    "https://note.com/skypeak_drone/n/n53747440c43b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サイポート Drone Port UAV Academy",
+   "results": [
+    "https://x.com/DroneUAV_School",
+    "https://x.com/AcademyUAV",
+    "https://x.com/DroneUAV_School/status/1731962159540879681",
+    "https://x.com/droneacademyin",
+    "https://x.com/UAVAcademyUK",
+    "https://x.com/CUAVAcademy",
+    "https://x.com/Safe_Drone"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サイポート Drone Port UAV Academy",
+   "results": [
+    "https://my.linkedin.com/company/drone-academy-asia",
+    "https://www.linkedin.com/company/asiadronetechnicalacademy",
+    "https://www.linkedin.com/posts/uav-drone-academy_the-new-uav-drone-academy-website-activity-7526401625326936064-zbkx",
+    "https://in.linkedin.com/company/maavandroneacademy",
+    "https://in.linkedin.com/in/tara-uav-academy-349751362",
+    "https://uk.linkedin.com/in/baileyandrew",
+    "https://sg.linkedin.com/company/drone-flying-academy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サイポート Drone Port UAV Academy",
+   "results": [
+    "https://www.facebook.com/uavdroneacademy/",
+    "https://www.facebook.com/DroneAcademyCom/",
+    "https://www.facebook.com/uavacademy/",
+    "https://www.facebook.com/Jun.Nakanishi/",
+    "https://www.facebook.com/Jun.Nakanishi/posts/japan-drone-2022にて所属する講習管理団体の一員として弊社開発製品の一部を展示させていただきました弊社展示ブースに来訪頂いいた皆様本当にありがとう/3201443136763170/",
+    "https://www.facebook.com/soardacademy/",
+    "https://www.facebook.com/groups/UAVAcademy/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サイポート Drone Port UAV Academy note 社長",
+   "results": [
+    "https://www.cyport.co.jp/",
+    "https://www.cyport.co.jp/company/",
+    "https://coeteco.jp/drone-school/schools/cyport/reviews",
+    "https://coeteco.jp/drone-school/schools/cyport/reviews/2GD5PZDK89",
+    "https://mono.ipros.com/company/detail/2104433/",
+    "https://drone-navigator.com/school/drone-port-uav-academy",
+    "https://www.instagram.com/p/DfO_RT0jwXK/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サイポート Drone Port UAV Academy X 投稿",
+   "results": [
+    "https://x.com/DroneUAV_School",
+    "https://x.com/DroneUAV_School/status/1731962159540879681",
+    "https://coeteco.jp/drone-school/schools/cyport/reviews/2GD5PZDK89",
+    "https://www.cyport.co.jp/news/detail/20230704131216/",
+    "https://coeteco.jp/drone-school/schools/cyport/reviews",
+    "https://coeteco.jp/drone-school/schools/cyport",
+    "https://drone-navigator.com/school/drone-port-uav-academy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

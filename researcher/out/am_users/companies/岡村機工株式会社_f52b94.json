@@ -1,0 +1,594 @@
+{
+ "name": "岡村機工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:27:44.475018+00:00",
+ "official_url": "https://www.okamura-kiko.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "材質は鉄・ステンレスはもちろんのこと、アルミ・真鍮にも対応しています",
+    "url": "https://www.okamura-kiko.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "複雑な形状の加⼯品に⽇々チャレンジしており、社内にて専⽤⾦型（仮型）や治具の製作・溶接・組⽴を⾏い、⽇々変化していくお客様のニーズに柔軟に対応しています",
+    "url": "https://www.okamura-kiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "徐行誘導ロボット/GR-020（メンテナンスのみ）",
+    "url": "https://www.okamura-kiko.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 9001 認証取得、 ベンダーロボット（EG-6013AR）導入",
+    "url": "https://www.okamura-kiko.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "薄板精密板金加工、金型",
+    "url": "https://www.okamura-kiko.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "分析機械部品 / 車両電装品の筐体 / 電気器具部品 / 建築電設用金具 / その他板金部品 / プレス金型",
+    "url": "https://www.okamura-kiko.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "EG-6013AR(ベンダーロボット)",
+    "url": "https://www.okamura-kiko.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "①CAD/CAM ②溶接 ③組立、ブレーキ、プレス作業 ④NCオペレータ ⑤金型製作",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面から金型設計を行い、プレスで使用する金型を製 作する業務です",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "・CADによる設計、マシニングセンターやワイヤーカットによる厚板の加工、金型の組み 付け等を社内で一貫して行います",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "普通自動車免許（ATのみ可）、経験者および資格所持者優遇",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "加工に必要な金型がなく、製品データがあれば2次元のどのような複雑な形状でも加工する事ができます",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品毎に加工の基本情報を記載したり、金型を選定したり、材料情報に合った製品割り付けをしています",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、金型の加工順序も私が決めるので間違いの無いように気を付けています",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "さて弊社では、通常使用していない金型を垂井工場（旧本社）にて保管しております",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "しかしながら垂井工場にて保管させて頂いている、お客様の預かり金型は全てを関ケ原",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "つきましては、以下に該当する金型につきまして弊社での預かりを再度ご検討頂きたいと",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "１． 過去３年以上ご注文の無い製品に使用される金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "またその内、今後３か月間ご注文予定の無い製品に使用される金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "２． 金型預かり料を頂いていない金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３． これまでメンテナンスのご依頼無く、プレス加工に支障がある金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "４． 弊社営業担当より、個別にご相談する金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※上記１．～３．に該当する金型の内、本紙送付後３か月間お取引が全く無く、",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ご連絡も無いお客様の金型は弊社にて処分させて頂きます",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "​ファイバーレーザ複合加工機導入（LS2512HL+FG2512TL） / CAMPATH-G4A（複合機CAM）導入",
+    "url": "https://www.okamura-kiko.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.okamura-kiko.com",
+    "url": "https://www.okamura-kiko.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "CAMPATH-G4A",
+    "url": "https://www.okamura-kiko.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "①CAD/CAM ②溶接 ③組立、ブレーキ、プレス作業 ④NCオペレータ ⑤金型製作",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "CADCAM担当（2018年入社）",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "A: CAD/CAMは、お客様からいただいた２D（平面）の図面やデータを３D（立体）にするための下準備をする部署です",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "okamura-k@cobaltsupport.info",
+    "url": "http://www.okamurakk.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "加工プログラムの作成、板金展開 / 製品図面から加工に必要な展開図面を作成します",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面から金型設計を行い、プレスで使用する金型を製 作する業務です",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "そして社内の製品マスターが約150000点もあり種類の多さに驚きました",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "発注作業は、”製品に付いて納品されるもの”が多くあり、作業指示書を使って発注をします",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "加工に必要な金型がなく、製品データがあれば2次元のどのような複雑な形状でも加工する事ができます",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品を作り出す、一番最初を担っています",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品毎に加工の基本情報を記載したり、金型を選定したり、材料情報に合った製品割り付けをしています",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "板状の材料の中で、〇の製品を２個、△の製品を１０個、、、というように様々な形の製品データをプログラム上で割り付けていきます",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "１枚の材料の中にパズルのように製品を詰めていくので、パズル好きな方には合っているかもしれません",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "３つの大きな機械で加工された製品が集まってくるので、溜まってしまう心配がありました",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "しかし先輩方と共同作業のなか的確な指導があり、積み重なっていた製品は見る見るうちに減っていったことが印象的でした",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "１． 過去３年以上ご注文の無い製品に使用される金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "またその内、今後３か月間ご注文予定の無い製品に使用される金型",
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "A: お客様から「こんな試作図面なんだけど出来る？」と1番に岡村機工の山田に相談してもらえるようにしたいです",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "A: 電話・メールの対応、来客対応、受注処理、発注作業、進捗予定入力、伝票処理、自社便の配送ルート作成等、事務作業を行う部署です",
+    "url": "https://www.okamura-kiko.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "貴社ののメールアドレス、連絡先、お問い合わせ内容を入力して頂き送信を、お願い致します",
+    "url": "http://www.okamurakk.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "全ての内容に入力して「お問い合わせ詳細」にて簡単な職歴をお知らせ下さ い",
+    "url": "http://www.okamurakk.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "岡村機工株式会社 | ホーム — 精度の出しにくい複雑な加工や薄板の加工を最も得意としています。材質は鉄・ステンレスはもちろんのこと、アルミ・真鍮にも対応しています。異材へのスポット溶接や50mm以上の深絞りなど何でも柔軟に対応します。",
+    "url": "https://www.okamura-kiko.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 岡村機工株式会社 — プレス金型サンプル オリジナル商品 自社製のオリジナル製品です。 お手入れいらずの造花付きプランターと周辺金具。 プランターから丸鉢、周辺金具まで取り揃えております。 ソーラー信号機 読書箱 徐行誘導ロボット/GR-020（メンテナンスのみ）",
+    "url": "https://www.okamura-kiko.com/product",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工の製品・サービス一覧｜イプロスものづくり — Jun 22, 2023 · 製品形状から、プレス金型を設計します。 専用のCADCAMソフトウェアで 高度な金型設計ができ、かつ加工データ作成までを合理化しています。 御社仕様の金型、当社でプレスを打たせていただく金型、試作で1回しか 使用しない仮型、何でもご相談下さい。",
+    "url": "https://mono.ipros.com/company/detail/2078629/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 岡村機工株式会社 — 岡村機工のお問い合わせページです。 御見積依頼、ご要望、その他お問い合わせなどございましたら、このフォームもしくは、メールおよびお電話にて直接お問い合わせ下さい。",
+    "url": "https://www.okamura-kiko.com/contactus",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 岡村機工のページへようこそ — 弊社へのお問い合わせ 貴社ののメールアドレス、連絡先、お問い合わせ内容を入力して頂き送信を、お願い致します。 採用情報の場合 全ての内容に入力して「お問い合わせ詳細」にて簡単な職歴をお知らせ下さ い。 折返し面談の日程を御連絡致します。",
+    "url": "http://www.okamurakk.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Satoshi Kawai - 作業者 at 岡村機工（株） | LinkedIn 作業者 at 岡村機工（株） · 職歴: 岡村機工（株） · 場所: 可児。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでSatoshi Kawaiさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/satoshi-kawai-53b2731a6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "岡村機工株式会社 - Facebook岡村機工 - Facebook岡村機工 - Facebook岡村機工 - Facebook岡村機工 - Facebook岡村機工株式会社 - Facebook岡村機工 | Facebook Aug 26, 2024 · 岡村機工株式会社. 11 followers · 6 were here. 薄板精密板⾦加⼯、プレス⾦型製作を承ります。 社内にて専⽤⾦型（仮型）や治具の製作・溶接・組⽴を⾏い、⽇々変化するお客様のニーズに柔軟に対応しています。 Posts 岡村機工 Oct 9 岡村機工 Feb 16, 2024 · 岡村機工 Oct 18, 2023 岡村機工 Oct 17, 2023 +5 岡村機工 Sep 2, 2023 · Nông Văn Hưng and Hiroyuki Gokan 2 岡村機工 Sep 2, 2023 ... 岡村機工 ",
+    "url": "https://www.facebook.com/okamurakiko/",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工 - Facebook Posts 岡村機工 Oct 9 岡村機工 Feb 16, 2024 · 岡村機工 Oct 18, 2023 岡村機工 Oct 17, 2023 +5 岡村機工 Sep 2, 2023 · Nông Văn Hưng and Hiroyuki Gokan 2 岡村機工 Sep 2, 2023 ...",
+    "url": "https://www.facebook.com/100063716761183/",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工 - Facebook 岡村機工",
+    "url": "https://www.facebook.com/岡村機工-390674660962247/",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工 - Facebook 岡村機工. 10 likes. 建設機械の修理 販売",
+    "url": "https://www.facebook.com/people/岡村機工/100063716761183/",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工株式会社 - いよいよ明日で弊社は 1年の期を終えます。 今か... Sep 29, 2020 · いよいよ明日で弊社は 1年の期を終えます。 今から振り返れば 新社長になってから いろいろあった1年でした 来期もどうぞよろしく お願いいたします。 ＃岡村機工 ＃68期終了 ＃新社長2年生",
+    "url": "https://www.facebook.com/okamurakiko/posts/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370356597705145/",
+    "pass": 3
+   },
+   {
+    "quote": "岡村機工株式会社 - いよいよ明日で弊社は 1年の期を終えます。 今か... Sep 29, 2020 · いよいよ明日で弊社は 1年の期を終えます。 今から振り返れば 新社長になってから いろいろあった1年でした 来期もどうぞよろしく お願いいたします。 ＃岡村機工 ＃68期終了 ＃新社長2年生",
+    "url": "https://www.facebook.com/okamurakiko/photos/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370355907705214/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "岡村機工株式会社 (@9ksP9cpIAh8l2pZ) / Twitter Feb 3, 2020 · Joined February 2020 18 Following 13 Followers 岡村機工株式会社 @9ksP9cpIAh8l2pZ · Oct 13, 2022",
+    "url": "https://twitter.com/9ksP9cpIAh8l2pZ",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.okamura-kiko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okamura-kiko.com/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okamura-kiko.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okamura-kiko.com/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okamura-kiko.com/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.okamura-kiko.com/_files/ugd/40e603_90d785e521454eeab629ebe71a5bf2be.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://c154d512-6ecd-4afa-9db0-3fe838be2c12.filesusr.com/ugd/c6be63_d990526f0afd4dbfb4194b42019af276.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/20cad9_7fe78e86dd5a416da7bfe9d0a79a5b90~mv2.jpg/v1/fit/w_380,h_284,q_90,enc_avif,quality_auto/20cad9_7fe78e86dd5a416da7bfe9d0a79a5b90~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/20cad9_70ccabde5197402db778e847a1e6de0c~mv2.jpg/v1/fit/w_480,h_362,q_90,enc_avif,quality_auto/20cad9_70ccabde5197402db778e847a1e6de0c~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/20cad9_45961dd5844744219c69ea0476b44809~mv2.jpg/v1/fit/w_480,h_362,q_90,enc_avif,quality_auto/20cad9_45961dd5844744219c69ea0476b44809~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okamurakoki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.okamurakk.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/satoshi-kawai-53b2731a6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okamurakiko/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063716761183/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/岡村機工-390674660962247/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/岡村機工/100063716761183/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okamurakiko/posts/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370356597705145/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okamurakiko/photos/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370355907705214/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://twitter.com/9ksP9cpIAh8l2pZ",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岡村機工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.okamura-kiko.com/",
+    "https://www.okamura-kiko.com/product",
+    "https://morpha.co.jp/work/precision/",
+    "https://mono.ipros.com/company/detail/2078629/category/",
+    "https://www.ohmura-kk.co.jp/",
+    "https://okamurakoki.com/",
+    "https://okamurakoki.com/process/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岡村機工 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岡村機工 お問い合わせ メール",
+   "results": [
+    "https://www.okamura-kiko.com/contactus",
+    "https://okamurakoki.com/contact/",
+    "http://www.okamurakk.com/contact.html",
+    "https://www.okamura.co.jp/inquiry/corporate/",
+    "https://okamurakoumuten.net/お問い合わせ/",
+    "https://www.okamura-kiko.com/",
+    "https://okamuraseiki.com/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岡村機工",
+   "results": [
+    "https://note.com/okapro",
+    "https://note.com/okapro/all",
+    "https://note.com/",
+    "https://note.com/okapro/n/nf6f42bf67ae3",
+    "https://note.com/okapro/n/nf14e74fac3e5",
+    "https://tales.note.com/orange2036/w89qogo2lbyyi/episodes/ej6jl2s8q7yvq",
+    "https://tales.note.com/nikkin4691/wslre0zb5unsv"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岡村機工",
+   "results": [
+    "https://x.com/",
+    "https://x.com/okamura_golf",
+    "https://x.com/okamuraJP",
+    "https://x.com/okamura_corp",
+    "https://x.com/OkayOkam",
+    "https://x.com/okamurakenkoh",
+    "https://x.com/pompompompig"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岡村機工",
+   "results": [
+    "https://jp.linkedin.com/in/satoshi-kawai-53b2731a6",
+    "https://www.linkedin.com/pub/dir/Satoshi/Kawai",
+    "https://jp.linkedin.com/in/智明-岡村-41815614/en",
+    "https://www.linkedin.com/in/ericakolari",
+    "https://in.linkedin.com/in/hiroshi-okamura-315b2a23a/ja",
+    "https://fr.linkedin.com/in/guillaume-piqueras",
+    "https://tw.linkedin.com/in/arch-huang"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 岡村機工",
+   "results": [
+    "https://www.facebook.com/okamurakiko/",
+    "https://www.facebook.com/100063716761183/",
+    "https://www.facebook.com/岡村機工-390674660962247/",
+    "https://www.facebook.com/people/岡村機工/100063716761183/",
+    "https://www.facebook.com/people/岡村機工/100042035463107/",
+    "https://www.facebook.com/岡村機工株式会社-259978047466886/",
+    "https://www.facebook.com/100063716761183/posts/766458558821363/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岡村機工 note 社長",
+   "results": [
+    "https://www.okamura-kiko.com/",
+    "https://www.facebook.com/okamurakiko/posts/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370356597705145/",
+    "https://www.facebook.com/okamurakiko/photos/いよいよ明日で弊社は1年の期を終えます今から振り返れば新社長になってからいろいろあった1年でした来期もどうぞよろしくお願いいたします岡村機工68期終了新社長2年/370355907705214/",
+    "https://www.okamura-kiko.com/company",
+    "https://gifukeikyo.org/myplan2024upload/company_upload/1678150427.pdf",
+    "https://gifukeikyo.org/upfiles/humanandmanage/1664941175F.pdf",
+    "https://note.com/buturyushinjidai/n/nc6c0bdec8102"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岡村機工 X 投稿",
+   "results": [
+    "https://www.okamura-kiko.com/",
+    "https://twitter.com/9ksP9cpIAh8l2pZ",
+    "https://www.youtube.com/channel/UCsTvOY0bx_Y5NOyjmMmHbyA",
+    "https://x.com/naoki_okamura76/status/2126315413835514367",
+    "https://x.com/w_okamura_staff/status/2097263689485410773",
+    "https://x.com/asahiruyoruco",
+    "https://x.com/sano_kiko/status/2127591855491780672"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部11頁・検索9回）"
+ }
+}

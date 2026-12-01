@@ -1,0 +1,493 @@
+{
+ "name": "株式会社インパル",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T12:04:13.622453+00:00",
+ "official_url": "http://www.impal.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "2.環境に配慮した事業推進",
+    "value": "技術的・経済的に可能な限り、自然生態系、地域環境及び地球環境の保全に配慮した活動を推進する。",
+    "url": "https://impal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "計測／制御システムの設計製作 応力ひずみ、振動、温度など各種計測の立案からデータ処理 計測ソフトウェアの作成",
+    "url": "https://impal.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "滝川　昇",
+    "url": "https://impal.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "■本社－－－－－－－－－【2025 ７／１移転】 〒226-0017 神奈川県横浜市緑区新治町666-5 ▼アクセス▼ JR横浜線 十日市場駅より徒歩 14 分（駐車場あり） JR横浜線 中山駅よりバス 【文字説明版】 弊社までの道順は こちら",
+    "url": "https://impal.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要 お取引先(順不同)",
+    "value": "㈱共和電業 ㈱東芝 ㈱衝撃工学研究所 富士電機㈱ TIPS(IHI・東芝パワーシステム㈱) ナブテスコ㈱ 宇宙航空研究開発機構(JAXA) 日揮㈱ 大同特殊鋼㈱",
+    "url": "https://impal.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社インパル | 各種計測の計画から実施、適切なひずみゲージの選定、材料試験の治具製作から校正試験まで幅広く対応いたします",
+    "url": "https://impal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "概要 ボルトの締め付け時の応力管理が簡単に行えます ご指定のボルトに2mmの孔をあけ、ゲージを埋め込みます ご指定の張力まで、実際に荷重をかけ実荷重校正を行います 荷重校正用の治具も設計製作いたします 仕様 ボルト ご指 […]",
+    "url": "https://impal.co.jp/category/mesurement/",
+    "pass": 1
+   },
+   {
+    "quote": "概要 各種テストピースの引張試験 ご指定の位置にひずみゲージを貼ります 動ひずみ計、A/D変換、パソコン入力 ［時間-荷重］［変位-荷重］［ひずみ-ひずみ曲線］をグラフ化します 較正用治具も設計製作いたします 仕様 荷重 […]",
+    "url": "https://impal.co.jp/category/mesurement/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "休業日にいただきましたお問い合わせにつきましては、通常営業日に順次ご対応いたします",
+    "url": "https://impal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2023年12月29日（金）～2024年1月8日（月） 本サイト・お電話・メール等でのお問い合わせにつきましては、2024年1月9日(火)より順次 […]",
+    "url": "https://impal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インパルへのお問い合わせは、以下からお願いいたします",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   },
+   {
+    "quote": "このたびは、弊社の製品・サービスにお問い合わせいただきありがとうございます",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   },
+   {
+    "quote": "ご質問の内容によっては、メールの返信にお時間をいただく場合や、ご回答できない場合がありますが予めご了承ください",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームからの調査依頼、商品・サービスの売り込み等には回答致しかねる場合もありますので予めご了承ください",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   },
+   {
+    "quote": "(コンピュータお問い合わせの場合はすべてご記入下さい）",
+    "url": "https://impul.co.jp/company/lib/pdf/impul_inquiry_seet.pdf",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2027年度 TEAM IMPUL",
+    "url": "https://www.impul.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2027 年度TEAM IMPUL モータースポーツ活動についてのお知らせ",
+    "url": "https://www.impul.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日産神奈川販売(株)とTEAM IMPULは未来の子どもたちを応援しています",
+    "url": "https://www.impul.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "IMPUL、TEAM IMPULの求人情報を更新しました",
+    "url": "https://www.impul.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社インパル — 会社概要 - 株式会社インパル 株式会社インパル https://impal.co.jp > company",
+    "url": "https://impal.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "インパル | 企業 情報 - イプロス — インパル | 企業 情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > ゼネコン・サブコン",
+    "url": "https://www.ipros.com/company/detail/2070753/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 インパル （神奈川県）の 会社概要 ・役員 | Compalyze — 株式会社 インパル （神奈川県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/2020001016693",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ハンドボールウェアのImpal（インパル） — お問い合わせ - ハンドボールウェアのImpal（インパル） impal-sportsinlife.com https://impal-sportsinlife.com > contact",
+    "url": "https://impal-sportsinlife.com/contact?srsltid=AY6E960JlqbULBV9a_SRvDngXwykmber6fGkNortE6_-cFTh_z6ORdHN",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品によっては、お客様のお車の車体番号をお伺いする場合がございます",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   },
+   {
+    "quote": "このたびは、弊社の製品・サービスにお問い合わせいただきありがとうございます",
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "インパル と日産車〜最初からカッコいいの作れよ - note インパル と日産車〜最初からカッコいいの作れよ - note note https://note.com > デザイン > デザイン全般",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "インパルと日産車〜最初からカッコいいの作れよ〜｜ラッキーチャック",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "インパルと日産車〜最初からカッコいいの作れよ〜",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "日本一速い男は星野一義。ホシノインパルについて今日は書くよ。",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "ツルシではカッコ悪くて乗れない日産車がインパルのエアロパーツを付けると格段にカッコよくなる。インパル630Rなんてダウンタウン浜ちゃんが乗ってた名車だ。",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "そもそも日産車のデザインがダサ過ぎたのがおかしい。フルモデルチェンジした新車がダサくてインパルが早々にエアロをリリース、2年後のマイナーチェンジでインパルエアロっぽい純正車がデビューしたりする。最初からかっこいいの出せよ日産！",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "インフィニティQ45がこのパターン。デカい高級車なのにサニーの派生車プレセアみたいなグリルレスのフロントデザインにしてしまった。これでは威圧感や高級感が無いという時にインパルが後付けフロントグリルを発売して大ヒットした。",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "その後日産はほぼ同じクルマのプレジデントにグリルを付けてQ45のマイナーチェンジ時もグリルを付けた。センスねぇなぁ。",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   },
+   {
+    "quote": "なんなら日産のデザインチームがインパルの監修受けるとか、そのままインパルでデザインしてる人が開発に関われとか思ったもん。今の日産のグタグタを見てると意思決定の遅さがひどくてカッコ悪いまんまのクルマがリリースされてたのが分かる。",
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "インパル さん/Next インパル 走R9/2/17 (@skylinejapan_44) / X インパル さん/Next インパル 走R9/2/17 (@skylinejapan_44) / X X https://x.com > skylinejapan_44",
+    "url": "https://x.com/skylinejapan_44",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://impal.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://impal.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://impal.co.jp/category/mesurement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://impal.co.jp/information/info-20/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://impal.co.jp/wp/wp-content/uploads/2021/07/company_210730-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jinnai.org/injectionmolding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://impul.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://impal.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.impul.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.impul.co.jp/contact/INQUIRY.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.impul.co.jp/company/support.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://impul.co.jp/company/lib/pdf/impul_inquiry_seet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/lucky_chuck/n/na33908628605",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/skylinejapan_44",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "インパル 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.jinnai.org/injectionmolding/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E6%A8%B9%E8%84%82%E6%88%90%E5%9E%8B%E5%93%81/",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://www.ipros.com/cg1/成形/小ロット/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "インパル 会社概要 事業内容",
+   "results": [
+    "http://impul.co.jp/company/",
+    "https://impal.co.jp/company/",
+    "https://www.impul.co.jp/",
+    "https://www.ipros.com/company/detail/2070753/",
+    "https://compalyze.co.jp/company/2020001016693",
+    "https://www.impul-store.com/view/company",
+    "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%B7%E3%83%8E%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB",
+    "http://www.impul.co.jp/products-index/",
+    "https://superformula.net/sf3/team/24709/",
+    "https://impul.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "インパル お問い合わせ メール",
+   "results": [
+    "https://www.impul.co.jp/contact/INQUIRY.php",
+    "https://www.impul.co.jp/company/support.php",
+    "https://impul.co.jp/company/lib/pdf/impul_inquiry_seet.pdf",
+    "https://impal-sportsinlife.com/contact?srsltid=AY6E960JlqbULBV9a_SRvDngXwykmber6fGkNortE6_-cFTh_z6ORdHN",
+    "https://impul-members.com/ct/contacts/",
+    "https://impal.co.jp/contact/",
+    "https://x.com/IMPUL_official",
+    "https://www.impul.co.jp/",
+    "http://www.impul.co.jp/products-index/",
+    "https://impal-sportsinlife.com/contact"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com インパル",
+   "results": [
+    "https://note.com/sfzero/n/n34c12a80651a",
+    "https://note.com/lucky_chuck/n/na33908628605",
+    "https://note.com/yamaping_rr_/n/n2f8ced948a4b",
+    "https://note.com/zfjapan/n/nf580a8f5af5c",
+    "https://note.com/d1takeru/n/nc13c356882cd",
+    "https://note.com/apexevolution/n/nd13febbcd325",
+    "https://note.com/car_barn/n/n4af1f2b19a87",
+    "https://note.com/mp426b/n/ne86521f400e4",
+    "https://note.com/grazio2004/n/n43c047c30f8c?hl=en",
+    "https://money.note.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com インパル",
+   "results": [
+    "https://x.com/IMPUL_official",
+    "https://x.com/ENEX_TEAMIMPUL",
+    "https://x.com/skylinejapan_44",
+    "https://x.com/IMPUL_official/reposts",
+    "https://x.com/IMPUL_official/status/2117891333847453902",
+    "https://x.com/IMPUL_official/status/2119445590157541465",
+    "https://x.com/KazukiHoshino/status/1611269197555961856",
+    "https://x.com/IMPUL_official/status/2118213862239662450",
+    "https://x.com/IMPUL_official/status/595805126180352000",
+    "https://x.com/impal747"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com インパル",
+   "results": [
+    "https://www.linkedin.com/in/nicole-impal-5a8007163",
+    "https://www.linkedin.com/in/mare-impal-b42696241",
+    "https://in.linkedin.com/in/kiran-impal-b56660133",
+    "https://in.linkedin.com/in/amol-impal-102966a1",
+    "https://in.linkedin.com/company/india-motor-parts-and-accessories-ltd",
+    "https://be.linkedin.com/in/bertrand-baguette-b6a6a9a6",
+    "https://www.linkedin.com/company/river-woodcraft",
+    "https://uk.linkedin.com/in/zak-o-sullivan-b4b014227",
+    "https://www.linkedin.com/in/walat-soro-9abb7095",
+    "https://www.linkedin.com/login/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com インパル",
+   "results": [
+    "https://www.facebook.com/IMPUL.official/",
+    "https://www.facebook.com/clubimpulcrowd/",
+    "https://www.facebook.com/IMPULThailand/",
+    "https://www.facebook.com/HOSHINOIMPUL/",
+    "https://www.facebook.com/p/IMPAL-61557700260923/",
+    "https://www.facebook.com/pages/%E3%83%9B%E3%82%B7%E3%83%8E%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB/832181896979813",
+    "https://www.facebook.com/groups/242658989258452/posts/2906273006230357/",
+    "https://www.facebook.com/ronnie.quintarelli/posts/12%E5%8F%B7%E8%BB%8A-team-impul%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E6%94%B9%E3%82%81%E3%81%A6%E3%83%AC%E3%83%BC%E3%82%B91%E5%84%AA%E5%8B%9D%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E6%9C%AC%E5%BD%93%E3%81%AB%E6%84%9F%E5%8B%95%E7%9A%84%E3%81%AA%E6%98%A0%E5%83%8F%E3%81%A7%E3%81%99-rd3-race-super-gt-ancora-una/10233762243811707/",
+    "https://www.facebook.com/AUTOSPORTweb/posts/%E3%83%9B%E3%82%B7%E3%83%8E%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB%E6%96%B0%E5%9E%8B%E3%83%AB%E3%83%BC%E3%82%AF%E3%82%B9%E3%81%A8%E3%82%BB%E3%83%AC%E3%83%8A%E7%94%A8impul%E3%82%A8%E3%82%A2%E3%83%AD%E3%83%91%E3%83%BC%E3%83%84%E3%82%92%E6%96%B0%E9%96%8B%E7%99%BA10%E6%9C%8826%E6%97%A5%E7%99%BA%E5%A3%B2-%E3%82%BB%E3%83%AC%E3%83%8A-%E3%83%AB%E3%83%BC%E3%82%AF%E3%82%B9-impul-nissan/1805874904872200/",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "インパル note 社長",
+   "results": [
+    "https://www.impul.co.jp/products/model/E12_NOTE.html",
+    "https://impul.co.jp/about/History.php",
+    "https://web.motormagazine.co.jp/_ct/17807807",
+    "https://note.com/grazio2004/n/n43c047c30f8c?hl=en",
+    "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%B7%E3%83%8E%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB",
+    "https://note.com/zfjapan/n/nf580a8f5af5c",
+    "https://www.youtube.com/watch?v=qLvDmUl-rQ8",
+    "https://www.impul.co.jp/garage/J_note.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "インパル X 投稿",
+   "results": [
+    "https://x.com/IMPUL_official",
+    "https://www.impul.co.jp/",
+    "https://impul.co.jp/team/",
+    "https://www.impul-store.com/",
+    "https://www.facebook.com/clubimpulcrowd/",
+    "https://www.instagram.com/p/C0AxUiRvmGO/",
+    "https://x.com/IMPUL_official/status/2119445590157541465",
+    "https://www.impul.co.jp/contact/INQUIRY.php",
+    "https://x.com/impal747",
+    "https://x.com/IMPUL650S"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部11頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部11頁・検索9回）"
+ }
+}

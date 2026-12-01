@@ -1,0 +1,1388 @@
+{
+ "name": "Droppoint",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:34:19.858233+00:00",
+ "official_url": "https://www.droppoint.com.au/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$79,000",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Suite 3, Level 2, Enterprise 1, UOW Innovation Campus, Squires Way, North Wollongong, NSW 2500, AU",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2003",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Combining an established inventory network with proprietary in-field materials orchestration software",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Know precisely where it is",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Orchestrate movements to meet project deadlines and service SLAs. Proactively reroute, expedite, or escalate to ensure no delays.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We dynamically position inventory near the technician or job – with 24/7 access and pre-8am availability – at over 1000 active Droppoint locations across Australia and New Zealand, with the flexibility and contacts to activate more locations, when and where required.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Managed Freight covers day-to-day point-to-point freight for service teams. We coordinate couriers, manage bookings and track deliveries, providing one point of accountability. It works standalone or alongside our JIT network.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Just-in-Time Project Logistics",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "In complex projects, even small delays can cause major setbacks. Missed delivery windows leave equipment idle and crews waiting. Droppoint provides structured, just-in-time logistics that ensure critical materials arrive exactly when and where they’re needed.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "How We Keep Projects on Track",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We manage the end-to-end movement of original equipment and large consignments, coordinating vendors, docks, staging zones, and sites. Deliveries are aligned with installation windows, crane bookings, and workforce schedules, reducing uncertainty, admin burden, and last-minute freight issues.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects complete faster, crews stay productive, and costly downtime is avoided. With parts available before 8AM when required, SLAs are met, cash is freed from operations, and service outcomes and brand reputation are strengthened.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Free up working capital by reducing excess inventory. Improve cost control through tighter purchasing, replenishment, and stock discipline.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time intelligence and performance insight for leadership. Integrates with your ERP to align inventory, service, and finance data to improve decision-making.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "SLA Performance and Enterprise Risk Reduction",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Lift SLA compliance through faster, more reliable parts availability. Reduce enterprise risk by cutting technician kilometres travelled and associated vehicle costs, improving safety exposure, emissions, and operational resilience.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides real-time data to optimise costs, drive performance, and keep every part moving.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Backing our technology is a dedicated team committed to delivering best-in-class service and support, from initial order to the last-mile delivery and beyond. We place parts, deliver project materials, manage pickups, coordinate handovers; whatever your field teams need, we get it there.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Running the most productive field workforces with Droppoint",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Droppoint has helped various customers hit new levels of efficiency by streamlining their processes via MOS and our scalable network of drop-off and pick-up locations.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians delivering pre-8:00am next day",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We have seen improvements in delivery efficiency, with greater flexibility and more delivery options. Our internal teams and customers are now happier with the reliability of the Droppoint service.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve seen significant improvements in turnaround times for our technicians, fewer delays, and improved visibility over parts movement. This has translated into reduced operational costs, smoother workflows, and happier teams and customers.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellihub partnered with Droppoint to boost inventory visibility, improve scanning by 10%, cut depot stock by 30%, & add 2-3 extra jobs per tech weekly - Find out how.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-8 am Next Day Delivery",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "As a print production and technology company, Konica Minolta services a huge range of machines with business-critical SLAs across Australia. Konica Minolta is one of Droppoints earliest service adopters, having worked with Droppoint to support them since the early 2000's.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ever wondered what onboarding is like with Droppoint? We sat down with one of our newer clients, Tennant Company Australia to find out exactly how easy it was to start using Droppoint.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Furthermore, the accuracy and honesty provided by Droppoint in their ongoing performance reports and operational insights has provided Linde total confidence that they are a partner dedicated to optimising Linde’s performance, resolving problems at speed and unlocking new opportunities.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Working with Droppoint has been a great experience, The team has always delivered on the requirements we give them. They come back with solutions that just work. I think that’s because they have more flexibility as a boutique business. This proved that they’re the right partners with reliable, secure, and cost-effective services.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "”Droppoint has been great for the business - it’s given us a lot more efficiency and autonomy in relation to collecting our parts. When we do have a challenge - Droppoint is there to support us and provide solutions, rather than extra problems which we have had with other logistics companies.”",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Pre-8am delivery improved customer satisfaction for CDK Stone",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "You pay a premium for a good service, and it's a good service. Having machines down costs us a lot more than having Droppoint manage the parts delivery for us, so it's a very worthwhile service. Droppoint has filled an important gap and it runs very smoothly.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For over 25 years, Derek has navigated diverse industries with a strategic approach, including Insurance, Telecommunications, Media, Tourism Tech, Healthcare, and Logistics.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Derek’s experience across ASX and private equity-backed businesses has honed his ability to adapt and lead through complex transformations and periods of expansion. He has developed a unique blend of financial governance expertise, coupled with experience in transformative customer, financial, and operational programs—using data to solve complex business challenges.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Holding a BA in Accounting and Information Systems, an MBA in Marketing, and a CPA designation, Derek focuses on financial management and transformative growth.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Andrew leads the company’s operational strategy and execution across service delivery, logistics, warehousing, transport, and partner networks. He is passionate about customer focus, clear accountability, and empowering teams to perform at their best. He is recognised for his people-first leadership style and commitment to operational clarity.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Cindy leads Droppoint’s growth strategy, overseeing sales leadership and customer engagement to drive sustainable revenue and market expansion. With more than 15 years’ experience guiding large sales teams across complex organisations, she brings strong expertise in building capability, lifting performance, and translating strategy into clear, measurable outcomes.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Matt has over 25 years’ experience in Operations and Supply Chain Management. Having started in a fast-moving consumer goods (FMCG) environment in the UK, Matt focused on purchasing, production planning, and logistics in a short shelf-life category.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "General Manager Product & Technology",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Shane brings over 20 years’ experience working in the product and technology space across key public sector industries including utilities, healthcare, aged care, and corrections. Shane worked on the introduction of smart meters for clients including Sydney Water and Jemena, providing real-time insights into water usage to tackle issues like leak detection and smart water management.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As Head of People & Culture, Matt leads all aspects of the HR function. He takes a relationship-first approach, seeking to build genuine connections across the business. He believes these relationships are foundational to shaping culture and supporting positive change.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "With a background as a generalist and a hands-on style, Matt often works outside the typical HR remit. This gives him a real understanding of what people experience day-to-day and helps him make decisions that are grounded, practical, and relevant.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "He is passionate about making Droppoint a great place to work, building a values-led team that supports one another and takes pride in the work they do.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-8 am Next Day Delivery",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Scanning Compliance improved",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Intellihub partnered with Droppoint to boost inventory visibility, improve scanning by 10%, cut depot stock by 30%, & add 2-3 extra jobs per tech weekly - Find out how.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Intellihub has been at the forefront of the Smart Meter rollout taking Australia by storm. To facilitate the rollout, Intellihub engaged Field Service Providers (FSPs) across Australia to perform customer installations. To meet customer order requirements, Intellihub distributed inventory into the FSPs supply chain.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "This approach presented various issues:Multiple FSP’s with different distribution network and overlapping warehouses in the same geographic are",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "FSP behaviour on over ordering and lack of robust scanning system and process.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "These challenges highlighted a need for Intellihub to find a partner who was Always On to improve inventory management and last mile deliveries. Empowering Intellihub and the FSP's to focus their attention on installation and customer success, while Droppoint gets the right part, to the right place, at the right time.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Droppoint collaborated closely with key stakeholders and developed a comprehensive inventory management system tailored to each FSP's unique needs. This included:​",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic Inventory Hubs: Using historical and predictive analysis, Droppoint pinpointed optimal locations for inventory collection, ensuring easy access for technicians whilst minimising retrieval time.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable Replenishment: Droppoint leveraged transport time data to guarantee technicians always had the necessary stock, preventing delays and maximising productivity, supporting a lean stock holding model.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Customised Configurations: Each inventory location was configured to FSP specifications, including dedicated areas for returns, refurbishment, and disposal. Security was prioritised with two-factor authentication, ensuring only authorised personnel could access materials.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-End Visibility: Our layered platform provides complete transparency across the entire supply chain, from dispatch to installation. This gives Intellihub real-time insights into inventory consumption and lifecycle, enabling data-driven decisions for continuous improvement.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "\"The Droppoint solution allows technician inventory collection near their home location or job site, increasing their jobs per week and greater ease of processing.\"",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Stuart Sproull - GM of Supply Chain & Procurement",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Added an extra 2-3 jobs per technician per week increasing productivity and technician Utilisation",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Scanning Compliance improved +10%",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-8 am Next Day Delivery",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "As a print production and technology company, Konica Minolta services a huge range of machines with business-critical SLAs across Australia. Konica Minolta is one of Droppoints earliest service adopters, having worked with Droppoint to support them since the early 2000's.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Konica Minolta is a complex and long-standing customer ofDroppoint, in fact, one of our foundational customers – since mid 2000’s. As a print production and technology company, Konica Minolta services a huge range of machines with business-critical SLA’s across Australia.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "MOS connects your ERP, warehouse, and field operations into a single, unified system.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians receiving deliveries in-night",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians delivering next business day",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians delivering pre-8:00am next day",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve seen significant improvements in turnaround times for our technicians, fewer delays, and improved visibility over parts movement. This has translated into reduced operational costs, smoother workflows, and happier teams and customers.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "This approach presented various issues:Multiple FSP’s with different distribution network and overlapping warehouses in the same geographic are",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Multiple FSP’s with different distribution network and overlapping warehouses in the same geographic area",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic Inventory Hubs: Using historical and predictive analysis, Droppoint pinpointed optimal locations for inventory collection, ensuring easy access for technicians whilst minimising retrieval time.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable Replenishment: Droppoint leveraged transport time data to guarantee technicians always had the necessary stock, preventing delays and maximising productivity, supporting a lean stock holding model.",
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Some of Konica Minolta’s SLA’s include same day fixes in under four hours for their customers who rely on functional equipment to run their businesses. Droppoint is there to make sure Konica Minolta’s technicians have the right parts on hand to get print production up and running for Konica Minolta’s customers.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“We require a premium service partner to make sure our spare parts get out to the required locations and technicians pre-8 am. Droppoint makes that happen”. - Bashir Mourad",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"It’s business critical that we have the parts at the right time for technicians to be able to make those fixes.\" - Bashir Mourad",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"Anything that’s urgent goes with Droppoint – we specifically use air freight and road express as well as the pre-8 am delivery service into the technicians’ locations.\" - Bashire Mourad",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Using Droppoint, Konica Minolta can integrate Droppoint’sMOS system with their Freight Management System and ERP – it ties into the existing systems and processes and gives us a complete view of inventory in forward stocking locations to get parts to technicians quickly and efficiently from their closest forward stocking location.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Konica Minolta are one of Droppoint’s longest partners. They were an early adopter and saw huge benefit from implementing Droppoint spare parts network for technicians.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "With a solution that effectively manages their last mile delivery and gets parts to technicians to meet very tight and business criticalSLA’s, Konica Minolta have utilised Droppoint as a valuable partner for over a decade, and regularly come to Droppoint for growth solutions as they continue to meet clients needs across the country.",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"Droppoint are known across the industry as the experts in this space. There is no one else out there that specialises in the same waythat Droppoint does – in managing the process of getting spare parts to technicians out in the field.\"",
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians receiving deliveries in-night",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Managing high levels of van stock inventory for technicians",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to Droppoint’s implementation, technicians would collect van stock from branch locations or shed locations for regional technicians.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Deliveries were mostly being sent from branch to branch meaning there was a lot of unproductive time for technicians driving back and forth to collect stock from their local branch location.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Delivery to Droppoint locations means technicians have what they need when they need it.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "“We were trialling Droppoint in New SouthWales, Queensland, and Victoria, but after using Droppoint for two weeks we rolled it out across the rest of the country, it was just so easy and there was an immediate benefit to our technicians. We’ve had really good feedback from the team.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Tennant have traditionally used big carriers to support parts deliveries at branches which their technicians would then need to go and collect.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "The tracking and management of parts with next day delivery has been a huge help to technicians keeping par levels of parts in their vans.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "It has also been a big positive for more regionally based technicians who are able to easily monitor necessary parts deliveries into their local shed or Droppoint locations. This helps keep parts stocked and consumables on par for the national network, something that had previously been a pain point for Tennant.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/optimising-field-service-operations-for-ricoh",
+    "pass": 1
+   },
+   {
+    "quote": "Full integration with warehouse management and dispatch process systems.",
+    "url": "https://www.droppoint.com.au/case-study/optimising-field-service-operations-for-ricoh",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/how-linde-boosted-performance-and-optimised-costs-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Excess travel times for field service technicians.",
+    "url": "https://www.droppoint.com.au/case-study/how-linde-boosted-performance-and-optimised-costs-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Technicians delivering pre-8:00am next day",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Service Technicians with 70% using Droppoint",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Steve is responsible for a large remit at TKE including inventory, returns, procurement, sourcing and repair. With a business model that involves critical infrastructure and tight SLAs for clients including nursing homes and hospitals, TK Elevators needed the flexibility to allow their technicians to change jobs based on urgent requirements.",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Managing technicians time and productivity.",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "This service delivers parts before 8:00am into a Droppoint locations next to job sites. With re-routing of technicians due to urgent requirements (such as a breakdown of an emergency lift), having parts available and having the technicians notified was a game changer for technician productivity.",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "“The Beauty of Droppoint is that it doesn’t matter what diversion or critical changes in routine our technicians have, they are able to pick up the part at their leisure near their site location - it doesn’t matter if they get called away - the part will still be there - you’re not dealing with re-organising delivery if collection windows are missed”.",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "There are also issues that require emergency re-routing of technicians like someone trapped in an elevator. This requires critical parts availability.",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Number of Technicians",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "CDK Stone are stone manufacturing specialists who run machinery servicing for their customers. They require parts to be delivered across the country.",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "CDK send 40 parts through the network per month, but are in the process of automating their technicians vehicle stock levels through Droppoints’ Material Orchestration System (MOS) so their parts required will be increasing.",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "Parts were taking 3-5 days from the centralised Melbourne warehouse to reach service engineers in the field.",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "Case study with Lenovo Infrastructure Solutions Group",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ensuring smooth and timely delivery of solutinos to customers and technicians across the",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case study with Tennant Co. Australia",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "35 Service Technicians",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "benefit to our technicians. We’ve had really good feedback from the team.",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to Droppoint’s implementation, technicians",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "shed locations for regional technicians.",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "unproductive time for technicians driving back",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Delivery to Droppoint locations means technicians have",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "stock inventory for technicians",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "technicians would then need to go and collect.",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The tracking and management of parts with next day delivery has been a huge help to technicians",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "It has also been a big positive for more regionally based technicians who are able to easily monitor",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In complex projects, even small delays can cause major setbacks. Missed delivery windows leave equipment idle and crews waiting. Droppoint provides structured, just-in-time logistics that ensure critical materials arrive exactly when and where they’re needed.",
+    "url": "https://www.droppoint.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve been sponsoring the mighty Illawarra Hawks for the last three years, and couldn’t have been happier when they clinched the NBL Championship last year – what a fairytale finish!",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Cindy leads Droppoint’s growth strategy, overseeing sales leadership and customer engagement to drive sustainable revenue and market expansion. With more than 15 years’ experience guiding large sales teams across complex organisations, she brings strong expertise in building capability, lifting performance, and translating strategy into clear, measurable outcomes.",
+    "url": "https://www.droppoint.com.au/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“We had issues with not knowing where parts were and spending time chasing it up was a waste of time. We had account managers with our carrier partners, but they couldn’t give us the information we needed. I’m still waiting on feedback for a part that went missing over a year ago.”",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "Tennant have traditionally used big carriers to support parts deliveries at branches which their technicians would then need to go and collect.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "If parts went missing or didn’t arrive as expected the process of escalating this with the carrier partner often lead to frustration, with delays hearing back, delays in understanding where the delivery had gone and delays in getting critical information to find the part.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "We had issues with not knowing where parts were and spending time chasing it up was a waste of time. We had account managers with our carrier partners, but they couldn’t give us the information we needed. I’m still waiting on feedback for a part that went missing over a year ago.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "We’vegot a lot of confidence that the system is doing its job, we know when partsare going to arrive and when they are going to be collected by the technician.",
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "“The best success for us is probably Sydney - for example a technician that is handling theWestern part of Sydney, doesn’t have to fight through Sydney traffic to get to Alexandria when he’s got a shut down lift at Blacktown hospital. They confidently know the parts going to be there.”",
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "pass": 1
+   },
+   {
+    "quote": "As CDK engineers work in such diverse locations the parts weren't getting to site quick enough to meet client Service Level Agreements, and there was no clear oversight for arrival times from traditional courier and freight services.",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "Improved fix times based on the availability to get parts quicker and book jobs based on parts arrivals.",
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "pass": 1
+   },
+   {
+    "quote": "the right solution to meet the need for standard carrier services in fast-paced",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "inconsistent deliveries by carrier services and existing systems designed for B2C deliveries. They",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "needed the flexibility that traditional carriers struggle to offer.",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "suitable carriers and delivery service partners who could meet the requirements and work within",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "initiate a quick return. Additionally, the system automatically arranges the most appropriate carrier",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "managers with our carrier partners, but they couldn’t give us the",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Tennant have traditionally used big carriers to",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "If parts went missing or didn’t arrive as expected,",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the process of escalating this with the carrier",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "time. We had account managers with our carrier partners, but they couldn’t give us the information",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "know when parts are going to arrive and when they are going to be",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Droppoint Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Droppoint",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Droppoint?",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Droppoint generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Droppoint have?",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "La piattaforma per i Servizi di Pagamento | DropPoint | DropPoint — La migliore piattaforma di servizi digitali per il retail DropPoint è la piattaforma digitale web-based di A-Tono dedicata al mondo retail: Poste Private, Tabacchi, Edicole, Cartolibrerie, negozi di Elettronica e altre categorie commerciali. Tramite DropPoint, gli esercenti affiliati possono erogare ai cittadini i Servizi di Pagam",
+    "url": "https://www.drop-point.store/",
+    "pass": 3
+   },
+   {
+    "quote": "Drop point - Wikipedia — Drop point is a style of knife blade that slopes on the spine of the blade from the handle of the knife to the tip of the blade. This allows the spine of the blade (where the blade is thicker, and thus stronger) to continue forward to the tip of the blade.",
+    "url": "https://en.wikipedia.org/wiki/Drop_point",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint Delivery (@droppoint.ja) • Instagram photos and videos — 1,342 Followers, 973 Following, 1 Posts - DropPoint Delivery (@droppoint.ja) on Instagram: \"Making delivery easy for individuals and businesses. Mon-Sat 9am-6pm | Portmore & Kingston Delivered Right at your #DropPoint\"",
+    "url": "https://www.instagram.com/droppoint.ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Field Service & Logistics Case Studies | Droppoint Australia — Ever wondered what onboarding is like with Droppoint? We sat down with one of our newer clients, Tennant Company Australia to find out exactly how easy it was to start using Droppoint.",
+    "url": "https://www.droppoint.com.au/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Optimising field service operations for Ricoh - Droppoint — Find out how Droppoint worked closely with the Ricoh team to incorporate robust solutions that streamlined operations, increased productivity and helped deliver an estimated $2.7M in savings.",
+    "url": "https://www.droppoint.com.au/case-study/optimising-field-service-operations-for-ricoh",
+    "pass": 3
+   },
+   {
+    "quote": "Lenovo Case Study - approved FINAL — Droppoint, in conjunction with Lenovo ISG has created a customized automated returns process to improve the customer experience. The aim was to make a B2B product return process as seamless as in a B2C model.",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Tennant Case Study — As a new client of Droppoint, Jye talked about making the switch and how easy it was to get started with the service. Tennant Co. Australia have operated in Australia for over 40 years.",
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "How Linde boosted performance and optimised costs with Droppoint — Droppoint mapped out Linde’s critical issues, and worked closely with them to implement practical solutions that supported their operational needs while solving their challenges.",
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/6446024c86839fa390e2b452_DRO153_LindeMaterial_Case-Study_FC_compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Droppoint Revenue, Funding & Valuation - prospeo.io — For over 20 years, Droppoint has empowered field service organisations to take back control of their service logistics with efficient, reliable access to the Right Part, at the Right Place, at the Right Time—boosting productivity and customer satisfaction.",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Droppoint 2026 Company Profile: Valuation, Funding ...Dropoff Revenue 2025: $23.3M Est., $45.5M RaisedDroppoint - Overview, News & Similar companies | ZoomInfo.comDropPoint - Crunchbase Company Profile & FundingDroppoint - Products, Competitors, Financials, Employees ...Droppoint Australia 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and ",
+    "url": "https://pitchbook.com/profiles/company/108579-61",
+    "pass": 3
+   },
+   {
+    "quote": "Droppoint - Overview, News & Similar companies | ZoomInfo.com — Compare insights from companies similar to Droppoint, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/droppoint/452503496",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint - Crunchbase Company Profile & FundingDroppoint - Products, Competitors, Financials, Employees ...Droppoint Australia 2026 Company Profile: Valuation, Funding ... — DropPoint is a financial firm that provides recharges, ticket offices, and payment solutions. Its solutions support logistics, warehouse, and service managers in meeting service level agreements (SLAs). It was founded in 2003",
+    "url": "https://www.crunchbase.com/organization/droppoint-b029",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese kitchen knives",
+    "url": "https://en.wikipedia.org/wiki/Drop_point",
+    "pass": 3
+   },
+   {
+    "quote": "Korin Japanese Trading Company",
+    "url": "https://en.wikipedia.org/wiki/Drop_point",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DropPoint (@DropPointHQ) / X DropPoint is a free to use platform for people to pass on items to charitable causes. Give items a second life through our network of nonprofit organisations.",
+    "url": "https://x.com/DropPointHQ",
+    "pass": 3
+   },
+   {
+    "quote": "DropPointStudios (@DropPointStudio) / Posts / X DropPoint Studios is a production company dedicated to realizing its clients visions through professional imagery.",
+    "url": "https://x.com/droppointstudio",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by drop point (@droppoint) / X Timeline @droppoint hasn’t replied When they reply, their replies will show up here.",
+    "url": "https://x.com/droppoint/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "A great illustration of how effective #DropPoint is from ... A great illustration of how effective #DropPoint is from @AimPointGolf - are you a linear or non-linear aimer? Once we discovered Harry's tendencies, he holed 6 out of 15 putts from 16 feet @EaglescliffeGC! 👀🎯🔥 #RJG #TGPI #AimPoint #Express #Speed #PuttGeometry #puttingtoolbox",
+    "url": "https://x.com/RossJacksonGolf/status/1098329556845498387",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint (@DropPointHQ) / X Today we are celebrating 10,000 posted parcels with DropPoint! Thank you to all the donors, charities and #ethical retailers contributing to a more sustainable present.",
+    "url": "https://x.com/DropPointHQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Droppoint - LinkedIn With over 1000 inventory locations across Australia and New Zealand, Droppoint is the trusted partner for organisations seeking better inventory control, streamlined service logistics, and ...",
+    "url": "https://www.linkedin.com/company/droppoint",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint C.I.C. - LinkedIn Whether it’s clothing, furniture, or household essentials, DropPoint makes it simple for people to find out exactly what charities are looking for, so they can give back effectively.",
+    "url": "https://www.linkedin.com/company/droppointhq",
+    "pass": 3
+   },
+   {
+    "quote": "Drop Point Systems | LinkedIn Drop Point Systems is building the future of urban logistics infrastructure in India. We are deploying a network of secure, automated package lockers that redefine last-mile delivery—starting with Hyderabad. In a country where up to 20% of urban deliveries fail and logistics costs account for 41% of e-commerce spend, our smart lockers solve core inefficiencies through",
+    "url": "https://in.linkedin.com/company/droppointsystems",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint | LinkedIn DropPoint è il brand di A-Tono che identifica la rete di affiliati dedicata ai Servizi di Pagamento erogati da A-Tono Payment Institute e dei Servizi a Valore Aggiunto erogati dal Gruppo A-Tono.",
+    "url": "https://it.linkedin.com/company/droppoint-store",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DropPoint Ai - Facebook Nov 22, 2025 · DropPoint Ai. 114 followers. Welcome to DropPoint Ai",
+    "url": "https://www.facebook.com/droppointai/",
+    "pass": 3
+   },
+   {
+    "quote": "The Drop Point - Facebook Aug 29, 2025 · The Drop Point. 30 followers. Advertising/Marketing On the hunt for your next knife? We've got the drops, restocks, and exclusive releases you’ve been waiting for! Check out our latest newsletter now! 🔪 Knife makers, we’d love to feature you too! Share your upcoming releases with us and connect with knife collectors. #knifemaker #knifemakers #KnifeEnthusias",
+    "url": "https://www.facebook.com/profile.php/?id=61561618066217",
+    "pass": 3
+   },
+   {
+    "quote": "DropPoint | Kingston upon Hull - FacebookThe Drop Point - FacebookDrop Point Autocare Center | Paniqui - FacebookFacebookDroppoint Courier Services LTD | Middlesbrough - Facebook Nov 10, 2025 · Join us in making a difference! Use DropPoint to easily organize your donation drive and help those in need. Jun 20, 2024 · Welcome to Drop Point! Your one-stop source for discovering the newest knives and ",
+    "url": "https://www.facebook.com/DropPointHQ/",
+    "pass": 3
+   },
+   {
+    "quote": "The Drop Point - Facebook Jun 20, 2024 · Welcome to Drop Point! Your one-stop source for discovering the newest knives and makers. Subscribe to our newsletter to get the latest knife drops and pre-orders👇 . . .https://thedroppoint.com/#DropPoint#knifemakers#knifemaker#knifecollection",
+    "url": "https://www.facebook.com/p/The-Drop-Point-61560883804732/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.droppoint.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/a-smart-move-how-intellihub-and-droppoint-powered-up-field-service-operations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/konica-minolta-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/tennant-co-keeping-field-services-clean-with-droppoint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/optimising-field-service-operations-for-ricoh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/how-linde-boosted-performance-and-optimised-costs-with-droppoint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/tk-elevator-lifting-field-services-experiences-to-new-levels-with-droppoint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.droppoint.com.au/case-study/how-pre-8-am-delivery-improved-customer-satisfaction-for-cdk-stone",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proofpoint.com/jp/newsroom/press-releases/Jp-ranks-last-18-countries-effective-settings-prevent-scam-emails",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scan.netsecurity.ne.jp/article/2026/09/09/56162.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japansecuritysummit.org/2026/02/13612/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drop-point.store/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://erason-agent.sompo-japan.co.jp/agent_select",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dewpoint.jp/store/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Drop_point",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpdrop.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/droppoint.ja/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://drop-go.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/droppoint-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/108579-61",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/dropoff.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/droppoint/452503496",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DropPointHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/droppointstudio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/droppoint/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RossJacksonGolf/status/1098329556845498387",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/droppoint",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/droppointhq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/droppointsystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/droppoint-store",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/droppointai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61561618066217",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DropPointHQ/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/The-Drop-Point-61560883804732/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DropPointHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Droppoint 日本 導入",
+   "results": [
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "https://www.proofpoint.com/jp/newsroom/press-releases/Jp-ranks-last-18-countries-effective-settings-prevent-scam-emails",
+    "https://scan.netsecurity.ne.jp/article/2026/09/09/56162.html",
+    "https://japansecuritysummit.org/2026/02/13612/",
+    "https://www.sailpoint.com/ja/customers",
+    "https://ccsi.jp/6629/",
+    "https://webtan.impress.co.jp/n/2025/02/19/48685"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.drop-point.store/",
+    "https://erason-agent.sompo-japan.co.jp/agent_select",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.dewpoint.jp/store/",
+    "https://www.fpp.jp/base/",
+    "https://www.sompo-japan.co.jp/tenpo/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Drop_point",
+    "https://jpdrop.com/en",
+    "https://www.instagram.com/droppoint.ja/",
+    "https://drop-go.com/",
+    "https://eprolo.com/dropshipping-japan",
+    "https://droppoint.site/",
+    "https://www.shopify.com/jp/blog/dropshipping-websites"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint manufacturing customer case study",
+   "results": [
+    "https://www.droppoint.com.au/case-study",
+    "https://www.droppoint.com.au/case-study/optimising-field-service-operations-for-ricoh",
+    "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/643f8875da666b036ed6c70c_Lenovo+Case+Study+-+approved+-+Compressed.pdf",
+    "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/64a26e0193ad13ce30bc2a55_Tennant+Case+Study.pdf",
+    "https://assets-global.website-files.com/63fd88ebb41ee7551e6963b8/6446024c86839fa390e2b452_DRO153_LindeMaterial_Case-Study_FC_compressed.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://cdn.prod.website-files.com/63fd88ebb41ee7551e6963b8/65d81e037a8536cad7578bfa_DRO153_Ricoh_Case-Study_Updated.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/droppoint-revenue",
+    "https://pitchbook.com/profiles/company/108579-61",
+    "https://getlatka.com/companies/dropoff.com",
+    "https://www.zoominfo.com/c/droppoint/452503496",
+    "https://www.crunchbase.com/organization/droppoint-b029",
+    "https://www.cbinsights.com/company/droppoint",
+    "https://pitchbook.com/profiles/company/484275-52"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Droppoint",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/pt_ryuta/n/n20ac228b5f51?hl=en",
+    "https://note.com/2ch3ch/n/ne301282ce6ce?hl=en",
+    "https://note.com/ryowomenbasket/n/n5445f535dc59?hl=en",
+    "https://note.com/schwarz_history/n/nad9531ac3dee",
+    "https://note.com/aa_a308/n/nb0bccd87df42?hl=en",
+    "https://note.com/kino_11/n/n32f737eec597"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Droppoint",
+   "results": [
+    "https://x.com/DropPointHQ",
+    "https://x.com/droppointstudio",
+    "https://x.com/droppoint/with_replies",
+    "https://x.com/RossJacksonGolf/status/1098329556845498387",
+    "https://x.com/drop",
+    "https://x.com/Drop_Mazter",
+    "https://x.com/PotDropUK"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Droppoint",
+   "results": [
+    "https://www.linkedin.com/company/droppoint",
+    "https://www.linkedin.com/company/droppointhq",
+    "https://in.linkedin.com/company/droppointsystems",
+    "https://it.linkedin.com/company/droppoint-store",
+    "https://ug.linkedin.com/company/drop-point-ug",
+    "https://au.linkedin.com/in/lawrencetony",
+    "https://au.linkedin.com/posts/droppoint_droppoint-explained-activity-7071349278777999360-Iams"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Droppoint",
+   "results": [
+    "https://www.facebook.com/droppointai/",
+    "https://www.facebook.com/profile.php/?id=61561618066217",
+    "https://www.facebook.com/DropPointHQ/",
+    "https://www.facebook.com/p/The-Drop-Point-61560883804732/",
+    "https://www.facebook.com/p/Drop-Point-Autocare-Center-100093969680248/",
+    "https://www.facebook.com/profile.php/?id=61575544580109",
+    "https://www.facebook.com/DropPointOfficial/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/sanshita_note/n/n06e080c63da4",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Droppoint X 投稿",
+   "results": [
+    "https://x.com/DropPointHQ",
+    "https://www.youtube.com/@XDropPoint",
+    "https://droppoint.xyz/docs/",
+    "https://x.com/DropSiteNews",
+    "https://note.com/minato_x_log/n/nf2085471f053",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://droppoint.site/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

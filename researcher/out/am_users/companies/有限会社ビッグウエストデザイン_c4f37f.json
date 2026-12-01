@@ -1,0 +1,531 @@
+{
+ "name": "有限会社ビッグウエストデザイン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:33:16.051383+00:00",
+ "official_url": "http://www.bigwest-d.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プロダクトデザイン、カー用品デザイン、設計、試作、グラフィックデザイン",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "大西芳典",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な製品、商品開発リニューアル相談受付中",
+    "url": "https://www.bigwest-d.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "商品企画、製品デザイン、リニューアル、OEM開発などお気軽にご相談ください",
+    "url": "https://www.bigwest-d.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品デザイン - プロダクトデザインの有限会社ビッグウエストデザイン",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品作りにおいて30年以上の経験におけるノウハウを製品作りに活かします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "圧倒的なスピード開発、豊富なアイデアで最高の製品作りをお手伝いします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン製品デザイン - プロダクトデザインの有限会社ビッグウエストデザイン",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン製品デザイン設計３dデーター作成製品化（食品対応シリコン使用）",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製品デザイン - プロダクトデザインの有限会社ビッグウエストデザイン",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品デザイン - プロダクトデザインの有限会社ビッグウエストデザイン",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E5%AE%B6%E9%9B%BB%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E5%AE%B6%E9%9B%BB%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "新商品開発を企画から製品化までサポートします",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "手描きのアイデアスケッチから、リアルな3dレンダリング、2d設計図面、3d製品設計、試作品製作、評価試験といった工程を踏まえ、製品化",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "から、設計、試作、評価試験などの工程を踏まえ、製品化",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、商品開発営業のご担当者様からのご依頼にてプレゼン企画、生活用品、各種プラスチック製品のデザイン、2d3d設計、3dプリンター、金型製作用3dデーターの作成、商品ロゴパッケージに至るまで、一貫したワンストップ開発が得意です",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E5%AE%B6%E9%9B%BB%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、３Dプリンター",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "手描きのアイデアスケッチから、リアルな3dレンダリング、2d設計図面、3d製品設計、試作品製作、評価試験といった工程を踏まえ、製品化",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "から、設計、試作、評価試験などの工程を踏まえ、製品化",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容：プロダクトデザイン、カー用品デザイン、設計、試作、グラフィックデザイン",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車用品、生活用品、水栓機器、美容家電など、",
+    "url": "https://www.bigwest-d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "成形性、生産性、耐久性、修正の無い金型作りを現場と共に製作してきました",
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品製造販売会社のご担当者様のご依頼にてメーカー純正カー用品のデザイン企画",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、商品開発営業のご担当者様からのご依頼にてプレゼン企画、生活用品、各種プラスチック製品のデザイン、2d3d設計、3dプリンター、金型製作用3dデーターの作成、商品ロゴパッケージに至るまで、一貫したワンストップ開発が得意です",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "また、商品開発営業のご担当者様からのご依頼にてプレゼン企画、生活用品、各種プラスチック製品のデザイン、2d3d設計、3dプリンター、金型製作用3dデーターの作成、商品ロゴパッケージに至るまで、一貫したワンストップ開発が得意です",
+    "url": "https://www.bigwest-d.com/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "商品開発専門プロダクトデザインのビッグウエストデザイン - プロダク... — 岐阜羽島の新商品開発専門でプロダクトデザインのビッグウエストデザインです。製造業、商品企画販売向けの商品開発を支援します。企画からデザイン、設計、製品化までワンストップ対応します。",
+    "url": "https://www.bigwest-d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ビッグウエストデザインの製品・サービス一覧｜イプロスものづくり — ビッグウエストデザイン の製品・サービス一覧です。 プロダクトデザインを中心にさまざまな業種の製品商品開発を行う岐阜県のデザイン事務所 有限会社ビッグウエストデザインは、さまざまな業界でのデザイン開発業務を行っています。特に中小企業様におかれまして、社内でのデザイン ...",
+    "url": "https://mono.ipros.com/company/detail/2054643/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - （株）ビッグウエスト会社概要 | 株式会社ビッグウエスト有限会社ビッグウエストデザイン（岐阜県）の会社概要・役員 | Compal...会社概要 | ビッグウエスト社有限会社ビッグウエストデザイン（岐阜県羽島市、1994年設立）の会社... — 群馬県伊勢崎市五目牛町290-2 Tel : 0270-61-2020 FAX : 0270-61-2080 Nov 7, 2023 · 株式会社ビッグウエストの会社情報。神奈川県横浜市に拠点を置き、東京・神奈川エリアで設備メンテナンス・清掃・除草サービスを提供。安全衛生への取り組み。 事業概要 有限会社ビッグウエストデザインは、製品・商品開発支援を中核とし、企画、プロダクトデザイン、製品設計、試作品製作、評価試験、金型用3Dデータ作成、量産化支援を行うデザイン会社である。 株式会社ビッグウエスト社の会社概要ページです。所在地、代表者",
+    "url": "https://bigwest.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ビッグウエストデザイン（岐阜県）の会社概要・役員 | Compal... — 事業概要 有限会社ビッグウエストデザインは、製品・商品開発支援を中核とし、企画、プロダクトデザイン、製品設計、試作品製作、評価試験、金型用3Dデータ作成、量産化支援を行うデザイン会社である。",
+    "url": "https://compalyze.co.jp/company/6200002011127",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ビッグウエストデザイン（岐阜県羽島市、1994年設立）の会社... — Oct 12, 2026 · 有限会社ビッグウエストデザインの所在地は岐阜県羽島市です。1994年6月設立。正社員規模（推定）は約1名。SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcb1r011yxba98u5f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社ビッグウエストデザイン (Bigwest design） Nov 22, 2025 · 有限会社ビッグウエストデザイン(Bigwest design）. 33 likes. bigwest design自動車及び工業製品、生活用品など幅広いジャンルで商品企画デザイン設計3d試作を行います。",
+    "url": "https://www.facebook.com/p/有限会社ビッグウエストデザインBigwest-design-100053052882940/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "大西 新吾 - (株)ビッグウエスト - 代表取締役 | LinkedInビッグウエストデザインのブログ大西裕樹 | THE21オンライン｜大人のゴールデンエイジを磨く、キャリ...株式会社ビックウエスト（東京都）の会社概要・役員 | Compalyze（株）ビッグウエスト (株)ビッグウエスト - 代表取締役 · 職歴: (株)ビッグウエスト · 場所: 日本。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで大西 新吾さんのプロフィールを閲覧しましょう。 1 day ago · 今月も今日一日で終わります。明日から12月です。一年があっという間です。先週末は冷え込みました。山の上も一段と白くなりました。今週は暖かくなる予報です。寒暖差が大きいので体調管理に気を付けてくださいにゃー 大西裕樹 （おおにし・ひろき） 株式会社ビックウエスト代表取締役社長 197",
+    "url": "https://jp.linkedin.com/in/新吾-大西-ba77a31aa",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bigwest-d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/%E5%AE%B6%E9%9B%BB%E8%A3%BD%E5%93%81%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigwest-d.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=10000x650:format=jpg:rotate=270/path/s2259cc24f57a13dc/image/icc5364ff48c12a82/version/1757033191/image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://bfw.co.jp/%E7%8B%AC%E8%87%AA%E9%96%8B%E7%99%BA%E3%80%8C%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E9%9D%A9%E5%91%BD%E3%80%8D%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB-%E8%A9%A6%E4%BD%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bigwest.co.jp/company/overview/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6200002011127",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://big-west.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://big-west.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mailform.mface.jp/frms/bigwest/wth5mn8482n8/complete",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/有限会社ビッグウエストデザインBigwest-design-100053052882940/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/新吾-大西-ba77a31aa",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ビッグウエストデザイン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.bigwest-d.com/",
+    "https://bfw.co.jp/独自開発「小ロットサンプル革命」サンプル-試作/",
+    "https://denken-ec.com/trial/",
+    "https://mono.ipros.com/company/detail/2054643/category/",
+    "https://revot.jp/prototype-seisaku.html",
+    "https://p3p.jp/",
+    "https://www.bigwest-d.com/プロダクトデザイン/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ビッグウエストデザイン 会社概要 事業内容",
+   "results": [
+    "https://www.bigwest-d.com/",
+    "https://bigwest.co.jp/company/overview/",
+    "https://compalyze.co.jp/company/6200002011127",
+    "https://www.big-west.co.jp/profile.html",
+    "https://salesnow.jp/db/companies/jcb1r011yxba98u5f",
+    "https://big-west.jp/company/",
+    "https://www.bigwest-d.com/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ビッグウエストデザイン お問い合わせ メール",
+   "results": [
+    "https://big-west.co.jp/contact.html",
+    "https://big-west.jp/contact/",
+    "https://mailform.mface.jp/frms/bigwest/wth5mn8482n8/complete",
+    "https://www.bigwest-d.com/",
+    "https://www.bigwave-net.co.jp/contact/",
+    "https://www.bigwest-d.com/お問い合わせ/",
+    "https://bigwest.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ビッグウエストデザイン",
+   "results": [
+    "https://note.com/tempatempa/n/n86159c9f0ca2?hl=en",
+    "https://tales.note.com/ruriiro_hitokoto/w8clkvyxr73b8",
+    "https://note.com/handmade_goup/n/n996eec85fd78",
+    "https://note.com/auma4636/n/n5d1194ed45eb",
+    "https://tales.note.com/minato_funazu/wxbcdany64h42/episodes/ekqkvsryg4w0o",
+    "https://note.com/lucky_macaw4514/n/na9ff2f25f84a",
+    "https://note.com/omutu_01/n/nbdba5f637d4f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ビッグウエストデザイン",
+   "results": [
+    "https://x.com/bigone01",
+    "https://x.com/bigwest333",
+    "https://x.com/leather_luke/status/2118322904672911687",
+    "https://x.com/designfesta/status/2057068832280486232",
+    "https://x.com/lockmakerwest",
+    "https://x.com/momo3ilk/status/2050556972441977070",
+    "https://x.com/realeconomy/status/2092035048128311507"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ビッグウエストデザイン",
+   "results": [
+    "https://jp.linkedin.com/in/新吾-大西-ba77a31aa",
+    "https://www.linkedin.com/company/village-west-design",
+    "https://jp.linkedin.com/in/裕樹-大西-a7a800170",
+    "https://in.linkedin.com/company/scenic-west",
+    "https://kz.linkedin.com/in/bexuma",
+    "https://ca.linkedin.com/in/bowwestdesigninc",
+    "https://www.linkedin.com/in/maggiewest1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ビッグウエストデザイン",
+   "results": [
+    "https://www.facebook.com/p/有限会社ビッグウエストデザインBigwest-design-100053052882940/",
+    "https://www.facebook.com/bigwest.co/",
+    "https://www.facebook.com/fc.bwest/",
+    "https://www.facebook.com/bigwest.co/photos/d41d8cd9/3863977410308753/",
+    "https://www.facebook.com/OldWestDesign/",
+    "https://www.facebook.com/p/株式会社ビッグウエスト社-100069653119476/",
+    "https://www.facebook.com/bigonewest/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ビッグウエストデザイン note 社長",
+   "results": [
+    "https://www.bigwest-d.com/",
+    "https://www.bigwest-d.com/会社情報/",
+    "https://jp.linkedin.com/in/新吾-大西-ba77a31aa",
+    "https://bigwestdesign.jugem.jp/",
+    "https://the21.php.co.jp/author/1094",
+    "https://compalyze.co.jp/company/2011001030801",
+    "https://bigwest.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ビッグウエストデザイン X 投稿",
+   "results": [
+    "https://www.bigwest-d.com/",
+    "https://bigwestdesign.jugem.jp/",
+    "https://www.bigwest-d.com/ブログ/",
+    "https://x.com/bigwest333",
+    "https://x.com/",
+    "https://bigwest.co.jp/",
+    "https://www.bigwestfrontier.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

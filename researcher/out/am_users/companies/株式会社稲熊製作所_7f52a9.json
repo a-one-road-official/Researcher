@@ -1,0 +1,563 @@
+{
+ "name": "株式会社稲熊製作所",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T12:30:29.926725+00:00",
+ "official_url": "http://www.inaguma-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "稲熊　恭行",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ステンレス・スチール・アルミ鈑金加工 プレス加工・金型・治具製作全般 CADデータ作成 梱包",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "南野工場",
+    "value": "〒457-0068 愛知県名古屋市南区南野２丁目186 Phone　(052)613-1571　Fax　(052)613-1578 E-mail　igs@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "上浜工場",
+    "value": "〒457-0067 愛知県名古屋市南区上浜町43 Phone　(052)613-1951　Fax　(052)613-1952 E-mail　kamihama@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "元塩工場",
+    "value": "〒457-0823 愛知県名古屋市南区元塩町6-1 Phone　(052)613-0808　Fax　(052)613-0809 E-mail　motosio@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "大垣工場",
+    "value": "〒503-0993 岐阜県大垣市荒川町44番地 Phone/Fax　(0584)91-3838 E-mail　oogaki@inaguma-ss.co.jp 大垣工場設備紹介 FSF　スライドデッキ　スポット　溶接機 角パイプと板をスポット溶接をする特殊加工 スポット溶接自動化により時間、コストを短縮 ２種類の製品(固定、フリー)を一台で生産 【FSF(フリースパンフォーム)とは...？】 ※他社サイトへ移動します。",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "78名（令和6年5月現在） 品質管理検定 3級　合格者　2名 4級　合格者　13名 日本語能力検定 N1　合格者　1名 N2　合格者　4名 N3　合格者　6名 N4　合格者　13名",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "２種類の製品(固定、フリー)を一台で生産",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "稲熊製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(9)",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、はじめに試験的な試みとして、製品を小ロットで鈑金作成し、",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "出来上がった製品に調整を加えた上で、金型を作成、その後プレスで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品を小ロットで鈑金作成し、調整を加えた上で、金型を作成後プレスで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こうして出来上がった製品に調整を加えた上で、金型を作成、その後プレスで大量生産へと切り替える、といったフレキシブルな対応も可能です",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所では、多品種少量生産の確立と更なる合理化を図るべく、生産設備におきましても、２４時間稼働できるレーザーパンチ複合機を増設し、「お客様が本当に望む製品、サービスの向上」を目指し、日々挑戦しております",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こうして出来上がった製品に調整を加えた上で、金型を作成、その後プレスで大量生産へと切り替える、といったフレキシブルな対応も可能です",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所では、多品種少量生産の確立と更なる合理化を図るべく、生産設備におきましても、２４時間稼働できるレーザーパンチ複合機を増設し、「お客様が本当に望む製品、サービスの向上」を目指し、日々挑戦しております",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、はじめに試験的な試みとして、製品を小ロットで板金作成します",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (9)",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "E-mail kamihama@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "WP-AM4E",
+    "url": "http://www.inaguma-ss.co.jp/custom.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail igs@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail kamihama@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail motosio@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail oogaki@inaguma-ss.co.jp",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "CO2溶接ロボット",
+    "url": "http://www.inaguma-ss.co.jp/custom.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる溶接によりより一層高品質な出来上がりになります",
+    "url": "http://www.inaguma-ss.co.jp/custom2.html",
+    "pass": 1
+   },
+   {
+    "quote": "・方式：６軸多関節ロボット",
+    "url": "http://www.inaguma-ss.co.jp/custom2.html",
+    "pass": 1
+   },
+   {
+    "quote": "・位置決め制度（ロボット）：±0.07mm",
+    "url": "http://www.inaguma-ss.co.jp/custom2.html",
+    "pass": 1
+   },
+   {
+    "quote": "JR東海道本線『大垣駅』を出て、自動車で西へ約10分",
+    "url": "http://www.inaguma-ss.co.jp/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "6軸多関節ロボット方式！難易度が高い溶接もこの機械により解決していきます",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当設備は、ロボットによる溶接により、より一層高品質な出来上がり",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■方式：6軸多関節ロボット",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■位置決め制度(ロボット)：±0.07mm",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工・金型設計)をすべて自社内で提供しております",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "出来上がった製品に調整を加えた上で、金型を作成、その後プレスで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■切断加工・曲げ加工・溶接加工・プレス加工・金型設計をすべて自社内で提供",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品を小ロットで鈑金作成し、調整を加えた上で、金型を作成後プレスで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、事務機器・医療機器・食品関係器具・建築部品・自動車部品・各通信機器をはじめ、ありとあらゆる分野から精密板金加工、プレス加工およびプレス金型の設計・制作のご用命をいただいて今日に至っております",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所の特徴は、板金加工の５大要素（切断加工・曲げ加工・溶接加工・プレス加工・金型設計）をすべて自社内で提供させていただくことにより、お客様の必要としている加工品を、相互に技術的に連携させ、ジャストタイミングで提供できることです",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こうして出来上がった製品に調整を加えた上で、金型を作成、その後プレスで大量生産へと切り替える、といったフレキシブルな対応も可能です",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、事務機器・医療機器・食品関係器具・建築部品・自動車部品・各通信機器をはじめ、ありとあらゆる分野から精密板金加工、プレス加工およびプレス金型の設計・制作のご用命をいただいて今日に至っております",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所の特徴は、板金加工の５大要素（切断加工・曲げ加工・溶接加工・プレス加工・金型設計）をすべて自社内で提供させていただくことにより、お客様の必要としている加工品を、相互に技術的に連携させ、ジャストタイミングで提供できることです",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "こうして出来上がった製品に調整を加えた上で、金型を作成、その後プレスで大量生産へと切り替える、といったフレキシブルな対応も可能です",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "○ＣＯ２溶接ロボット",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "新規品でも極小ロットでも素早く加工データをつくり、極限まで段取りを減らし、連続自動運転ができる「全自動型ソリューション」です",
+    "url": "http://www.inaguma-ss.co.jp/custom2.html",
+    "pass": 1
+   },
+   {
+    "quote": "当設備は、新規品でも極小ロットでも素早く加工データをつくり、極限まで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス・板金の開発・試作・量産のお悩み解決！ワンストップサービス",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、はじめに試験的な試みとして、製品を小ロットで鈑金作成し、",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品を小ロットで鈑金作成し、調整を加えた上で、金型を作成後プレスで",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所では、多品種少量生産の確立と更なる合理化を図るべく、生産設備におきましても、２４時間稼働できるレーザーパンチ複合機を増設し、「お客様が本当に望む製品、サービスの向上」を目指し、日々挑戦しております",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所では、多品種少量生産の確立と更なる合理化を図るべく、生産設備におきましても、２４時間稼働できるレーザーパンチ複合機を増設し、「お客様が本当に望む製品、サービスの向上」を目指し、日々挑戦しております",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、はじめに試験的な試みとして、製品を小ロットで板金作成します",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社稲熊製作所 — トップページ Copyright © 稲熊製作所, All rights reserved.",
+    "url": "http://www.inaguma-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲熊製作所-技術紹介のページ — 鈑金加工などを製造する稲熊製作所",
+    "url": "http://www.inaguma-ss.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所の製品・サービス一覧｜イプロスものづくり — Jan 23, 2024 · たとえば、はじめに試験的な試みとして、製品を小ロットで板金作成します。 こうして出来上がった製品に調整を加えた上で、金型を作成、その後プレスで大量生産へと切り替える、といったフレキシブルな対応も可能です。",
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要 | 株式会社稲熊製作所 — 社名 株式会社稲熊製作所 代表者 稲熊 恭行 事業内容 ステンレス・スチール・アルミ鈑金加工 プレス加工・金型・治具製作全般 CADデータ作成 梱包 南野工場 〒457-0068 愛知県名古屋市南区南野2丁目186 Phone (052)613-1571 Fax (052)613-1578 E-mail igs@inaguma-ss.co.jp 上浜工場",
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲熊製作所 — その誇りと実績を忘れず、今後も「確かなクオリティ、コストパフォーマンス、迅速なデリバリー」を基本に、適切な人材を育成し、お客様との更なる信頼関係を築いていく所存です。 株式会社 稲熊製作所 代表取締役 稲熊真吉",
+    "url": "http://www.inaguma-ss.co.jp/aboutus.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲熊製作所 事業紹介 稲熊製作所 | イプロスものづくり — 1個から量産品まで、お客様のニーズに合わせた板金加工のご相談を承ります。 株式会社稲熊製作所は創業以来、『高品質・低コスト・納期厳守』を企業理念とし、高度な技術の蓄積と合理化を図ってまいりました。",
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲熊製作所 | 加工会社ナビ — 株式会社稲熊製作所の 概要 同社は、ステンレス・スチール・アルミの精密板金加工とプレス加工を主力としています。 金型・治具製作からCADデータ作成、梱包まで一貫して対応しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/MPWTyONlw84T",
+    "pass": 3
+   },
+   {
+    "quote": "稲熊製作所 | 企業情報 | イプロスものづくり — Jan 23, 2024 · 稲熊製作所の企業情報や製品・サービス、関連カタログをご紹介。 試作品から量産品までの鈑金加工やプレス加工をはじめ、組付け梱包までのOEMを含めた、お客様のニーズにお応えします。",
+    "url": "https://mono.ipros.com/company/detail/2046413/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社稲熊製作所 — お問い合わせ 弊社製品などのお問い合わせは、こちらで受付しております。 電話・FAX TEL 052-613-1571（営業日 8:30～17:30） FAX 052-613-1578 お問い合わせフォーム 弊社製品についてのお問い合わせは、下記にて承っております。 *は必須項目です。",
+    "url": "http://www.inaguma-ss.co.jp/contact.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.inaguma-ss.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.inaguma-ss.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inaguma-ss.co.jp/custom.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inaguma-ss.co.jp/custom2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inaguma-ss.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inaguma-ss.co.jp/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2046413/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000214859/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inaba-ss.co.jp/form/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "稲熊製作所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.inaguma-ss.co.jp/",
+    "http://www.inaguma-ss.co.jp/products.html",
+    "https://mono.ipros.com/company/detail/2046413/category/",
+    "https://mono.ipros.com/product/detail/2001096268/",
+    "https://inaoka.co/",
+    "http://inagumapress.ecnet.jp/",
+    "https://www.imahashi-ss.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲熊製作所 会社概要 事業内容",
+   "results": [
+    "http://www.inaguma-ss.co.jp/company.html",
+    "http://www.inaguma-ss.co.jp/aboutus.html",
+    "https://mono.ipros.com/product/detail/2000214859/",
+    "https://eigyo-mfg.com/service/navi/company/MPWTyONlw84T",
+    "https://mono.ipros.com/company/detail/2046413/",
+    "https://data-link-plus.com/jp/corporation/3180001014094",
+    "http://inagumapress.ecnet.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲熊製作所 お問い合わせ メール",
+   "results": [
+    "http://www.inaguma-ss.co.jp/contact.html",
+    "http://www.inaguma-ss.co.jp/",
+    "https://www.inaba-ss.co.jp/form/inquiry/",
+    "https://inagumapress.ecnet.jp/contact/",
+    "https://www.inaba-ss.co.jp/form/inquiry/thanks.html",
+    "https://www.pitac.jp/contact.html",
+    "https://inakagu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 稲熊製作所",
+   "results": [
+    "https://note.com/tag/稲熊",
+    "https://note.com/isousei633/all",
+    "https://note.com/ao_urawazakanote/n/n1524274f5eaf",
+    "https://note.com/idol_information/n/nfbfab976359a",
+    "https://tales.note.com/",
+    "https://note.com/kiyoshi_unko/n/nd9bfc66a0115",
+    "https://note.com/sonkami/n/n2e780fb7947e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 稲熊製作所",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/sakurazaka46/status/2123401251387752750",
+    "https://x.com/sakurazaka46/status/2097661159948394810",
+    "https://x.com/omanjyuu",
+    "https://x.com/inagumapics",
+    "https://x.com/inakkuma",
+    "https://x.com/flightsatabear"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 稲熊製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 稲熊製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "稲熊製作所 note 社長",
+   "results": [
+    "http://www.inaguma-ss.co.jp/company.html",
+    "https://note.com/tag/稲熊",
+    "http://www.inaguma-ss.co.jp/",
+    "https://compalyze.co.jp/company/3180001014094",
+    "http://inagumapress.ecnet.jp/company/",
+    "https://inakagu.com/",
+    "https://www.facebook.com/takayuki.inaguma.3/posts/遅くなりましたがアイアンロック日本のfacebookページ立ち上げましたよろしくお願いいたします/9750257955066664/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲熊製作所 X 投稿",
+   "results": [
+    "http://www.inaguma-ss.co.jp/",
+    "https://www.instagram.com/inaguma_furniture_cabinetry/",
+    "http://www.inaguma-ss.co.jp/company.html",
+    "https://x.com/sleepneru_/status/2116464232053293532",
+    "https://x.com/sakurazaka46/status/2123401251387752750",
+    "https://instagrammernews.com/search/hashtag/稲熊久司",
+    "https://www.iguma.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部3頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部3頁・検索9回）"
+ }
+}

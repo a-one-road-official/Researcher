@@ -1,0 +1,1120 @@
+{
+ "name": "Sonair",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:34:44.646821+00:00",
+ "official_url": "https://www.sonair.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Use ADAR (acoustic detection and ranging) in autonomous robots to detect people and obstacles in full 3D. Or protect a static work scene where dangerous machines operate.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "range precision, best case (2-10 cm)",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the press release",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why ADAR? No more single planes, robust operation, one device for any application, precise and dynamic safety zones.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In terms of the technology itself: What’s new is that it’s finally practical: dense ultrasonic arrays, real-time processing, and a form factor that actually fits into robots.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Does this actually solve the problems LiDAR doesn’t?",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, because ADAR approaches the problem differently.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deterministic processing",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. That’s been a priority.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At minimum, it’s a new tool. At best, it simplifies your sensor stack and improves safety at the same time.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DIRA Teknologiprisen jury",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Begin with our test kit to evaluate ADAR on your robot, validate safety zones, and integrate into your control system, then scale seamlessly to production.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical and onboarding support",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Debuting live at PACK EXPO International 2026, the new safety module combines Sonair's safety-certified 3D ultrasonic technology with beRobox engineering to bring real-time, dynamic detection directly to the robot arm, creating a moving 3D protective zone for non-stop, higher-speed palletizing.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Award-Winning Technology – Best of Sensors 2024 - DIRA Teknologiprisen 2025 - Best Product LogiMAT 2026",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "That's why we're building ADAR, short for acoustic detection and ranging. It's the world's first safety-certified 3D ultrasonic sensor for autonomous robotics. Using sound, ADAR gives robots a true 3D view of their environment, detecting people and obstacles with precision and durability where other sensors struggle.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Sonair was founded in Oslo, Norway, with roots in advanced research from SINTEF, one of Europe’s leading technical institutions. Today, our patented technology and engineering team turn that deep expertise into practical solutions that robot manufacturers can adopt and scale.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "How can we solve big problems with tiny things and clever algorithms? That’s the kind of challenge that keeps us moving.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "In this case study, we explore how Cleanfix is tackling these challenges head-on with its next-generation RA660 Navi XL, combining robust robot design with a new approach to environmental perception.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "The case study highlights how Cleanfix is achieving more stable, predictable performance through:",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable detection of low-profile, ground-level, and partially obscured obstacles",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced maintenance needs and improved uptime in daily operation",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Camera-free perception, supporting deployment in privacy-sensitive environments",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "The result is not just better obstacle detection, it’s a measurable improvement in operational efficiency. Fewer interruptions, lower maintenance effort, and more predictable robot behavior translate directly into reduced total cost of ownership and easier scaling across fleets.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Precision is a measure of the statistical deviation of repeated measurements on a single object’s position.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "高性能 CMOSイメージセンサ 「Sapphire 2M」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "CMOSイメージセンサ 「Sapphire」1.3M",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "イベントベースビジョンセンサ（EVS） IC 「Prophesee GENX320」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "AD/ADAS等向け画像認識ソフト 「Prism™ AI」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "4Dイメージングレーダー 「zPRIME」高解像度",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "テレダイン・レクロイ社（Teledyne LeCroy Frontline）",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "プロトコルアナライザ 「ComProbe USB」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "【販売終了】Bluetooth プロトコルアナライザ 「ComProbe BPA600 DualMode」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Bluetooth Low Energy プロトコルアナライザ 「ComProbe BPA 」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "HCI Logic Podとの組み合わせで、End-to-end Delay、 Transport Delay、 Presentation Delayの測定が可能です",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロ波・ミリ波部品 「EM-6992 」ETS社製Probe Set (型番:7405)代替品",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Model RTP5000シリーズ リアルタイム・ピーク・パワーセンサはピーク・パワーメータ PMX40 或いはPCとUSBで接続するだけでリアルタイム・パワープロセッシング機能により周波数：50 MHz to 40 GHz、信号レベル：-60 dBm to +20 dBm、パルス幅（Min.）／PRF（Max.）：10 ns / 50 MHzを高速に測定いたします",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "オーディオプレシジョン社（Audio Precision：AP）",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Audio Precision日本語製品カタログ",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Audio Precision日本語製品カタログです",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "ルビジウム発振器 「FS725 / PRS10/FS740/FS730 他」周波数基準器",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "SRS社製ルビジウム発振器 FS725、PRS10、FS740、FS730、FS735、PERF10、YP-1079A-1とその関連機器、水晶発振器SC10を取り扱っています",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "プロセスモニタリングシステム 「PPR100 / PPR200 / PPR300」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "エイボン社（Avon Protection Systems）",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "爆発物検知器 mini EXPLONIX Pro",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "弊社が総輸入元として国内へ提供しているmini EXPLONIX ProはICAO*標準を含むほとんどの爆薬成分を、ナノグラム精度まで高速で検出できる爆発物検知装置です",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "mini EXPLONIX Proは、爆発物の痕跡を見つけるために使用されるトレースシステムです",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "オーロラ プロパルジョン テクノロジーズ社 (Aurora Propulsion Technologies)",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "サフラン・スペースクラフト・プロパルジョン社 (Safran Spacecraft Propulsion)",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "衛星搭載用 マルチモーダル電気推進エンジン 「MEPE(Multi-modal Electric Propulsion Engine)」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "https://cornestech.co.jp/inquiry/products_interactive",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://cornestech.co.jp/product/sonair-adar?utm_source=prtimes&utm_medium=2025731&utm_campaign=2025731_sonair-release",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "Media Production and Publishing",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair has approximately",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Setting a new standard for industrial safety",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Cleanfix case study",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy ADAR on autonomous robots in warehouses, factories, logistics, retail environments, hospitals and more.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous machines are moving into warehouses, hospitals, retail spaces, and factories, working alongside people instead of fenced away from them. The safety systems built for that world haven't caught up.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Sonair was founded in Oslo, Norway, with roots in advanced research from SINTEF, one of Europe’s leading technical institutions. Today, our patented technology and engineering team turn that deep expertise into practical solutions that robot manufacturers can adopt and scale.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "ADAR is now being shipped to manufacturers around the world, backed by strong investor support and customer validation.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Case study: Cleanfix and Sonair",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous cleaning robots are rapidly becoming essential in commercial and industrial environments, but real-world conditions remain a major barrier to reliable, scalable deployment.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "In this case study, we explore how Cleanfix is tackling these challenges head-on with its next-generation RA660 Navi XL, combining robust robot design with a new approach to environmental perception.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "The case study highlights how Cleanfix is achieving more stable, predictable performance through:",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Download the full case study",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Download the case study",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "感情認識ソフトウェア 「B-Automotive」車載向け クリニカルグレード",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "クレーン社（Crane Aerospace & Electronics）",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "車載向けインタラクティブサウンドデザイン技術 「Wwise Automotive」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロウェーブファクトリー社（Microwave Factory）",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Latest news by manufacturer",
+    "url": "https://cornestech.co.jp/manufacturer/sonair",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In terms of the technology itself: What’s new is that it’s finally practical: dense ultrasonic arrays, real-time processing, and a form factor that actually fits into robots.",
+    "url": "https://www.sonair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sigrid Øygard (PhD) talks about the barrier that kept 3D ultrasound out of the air and what it took to break it.",
+    "url": "https://www.sonair.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous cleaning robots are rapidly becoming essential in commercial and industrial environments, but real-world conditions remain a major barrier to reliable, scalable deployment.",
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "pass": 1
+   },
+   {
+    "quote": "Sonair Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Sonair",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Sonair?",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Sonair have?",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "コーンズテクノロジー、Sonair社と提携し3D超音波センサ「ADAR」を日本に導入 - サードニュース",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジー、Sonair社と提携し3D超音波センサ「ADAR」を日本に導入",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "2025年7月25日、コーンズテクノロジー株式会社（以下、コーンズ社）は、ノルウェーのスタートアップ企業Sonair社との販売代理店契約を発表しました",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、Sonair社が開発した革新的な3D超音波センサ「ADAR」の日本市場への導入を加速させることが期待されています",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair社のCEOクヌート・サンドヴェン氏は、コーンズ社との販売代理店契約を喜んでおり、「コーンズテクノロジーは日本のロボティクス市場での信頼性や安全性が求められるニーズに応え、私たちの技術を適切に顧客に届けてくれるパートナーです」と述べています",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジーは日本と海外の貿易発展に努め、技術専門商社として新製品のプロモーションや販売を行っています",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "これからの日本のロボティクス市場に大きく貢献することが期待されています",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝3-3-10コーンズハウス",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "3D超音波センサ「ADAR」導入事例：世界展開の産業用自律清掃ロボットで採用",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Audio Precision日本語製品カタログ",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "Audio Precision日本語製品カタログです",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジー、Sonair社と販売代理店契約を締結—革新的な3D超音波センサ「ADAR」の日本市場展開を加速 | コーンズテクノロジー株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジー、Sonair社と販売代理店契約を締結—革新的な3D超音波�センサ「ADAR」の日本市場展開を加速",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "2025年7月25日、コーンズテクノロジー株式会社（本社：東京都港区、代表取締役社長：西岡和彦）と、3D超音波センサの開発・提供を行うSonair社（本社：ノルウェー 以下：ソネア社）は、販売代理店契約を締結いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本のロボティクス市場に従来にないアプローチを",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "ソネア社CEOのクヌート・サンドヴェン氏は、コーンズテクノロジーとの販売代理店契約について次のように述べています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "高い信頼性と安全性が求められる日本のロボティクス市場において、当社のADAR技術は従来にないアプローチで応えられると確信しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジーはその高度な技術理解と市場への深い知見を活かし、私たちの技術を最適な形で日本のお客様に届けてくれるパートナーです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "この提携により、日本における次世代3Dセンシングの普及がさらに加速することを期待しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズ テクノロジーは、長年にわたり日本と諸外国との貿易発展に寄与してきたコーンズグループの一員で、日本産業界のニーズに合った新製品や新技術のプロモーション・マーケティング及び販売を行う技術専門商社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-0014 東京都港区芝3丁目3番10号コーンズハウス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝3-3-10",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "3D超音波センサ「ADAR」導入事例：世界展開の産業用自律清掃ロボットで採用",
+    "url": "https://cornestech.co.jp/manufacturer/sonair",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM校正済同軸型ノイズ・ソース「NC3000シリーズ」",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コーンズテクノロジー、Sonair社と提携し3D超音波センサ「ADAR」を日... — Jul 31, 2025 · これにより、Sonair社が開発した革新的な3D超音波センサ「ADAR」の日本市場への導入を加速させることが期待されています。 Sonair社とは？ Sonair社は2021年に設立され、優れたセンサ技術を有する企業として注目を集めています。",
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "pass": 3
+   },
+   {
+    "quote": "3D超音波センサ 「ADAR」安全規格取得 | ソネア社 (Sonair) | コーン... — Product Information 製品情報 Sonair社は、独自の高周波 MEMSトランスデューサと医療用超音波からヒントを得た画像処理アルゴリズムの組み合わせを応用した革新的な3D 超音波を自律走行ロボット (AMR) および無人搬送車 (AGV) に向け提案します。",
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "pass": 3
+   },
+   {
+    "quote": "コーンズテクノロジー、Sonair社と販売代理店契約を締結—革新的な3D超... — Jul 31, 2025 · 2025年7月25日、コーンズテクノロジー株式会社（本社：東京都港区、代表取締役社長：西岡和彦）と、3D超音波センサの開発・提供を行うSonair社 ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "pass": 3
+   },
+   {
+    "quote": "ソネア社 (Sonair) | コーンズテクノロジー — Sonair社は、独自の高周波 MEMS トランスデューサと医療用超音波からヒントを得た画像 処理アルゴリズムの組み合わせを使用した真 の 3D 超音波で、自律走行ロボット (AMR) および無人搬送車 (AGV) 向けに革新的な3D超音波センサを提案します。",
+    "url": "https://cornestech.co.jp/manufacturer/sonair",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair ADAR One、産業用ロボット向け安全認証取得 — Jun 30, 2026 · Sonairの3D超音波センサが産業用ロボット向けの安全認証を取得した。 ADAR One（エイダー・ワン）と称される同製品は、自動化システムにおける物体検出と距離測定において、国際的な安全規格に準拠した初の超音波ベースソリューションとなるとみられている。",
+    "url": "https://roboticstrend.net/2026/06/30/sonair-adar-one、産業用ロボット向け安全認証取得/",
+    "pass": 3
+   },
+   {
+    "quote": "SonAir - Wikipedia — SonAir Airline Services, S.A. (Portuguese: SonAir Serviço Aéreo, S.A.), commonly known as SonAir was established as DAR (Direcção de Aeronaútica) on 10 October 1979, [1] is a venture of the Angolan national petroleum company Sonangol Group.",
+    "url": "https://en.wikipedia.org/wiki/SonAir",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair (technology firm) - Wikipedia — Sonair's flagship technology is called ADAR (Acoustic Detection and Ranging), which uses ultrasound in air to construct a 3D view of the surroundings.",
+    "url": "https://en.wikipedia.org/wiki/Sonair_(technology_firm)",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair | 3D ultrasonic sensing for robotics safety — Sonair makes ADAR One, the world's first safety-certified 3D sensor for human-robot collaboration. Available now. Reach out for a demo.",
+    "url": "https://www.sonair.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair | Company — At Sonair, sound isn't just a fascination; it's our driving force. We love to understand how it behaves in all kinds of conditions.",
+    "url": "https://www.sonair.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "SONAIR 座れる防災インテリア「ソナエア」 — 目指したのはいつか訪れるかもしれない災害の一助となる、防災インテリアという新しい分野の開拓です。 普段使わない防災用品は押し入れの奥などにしまいがち。 「SONAIR」はお部屋のインテリアの一部やスツールとして普段使いできる防災製品です。",
+    "url": "https://ishiyamapack.co.jp/sonair/",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair 2026 Company Profile: Valuation, Funding & Investors ...Sonair Revenue, Funding & Valuation - prospeo.ioSonair - 2025 Company Profile, Team, Funding & Competitors ...Sonair – Revenue Estimate & Market Landscape – 2026 – OsloSonair: Funding, Investors & Team (Nov 2026) | FundedIQSonair - Crunchbase Company Profile & FundingSonair — Funding, Investors & Signals 2026 - Bounce Watch — Informati",
+    "url": "https://pitchbook.com/profiles/company/522334-27",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair Revenue, Funding & Valuation - prospeo.io — Sonair generates an estimated annual revenue of $427,775. This revenue figure reflects the company's market position and business performance in its industry. What is the valuation of Sonair? Sonair has an estimated valuation of $1,400,000.",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair - 2025 Company Profile, Team, Funding & Competitors ... — Sep 20, 2025 · Sonair - About the company Sonair is a series A company based in Oslo (Norway), founded in 2022 by Frode Tyholdt and Ole Marius Hoel Rindal. It operates as a Devloper of 3D ultrasonic sensor for autonomous robots. Sonair has raised $12M in funding from Skyfall Ventures.",
+    "url": "https://tracxn.com/d/companies/sonair/__sV59S7wHUs0ZW1cdhY4iTRbuvLs84EzZTevsagEpNeY",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair – Revenue Estimate & Market Landscape – 2026 – Oslo — Sonair’s business footprint includes estimated revenue of $3.5M, team of around 30+ employees, operating from Oslo, adapting to new market dynamics.",
+    "url": "https://compworth.com/company/sonair",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair: Funding, Investors & Team (Nov 2026) | FundedIQ — Sonair is a Hardware company in Oslo, Norway. Raised $7.6M across 2 rounds; latest round Sep 2025. Investors, founders and funding history.",
+    "url": "https://fundediq.co/sonair-sonair-com-funding/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sonair Ali (@Sonair) / X 1 followers · 0 following. Joined Apr 2009. See the latest conversations with @Sonair",
+    "url": "https://x.com/sonair",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair ShadowHeart on X: \"@zaeluneth\" Sonair ShadowHeart on X: \"@zaeluneth\" ... @zaeluneth",
+    "url": "https://x.com/Sonair1345/status/2118894708537921582",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair ShadowHeart on X: \"@anime_\" @anime_ That’s such a pessimistic view of it 🤣🤣🤣🤣",
+    "url": "https://x.com/Sonair1345/status/2121524600832205006",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair ShadowHeart on X: \"@PJiggles_\" @PJiggles_ This just breaks my heart man 134",
+    "url": "https://x.com/Sonair1345/status/2118938313868587089",
+    "pass": 3
+   },
+   {
+    "quote": "sonairo (@Sonair0) / X メンテ前ステータス 238.5K 命中上げすぎてたからクリティカルに変えたらdps少し伸びた。でもこんなにクリティカル不要だから攻撃力を伸ばしたいです。",
+    "url": "https://x.com/Sonair0",
+    "pass": 3
+   },
+   {
+    "quote": "sonairo on X: \"DPS伸ばすために、ここから先は制作武器作るしかない... DPS伸ばすために、ここから先は制作武器作るしかないと思ってるが、費用が高すぎる😭",
+    "url": "https://x.com/Sonair0/status/2121263066373570979",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sonair - LinkedIn Sonair | 3,216 followers on LinkedIn. Sound, simple, safe | Robot safety is now in 3D. Certified. Introducing ADAR One, the world’s first safety-certified 3D ultrasonic sensor.",
+    "url": "https://www.linkedin.com/company/sonair-as",
+    "pass": 3
+   },
+   {
+    "quote": "SONAIR - LinkedIn SONAIR | 1,763 followers on LinkedIn. Anytime, Anywhere... | SONANGOL Flight Department",
+    "url": "https://www.linkedin.com/company/sonairluanda",
+    "pass": 3
+   },
+   {
+    "quote": "SONAIR Environmental Inc. - LinkedIn SONAIR Environmental Inc. is a Canadian-owned engineering company that provides air, noise, waste, water and wastewater environmental consulting services for the residential, commercial, and...",
+    "url": "https://ca.linkedin.com/company/sonairenviro",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair Bukhari - GREPCO || GIK'20 | LinkedIn Credly; https://www.credly.com/users/sonair · Experience: Grepco Systems · Education: Ghulam Ishaq Khan Institute of Engineering Sciences and Technology · Location: Pakistan · 500+ connections on...",
+    "url": "https://pk.linkedin.com/in/sonairbukhari",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sonair - Facebook Unleash the full potential of the Sonair Radio system, an already formidable in-store radio platform. Elevate your brand with dynamic music playlists meticulously tailored to your unique identity. Our powerful jingles and adverts aren't just sound; they're influencers, shaping customer behavior seamlessly. Now, take a significant step further ...",
+    "url": "https://www.facebook.com/WeAreSonair/",
+    "pass": 3
+   },
+   {
+    "quote": "Sonair | Berlin - FacebookSONAIR - FacebookSonAir - FacebookSonAir - FacebookSonair Environmental Inc. | Vaughan ON - FacebookSonAir Balloons | Birmingham - Facebook Aug 14, 2026 · Sonair, Berlin. 493 followers · 1 talking about this. Dark DnB, Happy Breaks, Jungle, Hardcore and a lot inbetween. He’s pushing the limits, sometimes... [ Promoção SONAIR ] . Sabe aquela vontade que a gente tem de faze",
+    "url": "https://www.facebook.com/Sonair666/",
+    "pass": 3
+   },
+   {
+    "quote": "SONAIR - Facebook [ Promoção SONAIR ] . Sabe aquela vontade que a gente tem de fazer uma Tattoo, mas sempre falta algo? A SONAIR e a tatuadora Lalu Pinho vão te dar aquele empu …",
+    "url": "https://www.facebook.com/FestaSonair/",
+    "pass": 3
+   },
+   {
+    "quote": "SonAir - FacebookSonAir - FacebookSonair Environmental Inc. | Vaughan ON - FacebookSonAir Balloons | Birmingham - Facebook Dec 21, 2017 · SonAir. 40 followers · 1 talking about this. Empresa de aviação civil e de transporte aéreo de apoio a Indústria Petrolífera. Concerning the fixed wing operation , SonAir s high- priority focus is mainly to serve the Angolan provinces where oil industry customer",
+    "url": "https://www.facebook.com/sonairoficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sonair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sonair.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sonair.com/resources/case-study-cleanfix-sonair",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cornestech.co.jp/product/sonair/33925",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cornestech.co.jp/manufacturer/sonair",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SonAir",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sonair_(technology_firm)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://cornestech.co.jp/manufacturer/sonair",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/522334-27",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/sonair-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sonair/__sV59S7wHUs0ZW1cdhY4iTRbuvLs84EzZTevsagEpNeY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/sonair",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sonair",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair1345/status/2118894708537921582",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair1345/status/2121524600832205006",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair1345/status/2118938313868587089",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sonair-as",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sonairluanda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/sonairenviro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/in/sonairbukhari",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WeAreSonair/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Sonair666/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FestaSonair/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sonairoficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair1345/status/2121524600832205006",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sonair0/status/2121263066373570979",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sonair 日本 導入",
+   "results": [
+    "https://news.3rd-in.co.jp/article/d284f758-6dc6-11f0-855e-9ca3ba083d71",
+    "https://cornestech.co.jp/product/sonair/33925",
+    "https://prtimes.jp/main/html/rd/p/000000139.000064519.html",
+    "https://cornestech.co.jp/manufacturer/sonair",
+    "https://roboticstrend.net/2026/06/30/sonair-adar-one、産業用ロボット向け安全認証取得/",
+    "https://www.sonair.com/",
+    "https://ja.mfgrobots.com/iiot/sensor/1007047858.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/SonAir",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Sonair_(technology_firm)",
+    "https://www.sonair.com/",
+    "https://www.sonair.com/company",
+    "https://cornestech.co.jp/manufacturer/sonair",
+    "https://ishiyamapack.co.jp/sonair/",
+    "http://sonarjapan.com/",
+    "https://www.sonarsource.com/jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sonair white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/522334-27",
+    "https://prospeo.io/c/sonair-revenue",
+    "https://tracxn.com/d/companies/sonair/__sV59S7wHUs0ZW1cdhY4iTRbuvLs84EzZTevsagEpNeY",
+    "https://compworth.com/company/sonair",
+    "https://fundediq.co/sonair-sonair-com-funding/",
+    "https://www.crunchbase.com/organization/sonair",
+    "https://bouncewatch.com/company/sonair"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sonair",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Sonair",
+   "results": [
+    "https://x.com/sonair",
+    "https://x.com/Sonair1345/status/2118894708537921582",
+    "https://x.com/Sonair1345/status/2121524600832205006",
+    "https://x.com/Sonair1345/status/2118938313868587089",
+    "https://x.com/Sonair1345/status/2116387059027878191",
+    "https://x.com/Sonair1345/status/2092324640308011246",
+    "https://x.com/Sonair0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sonair",
+   "results": [
+    "https://www.linkedin.com/company/sonair-as",
+    "https://www.linkedin.com/company/sonairluanda",
+    "https://ca.linkedin.com/company/sonairenviro",
+    "https://pk.linkedin.com/in/sonairbukhari",
+    "https://www.linkedin.com/company/sonairltd",
+    "https://www.linkedin.com/pub/dir/Sonair/+",
+    "https://www.linkedin.com/posts/startuprise-europe_sonair-3dsensors-ultrasonictechnology-activity-7374043179693531137--9Ma"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sonair",
+   "results": [
+    "https://www.facebook.com/WeAreSonair/",
+    "https://www.facebook.com/Sonair666/",
+    "https://www.facebook.com/FestaSonair/",
+    "https://www.facebook.com/sonairoficial/",
+    "https://www.facebook.com/groups/69445109585/",
+    "https://www.facebook.com/SonairEnviro/",
+    "https://www.facebook.com/sonairballoons/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.sonair.com/",
+    "https://x.com/note_corp/status/2074734197949034502"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sonair X 投稿",
+   "results": [
+    "https://www.sonair.com/",
+    "https://x.com/Sonair0",
+    "https://x.com/Sonair1345/status/2121524600832205006",
+    "https://x.com/Sonair0/status/2121263066373570979",
+    "https://x.com/Sonair1345/status/2116387059027878191",
+    "https://x.com/sonar",
+    "https://x.com/i/trending/2120565956866908282"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

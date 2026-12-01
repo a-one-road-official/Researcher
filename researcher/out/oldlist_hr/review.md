@@ -2558,6 +2558,11 @@
 ## Cartage（https://cartage.ai）
 - 「cartage 日本語 | Goong.com - 新世代の辞書」（https://goong.com/ja/word/cartage_%E6%97%A5%E6%9C%AC%E8%AA%9E/）
 
+## Cairns（https://www.cairns.ai）
+- 「ケアンズ在住日本人が旅の案内ガイドや通訳、予約代行します | ロコタビ」（https://locotabi.jp/cairns）
+- 「ケアンズ在住日本人が旅の案内ガイドや通訳、予約代行します」（https://locotabi.jp/cairns）
+- 「ケアンズ在住の日本人ロコが、グレートバリアリーフやキュランダ、熱帯雨林の観光を日本語でサポートします」（https://locotabi.jp/cairns）
+
 ## Buttercoin（http://buttercoin.com）
 - 「BUTTERCOIN (BUTTERCOIN) 価格, 時価総額, 図表およびファンダメンタルズ情報 - BeInCrypto Japan」（https://jp.beincrypto.com/prices/buttercoin/）
 - 「BUTTERCOIN/JPYチャート: BUTTERCOINの価格（Japanese Yen） | Coingecko」（https://www.coingecko.com/ja/%E3%82%B3%E3%82%A4%E3%83%B3/buttercoin/jpy）
@@ -2604,6 +2609,11 @@
 - 「[1. 架電・受電シナリオを日本語設定]」（https://director-life.com/ai-automation-tools/dl-012/）
 - 「Google Chrome標準のページ翻訳を使えば設定メニューの意味を日本語で把握できます」（https://director-life.com/ai-automation-tools/dl-012/）
 - 「また、プロンプトの指示やデータの入出力は日本語に完全対応しているため、英語力を問わず初日から実務に投入できます」（https://director-life.com/ai-automation-tools/dl-012/）
+
+## Biobot（http://biobot.io）
+- 「専門皮膚科医とAIによるパーソナライズ治療プランを提供する日本のデジタル皮膚科プラットフォーム」（https://moge.ai/ja/product/biobot-analytics）
+- 「アドビとSpark+が語る、AIとPDFによる日本の製造業の技術継承」（https://forbesjapan.com/articles/detail/34119）
+- 「日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」」（https://forbesjapan.com/articles/detail/34119）
 
 ## Beamery（https://beamery.com）
 - 「AIによる職務分解と自動化の定量化プラットフォーム「Beamery」｜HR Tech Roundup 海外のHRテクノロジー最新ニュース｜世界・日本の労働事情コラム｜リクルートワークス研究所」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
@@ -2781,8 +2791,19 @@
 - 「Free manga in Japanese from official services」（https://cominavi.com/en/）
 - 「Every title here is the official Japanese edition, free to read on Japanese services. Names are shown in romaji to help you find them.」（https://cominavi.com/en/）
 
+## PRODUTECH（https://produtech.com）
+- 「PRODUTECH joined a mission to Japan within the scope of the ADMANTEX2i project — Produtech」（https://www.produtech.org/produtech-joins-mission-to-japan-within-the-scope-of-the-admantex2i-project）
+- 「PRODUTECH joined a mission to Japan within the scope of the ADMANTEX2i project」（https://www.produtech.org/produtech-joins-mission-to-japan-within-the-scope-of-the-admantex2i-project）
+- 「From the 11th to the 15th of March, PRODUTECH led the largest foreign delegation on a mission to Japan organized within the scope of the ADMANTEX2i project」（https://www.produtech.org/produtech-joins-mission-to-japan-within-the-scope-of-the-admantex2i-project）
+
 ## REMA CONTROL（https://remacontrol.com）
 - 「Pillrema is currently available on the App Store and Google Play (Japan only). You can try all features for free for the first 7 days.」（https://note.com/pillrema/n/n3d9fce04d6b5?hl=en）
+
+## Abeeway（https://www.abeeway.com/）
+- 「Olympus Corporation, a major Japanese manufacturer of optics and reprography」（https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029）
+- 「tracing in Japan with Olympus」（https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029）
+- 「Contrary to Japanese government’s mobile application, Zoetis needed a solution」（https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029）
+- 「以前はActilityの子会社でしたが、現在はNetmore Groupの一員となり、バッテリー駆動の屋内および屋外トラッキングにおけるマーケットリーダーとして認められています」（https://ja.kyocera-avx.com/news/abeeway-compact-tracker/）
 
 ## IDENTEC SOLUTIONS（https://www.identecsolutions.com/）
 - 「A Gemba Walk is a Japanese Lean management tool used to improve processes by observing them on the ‘gemba’, or the place where the work actually happens. It is widely used in the manufacturing industry, but its advantages are widely applicable in different sectors, including healthcare, hospitality 」（https://www.identecsolutions.com/real-time-location-systems-manufacturing-indoor-logistics）
@@ -2812,6 +2833,40 @@
 - 「Bing Center for Waldenstrom's Macroglobulinemia - Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
 - 「Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
 - 「Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています」（https://kyodonewsprwire.jp/release/202608204458）
+
+## Disruptive Technologies（https://www.disruptive-technologies.com/）
+- 「Japan’s Seeds of Disruption - Disrupting Japan」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
+- 「Uniquely Japanese Startups」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
+- 「Japan Venture Capital」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
+
+## Droppoint（https://www.droppoint.com.au/）
+- 「Japanese kitchen knives」（https://en.wikipedia.org/wiki/Drop_point）
+- 「Korin Japanese Trading Company」（https://en.wikipedia.org/wiki/Drop_point）
+
+## ORION ROBOTS（https://orionrobots.org/about/）
+- 「companies in Silicon Valley, Japan, Beijing, Shenzhen, Taiwan, etc. OrionStar」（https://en.orionstar.com/about-us.html）
+
+## Kaleris（https://kaleris.com/）
+- 「日本郵船、NSユナイテッド海運のTOBを12月1日開始」（https://www.kaijipress.com/news/container/2023/03/173684/）
+- 「日本郵船、三菱ガス化学に新造メタノール船を長期貸船、30年竣工」（https://www.kaijipress.com/news/container/2023/03/173684/）
+- 「日本無線、新社長に日清紡HDの石井社長」（https://www.kaijipress.com/news/container/2023/03/173684/）
+
+## TUND（https://tund.de/）
+- 「トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部改良モデルが今冬に日本導入予定 - カー・アンド・ドライバーonline [CAR and DRIVER]」（https://www.caranddriver.co.jp/newcar/128425/）
+- 「トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部改良モデルが今冬に日本導入予定」（https://www.caranddriver.co.jp/newcar/128425/）
+- 「トヨタが一部改良を果たした米国生産のピックアップトラック「タンドラ」を今冬に日本で発売すると予告」（https://www.caranddriver.co.jp/newcar/128425/）
+
+## Airtech Advanced Materials Group（https://www.airtech.com/）
+- 「InterSpiN-Projekt Japan」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
+- 「Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
+
+## 3DEUS DYNAMICS（https://3deusdynamics.com/en/home/）
+- 「Lynxter社が3Deus Dynamics社との戦略的提携を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2025/d20250114_03.html）
+
+## MicroTek Finishing（https://www.microtekfinishing.com/）
+- 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
+- 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）
+- 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/contact/）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

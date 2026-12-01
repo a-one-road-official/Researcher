@@ -1,0 +1,751 @@
+{
+ "name": "株式会社古賀電子",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:10:28.820438+00:00",
+ "official_url": "http://www.kogadenshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒254-0018",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　古賀徹也",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業内容",
+    "value": "プリント基板の実装、基板改修、基板改造など基板に関する付帯業務全般 自社オリジナル製品の開発および販売 電子機器の受託開発（ODM,OEM）",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "35名（2023年4月現在）",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "30人 担当者 古賀　徹也",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "大手通信機器メーカー様 鉄道関連メーカー様 防衛省関連メーカー様 その他国内有力企業様",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "私たちは、鉄道関連、防衛関連、医療関連などのメーカーとの長年のお付き合いの中で、基板実装の技術に磨きをかけてきました",
+    "url": "https://www.kogadenshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器や医療機器など、極小部品や高度な基板実装技術が必要な案件に対応が可能",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/smd%E6%90%AD%E8%BC%89-%E3%83%9E%E3%82%A6%E3%83%B3%E3%82%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに、電機メーカー・鉄道関連メーカー・防衛省関連メーカー・医療福祉機器関連メーカーとの長年のお付き合いの中で、プリント基板の実装（電子機器製造）を中心にさまざまな技術に磨きをかけ、お客様の「困った」を解決してきました",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛省や鉄道向け基板実装（実装基板）も手がける技術力で高品質な基板実装（実装基板）サービスをご提供します！",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛省・鉄道関連向けの高品質基板実装（高品質実装基板）も行っております",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "古賀電子は、防衛省関連メーカー様や鉄道関連メーカー様向けの基板実装（実装基板）も行っておりますので、電子機器の製造品質には、常日頃から細心の注意を払っています",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、防衛省関連メーカーの基板実装",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "取引先には、防衛省関連や鉄道関連メーカー様もあり、多品種微少生産に加え、",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "確かな技術力と設備力で、お客様の製品づくりを力強くサポートいたします",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "であり、製品の品質・生産性・歩留まりを左右する非常に重要な存在です",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "し、製品に最適な温度プロファイルを設定",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "製品内部を3次元（立体）で解析できる装置",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "M22XHDL-350 マランツ 製品仕様",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E5%9F%BA%E6%9D%BF%E5%A4%96%E8%A6%B3%E6%A4%9C%E6%9F%BB/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期対応や、基板実装の品質問題（基板実装不良）、基板実装後に発生した回路仕様変更、電子機器の製品開発で仕様作りができない…など、あなたが抱えているあらゆる問題を古賀電子が、全社一丸となって問題解決に向け全力で取り組みます",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "通常の製品と違い、試作の基板実装は、非常に短納期が求められます",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "欧州(EU)ではRoHS指令に対応した製品作りが必要です",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85-rohs%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "古賀電子は環境保全に配慮した製品作りに努めております",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85-rohs%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも「品質・納期・対応力」を柱として、お客様のご期待を超える製品とサービスの提供を目指し、さらなる技術力の向上と企業としての成長に邁進してまいります",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BB%A3%E8%A1%A8%E8%80%85%E3%81%94%E3%81%82%E3%81%84%E3%81%95%E3%81%A4/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様なニーズに応え、製造工程や作業の細部までこだわり、高精度・高品質・高付加価値の製品の提供に全社一丸で取り組んでいます",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来、お客様のご要望にお応えする製品づくりと、確かな品質を追求する姿勢を大切にしてまいりました",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/iso9001/",
+    "pass": 1
+   },
+   {
+    "quote": "今後は、ISO9001に基づく品質マネジメントシステムをさらに強化し、製品・サービスのさらなる向上を目指すとともに、お客様から信頼される企業であり続けるため、全社一丸となって取り組んでまいります",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/iso9001/",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品情報(17)",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装・調整・試験・組立て・製品の梱包まで社内で行います",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "表面実装（SMT）はもちろんのこと、手載せによる実装や多様な検査工程にも対応し、試作から量産まで幅広いニーズにお応えいたします",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "では、単品（1枚などの小ロット）での依頼が多いため、",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は長年にわたり大手電気機器メーカーより試作の基板実装（実装基板）のご依頼を数多く頂いています",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の基板実装では、開発期間が短いため、後戻りが許されません",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の基板実装では、",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "現在でも多くの試作の基板実装をご依頼を頂いているのは、こうした技術力を認めて頂いている証だと自負しています",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "数多くの試作基板実装で短納期対応の技術力を培ってきました",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "古賀電子では、試作基板実装のご依頼を多く頂いております",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "通常の製品と違い、試作の基板実装は、非常に短納期が求められます",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "試作した基板実装で、修正点が見つかってしまった！今から設計変更して基板を作る時間の余裕が無いんだけど…",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E7%9B%B4%E3%81%97-%E5%9F%BA%E6%9D%BF%E6%94%B9%E9%80%A0-%E5%9F%BA%E6%9D%BF%E6%94%B9%E4%BF%AE/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、多くの試作の基板実装をご依頼頂いた中で、基板改造・基板改修作業を数多く行ってきました",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E7%9B%B4%E3%81%97-%E5%9F%BA%E6%9D%BF%E6%94%B9%E9%80%A0-%E5%9F%BA%E6%9D%BF%E6%94%B9%E4%BF%AE/",
+    "pass": 1
+   },
+   {
+    "quote": "数多くの試作実装により、手付け実装（手はんだ実装）の技術力があります",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E4%BB%98%E3%81%91%E5%AE%9F%E8%A3%85-%E6%89%8B%E3%81%AF%E3%82%93%E3%81%A0%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "古賀電子では、試作実装のご依頼を多く頂いております",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E4%BB%98%E3%81%91%E5%AE%9F%E8%A3%85-%E6%89%8B%E3%81%AF%E3%82%93%E3%81%A0%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "試作実装では、メタルマスクやマウンタ実装用のデータを作る時間が無かったり、基板の改版の可能性があるため、試作実装では（量産までは）、メタルマスクを作られないお客様もございます",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E4%BB%98%E3%81%91%E5%AE%9F%E8%A3%85-%E6%89%8B%E3%81%AF%E3%82%93%E3%81%A0%E5%AE%9F%E8%A3%85/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚からのプリント基板実装（多品種小ロット対応）も承ります",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%BE%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚からの基板実装（多品種・微小ロット対応）",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%BE%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、マウンタ実装（機械実装）をご希望される場合は、多品種少量生産でもマウンタ実装にて対応いたします",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%BE%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの基板実装でお困りでしたらお気軽にご相談ください",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%BE%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E5%AF%BE%E5%BF%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装に関する試作から量産までのトライ＆エラーを全面的にバックアップ",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種微少生産だけじゃない 高品質の基板実装を実現",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "取引先には、防衛省関連や鉄道関連メーカー様もあり、多品種微少生産に加え、",
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "フルデジタル, Camera Link",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E5%9F%BA%E6%9D%BF%E5%A4%96%E8%A6%B3%E6%A4%9C%E6%9F%BB/",
+    "pass": 1
+   },
+   {
+    "quote": "PatternMatching / Shape / Area / Histogram",
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E5%9F%BA%E6%9D%BF%E5%A4%96%E8%A6%B3%E6%A4%9C%E6%9F%BB/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ご存知のように、村田製作所様が今後1608サイズ以上のセラミックコンデンサの生産を終了すると発表しました",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/0603%E3%83%81%E3%83%83%E3%83%97%E4%BA%A4%E6%8F%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "近いうちに1005サイズのセラミックコンデンサも生産終了するのではとの憶測からか、基板設計メーカー様は新規設計では0603サイズを選ぶ傾向が見受けられます",
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/0603%E3%83%81%E3%83%83%E3%83%97%E4%BA%A4%E6%8F%9B/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "1枚からのプリント基板実装（多品種小ロット対応）も承ります。 — 古賀電子では、基板実装を1枚からお受けいたします。 枚数が少ない場合には、古賀電子が誇る実装技術である手付け実装（手半田実装）または手のせリフロー実装（手マウント）で対応することが可能です。",
+    "url": "https://www.kogadenshi.co.jp/問題解決サービス/微小ロット基板実装対応/",
+    "pass": 3
+   },
+   {
+    "quote": "電子機器の受託開発はぜひ当社にお任せ下さい！ - 株式会社 古賀電子 — 基板実装・調整・試験・組立て・製品の梱包まで社内で行います。 【写真】 OEM生産品の一例です。 お気軽にお問い合わせください。 --------------------------------------------------------------------------- 基板実装の高度技術者集団 古賀電子です。 株式会社古賀電子",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀電子 | 基板の窓口-プリント基板設計・製造・実装の最適... — 特に試作後の動作確認にて回路変更が生じた際の部品変更やジャンパー配線などの基板改造・改修に対応することが可能です。 なお、当社は2003年よりソニーグリーンパートナーの認定を受けています。",
+    "url": "https://jpcb.jp/factory/?m=index&shid=172",
+    "pass": 3
+   },
+   {
+    "quote": "製品受託開発 - 株式会社 古賀電子 — 【写真】 製品化の事例（業務用録再機）。 仕様がまったく決まっていない状態（お客様の 「こんな感じのものを作って欲しい」という状態） からお客様にヒアリングして仕様を決め、 製品化を実現いたしました。 お気軽にお問い合わせください。",
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24621/",
+    "pass": 3
+   },
+   {
+    "quote": "古賀電子 - Wikipedia — 古賀電子 ... 株式会社古賀電子 （こがでんし、英文名称: kogadenshi Co. Ltd. ）は、 神奈川県 平塚市 に本社を置く、日本の プリント基板 実装メーカー。",
+    "url": "https://ja.wikipedia.org/wiki/古賀電子",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - プリント基板実装｜基板改造｜基板改修基板実装･改修・改造のことなら - プリント基板実装｜基板改造｜基板...古賀電子 - Wikipedia会社概要 | 古河電子株式会社古賀電子 | 企業情報 | イプロスものづくり会社案内 | 株式会社 古賀古河電子株式会社 — 会社案内（古賀電子）.pdf PDFファイル 522.1 KB ダウンロード 実装技術案内（古賀電子） 実装技術案内（古賀電子）.pdf PDFファイル 876.3 KB ダウンロード プリント基板の実装、改修、改造と電子機器の設計と製造。 高品質、短納期実装が特徴。 ソニーグリーンパートナー認定工場。 RoHS指令にも対応が可能。 ご依頼を受け付けております。 古賀電子 ... 株式会社古賀電子 （こがでんし、英文名称: kogadenshi Co. Ltd. ）は、 神奈川県 平塚市 に本社を置く、日本の プ",
+    "url": "https://www.kogadenshi.co.jp/会社案内/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 古河電子株式会社古賀電子 | 企業情報 | イプロスものづくり会社案内 | 株式会社 古賀古河電子株式会社 — HOME 会社案内・会社概要 Corporate Profile 会社概要 組織図 Jul 26, 2018 · 古賀電子の会社概要 基板実装の高度技術集団【古賀電子】 当社は、基板実装を中心に基板実装後の組立や調整試験なども社内で 行えます。 基板実装に限らず、基板に関わる業務なら何でも引き受ける”ワンス トップソリューション”をご提供できます。 株式会社古賀は、スピード、課題解決力、情報力をもって製造現場の生産技術をサポートする技術商社です。 栃木県に鹿沼と宇都宮、熊本営業所を含め3拠点で事業展開をしております。 古河電子株式会社は、高純度材料、コア・コイル、窒化アルミ（AIN）セラミックス、光学素子・ユニットなど、高純度・高品質なキーマテリアルの提供により、最",
+    "url": "https://www.furukawa-denshi.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "古賀電子 | 企業情報 | イプロスものづくり会社案内 | 株式会社 古賀古河電子株式会社 — Jul 26, 2018 · 古賀電子の会社概要 基板実装の高度技術集団【古賀電子】 当社は、基板実装を中心に基板実装後の組立や調整試験なども社内で 行えます。 基板実装に限らず、基板に関わる業務なら何でも引き受ける”ワンス トップソリューション”をご提供できます。 株式会社古賀は、スピード、課題解決力、情報力をもって製造現場の生産技術をサポートする技術商社です。 栃木県に鹿沼と宇都宮、熊本営業所を含め3拠点で事業展開をしております。 古河電子株式会社は、高純度材料、コア・コイル、窒化アルミ（AIN）セラミックス、光学素子・ユニットなど、高純度・高品質なキーマテリアルの提供により、最先端のIT・エレクトロニクス技術を支えています。",
+    "url": "https://mono.ipros.com/company/detail/212685/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装 古賀電子へのお問合わせ — 古賀電子へのお問い合わせフォームです。 プリント基板1枚より全国どこからでも全力で対応いたします。 基板実装に関するお客様からのお問い合わせを心よりお待ち申し上げます。",
+    "url": "https://www.kogadenshi.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 湘南平塚｜基盤実装の高度技術者集団 株式会社古賀電... — 神奈川県平塚市の株式会社古賀電子は基盤実装のプロ集団。エレクトロニクスは人間社会の夢を担っています。私たちはそうした夢をのせて人間社会の快適を目指しています。私たちの技術が豊かな社会・快適な環境づくりに役立つことを信じて、社会に貢献していきたいと願っています。同じ ...",
+    "url": "https://atcompany.jp/kogadenshi/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "基板実装 神奈川県平塚市【古賀電子】 | Hiratsuka-shi Kanagawa株式会社 古賀電子です。... - 基板実装 神奈川県平塚市【古賀電子】 ...基板実装の高度技術者集団 古賀電子です。... - 基板実装 神奈川県平...基板実装 神奈川県平塚市【古賀電子】 | Facebook株式会社 古賀電子です。... - 基板実装 神奈川県平塚市【古賀電子】 ...基板実装の高度技術者集団 古賀電子です。... - 基板実装 神奈川県平...このたびオリジナルキャラクターを作りました。 名前はまだありません... Mar 31, 2026 · 皆様のお越しを心よりお待ちしております。 株式会社古賀電子は、神奈川県が推進する「かながわ 健康企業宣言」に賛同し、 従業員の健康づくりを経営の重要な柱として位置づけ ています。 May 31, 2023 · 株式会社 古賀電子です。 ",
+    "url": "https://www.facebook.com/kogadenshi/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 古賀電子です。... - 基板実装 神奈川県平塚市【古賀電子】 ... May 31, 2023 · 株式会社 古賀電子です。 会社設立から40年以上経ち、6月1日より、いよいよ社長交代となります。 良いことも悪いことも色々あったと思いますが、長い間お疲れ様でした。 今日は従業員の皆様がサプライズで、記念の品を用意してくださいました。 ...",
+    "url": "https://www.facebook.com/kogadenshi/posts/株式会社-古賀電子です会社設立から40年以上経ち6月1日よりいよいよ社長交代となります良いことも悪いことも色々あったと思いますが長い間お疲れ様でした今日は従業員/723041443162767/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装の高度技術者集団 古賀電子です。... - 基板実装 神奈川県平... Jan 30, 2014 · 基板実装の高度技術者集団 古賀電子です。 電子部品を実装（基板実装）した際の品質についての話題です。 部品実装・基板実装を行った後の検査方法ですが、機械による半田付けの自動良否判定、もしくは検査治具を用いて検査を行うというのが一般的 ...",
+    "url": "https://www.facebook.com/kogadenshi/posts/基板実装の高度技術者集団-古賀電子です電子部品を実装基板実装した際の品質についての話題です部品実装基板実装を行った後の検査方法ですが機械による半田付けの自動良否/635495459850170/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装 神奈川県平塚市【古賀電子】 | Facebook Feb 6, 2024 · 見本市に古賀電子も出展いたします。 本日は準備を行ってまいりました。 （会場を出た らまさかの雪景色で驚きました） ブース「G-25」にてお待ち申し上げております。 以下のサイトより事前登録申請もしくは会場にて 登録を行いますと入場無料です。",
+    "url": "https://www.facebook.com/kogadenshi/posts/906713321462244/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装 神奈川県平塚市【古賀電子】 | Hiratsuka-shi Kanagawa Mar 31, 2026 · 皆様のお越しを心よりお待ちしております。 株式会社古賀電子は、神奈川県が推進する「かながわ 健康企業宣言」に賛同し、 従業員の健康づくりを経営の重要な柱として位置づけ ています。",
+    "url": "https://www.facebook.com/kogadenshi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kogadenshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E3%81%AE%E6%8A%80%E8%A1%93%E5%8A%9B/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E5%8D%8A%E7%94%B0%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88%E5%8D%B0%E5%88%B7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/smd%E6%90%AD%E8%BC%89-%E3%83%9E%E3%82%A6%E3%83%B3%E3%82%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E3%83%AA%E3%83%95%E3%83%AD%E3%83%BC-n2%E5%AF%BE%E5%BF%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/x%E7%B7%9A%E6%A4%9C%E6%9F%BB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/bga%E3%83%AA%E3%83%AF%E3%83%BC%E3%82%AF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E8%A8%AD%E5%82%99/%E5%9F%BA%E6%9D%BF%E5%A4%96%E8%A6%B3%E6%A4%9C%E6%9F%BB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/0603%E3%83%81%E3%83%83%E3%83%97%E4%BA%A4%E6%8F%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%AB%98%E5%93%81%E8%B3%AA%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E7%9B%B4%E3%81%97-%E5%9F%BA%E6%9D%BF%E6%94%B9%E9%80%A0-%E5%9F%BA%E6%9D%BF%E6%94%B9%E4%BF%AE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%89%8B%E4%BB%98%E3%81%91%E5%AE%9F%E8%A3%85-%E6%89%8B%E3%81%AF%E3%82%93%E3%81%A0%E5%AE%9F%E8%A3%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%BE%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85%E5%AF%BE%E5%BF%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85-rohs%E5%AF%BE%E5%BF%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E5%95%8F%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%9F%BA%E6%9D%BF%E5%AE%9F%E8%A3%85-%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88-%E8%BB%A2%E6%B3%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BB%A3%E8%A1%A8%E8%80%85%E3%81%94%E3%81%82%E3%81%84%E3%81%95%E3%81%A4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E7%B5%8C%E5%96%B6%E7%90%86%E5%BF%B5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E7%B5%8C%E5%96%B6%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E7%92%B0%E5%A2%83%E7%B5%8C%E5%96%B6%E6%96%B9%E9%87%9D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/iso9001/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kogadenshi.co.jp/app/download/6297329079/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85%EF%BC%88%E5%8F%A4%E8%B3%80%E9%9B%BB%E5%AD%90%EF%BC%89.pdf?t=1692960795",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/app/download/6297328179/%E5%AE%9F%E8%A3%85%E6%8A%80%E8%A1%93%E6%A1%88%E5%86%85%EF%BC%88%E5%8F%A4%E8%B3%80%E9%9B%BB%E5%AD%90%EF%BC%89.pdf?t=1692960968",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/app/download/6297321379/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85%EF%BC%88%E5%86%8A%E5%AD%90%EF%BC%89.pdf?t=1784103299",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kogadenshi.co.jp/app/download/6297321779/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85_%E5%AE%9F%E8%A3%85%E6%8A%80%E8%A1%93%E6%A1%88%E5%86%85%EF%BC%88%E7%B0%A1%E6%98%93A4%E7%89%88%EF%BC%89.pdf?t=1784103403",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%B3%80%E9%9B%BB%E5%AD%90",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furukawa-denshi.co.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://atcompany.jp/kogadenshi/contact/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koga-elec.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kogadenshi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kogadenshi/posts/株式会社-古賀電子です会社設立から40年以上経ち6月1日よりいよいよ社長交代となります良いことも悪いことも色々あったと思いますが長い間お疲れ様でした今日は従業員/723041443162767/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kogadenshi/posts/基板実装の高度技術者集団-古賀電子です電子部品を実装基板実装した際の品質についての話題です部品実装基板実装を行った後の検査方法ですが機械による半田付けの自動良否/635495459850170/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kogadenshi/posts/906713321462244/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kogadenshi/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "古賀電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kogadenshi.co.jp/問題解決サービス/微小ロット基板実装対応/",
+    "https://ja.nc-net.or.jp/company/24998/product/detail/24616/",
+    "https://denken-ec.com/trial/",
+    "https://jpcb.jp/factory/?m=index&shid=172",
+    "https://ja.nc-net.or.jp/company/24998/product/detail/24621/",
+    "https://www.kogadenshi.co.jp/",
+    "https://www.eg-koga.co.jp/products1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀電子 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/古賀電子",
+    "https://www.kogadenshi.co.jp/会社案内/会社概要/",
+    "https://www.furukawa-denshi.co.jp/company/",
+    "https://mono.ipros.com/company/detail/212685/",
+    "https://www.kogadenshi.co.jp/",
+    "https://www.eg-koga.co.jp/company",
+    "https://www.furukawa-denshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀電子 お問い合わせ メール",
+   "results": [
+    "https://www.kogadenshi.co.jp/contact/",
+    "https://atcompany.jp/kogadenshi/contact/",
+    "https://www.koga-elec.co.jp/contact/index.html",
+    "https://www.furukawa-denshi.co.jp/contact/",
+    "https://www.eg-koga.co.jp/contact-us",
+    "https://www.furukawaelectric.com/inquiry/",
+    "https://www.kogadenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 古賀電子",
+   "results": [
+    "https://note.com/masatokoga",
+    "https://note.com/masatokoga/n/n491eb623f6f2",
+    "https://note.com/sangyo_web/n/nea8d7b8356ce",
+    "https://note.com/masatokoga/n/n8eb0f3cbf038",
+    "https://note.com/masatokoga/n/nd0406f098fdb",
+    "https://note.com/masatokoga/n/ndde7472623b3",
+    "https://note.com/kabubake/n/nb1b0d2d4caec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 古賀電子",
+   "results": [
+    "https://x.com/furukawa_elec",
+    "https://x.com/furukawa_elec/status/2116122951535767827",
+    "https://x.com/supernovaonn",
+    "https://x.com/YoichiroKoga",
+    "https://x.com/koga_city_lib/status/2113442440350925023",
+    "https://x.com/tekkoga",
+    "https://x.com/_kogax_"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 古賀電子",
+   "results": [
+    "https://jp.linkedin.com/in/まさたか-古賀-88078b3ab",
+    "https://jp.linkedin.com/in/yuka-koga",
+    "https://www.linkedin.com/pub/dir/輝幸/+",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/jobs/古河電池-デルタ電子-jobs",
+    "https://ch.linkedin.com/in/fabien-lacroix-89713014",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 古賀電子",
+   "results": [
+    "https://www.facebook.com/kogadenshi/",
+    "https://www.facebook.com/kogadenshi/posts/株式会社-古賀電子です会社設立から40年以上経ち6月1日よりいよいよ社長交代となります良いことも悪いことも色々あったと思いますが長い間お疲れ様でした今日は従業員/723041443162767/",
+    "https://www.facebook.com/kogadenshi/posts/基板実装の高度技術者集団-古賀電子です電子部品を実装基板実装した際の品質についての話題です部品実装基板実装を行った後の検査方法ですが機械による半田付けの自動良否/635495459850170/",
+    "https://www.facebook.com/kogadenshi/posts/906713321462244/",
+    "https://www.facebook.com/kogadenshi/posts/514085410725039/",
+    "https://www.facebook.com/kogadenshi/posts/基板実装の高度技術者集団-古賀電子です当社が開発製造まで手がけておりますオリジナル商品テルラインチェッカーですが今年からホームページにて販売を始めていますurl/727169334016115/",
+    "https://www.facebook.com/kogadenshi/posts/このたびオリジナルキャラクターを作りました名前はまだありません性格-明るい好きな色-緑好きな言葉-5s趣味-はんだづけ嫌いな物-イモ特徴尾骶骨からコードがはえて/907809204685989/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/古賀電子",
+    "https://www.tokyo-cci.or.jp/shachonet/profile/2187.html",
+    "https://note.com/koga0701/n/ne8515a9ef6c9",
+    "https://note.com/koga0701/n/n4a518eac5652",
+    "https://www.kogadenshi.co.jp/会社案内/代表者ごあいさつ/",
+    "https://www.kogadenshi.co.jp/会社案内/社長挨拶-旧/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀電子 X 投稿",
+   "results": [
+    "https://www.youtube.com/channel/UC0WKo4RYciL0obuPqh_TU1w",
+    "https://www.instagram.com/kogadenshi/",
+    "https://www.facebook.com/kogadenshi/",
+    "https://x.com/kogatokoe",
+    "https://x.com/kokko_coco/status/2127282017557512290",
+    "https://search.yahoo.co.jp/realtime/search/古賀/",
+    "https://www.kogadenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像4件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式26頁／PDF・画像4件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式26頁／PDF・画像4件／外部11頁・検索9回）"
+ }
+}

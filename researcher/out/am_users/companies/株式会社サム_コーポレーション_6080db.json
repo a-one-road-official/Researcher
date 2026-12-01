@@ -1,0 +1,519 @@
+{
+ "name": "株式会社サム・コーポレーション",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T12:16:24.318864+00:00",
+ "official_url": "http://www.sam-yokohama.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "油濾過器、樹脂洗浄剤(パージ剤)、",
+    "url": "https://www.sam-yokohama.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂（PFA、PTFE）の利点にCNT（カーボンナノチューブ）を均一に混合した材料で、静電気の問題に対応半導体工程の先端化はもちろん、様々な産業の各種安全管理問題まで、静電気による問題を解決するためのソリューションとして開発・検証された製品です",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂残留物クリーニング、金型や部品表面処理で離型性・摺動性向上",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "振動子、圧電セラミック",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "超音波溶接機や食器洗浄機などに使用される高耐久性振動子、圧電セラミック",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "MLCC、2次電池関連、リフト、遮熱シート、バルブ洗浄剤、酸素センサー各種副資材類 、各種ゲージ、特殊工具、特殊副資材、集塵機用ペン、設備メンテナンス用部品及び副資材、各種電子部品、センサー、設備部品PCTFE,PFA素材のシート、丸棒：丸棒形状に押出成型、圧縮成型や、利便性重視したシート状のフッ素樹脂素材成膜処理加工：非粘着コーティング、超高耐食性コーティングの他、樹脂コーティング、遮光コーティングなど",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "■「シリコン＋他の樹脂又は金属」特殊製品対応可能",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1ロットなどの少量から、大規模な数量の調達まで幅広く対応し、最適な調達方法を提案します",
+    "url": "https://www.sam-yokohama.com/",
+    "pass": 1
+   },
+   {
+    "quote": "工業用オーダーメイド部品、",
+    "url": "https://www.sam-yokohama.com/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外顧客からの各種受注生産品、多数納入実績あり",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "海外顧客からの各種受注生産品、多数納入実績あり",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～ サム・コーポレーション | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの生産に対応！耐久性が良く、高品質なシリコン製品です",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "「オーダーメイドは、高い",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "株式会社サム・コーポレーション | 取り扱い製品とサービス",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂（PFA、PTFE）の利点にCNT（カーボンナノチューブ）を均一に混合した材料で、静電気の問題に対応半導体工程の先端化はもちろん、様々な産業の各種安全管理問題まで、静電気による問題を解決するためのソリューションとして開発・検証された製品です",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "船舶関連製品（FrictionBlock/Boss,Pulley他）鼓形ウォームギヤ、ギヤードモーター、シリコン製品、クリーンルーム用ケミカルフィルター、半導体関連特殊ガス等ダイヤモンド工具、各種治具、超硬ピン、海外メンテナンス部品や設備の手配",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "その他海外製品の日本導入についてご相談ください",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、日本現地の多様な専門中古機器取扱ネットワークと提携し、製品を確保し、ビデオ会議を通じた動作デモ後、韓国へ輸出しています",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "掲載商品以外にも多数取扱い製品がございますので、お問い合わせフォームよりご連絡ください",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "まずは、御社の取扱い製品を海外へ",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "高品質、コストパフォーマンス高い製品をお探しの企業様",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "天然繊維、化学繊維、無機繊維等の繊維原料および糸、織・編物、衣服等の繊維製品の輸出入業ならびに売買業",
+    "url": "https://www.sam-yokohama.com/services",
+    "pass": 1
+   },
+   {
+    "quote": "鉄鋼、非鉄金属、金属鉱物、 非金属鉱物、 およびそれらの製品の輸出入業ならびに売買業",
+    "url": "https://www.sam-yokohama.com/services",
+    "pass": 1
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～ サム・コーポレーション | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの生産に対応！耐久性が良く、高品質なシリコン製品です",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、産業機器、医療機器用などに使用できる「株式会社チャルゴムキーボード」のシリコン製品を取扱っております",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "ご要望に合わせ、敏感度設計可能なリモコン関連製品やバックライトで",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "多様な使用環境でも視認性の強化が図れる製品、診断キット等に使用できる透明度が高い液状シリコン製品など、幅広く取り扱っております",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "■導電性製品(Conductive rubber)",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "■「シリコン＋他の樹脂又は金属」特殊製品対応可能",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社チャルゴムキーボード製 シリコン製品",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "韓国製品を含め、その他海外製品を幅広く取扱っており、",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (22)",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコーン製品「耐高熱スチーム性シリコーンガスケット」",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコーン製品（MOMENTIVE社製）「納期を是非相談下さい」",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチックマグネット・電波吸収体・シリコーン製品",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "フッ素樹脂（PFA、PTFE）の利点にCNT（カーボンナノチューブ）を均一に混合した材料で、静電気の問題に対応半導体工程の先端化はもちろん、様々な産業の各種安全管理問題まで、静電気による問題を解決するためのソリューションとして開発・検証された製品です",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "韓国内最大の半導体設備メーカーを通じ、顧客検証済み",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "主な用途）半導体ケミカル関連、洗浄関連各種設備の部品対応その他静電気問題用途も相談可能",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "船舶関連製品（FrictionBlock/Boss,Pulley他）鼓形ウォームギヤ、ギヤードモーター、シリコン製品、クリーンルーム用ケミカルフィルター、半導体関連特殊ガス等ダイヤモンド工具、各種治具、超硬ピン、海外メンテナンス部品や設備の手配",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "半導体やディスプレイ製造工程における排気配管の詰まり問題を根本から解決する次世代の流量制御ソリューション",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂残留物クリーニング、金型や部品表面処理で離型性・摺動性向上",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社FRDは、韓国の半導体、ソーラー、ディスプレイ、LED用の特殊ガス専門の製造販売メーカー",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "遮熱シート、エコクリーナー（有機物分解による油・錆び・ヘドロ等の洗浄剤）、金型仕上げ用特殊工具、レーザー溶接機用溶接棒他多数",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "車両、船舶、航空機、 家庭用電気器具、コンピューター、通信機械器具度量衡器、計量器、医療器具、 およびそれらの部品の輸出入業ならびに売買業",
+    "url": "https://www.sam-yokohama.com/services",
+    "pass": 1
+   },
+   {
+    "quote": "医薬品、動物用医薬品、医薬部外品、 歯科材料、衛生用品および化粧品の輸出入業ならびに売買業",
+    "url": "https://www.sam-yokohama.com/services",
+    "pass": 1
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～ サム・コーポレーション | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "【小ロット対応可能】シリコン製品～産業機器、医療機器用など～",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、産業機器、医療機器用などに使用できる「株式会社チャルゴムキーボード」のシリコン製品を取扱っております",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   },
+   {
+    "quote": "■医療機器、産業機器などに多数実績あり",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "MFA (Mass Flow Amplifier) システム",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "関連リンク - http://www.sam-yokohama.com/",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "掲載商品以外にも多数取扱い製品がございますので、お問い合わせフォームよりご連絡ください",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "生産性向上に向けての商品をお探しの企業の方から、数多くお問い合わせいただいております",
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社サム・コーポレーション — 海外で生産される優良な商品・部品を 日本国内に紹介・販売します。 日本製品を海外市場へ。 高品質な日本製品を必要としている 企業への橋渡し。 手続き代行から現地パートナー紹介まで、海外ビジネスを全面的に 支援します。",
+    "url": "https://www.sam-yokohama.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サム・コーポレーション | 取り扱い製品とサービス — 当社は、日本現地の多様な専門中古機器取扱ネットワークと提携し、製品を確保し、ビデオ会議を通じた動作デモ後、韓国へ輸出しています。 詳細は個々の状況に応じてご相談ください。",
+    "url": "https://www.sam-yokohama.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サム・コーポレーション | お問い合わせ — サイトマップ ホーム 取り扱い製品とサービス ニュース 会社概要 事業内容 お問い合わせ ポリシー プライバシーポリシー アクセス 神奈川県 横浜市 西区 平沼 1丁目13番14号 パーク・ノヴァ横浜・壱番館 606号 電話 :",
+    "url": "https://www.sam-yokohama.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "菅原 朋宏 - 株式会社サム・コーポレーション - 会長 | LinkedIn 株式会社サム・コーポレーション - 会長 · 職歴: 株式会社サム・コーポレーション · 場所: 練馬区。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで菅原 朋宏さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/朋宏-菅原-855a25250",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sam-yokohama.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sam-yokohama.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sam-yokohama.com/company-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sam-yokohama.com/services",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000528605/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sam-corp.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sam3110.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/朋宏-菅原-855a25250",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サム・コーポレーション 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000528605/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.sam-yokohama.com/",
+    "https://www.sam-yokohama.com/products",
+    "https://www.bane-shisaku.com/products/",
+    "https://www.ms-corporation.jp/",
+    "http://sam-co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サム・コーポレーション 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "サム・コーポレーション お問い合わせ メール",
+   "results": [
+    "https://www.sam-corp.com/contact/",
+    "https://www.sam-yokohama.com/contact",
+    "https://www.sam3110.com/contact/",
+    "https://www.sun-corp.net/pages/5/",
+    "https://www.samco.co.jp/contact/",
+    "https://www.sam-jp.com/contact/",
+    "https://sum-inc.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サム・コーポレーション",
+   "results": [
+    "https://note.com/kabu_times/n/nfdb5d824418c",
+    "https://note.com/hr793/n/nbaefd0bad1c4",
+    "https://tales.note.com/",
+    "https://note.com/anatagohanyo/n/n4bce808c9f12",
+    "https://note.com/asahikokura0805/n/n77f32247d405",
+    "https://note.com/hr793/n/na5626c5d9508",
+    "https://note.com/kakuka0904/n/n3f7a9e690a32"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サム・コーポレーション",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/something5505",
+    "https://x.com/samconow",
+    "https://x.com/samco_inc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サム・コーポレーション",
+   "results": [
+    "https://www.linkedin.com/company/saman-corporation",
+    "https://in.linkedin.com/company/sam-corporate",
+    "https://sg.linkedin.com/company/sam-corporate",
+    "https://jp.linkedin.com/in/朋宏-菅原-855a25250",
+    "https://jp.linkedin.com/company/sumco",
+    "https://sn.linkedin.com/company/samcorporate",
+    "https://www.linkedin.com/company/sam-corporate"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サム・コーポレーション",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "サム・コーポレーション note 社長",
+   "results": [
+    "https://www.sam-yokohama.com/company-info",
+    "https://www.sam-yokohama.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sam_2025",
+    "https://www.sam3110.com/outline/",
+    "https://note.com/raysum/n/n538bb70967e5",
+    "https://www.sumcosi.com/corporate/officer.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サム・コーポレーション X 投稿",
+   "results": [
+    "https://www.sam-yokohama.com/",
+    "https://sam3110.com/",
+    "https://x.com/adsum_jp/status/2127010783188127837",
+    "https://x.com/SamMecoilman/status/2093376509851611550",
+    "https://x.com/WoweeYouth/status/2127032714096484739",
+    "https://x.com/TolandVlog/status/2046461234602770762",
+    "https://x.com/Xcorpjp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

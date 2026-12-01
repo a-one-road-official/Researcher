@@ -1,0 +1,853 @@
+{
+ "name": "株式会社HNS",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:06:39.766588+00:00",
+ "official_url": "https://h-network-s.net",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　盛田真司 取締役社長　堀本直樹 会長（執行役員）　小西照郎",
+    "url": "https://h-network-s.net/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　盛田真司 取締役社長　堀本直樹 会長（執行役員）　小西照郎",
+    "url": "https://h-network-s.net/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒222-0033　神奈川県横浜市港北区新横浜2-12-11 光正第3ビル 9階",
+    "url": "https://h-network-s.net/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒222-0033　神奈川県横浜市港北区新横浜2-12-11 光正第3ビル 9階",
+    "url": "https://h-network-s.net/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒222-0033 神奈川県横浜市港北区新横浜2-12-11 光正第3ビル 9階 Tel： 045-620-2547 (代表) Fax：045-620-2557",
+    "url": "https://h-network-s.net/access/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業概要",
+    "value": "エレクトロニクス関連の技術商社 1） プリント基板事業 （試作製造､量産製造の受託） ■プリント基板､実装､部品調達及び製造全般 ■プリント基板技術のコンサルティング 2） 製品開発事業 （製品開発の受託） ■ODM開発、IoT開発 ■組み込みシステム開発（ハードウェア＋ソフトウェア） ■FPGA設計、評価ボード開発、プリント基板設計、筐体設計 ■ソフトウェア開発（組み込み系、サーバー系、アプリ系、Web系） ■EMC、各種評価試験",
+    "url": "https://h-network-s.net/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "エレクトロニクス関連の技術商社 1） プリント基板事業 （試作製造､量産製造の受託） ■プリント基板､実装､部品調達及び製造全般 ■プリント基板技術のコンサルティング 2） 製品開発事業 （製品開発の受託） ■ODM開発、IoT開発 ■組み込みシステム開発（ハードウェア＋ソフトウェア） ■FPGA設計、評価ボード開発、プリント基板設計、筐体設計 ■ソフトウェア開発（組み込み系、サーバー系、アプリ系、Web系） ■EMC、各種評価試験",
+    "url": "https://h-network-s.net/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "弥栄株式会社（組み込みシステム開発） 株式会社アイエス（ソフトウェア開発） BlueOC JAPAN（ベトナムAI・ソフトウェア関連会社の日本法人）",
+    "url": "https://h-network-s.net/",
+    "pass": 1
+   },
+   {
+    "label": "関連会社",
+    "value": "弥栄株式会社（組み込みシステム開発） 株式会社アイエス（ソフトウェア開発） BlueOC JAPAN（ベトナムAI・ソフトウェア関連会社の日本法人）",
+    "url": "https://h-network-s.net/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 － 技術商社の株式会社 HNS — 会社概要 － 技術商社の株式会社 HNS h-network-s.net http://h-network-s.net > company",
+    "url": "http://h-network-s.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社HNS — 株式 会社HNS 株式会社HNS https://h-ns.jp",
+    "url": "https://h-ns.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "HNS | 企業 情報 | イプロスものづくり — HNS | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2068409/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 沖縄日立ネットワークシステムズ株式会社 — 会社概要 - 沖縄日立ネットワークシステムズ株式会社 沖縄日立ネットワークシステムズ株式会社 https://www.ohns.co.jp > about > company",
+    "url": "https://www.ohns.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ － 技術商社の株式会社 HNS — お問い合わせ － 技術商社の株式会社 HNS h-network-s.net https://h-network-s.net > contact",
+    "url": "https://h-network-s.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 HNS ｜太陽光発電、営業代行、人材育成｜群馬県桐生市 — 株式会社 HNS ｜太陽光発電、営業代行、人材育成｜群馬県桐生市 hns-t.co.jp https://hns-t.co.jp > contact",
+    "url": "https://hns-t.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ハイネスソリューションズ株式会社 — お問い合わせ - ハイネスソリューションズ株式会社 ハイネスソリューションズ株式会社 https://kj-hns.co.jp > contact",
+    "url": "https://kj-hns.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | アリスタヘルスアンドニュートリション ... — お問い合わせ | アリスタヘルスアンドニュートリション ... アリスタヘルスアンドニュートリションサイエンス株式会社 https://ahns.arysta-hns.jp > contact",
+    "url": "https://ahns.arysta-hns.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ HNS エンジニアリング株式会社 — お問い合わせ ｜ HNS エンジニアリング株式会社 HNSエンジニアリング株式会社 https://www.hnseng.co.jp > pages",
+    "url": "https://www.hnseng.co.jp/pages/3/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社HNS｜太陽光発電、営業代行、人材育成｜群馬県桐生市",
+    "url": "https://hns-t.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "スパムメール防止のため、こちらのボックスにチェックを入れてから送信してください",
+    "url": "https://hns-t.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "HNS 条約、発効カウントダウン開始｜物流DAO - note HNS 条約、発効カウントダウン開始｜物流DAO - note note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "My First \"Cookie  \" 3. HNS -aneki.mp4｜カーナィヴェル - note My First \"Cookie  \" 3. HNS -aneki.mp4｜カーナィヴェル - note note https://note.com > エンタメ > アニメ",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HNS の人気・新着記事まとめ - note HNS の人気・新着記事まとめ - note note https://note.com > tag > HNS",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "日記システム「 HNS 」をRubyとVue.jsで再構築した話 - note 日記システム「 HNS 」をRubyとVue.jsで再構築した話 - note note https://note.com > コンピュータ・IT > ウェブ開発",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "HNS - note HNS - note note https://note.com > hns_2023",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "HNS条約、発効カウントダウン開始｜物流DAO",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "「無関係」と思っていた日本の荷主が知るべきこと",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月、IMO法律委員会（LEG 113）の会場で、ベルギー・ドイツ・オランダ・スウェーデンの4カ国が一斉に批准書を寄託しました。これにより2010 HNS条約(The Hazardous and Noxious Substances Convention*)の締約国は12カ国に達し、最短で",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "日本は未批准。しかし「批准していないから関係ない」は、半分しか正しくないのです。どういう状況か確認していきましょう。",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "*危険物質及び有害物質の海上輸送に関連する損害についての責任並びに損害賠償及び補償に関する国際条約",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "１．HNS条約とは何か——補償制度の「最後のピース」",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "物流DAOのメンバーシップ。物流のプロフェッショナルが集まって作成し幅広い物流知識を体系化した物流N…",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "（こちらは利用ユーザー向けです。記事作成参加には物流DAOのDiscodeからご参加ください。）",
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "pass": 3
+   },
+   {
+    "quote": "My First \"Cookie☆\" 3. HNS-aneki.mp4｜カーナィヴェル",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "My First \"Cookie☆\" 3. HNS-aneki.mp4",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "H A T S U T O U K O N G",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Overview of HNS-aneki",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Reading: Hinase (Real name: Haruka Hinase)",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Friendliness toward Cookie☆ fans: 5/5 (She doesn't care at all. In fact, she's bewitching them)",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Alive or dead: Dead (Her Twitter account has also been deleted)",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The voice actress who played Alice in the original Cookie☆. Being sandwiched between the two major monotone voice actresses, RU and UDK, she performed cutely and skillfully, leading her to be worshipped as an \"angel.\" Despite appearing from the very first installment, she is so popular that she is said to be \"the definitive Alice,\" surpassing other voice actresses who played the role (Source: Me).",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "産業・シン・ケツゴウ #01｜HNSって、何をするネットワーク？",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "宇月物語☆ 第１８話RIM一家ルート 乙女の悩み☆ 5（RUルート）",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "【9/15 再始動！！】BitradeXを見捨てない理由。1万ドル再投資とBXC億り人狙い、そして「紹介元難民」救済について。",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "HSC・HSPは「社会性」の中でなぜ生きづらくなるのか",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "Leather Pulse: 世界の皮革動態報告（2026年6月号）",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "日記システム「HNS」をRubyとVue.jsで再構築した話",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "彼（AI）は何になろうとしているのか？ ── HNSの覚醒と自己再帰",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "Docker Desktop (WSL2) 起動障害のエラーコード別解決策およびメモリ管理完全ガイド",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "日記システム「HNS」をRubyとVue.jsで再構築した話｜kogfx",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "日記システム「HNS」をRubyとVue.jsで再構築した話",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "「Hyper Nikki System (HNS)」",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "で日記を書いている人いますか？ 今でも書かれていますか？ 私は書いています。しかし、オリジナルのWebページが閉鎖されて行く年も経ちました。でも、RURIコードによる閲覧制限機能が私には欲しくて他のシステムに移る気が起きませんでいした。しかし、perlで作成されたシステムで、今のperlではいくつかの修正が必要です。",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、この度、このHNSを現代のWeb技術で扱いやすく再構築した**「hnsReborn」**を開発し、GitHubで公開しました。",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、hnsRebornで何ができるのか、どうやって使うのかをご紹介します。",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "hnsRebornは、HNF形式（Hyper Nikki File）の日記データを解析し、モダンなHTMLとして表示するためのツールセットです。",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "Perlで動いていたオリジナルのシステムとは異なり、",
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】12月1日の収支報告｜未受取利息が0.9 ADAO2を突破",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】11月30日の収支報告｜未受取利息0.8558 ADAO2、前回から＋0.0921",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】45日間で約30億円増。ADAO2の流動性を46日分の報告で追ってみた",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】11月28日の収支報告｜未受取利息0.7637 ADAO2、アンロック可能分が0.5 ADAO2超え",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】LPボンド20％割引から見る通常ステーキングとの差は？",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】11月27日の収支報告｜未受取利息が0.7181 ADAO2に",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】11月26日の収支報告｜未受取利息が0.6728 ADAO2に",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   },
+   {
+    "quote": "【Web Key Plus(Anubisチェーン)】11月25日の収支報告｜未受取利息が0.6277 ADAO2に",
+    "url": "https://note.com/hns_2023",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Reading: Hinase (Real name: Haruka Hinase)",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "She was worshipped as an angel for a long time, but suddenly started a live stream in 2016. It is said that some were puzzled while others were convinced by the true nature of HNS that appeared there.",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike UDK, she didn't do live streams in the beginning, so another characteristic of hers is that her characterization was almost entirely determined by fan creations at first.",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ALC who became the performer of the Day of Wrath",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Refers to Daiyousei, who appeared as a mob character in the Rikkyo part (a penance). HNS-aneki provides the voice. At first, her popularity was low, but gradually unique settings were incorporated, and she became a completely different character. Therefore, I intend to explain her in a separate article. DIYUSI is an abbreviation of \"DAIYOUSEI\". It seems to be read as \"Diyushi\".",
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "408. 医療費3,195,676円",
+    "url": "https://note.com/tag/HNS",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Handshake (@ HNS ) / X Handshake (@ HNS ) / X X https://x.com > HNS",
+    "url": "https://x.com/HNS",
+    "pass": 3
+   },
+   {
+    "quote": "Hispanic Neuropsych Society ( HNS ) (@HNSneuropsych) / X Hispanic Neuropsych Society ( HNS ) (@HNSneuropsych) / X X https://x.com > HNSneuropsych",
+    "url": "https://x.com/HNSneuropsych",
+    "pass": 3
+   },
+   {
+    "quote": "# hns - Search / X # hns - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/hns?src=hashtag_click",
+    "pass": 3
+   },
+   {
+    "quote": "Saudi Journal for ORL- HNS (@SaudiHns) / X Saudi Journal for ORL- HNS (@SaudiHns) / X X https://x.com > SaudiHns",
+    "url": "https://x.com/SaudiHns",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HNS Partners - LinkedIn HNS Partners - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/hns-partners",
+    "pass": 3
+   },
+   {
+    "quote": "HNS Sports Group | LinkedIn HNS Sports Group | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/hns-sports-group",
+    "pass": 3
+   },
+   {
+    "quote": "HNS Recruitment Consultancy - LinkedIn HNS Recruitment Consultancy - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/hns-recruitment-consultancy",
+    "pass": 3
+   },
+   {
+    "quote": "HNS GROUP | LinkedIn HNS GROUP | LinkedIn LinkedIn https://www.linkedin.com > hnsgroup",
+    "url": "https://www.linkedin.com/company/hnsgroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "H.N.S Training Facility | Houston TX - Facebook H.N.S Training Facility | Houston TX - Facebook Facebook https://www.facebook.com > HNSTrainingFacility",
+    "url": "https://www.facebook.com/HNSTrainingFacility/",
+    "pass": 3
+   },
+   {
+    "quote": "House of Neighborly Service - HNS | San Antonio TX - Facebook House of Neighborly Service - HNS | San Antonio TX - Facebook Facebook https://www.facebook.com > ... > Charity Organization",
+    "url": "https://www.facebook.com/HNSToday/",
+    "pass": 3
+   },
+   {
+    "quote": "#HypoglossalNerveStimulation ( HNS ) is an implantable ... #HypoglossalNerveStimulation ( HNS ) is an implantable ... Facebook https://www.facebook.com > JAMAOtolaryngology > posts",
+    "url": "https://www.facebook.com/JAMAOtolaryngology/posts/hypoglossalnervestimulation-hns-is-an-implantable-device-therapy-for-patients-wi/1655501533122529/",
+    "pass": 3
+   },
+   {
+    "quote": "Hns Escobar (@EscobarHnS) - Facebook Hns Escobar (@EscobarHnS) - Facebook Facebook https://www.facebook.com > Pages > Public figure",
+    "url": "https://www.facebook.com/EscobarHnS/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://h-network-s.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/odm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-network-s.net/business_model/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://h-network-s.net/wp-content/uploads/2022/05/449e42143ff2b3ff419b9f9c85f5643d.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/1848-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.human-nets.com/jigyo/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://h-ns.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hns-t.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kj-hns.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aominant/n/nad72df7b31b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/HNS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HNS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HNSneuropsych",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/hns?src=hashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SaudiHns",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hns-partners",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hns-sports-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hns-recruitment-consultancy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hnsgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HNSTrainingFacility/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HNSToday/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JAMAOtolaryngology/posts/hypoglossalnervestimulation-hns-is-an-implantable-device-therapy-for-patients-wi/1655501533122529/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EscobarHnS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/HNS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hns_2023",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/hns?src=hashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HNS 取扱製品 試作 小ロット",
+   "results": [
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://injection-lab.com/technology/1848-2.html",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://toolless.com/ja/low-volume-enclosure-manufacturing/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.sakura-elec.com/jigyo/harness/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HNS 会社概要 事業内容",
+   "results": [
+    "http://h-network-s.net/company/",
+    "http://www.human-nets.com/jigyo/index.html",
+    "https://h-ns.jp/",
+    "https://mono.ipros.com/company/detail/2068409/",
+    "https://www.ohns.co.jp/about/company/",
+    "https://ikigai-media.jp/manage-interview/47032/",
+    "https://chiryoutoshigoto.mhlw.go.jp/case/case_99.html",
+    "https://www.buffett-code.com/company/6ijqw2lrh7/",
+    "https://compalyze.co.jp/company/2120001167139",
+    "https://h-network-s.net/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HNS お問い合わせ メール",
+   "results": [
+    "https://h-network-s.net/contact/",
+    "https://hns-t.co.jp/contact/",
+    "https://kj-hns.co.jp/contact/",
+    "https://ahns.arysta-hns.jp/contact.html",
+    "https://www.hnseng.co.jp/pages/3/",
+    "https://mdpc.or.jp/sp/certificate/hns.html",
+    "https://www.pc-hns.com/inquiry/",
+    "https://www.jshns.org/modules/about/index.php?content_id=17",
+    "https://h-ns.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com HNS",
+   "results": [
+    "https://note.com/aominant/n/nad72df7b31b7",
+    "https://note.com/jolly_stilt6506/n/n67cacc861c57?hl=en",
+    "https://note.com/tag/HNS",
+    "https://note.com/large_plover6880/n/n02c95ff1d739",
+    "https://note.com/jibikapostdoc/n/n78e272cc3230",
+    "https://note.com/hns_2023/n/n452e16d72aa6?hl=en",
+    "https://note.com/monster_comms/n/nc5fa1d4b8d59",
+    "https://note.com/kjkawamoto/n/n337a4e0d7716",
+    "https://note.com/hns_2023/n/n16d747cb2069?hl=en",
+    "https://note.com/qlv/n/n8b14d582c0c9?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com HNS",
+   "results": [
+    "https://x.com/HNS",
+    "https://x.com/HNSneuropsych",
+    "https://x.com/hashtag/hns?src=hashtag_click",
+    "https://x.com/SaudiHns",
+    "https://x.com/HNS_CFF/status/2046250829183652108",
+    "https://x.com/HNSfamily/status/2099841262392070612",
+    "https://x.com/HNS_CFF/status/2077413760306708765",
+    "https://x.com/oto_uw",
+    "https://x.com/HNS_CFF/status/2076972403721208055",
+    "https://x.com/HNS_CFF/status/2077785671951954104/photo/2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com HNS",
+   "results": [
+    "https://www.linkedin.com/company/hns-partners",
+    "https://www.linkedin.com/company/hns-sports-group",
+    "https://www.linkedin.com/company/hns-recruitment-consultancy",
+    "https://www.linkedin.com/company/hnsgroup",
+    "https://www.linkedin.com/company/hns-consulting-inc",
+    "https://www.linkedin.com/company/hide-and-seek-recovery",
+    "https://www.linkedin.com/company/health-network-solutions",
+    "https://je.linkedin.com/jobs/what%20products%20does%20Invadigm%20offer.hns-jobs",
+    "https://au.linkedin.com/company/home-nurse-services",
+    "https://www.linkedin.com/company/hnsplatform"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com HNS",
+   "results": [
+    "https://www.facebook.com/HNSTrainingFacility/",
+    "https://www.facebook.com/HNSToday/",
+    "https://www.facebook.com/JAMAOtolaryngology/posts/hypoglossalnervestimulation-hns-is-an-implantable-device-therapy-for-patients-wi/1655501533122529/",
+    "https://www.facebook.com/EscobarHnS/",
+    "https://www.facebook.com/hnsrecovery/",
+    "https://www.facebook.com/HNSInc/",
+    "https://www.facebook.com/p/HNS-Refrigeration-Service-LLC-100078925297644/",
+    "https://www.facebook.com/HNSGRP/about/",
+    "https://www.facebook.com/EUHNS/",
+    "https://www.facebook.com/fb-answers/what-does-hns-stand-for-in-croatian-football/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HNS note 社長",
+   "results": [
+    "https://note.com/tag/HNS",
+    "https://note.com/hns_2023",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/handsoff_inc/all",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://diamond.jp/articles/-/388572",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HNS X 投稿",
+   "results": [
+    "https://x.com/hashtag/hns?src=hashtag_click",
+    "https://www.hnsconvention.org/",
+    "https://www.entnet.org/about-us/aao-hns-f-publications/",
+    "https://apps.apple.com/us/developer/hns/id1757892636",
+    "https://hnsmagazine.com/",
+    "https://x.com/ss_boco/status/2125945479905341803",
+    "https://www.pumabrowser.com/ja/blog/browse-ens-ipfs-unstoppable/",
+    "https://www.pinterest.com/xmxm1xx/hns/",
+    "https://x.com/toi_HNS",
+    "https://x.com/ruka_HNS"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索9回）"
+ }
+}

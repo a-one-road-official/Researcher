@@ -1,0 +1,561 @@
+{
+ "name": "SenseING",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T12:24:58.228922+00:00",
+ "official_url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Asset tracking has become an important way for companies to streamline their business processes and automate the management of their assets. Asset tracking offers numerous advantages, especially when assigning items to projects. This is because the booking process can be fully automated, saving companies time and money.",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "All in all, object tracking offers companies the opportunity to improve their operations and save valuable resources.",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Would you like to optimise your operating processes?",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Show us which pages people read, how they find the site and where they get stuck, so we can improve it (Google Analytics, Microsoft Clarity).",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Your browser sent a Global Privacy Control signal, so Marketing stays off.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "What problem did they face?",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Food logistics require precise monitoring of temperature and storage conditions to prevent spoilage and ensure regulatory compliance. The client sought an IoT platform that could.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Provide real-time data visualization and alerts.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "With ThingsBoard, the client improved compliance with food safety regulations by automating temperature documentation. Manual monitoring was reduced, decreasing the risk of human error.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond customer-facing applications, the company integrated ThingsBoard into its own production monitoring, showcasing the platform's versatility. This internal use case reinforced the system's reliability and robustness.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Internal process optimization",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "How ThingsBoard helps cold chain monitoring improve operations with IoT?",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Cold chain operators must track temperature and humidity levels across warehouses, transportation fleets, and storage units. ThingsBoard centralizes all monitoring into a single, easy-to-use platform, providing instant access to critical environmental data.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Operators can respond in real-time, preventing costly product spoilage.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Predictive maintenance for refrigeration units",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment failures in refrigeration units can lead to massive losses. Predictive maintenance powered by ThingsBoard prevents breakdowns before they happen, reducing downtime and maintenance costs.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT sensors monitor compressor health, power consumption, and temperature stability.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom dashboards help visualize adherence to SOPs (Standard Operating Procedures).",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Cold chain logistics involve multiple stakeholders—from manufacturers to distributors and retailers. ThingsBoard enables seamless real-time tracking across the entire supply chain, ensuring products remain within optimal conditions.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "AI-driven analytics predict potential risks and suggest alternative solutions.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "\"With ThingsBoard, we can offer our customers a customised IoT platform that has been specially developed for monitoring temperature and storage conditions in food logistics. One of the platform's greatest strengths is its low-code approach, which allows us to implement complex solutions with minimal development effort. Tha...\"",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Monitor and localise load carriers",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it's vehicles, small equipment, containers or load carriers, we have a suitable solution for you. Our asset tracking solutions are extremely flexible and can be adapted to different requirements.",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to find a custom-fit tracking solution for your business. Our experienced team is available to answer your questions and find a solution that is tailored to your exact requirements.",
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "If a cooling unit fails or a truck's temperature rises above the set limit, an instant notification is sent via email, SMS, or push notification.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cold chain operators must track temperature and humidity levels across warehouses, transportation fleets, and storage units. ThingsBoard centralizes all monitoring into a single, easy-to-use platform, providing instant access to critical environmental data.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT sensors placed in storage units, trucks, and warehouses continuously measure temperature and humidity.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated alerts notify operators when temperature thresholds are exceeded.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Operators can respond in real-time, preventing costly product spoilage.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Cold chain logistics involve multiple stakeholders—from manufacturers to distributors and retailers. ThingsBoard enables seamless real-time tracking across the entire supply chain, ensuring products remain within optimal conditions.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Operators get real-time updates on environmental conditions along the delivery route.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "How SenseING GmbH Optimized Cold Chain Monitoring | Case ... — Discover how SenseING GmbH enhanced food logistics by integrating ThingsBoard's IoT platform—achieving real-time temperature monitoring, reducing human error, and ensuring regulatory compliance across 100+ storage and transportation units.",
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: SenseING GmbH achieves real-time cold chain ... — SenseING GmbH, a company specializing in food logistics, faced the challenge of ensuring food safety and regulatory compliance by needing a reliable, scalable IoT solution for automated temperature monitoring.",
+    "url": "https://www.casestudies.com/company/thingsboard/case-study/senseing-gmbh-automates-temperature-monitoring-across-100-units-with-thingsboard",
+    "pass": 3
+   },
+   {
+    "quote": "SenseING 2026 Company Profile: Valuation, Funding & Investors ...Sensing Revenue, Funding & Valuation - prospeo.ioSense - 2026 Company Profile, Team, Funding & Competitors ...SenseING - 2025 Company Profile, Team, Funding, Competitors ...Worldsensing Information - RocketReachCommon Sensing – Strategic Position & Company Metrics – 2026 — Information on valuation, funding, cap tables, investors, and",
+    "url": "https://pitchbook.com/profiles/company/539988-85",
+    "pass": 3
+   },
+   {
+    "quote": "Sense - 2026 Company Profile, Team, Funding & Competitors ...SenseING - 2025 Company Profile, Team, Funding, Competitors ...Worldsensing Information - RocketReachCommon Sensing – Strategic Position & Company Metrics – 2026 — Sep 11, 2026 · Sense is a series D company based in Cambridge (United States), founded in 2013 by Chris Micali. It operates as a Smart energy platform providing real-time elec",
+    "url": "https://tracxn.com/d/companies/sense/___s-qoTnZ5RQQ8P-kn8cuUZ0gCObKLV2cvvkTU-54BFY",
+    "pass": 3
+   },
+   {
+    "quote": "SenseING - 2025 Company Profile, Team, Funding, Competitors ...Worldsensing Information - RocketReachCommon Sensing – Strategic Position & Company Metrics – 2026 — Jun 20, 2025 · SenseING is a funded company based in Karlsruhe (Germany), founded in 2018 by Sven Kruse and Kiryl Deschuk. It operates as a Provider of sensors for cold chain monitoring. Worldsensing is a Business Services General, Indu",
+    "url": "https://tracxn.com/d/companies/senseing/__8h2ewmWIHVhlcQ4SetBNEg0Rrqp0OntiWL3_OorCTV8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "𓆩𓆪 on X: \"senseing 2nd evan's album... if it's closer than we .... senseing 2nd evan's album... if it's closer than we might actually think 16 Nov 2026 08:48:11",
+    "url": "https://x.com/menusukarteri/status/2122250365840326876",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SenseING - LinkedIn Willkommen bei SenseING - Ihrem einfachen Einstieg in die Welt der vernetzten Objekte. Wir automatisieren Dokumentationsprozesse wie die Temperaturüberwachung und ermöglichen das Tracking...",
+    "url": "https://www.linkedin.com/company/senseing-sensor-technology",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://senseing.de/en/iot-solutions/asset-tracking/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://research.konicaminolta.com/jp/column/sensing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloud-for-all.com/blog/what-is-sensing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000019.000169660.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crexgroup.com/ja/manufacturing/digital/sensing-technology-types-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sick.com/jp/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siliconsensing.com/ja",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vision-sensing.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensingco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensingco.com/collections/all-products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japansensing.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sensing-icg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thingsboard.io/case-studies/senseing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/thingsboard/case-study/senseing-gmbh-automates-temperature-monitoring-across-100-units-with-thingsboard",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hsisensing.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bellsensing.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/worldsensing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/539988-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sense/___s-qoTnZ5RQQ8P-kn8cuUZ0gCObKLV2cvvkTU-54BFY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/senseing/__8h2ewmWIHVhlcQ4SetBNEg0Rrqp0OntiWL3_OorCTV8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/menusukarteri/status/2122250365840326876",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/senseing-sensor-technology",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SenseING 日本 導入",
+   "results": [
+    "https://research.konicaminolta.com/jp/column/sensing/",
+    "https://www.cloud-for-all.com/blog/what-is-sensing",
+    "https://prtimes.jp/main/html/rd/p/000000019.000169660.html",
+    "https://crexgroup.com/ja/manufacturing/digital/sensing-technology-types-examples/",
+    "https://media.stockmark.co.jp/articles/sensing/",
+    "https://www.srigroup.co.jp/products/tire/as/sensingcore.html",
+    "https://www.manufacturing-world.jp/hub/ja-jp/blog/article39.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sick.com/jp/ja/",
+    "https://siliconsensing.com/ja",
+    "https://www.vision-sensing.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.senbasensor.com/",
+    "https://www.ipsen.com/japan/会社/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING Japan",
+   "results": [
+    "https://sensingco.com/",
+    "https://sensingco.com/collections/all-products",
+    "https://japansensing.com/",
+    "https://www.sensing-icg.co.jp/",
+    "https://www.instagram.com/sensingco/",
+    "https://www.sensing-icg.co.jp/corporate/",
+    "https://siliconsensing.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING manufacturing customer case study",
+   "results": [
+    "https://thingsboard.io/case-studies/senseing/",
+    "https://www.casestudies.com/company/thingsboard/case-study/senseing-gmbh-automates-temperature-monitoring-across-100-units-with-thingsboard",
+    "https://hsisensing.com/case-studies/",
+    "https://www.bellsensing.com/resources/case-studies/",
+    "https://solution.murata.com/en-global/cases",
+    "https://www.sensemfg.com/",
+    "https://www.augury.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/worldsensing",
+    "https://pitchbook.com/profiles/company/539988-85",
+    "https://tracxn.com/d/companies/sense/___s-qoTnZ5RQQ8P-kn8cuUZ0gCObKLV2cvvkTU-54BFY",
+    "https://tracxn.com/d/companies/senseing/__8h2ewmWIHVhlcQ4SetBNEg0Rrqp0OntiWL3_OorCTV8",
+    "https://prospeo.io/c/sensing-revenue",
+    "https://rocketreach.co/worldsensing-profile_b5cda6bff42e0b40",
+    "https://compworth.com/company/common-sensing"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SenseING",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/ss_sports_lab",
+    "https://note.com/buying_a_car/n/nb1c236136866?hl=en",
+    "https://note.com/ss_sports_lab/n/n609edd7697fd?hl=en",
+    "https://note.com/esmose11/n/n0e6a7ca379ad?hl=en",
+    "https://note.com/midori_homon/n/nd230bbf32601?hl=en",
+    "https://note.com/buying_a_car/n/nb1c236136866"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SenseING",
+   "results": [
+    "https://x.com/menusukarteri/status/2122250365840326876",
+    "https://x.com/Zest328117/status/2127350259424850197",
+    "https://x.com/RemoteSens_MDPI",
+    "https://x.com/AndreasAtETH",
+    "https://x.com/InfraSensing",
+    "https://x.com/WesternLensman/status/2127452320862519641",
+    "https://x.com/x_sensing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SenseING",
+   "results": [
+    "https://www.linkedin.com/company/senseing-sensor-technology",
+    "https://www.linkedin.com/company/worldsensing/",
+    "https://in.linkedin.com/company/unaware-sensing",
+    "https://in.linkedin.com/company/advance-sensing",
+    "https://de.linkedin.com/in/kiryl-deschuk-82548b1a1",
+    "https://de.linkedin.com/in/peter-kolozsy-aaa565223",
+    "https://lu.linkedin.com/company/iee-sensing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SenseING",
+   "results": [
+    "https://www.facebook.com/sensingmedicine/",
+    "https://business.facebook.com/groups/StudentsofAdyashanti/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/psensing/",
+    "https://business.facebook.com/groups/IFRIresearch/",
+    "https://tech.facebook.com/reality-labs/2021/11/inside-reality-labs-meet-the-team-thats-bringing-touch-to-the-digital-world/",
+    "https://www.facebook.com/sensingtransitions/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://yokotablog.com/sadaaki-kato-profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SenseING X 投稿",
+   "results": [
+    "https://x.com/sensing",
+    "https://www.sensingx.com/en",
+    "https://www.xsensing.co.jp/",
+    "https://x.com/x_sensing",
+    "https://www.xsensing.co.jp/news-1934",
+    "https://sensingx.tech/",
+    "https://blog.csdn.net/weixin_74213951/article/details/148351069"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

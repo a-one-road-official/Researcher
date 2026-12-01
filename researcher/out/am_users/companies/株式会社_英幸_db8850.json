@@ -1,0 +1,780 @@
+{
+ "name": "株式会社　英幸",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T12:30:01.509317+00:00",
+ "official_url": "http://www.k-k-eiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒451－0025 名古屋市西区上名古屋4丁目13番27号 TEL 052-521-7473 FAX 052-523-1314 小牧工場 〒485-0084 愛知県小牧市大字入鹿出新田字中池1230-1 TEL 0568-72-6564 FAX 0568-72-8518",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒451－0025",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社 〒451－0025 名古屋市西区上名古屋4丁目13番27号 TEL 052-521-7473 FAX 052-523-1314 小牧工場 〒485-0084 愛知県小牧市大字入鹿出新田字中池1230-1 TEL 0568-72-6564 FAX 0568-72-8518",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "〒451－0025",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "前田 宜治",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "前田 宜治",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "２０名",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "２０名",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "恒温設備による精密マシニング加工、組立",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "恒温設備による精密マシニング加工、組立",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "小牧工場",
+    "value": "〒485-0084",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "label": "小牧工場",
+    "value": "小牧市入鹿出新田字中池１２３０－１",
+    "url": "https://www.k-k-eiko.co.jp/saiyou.html",
+    "pass": 1
+   },
+   {
+    "label": "小牧工場",
+    "value": "〒485-0084",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "電子部品実装機、大型液晶ガラス搬送用ロボット、食品包装機、工作機械、各種産業機械、自動組立ラインなど様々な業種のメーカーとの60年の取引経験から、長い歴史の中で培われた加工技術とノウハウを生かし、短納期化やコストダウンなどのご提案も可能です",
+    "url": "https://www.k-k-eiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電⼦部品実装機、⼤型液晶ガラス搬送⽤ロボット、⾷品包装機、⼯作機械、各種産業機",
+    "url": "https://www.k-k-eiko.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "切削部品、板金部品、金型、シャフトなどの精密金属加工品を、図面・仕様書・サンプルをもとに調達・製作します",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品実績(12.6MB)",
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途、現在使用している製品、必要な性能、予定数量など、分かる範囲からお知らせください",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "供給先、製品、加工方法によって条件が異なります",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "製品実績(12.6MB)",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "No 形状 材質・⼤きさ・精度 納⼊実績 ⼯程",
+    "url": "https://www.k-k-eiko.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "英幸株式会社は、中国をはじめとするアジアの加工先ネットワークを活用し、材質、寸法、公差、表面処理、数量、納期に合わせて候補先を選定します",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "加工方法、材質、精度、数量に合わせて候補工場を選定します",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "材質、寸法、公差",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2023年（令和4年）2⽉ 精密研磨 更新（OKAMOTO製）",
+    "url": "https://www.k-k-eiko.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密金属加工品の調達・試作・量産 | 英幸株式会社",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・小ロットから量産、輸入、国内納品までご相談いただけます",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "評価用サンプルや試作、小ロットの可否、費用、納期を個別に確認します",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密金属加工品の調達・試作・量産 | 英幸株式会社 — 切削部品、板金部品、金型、シャフトなどの精密金属加工品を図面・仕様書・サンプルから調達。 材質・公差・表面処理を確認し、試作・小ロットから量産、輸入・国内納品まで英幸が支援します。",
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "pass": 3
+   },
+   {
+    "quote": "取り扱い製品｜化学品・フィルム・電子部品｜英幸株式会社 — 化学品・機能性材料、PETフィルム・剥離紙、電子部品、精密加工品、産業機器などを取り扱う英幸株式会社。用途・仕様・数量から候補品や代替品を検討します。未掲載品、試作・小ロットもご相談ください。",
+    "url": "https://eik-o.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社英幸商事 - eikoushouji.co.jp企業情報 - k-k-eiko.co.jp事業内容｜株式会社英幸商事会社概要 ｜ 株式会社英幸 (愛知県名古屋市) – 太陽光発電、省エネリ... — 会社概要 会社概要 ... アクセスマップ・本社 トップページ 会社概要 事業内容 催事 お問合せ プライバシーポリシー サイトマップ 株式会社英幸商事 〒194-0011 東京都町田市成瀬が丘1丁目31－1 成瀬ステーションハイツⅠ-104号 TEL. 042-850-5020 FAX. 042-706-9435 会社概要 ... 取引先（五十音順） アイコクアルファ株式会社 アサダ株式会社 株式会社アマダ 三洋機工株式会社 株式会社田辺空気機械製作所 株式会社TISM DMG森精機株式会社 日本車両製造株式会社 日本電産コパル株式会社 日本電産サンキョー株式会社 事業内容",
+    "url": "https://www.eikoushouji.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - k-k-eiko.co.jp事業内容｜株式会社英幸商事会社概要 ｜ 株式会社英幸 (愛知県名古屋市) – 太陽光発電、省エネリ... — 会社概要 ... 取引先（五十音順） アイコクアルファ株式会社 アサダ株式会社 株式会社アマダ 三洋機工株式会社 株式会社田辺空気機械製作所 株式会社TISM DMG森精機株式会社 日本車両製造株式会社 日本電産コパル株式会社 日本電産サンキョー株式会社 事業内容 貨物軽自動車運送事業 ・企業配や宅配やスポット便など幅広く運営しております。 ・年配の方や女性の方向けの仕事も充実しており定着率が高いです。 車両リース業 ・軽貨物営業ナンバーに特化した事業を運営しております。 私たち英幸は、明言した約束を守り、裏表のない行動をし、どこでも誰とでも常に強い倫理感を持って接する会社でありたいと考えております。 今、私たちが生活を営む地球環境に、大き",
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社英幸商事 — 事業内容 貨物軽自動車運送事業 ・企業配や宅配やスポット便など幅広く運営しております。 ・年配の方や女性の方向けの仕事も充実しており定着率が高いです。 車両リース業 ・軽貨物営業ナンバーに特化した事業を運営しております。",
+    "url": "https://www.eikoushouji.co.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 株式会社英幸 (愛知県名古屋市) – 太陽光発電、省エネリ... — 私たち英幸は、明言した約束を守り、裏表のない行動をし、どこでも誰とでも常に強い倫理感を持って接する会社でありたいと考えております。 今、私たちが生活を営む地球環境に、大きな変化が起こっています。",
+    "url": "http://hanabusa-eiko.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "英幸株式会社｜アジア調達・化学品・電子部品・OEM専門商社 — 法人、個人事業主、開業・事業化をご検討中の方からのご相談を受け付けています。 秘密情報を含む案件は、必要に応じて秘密保持契約（NDA）をご相談いただけます。 取り扱い可否が不明な製品についても、まずはお問い合わせください。",
+    "url": "https://eik-o.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 島後英幸 バスフィッシングガイドサービス — お問い合わせ ガイドのご予約以外のお問い合わせはこちらからお願いします。 ご予約は 予約フォーム をご利用ください。 この欄は入力しないでください お名前 必須 メールアドレス 必須 電話番号（任意）",
+    "url": "https://hideyukishimago.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア調達・化学品・OEMの相談・見積依頼｜英幸株式会社 — 06-7163-4575 お問い合わせは、下のお問い合わせフォームからお願いいたします。 会社名、お名前、製品・ご相談内容、数量、希望納期などを、分かる範囲でご入力ください。 製品名や仕様が未確定でもご相談いただけます。",
+    "url": "https://eik-o.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "アジア調達・化学品輸出入・OEM｜英幸株式会社 — 大阪・深圳を拠点に、アジア調達、化学品・電子部品の輸出入、OEM、精密加工を支援する英幸株式会社。 法人・個人事業主・事業化検討中の方からのご相談を受け付けています。",
+    "url": "https://eik-o.co.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社へのお問い合わせはメール、もしくはお電話にて承ります",
+    "url": "https://eikohkensetsu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは以下のフォームをご利用ください",
+    "url": "https://eikohkensetsu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話でのお問い合わせは、058-397-0590（受付時間／平日8：30～17：30）までお願いいたします",
+    "url": "https://eikohkensetsu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 島後英幸 バスフィッシングガイドサービス",
+    "url": "https://hideyukishimago.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ガイドのご予約以外のお問い合わせはこちらからお願いします",
+    "url": "https://hideyukishimago.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "松井 英幸｜note 松井 英幸 元高校日本代表監督。 しくじりを経て監督を辞任、人生のどん底を経験。 再起を誓いNZへ渡り指導を学び直す。 今は人の可能性を引き出す関わり方を全国で伝えています。",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "外山 英幸 | ビズリーチ CTO｜note 外山 英幸 | ビズリーチ CTO 株式会社ビズリーチ CTO 兼 DX本部長。 「AIネイティブ企業への大転換」を掲げ、全社の業務やプロダクト構造を再設計しています。",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "真田英幸｜note ハンドメイドを始めたけれど、どんな写真を撮ればいいか分からないという人に、minneのフォトグラファーが伝えたいこと ...",
+    "url": "https://note.com/snd_noko",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介｜商工会・商工会議所 専門コンサルタント 秋田英幸 Oct 11, 2026 · いいなと思ったら応援しよう！ チップで応援する #商工会議所 #商工会 #経営指導員 #指導員研修 商工会・商工会議所 専門コンサルタント 秋田英幸 フォロー トップ ビジネス 経営・マネジメント",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "奈良英幸 ｜ 会社やプロジェクトの備忘録｜note Apr 19, 2020 · Seesaaブログ運営とシステム開発のシーサー株式会社 代表取締役CEOです。 その他、IT事業のプロデュースもしています。 理想家でワクワクが大好きです。 （試験的に流行りのnoteを運用中です）",
+    "url": "https://note.com/narap_sns",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "モチベーション志向」【全体テーマ】「やる気は“管理”するものではなく、“循環”させるもの」──内発的動機づけ【第1回】「やる気の正体──モチベーションは“湧く”ものではなく“育てる”もの」",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "第３回 チームワーク志向を文化にする 〜支え合いの積み重ねが強い組織をつくる〜",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "第２回 チームワークが生むシナジー 〜補完し合う関係性が成果を倍増させる〜",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "これまで「レジリエンスシリーズ」をお読みいただき、ありがとうございました。たくさんの方に共感や気づきをいただき、私自身も大きな学びを得ることができました。",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "「頑張れない自分」を責めない夜に（セルフケア編）",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "わかってもらえない」あの苦しさから心を守る3つの方法",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "「今日は、何もできなかった…」そんな日こそ、自分を責めないで。",
+    "url": "https://note.com/19610714",
+    "pass": 3
+   },
+   {
+    "quote": "外山 英幸 | ビズリーチ CTO｜note",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "企業公式ブログ：AIネイティブ企業への変革宣言",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "「Dashboard is dead.」SaaStr 2026 から見えた地図",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft本社で見た、AI時代の企業変革",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "AIが前提になる時代の、REDとGREENで変わる技術選定",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "AIが前提になる時代の、縦と横のガードレール",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "AIが前提になる時代の、AI駆動プロダクト開発",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "AIが前提になる時代の、人とAIの三権分立",
+    "url": "https://note.com/hideyuki_toyama",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの「ものづくりしてる姿」を撮影させてください。",
+    "url": "https://note.com/snd_noko",
+    "pass": 3
+   },
+   {
+    "quote": "わかったさんの連載で分かった。お菓子づくりで大切なこと。",
+    "url": "https://note.com/snd_noko",
+    "pass": 3
+   },
+   {
+    "quote": "自分でつくったものを売るのに、ハードルはいらない。",
+    "url": "https://note.com/snd_noko",
+    "pass": 3
+   },
+   {
+    "quote": "またフィルムの値上げ...。それでも僕はフィルム代80万を払って、撮り続ける。",
+    "url": "https://note.com/snd_noko",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介｜商工会・商工会議所 専門コンサルタント 秋田英幸",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "商工会・商工会議所 専門コンサルタント 秋田英幸",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "私は、中小企業診断士として、小規模事業者支援と、商工会・商工会議所の経営指導員育成を専門に活動しています。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、主に商工会・商工会議所の経営指導員を対象としたスーパーバイザーとして、事業者支援の進め方や経営相談の実務、支援案件への助言などを行っています。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "経営指導員が抱える個別案件について一緒に考え、必要に応じて事業者への訪問にも同行しながら、経営分析、事業計画策定、金融支援、創業支援、事業承継、販路開拓など、経営指導員をとりまく幅広いテーマについて実践的な支援を行っています。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "単に制度や支援手法を教えるのではなく、経営指導員自身が「なぜこの支援を行うのか」「事業者にとって本当に必要な支援とは何か」を考え、自ら判断できるようになることを大切にしています。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "独立するまでは商工会議所に勤務し、中小企業相談所長、専務理事・事務局長などを務めてきました。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業相談所長としては、経営相談業務の責任者として、経営指導員の育成や相談案件の管理、金融・補助金・創業・事業承継等の各種支援に携わってきました。",
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "pass": 3
+   },
+   {
+    "quote": "奈良英幸 ｜ 会社やプロジェクトの備忘録｜note",
+    "url": "https://note.com/narap_sns",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "加藤英幸 (@Johnny_Bongo) / X From instagram.com 7 1.6K 加藤英幸 @Johnny_Bongo Jan 30, 2023 飲みのネタ3 夢宙☆遊泳「アサモヤ」 三軒茶屋Heven's Door youtu.be/Ov4TPHZpP7M @YouTube より",
+    "url": "https://x.com/Johnny_Bongo",
+    "pass": 3
+   },
+   {
+    "quote": "中野英幸（ひでゆき） (@HideNakano) / X 自民党衆議院議員『中野ひでゆき』です。『チャレンジ日本!!地域から国を変える』すべての人に寄り添う、あたたかい政治を目指します!! 私たちの埼玉7区（川越市・富士見市）から国を変えていきましょう！",
+    "url": "https://x.com/HideNakano",
+    "pass": 3
+   },
+   {
+    "quote": "横山 英幸 (大阪市長) (@yokoyama_hide) / X 【今夜22:30からプレミア公開】 いつも横山英幸チャンネルをご視聴いただきありがとうございます。 インバウンド状況やゴミ問題など街の「いま」をリアルにリポート。 そして和田アキ子さんへの想いは届くのか…よければご覧ください！",
+    "url": "https://x.com/yokoyama_hide",
+    "pass": 3
+   },
+   {
+    "quote": "森戸 英幸 (@moritohideyuki) / X 【#ゆうひかくradio 第27回配信🎙️】 有斐閣Onlineにて、 キャスター：慶應義塾大学教授・森戸英幸先生×ゲスト：北海道大学教授・池田悠先生による 第27回「変更解約告知」が配信 今回は記念すべきマニアック労働法・第10回です🥳 ぜひ週末にお聴き ...",
+    "url": "https://x.com/moritohideyuki",
+    "pass": 3
+   },
+   {
+    "quote": "英幸 on X: \"モッシュダイブについてわざわざ運営に問合せた人が居る... Oct 12, 2026 · モッシュダイブについてわざわざ運営に問合せた人が居るみたいだけど許可する訳なくない？ 許可して怪我されたら運営が責任負わされるんでしょ？ そもそも衝動的な物だし予定調和のダイブなら要らない。",
+    "url": "https://x.com/hideyuki_1224/status/2109550858648379665",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "山本 英幸 - 株式会社サウンドクルー 代表取締役 | LinkedIn100+ \"英幸\" profiles | LinkedIn山本 英幸 - Expert in AI Digital Business Development | LinkedIn宇宙最速！ガバメントAI「源内」のハンズオン勉強会を開催しました。...LinkedIn: Log In or Sign UpTaira Takeda - -- | LinkedInZelalem Erena - Associate Professor | LinkedIn · 職歴: 株式会社サウンドクルー · 場所: 目黒区 · LinkedInのつながり28人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで山本 英幸さんのプロフィールを閲覧しましょう。 View the profiles of prof",
+    "url": "https://jp.linkedin.com/in/英幸-山本-673b63129",
+    "pass": 3
+   },
+   {
+    "quote": "100+ \"英幸\" profiles | LinkedIn View the profiles of professionals named \"英幸\" on LinkedIn. There are 100+ professionals named \"英幸\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/英幸/",
+    "pass": 3
+   },
+   {
+    "quote": "山本 英幸 - Expert in AI Digital Business Development | LinkedIn宇宙最速！ガバメントAI「源内」のハンズオン勉強会を開催しました。...LinkedIn: Log In or Sign UpTaira Takeda - -- | LinkedInZelalem Erena - Associate Professor | LinkedIn Expert in AI Digital Business Development · 職歴: Yazaki Corporation · 場所: 日本 · LinkedInのつながり61人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで山本 英幸さんのプロフィールを閲覧しましょう。 On May 30, 2026, we hosted a hands-on work",
+    "url": "https://jp.linkedin.com/in/yhidey",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.k-k-eiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/seihin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/setubi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/kaisha.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/saiyou.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.k-k-eiko.co.jp/calendar/2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.k-k-eiko.co.jp/%E8%A3%BD%E5%93%81%E5%AE%9F%E7%B8%BE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-plastic.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eik-o.co.jp/precision-metal-parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eikoushouji.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-k-eiko.co.jp/kaisha.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eikoushouji.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikohkensetsu.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://keigoly.com/guides/eigo-mail-toiawase",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hideyukishimago.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/19610714",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hideyuki_toyama",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/snd_noko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Johnny_Bongo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HideNakano",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yokoyama_hide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/moritohideyuki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/英幸-山本-673b63129",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/英幸/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yhidey",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/narap_sns",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hideyuki_1224/status/2109550858648379665",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yokoyama_hide",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "英幸 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://injection-plastic.jp/",
+    "https://eik-o.co.jp/precision-metal-parts/",
+    "https://eik-o.co.jp/products/",
+    "https://k-k-eiko.co.jp/seihin/",
+    "https://k-k-eiko.co.jp/",
+    "https://mono.ipros.com/product/detail/2000033322/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "英幸 会社概要 事業内容",
+   "results": [
+    "https://www.eikoushouji.co.jp/company.html",
+    "https://k-k-eiko.co.jp/kaisha.html",
+    "https://www.eikoushouji.co.jp/business.html",
+    "http://hanabusa-eiko.jp/company/",
+    "https://eik-o.co.jp/company/",
+    "https://eik-o.co.jp/",
+    "https://k-k-eiko.co.jp/会社案内.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "英幸 お問い合わせ メール",
+   "results": [
+    "https://eikohkensetsu.co.jp/contact/",
+    "https://keigoly.com/guides/eigo-mail-toiawase",
+    "https://hideyukishimago.com/contact/",
+    "https://eik-o.co.jp/contact/",
+    "https://eik-o.co.jp/",
+    "https://www.eikoushouji.co.jp/contact.html",
+    "http://hanabusa-eiko.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 英幸",
+   "results": [
+    "https://note.com/19610714",
+    "https://note.com/hideyuki_toyama",
+    "https://note.com/snd_noko",
+    "https://note.com/dapper_azalea231/n/n90009ddcd250",
+    "https://note.com/dapper_azalea231/n/n90009ddcd250?hl=en",
+    "https://note.com/ninja_0024/n/n60662b17e74b",
+    "https://note.com/happy_llama27/n/nb786eb606aef"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 英幸",
+   "results": [
+    "https://x.com/Johnny_Bongo",
+    "https://x.com/HideNakano",
+    "https://x.com/yokoyama_hide",
+    "https://x.com/moritohideyuki",
+    "https://x.com/oonohidekou",
+    "https://x.com/htake153",
+    "https://x.com/From_Otaru"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 英幸",
+   "results": [
+    "https://jp.linkedin.com/in/英幸-山本-673b63129",
+    "https://www.linkedin.com/pub/dir/英幸/",
+    "https://jp.linkedin.com/in/yhidey",
+    "https://uk.linkedin.com/in/taira-takeda-458282273",
+    "https://et.linkedin.com/in/zelalem-erena-1bba142a",
+    "https://gb.linkedin.com/",
+    "https://www.linkedin.com/posts/英幸-長田-b185341b8_宇宙最速ガバメントai源内のハンズオン勉強会を開催しました長田英幸-activity-7466970867588100096-uQqZ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 英幸",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "英幸 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ノート:横山英幸",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/narap_sns",
+    "https://note.com/sadaaki",
+    "https://www.netdenjd.com/archives/480176",
+    "https://senken.co.jp/posts/seiren-260128"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "英幸 X 投稿",
+   "results": [
+    "https://x.com/hideyuki_1224/status/2109550858648379665",
+    "https://x.com/yokoyama_hide",
+    "https://socialxup.com/yokoyama_hide",
+    "https://www.lemon8-app.com/@user1315237339571/7567353875674464779?region=jp",
+    "https://www.yomiuri.co.jp/national/20261110-GYT1T00360/",
+    "https://www.facebook.com/sirakaba.sinra/",
+    "https://ngntipkolamrenang.twstalker.com/oonohidekou"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像3件／外部23頁・検索9回）"
+ }
+}

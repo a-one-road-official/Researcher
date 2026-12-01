@@ -1,0 +1,349 @@
+{
+ "name": "有限会社レクサス工業",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:07:49.558658+00:00",
+ "official_url": "http://lexuskougyo.jimdo.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は主に、多品種少量生産にて半導体製造装置部品、食品装置部品、",
+    "url": "https://lexuskougyo.jimdofree.com/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産にて、半導体製造装置部品、液",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "\u0007多品種少量生産にて、半導体製造装置部品、液\u0007",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は主に、多品種少量生産にて半導体製造装置部品、食品装置部品、",
+    "url": "https://lexuskougyo.jimdofree.com/",
+    "pass": 3
+   },
+   {
+    "quote": "部品、省力機器部品、医療機器部品、自動車部品、",
+    "url": "https://lexuskougyo.jimdofree.com/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産にて、半導体製造装置部品、液",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "力機器部品、医療機器部品、自動車部品、各種",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "治具等を設計及び製作して納入させていただい",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "\u0007多品種少量生産にて、半導体製造装置部品、液\u0007",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "力機器部品、医療機器部品、自動車部品、各種\u0007",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "治具等を設計及び製作して納入させていただい\u0007",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "NC横中ぐり盤 1000×820×660 1 軽自動車 1",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "レクサス工業 のHPへようこそ！ - lexuskougyo ページ！ — レクサス工業 のHPへようこそ！ - lexuskougyo ページ！ Jimdo https://lexuskougyo.jimdofree.com",
+    "url": "https://lexuskougyo.jimdofree.com/",
+    "pass": 3
+   },
+   {
+    "quote": "商号 (有) レクサス工業 - lexuskougyo ページ！ — 商号 (有) レクサス工業 - lexuskougyo ページ！ Jimdo https://lexuskougyo.jimdofree.com > 会社概要",
+    "url": "https://lexuskougyo.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 レクサス工業 （神奈川県）の 会社概要 ・役員 — 有限会社 レクサス工業 （神奈川県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/3020002079243",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 レクサス工業 - 公益財団法人 神奈川産業振興センター — 有限 会社 レクサス工業 - 公益財団法人 神奈川産業振興センター 公益財団法人 神奈川産業振興センター PDF https://www.kipc.or.jp > files > buyers_a30",
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://lexuskougyo.jimdo.com",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://lexuskougyo.jimdofree.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/prime/mobility/article/DGXZQOUC104YK0Q5A710C2000000",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webcartop.jp/2021/07/734271/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lexuskougyo.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3020002079243",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lexus-spindle.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lexus.jp/information_desk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rexus-shop.com/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "レクサス工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://lexuskougyo.jimdofree.com/",
+    "https://www.nikkei.com/prime/mobility/article/DGXZQOUC104YK0Q5A710C2000000",
+    "https://www.webcartop.jp/2021/07/734271/",
+    "https://lexuskougyo.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://prtimes.jp/main/html/rd/p/000000028.000108508.html",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%93%81%E8%A3%BD%E4%BD%9C/",
+    "https://partners.solize.com/event/2026/0615-4",
+    "https://autoc-one.jp/news/5034694/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "レクサス工業 会社概要 事業内容",
+   "results": [
+    "https://lexuskougyo.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://compalyze.co.jp/company/3020002079243",
+    "https://www.kipc.or.jp/business-support/files/2024/buyers_a30.pdf",
+    "https://lexus-spindle.jp/company/",
+    "https://rexus-shop.com/company-overview",
+    "https://en-gage.net/lexuskougyo/",
+    "https://ja.nc-net.or.jp/company/77390/",
+    "https://tenshoku.mynavi.jp/company/361508/",
+    "https://alj.com/jp/alj-japan/",
+    "https://lexuskougyo.jimdofree.com/会社概要/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "レクサス工業 お問い合わせ メール",
+   "results": [
+    "https://lexus-spindle.jp/contact/",
+    "https://lexus.jp/information_desk/",
+    "https://rexus-shop.com/contact",
+    "https://manual.lexus.jp/ux/2207/cv/ja_JP/contents/contact.php",
+    "https://lexuskougyo.jimdofree.com/",
+    "https://www.nb-shinbun.co.jp/kaisya-guide/sessaku/22e94551b3f7284a724227602fa4b997693eea40/",
+    "https://manual.lexus.jp/ls/2210/cv/ja_JP/contents/contact.php",
+    "https://f-lexus.co.jp/contact/",
+    "https://www.lexus-taxi.jp/inquiry/others/",
+    "https://manual.lexus.jp/ux/2207/hev/ja_JP/contents/contact.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com レクサス工業",
+   "results": [
+    "https://note.com/china_case/n/ne0241f4c5b5b",
+    "https://note.com/avareinu/n/n3906d444a23c",
+    "https://note.com/jrs1188/n/na8e6461d27f9",
+    "https://note.com/shinya1204/n/n4b8e6320f162",
+    "https://note.com/tanoshi_lab/n/nfa8c8195e197",
+    "https://note.com/jrs1188/n/n83934df3e16a",
+    "https://note.com/andykondo/n/n286306142113",
+    "https://note.com/kinrinseiou0819/n/ne0b575faf4dc",
+    "https://note.com/satosei25/n/n8128a52af6db",
+    "https://note.com/jpc_0301/n/n2a12c529f177"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com レクサス工業",
+   "results": [
+    "https://x.com/Nikkan_BizLine/status/2126150672106058156",
+    "https://x.com/nico_nico_news/status/2088848304868335901",
+    "https://x.com/Nikkan_BizLine/status/1869252793980096648",
+    "https://x.com/newswitch_/status/2127177416145563957",
+    "https://x.com/Bullcon_fuji/status/2112712246128476506",
+    "https://x.com/responsejp/status/2115670014925955407",
+    "https://x.com/serakota/status/1967525906391707659",
+    "https://x.com/Bullcon_fuji/status/1567354356684713988",
+    "https://x.com/kyodonewsprwire/status/2114946562602529161",
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com レクサス工業",
+   "results": [
+    "https://jp.linkedin.com/in/kiyoshi-yonai-22a39b2b3",
+    "https://www.linkedin.com/posts/musashiseimitsu_musashi-baseball-mlb-activity-7360861534392082433--wfE",
+    "https://jp.linkedin.com/in/%E6%B4%8B%E4%B8%80%E9%83%8E-%E4%BA%95%E4%B8%8A-3b0a24bb",
+    "https://www.linkedin.com/in/kazuhiro-ikeda-a7ab759b",
+    "https://jp.linkedin.com/in/%E8%BE%B0%E4%B9%9F-%E8%8D%8F%E9%9A%88-b7216036b",
+    "https://www.linkedin.com/pub/dir/Jun/Masuda",
+    "https://www.linkedin.com/pub/dir/Hiromi/Yagi",
+    "https://fr.linkedin.com/in/merouane-ramdani-72a92513b",
+    "https://be.linkedin.com/in/rio-mizuno-4b878a377",
+    "https://jp.linkedin.com/in/摂-長井-677194140"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com レクサス工業",
+   "results": [
+    "https://www.facebook.com/LexusJP/posts/lexus-collection-%E5%BC%B7%E5%BA%A6%E3%81%A8%E8%80%90%E4%B9%85%E6%80%A7%E3%81%AB%E5%84%AA%E3%82%8C%E3%81%9F%E3%83%95%E3%83%A9%E3%82%A4%E3%83%91%E3%83%B3%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E3%81%A8%E5%90%8C%E3%81%98%E9%8D%9B%E9%80%A0%E6%8A%80%E8%A1%93%E3%81%A7%E6%88%90%E5%BD%A2%E3%81%95%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE%E9%87%91%E7%AE%94%E5%85%A5%E3%82%8A%E3%81%AE%E6%B0%97%E6%B3%A1%E3%81%8C%E7%89%B9%E5%BE%B4%E3%81%AE%E5%AE%99%E5%90%B9%E3%81%8D%E3%82%B0%E3%83%A9%E3%82%B9%E7%84%A1%E5%9E%A2%E3%81%AA%E5%9C%9F%E8%82%8C%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9/1838101321695404/",
+    "https://www.facebook.com/JAMA.jpn/posts/1647110163882616/",
+    "https://www.facebook.com/100054578883765/videos/%E5%85%88%E6%97%A5%E3%81%94%E6%B3%A8%E6%96%87%E3%82%92%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9nx300f%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%BE%8C%E6%9C%9F%E5%9E%8Btrd%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88%E8%BB%8A%E3%82%92%E9%95%B7%E5%B4%8E%E7%9C%8C%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82a%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98s%E6%A7%98%E3%81%AB%E3%81%94%E7%B4%8D%E8%BB%8A%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-1%E5%B9%B4%E5%89%8D%E3%81%AB%E5%BD%93%E7%A4%BE%E3%81%A7%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%BC/2054375961882269/",
+    "https://www.facebook.com/JAMA.jpn/posts/1383361793590789/",
+    "https://www.facebook.com/LexusShizuokaaoi/photos/%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B9%E3%83%88%E8%AA%8D%E5%AE%9A%E8%80%85%E3%81%AE%E7%B4%B9%E4%BB%8B-%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9%E3%81%AB%E3%81%AF%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B9%E3%83%88%E3%81%A8%E3%81%84%E3%81%86%E7%8B%AC%E8%87%AA%E3%81%AE%E8%B3%87%E6%A0%BC%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E5%BA%97%E8%88%97%E3%81%AE%E6%A0%B8%E4%BA%BA%E6%9D%90%E3%81%A8%E3%81%97%E3%81%A6%E3%81%9D%E3%81%97%E3%81%A6%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AE%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9%E3%82%92%E5%89%B5%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8B%E4%BC%9D%E6%89%BF%E8%80%85%E3%81%A8%E3%81%97%E3%81%A6%E3%82%BB%E3%83%BC/358472781336232/",
+    "https://m.facebook.com/LexusJP/photos/lexus-news%E6%96%B0%E7%9D%80%E8%A8%98%E4%BA%8Blexus%E3%81%AF2017%E5%B9%B4%E3%82%88%E3%82%8A%E3%82%A8%E3%82%A2%E3%83%AC%E3%83%BC%E3%82%B9%E3%82%92%E9%80%9A%E3%81%97%E3%81%A6%E5%85%A8%E3%81%8F%E9%81%95%E3%81%86%E8%A6%96%E7%82%B9%E3%81%8B%E3%82%89%E3%81%AE%E3%82%A2%E3%83%97%E3%83%AD%E3%83%BC%E3%83%81%E3%81%A7%E6%96%B0%E3%81%9F%E3%81%AA%E6%8A%80%E8%A1%93%E3%81%AE%E7%99%BA%E6%8E%98%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%84%E3%82%8B%E5%9F%B9%E3%81%A3%E3%81%9F%E6%8A%80%E8%A1%93%E3%82%92%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%81%8B%E3%82%89%E3%82%AF/922338089938403/",
+    "https://www.facebook.com/LexusJP/posts/lexus-nx-lexus-lexusnx-nx-discover-discoveryouredge/1848999957272207/",
+    "https://www.facebook.com/LexusJP/videos/crafted-concept-movie/389094331727518/",
+    "https://www.facebook.com/LexusJP/",
+    "https://www.facebook.com/LexusMoriyama/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "レクサス工業 note 社長",
+   "results": [
+    "https://note.com/tag/%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9",
+    "https://note.com/grazio2004/m/m41990d438871/hashtag/%E7%A4%BE%E9%95%B7%E6%97%A5%E8%A8%98",
+    "https://lexus.jp/magazine/20181130/248/car_lex_lc_sato.html",
+    "https://note.com/ren_lqwc/n/na4838b354cae",
+    "https://lexus.jp/magazine/post?id=g5msxf1zxzy0",
+    "https://www.youtube.com/watch?v=jh8vBQK5_Eo",
+    "https://lexuskougyo.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://agenda-note.com/brands/detail/id=1058",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/佐藤恒治_(実業家)"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "レクサス工業 X 投稿",
+   "results": [
+    "https://x.com/lexus_jpn",
+    "https://hashout.jp/sns/14117/",
+    "https://www.reddit.com/r/Lexus/?tl=ja",
+    "https://rocket-boys.co.jp/security-measures-lab/20261110_lexus_nx_product_guide_watermark_sns_leak_rewrite_insider_cases/",
+    "https://lexus.jp/magazine/post/?id=98iwh_-_b2b",
+    "https://x.com/lexus_jpn/status/1942131990222012856",
+    "https://lexus.jp/terms_of_use/guideline/index.html?p=hibiya&p=hibiya",
+    "https://exhautech-japan.com/blog/6129/",
+    "https://x.com/i/trending/2119830371789361305",
+    "https://search.yahoo.co.jp/realtime/search/レクサス/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

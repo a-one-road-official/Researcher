@@ -1,0 +1,505 @@
+{
+ "name": "株式会社小嶋技研 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:01:55.408855+00:00",
+ "official_url": "http://www.kojima-giken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒194-0003 東京都町田市小川7-7-24",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "小嶋隆則",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "１．半導体製造装置の精密機械部品加工 ２．医療用光学機器の精密機械部品加工 ３．OA機器の修理組立 ４.  ３Dプリンターのパーツ加工及びサービス",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先 業種",
+    "value": "大学・企業・個人",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "試作から最終製品まで様々なお客様のニーズにお答え致します",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "使いこなす職人がいて初めて機械が生き、アイデアが製品に具現化することは昔から変わりません",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "この『冶具』のアイデアが通常の機械加工では不可能な製品を可能にしています",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関するご相談やお問い合わせは、コチラからお願いします",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "通常の加工法では加工困難な製品も、自社で設計開発したオリジナル性の高い特殊工具や加工治具など使い、",
+    "url": "http://kojima-giken.co.jp/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "超精密加工を必要とする製品や、特殊形状の製品など、通常のマシニング加工、旋盤加工では困難な部品加工において、独自ノウハウを盛り込んだ特殊刃物や、ワークを装着する旋盤、マシニングのチャック部分の治工具を社内で設計、制作を行っています",
+    "url": "http://kojima-giken.co.jp/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "これらの極めてオリジナル性の高い治工具を長年培われてきたエンジニアの技術力を高い次元で応用することにより高品質かつ高精度の製品を数多く手掛けてきました",
+    "url": "http://kojima-giken.co.jp/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "製品の大型化に伴い、機械設備の増設及び工場を増設し業務の拡充をする",
+    "url": "http://kojima-giken.co.jp/%E4%BC%9A%E7%A4%BE%E6%B2%BF%E9%9D%A9",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   },
+   {
+    "quote": "光学医療機器、OA機器など様々な分野の製品を手掛けています",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "各種SUS、アルミ、鉄、真鍮、及び樹脂系",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から最終製品まで様々なお客様のニーズにお答え致します",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "難形状、精密加工を得意としており、試作から量産まで独自の品質管理体制と",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体設備機器、光学医療機器、3Dプリンターパーツなど",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "１．半導体製造装置の精密機械部品加工",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "２．医療用光学機器の精密機械部品加工",
+    "url": "http://kojima-giken.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "通常の加工法では加工困難な製品も、自社で設計開発したオリジナル性の高い特殊工具や加工治具など使い、",
+    "url": "http://kojima-giken.co.jp/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに培われた経験と加工技術を応用し、半導体設備機器、",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   },
+   {
+    "quote": "光学医療機器、OA機器など様々な分野の製品を手掛けています",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   },
+   {
+    "quote": "■半導体及び液晶製造装置の精密機械部品加工",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "半導体設備機器、光学医療機器、3Dプリンターパーツなど",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターをはじめ、複写式ラインプリンターなど",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターパーツ製作",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われてきたエンジニアの技術力を3Dプリンターパーツの設計・製造にも活かしています",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お使いのFDMプリンターで思い通りの造形が可能に",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター修理",
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "pass": 1
+   },
+   {
+    "quote": "ハイエンドを超える3Dプリンター",
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "pass": 1
+   },
+   {
+    "quote": "② 200時間以上の造形も可能な",
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "pass": 1
+   },
+   {
+    "quote": "、最大造形サイズは305*305*610mm",
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "pass": 1
+   },
+   {
+    "quote": "③様々なFFF方式3Dプリンターランキングで",
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター関連事業スタート",
+    "url": "http://kojima-giken.co.jp/%E4%BC%9A%E7%A4%BE%E6%B2%BF%E9%9D%A9",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター『Raise3D Proシリーズ』",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター『Raise3D Pro3シリーズ』",
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お急ぎの場合はお問い合わせの際にお申し付けください",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関するご相談やお問い合わせは、コチラからお願いします",
+    "url": "http://kojima-giken.co.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kojima-giken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kojima-giken.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kojima-giken.co.jp/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kojima-giken.co.jp/raise3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kojima-giken.co.jp/%E4%BC%9A%E7%A4%BE%E6%B2%BF%E9%9D%A9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kojima-giken.co.jp/%E6%A1%88%E5%86%85%E5%9B%B3",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kojimagiken.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/342012/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kojima-giken/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kojimagiken.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://qa.kojima.net/helpdesk?category_id=83&site_domain=default&safe=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pets-kojima.com/contact/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "小嶋技研 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "http://kojima-giken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "小嶋技研 本社 会社概要 事業内容",
+   "results": [
+    "https://www.kojimagiken.co.jp/company/",
+    "https://mono.ipros.com/company/detail/342012/",
+    "https://www.atengineer.com/pr/kojima-giken/company",
+    "https://compalyze.co.jp/company/6021002020061",
+    "https://www.buffett-code.com/company/32qy1k2uxe/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10010371986/",
+    "https://ssz.or.jp/archives/companysdata/kozimagikenkogyo",
+    "https://ja.nc-net.or.jp/company/5389/",
+    "https://tenshoku.mynavi.jp/company/336831/",
+    "http://kojima-giken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "小嶋技研 本社 お問い合わせ メール",
+   "results": [
+    "https://www.kojimagiken.co.jp/contact/",
+    "http://qa.kojima.net/helpdesk?category_id=83&site_domain=default&safe=1",
+    "https://pets-kojima.com/contact/",
+    "https://www.kojima-works.co.jp/contact",
+    "https://www.kojimagiken.co.jp/2026/07/info/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3/",
+    "http://kojima-giken.co.jp/",
+    "https://kojima-engineering.co.jp/pages/3/",
+    "https://www.kojimaproductions.jp/ja/contact-us",
+    "https://www.sigma-giken.co.jp/inquery-contact.html",
+    "http://kojima-giken.co.jp/monsinhyou"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 小嶋技研 本社",
+   "results": [
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://note.com/makimaki_lefty/n/ndbf1ae0f4e5e",
+    "https://note.com/tag/%E5%91%B3%E3%81%AE%E7%B4%A0%E3%83%93%E3%83%AB%E3%83%89%E3%82%A2%E3%83%83%E3%83%97%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0",
+    "https://note.com/tag/%E7%A4%BE%E5%86%85%E6%B4%BB%E5%8B%95",
+    "https://note.com/happy_hebe580/n/n7b0502d96035",
+    "https://note.com/good_elk973/n/n5d28c868b0d6",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/food104/n/n6d0812841f6b",
+    "https://note.com/apako_news/n/nbb10051fed91",
+    "https://note.com/harapeko_3087/n/n1502f1d26182"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 小嶋技研 本社",
+   "results": [
+    "https://x.com/0719_muman/status/2121437969676398948",
+    "https://x.com/coatingmedia",
+    "https://x.com/motorpressjp",
+    "https://x.com/inno_pastime/status/2082017870129815760",
+    "https://x.com/karin_kabu/status/1892564119297118715",
+    "https://x.com/karin_kabu/status/1954408885491773757",
+    "https://x.com/ADD_NOTOFFICIAL",
+    "https://x.com/hiro_panketing/status/2038858624361988519",
+    "https://x.com/kojima_koumuten/status/1372865495339302915",
+    "https://x.com/GIKEN_1967"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 小嶋技研 本社",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Tomomi/Kojima",
+    "https://jp.linkedin.com/pub/dir/Tomomi/Kojima",
+    "https://jp.linkedin.com/pub/dir/Tomomi/Kojima/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/company/kyowa-electronic-instruments-co-ltd",
+    "https://jp.linkedin.com/directory/companies/more",
+    "https://jp.linkedin.com/in/yukio-noguchi-98bb4b71",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E4%BA%AC%E6%A9%8B%E3%80%91%E3%81%B1%E3%81%A1%E3%82%93%E3%81%93%E6%BC%94%E5%87%BA%E4%BC%81%E7%94%BB%EF%BC%88%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%EF%BC%8F%E5%8B%95%E7%94%BB%E7%B7%A8%E9%9B%86%E3%82%BD%E3%83%95%E3%83%88%E3%81%AB%E3%82%88%E3%82%8B%E6%98%A0%E5%83%8F%E4%BD%9C%E6%88%90%EF%BC%89%E2%80%BB%E6%AE%8B%E6%A5%AD%EF%BD%9E20%E6%99%82%E9%96%93%E7%A8%8B%E5%BA%A6-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4488023027",
+    "https://jp.linkedin.com/in/hideo-tamai-0a16149a",
+    "https://jp.linkedin.com/in/juan-alatorre-7539998",
+    "https://jp.linkedin.com/in/takehisa-katayama-6611b4a9"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 小嶋技研 本社",
+   "results": [
+    "https://www.facebook.com/100057463601178/posts/os%E6%8A%80%E7%A0%94x%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88-victory50-%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA-l%E5%9E%8B-6%E3%83%BC1%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%A8%E3%82%AD%E3%82%BE%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%89-%E9%96%8B%E7%99%BA%E3%81%AE%E8%A3%8F%E5%81%B4%E9%A2%A8%E6%99%AF-1%E5%B9%B4%E5%8D%8A%E6%8E%9B%E3%81%91%E3%81%A6%E6%8B%98%E3%82%8A%E3%81%AB%E6%8B%98%E3%82%8A%E6%8A%9C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E7%94%BB%E5%83%8F%E3%81%AE%E6%A7%98%E3%81%AB/1271245801467528/",
+    "https://www.facebook.com/OSGikenJapan/posts/os%E6%8A%80%E7%A0%94%E5%89%B5%E6%A5%AD%E8%80%85%E5%B2%A1%EF%A8%91%E3%81%AE%E7%90%86%E6%83%B3%E3%81%8C%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%87%83%E7%84%BC%E5%AE%A4%E3%81%A7%E3%81%99%E7%90%86%E6%83%B3%E3%81%AE%E7%87%83%E7%84%BC%E5%AE%A4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AB%E9%85%8D%E7%BD%AE%E3%81%95%E3%82%8C%E3%81%9F%E3%83%97%E3%83%A9%E3%82%B0%E3%83%90%E3%83%AB%E3%83%96%E3%81%AE%E5%BE%84%E5%8F%8A%E3%81%B3%E9%85%8D%E7%BD%AE%E6%9C%80%E8%89%AF%E3%81%AA%E3%82%B9%E3%82%AD%E3%83%83%E3%82%B7%E3%83%A5%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%A9%E3%82%8C%E3%82%92%E3%81%A8%E3%81%A3%E3%81%A6%E3%82%82%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%BD%A2%E3%81%A7%E3%81%99%E3%81%8C%E5%B2%A1/1175646488077550/",
+    "https://www.facebook.com/HondaJP/posts/honda%E3%81%AE2019%E5%B9%B4%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%81%AE%E6%A8%A1%E6%A7%98%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%97%E3%81%BE%E3%81%99%E7%86%B1%E3%81%8D%E6%83%B3%E3%81%84%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E4%BA%8B%E3%81%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%99%E3%82%8Bhonda%E3%81%A7%E3%81%AF%E6%98%A8%E6%97%A541%E6%9C%88%E3%81%AB%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%A72019%E5%B9%B4%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1/2347661661951898/",
+    "https://www.facebook.com/61557054278409/videos/47%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E3%82%92%E4%BB%A3%E8%A1%A8%E3%81%99%E3%82%8B%E4%BC%81%E6%A5%AD%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%9C%B0%E5%85%83%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%AF%E4%BD%95%E4%BD%8D-%E6%84%9B%E7%9F%A5%E7%9C%8C-%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A-%E6%9D%B1%E4%BA%AC%E9%83%BD-ntt-%E4%BA%AC%E9%83%BD%E5%BA%9C-%E4%BB%BB%E5%A4%A9%E5%A0%82-%E5%8D%83%E8%91%89%E7%9C%8C-%E3%82%A4%E3%82%AA%E3%83%B3-%E5%8C%97%E6%B5%B7%E9%81%93-%E3%83%8B%E3%83%88%E3%83%AA-%E6%B2%96%E7%B8%84%E7%9C%8C-%E3%82%AA/1707886270944240/",
+    "https://www.facebook.com/kojimagiken/",
+    "https://www.facebook.com/MitsubishiMotors.jp/videos/%E4%B8%89%E8%8F%B1%E8%87%AA%E5%8B%95%E8%BB%8A-%E6%9C%AC%E7%A4%BE%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%AB%E3%83%87%E3%83%AA%E3%82%AB%E3%83%9F%E3%83%8B%E5%B1%95%E7%A4%BA%E4%B8%AD-%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%BC%E3%83%88%E3%82%B5%E3%83%AD%E3%83%B32023%E3%81%A7%E3%82%82%E5%8F%82%E8%80%83%E5%87%BA%E5%93%81%E3%81%95%E3%82%8C5%E6%9C%88%E3%81%AB%E7%99%BA%E5%A3%B2%E3%81%8C%E4%BA%88%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%83%87%E3%83%AA%E3%82%AB%E3%83%9F%E3%83%8B-%E3%82%A2%E3%82%A6%E3%83%88%E3%83%89%E3%82%A2%E3%81%8B%E3%82%89%E6%97%A5%E5%B8%B8%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%A7%E3%82%A2%E3%82%AF/515433034086029/",
+    "https://www.facebook.com/tamagawaonsen/videos/%E5%85%88%E6%97%A5%E3%81%AE%E3%83%AC%E3%83%88%E3%83%AD%E3%82%AB%E3%83%BC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%92%E7%B5%82%E3%81%88%E3%81%94%E5%B8%B0%E9%82%84%E3%81%A7%E3%81%99-%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AB%E4%BB%B2%E9%96%93%E3%81%AB%E4%BC%9A%E3%81%88%E3%81%A6%E5%AC%89%E3%81%97%E3%81%9D%E3%81%86%E3%81%A7%E3%81%97%E3%81%9F/1165513011070112/",
+    "https://www.facebook.com/HondaJP/photos/%E6%88%91%E3%80%85%E3%81%AF%E4%B8%96%E7%95%8C%E4%B8%80%E3%81%AE%E8%B2%A0%E3%81%91%E3%81%9A%E5%AB%8C%E3%81%84%E3%81%A7%E3%81%82%E3%82%8B-2001%E5%B9%B4%E3%81%AE%E6%96%B0%E8%81%9E%E5%BA%83%E5%91%8A%E3%82%88%E3%82%8A-9%E6%9C%8824%E6%97%A5%E4%BB%8A%E6%97%A5%E3%81%AF%E7%A7%81%E3%81%9F%E3%81%A1%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%89%B5%E7%AB%8B%E8%A8%98%E5%BF%B5%E6%97%A5%E3%81%A7%E3%81%99%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AB%E6%94%AF%E3%81%88%E3%82%89%E3%82%8C%E3%81%A6honda%E3%81%AF66/827854830599263/",
+    "https://www.facebook.com/futahashigiken.inc/",
+    "https://www.facebook.com/OtsukiPearlRecruitment/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "小嶋技研 本社 note 社長",
+   "results": [
+    "https://www.kojimagiken.co.jp/company/",
+    "https://note.com/yoshikikojima",
+    "https://note.com/takumigiken/m/m549b80e867c0",
+    "https://note.com/kind_quince653/n/n1fe08503e3bb",
+    "https://www.nikkei.com/article/DGKKZO96162350R10C26A5TB1000/",
+    "https://diamond.jp/articles/-/196830",
+    "https://note.com/tag/%E3%82%B3%E3%82%B8%E3%83%9E%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+    "https://note.com/shinei_giken/n/nac6197912f45",
+    "https://www.jpower.co.jp/ge/61/takumi/",
+    "https://compalyze.co.jp/company/8012301000819"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "小嶋技研 本社 X 投稿",
+   "results": [
+    "https://x.com/KojiPro2015_EN",
+    "https://www.kojimagiken.co.jp/company/",
+    "https://www.tv-tokyo.co.jp/cambria/backnumber/2022/1020/",
+    "https://www.youtube.com/watch?v=wWnQ035vdHU",
+    "https://sokeinp.com/?p=1969",
+    "http://kojima-giken.co.jp/",
+    "https://jgoodtech.smrj.go.jp/pub/ja/journal/documentary/documentary-019/",
+    "https://www.jpower.co.jp/ge/61/takumi/",
+    "https://x.com/hiro_panketing/status/2038858624361988519",
+    "https://x.com/kfgsd552/status/2075162337133404459"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

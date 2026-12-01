@@ -1,0 +1,642 @@
+{
+ "name": "Aformic Polska Sp. z o.o.",
+ "aliases": [],
+ "context": "旧営業リスト｜warehouse_logistics｜AI送信失敗",
+ "researched_at": "2026-12-01T12:04:22.421341+00:00",
+ "official_url": "https://aformic.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Keep production running seamlessly—no delays in",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "product retrieval or delivery.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce storage needs and streamline line delivery for faster production cycles.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep production running seamlessly—no delays in product retrieval or delivery.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "COMPREHENSIVE FLEET MANAGEMENT SYSTEM",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "F series robots for efficient transport across factory floors that dynamically adjust to changing production requirements and reduce the need for human evolvement.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aformic F series robots operate using SLAM navigation with safety laser scanners. It allows the robot to determine its location and orientation within the environment based on the map prepared during the project implementation, create real-time maps, and avoid obstacles.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "process flow within a warehouse.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kanban logic for better planning, visualization of workflows and optimizing the process flow within a warehouse.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "– Our proprietary, high-level software that orchestrates robot traffic in real time, optimizes travel paths, and coordinates transport tasks based on production priorities.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The QURSOR platform is built for full interoperability and seamless data exchange across IT and OT environments. The software integrates directly with enterprise management systems, including ERP, MES, and WMS. This allows for automated transport order generation directly from the production line, enabling true Just-In-Time (JIT) delivery and Kanban logic without requiring manual fleet dispatch.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Both the F Series robots and QURSOR algorithms are engineered specifically for maximum flexibility in demanding industrial spaces. Our solution excels in tight footprints, narrow aisles, and facilities with minimal staging areas. The AMRs seamlessly share work zones with human operators, traditional forklifts, and other material handling systems without bottlenecks.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Customization is a core part of the AFORMIC F Series approach. Our AMRs can be adapted mechanically, functionally, and system-wise to match specific manufacturing processes, material flow requirements, load types, and station interfaces.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. QURSOR is designed to operate in mixed automation environments. In addition to managing AFORMIC AMRs, it can integrate with external systems and use data from modules such as RTLS and WCS to coordinate material flow while taking the presence of third-party vehicles into account. This enables efficient cooperation between different automation technologies within the same facility.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What does the deployment process and technical support look like?",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our products are designed to adapt to new technologies, ensuring high performance and reliability. We create tailored devices to meet client needs and continuously develop innovative solutions to address market demands.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "The system is double secured thanks to dedicated, security-certified devices to control the AMR environment and the activities performed, and implement appropriate emergency actions as necessary.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensuring precision, awareness,",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "AMRs feature 360-degree sensors that detect obstacles in every direction while cleverly ignoring their load, like a pallet, for smooth and precise operation.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Optional diagonal scanners add an extra layer of safety, enabling the robot to identify objects at various angles and heights, improving navigation in complex spaces.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Capable of lifting loads up to 1.6 meters for efficient stacking operations",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "With a low-profile design for increased safety and versatility in tight spaces",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "A low-profile transport robot capable of operating under heavy loads with minimal ground clearance.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered to handle loads up to 2 tons",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered to handle loads up to 6 tons",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "With a hydraulic scissor lift for safe and efficient handling of heavy loads.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom crafted, client approved",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "AMR forklift with extended forks that optimizes the handling of oversized items. Equipped with advanced scanning technology, it ensures precise navigation and enhanced safety in complex environments.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "The vehicle designed for transporting large racks. It features a very wide spacing of scanners for enhanced coverage, with an additional scanner at the front for increased safety and precision in navigation.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Software platform with factory fleet management packet for efficient task allocation, path planning, navigation,",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "F series robots for efficient transport across factory floors that dynamically adjust to changing production requirements and reduce the need for human evolvement.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "process flow within a warehouse.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Factory Coordination",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Coordination with automated elements within the factory (traffic orchestration, top modules logic, loading/unloading).",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kanban logic for better planning, visualization of workflows and optimizing the process flow within a warehouse.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the inner workings of the AFORMIC system. Learn how our F Series AMRs and the QURSOR platform optimize material flow, enhance workplace safety, and effortlessly scale to meet the demands of modern manufacturing.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The AFORMIC system is an intelligent, end-to-end intralogistics solution designed to automate internal material handling and optimize workflows in manufacturing plants and distribution centers. The complete system consists of two tightly integrated components:",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "– Advanced, industrial-grade transport vehicles that dynamically adapt to changing environments.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How does the QURSOR platform integrate with existing factory systems like ERP, MES, and WMS?",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The QURSOR platform is built for full interoperability and seamless data exchange across IT and OT environments. The software integrates directly with enterprise management systems, including ERP, MES, and WMS. This allows for automated transport order generation directly from the production line, enabling true Just-In-Time (JIT) delivery and Kanban logic without requiring manual fleet dispatch.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Both the F Series robots and QURSOR algorithms are engineered specifically for maximum flexibility in demanding industrial spaces. Our solution excels in tight footprints, narrow aisles, and facilities with minimal staging areas. The AMRs seamlessly share work zones with human operators, traditional forklifts, and other material handling systems without bottlenecks.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How does the system ensure worker safety on the factory floor?",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Can F Series AMRs be customized to meet specific manufacturing requirements?",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Customization is a core part of the AFORMIC F Series approach. Our AMRs can be adapted mechanically, functionally, and system-wise to match specific manufacturing processes, material flow requirements, load types, and station interfaces.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We design customizable AMRs to seamlessly handle various material types, including racks, pallets, and non-standard containers, with flexible coupling systems for adaptability. Our integrated system unites underride robots, forklifts, and tow tractors, optimizing movement, scheduling, and efficiency in industrial and logistical operations.",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   },
+   {
+    "quote": "Featuring streamlined navigation for optimal maneuverability in warehouse and factory settings",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Yes. Both the F Series robots and QURSOR algorithms are engineered specifically for maximum flexibility in demanding industrial spaces. Our solution excels in tight footprints, narrow aisles, and facilities with minimal staging areas. The AMRs seamlessly share work zones with human operators, traditional forklifts, and other material handling systems without bottlenecks.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Customization is a core part of the AFORMIC F Series approach. Our AMRs can be adapted mechanically, functionally, and system-wise to match specific manufacturing processes, material flow requirements, load types, and station interfaces.",
+    "url": "https://aformic.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us – let’s create the perfect solution together!",
+    "url": "https://aformic.com/amrs/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aformic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aformic.com/amrs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FL2_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FL2_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FC30_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FC30_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FC30_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FR48_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FR48_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FR48_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://aformic.com/wp-content/uploads/2025/03/FP3_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.linkedin.com/company/aformic-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/support/technical-support/knowledge-base/getdocument/?docid=3E26SJWH3ZZR-1398111405-4317&id=aformic",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://asyril.com/ja/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E5%85%88-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5058",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://okaya-logiauto.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/aformic-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aformic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aformic-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.automate.org/companies/aformic-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/aformic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aformic-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aformic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aformic-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealroom.co/news/169666-aformic-lands-6-95m-seed-to-grow-factory-robots-for-defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tectonicdefense.com/exclusive-aformic-raises-6-95m-led-by-veteran-ventures/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aformic Polska Sp. z o.o. 日本 導入",
+   "results": [
+    "https://aformic.com/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://aformic.com/contact/",
+    "https://us.mitsubishielectric.com/fa/en/support/technical-support/knowledge-base/getdocument/?docid=3E26SJWH3ZZR-1398111405-4317&id=aformic",
+    "https://www.facebook.com/aformic/",
+    "https://www.automate.org/companies/aformic-inc",
+    "https://aiut.com/us/aformic-and-aiut-will-showcase-an-innovative-low-profile-amr-at-automate-2024/",
+    "https://robottoday.com/suppliers-discovery/aformic-inc",
+    "https://aformic.com/team/",
+    "https://www.unite.ai/ja/aformic-raises-6-95m-seed-to-expand-autonomous-industrial-robotics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aformic.com/",
+    "https://asyril.com/ja/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E5%85%88-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://okaya-logiauto.com/company/",
+    "https://www.robo-navi.com/sier_search/sier_syousai.php?sier_id=592",
+    "https://www.docomap.jp/en/sales-partners",
+    "https://www.ecareer.ne.jp/companies/00033446001",
+    "https://f2ff.jp/2022/dsj/exhibitor/show.php?id=1154&lang=en",
+    "https://app.techoffer.jp/companies/210861",
+    "https://ja.wikipedia.org/wiki/梅澤高明"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. Japan",
+   "results": [
+    "https://aformic.com/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://aformic.com/support/",
+    "https://www.facebook.com/aformic/",
+    "https://aiut.com/en/aiut-and-aformic-expand-global-amr-portfolio-through-collaboration-with-ace/",
+    "https://www.automate.org/companies/aformic-inc",
+    "https://us.mitsubishielectric.com/fa/en/support/technical-support/knowledge-base/getdocument/?docid=3E26SJWH3ZZR-1398111405-4317&id=aformic",
+    "https://www.agvnetwork.com/robot-showroom-2/ad/platform,5/aformic-intralogistics-system,367",
+    "https://robottoday.com/suppliers-discovery/aformic-inc",
+    "https://aformic.com/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. manufacturing customer case study",
+   "results": [
+    "https://aformic.com/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://www.automate.org/companies/aformic-inc",
+    "https://www.facebook.com/aformic/",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://aformic.com/aformic-and-ace-launch-tobot-the-next-step-in-intelligent-mobile-robotics/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://aiut.com/wp-content/uploads/2023/09/AIUT-AFORMIC_EN.pdf",
+    "https://robotics.omron.com/case-studies/automotive-manufacturing-automation-grupo-antolin/",
+    "https://aformic.com/amrs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. white label OR reseller OR partner program",
+   "results": [
+    "https://aformic.com/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://aformic.com/support/",
+    "https://www.facebook.com/aformic/",
+    "https://www.automate.org/companies/aformic-inc",
+    "https://aiut.com/en/aiut-and-aformic-expand-global-amr-portfolio-through-collaboration-with-ace/",
+    "https://us.mitsubishielectric.com/fa/en/support/technical-support/knowledge-base/getdocument/?docid=3E26SJWH3ZZR-1398111405-4317&id=aformic",
+    "https://robottoday.com/suppliers-discovery/aformic-inc",
+    "https://veteranventures.us/news/veteran-ventures-capital-leads-aformic-seed-investment",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. founded funding employees revenue",
+   "results": [
+    "https://aformic.com/aformic-raises-6-95-million-seed-round-to-automate-the-industries-that-matter/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://dealroom.co/news/169666-aformic-lands-6-95m-seed-to-grow-factory-robots-for-defense/",
+    "https://www.tectonicdefense.com/exclusive-aformic-raises-6-95m-led-by-veteran-ventures/",
+    "https://aformic.com/",
+    "https://pitchbook.com/profiles/company/553291-48",
+    "https://www.mhi.org/content/2/4418238/aformic-raises-695-million-seed-round-to-automate-the-industries-that-matter",
+    "https://www.facebook.com/aformic/",
+    "https://www.automate.org/companies/aformic-inc",
+    "https://compabase.com/companies/krs/0001041734"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Aformic Polska Sp. z o.o.",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/toinomori",
+    "https://note.com/seigo77",
+    "https://note.com/hatsumuradesu/n/n6c669815ff19",
+    "https://note.com/olivine_seaotter/n/nbb36bdc55293",
+    "https://note.com/draft_hakkutsu/n/n67da7a62cc3e",
+    "https://note.com/dorahuttofan/n/n31a50a7c06fd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aformic Polska Sp. z o.o.",
+   "results": [
+    "https://x.com/MLFiuk/status/2118060743937700284",
+    "https://x.com/audiumcp/status/2118235233124335880",
+    "https://x.com/audiumcp/status/2119330357929763000",
+    "https://x.com/pulse2news/status/2119058044915159480",
+    "https://x.com/audiumcp/status/2118591767100743839",
+    "https://x.com/AtomsNotBits/status/2118152122030244274"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com Aformic Polska Sp. z o.o.",
+   "results": [
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://pl.linkedin.com/in/marek-drewniak-9b1797150",
+    "https://pl.linkedin.com/in/grzegorz-lacinnik",
+    "https://pl.linkedin.com/company/aiut",
+    "https://pl.linkedin.com/in/monika-berger-446a22297",
+    "https://pl.linkedin.com/in/tomasz-hajok-a6b777120",
+    "https://pl.linkedin.com/in/kacper-maksymiuk-153846326/en",
+    "https://pl.linkedin.com/in/andrzej-gaik-16970b112",
+    "https://www.linkedin.com/company/aiut",
+    "https://pl.linkedin.com/in/damian-martin-1531ab125"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Aformic Polska Sp. z o.o.",
+   "results": [
+    "https://www.facebook.com/AiutPoland/",
+    "https://www.facebook.com/aformic/",
+    "https://www.facebook.com/aformic/videos/planning-whats-ahead-first-aformic-workshop-in-2026at-the-end-of-january-the-afo/884079314246275/",
+    "https://www.facebook.com/aformic/posts/were-back-with-more-from-the-aformicteam-introducing-you-to-another-key-member-m/437506402118009/",
+    "https://www.facebook.com/aformic/posts/planning-whats-ahead-first-aformic-workshop-in-2026at-the-end-of-january-the-afo/920157613852883/",
+    "https://www.facebook.com/aformic/posts/till-tomorrow-amr-formica-3-12-and-23-are-presenting-themselves-at-warsawindustr/343943118141005/",
+    "https://www.facebook.com/aformic/photos/were-back-with-more-from-the-aformicteam-introducing-you-to-another-key-member-m/437506235451359/",
+    "https://www.facebook.com/aformic/posts/-we-are-proud-to-be-a-member-of-a3-association-for-advancing-automationa3-is-nor/340022705199713/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. note 社長",
+   "results": [
+    "https://rejestr.io/krs/1041734/aformic-polska",
+    "https://aformic.com/",
+    "https://firmy.ai/firma/aformic-polska-krs-0001041734",
+    "https://compabase.com/pl/persons/marek-gabrys-a2f1b0fc",
+    "https://compabase.com/companies/krs/0001041734",
+    "https://firmy.ai/osoba/p-24ca35544a53d75d24426b4446ee983e",
+    "https://www.emis.com/php/company-profile/PL/Aformic_Sp_z_oo_en_6929508.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aformic Polska Sp. z o.o. X 投稿",
+   "results": [
+    "https://aformic.com/",
+    "https://www.linkedin.com/company/aformic-inc",
+    "https://aformic.com/amrs/",
+    "https://www.facebook.com/aformic/",
+    "https://aiut.com/us/aformic-and-aiut-will-showcase-an-innovative-low-profile-amr-at-automate-2024/",
+    "https://aformic.com/downloads/",
+    "https://x.com/albomp/photo",
+    "https://www.forwardx.com/",
+    "https://aformic.com/support/",
+    "https://aformic.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

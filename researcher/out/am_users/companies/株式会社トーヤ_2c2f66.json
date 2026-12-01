@@ -1,0 +1,742 @@
+{
+ "name": "株式会社トーヤ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T12:27:37.528926+00:00",
+ "official_url": "http://kktoya.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "戸谷　正太郎",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント基板の開発/設計/製造/実装販売 ディップパレットの設計/製造/販売 リフローパレットの設計/製造/販売 電子機器の設計/製造/販売 上記に付随するハード及びソフトウエアーの設計/販売",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒480-1163   愛知県長久手市原邸４１１",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "２0名",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 (敬称略順不動）",
+    "value": "愛知電機株式会社 アイホン株式会社 オムロン株式会社 株式会社イトー 大坂アサヒ化学株式会社",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "手半田治具、ねじ締め治具、基板分割用治具、部品トレー等各種樹脂製品の設計/加工/組み立てなどが出来ます",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズに合わせて、設計いたします",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状に合わせて検査台のカスタマイズが自由に出来ます",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "工業薬品・農薬を中心に関連製品を届けて参りました",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "色々なご意見・ご要望をお聴きし、より良い製品を世に送り続ける「存在価値のある」",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "一、良質な製品の製造体制",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の包装を見直し、本当に必要かを判断し不要な包装はユーザー様のご理解を頂き削減します",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "又、その様にして出来上がった製品を少しでも多くご利用いただければ、より多くの社会貢献に繋がると考えます",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "より効率的な製造方法による生産能力向上と新製品の開発をすべく、",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル技術を取り入れ、製販一体で顧客満足度の高い製品を効率良く生産する",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "取り外ししやすいクリップ仕様で耐熱樹脂材を用いて作業者の火傷を回避します",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "手半田治具、ねじ締め治具、基板分割用治具、部品トレー等各種樹脂製品の設計/加工/組み立てなどが出来ます",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社トーヤ,ﾌﾛｰﾊﾟﾚｯﾄ,ﾘﾌﾛｰﾊﾟﾚｯﾄ,DIPﾊﾟﾚｯﾄ,ﾃﾞｨｯﾌﾟﾊﾟﾚｯﾄ,実装治具,組み立て治具,検査治具,ﾌﾟﾘﾝﾄ配線基板,PCB,ﾄﾚｲ,搬送,耐熱粘着ﾃｰﾌﾟ,弱粘着ﾃｰﾌﾟ,実装,ｷｬﾘｱﾎﾞｰﾄﾞ,ﾌﾛｰｷｬﾘｱ,ﾄｰﾔ,㈱ﾄｰﾔ,ﾄｰﾔﾊﾟﾚｯﾄ",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RIX等をレーザー刻印することができ、トレイや治具への取り付け、工程管理、倉庫内の活用などに役立ちます",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "切削の為金型代不要、JEDEC規格にも対応相談します",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各種基板サイズに合わせて専用設計を行い基板を１プッシュで外す治具です",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FPC,薄物基板用搬送治具",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "手半田治具、ねじ締め治具、基板分割用治具、部品トレー等各種樹脂製品の設計/加工/組み立てなどが出来ます",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要望にあった企画設計、金型製作を行います",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "XVLフォーマットは、3D CADデータに比較し、1/100程度までサイズを軽量化でき,自動車産業等多くの製造業の企業で採用されています",
+    "url": "https://kktoya.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ﾌﾛｰﾊﾟﾚｯﾄ,ﾘﾌﾛｰﾊﾟﾚｯﾄ,DIPﾊﾟﾚｯﾄ,ﾃﾞｨｯﾌﾟﾊﾟﾚｯﾄ,実装治具,組み立て治具,検査治具,ﾌﾟﾘﾝﾄ配線基板,PCB,ﾄﾚｲ,搬送,耐熱粘着ﾃｰﾌﾟ,弱粘着ﾃｰﾌﾟ,実装,ｷｬﾘｱﾎﾞｰﾄﾞ,ﾌﾛｰｷｬﾘｱ",
+    "url": "https://kktoya.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ﾌﾛｰﾊﾟﾚｯﾄ,ﾘﾌﾛｰﾊﾟﾚｯﾄ,DIPﾊﾟﾚｯﾄ,ﾃﾞｨｯﾌﾟﾊﾟﾚｯﾄ,実装治具,組み立て治具、検査治具、ﾌﾟﾘﾝﾄ配線基板,PCB,ﾄﾚｲ,搬送,耐熱粘着ﾃｰﾌﾟ,弱粘着ﾃｰﾌﾟ,実装,ｷｬﾘｱﾎﾞｰﾄﾞ,ﾌﾛｰｷｬﾘｱ",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社はプリント基板製造メーカーとして創業37年、半田治具は1992年から約30年の経験と幅広いネットワークで極め細やかなサービスを提供しております",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "半田実装用治具ではお客様のお困り事など当社ならではのご提案をさせていただいております",
+    "url": "https://kktoya.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "ﾌﾛｰﾊﾟﾚｯﾄ,ﾘﾌﾛｰﾊﾟﾚｯﾄ,DIPﾊﾟﾚｯﾄ,ﾃﾞｨｯﾌﾟﾊﾟﾚｯﾄ,実装治具,組み立て治具、検査治具、ﾌﾟﾘﾝﾄ配線基板,PCB,ﾄﾚｲ,搬送,耐熱粘着ﾃｰﾌﾟ,弱粘着ﾃｰﾌﾟ,実装,ｷｬﾘｱﾎﾞｰﾄﾞ,ﾌﾛｰｷｬﾘｱ",
+    "url": "https://kktoya.com/map.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター造形",
+    "url": "https://kktoya.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "一部で話題！ロバート・フリップのキャラを豹変させている妻、トーヤさんについて｜THE MAINSTREAM JP(沢田太陽)",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "THE MAINSTREAM JP(沢田太陽)",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - kktoya.comﾌﾛｰﾊﾟﾚｯﾄ、ﾘﾌﾛｰﾊﾟﾚｯﾄ、ﾌﾟﾘﾝﾄ配線基板なら株式...会社概要 - 株式会社トーツヤ・エコーTOWA株式会社会社情報 – トーヤク株式会社 - TOYAKU会社概要 - HOYA株式会社会社概要 | TOWA株式会社 — 会社紹介 当社はプリント基板製造メーカーとして創業37年、半田治具は1992年から約30年の経験と幅広いネットワークで極め細やかなサービスを提供しております。 プリント基板では開発・設計から実装までトータルでご相談を承っております。 株式会社トーヤ 企画/設計/製造/実装などトータルでサービスを提供しています TEL:0561-62-4756 FAX:0561-62-9053 ルーター分割用セット治具 Vカット、ミシン目が不要となり、基板コストを低減。 ルータならではのシャープな切断面が可能です。 詳細を確認する 株式会社",
+    "url": "http://kktoya.com/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社トーツヤ・エコーTOWA株式会社会社情報 – トーヤク株式会社 - TOYAKU会社概要 - HOYA株式会社会社概要 | TOWA株式会社 — 株式会社トーツヤ・エコーの会社概要をご案内します。 トーツヤ・エコーの本社所在地や連絡先、資本金、事業内容、役員、主要取引先など、当社の基本情報はこちらからご確認いただけます。 モールディング装置 半導体モールディング装置分野においてリーディングカンパニーである当社は、長年実績のあるトランスファ方式と樹脂流動が少ない高品質なコンプレッション方式の装置・金型を提供しています。 社名 トーヤク 株式会社 / TOYAKU CORPORATION, LTD. 創立 1947（昭和22）年12月1日 決算期 8月 資本金 2千万円 代表者 代表取締役 堀江 亮介 事業内容 日用雑貨品の販売 家庭用洗浄剤の販売 住居洗剤の製造並びに販",
+    "url": "https://www.totsuya-echo.jp/company/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 – トーヤク株式会社 - TOYAKU会社概要 - HOYA株式会社会社概要 | TOWA株式会社 — 社名 トーヤク 株式会社 / TOYAKU CORPORATION, LTD. 創立 1947（昭和22）年12月1日 決算期 8月 資本金 2千万円 代表者 代表取締役 堀江 亮介 事業内容 日用雑貨品の販売 家庭用洗浄剤の販売 住居洗剤の製造並びに販売 化粧品の製造並びに販売 1941年に光学レンズメーカーとして創業したHOYAは、高度な先端技術を軸に「ライフケア」と「情報・通信」の2つの事業領域において、メガネやコンタクトレンズ、医療用内視鏡、白内障用眼内レンズ、さらには半導体やデジタル機器産業を支える精密機器 ... 会社概要 | “世界最先端”をフィールドにする半導体パッケージングのソリューションカンパニー“次世代”をフィールドに、顧客ニーズの1/4歩先を見据えたクォ",
+    "url": "https://www.toyaku.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、",
+    "url": "https://toya-agc.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "contact /お問い合わせ - HOLIDAY MARKET TOYA/ホリデーマーケットトーヤ",
+    "url": "https://holidaymarket-toya.com/contact/sendmail/",
+    "pass": 3
+   },
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、",
+    "url": "https://holidaymarket-toya.com/contact/sendmail/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "一部で話題！ロバート・フリップのキャラを豹変させている妻、トーヤ... Apr 14, 2020 · そのトーヤさんですが、音楽活動も現役でやってます。 何年か前には、夫フリップをバックにナンシー・シナトラの「These Boots Are Made For Walkin」のカバーやったりしてます。 あと、こんな風にツアーも積極的にやってたりします。",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "ロバート・フリップ：トーヤとの出会い、そしてトーヤを愛する理由 May 19, 2023 · キング・クリムゾンの創始者ロバート・フリップが、女優でありミュージシャンでもあるトーヤ・ウィルコックスと共演し、YouTubeで公開されている「サンデーランチ」シリーズを見ていると、この2人を国宝級にしたプロジェクトに、ギタリストはやや不 ...",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "トーヤ｜note AWS Certified Cloud Practitioner に合格した話 トーヤ iOS UI/UX社内認定試験に合格した話 トーヤ DexcomG6 + M5Stackで常に血糖値を表示して1型糖尿病のQOLを爆上げした話 トーヤ 42Tokyoを卒業したので完走した感想",
+    "url": "https://note.com/to_yeah",
+    "pass": 3
+   },
+   {
+    "quote": "【崇韓教】入信歓迎 『\"崇韓\"新興宗教 』 / by トーヤ, Shion, ムファ... 【一度堕ちたら終わり💕】「崇K教」へ勧誘するセクシーなK女さまたち。 一度入信したら二度と抜け出せない💕やばすぎる宗教💓💙 ¥1,580 【崇韓教】入信歓迎💕 『\"崇韓\"新興宗教💕』 / by トーヤ, Shion, ムファ 4年前 136",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "一部で話題！ロバート・フリップのキャラを豹変させている妻、トーヤさんについて｜THE MAINSTREAM JP(沢田太陽)",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "一部で話題！ロバート・フリップのキャラを豹変させている妻、トーヤさんについて",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "THE MAINSTREAM JP(沢田太陽)",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "コロナウイルスで、世界中の人が自宅生活になってますが、その人たちに向け、いろんなアーティストが自分の家やスタジオから音楽を発信して楽しませてくれています。",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、中にはすごく異色のエンタメ感覚で楽しませてくれている人もいます。",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "ここのところ、本当に一部なコアなところですけど、でも、すごくある層にはすごく刺さっている例ではこういうものもあります。",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "pic.twitter.com/mQmnGYjC2c",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "— Toyah Willcox (@toyahofficial)",
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "pass": 3
+   },
+   {
+    "quote": "ロバート・フリップ：トーヤとの出会い、そしてトーヤを愛する理由｜totalrock",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "ロバート・フリップ：トーヤとの出会い、そしてトーヤを愛する理由",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "By Jo Kendall( Classic Rock ) last updated 3 days ago",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "キング・クリムゾンの創始者ロバート・フリップが、女優でありミュージシャンでもあるトーヤ・ウィルコックスと共演し、YouTubeで公開されている「サンデーランチ」シリーズを見ていると、この2人を国宝級にしたプロジェクトに、ギタリストはやや不本意ながら参加していると思うかもしれませんね。しかし、それは間違いである。",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "\"妻が私のために何をしてくれるかという問題ではない \"とフリップは2014年にClassic Rockに語り、二人のパートナーシップを説明した。\"妻が本当に必要としているものに私がなるにはどうしたらいいか\"。",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "\"トーヤと一緒にいないとき、僕は半人前でしかない \"と、彼は前年のITVに語っている。「彼女と一緒にいるときは、僕は全人格的な人間なんだ。彼女は僕を完全に僕にしてくれるんだ\"",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "妻のトーヤが初恋の相手で、つま先にキスをした。",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "1985年にEGレコードの本社で会ったんですが、『The Lady Or The Tiger』というチャリティーアルバムの仕事をしている彼女に一目惚れしたんです。その直後、ニューヨークの友人たちに言ったんだ：\"これは変な予感がする \"とね。イギリスに戻り、1週間以内に彼女にプロポーズしました。父も1週間で母にプロポーズしました。",
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "pass": 3
+   },
+   {
+    "quote": "メンタルヘルスマネジメント検定2種, 3種に合格した話",
+    "url": "https://note.com/to_yeah",
+    "pass": 3
+   },
+   {
+    "quote": "AWS Certified Cloud Practitioner に合格した話",
+    "url": "https://note.com/to_yeah",
+    "pass": 3
+   },
+   {
+    "quote": "iOS UI/UX社内認定試験に合格した話",
+    "url": "https://note.com/to_yeah",
+    "pass": 3
+   },
+   {
+    "quote": "DexcomG6 + M5Stackで常に血糖値を表示して1型糖尿病のQOLを爆上げした話",
+    "url": "https://note.com/to_yeah",
+    "pass": 3
+   },
+   {
+    "quote": "【崇韓教】入信歓迎💕 『\"崇韓\"新興宗教💕』 / by トーヤ, Shion, ムファの記事一覧｜note",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   },
+   {
+    "quote": "【崇韓教】入信歓迎💕 『\"崇韓\"新興宗教💕』 / by トーヤ, Shion, ムファ",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   },
+   {
+    "quote": "【管理!管理!管理！！!💓💙】許可なしお○射精は絶対禁止💕K女に徹底管理されるN国のお○精💓💙お○精懇願して工作員に成り果てる💓💙",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   },
+   {
+    "quote": "【一度堕ちたら終わり💕】「崇K教」へ勧誘するセクシーなK女さまたち。一度入信したら二度と抜け出せない💕やばすぎる宗教💓💙",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   },
+   {
+    "quote": "【愛国者狩り】 どんどん愛国N国男子たちを「お○精人形」に変えていく保守系K女さまグループ💓 「ガマンする自信ある？愛国N国人？いいよ、かかってこい🤣",
+    "url": "https://note.com/touyagal/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "トーヤ (@TouyaMMD) / X トーヤ 179.4K posts トーヤ @TouyaMMD Show translation 台湾人 気まぐれMMD作っています Fantia: fantia.jp/Meer_SKB Patreon: patreon.com/Meer_SKB",
+    "url": "https://x.com/TouyaMMD",
+    "pass": 3
+   },
+   {
+    "quote": "Toya/トーヤ (@7k7NG62fzdv3s0c) / X Nov 28 シンデレラガール総選挙怖すぎる 頼むマジで 88 Toya/トーヤ @7k7NG62fzdv3s0c Nov 24 グラブルレアあんのになんで全部プレあるんだよマジで てかほぼ全カードにグラブルレアあると思わなかったし",
+    "url": "https://x.com/7k7NG62fzdv3s0c",
+    "pass": 3
+   },
+   {
+    "quote": "トーヤ (@toya8601) / X May 28 自発ヒヒ今月は結構落ちて嬉しい〜 13 トーヤ @toya8601 May 28 ハロウィンスタレ 引いて10連はヴァジュラ 確定枠はサテュロスめちゃくちゃ嬉しい〜 やっとサテュロス来てくれた〜",
+    "url": "https://x.com/toya8601",
+    "pass": 3
+   },
+   {
+    "quote": "トーヤ 12/6てでし前半cgr 後半41 (@minato3710108) / X 1 136 トーヤ 12/6てでし前半cgr🐆後半41🌱 @minato3710108 8h 毎回キャラごとに顔面のメイクめちゃくちゃ変わるから私ちょいちょい相互さんに話しかけても気づかれないので交流の時チキチキいつ気づくかレース勝手に開催してる😌www",
+    "url": "https://x.com/minato3710108",
+    "pass": 3
+   },
+   {
+    "quote": "トーヤ on X: \"今年もやってきた～ 誕生日おめでとう～ ミーア #ミー... Jul 2, 2025 · Post トーヤ @TouyaMMD Show translation 今年もやってきた～ 誕生日おめでとう～ ミーア😊 #ミーア・キャンベル生誕祭2025 #ミーア・キャンベル誕生祭2025",
+    "url": "https://x.com/TouyaMMD/status/1940296384982524073",
+    "pass": 3
+   },
+   {
+    "quote": "トーヤ on X: \"現パロのベルちゃんは絶対イベントに合わせて原稿やっ... 5 days ago · トーヤ @toya_i_a 1h トッモからオタク特有の怪文書LINEが来たので返事の最後に「現パロ風花ではベルちゃんが同人活動してるという謎の確信がある」って怪文書を送り返したら、「分かる（真顔）」って言われたのが今日のハイライト 1 116 トーヤ @toya_i_a Show ...",
+    "url": "https://x.com/toya_i_a/status/2125923927801446802",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "黒川 トーヤ - 熊本学園大学在学 | LinkedIn 熊本学園大学在学 · 学歴: 熊本学園大学 · 場所: 8600011 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで黒川 トーヤさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/トーヤ-黒川-49a753339",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社トーヤハウス | Kumamoto-shi Kumamoto - FacebookHOLIDAY MARKET TOYA | Abuta-gun Hokkaido - FacebookMichel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンMichel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンTouya Hibiki -十夜ひびき- - Facebookトーヤの森 - FacebookCookies Toya Cafe | Abuta-gun Hokkaido - Facebook Oct 20, 2026 · 株式会社トーヤハウス, Kumamoto-shi. 84 followers · 30 talking about this · 36 were here. トーヤハウスでは、住宅の新築、リフォームを行っております。",
+    "url": "https://www.facebook.com/toyahaus/",
+    "pass": 3
+   },
+   {
+    "quote": "HOLIDAY MARKET TOYA | Abuta-gun Hokkaido - FacebookMichel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンMichel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンTouya Hibiki -十夜ひびき- - Facebookトーヤの森 - FacebookCookies Toya Cafe | Abuta-gun Hokkaido - Facebook Nov 15, 2026 · 【読了会参加方法/完全予約制】 基本的に毎月第4金曜日の夜6時から約2時間ほど、ホ リデーマーケットトーヤ分室でひらきます。 ※完全予約制です。 必ずお申し込みの上ご参加ください 。 Dec 1, 2019 · Have you been to Michel Bras restaurant Toya Ja",
+    "url": "https://www.facebook.com/holidaymarkettoya/",
+    "pass": 3
+   },
+   {
+    "quote": "Michel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンMichel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポンTouya Hibiki -十夜ひびき- - Facebookトーヤの森 - FacebookCookies Toya Cafe | Abuta-gun Hokkaido - Facebook Dec 1, 2019 · Have you been to Michel Bras restaurant Toya Japan? This video will show you what you can enjoy there. Michel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポン Dec 1, 2019 · Have you been to Michel Bras restaurant Toya ",
+    "url": "https://www.facebook.com/p/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン-100054361578722/",
+    "pass": 3
+   },
+   {
+    "quote": "Michel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポン Dec 1, 2019 · Have you been to Michel Bras restaurant Toya Japan? This video will show you what you can enjoy there. Michel Bras Toya Japon / ミシェル・ブラス トーヤ ジャポン",
+    "url": "https://www.facebook.com/people/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン/100054361578722/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kktoya.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kktoya.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kktoya.com/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kktoya.com/map.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.totsuya-echo.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyaku.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toya-agc.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toeilight.co.jp/support/contact/form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://holidaymarket-toya.com/contact/sendmail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/themainstream/n/n8a17920c5d72",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/totalrock/n/n011404e42432",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/to_yeah",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/touyagal/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TouyaMMD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/7k7NG62fzdv3s0c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/toya8601",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/minato3710108",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/トーヤ-黒川-49a753339",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toyahaus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/holidaymarkettoya/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン-100054361578722/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン/100054361578722/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/toya8601",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TouyaMMD/status/1940296384982524073",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/toya_i_a/status/2125923927801446802",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トーヤ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.kktoya.com/tray.html",
+    "https://www.u-topia.co.jp/",
+    "http://kktoya.com/",
+    "https://www.towajapan.co.jp/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーヤ 会社概要 事業内容",
+   "results": [
+    "http://kktoya.com/profile.html",
+    "https://www.totsuya-echo.jp/company/profile.html",
+    "https://www.toyaku.co.jp/company/",
+    "https://www.towajapan.co.jp/jp/company/about/",
+    "https://www.hoya.com/company/profile/",
+    "http://kktoya.com/",
+    "https://www.towajapan.co.jp/jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーヤ お問い合わせ メール",
+   "results": [
+    "https://toya-agc.com/contact",
+    "https://www.toeilight.co.jp/support/contact/form/",
+    "https://holidaymarket-toya.com/contact/sendmail/",
+    "https://holidaymarket-toya.com/contact",
+    "https://support.toraya-group.co.jp/hc/ja/sections/29785424890516-メール",
+    "https://www.momoya.co.jp/inquiry/",
+    "https://www.toai.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トーヤ",
+   "results": [
+    "https://note.com/themainstream/n/n8a17920c5d72",
+    "https://note.com/totalrock/n/n011404e42432",
+    "https://note.com/to_yeah",
+    "https://note.com/touyagal/all",
+    "https://note.com/to_yeah/all",
+    "https://note.com/hideki_toya",
+    "https://note.com/manimani_toya"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トーヤ",
+   "results": [
+    "https://x.com/TouyaMMD",
+    "https://x.com/7k7NG62fzdv3s0c",
+    "https://x.com/toya8601",
+    "https://x.com/minato3710108",
+    "https://x.com/hashtag/トーヤ",
+    "https://x.com/touya_RO",
+    "https://x.com/touyach0724"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トーヤ",
+   "results": [
+    "https://jp.linkedin.com/in/トーヤ-黒川-49a753339",
+    "https://jp.linkedin.com/company/株式会社トーカ",
+    "https://www.linkedin.com/pub/dir/直井/",
+    "https://za.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://www.linkedin.com/in/larisa-ramich-p-e-leed-ap-535148b",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トーヤ",
+   "results": [
+    "https://www.facebook.com/toyahaus/",
+    "https://www.facebook.com/holidaymarkettoya/",
+    "https://www.facebook.com/p/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン-100054361578722/",
+    "https://www.facebook.com/people/Michel-Bras-Toya-Japon-ミシェルブラス-トーヤ-ジャポン/100054361578722/",
+    "https://www.facebook.com/LovexDrug.24h/",
+    "https://www.facebook.com/p/トーヤの森-61561612725491/",
+    "https://www.facebook.com/CookiesToya/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーヤ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://plus-note.jp/message.html",
+    "https://note.com/to_yeah/all",
+    "https://note.com/crichan/m/maa125e0a59cc/archive"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーヤ X 投稿",
+   "results": [
+    "https://x.com/toya8601",
+    "https://x.com/TouyaMMD/status/1940296384982524073",
+    "https://x.com/toya_i_a/status/2125923927801446802",
+    "https://search.yahoo.co.jp/realtime/search/＃トーヤ/",
+    "https://x.com/touya_RO",
+    "https://x.com/TouyaMMD/status/1984677675827675188",
+    "https://x.com/TOY_A0719/status/2096571787803074919"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索9回）"
+ }
+}

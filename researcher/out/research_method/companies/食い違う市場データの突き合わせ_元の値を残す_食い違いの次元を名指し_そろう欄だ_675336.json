@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-10T14:20:10.809615+00:00",
+ "researched_at": "2026-12-01T12:07:39.464821+00:00",
  "evidence": {
   "実例": [
    {
@@ -126,81 +126,105 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "This guide is for market intelligence teams, manufacturers, exporters, strategy leaders, and B2B decision-makers using official statistics, commercial databases, industry reports, company filings, tenders, and interviews to select markets or accounts.",
+    "quote": "1 Treat disagreement as a diagnostic signal 2 Preserve every source in an evidence ledger 3 Classify the source of conflict 4 Apply the SellersGPT Reconciliation Protocol 5 Choose the right output type 6 Decide when the evidence is sufficient 7 Illustrative example 8 Common mistakes 9 What this does not mean 10 Common questions 11 Sources and methodology",
     "url": "https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "この記事の解答は、AIが出した文章をそのまま採用してよいという意味ではありません",
+    "quote": "8. Common mistakes",
+    "url": "https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "説明欄の禁止事項は作業方針であり、技術的なアクセス権を隔離する設定ではない点に注意してください",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "本文「2026年9月7日17時までに採用する案をご返信ください」",
+    "quote": "逆に、毎回守る必要がある「原文にない期限は補わない」が会話の奥に埋もれてしまうと、後から見直しにくくなるので注意してください",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "返信案が自然でも、資料にない納期や値引きを約束していたら採用できません",
+    "quote": "「6件中5件だから本番で問題ない」とは判断せず、失敗した条件を直してください",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "この記事では統計的な効果測定を保証しませんが、少なくとも変更日と変更内容、同時に変えた条件を記録するところから始められます",
+    "quote": "添付を実際に確認していない演習なので、添付の金額や発行者を読み取ったように書くことも誤りです",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "リンクが返った段階と、変更が採用された段階は別です",
+    "quote": "：個人情報保護委員会は2023年6月2日、生成AIサービスの利用に関する注意喚起を出しています",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "提案が採用された割合は一つの参考になりますが、採用した判断そのものが正しかったかは別です",
+    "quote": "後から件数が違ったときに、取得失敗なのか単位の違いなのかを切り分けられます",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "確認が甘ければ採用率だけ高くなることもあります",
+    "quote": "知らない数百件をいきなり分類すると、誤りを発見するために元の数百件を読む必要があります",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "案を採用する前に元ページを確認し、価格・広告・在庫を同時に変えたかも記録します",
+    "quote": "個人情報保護法の注意点は第3章を参照してください",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "入力：input／作成中：drafts／点検結果：review／人が採用した版：approved／実行記録：logs",
+    "quote": "「全部もう一度」の前に、誤りの種類を伝えると同じ間違いを探しやすくなります",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "採用者、対象、変更内容、確認日時を別に記録する案にします",
+    "quote": "一回の仕事が成功する前に定期実行を作ると、誤りも繰り返されます",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "同じ情報の重複説明を省き、却下された案と現在採用している案を分けます",
+    "quote": "担当Bot、入力の置き場所、データの日付、変更しない操作、失敗時の扱いを明記してください",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "人が決めること：確認担当、回答期限、採用する改善一件",
+    "quote": "：正しい例と、注意する例があるか",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回の誤り：配布予定日を返信期限として扱いました",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、変化なしの通知を減らすことと、失敗を隠すことは別です",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確認作業が増え続ける、元資料に戻れない、期限や金額の誤りが繰り返される場合は、自動化の範囲を狭めます",
     "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -388,110 +412,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "1 Treat disagreement as a diagnostic signal 2 Preserve every source in an evidence ledger 3 Classify the source of conflict 4 Apply the SellersGPT Reconciliation Protocol 5 Choose the right output type 6 Decide when the evidence is sufficient 7 Illustrative example 8 Common mistakes 9 What this does not mean 10 Common questions 11 Sources and methodology",
-    "url": "https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "8. Common mistakes",
-    "url": "https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "説明欄の禁止事項は作業方針であり、技術的なアクセス権を隔離する設定ではない点に注意してください",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "逆に、毎回守る必要がある「原文にない期限は補わない」が会話の奥に埋もれてしまうと、後から見直しにくくなるので注意してください",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「6件中5件だから本番で問題ない」とは判断せず、失敗した条件を直してください",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "添付を実際に確認していない演習なので、添付の金額や発行者を読み取ったように書くことも誤りです",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：個人情報保護委員会は2023年6月2日、生成AIサービスの利用に関する注意喚起を出しています",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "後から件数が違ったときに、取得失敗なのか単位の違いなのかを切り分けられます",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "知らない数百件をいきなり分類すると、誤りを発見するために元の数百件を読む必要があります",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "個人情報保護法の注意点は第3章を参照してください",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「全部もう一度」の前に、誤りの種類を伝えると同じ間違いを探しやすくなります",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一回の仕事が成功する前に定期実行を作ると、誤りも繰り返されます",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "担当Bot、入力の置き場所、データの日付、変更しない操作、失敗時の扱いを明記してください",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：正しい例と、注意する例があるか",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回の誤り：配布予定日を返信期限として扱いました",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、変化なしの通知を減らすことと、失敗を隠すことは別です",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "確認作業が増え続ける、元資料に戻れない、期限や金額の誤りが繰り返される場合は、自動化の範囲を狭めます",
-    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "Triangulation tests a hypothesis across independent evidence; it does not make every source equally authoritative.",
@@ -595,6 +515,86 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "This guide is for market intelligence teams, manufacturers, exporters, strategy leaders, and B2B decision-makers using official statistics, commercial databases, industry reports, company filings, tenders, and interviews to select markets or accounts.",
+    "url": "https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この記事の解答は、AIが出した文章をそのまま採用してよいという意味ではありません",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本文「2026年9月7日17時までに採用する案をご返信ください」",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "返信案が自然でも、資料にない納期や値引きを約束していたら採用できません",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では統計的な効果測定を保証しませんが、少なくとも変更日と変更内容、同時に変えた条件を記録するところから始められます",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "リンクが返った段階と、変更が採用された段階は別です",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "提案が採用された割合は一つの参考になりますが、採用した判断そのものが正しかったかは別です",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確認が甘ければ採用率だけ高くなることもあります",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "案を採用する前に元ページを確認し、価格・広告・在庫を同時に変えたかも記録します",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "入力：input／作成中：drafts／点検結果：review／人が採用した版：approved／実行記録：logs",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "採用者、対象、変更内容、確認日時を別に記録する案にします",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "同じ情報の重複説明を省き、却下された案と現在採用している案を分けます",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "人が決めること：確認担当、回答期限、採用する改善一件",
+    "url": "https://note.com/ai_love_009/n/n2f8c22cb0191",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
@@ -607,11 +607,6 @@
    },
    {
     "url": "https://note.com/stray_dog0012/n/n3379ed0a4f8d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yuzulemon1/n/n2d6d825b36eb",
     "status": "ok",
     "method": "http"
    },
@@ -631,48 +626,38 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E5%B8%82%E5%A0%B4%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
+    "url": "https://note.com/fast_owl436/n/n8895a4c0db54",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/AIAssisted/comments/13s33jl/does_an_ai_exist_that_can_match_data_from_two/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://note.com/shun0718/n/nc8c36a17391d",
+    "url": "https://note.com/rosy_dove4297/n/ne0fb8079b26d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/opp_int/n/n10ce8c838d40",
+    "url": "https://note.com/naoto01182002/n/ne06e5b3ed634",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/large-scale-excel-data",
+    "url": "https://manamina.valuesccg.com/articles/4766",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shinu/n/n567c6705ec18",
+    "url": "https://note.jp/n/n25805fb74add?cdr=1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/excel",
+    "url": "https://biz.note.com/n/n5d2d08475b54",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ec-rider.net/b2bec/denpyo-btob-seiri/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://xn--8pr380g.com/ja/blog/confirmation-matching/",
-    "status": "ok",
+    "url": "https://webtan.impress.co.jp/n/2025/11/06/50372",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -681,12 +666,32 @@
     "method": "http"
    },
    {
-    "url": "https://media.stockmark.co.jp/articles/hallucination/",
+    "url": "https://zenn.dev/datum_studio/articles/21ba0949af8156",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ec-rider.net/b2bec/denpyo-chigai-taio/",
+    "url": "https://corp.genialtech.io/ja/column/collation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.excelspeedup.com/category/faq/syori_kakou/hikaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/ja-jp/excel/combine-data-from-multiple-sheets",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://excel-komarigoto.com/excel%E3%81%AE%E6%99%82%E7%9F%AD%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/excel%EF%BC%92%E8%A1%A8%E7%AA%81%E3%81%8D%E5%90%88%E3%82%8F%E3%81%9B%E3%81%8C%E7%B0%A1%E5%8D%98%E3%81%AB%E3%81%A7%E3%81%8D%E3%82%8B%E6%96%B9%E6%B3%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gomumari.com/spot/data-tougou/",
     "status": "ok",
     "method": "http"
    },
@@ -696,32 +701,22 @@
     "method": "http"
    },
    {
-    "url": "https://xica.net/xicaron/how-does-data-driven-marketing-works/",
+    "url": "https://data-viz-lab.com/large-scale-excel-data",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/accounting/basic/77736/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://catalog.monex.co.jp/article/?p=62129",
+    "url": "https://a-x.inc/blog/ai-data-matching-automation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kuroco.team/blog-data-rei/",
+    "url": "https://www.global.toshiba/jp/products-solutions/business-ict/purchasing-data/usecase.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.giken.co.jp/column/multivariate-analysis-3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://doc.workday.com/admin-guide/en-us/financial-management/financial-accounting/period-and-year-close/period-close-management/account-reconciliation/set-up-account-reconciliation-definitions.html",
+    "url": "https://note.com/bunsekiya_tech/n/nd24dd9b256b9",
     "status": "ok",
     "method": "http"
    },
@@ -731,22 +726,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.numeric.io/blog/general-ledger-reconciliation",
+    "url": "https://afr.fo.uiowa.edu/policies-and-procedures/monthly-review-transactions-and-accounts",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.highradius.com/resources/Blog/general-ledger-reconciliation/",
+    "url": "https://www.accounting.uci.edu/support/fiscal-officers/reconciliation/index.php",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://safebooks.ai/gl-reconciliation/",
+    "url": "https://campfire.ai/resources/accounting-data-contracts",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://policy.umn.edu/finance/reconciliation",
+    "url": "https://ofm.wa.gov/accounting/general-ledger-reconciliation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://policy.umn.edu/finance/reconciliation-appa",
     "status": "ok",
     "method": "http"
    }
@@ -758,140 +758,145 @@
    "results": [
     "https://note.com/rapid_canna9903/n/n0c7f0a9eab29",
     "https://note.com/stray_dog0012/n/n3379ed0a4f8d",
-    "https://note.com/yuzulemon1/n/n2d6d825b36eb",
     "https://note.com/rapid_canna9903/n/n05f5049cfdcd",
     "https://note.com/zouplans/n/n5e634f4c0fcc",
     "https://note.com/black_edge_five/n/n9394bca81a47",
+    "https://note.com/fast_owl436/n/n8895a4c0db54",
     "https://note.com/oh1ta/n/n6c244fa8d7f9",
     "https://note.com/everprogress/n/nc066813442e3",
     "https://note.com/ny_bird/n/nc4f2cdbc639e",
-    "https://note.com/shijo_rashinban/n/n4f453725d10e"
+    "https://note.com/kagawatomo/n/ndf2b3052b863"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 35
   },
   {
    "query": "食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告） note",
    "results": [
-    "https://note.com/tag/%E5%B8%82%E5%A0%B4%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90",
-    "https://www.reddit.com/r/AIAssisted/comments/13s33jl/does_an_ai_exist_that_can_match_data_from_two/?tl=ja",
-    "https://note.com/shun0718/n/nc8c36a17391d",
-    "https://note.com/opp_int/n/n10ce8c838d40",
-    "https://data-viz-lab.com/large-scale-excel-data",
-    "https://note.com/shinu/n/n567c6705ec18",
-    "https://note.com/majyp/n/n3a8c8cdae45c",
-    "https://note.com/ai_datamimi/n/n900513c84ec0",
-    "https://team-y5.com/fukugyo-sensei/sns-market-reserch-note/",
-    "https://note.com/moritomokyan/n/n8549d50bb719"
+    "https://note.com/rosy_dove4297/n/ne0fb8079b26d",
+    "https://note.com/naoto01182002/n/ne06e5b3ed634",
+    "https://manamina.valuesccg.com/articles/4766",
+    "https://note.jp/n/n25805fb74add",
+    "https://note.com/rapid_canna9903/n/n0c7f0a9eab29",
+    "https://biz.note.com/n/n5d2d08475b54",
+    "https://webtan.impress.co.jp/n/2025/11/06/50372",
+    "https://note.com/jyaga0716/m/m0f42ee5c96fb",
+    "https://xtrend.nikkei.com/atcl/contents/18/00967/00014/",
+    "https://www.resetera.com/threads/i-tracked-down-the-company-ruining-restaurants-by-more-perfect-union.1319791/"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 28
   },
   {
    "query": "食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告） やり方",
    "results": [
-    "https://data-viz-lab.com/excel",
-    "https://ec-rider.net/b2bec/denpyo-btob-seiri/",
-    "https://data-viz-lab.com/large-scale-excel-data",
-    "https://xn--8pr380g.com/ja/blog/confirmation-matching",
     "https://biz.moneyforward.com/accounting/basic/77802/",
-    "https://media.stockmark.co.jp/articles/hallucination/",
-    "https://ec-rider.net/b2bec/denpyo-chigai-taio/",
     "https://zenn.dev/datum_studio/articles/21ba0949af8156",
-    "https://xn--8pr380g.com/ja/blog/data-totsugou/",
-    "https://note.com/sumitsuke/n/ndc9f7089df63"
+    "https://corp.genialtech.io/ja/column/collation/",
+    "https://www.excelspeedup.com/category/faq/syori_kakou/hikaku/",
+    "https://support.microsoft.com/ja-jp/excel/combine-data-from-multiple-sheets",
+    "https://excel-komarigoto.com/excel%E3%81%AE%E6%99%82%E7%9F%AD%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/excel%EF%BC%92%E8%A1%A8%E7%AA%81%E3%81%8D%E5%90%88%E3%82%8F%E3%81%9B%E3%81%8C%E7%B0%A1%E5%8D%98%E3%81%AB%E3%81%A7%E3%81%8D%E3%82%8B%E6%96%B9%E6%B3%95/",
+    "https://www.pc-koubou.jp/magazine/40845?srsltid=AY6E961FgBN3qwxHXENOYrC-GiNG57cuA4kE_fX6P8motq7BdnbBNQLV",
+    "http://wirednewyork.com/",
+    "http://wirednewyork.com/wtc/freedom/",
+    "http://wirednewyork.com/skyscrapers/"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 27
   },
   {
    "query": "食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告） 事例",
    "results": [
+    "https://gomumari.com/spot/data-tougou/",
     "https://www.fortience.com/insight/column/230809-00/",
     "https://data-viz-lab.com/large-scale-excel-data",
-    "https://xica.net/xicaron/how-does-data-driven-marketing-works/",
-    "https://biz.moneyforward.com/accounting/basic/77736/",
-    "https://www.youtube.com/watch?v=eX8RpVxnfh8",
+    "https://biz.moneyforward.com/accounting/basic/77802/",
+    "https://a-x.inc/blog/ai-data-matching-automation/",
+    "https://www.global.toshiba/jp/products-solutions/business-ict/purchasing-data/usecase.html",
+    "https://note.com/bunsekiya_tech/n/nd24dd9b256b9",
     "https://catalog.monex.co.jp/article/?p=62129",
-    "https://kuroco.team/blog-data-rei/",
-    "https://www.giken.co.jp/column/multivariate-analysis-3/",
-    "https://kashika-20mile.com/dpro/articles/case-mediaaid-mcp-data-merge/",
-    "https://xn--8pr380g.com/ja/blog/data-totsugou/"
+    "https://www.avvo.com/divorce-separation-lawyer/tx/fort_worth.html",
+    "https://www.paypal-community.com/t5/About-Payments/You-cannot-complete-this-transaction-at-this-time/td-p/1013413"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 24
   },
   {
    "query": "reconcile conflicting market data definitions scope period revisions evidence ledger",
    "results": [
-    "https://doc.workday.com/admin-guide/en-us/financial-management/financial-accounting/period-and-year-close/period-close-management/account-reconciliation/set-up-account-reconciliation-definitions.html",
     "https://www.dualentry.com/blog/what-is-account-reconciliation",
-    "https://www.numeric.io/blog/general-ledger-reconciliation",
-    "https://www.highradius.com/resources/Blog/general-ledger-reconciliation/",
-    "https://safebooks.ai/gl-reconciliation/",
-    "https://policy.umn.edu/finance/reconciliation",
-    "https://www.ledge.co/content/how-to-do-general-ledger-reconciliation-with-examples",
-    "https://www.leapfin.com/blog/general-ledger-to-subledger-reconciliation",
-    "https://simetrik.com/glossary/reconciliation/",
-    "https://cointab.net/resources/Ledger-Reconciliation-Checklist-Steps-and-Best-Practices"
+    "https://afr.fo.uiowa.edu/policies-and-procedures/monthly-review-transactions-and-accounts",
+    "https://www.accounting.uci.edu/support/fiscal-officers/reconciliation/index.php",
+    "https://campfire.ai/resources/accounting-data-contracts",
+    "https://ofm.wa.gov/accounting/general-ledger-reconciliation/",
+    "https://policy.umn.edu/finance/reconciliation-appa",
+    "https://www.federalregister.gov/documents/2016/05/06/2016-10565/definitions-of-portfolio-reconciliation-and-material-terms-for-purposes-of-swap-portfolio",
+    "https://ufs.uky.edu/bpm/e-17-6-reconciliation-and-review-financial-transactions",
+    "https://mandel.ai/blog/exposure-recovery-and-closure"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "site:note.com 食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告）",
    "results": [
     "https://note.com/rapid_canna9903/n/n0c7f0a9eab29",
     "https://note.com/stray_dog0012/n/n3379ed0a4f8d",
-    "https://note.com/yuzulemon1/n/n2d6d825b36eb",
-    "https://note.com/rapid_canna9903/n/n05f5049cfdcd",
+    "https://note.com/kagawatomo/n/n94515a10582f",
     "https://note.com/zouplans/n/n5e634f4c0fcc",
-    "https://note.com/oh1ta/n/n6c244fa8d7f9",
     "https://note.com/everprogress/n/nc066813442e3",
+    "https://note.com/rapid_canna9903/n/n05f5049cfdcd",
+    "https://note.com/hirokimiyano/n/n2de57c74458a",
     "https://note.com/black_edge_five/n/n9394bca81a47",
-    "https://note.com/shijo_rashinban/n/n4f453725d10e",
-    "https://note.com/kagawatomo/n/ndf2b3052b863"
+    "https://note.com/kagawatomo/n/ndf2b3052b863",
+    "https://note.com/jack4manastalk/n/n55be22f4a1c3"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 30
   },
   {
    "query": "site:x.com 食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告）",
    "results": [
-    "https://x.com/KagawaTomo/article/2080578592044724258",
-    "https://x.com/KagawaTomo/status/2116445181717442741",
     "https://x.com/MakeAI_CEO/article/2066803200460825019",
-    "https://x.com/KagawaTomo/status/2117512280791527638",
-    "https://x.com/ManiStoneBass",
     "https://x.com/shinkoshoto",
+    "https://x.com/KagawaTomo/status/2124410327983132688",
+    "https://x.com/ManiStoneBass",
+    "https://x.com/KagawaTomo/article/2080578592044724258",
+    "https://x.com/fujikawa/status/2124284056569593973",
+    "https://x.com/fujikawa/status/2125353364603211848",
+    "https://x.com/KagawaTomo/status/2124800183393525886?lang=ar",
     "https://x.com/29meat_ai/article/2088395759129673856",
-    "https://x.com/hashtag/mond_shinkoshoto",
-    "https://x.com/sgk_1114/status/2113499052411359599",
-    "https://x.com/niramayo2096/status/2081266532001476988"
+    "https://x.com/sgk_1114/status/2113499052411359599"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 30
   },
   {
    "query": "site:linkedin.com 食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告）",
@@ -902,82 +907,88 @@
   {
    "query": "site:facebook.com 食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告）",
    "results": [
-    "https://www.facebook.com/wildorchidcrafts/",
-    "https://www.facebook.com/matchdata/posts/マッチデータとは複数のデータを突き合わせて分析する手法であり経済学のフロンティアトピックのひとつですマッチデータプロジェクトではこの手法を人材マネジメントに含意/1480591158824132/",
-    "https://www.facebook.com/funnary/posts/データを突き合わせて確認する時にvlookupの次に使えるのがこのexact関数httpswwwpqnavicomreportsview1625/1971880409735752/",
-    "https://www.facebook.com/matchdata/posts/1480597945490120/",
-    "https://www.facebook.com/ootaniishinkara.igakubu.goukaku/posts/生徒とひざを突き合わせてセンターのデータを分析し合格するための/401311670416505/",
-    "https://www.facebook.com/mainichishimbun/posts/高市首相答弁と一つの中国-日中の主張はどこで食い違うのか台湾がどの国に属するのかについて日本と中国の立場は完全に一致してはおらず日本はぎりぎりの外交交渉によって/1230016705827348/",
-    "https://www.facebook.com/팝켓-101027605528563/videos/popketnews_-持続的な仮想通貨変動性-展望が交錯-投資家は混乱-jp持続する仮想通貨の変動性年末の見通しは食い違うオミクロンの恐怖や中国ハンダグループ/441073874382175/"
+    "https://www.khanacademy.org/college-careers-more/entrepreneurship2/interviews-entrepreneurs",
+    "https://www.khanacademy.org/",
+    "https://vi.khanacademy.org/",
+    "https://www.khanacademy.org/test-prep/v2-sat-math/test/x0fcc98a58ba3bea7:course-challenge",
+    "https://es.khanacademy.org/downloads",
+    "https://support.khanacademy.org/hc/en-us/articles/360032987591-How-can-I-understand-my-progress-in-Khan-Academy",
+    "https://www.khanacademy.org/math/math1",
+    "https://www.khanacademy.org/math/ncert-class-8",
+    "https://www.khanacademy.org/science/ap-college-physics-1",
+    "https://www.khanacademy.org/test-prep/sat-reading-and-writing/x0d47bcec73eb6c4b:digital-sat-grammar-practice"
    ],
    "engines": [
+    "ddgs:google",
     "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告） note 社長",
    "results": [
-    "https://note.com/shun0718/n/nc8c36a17391d",
-    "https://note.com/toshiyukishiraki/n/n8b9cbf095ea0",
-    "https://www.youtube.com/watch?v=uAkUmCBiuxA",
-    "https://note.com/guken/n/n826d63e4e9e0",
-    "https://agenda-note.com/brands/detail/id=3029",
-    "https://www.youtube.com/watch?v=H6YAMk-zS-8",
-    "https://note.com/shinu/n/n567c6705ec18",
-    "https://note.com/toshy18/n/neaddcf958c15",
-    "https://note.com/keisuke_miura/n/nf89792eac619",
-    "https://www.itmedia.co.jp/aiplus/article/2608/20/2000000644/"
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/mentaltuyoshi3/n/n973c32b38397",
+    "https://note.com/nec_iise/n/n44e3482012e9",
+    "https://www.youtube.com/watch?v=5ttyS0oGPuU",
+    "https://online.nikkei-cnbc.co.jp/vod/58940",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/rapid_canna9903/n/n0c7f0a9eab29",
+    "https://note.com/karaking/n/n49f300a3901f",
+    "https://www.xnxx.com/todays-selection/",
+    "https://www.xnxx.com/"
    ],
    "engines": [
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 25
   },
   {
    "query": "食い違う市場データの突き合わせ（元の値を残す・食い違いの次元を名指し・そろう欄だけ換算・幅で報告） X 投稿",
    "results": [
-    "https://x.com/marketdata_jp/status/2118607566012027217",
-    "https://www.mieruka-engine.com/media/twitter-ansys",
-    "https://toyokeizai.net/articles/-/731844?display=b",
-    "https://www.koukoku.jp/service/suketto/marketer/sns/x%EF%BC%88%E6%97%A7twitter%EF%BC%89%E5%8B%95%E7%94%BB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A7%E6%88%90%E6%9E%9C%E3%82%92%E5%87%BA%E3%81%99%E6%B4%BB%E7%94%A8%E6%B3%95/",
-    "https://www.kolr.ai/jp/info/x-marketing-about/",
-    "https://note.com/autoscript/n/n55ccdb1350d0",
-    "https://agenda-note.com/about/id=7523&pno=1",
-    "https://forbesjapan.com/articles/detail/66505",
-    "https://xtrend.nikkei.com/atcl/contents/18/00882/00002/",
-    "https://x.com/Laki_ideal_life/status/2097132974273962436"
+    "https://x.com/datachain_jp/media",
+    "https://note.com/bunsekiya_tech/n/n8bdd59eb97fd",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/2778518?display=1",
+    "https://gaiax-socialmedialab.jp/post-64881/",
+    "https://www.nikkei.com/article/DGXZQOCB191PF0Z10C26A4000000/",
+    "https://www.sharecoto.co.jp/twitterlab/know-how/x-japan-strategy/",
+    "https://prtimes.jp/main/html/rd/p/000000050.000062299.html",
+    "https://www.aeonmarketing.co.jp/report/868/",
+    "https://courrier.jp/news/archives/338437/",
+    "https://www.ups.com/track?loc=en_US;"
    ],
    "engines": [
     "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 29
   },
   {
    "query": "reconcile conflicting market data definitions scope period revisions evidence ledger site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/rodrigo-d%C3%ADaz-0411469_integrity-in-digital-mrv-new-icvcm-world-activity-7513866417885171712-yUIe",
     "https://www.linkedin.com/pulse/building-golden-source-reduce-bank-reconciliation-efforts-zarikar-gleqf",
-    "https://www.linkedin.com/posts/max-bernt_carf-is-anything-but-a-static-rulebook-activity-7518247719144968193-yOuj",
-    "https://www.linkedin.com/pulse/when-everyone-has-data-one-context-crisis-information-andre-osobe",
-    "https://www.linkedin.com/pulse/9246m-came-back-week-only-three-companies-earned-leon-eisen-phd-6neke",
-    "https://www.linkedin.com/pulse/beyond-bigger-models-how-context-engineering-can-make-viswanathan-psfpc",
-    "https://in.linkedin.com/in/uma-ayyalasomayajula-05930820",
-    "https://www.linkedin.com/in/endrewalls",
-    "https://hk.linkedin.com/in/zap-cheng",
-    "https://uk.linkedin.com/in/chhavi-k-7898a837"
+    "https://de.linkedin.com/in/bouchernicolas",
+    "https://www.linkedin.com/in/muhammad-asif-masood-10a63330",
+    "https://www.linkedin.com/posts/philipp-hellwing-0a9349b6_%F0%9D%97%95%F0%9D%97%B2%F0%9D%97%B3%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%AE-%F0%9D%97%98%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BB-%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B6-activity-7513499605385334784-0ayx",
+    "https://www.linkedin.com/in/jason-facer-78723039",
+    "https://www.linkedin.com/posts/ontargit_dynamics365finance-microsoftdynamics365-activity-7505898443488432129-3rM3",
+    "https://www.linkedin.com/in/blessing-a-e",
+    "https://www.linkedin.com/in/markus-merz-026202aa",
+    "https://www.linkedin.com/in/jeffridings",
+    "https://www.linkedin.com/in/babatundemoshood"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-06T16:40:00.005343+00:00"
 }

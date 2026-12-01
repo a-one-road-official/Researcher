@@ -1,0 +1,761 @@
+{
+ "name": "オリエンタルチエン工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:07:13.943294+00:00",
+ "official_url": "http://www.ocm.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社住所",
+    "value": "〒924-0016 石川県白山市宮永市町４８５ 地図",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒924-0016 白山市宮永市町485番地",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "label": "支店、営業所等の所在地",
+    "value": "東京、名古屋、大阪、広島、金沢 各営業所",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者氏名",
+    "value": "杉山　敏之",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "190 人",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "195人",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "TOP | オリエンタルチエン工業 株式会社 — TOP | オリエンタルチエン工業 株式会社 オリエンタルチエン工業株式会社 https://www.ocm.co.jp",
+    "url": "https://www.ocm.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | オリエンタルチエン工業 株式 会社 — 企業情報 | オリエンタルチエン工業 株式 会社 オリエンタルチエン工業株式会社 https://www.ocm.co.jp > company",
+    "url": "https://www.ocm.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業 (株)【東証スタンダード上場】 — オリエンタルチエン工業 (株)【東証スタンダード上場】 マイナビ https://job.mynavi.jp > search > corp264980 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【 オリエンタルチエン工業 】[6380]企業 概要 社員数や役員報酬 ... — 【 オリエンタルチエン工業 】[6380]企業 概要 社員数や役員報酬 ... 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業 — オリエンタルチエン工業 ocm-recruit.com https://www.ocm-recruit.com",
+    "url": "https://www.ocm-recruit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業 （6380）の企業 概要 - ENVALITH — オリエンタルチエン工業 （6380）の企業 概要 - ENVALITH ENVALITH https://envalith.com > companies > overview",
+    "url": "https://envalith.com/ja/companies/6380/overview",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | オリエンタルチエン工業 株式会社 — お問い合わせ | オリエンタルチエン工業 株式会社 オリエンタルチエン工業株式会社 https://www.ocm.co.jp > contact",
+    "url": "https://www.ocm.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "採用情報｜ オリエンタルチエン工業 新卒採用特設サイト — 採用情報｜ オリエンタルチエン工業 新卒採用特設サイト ocm-recruit.com https://www.ocm-recruit.com > recruit2022",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業 株式会社（オリエンタル ... - 石川県 — オリエンタルチエン工業 株式会社（オリエンタル ... - 石川県 石川県 https://www.pref.ishikawa.lg.jp > wlb > tourokukigyou",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "「 オリエンタルチエン工業 」の代理店・取扱店 - indexPro — 「 オリエンタルチエン工業 」の代理店・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1618",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業 | 企業情報 - イプロス — オリエンタルチエン工業 | 企業情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/2000544/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "東証スタンダード市場上場！お客様に寄り添った製品づくりで、様々な業界に参入しています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1947年設立、長い歴史の中で様々な特殊製品を開発してきました",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そのうち7品種は当社独自の製品であり、中でも業界最小のミニチェーンは世界トップシェアです",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "特殊チェーンにはお客様の使用用途に合わせて製造するオーダーメイド製品が多数！お客様のお悩みを聞き取り、寄り添った製品を提案・開発・製造しています！！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "入社後2週間程度、座学にて製品知識・ビジネスマナー等の講習を受講します",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   },
+   {
+    "quote": "工場の生産ラインなどで、製品や部品を運ぶためのチェーン",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "長年培ってきた経験とノウハウに基づき、特殊な環境下でも性能を発揮する高付加価値製品を開発",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、雨水や海水に強い耐食性チェーンなどは、同社の技術力の高さを象徴する製品だ",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "「若手でもやりたいと手を挙げれば新規案件も任せてもらえる」という社風が、顧客の細かな要望に応える柔軟な製品開発を可能にしている",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "顧客との直接的な対話を通じて、次の製品開発に繋がる情報を収集している",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "近年は、原材料価格の高騰などが利益を圧迫する要因となっているが、高付加価値製品へのシフトを進めることで、収益性の改善を図っている",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "生産ラインのコンベヤチェーンや、産業用ロボット内部の伝動チェーンなど、同社の製品が活躍する場面は増加傾向にある",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "製品の汎用性（上：汎用品、下：特殊品）",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "同社の製品ポートフォリオは、まさに「縁の下の力持ち」の集合体だ",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "これらの製品は、決して派手ではないが、特定の分野において「なくてはならない」存在だ",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "この「オンリーワン」製品群が、高い利益率と顧客からの強い信頼を生み出している",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "「こんなチェーンは作れないか？」という顧客からの相談が、新たな製品開発のきっかけとなることが多い",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "この顧客密着型の開発スタイルが、市場のニーズを的確に捉えた製品を生み出す原動力となっている",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "中期経営計画：ナンバーワン・オンリーワン製品の推進",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "現在進行中の「第7次3か年中期経営計画」では、「ナンバーワン・オンリーワン製品の提案を積極的に推進していく」ことが基本方針として掲げられている",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の強みは、多品種小ロット生産",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "チェーン業界の中でも1，2位を争うほど多品種を取扱っておりますので、その数は3,000～4,000種類にもなります",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "特殊チェーンにはお客様の使用用途に合わせて製造するオーダーメイド製品が多数！お客様のお悩みを聞き取り、寄り添った製品を提案・開発・製造しています！！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "耐環境性（耐熱、耐寒、耐薬品など）を高めたものや、顧客の特殊な要望に応えるオーダーメイド品",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "主に医療用精密機器等に使用されており、当社のオンリーワン技術です",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "このチェーンは、内視鏡などの医療機器に使われており、これから医療業界が世界的に伸びていく中で、まだまだ将来性があります",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そして今後は医療分野に留まらず食品機械・農業機械・工作機械業界の、さらにニッチな分野を狙っていきます",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "伝動用ローラチェーン、コンベヤチェーン、スプロケット類、金属射出成形部品の製造販売",
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務概要：伝動用ローラチェーン、コンベヤチェーン、スプロケット類、金属射出成形部品の製造販売",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人社団青樹会青和病院（セイジュカイセイワビョウイン）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人明仁会かないわ病院（メイジンカイカナイワビョウイン）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人社団ママBBクリニック（ママツービークリニック）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "北崎自動車工業株式会社（キタサキジドウシャコウギョウ）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療法人社団博倉会伊藤病院（ハクソウカイイトウビョウイン）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社金沢歯科技研（カナザワシカギケン）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社内潟自動車整備工場（ウチカタジドウシャセイビコウジョウ）",
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、建設機械、工作機械、食品機械、半導体製造装置など、その裾野は非常に広い",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "2024年5月の寺田精工株式会社の子会社化は、スプロケット事業の強化と生産能力の増強に繋がり、今後の収益貢献が期待される",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "生産ラインのコンベヤチェーンや、産業用ロボット内部の伝動チェーンなど、同社の製品が活躍する場面は増加傾向にある",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "小型化・精密化が進む医療機器や半導体製造装置向けに、世界最小クラスのローラチェーンを開発・製造",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "スプロケット事業の強化、生産能力の増強、品質向上によるシナジー効果の創出",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、医療機器、電子機器、工具など、非常に幅広い分野での応用が可能",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "直近で最も重要なトピックは、スプロケットメーカーである寺田精工の子会社化だろう",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業のチェーンと、寺田精工のスプロケットを組み合わせることで、顧客に対してより付加価値の高い提案が可能になる",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "市場は「医療機器向け部品」や「ロボット関連」といったテーマ性を過度に織り込んでいる可能性があるが、決算数値が示す現実は冷酷である",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、2026年のロボティクス関連や医療機器市場の拡大に伴い、長期的にはニッチトップとなる可能性を秘めた技術力は有している",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "会社見学のご希望や、面接前に聞いておきたい事はお問い合わせフォームよりお気軽にお問合せください",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   },
+   {
+    "quote": "※ 携帯電話のメールアドレスをご使用される方で「PCメール全般を受信しない」設定になっている方は、予め『@",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   },
+   {
+    "quote": "ocm.co.jp』からのメールは受信できるように設定をお願い致します",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   },
+   {
+    "quote": "PCよりメールを送信するため、PCメール全般を受信拒否されている方にはお返事出来ていない可能性がございます",
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ニッチ市場の巨人、 オリエンタルチエン工業 (6380)を徹底解剖 ... ニッチ市場の巨人、 オリエンタルチエン工業 (6380)を徹底解剖 ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析【6380 オリエンタルチエン工業 】｜株で家族 ... - note 銘柄分析【6380 オリエンタルチエン工業 】｜株で家族 ... - note note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属粉末と樹脂を混ぜて射出成形し、複雑な形状の金属部品を製造する技術",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "金属粉末と樹脂を混ぜて射出成形し、複雑な形状の金属部品を製造する技術",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ニッチ市場の巨人、オリエンタルチエン工業(6380)を徹底解剖！隠れた実力と未来への成長シナリオ｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "ニッチ市場の巨人、オリエンタルチエン工業(6380)を徹底解剖！隠れた実力と未来への成長シナリオ",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "産業の心臓部を動かす「チェーン」。一見地味ながら、その存在なくして現代社会は成り立たない。今回は、そんなチェーン業界で独自の存在感を放つ、東証スタンダード上場のオリエンタルチエン工業（証券コード：6380）のデューデリジェンスをお届けする。",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "石川県に本拠を構え、70年以上の歴史を誇る老舗メーカー。その堅実な経営の裏で、今、静かなる変革の波が起きている。M&Aによる事業拡大、ワークライフバランスへの先進的な取り組み、そしてニッチながらも世界トップクラスの技術力。",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、オリエンタルチエン工業がどのような企業で、どのような強みを持ち、そして未来にどのような成長を描いているのか、その全貌を徹底的に分析していく。単なる企業分析に留まらず、投資家が真に知りたい「企業の魂」にまで迫る、超詳細レポートだ。この記事を読めば、オリエンタルチエン工業の投資価値を深く理解できるはずだ。",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "設立、沿革：戦後の復興からグローバルニッチトップへ",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "オリエンタルチエン工業の歴史は、戦後の復興期である1947年にさかのぼる。自転車用チェーンの製造から始まったその歩みは、日本の産業発展と共に、伝動用・搬送用ローラチェーンへと事業の軸足を移してきた。",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "前身となるオリエンタルチエン株式会社設立。",
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析【6380 オリエンタルチエン工業】｜株で家族を支える失業マン",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析【6380 オリエンタルチエン工業】",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "レーティング （5: Strong Buy ⇔ 1: Strong Sell）",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "見せかけの最終黒字に隠された、割高すぎる資産食い潰し企業。",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "2,300 -50.00%（分析時 4,600百万円）",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "高耐久性等独自技術生かした小型チェーンに強み。医療機器向けなど金属射出精密部品も",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "明確な「強い売り」推奨である。時価総額46億円に対し、本業の稼ぐ力を示す営業利益が赤字転落（通期予想-41百万円）しており、最終黒字は「投資有価証券売却益」という資産の切り崩しによる一過性のものに過ぎない。PBR 2.6倍というバリュエーションは、同業他社（機械セクター中小型株の平均PBR 0.6～0.8倍）と比較して異常な高値圏にあり、実態価値と株価が著しく乖離している。成長期待のかかるMIM（金属射出成形）事業も利益貢献額は極小であり、現在の株価を正当化する根拠は皆無である。",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   },
+   {
+    "quote": "●1. 市場の評価とバリュエーションの背景：",
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "LOGISTICS TODAY a X: \" オリエンタルチエン工業 、新規3事業 ... LOGISTICS TODAY a X: \" オリエンタルチエン工業 、新規3事業 ... X https://x.com > @logi_today",
+    "url": "https://x.com/logi_today/status/2092138715212873918?lang=ca",
+    "pass": 3
+   },
+   {
+    "quote": "PR TIMESビジネス on X: \" オリエンタルチエン工業 、素形材 ... PR TIMESビジネス on X: \" オリエンタルチエン工業 、素形材 ... X https://x.com > @PRTIMES_BIZ",
+    "url": "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "pass": 3
+   },
+   {
+    "quote": "PR TIMESビジネス on X : \" オリエンタルチエン工業 、素形材 ... PR TIMESビジネス on X : \" オリエンタルチエン工業 、素形材 ... X https://x.com > @PRTIMES_BIZ",
+    "url": "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Maiko Onishi - オリエンタルチエン工業 株式会社 - LinkedIn Maiko Onishi - オリエンタルチエン工業 株式会社 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/maiko-onishi-3b3513353",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ocm.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ocm-recruit.com/recruit2022",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/situgyouman/n/n607f0b446854",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/logi_today/status/2092138715212873918?lang=ca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/maiko-onishi-3b3513353",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オリエンタルチエン工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.ocm.co.jp/index.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kakounosusume.com/product/epomold/",
+    "https://kishimotokogyo.co.jp/archives/plastic-small-lot/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.ipros.com/company/detail/2000544/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "オリエンタルチエン工業 会社概要 事業内容",
+   "results": [
+    "https://www.ocm.co.jp/company.html",
+    "https://job.mynavi.jp/28/pc/search/corp264980/outline.html",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=6380",
+    "https://www.ocm-recruit.com/",
+    "https://envalith.com/ja/companies/6380/overview",
+    "https://prtimes.jp/main/html/rd/p/000000011.000167502.html",
+    "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "https://jobnavi-i.jp/detail_company?id=377",
+    "https://finance.logmi.jp/articles/385054"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "オリエンタルチエン工業 お問い合わせ メール",
+   "results": [
+    "https://www.ocm.co.jp/contact.html",
+    "https://www.ocm-recruit.com/recruit2022",
+    "https://www.pref.ishikawa.lg.jp/kodomoseisaku/wlb/tourokukigyou/115.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1618",
+    "https://www.ipros.com/company/detail/2000544/",
+    "https://www.isico.or.jp/virtual/vkogyo/ocm.html",
+    "https://www.ocm.co.jp/on-line.html",
+    "https://metoree.com/companies/7372/distributors/",
+    "https://www.openwork.jp/a0910000000FrLb/job/",
+    "https://www.orientalgiken.co.jp/support/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com オリエンタルチエン工業",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/necfb4352c5a0",
+    "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "https://note.com/situgyouman/n/n607f0b446854",
+    "https://note.com/kandoinspirefact/n/n8f3fee3f91ed",
+    "https://note.com/tag/vm/investment_money/company-6380",
+    "https://note.com/tatsuya_sabato/n/n655097cf572a",
+    "https://note.com/pocoa_420/n/n11bfbd2d401f",
+    "https://note.com/t_kawa_awak/n/n3879d550fc6a",
+    "https://note.com/apollo_investor5/n/nf9d122a9baed",
+    "https://note.com/tatsuya_sabato/n/n512eff30ffd3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com オリエンタルチエン工業",
+   "results": [
+    "https://x.com/Aaron42125546/status/2120718122881806768",
+    "https://x.com/kessan_db/status/2122447400925270234",
+    "https://x.com/logi_today/status/2092138715212873918?lang=ca",
+    "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "https://x.com/kessan_db/status/2059102969019367720",
+    "https://x.com/ai_analyst_ir/status/2121780463291273466",
+    "https://x.com/stpedia/status/2016332965635317794",
+    "https://x.com/stpedia/status/2122882505619706059",
+    "https://x.com/stpedia/status/2126114803232165971",
+    "https://x.com/shixinbaby/status/1902638283445694961"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com オリエンタルチエン工業",
+   "results": [
+    "https://jp.linkedin.com/in/maiko-onishi-3b3513353",
+    "https://www.linkedin.com/pub/dir/Maiko/Onishi",
+    "https://www.linkedin.com/pub/dir/+/Kengo",
+    "https://www.linkedin.com/pub/dir/Takahashi/%E9%AB%98%E6%A9%8B",
+    "https://www.linkedin.com/pub/dir/+/Shibazaki",
+    "https://www.linkedin.com/pub/dir/%E5%AD%9D%E9%9B%84/+",
+    "https://jp.linkedin.com/directory/companies/more",
+    "https://jp.linkedin.com/in/akiosuzuki-jp",
+    "https://www.linkedin.com/pub/dir/%E3%81%82%E3%81%8D%E3%81%93/%E3%82%8F%E3%81%9F%E3%81%AA%E3%81%B9",
+    "https://jp.linkedin.com/in/yoshiaki-ogiwara-2b82b984"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com オリエンタルチエン工業",
+   "results": [
+    "https://www.facebook.com/prtimes.business/posts/1742651281202288/",
+    "https://www.facebook.com/hayakawa.kurojika/posts/%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E8%B5%B7%E6%A5%AD%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E7%B4%AB%E7%B4%BA%E4%BC%9A5%E5%B9%B4%E3%81%8B%E3%81%91%E3%81%A62003%E5%B9%B4%E3%81%AB%E5%8D%98%E4%BD%8D%E3%82%AE%E3%83%AA%E3%82%AE%E3%83%AA%E3%81%A7%E5%8D%92%E6%A5%AD%E3%81%97%E3%81%9F%E6%AF%8D%E6%A0%A1%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8C%E9%9B%86%E3%81%86%E6%A0%A1%E5%8F%8B%E4%BC%9A%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%8D%92%E6%A5%AD%E4%BB%A5%E6%9D%A522%E5%B9%B4%E6%9D%B1%E4%BA%AC%E4%B8%89/122263106948029097/",
+    "https://www.facebook.com/hayakawa.kurojika/posts/%E3%81%94%E5%A0%B1%E5%91%8A%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E5%87%BA%E5%B1%95-%E7%9A%86%E3%81%95%E3%81%BE%E6%96%B0%E5%B9%B4%E6%98%8E%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E6%9C%AC%E5%B9%B4%E3%82%82%E4%BD%95%E5%8D%92%E5%AE%9C%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E4%BB%8A%E5%B9%B4%E3%81%AF%E5%B9%B4%E5%A7%8B%E3%81%8B%E3%82%89%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%AB%E3%83%99%E3%82%BF%E8%B8%8F%E3%81%BF%E3%81%A7%E6%8C%91%E6%88%A6%E3%81%AE1%E5%B9%B4%E3%81%AB%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E6%80%9D%E3%81%84%E3%81%BE/122273716340029097/",
+    "https://www.facebook.com/hayakawa.kurojika/",
+    "https://www.facebook.com/100069190340144/posts/pada-tanggal-26-november-ceo-benners-inc-bapak-inokuchi-dan-staf-mengunjungi-kan/1171472865169047/",
+    "https://www.facebook.com/p/Kantor-Konsuler-Jepang-di-Makassar-%E5%9C%A8%E3%83%9E%E3%82%AB%E3%83%83%E3%82%B5%E3%83%AB%E9%A0%98%E4%BA%8B%E4%BA%8B%E5%8B%99%E6%89%80-100069190340144/",
+    "https://www.facebook.com/kyowadcorp/",
+    "https://www.facebook.com/jicavietnam/photos/%C4%91%E1%BA%A1i-di%E1%BB%87n-c%C3%A1c-c%C6%A1-quan-th%E1%BB%B1c-hi%E1%BB%87n-d%E1%BB%B1-%C3%A1n-v%C3%A0-jica-sau-bu%E1%BB%95i-h%E1%BB%8Dp-chu%E1%BA%A9n-b%E1%BB%8B-cho-h%E1%BB%99i-th%E1%BA%A3o/1282161417425742/",
+    "https://www.facebook.com/100069190340144/photos/1307837988199200/",
+    "https://www.facebook.com/kyowadcorp/posts/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E5%8F%82%E5%8A%A0%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E7%9F%B3%E5%B7%9D%E7%9C%8C%E3%81%AE%E3%83%91%E3%83%AF%E3%83%95%E3%83%AB%E4%BC%81%E6%A5%AD%E3%82%92%E9%9B%86%E3%82%81%E3%81%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%99%E5%85%B1%E5%92%8C%E9%9B%BB%E6%A9%9F%E3%81%A7%E5%83%8D%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E9%87%91%E6%B2%A2%E5%A4%A7%E5%AD%A6%E5%AF%8C%E5%B1%B1%E5%A4%A7%E5%AD%A6%EF%BD%8F%EF%BD%82%E3%81%AE%E7%A4%BE%E5%93%A1%E3%81%AE%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%82%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%82%A4%E3%82%AD%E3%82%A4%E3%82%AD%E3%81%A8%E5%83%8D%E3%81%8F%E5%85%88%E8%BC%A9/542303486146198/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "オリエンタルチエン工業 note 社長",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/n9a72aa339e93",
+    "https://note.com/tatsuya_sabato/n/necfb4352c5a0",
+    "https://www.nikkei.com/article/DGXZQOCC084S10Y6A001C2000000/",
+    "https://note.com/kandoinspirefact/n/n8f3fee3f91ed",
+    "https://note.com/tatsuya_sabato/n/n655097cf572a",
+    "https://note.com/tag/vm/investment_money/company-6380",
+    "https://the-shashi.com/tse/6380/ceo/",
+    "https://kigyo-scope.jp/company/6380/check/",
+    "https://kitaishihon.com/company/6380/board-of-director",
+    "https://kigyo-scope.jp/company/6380/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "オリエンタルチエン工業 X 投稿",
+   "results": [
+    "https://x.com/PRTIMES_BIZ/status/2120099656625738090",
+    "https://www.nikkei.com/article/DGXZQOCC126IE0S6A111C2000000/",
+    "https://note.com/kandoinspirefact/n/n8f3fee3f91ed",
+    "https://www.jiji.com/jc/article?k=000000013.000167502&g=prt",
+    "https://mainichi.jp/articles/20261007/pr1/00m/020/311000c",
+    "https://s.kabutan.jp/stocks/6380/news/",
+    "https://www.ipros.com/company/detail/2000544/",
+    "https://minkabu.jp/news/4088831"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

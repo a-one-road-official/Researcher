@@ -1,0 +1,1241 @@
+{
+ "name": "MachineMax",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜未接触",
+ "researched_at": "2026-12-01T12:05:40.576796+00:00",
+ "official_url": "https://www.machinemax.io/",
+ "identified_by": "search:yahoo_jp:MachineMax",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "MachineMax launches new phase of project",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "by providing a single pane view, wherever you are working.",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve sustainability",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Consume and report equipment data in your own platforms - all data can be provided via AEMP APIs.",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity increase",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We've developed connections with leading OEMs, third-party providers, CMMS providers, rental and ERP systems and more. Additionally, MachineMax provides tailored connectors to extract data from non-standard systems. We recognise that B2B customers often have established systems and trusted vendors, so we have solutions to easily gather this data too.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "Our innovative hardware solutions are designed to fill the gaps where data is non-existent or insufficient. From battery powered activity sensors, to magnetic tipping devices, MachineMax has a wide range of hardware solutions to support the most complex of problems.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "Through the use of digital twin architecture, we utilise multiple connectivity solutions and data sources to automate business processes and surface actionable insights, helping our customers optimise and maximise the profitability and productivity of their operations, as well as achieve their sustainability goals.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/data",
+    "pass": 1
+   },
+   {
+    "quote": "Through use of digital twin architecture, we utilise multiple connectivity solutions and data sources to automate business processes and surface actionable insights, helping our customers optimise and maximise the profitability and productivity of their operations, as well as achieve their sustainability goals.",
+    "url": "https://www.machinemax.io/solutions/data",
+    "pass": 1
+   },
+   {
+    "quote": "Using digital twin architecture we create digital copies of your site or operations. Enabling the automation of your business processes , you can test, change and optimise to maximise your profitability and productivity, as well as achieve your sustainability goals. Surface actionable insights using our flexible reporting tools to engage multiple teams.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax is a trusted advisor for the industry and our users. We work with our customers to understand their objectives and decision-making process. All reports, alerts, and notifications are then configured as per their requirements & thresholds, making sure that the right data is provided at the right time for the right users, with their end objectives and decisions in mind.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "Providing seamless interaction and integration.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "Safety is one of our customers’ top priorities but timely and contextual data on safety performance is something they struggle with. The MachineMax safety module provides multiple features to ensure safety is measured accurately and consistently across your sites and operations.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "We also provide workforce safety solutions such as collision detection, controlled zone alerts and many more, through our strategic technology partner Plinx.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "We're boosting site productivity by enhancing our existing module with new features. These additions encompass a lightweight productivity solution and the precise tracking of material movement and material types, all aimed at streamlining operations and improving efficiency across the site.",
+    "url": "https://www.machinemax.io/solutions/coming-soon",
+    "pass": 1
+   },
+   {
+    "quote": "Improve efficiency and productivity on job sites, make them safer and more sustainable by creating connected sites, increasing data use and delivering actionable insights.",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax solutions provide access to meaningful data on single platform, that enables users to make informed decisions on job sites.",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We hire and develop the best",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We think from 1st principles",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax launch people focused safety solution and productivity module.",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax recognized by HINDALCO for our safety solution (ALERT behaviour) - praised for accountability, root-cause analysis, and customer centric approach.",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax partners with customers to deliver best in class solutions which enhance decision making capabilities, improving efficiency and sustainability. Our customers operate across the globe , usually in complex and remote locations across many different verticals including mining, construction, plant hire, material handling, oil & gas & more.",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“With MachineMax we have now found a technology partner that helps us to extend our existing product range to connect cross-OEM equipment and provide data insights for our customers to increase productivity and efficiency.”",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“Telematics is key to customers understanding how hard their machines are working versus when they do not need a machine so they can choose the right equipment, choose the correct capacities, have they got the right volume of machines and are they in the right place. This is only possible through the data MachineMax can provide”",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "“We are using MachineMax to monitor the idling time and fuel consumption of our machinery because, as a company, Murphy is committed to reduce its carbon emissions. This is evident through our HS2 Euston project where we were able to reduce our carbon emissions by 10% through MachineMax”",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to MachineMax, where innovation is our cornerstone. As frontrunners in digital solutions for construction and mining, we're reshaping industries through pioneering IoT advancements. Since 2018, our global influence has been redefining norms. Play a pivotal role in propelling an established trailblazer forward. Your opportunity to redefine industries starts now.",
+    "url": "https://www.machinemax.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Interim Head of Product",
+    "url": "https://www.machinemax.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We hire and develop the best",
+    "url": "https://www.machinemax.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We think from 1st principles",
+    "url": "https://www.machinemax.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "by providing a single pane view, wherever you are working.",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve sustainability",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Consume and report equipment data in your own platforms - all data can be provided via AEMP APIs.",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity increase",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hit production targets and complete maintenance tasks on time",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Keep production running on time, in less time, for more uptime",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Training and implementation",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Add our team of experts to your maintenance program",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Get best practices, helpful videos, and training tools",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Get maintenance tips and best practices",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover guides full of practical insights and tools",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax provides an equipment management platform for heavy equipment users and owners to maximize the productivity and profitability of every machine in the greenest way possible… any make, any model, anywhere!",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "This will improve service accuracy, reduce operating costs and improve equipment productivity across the fleet.",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Join over 14,000 maintenance professionals who get monthly CMMS tips, industry news, and updates.",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Preventive maintenance",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Total productive maintenance",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Predictive maintenance",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Training and implementation services",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Proactive Cybersecurity",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "e.preventDefault(); // Prevent form submission",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Shell recognized the potential of MachineMax’s solutions and acquired the company to support its goals of reducing carbon footprints, improving operational efficiencies, and enhancing sustainability initiatives.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax wanted to enhance its IoT-driven platform by incorporating advanced analytics to provide deeper insights into machinery performance.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Reduce carbon footprint by minimizing idle time and optimizing usage.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Increase machine and labor efficiency, ensuring better productivity and safety.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve decision-making capabilities for managers and executives by providing actionable insights from IoT data.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "A sophisticated AI algorithm to process, analyze, and extract meaningful insights.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing carbon footprint:",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "The IoT and AI system for better improvements in machine and labor efficiency.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the worlds leading companies:",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With digitalised workflows, people, plant and other risk focused solutions.",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/data",
+    "pass": 1
+   },
+   {
+    "quote": "Data processing at MachineMax involves APIs for fluid data flow, integrated external sources, hardware-backed insights, and improved algorithms. A central warehouse structures diverse data for user-friendly utilisation, building trust with our global clients.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax partners with customers to deliver best in class solutions which enhance decision making capabilities, improving efficiency and sustainability. Our customers operate across the globe , usually in complex and remote locations across many different verticals including mining, construction, plant hire, material handling, oil & gas & more.",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the worlds leading companies:",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With digitalised workflows, people, plant and other risk focused solutions.",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Shell (MachineMax)",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Tudip Manufacturing AI Summit",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing AI Summit",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Flex Expands Prefabricated Modular Data Center Portfolio to Accelerate AI Factory Deployment",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Download the case study",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Automation starts with manufacturing outcomes, not robots",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "IVD manufacturing: How Flex solved a complex material change management challenge",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond manufacturing: Integrated services across the product lifecycle",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Plant and Transport Solutions & MachineMax",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Plant and Transport Solutions & MachineMax partnership",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax is excited to announce we have partnered with Explore Plant and Transport Solutions and here Chris Gatheridge, Explore's Head of Plant Operations North, explains what he's hoping to achieve.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "‘In a growing digital age, we are seeing frequent advances in technology which are transforming the landscape of the construction industry. Explore Plant and Transport Solutions prides itself as being a forward thinking and progressive company, adapting and implementing new technologies to help further improve the transport and plant hire services that we provide to our customers.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Lee Yates, Operations Director at Explore Plant and Transport Solutions",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Both Explore Plant and Transport Solutions and MachineMax are conscious about their carbon footprint and environmental impact through the services they provide. Therefore, to help mark our partnership we are proud to announce that for each machine tracked via our platform, we will be offsetting its carbon through working with a leading provider to replenish mangroves in Madagascar.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "https://offset.earth/projects/mangrove-planting-in-madagascar",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "More information about Explore Plant and Transport Solutions",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Plant and Transport Solutions are a specialist supplier of Transport and Plant Hire services to a wide range of industries including construction, rail and aerospace. We strive to be the industry leader and deliver best in class levels of safety, service, and efficiency.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Our Transport division combines over 50 years of construction logistics and haulage expertise and our Plant division boasts one of the largest, most diverse and modern ranges of plant equipment, small tools, formwork and falsework systems.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Possessing both in-house Transport and Plant divisions allows us to provide bespoke end to end services tailored to our customers’ requirements.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "CORA Group adds a leading strategy execution platform, trusted by businesses, government agencies, and nonprofits worldwide, as Spider Strategies...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Integrate all equipment data. OEM telematics, 3rd party telematics and other relevant IoT data streams.",
+    "url": "https://www.machinemax.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We've developed connections with leading OEMs, third-party providers, CMMS providers, rental and ERP systems and more. Additionally, MachineMax provides tailored connectors to extract data from non-standard systems. We recognise that B2B customers often have established systems and trusted vendors, so we have solutions to easily gather this data too.",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 1
+   },
+   {
+    "quote": "“With MachineMax we have now found a technology partner that helps us to extend our existing product range to connect cross-OEM equipment and provide data insights for our customers to increase productivity and efficiency.”",
+    "url": "https://www.machinemax.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate all equipment data. OEM telematics, 3rd party telematics and other relevant IoT data streams.",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CORA Group adds a leading strategy execution platform, trusted by businesses, government agencies, and nonprofits worldwide, as Spider Strategies...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Stay informed wherever you are working via WhatsAPP or email.",
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "pass": 1
+   },
+   {
+    "quote": "A simple internet search and email connected MachineMax with us. We had already developed a platform for the pre-launch testing of",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Our new centralised analytics dashboard will be available to all customers and not limited by project size. For more information on our partnership with MachineMax or for a full breakdown of the benefits that our new dashboard can bring, speak to a member of our specialist team by emailing",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "MachineMax team doubles in size from 18-employees to nearly 40.",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax is acquired by Shell",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMax acquired by Vesta Group; strengthened regional tech & support teams in India & UK..",
+    "url": "https://www.machinemax.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Employees under the age of 34",
+    "url": "https://www.machinemax.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Shell recognized the potential of MachineMax’s solutions and acquired the company to support its goals of reducing carbon footprints, improving operational efficiencies, and enhancing sustainability initiatives.",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": ". This platform allowed MachineMax to fast-track its development and test its solution in the field with working prototypes without investing in custom builds. This meant that the volume production and certification process could be carried out with minimal delay.",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Our mission is to track all equipment, allowing our customers to manage their entire fleet form one place, providing visibility and allowing them to make decisions which result in improved revenue and capital discipline, decreased operating costs and a better carbon foot print.",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "Vesta Announces Acquisition of MachineMax - Jonas Software",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Vesta Announces Acquisition of MachineMax",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition Announcements",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "(“Vesta”) is pleased to announce the acquisition of",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Buenos Aires, Argentina, September 15th 2026 – Vesta Software Group is pleased to announce the acquisition of Zoo Logic, an Argentine...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Wallingford, Oxfordshire, September, 10, 2026 - Vesta Software Group (\"Vesta\") is pleased to announce the acquisition of Aucxis BV (\"Aucxis\"), a...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Toronto, Canada, May 13, 2026 – Vertus Group, a division of Jonas Software, announced the acquisition of Magnusmode, a digital accessibility company...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Wallingford, Oxfordshire, April 20th 2026 – Vesta Software Group (\"Vesta\"), is pleased to announce the acquisition of Fisikal Ltd. (\"Fisikal\")....",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Wallingford, Oxfordshire, March 18th 2026 – Vesta Software Group (\"Vesta\"), is pleased to announce the acquisition of SK Trend Kft. (\"SK Trend\"). SK...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社マシンマックスは昭和52年7月に電子部品製造からスタート、時代の変化と共に歩み現在は精密部品製造に移行し、令和2年には45期を迎えることができました",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マシンマックスは、このような激しく変化する市場環境下にあっても、培ってきた技術を基にした高度な営業活動を行い、モノづくりの楽しさや素晴らしさを味わいながら投資（設備・人材）と収益のバランスを心がけて、変化に適応してまいりました",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マシンマックスは、",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンマックスがある由利本荘市は、秋田県の西南部に位置し、鳥海山、子吉川、日本海の豊かな自然に囲まれた街です",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "北東北日本海沿岸で最大規模を誇りヨット、モーターボート、海水浴場等海洋レクリエーション基地として利用されている「本荘マリーナ」",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本古来の伝統美を表した由利本荘市を代表する工芸品「ごてんまり」などがあります",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本海沿岸東北自動車道 本荘ICより…車で約3分",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マシンマックス｜投資企業検索｜東京中小企業投資育成株式会社",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=2417",
+    "pass": 3
+   },
+   {
+    "quote": "㈱デンソーFA山形／㈱日本マイクロニクス／東北エプソン㈱／㈱フジシール／㈱小田原エンジニアリング",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=2417",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - 株式会社マシンマックス - — 会社情報 - 株式会社マシンマックス - 株式会社マシンマックス - https://machinemax.co.jp > company",
+    "url": "https://machinemax.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax - Revolutionary equipment management platform — MachineMax - Revolutionary equipment management platform MachineMax https://machinemax.com",
+    "url": "https://machinemax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax - LinkedIn — MachineMax - LinkedIn LinkedIn https://uk.linkedin.com > machinemax",
+    "url": "https://uk.linkedin.com/company/machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax - Fiix — MachineMax - Fiix Fiix https://fiixsoftware.com > machinemax",
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "Connectivity - Seamless data integration - MachineMax — Connectivity - Seamless data integration - MachineMax machinemax.io https://www.machinemax.io > solutions",
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "pass": 3
+   },
+   {
+    "quote": "Articles - MachineMax — Articles - MachineMax machinemax.io https://www.machinemax.io > articles",
+    "url": "https://www.machinemax.io/articles",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Shell ( MachineMax ) - Tudip Technologies — Case Study - Shell ( MachineMax ) - Tudip Technologies tudip.com https://tudip.com > shell-machinemax",
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax deploys global analytics platform - Flex — MachineMax deploys global analytics platform - Flex Flextronics https://flex.com > resources > machin...",
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Plant and Transport Solutions & MachineMax — Explore Plant and Transport Solutions & MachineMax MachineMax https://machinemax.com > pages-press",
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "pass": 3
+   },
+   {
+    "quote": "Vesta Announces Acquisition of MachineMax - Jonas Software — Vesta Announces Acquisition of MachineMax - Jonas Software Jonas Software https://jonassoftware.com > vesta-ann...",
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax : Revenue , Competitors, Alternatives - Growjo — MachineMax : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > MachineMax",
+    "url": "https://growjo.com/company/MachineMax",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax - Valuation, Investors, Acquisition - PitchBook — MachineMax - Valuation, Investors, Acquisition - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/277186-51",
+    "pass": 3
+   },
+   {
+    "quote": "Shell acquires MachineMax — Shell acquires MachineMax machinemax.io https://www.machinemax.io > articles",
+    "url": "https://www.machinemax.io/articles/shell-acquires-machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Shell acquires full ownership of MachineMax to drive next ... — Shell acquires full ownership of MachineMax to drive next ... Shell Global https://www.shell.com > shell-acquire...",
+    "url": "https://www.shell.com/business-customers/industrial-lubricants-and-specialty-fluids-for-business/news-and-media-releases/2021/shell-acquires-full-ownership-of-machinemax-to-drive-next-phase-of-global-commercialisation-to-multiple-industry-sectors.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MachineMax - LinkedIn MachineMax - LinkedIn LinkedIn https://uk.linkedin.com > machinemax",
+    "url": "https://uk.linkedin.com/company/machinemax",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Stone - MachineMax - LinkedIn Kira Stone - MachineMax - LinkedIn LinkedIn https://www.linkedin.com > kira-ston...",
+    "url": "https://www.linkedin.com/in/kira-stone-b91269215",
+    "pass": 3
+   },
+   {
+    "quote": "Shubham Balki - Product at Machinemax | IIMB | VNIT - LinkedIn Shubham Balki - Product at Machinemax | IIMB | VNIT - LinkedIn LinkedIn India https://in.linkedin.com > shubham-balki",
+    "url": "https://in.linkedin.com/in/shubham-balki",
+    "pass": 3
+   },
+   {
+    "quote": "Nikhil Kumar Aremanda - Managing director @ MachineMax ... Nikhil Kumar Aremanda - Managing director @ MachineMax ... LinkedIn India https://in.linkedin.com > nikhilarema...",
+    "url": "https://in.linkedin.com/in/nikhilaremanda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "MachineMax is an equipment management platform that ... MachineMax is an equipment management platform that ... Facebook https://www.facebook.com > ... > TechCrunch > Videos",
+    "url": "https://www.facebook.com/techcrunch/videos/machinemax/746021379306757/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMax | London - Facebook MachineMax | London - Facebook Facebook https://www.facebook.com > MachineMax-10009018702...",
+    "url": "https://www.facebook.com/p/MachineMax-100090187021972/",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic saw blade segment unloader machine Max ... Automatic saw blade segment unloader machine Max ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/ruishengstonemachinery/videos/automatic-saw-blade-segment-unloader-machinemax-1200mm-bladesawblademanufacturin/3629019870583872/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.machinemax.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/solutions/connectivity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/solutions/data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/solutions/digital-twin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/solutions/coming-soon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemax.io/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://machinemax.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=2417",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://logistics.cec-ltd.co.jp/product/matehan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TsC6ycxaaKE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://smd.co.jp/dealers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rockwellautomation.com/ja-jp/company/news/presentations/authorizeddistributor.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mmknet.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seibudenki.co.jp/seimitu/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machinemax.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/machinemax",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fiixsoftware.com/app-exchange/machinemax/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tudip.com/casestudy/shell-machinemax/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machinemax.com/pages-press/machinemax-and-explore",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.looksomething.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/MachineMax",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/277186-51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/machinemax",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kira-stone-b91269215",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/shubham-balki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/nikhilaremanda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/techcrunch/videos/machinemax/746021379306757/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/MachineMax-100090187021972/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ruishengstonemachinery/videos/automatic-saw-blade-segment-unloader-machinemax-1200mm-bladesawblademanufacturin/3629019870583872/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/machinemax",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MachineMax",
+   "results": [
+    "https://www.machinemax.io/",
+    "https://uk.linkedin.com/company/machinemax",
+    "https://machinemax.com/login",
+    "https://machinerymax.com/?srsltid=AY6E961hux-ax3EqWlfUzaYBWtED_5NGcROhFAGFT2CLksTsWRAOvloO",
+    "https://www.mscdirect.com/solutions/metalworking-innovations/machinemax-pro",
+    "https://www.cemexventures.com/projects/machinemax/",
+    "https://apps.apple.com/in/app/machinemax/id6756230518",
+    "https://ja.wikipedia.org/wiki/Machinima",
+    "https://www.machinemax.io/about-us",
+    "https://machinemax.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "MachineMax 日本 導入",
+   "results": [
+    "https://machinemax.co.jp/company/",
+    "https://www.sbic.co.jp/investeecompany/detail/index.php?id=2417",
+    "https://logistics.cec-ltd.co.jp/product/matehan/",
+    "https://www.youtube.com/watch?v=TsC6ycxaaKE",
+    "https://japan.zdnet.com/article/35248938/",
+    "https://www.dreamnews.jp/press/0000364242",
+    "https://jp.aspina-group.com/ja/news/release/2022030201/",
+    "https://www.nipponsteel.com/tech/report/nsc/pdf/36603.pdf",
+    "https://www.saison-technology.com/casestudy/nikkiso/",
+    "https://machinemax.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MachineMax 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://smd.co.jp/dealers/",
+    "https://www.rockwellautomation.com/ja-jp/company/news/presentations/authorizeddistributor.html",
+    "https://www.mmknet.com/business/",
+    "https://www.seibudenki.co.jp/seimitu/agency/",
+    "https://www.bcg.com/ja-jp/capabilities/digital-technology-data/internet-of-things",
+    "https://navitas-mc.co.jp/jp/company/agency/",
+    "https://products.kanaden.co.jp/maker/",
+    "https://www.hashiudo-denshi.jp/maker/",
+    "https://www.k-yamasan.co.jp/business/industrial-machinery/maker-list/",
+    "https://www.mill-max.com/distributors-and-sales-reps"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MachineMax Japan",
+   "results": [
+    "https://machinemax.com/",
+    "https://uk.linkedin.com/company/machinemax",
+    "https://fiixsoftware.com/app-exchange/machinemax/",
+    "https://www.machinemax.io/solutions/connectivity",
+    "https://www.shell.com/business-customers/industrial-lubricants-and-specialty-fluids-for-business/news-and-media-releases/2021.html",
+    "https://tudip.com/casestudy/shell-machinemax/",
+    "https://apps.apple.com/jp/app/machinemax/id6756230518",
+    "https://www.calcalistech.com/ctechnews/article/ryk3w9w9c",
+    "https://www.trade.gov/country-commercial-guides/japan-industrial-machine-tools",
+    "https://machinemax.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MachineMax manufacturing customer case study",
+   "results": [
+    "https://www.machinemax.io/articles",
+    "https://tudip.com/casestudy/shell-machinemax/",
+    "https://flex.com/resources/machinemax-deploys-global-analytics-platform",
+    "https://machinemax.com/pages-press/machinemax-and-explore",
+    "https://www.machinemetrics.com/top-use-cases-ebook",
+    "https://dac.digital/machine-learning-use-cases-in-manufacturing/",
+    "https://www.machinemax.io/articles/shweta-saxena-ceo-of-the-year-by-the-ceo-review",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.casestudies.com/customer/machinemax"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MachineMax white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.looksomething.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.agentz.ai/partners",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MachineMax founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/MachineMax",
+    "https://pitchbook.com/profiles/company/277186-51",
+    "https://www.machinemax.io/articles/shell-acquires-machinemax",
+    "https://jonassoftware.com/vesta-announces-acquisition-of-machinemax",
+    "https://www.shell.com/business-customers/industrial-lubricants-and-specialty-fluids-for-business/news-and-media-releases/2021/shell-acquires-full-ownership-of-machinemax-to-drive-next-phase-of-global-commercialisation-to-multiple-industry-sectors.html",
+    "https://practicalfounders.com/articles/the-software-company-with-1-employee-that-sold-for-100m/",
+    "https://uk.linkedin.com/company/machinemax",
+    "https://machinemax.com/pages-press/machinemax-a-bcg-success-story",
+    "https://getlatka.com/companies/machinemetrics",
+    "https://compworth.com/company/machinemax"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com MachineMax",
+   "results": [
+    "https://note.com/heavywisteriasix/n/nac8c0fb0364b?hl=en",
+    "https://note.com/hitoshiarakawa/n/n969e18cea140",
+    "https://note.com/tmi/n/n7bd3abc9c7fd",
+    "https://note.com/shiwakin/n/n4aaa8e0d6b2f?hl=en",
+    "https://note.com/tsunezo_works/n/n9a9d5b1929cf?hl=en",
+    "https://note.com/kabutom/n/n9fafd6cc871e?hl=en",
+    "https://note.com/ssktkr/n/n00ddfa979f24",
+    "https://note.com/disconosuke/n/n8a3953fdd286",
+    "https://note.com/shaitou/n/n984c7aa0a28c?hl=en",
+    "https://note.com/iwatatool_mgzn/n/ndbe9a5f0b7f1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com MachineMax",
+   "results": [
+    "https://x.com/ManharBansal21/status/2127166994831012327",
+    "https://x.com/umrchnknr/status/2120080192651890875",
+    "https://x.com/RBR_Daily/status/2110348837059457443",
+    "https://x.com/ManharBansal21",
+    "https://x.com/william_alpen",
+    "https://x.com/allymobbs",
+    "https://x.com/nitin_prasad_",
+    "https://x.com/h_bandere",
+    "https://x.com/Harumi_Minnie",
+    "https://x.com/jayseverson"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com MachineMax",
+   "results": [
+    "https://uk.linkedin.com/company/machinemax",
+    "https://www.linkedin.com/in/kira-stone-b91269215",
+    "https://in.linkedin.com/in/shubham-balki",
+    "https://in.linkedin.com/in/nikhilaremanda",
+    "https://www.linkedin.com/posts/machinemax_hiring-activity-7096101133898657792-Fr7K",
+    "https://in.linkedin.com/in/pranav-kelkar-646674154",
+    "https://in.linkedin.com/in/anusha-maddireddy",
+    "https://in.linkedin.com/in/vamshi-tumma-a53b40284",
+    "https://in.linkedin.com/in/sushanta-dash-564094164",
+    "https://www.linkedin.com/company/machinemax/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com MachineMax",
+   "results": [
+    "https://www.facebook.com/techcrunch/videos/machinemax/746021379306757/",
+    "https://www.facebook.com/p/MachineMax-100090187021972/",
+    "https://www.facebook.com/ruishengstonemachinery/videos/automatic-saw-blade-segment-unloader-machinemax-1200mm-bladesawblademanufacturin/3629019870583872/",
+    "https://www.facebook.com/phynelimited/videos/1-manual-bending-machinemax-bending-length-6ft-max-sheet-thickness-2mm-400k2-man/2666012280513014/",
+    "https://www.facebook.com/lacrosseisland/posts/the-machine-max-seibald-lacrosseisland-lacrosse/1447929047351063/",
+    "https://www.facebook.com/TransitionBikeCo/posts/the-regulator-c%EF%B8%8F-is-the-ultimate-trail-party-machine-max-out-your-laps-and-your-/1537957978372282/",
+    "https://www.facebook.com/phynelimited/videos/1-manual-bending-machinemax-bending-length-6ft-max-sheet-thickness-2mm-400k2-man/1624256102527477/",
+    "https://www.facebook.com/groups/566645900173733/posts/3095511323953832/",
+    "https://www.facebook.com/maxcoopermax/videos/my-single-and-video-is-out-today-i-exist-inside-this-machine-created-with-sound/9372823646073279/",
+    "https://www.facebook.com/machinerymax/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MachineMax note 社長",
+   "results": [
+    "https://uk.linkedin.com/company/machinemax",
+    "https://www.machinemax.io/",
+    "https://machinemax.com/pages/aed-2023",
+    "https://note.com/trex_ai",
+    "https://note.com/timakin",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/take_masa22",
+    "https://www.machinemax.io/articles/shweta-saxena-ceo-of-the-year-by-the-ceo-review",
+    "https://www.itmedia.co.jp/aiplus/article/2608/20/2000000644/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MachineMax X 投稿",
+   "results": [
+    "https://www.machinemax.io/media",
+    "https://apps.apple.com/jp/app/machinemax/id6756230518",
+    "https://x.com/EXM7777",
+    "https://www.machinery-x.eu/en/machinery-x-the-data-space-for-industrial-machinery/",
+    "https://machinistx.com/",
+    "https://www.youtube.com/watch?v=xPNNvKZcNu8",
+    "https://www.facebook.com/ProtoTRAK/videos/-cncmachi%CC%87ni%CC%87ng-machinistlife/1857642108568594/",
+    "https://www.instagram.com/machinist.x/",
+    "https://x.com/MachinaLabs_",
+    "https://x.com/machinemax_"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部29頁・検索13回）"
+ }
+}

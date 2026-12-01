@@ -1,0 +1,1740 @@
+{
+ "name": "EMC",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T12:06:08.967002+00:00",
+ "official_url": "https://www.emcmachines.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "NVLAP (The National Voluntary Laboratory Accreditation Program)は、米国標準技術局(NIST)が管理する試験所認定プログラムです",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "CE（欧州）、FCC（米国）、ACMA（豪州）、VCCI（日本）、BSMI（台湾）、電気用品安全法（日本）、ISED（カナダ）、薬機法（日本）、IEC（国際）、CISPR（国際）、SABS（南アフリカ）、MIL、RTCA、SAE、KSA PCP、VCAほか",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 11/EN 55011",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 35",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "電波暗室（CISPR 25 Class 5）",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "・CISPR 12（車両，小型船舶及び内燃機関－無線妨害特性－非車載型受信機の保護の限度値及び測定方法）",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "・CISPR 25（車両，小型船舶及び内燃機関－無線妨害特性－車載受信機保護のための限度値及び測定方法）",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "・CISPR 14（電磁両立性(EMC)－家庭用電気機器，電動工具及び類似装置に対する要求事項）",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "・CISPR 22（情報技術機器－無線妨害特性－限度値及び測定方法）/CISPR 32（マルチメディア機器の電磁両立性－エミッション要求事項）",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "国際規格（IEC/CISPR規格等）に基づくEMC試験",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 11 / EN 55011",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR・ISO規格をはじめとする国際規格や、世界各国における規格、自動車メーカー各社の規格などの試験が可能です",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "国際規格CISPR 15、日本国内の電気用品安全法 技術基準J 55015および欧州規格EN 55015で要求されるラージループアンテナによる測定",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "＜国際規格（IEC, CISPR）・欧州規格(EN)・日本規格（JIS等）・その他の地域等",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 11（国）・EN 55011（欧）・J55011（日）・FCC Part 18（米）・GB 4824（中）・KS C 9811（韓）・CNS 13083（台）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 12（国）・EN 55012（欧）・電気用品安全法 技術基準解釈別表第十第9章（日）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 14-1 / CSPR 14-2（国）・EN 55014-1 / EN55014-2（欧）・J55014-1（日）・GB4343.1（中）・KS C 9814-1（韓）・CNS 13783-1（台）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 15 / IEC 61547（国）・EN 55015 / EN 55035（欧）・CISPRJ 15（日）・GB17743（中）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 32 / CISPR 35（国）・EN 55032 / EN 55035（欧）・CISPRJ 32（日） / VCCI-CISPR 32（日）・FCC Pert 15 B（米）・GB/T 9254.1（中）・CNS 15936（台）・ KS C 9832（韓）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "IEC 62233 （Probe） / IEC 62311 （Probe）（国）・EN62233 / EN 62311・EN IEC 62311（Probe）（欧）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CISPR 25 / ECE R10 / ISO 11452 Series / ISO 7637-2 / ISO 7637-3（国）・EN 55025（欧）・JASO D 自動車部品シリーズ（日）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "「EMCシステムズ」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "pass": 3
+   },
+   {
+    "quote": "National Voluntary Laboratory Accreditation Program (NVLAP)",
+    "url": "https://niws.nist.gov/customer/index.cfm?event=directory.detail&labId=454&programId=6&singleResult=true&csrfToken=690AF0F5EBA154E76F8E0276C3DCC212E55A6105",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Co., Ltd. Profile on EMC Directory",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "International Approvals",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Download Product Datasheets",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Download Product Catalogs",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Login to EMC Directory to download datasheets, white papers and more content.",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Get Pre-Filled RFQ forms",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Please provide valid credentials.",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": ", according to Revelio Labs workforce intelligence data.",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Coverage: Global workforce,",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "active job postings in",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "see job openings & hiring trends",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC's workforce has declined",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Q1 before recovering. Its workforce is concentrated most in North America (",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "), and Sales and Marketing (",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC's active job postings fell",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Sourced from Revelio Labs workforce data.",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock hiring rate, attrition rate, and 12 additional workforce metrics for",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC's total workforce has declined from",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "North America accounts for the largest share of EMC's global workforce with approximately",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Drill into city-level data, hiring trends by region, and historic geographic shifts.",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation, with median pay approximately",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Job Openings and Hiring Trends (2023-2026)",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "annual active job postings from",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC's hiring is slowing: active job postings fell",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track new postings per month, role-level demand, and hiring velocity vs. peers.",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Revelio Labs tracks employee sentiment across EMC's workforce based on public professional data. Overall sentiment is negative and has declined year over year in",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Explore where the workforce is based",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "The average employee salary at EMC is approximately",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many new job postings does EMC open per year?",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "new job postings — about",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track hiring trends by role",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Speak with a workforce expert about",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "At EMC Financial, we provide non-dilutive capital to support growth, acquisitions, and liquidity events—working alongside existing lenders and investors to move businesses forward.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide flexible junior capital solutions designed to complement existing bank, asset-based lending, private credit, and equity relationships.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our approach emphasizes speed, flexibility, and thoughtful structuring to help businesses access additional liquidity without operational disruption.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our approach is centered on",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "At EMC Financial, we believe capital should help businesses move forward, not hold them back. Our mission is to provide flexible financing solutions that support growth, liquidity, and strategic transitions.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "2005年よりマツダ株式会社認定試験所となっております",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "マツダ株式会社様に当社の試験結果を提出することが認められております",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "当社が認定されているISO/IEC17025認定Scope以外の試験にも株式会社認証技術支援センター（C&S）の協力のもとにC.o.Cの発行が可能です",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "オランダNMi Certin B.V.社の正規日本エージェントとして、計量機器の性能評価試験及び承認書の取得サービスをトータルサポートします",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "EMC（電磁適合性）試験｜電気・電子部門｜インターテック ジャパン株式会社｜Intertek Japan",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本をはじめアジア・北南米・欧州などでは、PCや家庭用ゲーム機、デジタル家電だけでなく、電気・電子回路を持つ製品は適合確認試験が要求されます",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "CE（欧州）、FCC（米国）、ACMA（豪州）、VCCI（日本）、BSMI（台湾）、電気用品安全法（日本）、ISED（カナダ）、薬機法（日本）、IEC（国際）、CISPR（国際）、SABS（南アフリカ）、MIL、RTCA、SAE、KSA PCP、VCAほか",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "DEMITASNX®は、日本電気株式会社が開発したEMI抑制設計支援ツールです",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC事業 - 日本電計株式会社 計測機器の総合商社",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "概要・サービス | EMC試験（電磁環境試験） | 電気製品・医療機器・車載機器の認証・試験 | 日本品質保証機構（JQA）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "当機構は、日本国内ではVLAC",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電波法 無線設備規則第65条第１項など",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "当機構では、東京、名古屋、大阪の各拠点にて車載機器のEMC試験を行っています",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "また、実環境における電波のマルチパス伝搬を模擬した形で、多方向からの電磁波妨害が可能なリバブレーションチャンバー（RVC）を安全電磁センター（東京）と中部EMC試験部（愛知）に導入しています",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "国際規格CISPR 15、日本国内の電気用品安全法 技術基準J 55015および欧州規格EN 55015で要求されるラージループアンテナによる測定",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "各国の船級協会（LR：イギリス、DNV：ノルウェー、ABS：アメリカ、BV：フランス、NK：日本、など）の要求に基づく試験を実施",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "＜国際規格（IEC, CISPR）・欧州規格(EN)・日本規格（JIS等）・その他の地域等",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "国：国際規格、欧：欧州規格、日：日本、米：アメリカ、英：イギリス、諾：ノルウェー、中：中国、韓：韓国、台：台湾",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "IACS E10 / IEC 60945 / IEC 60533（国）・日本海事協会7編1章 / JIS F 8081（日）・ABS（米）・DNV（諾）・LR（英）・CCS（中）・KN 60945（韓）",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "〒192-0364 東京都八王子市南大沢4-4-4",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC | オムニコムヘルスジャパン株式会社",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Veeva Japan Commercial Summit 2024レポートページ",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC株式会社は2026年4月に、社名をオムニコムヘルスジャパン株式会社へ変更しました",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "RDD JAPANの趣旨に賛同して協賛しています",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月、ネットワーク体制の強化とサービス拡充を目的に、EMC株式会社は社名をオムニコムヘルスジャパン株式会社へ変更しました",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、EMC株式会社は、2018年5月にエルゼビア・ジャパン株式会社からファーマコミュニケーション部門の事業を承継し、オムニコムヘルスグループ傘下で事業を開始しました",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋2-13-10",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本橋サンライズビル6階",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本橋サンライズビル4階",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「EMCシステムズ」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "pass": 3
+   },
+   {
+    "quote": "代理店・取扱店の登録、",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "pass": 3
+   },
+   {
+    "quote": "「EMCシステムズ」の代理店・取扱店：2件",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "pass": 3
+   },
+   {
+    "quote": "電磁波環境試験については、日本国内はもとより世界各国に多種多様な規格があり、これに適合しなければいかなる電子機器も製品化できません",
+    "url": "https://www.emcj.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Corporation",
+    "url": "https://www.emcj.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "愛三工業株式会社、株式会社アイシン、市光工業株式会社、宇宙航空研究開発機構(JAXA)、株式会社ヴァレオジャパン、株式会社AESCジャパン、エフティテクノ株式会社、NECプラットフォームズ株式会社、 オリンパスメディカルシステムズ株式会社、川崎重工業株式会社、株式会社小糸製作所、株式会社小松製作所、GEヘルスケア・ジャパン株式会社、株式会社ジャノメ、新電元工業株式会社、スタンレー電気株式会社、ソニー株式会社、中央電子株式会社、 株式会社デンソーEMCエンジニアリングサービス、株式会社東海理化、東京航空計器株式会社、株式会社トランストロン、株式会社豊田自動織機、パナソニック株式会社、日本電気株式会社、株式会社日立製作所、 富士通フロンテック株式会社、富士フイルム株式会社、防衛省・防衛装備庁、ボッシュ株式会社、三菱重工業株式会社、三菱電機株式会社",
+    "url": "https://www.emcj.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "EMCの日本総代理店、株式会社日本EMCの公式ホームページを公開しました | 株式会社日本EMC",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本初のハイパワー！最先端の三次元レーザー金属加工切断機 EMCシリーズ日本総輸入販売元 | 株式会社日本EMC",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMCの日本総代理店、株式会社日本EMCの公式ホームページを公開しました",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本初の様々な高性能レーザー切断機を、低コストで皆様にお届けいたします",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "ベトナムEMCテクノロジー投資株式会社と正式な代理店契約",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "レーザー金属加工切断機 EMCシリーズ 日本総輸入販売元",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMCジャパン ｜ EMC試験・EMC測定・電磁環境試験・測定 ｜ 株式会社イー・エム・シー・ジャパンは、神奈川県相模原市にて一般機器・防衛・航空機・宇宙・自動車のEMC試験サービスを提供しております",
+    "url": "https://www.emcj.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Corp. (200584-0)",
+    "url": "https://niws.nist.gov/customer/index.cfm?event=directory.detail&labId=454&programId=6&singleResult=true&csrfToken=690AF0F5EBA154E76F8E0276C3DCC212E55A6105",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Co., Ltd. Profile on EMC Directory",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Co., Ltd.",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Japan, Kanagawa‑ken, Sagamihara",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "1744-8, Negoya, Tsukui-Cho, Kanagawa-ken, 2200203, Japan",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Kanagawa‑ken in Japan",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Claim EMC Japan Co., Ltd.",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "東京で過ごしていた私は、都会とは違う居心地の良さにすごく惹かれて、それから沖縄に通い始めました",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "──東京から沖縄に通う生活では、どんな出会いがありましたか？",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社Esfiida 代表取締役社長 松﨑友哉",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社TERRAISE代表 舟橋遼亮",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【授業レポート】【キャリアデザイン】 株式会社 DEiBA Company 為我井敏弘さん （執筆者：EMC5期生 田口花穏さん）",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "日本とスリランカをつなぐ、ハシタシャミカの道筋",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社Esfiida 代表取締役社長 松﨑友哉",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、EMC2期生（4年生）で株式会社Esfiida代表取締役社長を務める松﨑友哉（まつざきともや）さんにインタビューをさせていただきました",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "「今の日本に足りないものを彼らは持っている",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、株式会社Esfiidaを立ち上げ、Emotionを1つの事業とし、SNS支援マーケティング事業などへ活動を広げています",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "今後結果が出れば、もちろん株式会社Esfiidaをスタートアップとして伸ばしたいという想いがあります",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "STRENGTH強み - EMCジャパン — STRENGTH強み - EMCジャパン EMCジャパン https://www.emcj.co.jp > strength",
+    "url": "https://www.emcj.co.jp/strength",
+    "pass": 3
+   },
+   {
+    "quote": "EMC （電磁適合性）試験｜電気・電子部門｜インターテック ... — EMC （電磁適合性）試験｜電気・電子部門｜インターテック ... ew.intertek-jpn.com https://ew.intertek-jpn.com > emc",
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC 事業 | 日本 電計株式会社 計測機器の総合商社 — EMC 事業 | 日本 電計株式会社 計測機器の総合商社 日本電計株式会社 https://www.n-denkei.co.jp > emc",
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC 試験（電磁環境試験） （各種試験） - JQA — EMC 試験（電磁環境試験） （各種試験） - JQA 一般財団法人日本品質保証機構（JQA） https://www.jqa.jp > safety > service > tests > emc",
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "pass": 3
+   },
+   {
+    "quote": "世界各国 安全/ EMC 認証取得 | UL Solutions Japan — 世界各国 安全/ EMC 認証取得 | UL Solutions Japan UL Solutions Japan https://japan.ul.com > Resources",
+    "url": "https://japan.ul.com/resources/ctech_gma_global-electrical-safety-and-emc-approvals/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC | オムニコムヘルスジャパン株式会社 — EMC | オムニコムヘルスジャパン株式会社 オムニコムヘルスジャパン株式会社 https://www.emcjapan.com",
+    "url": "https://www.emcjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「 EMC システムズ」の 代理店 ・取扱店 - indexPro — 「 EMC システムズ」の 代理店 ・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY会社概要 - EMCジャパン — COMPANY会社概要 - EMCジャパン EMCジャパン https://www.emcj.co.jp > company",
+    "url": "https://www.emcj.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日本 EMC の公式ホームページを公開しました — 株式会社日本 EMC の公式ホームページを公開しました 株式会社日本EMC https://japanemc.com > 新着情報 > お知らせ",
+    "url": "https://japanemc.com/news/1.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMCジャパン — EMCジャパン EMCジャパン https://www.emcj.co.jp",
+    "url": "https://www.emcj.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan /APEMC Okinawa | HOME - IEICE — EMC Japan /APEMC Okinawa | HOME - IEICE The Institute of Electronics, Information and Communication Engineers https://www.ieice.org > ~emc",
+    "url": "https://www.ieice.org/~emc/2024/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Corp. — EMC Japan Corp. National Institute of Standards and Technology (.gov) https://www-s.nist.gov > niws",
+    "url": "https://www-s.nist.gov/niws/index.cfm?event=directory.detail&labId=454&programId=6&singleResult=true&csrfToken=690AF0F5EBA154E76F8E0276C3DCC212E55A6105",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Japan Co., Ltd. Profile on EMC Directory — EMC Japan Co., Ltd. Profile on EMC Directory EMC Directory https://www.emc-directory.com > em...",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Our Case Studies and Testimonials - EMC Precision — Our Case Studies and Testimonials - EMC Precision EMC Precision https://emcprecision.com > case-studies",
+    "url": "https://emcprecision.com/about-us/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC's Competitors, Revenue , Number of Employees ... - Owler — EMC's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > emcsolutions",
+    "url": "https://www.owler.com/company/emcsolutions",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Revenue : Annual, Quarterly, and Historic - Zippia — EMC Revenue : Annual, Quarterly, and Historic - Zippia zippia.com https://www.zippia.com > revenue",
+    "url": "https://www.zippia.com/emc-careers-482326/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Number of Employees 2026 - Revelio Labs — EMC Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > emc",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - EMC Financial — About Us - EMC Financial EMC Financial https://emcfinancial.com > about-us",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Dell EMC Company Profile: Financials, Valuation, and Growth — Dell EMC Company Profile: Financials, Valuation, and Growth PrivCo https://www.privco.com > company",
+    "url": "https://www.privco.com/company/emc-corporation",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "EMC Equipment Manufacturer",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Respect for Operators",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email ID is not registered with EMC",
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "EMC Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 3,246 employees in 2023 to 2,789 in 2026",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by South Asia and East Asia.",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC employees by region",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "EMC employees by department",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation, with median pay approximately",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, down from",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are EMC employees located?",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most EMC employees are based in North America (",
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "pass": 3
+   },
+   {
+    "quote": "At EMC Financial, we provide non-dilutive capital to support growth, acquisitions, and liquidity events—working alongside existing lenders and investors to move businesses forward.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Financial partners with established companies navigating growth, acquisitions, recapitalizations, and strategic transitions. Our clients typically generate between",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "$10 million and $1 billion in annual revenue.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Certain financing may be made or arranged pursuant to California Financing Law License No. 6044019. All financing is subject to credit approval. EMC Financial® is a registered trademark of Direct Business Financing Inc.",
+    "url": "https://emcfinancial.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "* A pitch event that first-year EMC students take on as part of a project class.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will share the story of how Hibiki, who is exploring her own way of life at EMC while continuing her part-time job in the bridal industry, arrived at her own 'sense of fulfillment'.",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'If I think something looks interesting, I just try it out. I think, 'If you're going to regret it, you might as well try it.' That mindset has naturally become a part of me.'",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The 'core' she arrived at beyond those challenges—the desire to 'deliver services directly to people'—",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[ EMC Voice] Thinking and acting until you are convinced. Why ... [ EMC Voice] Thinking and acting until you are convinced. Why ... note https://note.com > mu_emc",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is EMC ?｜EMCraft - note What is EMC ?｜EMCraft - note note https://note.com > ... > インフラ・ネットワーク",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[ EMC Voice] Trust your intuition and take on challenges. How ... [ EMC Voice] Trust your intuition and take on challenges. How ... note https://note.com > mu_emc",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【 EMC Voice】私の“好き”が導いた。やんばると暮らすという ... 【 EMC Voice】私の“好き”が導いた。やんばると暮らすという ... note https://note.com > ライフスタイル > ライフスタイル全般",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Voice - キャリアデザイン - note EMC Voice - キャリアデザイン - note note https://note.com > mu_emc > hashtag > キャリアデザイン",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野 EMC ） - note 武蔵野大学 アントレプレナーシップ学部（武蔵野 EMC ） - note note https://note.com > mu_emc",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "【 EMC Voice】株式会社Esfiida 代表取締役 社長 松﨑友哉。彼 ... 【 EMC Voice】株式会社Esfiida 代表取締役 社長 松﨑友哉。彼 ... note https://note.com > ... > クリエイターインタビュー",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "【 EMC Voice】今を確かに生きた先に、なりたい私がいると ... 【 EMC Voice】今を確かに生きた先に、なりたい私がいると ... note https://note.com > ... > クリエイターインタビュー",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[EMC Voice] Thinking and acting until you are convinced. Why Kippei Kobayashi chose EMC and is helping to build it.｜武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[EMC Voice] Thinking and acting until you are convinced. Why Kippei Kobayashi chose EMC and is helping to build it.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello! We are the Musashino University Faculty of Entrepreneurship (hereinafter referred to as \"EMC\").",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, we interviewed Kippei Kobayashi, a first-year student (6th cohort) at EMC.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We heard rumors that despite having only been enrolled for four months, he has a strong love for EMC, so we decided to interview him.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We delve into the driving force behind Kippei, who researched EMC more than anyone else before enrolling and is now repeating the cycle of thinking and acting at a dizzying speed.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Breaking free from confinement and finding what you are passionate about at EMC.",
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do you know the term EMC?",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Electromagnetic Compatibility.",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is a bit of a difficult term, but simply put,",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "it refers to \"a state where electronic devices can operate normally without interfering with each other.\"",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, smartphones, computers, Wi-Fi routers, televisions, and microwave ovens—",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "there are many electronic devices around us.",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If EMC is not considered,",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Smartphones cannot communicate",
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[EMC Voice] Trust your intuition and take on challenges. How Hibiki Nakakita found her own way of life through the bridal industry｜武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[EMC Voice] Trust your intuition and take on challenges. How Hibiki Nakakita found her own way of life through the bridal industry",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is Musashino University's Faculty of Entrepreneurship (Musashino EMC).",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article is written by Sayaka Fujino, a member of uchimake, which provides marketing support. This time, we interviewed Hibiki Nakakita, a third-year student (3rd cohort) at EMC.",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At EMC, there are not only students who launch businesses from scratch, but also students who discover their own 'way of life' and 'sense of fulfillment' through taking action.",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will share the story of how Hibiki, who is exploring her own way of life at EMC while continuing her part-time job in the bridal industry, arrived at her own 'sense of fulfillment'.",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hibiki Nakakita during the interview",
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】私の“好き”が導いた。やんばると暮らすという選択。｜武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】私の“好き”が導いた。やんばると暮らすという選択。",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは！武蔵野大学アントレプレナーシップ学部（武蔵野EMC）です。EMCには、休学せずに遠方で自身の事業を進める学生がいます。今回お話を伺ったのは、沖縄県やんばる地域での事業「縁（えにし）」を立ち上げ、現地で活動を続ける、EMC4期生（3年生）の佐藤紅さん。",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "「やんばるへの愛は、全国の大学生の誰にも負けません」と語る佐藤さん。コロナ禍をきっかけに出会ったやんばるへの想いを、どのようにして事業へと育て、自分自身の人生とも結びつけていったのか。その歩みをお聞きしました。",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "この記事は、EMC3期生の藤野紗也香がインタビュー・執筆を担当します。",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "「リフレッシュに行こうよ。」私とEMCを繋げたやんばるとの出会い。",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "──どのような経緯でEMCに入学されたのですか？",
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】直感を信じて、挑戦する。ブライダルで見つけた中北響の「自分らしい人生の描き方」",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社Esfiida 代表取締役社長 松﨑友哉。彼がエンタメ業界に身を置く理由。",
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）｜note",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "自分の答えを、自分でつくっていく：EMC生が藤村女子高等学校でワークショップをしてきました！（1年生 池田琉望さん）",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "父が獲るしじみの価値を、全国へ。EMC3年・森山遥翔さんが『VIVANT』コラボに込めた思い",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "社会に出てからも、青春したい。〜働く大人の熱意に触れたキャリアデザインの授業（1年生 鈴木大心さん）",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "EMC生が富山で伝えたかったこと。Sketch Labでの講義を振り返って（EMC3年生 村上弓太郎さん）",
+    "url": "https://note.com/mu_emc",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社Esfiida 代表取締役社長 松﨑友哉。彼がエンタメ業界に身を置く理由。｜武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】株式会社Esfiida 代表取締役社長 松﨑友哉。彼がエンタメ業界に身を置く理由。",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。武蔵野大学アントレプレナーシップ学部（武蔵野EMC）です。この記事の執筆は、EMC3期生 マーケティング支援を行うuchimakeメンバーの畠中絹沙が担当します！",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、EMC2期生（4年生）で株式会社Esfiida代表取締役社長を務める松﨑友哉（まつざきともや）さんにインタビューをさせていただきました。",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "熱く、止まらず、そして一人ひとりと丁寧に関係を築いている印象の松﨑さん。",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "常に走り、選択し続ける松﨑さんがどのように人生を歩んできたのか興味があり、今回お声がけしてインタビューが実現しました。",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "松﨑さんが硬式テニスを始めたのは中学1年生の時。親元を離れ、中高一貫の学校で寮生活を送ります。",
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】今を確かに生きた先に、なりたい私がいると信じて。｜武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "【EMC Voice】今を確かに生きた先に、なりたい私がいると信じて。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "武蔵野大学 アントレプレナーシップ学部（武蔵野EMC）",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、武蔵野大学アントレプレナーシップ学部（武蔵野EMC）です。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "今回お話を伺ったのは、本企画「EMC Voice」を担当するuchimakeのメンバーでもある、EMC3期生（4年生）の柴山宝恵未さん。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "普段からuchimakeやインターンでの活動を通じて、人や企業、モノの魅力を言葉にする活動に力を入れている柴山さん。高校時代に抱いた違和感をきっかけにEMCへの進学を決め、多様な価値観に触れた寮生活を経て、現在は言葉や表現を軸に、自分らしい挑戦を重ねています。今回は、彼女のこれまでと、これからの展望に迫りました。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "この記事は、同じくuchimakeメンバーの畠中絹沙が担当します。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   },
+   {
+    "quote": "満員電車に揺られる大人には、なりたくなかった。",
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "EMC (@EMCprotocol) / X EMC (@EMCprotocol) / X X https://x.com > EMCprotocol",
+    "url": "https://x.com/EMCprotocol",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Directory (@emcdirectory) / X EMC Directory (@emcdirectory) / X X https://x.com > emcdirectory",
+    "url": "https://x.com/emcdirectory",
+    "pass": 3
+   },
+   {
+    "quote": "Central Georgia EMC (@CentralGAEMC) / X Central Georgia EMC (@CentralGAEMC) / X X https://x.com > CentralGAEMC",
+    "url": "https://x.com/CentralGAEMC",
+    "pass": 3
+   },
+   {
+    "quote": "emc .exe (@emc_exe) / X emc .exe (@emc_exe) / X X https://x.com > emc_exe",
+    "url": "https://x.com/emc_exe",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Academy (@EMCAcademy) / X EMC Academy (@EMCAcademy) / X X https://x.com > EMCAcademy",
+    "url": "https://x.com/EMCAcademy",
+    "pass": 3
+   },
+   {
+    "quote": "emc -global on X : \"【 EMC GLOBAL Insight Session 開催報告 ... emc -global on X : \"【 EMC GLOBAL Insight Session 開催報告 ... X https://twitter.com > @emcglobal2024",
+    "url": "https://twitter.com/emcglobal2024/status/2114989126655283289",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EMC - LinkedIn EMC - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/emc-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Renewables - LinkedIn EMC Renewables - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/emc-renewables",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Research - LinkedIn EMC Research - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/emc-research-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "Emc Insurance Companies Jobs in United States ... - LinkedIn Emc Insurance Companies Jobs in United States ... - LinkedIn LinkedIn https://www.linkedin.com > jobs > em...",
+    "url": "https://www.linkedin.com/jobs/emc-insurance-companies-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EMC Mechanical Services (@EMCmechanical) - Facebook EMC Mechanical Services (@EMCmechanical) - Facebook Facebook https://www.facebook.com > EMCmechanical",
+    "url": "https://www.facebook.com/EMCmechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "EMC Research (@EMCResearch) - Facebook EMC Research (@EMCResearch) - Facebook Facebook https://www.facebook.com > ... > Consulting agency",
+    "url": "https://www.facebook.com/EMCResearch/",
+    "pass": 3
+   },
+   {
+    "quote": "Georgia EMC (@GAElectricMembershipCorp) | Facebook Georgia EMC (@GAElectricMembershipCorp) | Facebook Facebook https://www.facebook.com > GAElectricMembershipCorp",
+    "url": "https://www.facebook.com/GAElectricMembershipCorp/",
+    "pass": 3
+   },
+   {
+    "quote": "Edgecombe-Martin County EMC | Tarboro NC - Facebook Edgecombe-Martin County EMC | Tarboro NC - Facebook Facebook https://www.facebook.com > ... > Electric Utility Provider",
+    "url": "https://www.facebook.com/EdgecombeMartin/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.emcmachines.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.emcmachines.com/logos/emc-logo-dark.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.emcmachines.com/logos/felder-group-logo-dark.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.emcj.co.jp/strength",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ew.intertek-jpn.com/emc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emcjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emcj.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanemc.com/news/1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emcj.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ieice.org/~emc/2024/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://niws.nist.gov/customer/index.cfm?event=directory.detail&labId=454&programId=6&singleResult=true&csrfToken=690AF0F5EBA154E76F8E0276C3DCC212E55A6105",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emcprecision.com/about-us/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embedmyreviews.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/emcsolutions",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/emc-careers-482326/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/emc/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emcfinancial.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc/n/n262e16552147",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EMCprotocol",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/emcdirectory",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CentralGAEMC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/emc_exe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/emc-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/emc-renewables",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/emc-research-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/emc-insurance-companies-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMCmechanical/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMCResearch/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GAElectricMembershipCorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EdgecombeMartin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc/n/n815e358447bc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EMCAcademy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://twitter.com/emcglobal2024/status/2114989126655283289",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EMC 日本 導入",
+   "results": [
+    "https://www.emcj.co.jp/strength",
+    "https://ew.intertek-jpn.com/emc/",
+    "https://www.n-denkei.co.jp/bp/sl/emc/",
+    "https://www.jqa.jp/service_list/safety/service/tests/emc/",
+    "https://japan.ul.com/resources/ctech_gma_global-electrical-safety-and-emc-approvals/",
+    "https://tuv.com/jp-ja/technology-electronics/industries-t-e/automotive-electric-mobility/testing-and-certification-in-the-field-of-electromagnetic-compatibility-emc",
+    "https://www.jia-page.or.jp/certification/emc",
+    "https://www.tek.com/ja/solutions/application/what-is-emc-emi-testing",
+    "https://cend.jp/emc_regulation/basic/emcreg.html",
+    "https://japanemc.com/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EMC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.emcjapan.com/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1891",
+    "https://www.emcj.co.jp/company",
+    "https://japanemc.com/news/1.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10013607533/",
+    "https://japan.zdnet.com/company/20012165/",
+    "https://www.r3it.com/case/emc",
+    "https://lpi.or.jp/bp/list/emc/",
+    "https://ja.wikipedia.org/wiki/日本エマソン",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EMC Japan",
+   "results": [
+    "https://www.emcj.co.jp/",
+    "https://www.ieice.org/~emc/2024/",
+    "https://www-s.nist.gov/niws/index.cfm?event=directory.detail&labId=454&programId=6&singleResult=true&csrfToken=690AF0F5EBA154E76F8E0276C3DCC212E55A6105",
+    "https://www.emc-directory.com/manufacturers/profile/emc-japan-corp",
+    "https://metoree.com/companies/43523/",
+    "https://www.emcjapan.com/",
+    "https://ja.wikipedia.org/wiki/EY_Japan",
+    "https://www.emcj.co.jp/company",
+    "https://www.emclatest.com/labs/emc-japan",
+    "https://japan.ul.com/resources/emc-testing-sites/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "EMC manufacturing customer case study",
+   "results": [
+    "https://emcprecision.com/about-us/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.epectec.com/case-studies/",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://goemc.com/category/blog/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.casestudies.com/company/ptc/case-study/emc-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EMC white label OR reseller OR partner program",
+   "results": [
+    "https://www.embedmyreviews.com/partners/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://webinone.com/reseller-program",
+    "https://kannect.co/partner/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EMC founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/emcsolutions",
+    "https://www.zippia.com/emc-careers-482326/revenue/",
+    "https://www.reveliolabs.com/companies/emc/employees",
+    "https://emcfinancial.com/about-us/",
+    "https://www.privco.com/company/emc-corporation",
+    "https://www.forbes.com/sites/gilpress/2016/09/06/a-very-short-history-of-emc-corporation/",
+    "https://tracxn.com/d/companies/emc/__aZth_u7aY1P64JTA5wmsgUYCA2pBHS5aU6LGoEuBK4Y",
+    "https://en.wikipedia.org/wiki/EMC_Corporation",
+    "https://growjo.com/company/EMC_Technologies",
+    "https://prospeo.io/c/emc-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com EMC",
+   "results": [
+    "https://note.com/mu_emc/n/n133fe71e8c58?hl=en",
+    "https://note.com/emcraft/n/n8b833ed6d53e?hl=en",
+    "https://note.com/mu_emc/n/n8536c7fc3238?hl=en",
+    "https://note.com/mu_emc/n/n262e16552147",
+    "https://note.com/mu_emc/n/n78a60c29e28a?hl=en",
+    "https://note.com/mu_emc/n/nf58503e8e401?hl=en",
+    "https://note.com/mu_emc/n/n5f397afda3fa?hl=en",
+    "https://note.com/alpsalpine_pr/n/n4102b2c1078e",
+    "https://note.com/mu_emc/n/n48e6216ed7a1",
+    "https://note.com/noukai_note/n/naed6fb0286f5?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com EMC",
+   "results": [
+    "https://x.com/EMCprotocol",
+    "https://x.com/emcdirectory",
+    "https://x.com/CentralGAEMC",
+    "https://x.com/emc_exe",
+    "https://x.com/EMCAcademy",
+    "https://x.com/JacksonEMC",
+    "https://x.com/search?f=tweets&q=%23EMC",
+    "https://x.com/SouthRiverEMC",
+    "https://marketing.x.com/content/marketing-twitter/en_apac/success-stories/an-it-company-amplifies-its-customer-stories-to-generate-sales"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com EMC",
+   "results": [
+    "https://www.linkedin.com/company/emc-corporation",
+    "https://www.linkedin.com/company/emc-renewables",
+    "https://www.linkedin.com/company/emc-research-inc.",
+    "https://www.linkedin.com/jobs/emc-insurance-companies-jobs",
+    "https://www.linkedin.com/company/emc-mechanical-services",
+    "https://www.linkedin.com/company/emc-insurance-companies",
+    "https://www.linkedin.com/jobs/emc-compliance-jobs",
+    "https://www.linkedin.com/company/emc-insights",
+    "https://www.linkedin.com/company/emcconnected",
+    "https://www.linkedin.com/company/emc-financial-capital"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com EMC",
+   "results": [
+    "https://www.facebook.com/EMCmechanical/",
+    "https://www.facebook.com/EMCResearch/",
+    "https://www.facebook.com/GAElectricMembershipCorp/",
+    "https://www.facebook.com/EdgecombeMartin/",
+    "https://www.facebook.com/groups/automotiveforum/posts/831995749666732/",
+    "https://www.facebook.com/GEMCChamber/",
+    "https://www.facebook.com/groups/EMC.Rally/",
+    "https://www.facebook.com/theemccrew/",
+    "https://www.facebook.com/cobbemc/",
+    "https://www.facebook.com/emccpas/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EMC note 社長",
+   "results": [
+    "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "https://note.com/mu_emc",
+    "https://note.com/mu_emc/n/n815e358447bc",
+    "https://note.com/mu_emc/n/nceb9be5fa8f3",
+    "https://emc.musashino-u.ac.jp/",
+    "https://note.com/mu_emc/m/m745b394eb108/hashtag/%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93",
+    "https://note.com/mu_emc/n/naa98873b984e",
+    "https://www.youtube.com/watch?v=dZKBWmXkDUM",
+    "https://note.com/mu_emc/m/m745b394eb108",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EMC X 投稿",
+   "results": [
+    "https://x.com/EMCAcademy",
+    "https://2026.emc-conference.org/initial-author-instructions",
+    "https://support.emc.com/docu38558",
+    "https://twitter.com/emcglobal2024/status/2114989126655283289",
+    "https://www.emcs.org/publications/submit-emc-transactions/",
+    "https://www.tradingview.com/symbols/AMEX-EMC/",
+    "https://www.emcresearch.com/",
+    "https://www.emceurope2026.org/Submission/",
+    "https://jiep.or.jp/tech-committees/electromagnetic.html",
+    "https://x.com/emcminaga/status/2122420329117310978"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部46頁・検索12回）"
+ }
+}

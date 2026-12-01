@@ -1,0 +1,679 @@
+{
+ "name": "株式会社シコウ 本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T12:16:01.002757+00:00",
+ "official_url": "http://www.shiko.biz",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒920-0177 石川県金沢市北陽台2丁目5番地 TEL 076-203-9500(代) FAX 076-203-9459 toiawase★shiko.biz　※★を@に変更してください。",
+    "url": "https://shiko.biz/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "藤井 敬士",
+    "url": "https://shiko.biz/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "45名（2026年4月現在）",
+    "url": "https://shiko.biz/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "AGV（無人搬送車）の開発・設計・製造・販売",
+    "url": "https://shiko.biz/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "無人搬送車「AGV」の専門メーカーとして40年以上の実績を持つシコウは、製品のほとんどをオーダーメイドで製造しています",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "シコウは昭和41年に創業し、制御盤から雷検知器の製作など様々な製品開発を経て、現在の主軸となるAGV（無人搬送車）の開発・製作までを手掛けるようになりました",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "インフラ事業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E4%BA%8B%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "食品加工業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E9%A3%9F%E5%93%81%E5%8A%A0%E5%B7%A5%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "https://shiko.biz/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、夢をカタチに感動される製品づくりに挑戦し、",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "製造業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E8%A3%BD%E9%80%A0%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・福祉・介護業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E5%8C%BB%E7%99%82%E3%83%BB%E7%A6%8F%E7%A5%89%E3%83%BB%E4%BB%8B%E8%AD%B7%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "物流・倉庫業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E7%89%A9%E6%B5%81%E3%83%BB%E5%80%89%E5%BA%AB%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "このAGVは、コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "https://shiko.biz/agv/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "https://shiko.biz/agv/%E3%81%91%E3%82%93%E5%BC%95%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "https://shiko.biz/agv/%E4%BD%8E%E5%BA%8A%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアシステムを内蔵しており、製品や資材を自動的に運搬することができます",
+    "url": "https://shiko.biz/agv/%E5%B9%B3%E3%83%9C%E3%83%87%E3%82%A3%E5%9E%8Bagv%E3%83%BB%E9%87%8D%E9%87%8F%E7%B4%9A%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "すべての製品・サービス 一覧 | シコウ 本社 - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "オーダーメイドのAGV（無人搬送車）製作 ならシコウ | 株式会社シコウ",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "無人搬送車「AGV」の専門メーカーとして40年以上の実績を持つシコウは、製品のほとんどをオーダーメイドで製造しています",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望をヒヤリングし、搬送する物資の形状や重量、運搬方法、工場の環境といった様々な要素を検討したうえで、最適のAGVをオーダーメイドで提供しています",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "『シコウ』はそれぞれの工場に合わせてオーダーメイドでAGVを開発するため、極めて高い導入効果を誇っています",
+    "url": "https://shiko.biz/about/",
+    "pass": 1
+   },
+   {
+    "quote": "全てのAGVをオーダーメイドで作るのは、時間もコストもかかります",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドのため、高さを自由に決められることも特徴です",
+    "url": "https://shiko.biz/agv/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "日刊工業新聞にオーダーメイドAGVの記事が掲載されました",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用メーカーの多関節ロボットとオーダーメイドAGV(無人搬送車)による技術革新！",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works_cat/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E4%BA%8B%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works_cat/%E9%A3%9F%E5%93%81%E5%8A%A0%E5%B7%A5%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車会社や薬品会社の様な生産系の分野のみならず、病院や刑務所のような非生産系の分野へも多くの実績がございます",
+    "url": "https://shiko.biz/about/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/about/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works/",
+    "pass": 1
+   },
+   {
+    "quote": "⾃動で荷物を運んでくれるロボットによって、構内物流の効率化に貢献することを使命としています",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットが人に代わって重荷を背負ってくれることで、人が生き生きと、充実感をもって働けるようになります",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "人とロボットが共に暮らす社会の発展に貢献するとともに、",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/information/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works_cat/%E8%A3%BD%E9%80%A0%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・福祉・介護業様に人気の製品一覧 | 株式会社シコウ",
+    "url": "https://shiko.biz/works_cat/%E5%8C%BB%E7%99%82%E3%83%BB%E7%A6%8F%E7%A5%89%E3%83%BB%E4%BB%8B%E8%AD%B7%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works_cat/%E5%8C%BB%E7%99%82%E3%83%BB%E7%A6%8F%E7%A5%89%E3%83%BB%E4%BB%8B%E8%AD%B7%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works_cat/%E7%89%A9%E6%B5%81%E3%83%BB%E5%80%89%E5%BA%AB%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/agv/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/agv/%E3%81%91%E3%82%93%E5%BC%95%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/agv/%E4%BD%8E%E5%BA%8A%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "重さ数十トンにも及ぶ原材料や金型類を用いるような工場では、その運搬が大きな課題となります",
+    "url": "https://shiko.biz/agv/%E5%B9%B3%E3%83%9C%E3%83%87%E3%82%A3%E5%9E%8Bagv%E3%83%BB%E9%87%8D%E9%87%8F%E7%B4%9A%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/agv/%E5%B9%B3%E3%83%9C%E3%83%87%E3%82%A3%E5%9E%8Bagv%E3%83%BB%E9%87%8D%E9%87%8F%E7%B4%9A%E5%9E%8Bagv/",
+    "pass": 1
+   },
+   {
+    "quote": "大量に作られる冷凍食品を満載した段ボールはロボットアームで積み込まれ、荷崩れ防止のラップをかけられて出荷されていきます",
+    "url": "https://shiko.biz/works/%E5%B7%A5%E7%A8%8B%E9%96%93%E3%82%92%E7%B5%90%E3%81%B3%E3%80%81%E7%82%B9%E3%81%A8%E7%82%B9%E3%82%92%E7%B7%9A%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works/%E5%B7%A5%E7%A8%8B%E9%96%93%E3%82%92%E7%B5%90%E3%81%B3%E3%80%81%E7%82%B9%E3%81%A8%E7%82%B9%E3%82%92%E7%B7%9A%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "【中部地区】30トン金型入替時の",
+    "url": "https://shiko.biz/works/%E6%98%87%E9%99%8D%E5%BC%8F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9Fagv%EF%BC%88%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "AGV(無人搬送車)で医療機関の働き方改革を！(病院新聞)",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機関向けカスタマイズAGV(無人搬送車)を提案(病院新聞)",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型搬送AGVを日刊工業新聞社のプレス技術紙で紹介いただきました",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "雨風に負けず、棟間を結ぶ搬送ロボットを開発！スタッフのワークライフバランス向上とSDGSの実現",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "AGV(無人搬送車)とロボットを組み合わせた治療台を開発",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用メーカーの多関節ロボットとオーダーメイドAGV(無人搬送車)による技術革新！",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "給食や医療材料、患者搬送まで、多用途に広がるAGV(無人搬送車)",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "病院内物流の自動化を通じて、医療現場の負担を軽減し、より良い医療環境の提供を目指します！",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "シコウのAGVが医療現場に新たな価値を提供！誰もが安心して働くことができる職場環境の構築を支援",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CHASE THE DREAMS AND BE INSPIRED",
+    "url": "http://shiko.biz/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "すべての製品・サービス 一覧 | シコウ 本社 - Powered by イプロスも... — Nov 9, 2026 · 病院給食の自動搬送を支える「シコウのAGV」【病院新聞】 病院給食・院内物流の課題を解決する「自動搬送AGV」の進化について解説！ 最終更新日 2026年10月29日",
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス | シコウ 本社 - Powered by イプロスものづくり — 注目の製品 次世代AGV-協働ロボット搭載型AGV（無人搬送車） 使いやすいオーダーメイドのAGVはお任せください AGV導入のプロセス 製品・サービス 製造業様に人気の製品一覧 (5) 製造業様に人気の製品一覧をご紹介します。 医療・福祉・介護業様に人気の製品 ...",
+    "url": "https://pr.mono.ipros.com/shiko/product/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社シコウ事業内容 | 株式会社シコウ会社概要｜シコー株式会社シコウ | 企業情報 | イプロスものづくり企業情報 | シコウ 本社 - Powered by イプロスものづくり会社案内 | AGV（無人搬送車）の開発・設計・製作のシコウシコウ株式会社 - — 株式会社シコウの会社概要ページです。 シコウは昭和41年に創業し、制御盤から雷検知器の製作など様々な製品開発を経て、現在の主軸となるAGV（無人搬送車）の開発・製作までを手掛けるようになりました。 無人搬送車「AGV」の専門メーカーとして40年以上の実績を持つシコウは、製品のほとんどをオーダーメイドで製造しています。 搬送する物資の形状や重量、運用方法に合わせて、長年培った技術力と豊富な納入実績でご提案させていただいております。 クラフト紙袋・PE (ポリエチレン)重袋・プラスチックダンボール・包装資材の製造をして",
+    "url": "https://shiko.biz/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜シコー株式会社シコウ | 企業情報 | イプロスものづくり企業情報 | シコウ 本社 - Powered by イプロスものづくり会社案内 | AGV（無人搬送車）の開発・設計・製作のシコウシコウ株式会社 - — クラフト紙袋・PE (ポリエチレン)重袋・プラスチックダンボール・包装資材の製造をしているシコーの会社概要のページです。 Mar 6, 2026 · シコウはその専門メーカーとして40年以上の実績を持つ企業です。 製品のほとんどがオーダーメイドで、取引先は自動車や食品メーカー、医療機関など全国に広がっています。 事業内容 私たちは、AGV（無人搬送車）とよばれる、 工場などの生産現場における部品搬送や、 病院施設で食事を配膳するロボットの開発と製造まで一貫して手掛ける、 北陸で唯一のメーカーです。 会社概要 ... 沿革 ... アクセスマップ 〒920-0177 石川",
+    "url": "https://www.siko.co.jp/about/overview.html",
+    "pass": 3
+   },
+   {
+    "quote": "シコウ | 企業情報 | イプロスものづくり企業情報 | シコウ 本社 - Powered by イプロスものづくり会社案内 | AGV（無人搬送車）の開発・設計・製作のシコウシコウ株式会社 - — Mar 6, 2026 · シコウはその専門メーカーとして40年以上の実績を持つ企業です。 製品のほとんどがオーダーメイドで、取引先は自動車や食品メーカー、医療機関など全国に広がっています。 事業内容 私たちは、AGV（無人搬送車）とよばれる、 工場などの生産現場における部品搬送や、 病院施設で食事を配膳するロボットの開発と製造まで一貫して手掛ける、 北陸で唯一のメーカーです。 会社概要 ... 沿革 ... アクセスマップ 〒920-0177 石川県金沢市北陽台2丁目5番地 アクセス方法 公共交通機関の場合 IR森本駅よりタクシーで10分 自動車 北陸自動車道：金沢森本ICから5分 シコウ株",
+    "url": "https://mono.ipros.com/company/detail/2078314/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | シコウ 本社 - Powered by イプロスものづくり — 事業内容 私たちは、AGV（無人搬送車）とよばれる、 工場などの生産現場における部品搬送や、 病院施設で食事を配膳するロボットの開発と製造まで一貫して手掛ける、 北陸で唯一のメーカーです。",
+    "url": "https://pr.mono.ipros.com/shiko/information/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://shiko.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E4%BA%8B%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E9%A3%9F%E5%93%81%E5%8A%A0%E5%B7%A5%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E8%A3%BD%E9%80%A0%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E5%8C%BB%E7%99%82%E3%83%BB%E7%A6%8F%E7%A5%89%E3%83%BB%E4%BB%8B%E8%AD%B7%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E7%89%A9%E6%B5%81%E3%83%BB%E5%80%89%E5%BA%AB%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/agv/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2%E5%9E%8Bagv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E4%BA%8B%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E9%A3%9F%E5%93%81%E5%8A%A0%E5%B7%A5%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/agv/%E3%81%91%E3%82%93%E5%BC%95%E5%9E%8Bagv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/agv/%E4%BD%8E%E5%BA%8A%E5%9E%8Bagv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/agv/%E5%B9%B3%E3%83%9C%E3%83%87%E3%82%A3%E5%9E%8Bagv%E3%83%BB%E9%87%8D%E9%87%8F%E7%B4%9A%E5%9E%8Bagv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works/%E5%B7%A5%E7%A8%8B%E9%96%93%E3%82%92%E7%B5%90%E3%81%B3%E3%80%81%E7%82%B9%E3%81%A8%E7%82%B9%E3%82%92%E7%B7%9A%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E8%A3%BD%E9%80%A0%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E5%8C%BB%E7%99%82%E3%83%BB%E7%A6%8F%E7%A5%89%E3%83%BB%E4%BB%8B%E8%AD%B7%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works_cat/%E7%89%A9%E6%B5%81%E3%83%BB%E5%80%89%E5%BA%AB%E6%A5%AD%E6%A7%98%E3%81%AB%E4%BA%BA%E6%B0%97%E3%81%AE%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works/%E6%98%87%E9%99%8D%E5%BC%8F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9Fagv%EF%BC%88%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/works/%E6%98%87%E9%99%8D%E5%BC%8F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9Fagv%EF%BC%88%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/shiko/product/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanko2000.com/manufacturer/m02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shiko.biz/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/company_info/%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siko.co.jp/about/overview.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiko.biz/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suikoweb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シコウ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://pr.mono.ipros.com/shiko/product/category/",
+    "https://shiko.biz/",
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://www.zen.co.jp/company/",
+    "https://pr.mono.ipros.com/shiko/product/",
+    "https://shiko.biz/agv/",
+    "https://www.koshinshoko.com/pages/160/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シコウ 本社 会社概要 事業内容",
+   "results": [
+    "https://shiko.biz/company/",
+    "https://shiko.biz/company_info/事業内容/",
+    "https://www.siko.co.jp/about/overview.html",
+    "https://mono.ipros.com/company/detail/2078314/",
+    "https://pr.mono.ipros.com/shiko/information/",
+    "https://shiko-recruit.com/company/",
+    "https://shikou.ltd/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シコウ 本社 お問い合わせ メール",
+   "results": [
+    "https://shiko.biz/contact/",
+    "https://sinko-co.jp/pages/3/",
+    "https://suikoweb.co.jp/contact/",
+    "https://www.sicoinc.com/ja/japan/contact/",
+    "https://schick.jp/pages/contact-form",
+    "https://www.siko.co.jp/contact/",
+    "https://shikou-jp.prm-ssl.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シコウ 本社",
+   "results": [
+    "https://note.com/4ko/m/m7c8fc41e371d",
+    "https://note.com/shikoulab/all",
+    "https://note.com/sagamico_farm/n/nd34756f3d5ed",
+    "https://tales.note.com/hirono3/wifotxemoe0uq",
+    "https://tales.note.com/hirono3/wifotxemoe0uq/episodes/edze3x482711g",
+    "https://note.com/komuginyc/n/n5626e01ca118",
+    "https://note.com/komuginyc/n/nf1dc81ed27af"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シコウ 本社",
+   "results": [
+    "https://x.com/shikoulab",
+    "https://x.com/uranai_450",
+    "https://x.com/ceb8wrigww4sn5w",
+    "https://x.com/uranai_shikou",
+    "https://x.com/animesaiko0427",
+    "https://x.com/shikoulab/status/2112143927335858648",
+    "https://x.com/juyfh31952"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シコウ 本社",
+   "results": [
+    "https://www.linkedin.com/in/mizukikh",
+    "https://jp.linkedin.com/in/makoto1118",
+    "https://jp.linkedin.com/in/秀行-岩井-644948179",
+    "https://za.linkedin.com/in/nadine-meintjes-467047160",
+    "https://www.linkedin.com/",
+    "https://sg.linkedin.com/jobs/view/director-business-development-capital-markets-at-equinix-4482284097",
+    "https://uk.linkedin.com/in/nicmorrishr"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シコウ 本社",
+   "results": [
+    "https://www.facebook.com/CICOULIFEDESIGN/photos/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/excellentJapaneseCompanies/posts/すごい会社no2638株シコウ石川県金沢市工場や病院向けを中心に自動搬送車agvを開発製造する1966年に会社設立当初は制御盤の製造を手がけていたagvの開発は/662015525952307/",
+    "https://www.facebook.com/shikoh.de.sign/",
+    "https://business.facebook.com/EBCzena/live/",
+    "https://www.facebook.com/p/株式会社ギコウ-61563577340470/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シコウ 本社 note 社長",
+   "results": [
+    "https://shiko.biz/company/",
+    "https://shiko.biz/news/代表取締役社長交代のお知らせ/",
+    "https://note.com/4ko/m/m7c8fc41e371d",
+    "https://shi-kou.works/company/",
+    "https://note.com/shicoi/all",
+    "http://k-shikou.com/gaiyou.htm",
+    "https://www.siko.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シコウ 本社 X 投稿",
+   "results": [
+    "https://x.com/shikou4you",
+    "https://shiko.biz/",
+    "https://shiko.biz/company/",
+    "https://pr.mono.ipros.com/shiko/",
+    "http://k-shikou.com/",
+    "https://x.com/shikousakugoro4",
+    "https://search.yahoo.co.jp/realtime/search/シコシコ/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,1093 @@
+{
+ "name": "Quantiix",
+ "aliases": [],
+ "context": "旧営業リスト｜品質検査・予知保全｜AI送信失敗",
+ "researched_at": "2026-12-01T12:45:49.639617+00:00",
+ "official_url": "https://www.quantiix.ai/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1949",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1969",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1981",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1907",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Kelkheim, Germany",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "HQ",
+    "value": "Schlüchtern, Germany",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "HQ",
+    "value": "Rammingen, Germany",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "label": "HQ",
+    "value": "Frankfurt, Germany",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenues",
+    "value": "$600M",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Quantiix, formerly 3dSignals, brings years of proven experience helping manufacturers improve production performance through real-time machine data and operational intelligence.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "It transforms that data into trusted production intelligence, giving manufacturers visibility into what’s happening today while enabling the transition to Physical AI that can learn, predict, and optimize production performance.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No rewiring, no PLC integration, no production downtime.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted Production Optimization",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture machine signals through non-invasive current and acoustic sensing, without PLC integration or production downtime.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect machines regardless of age, brand, or type, creating a real-time data layer across the production floor.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring machine signals, production data, and operational context into one connected view.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect the production floor with the people and AI tools that need to understand what is happening.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Train AI models on real production data to learn the unique patterns of each machine and process.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture production expertise through user-driven labeling, allowing teams to define what happened and why.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn what normal operation looks like, including machine states, production events, and operational context.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Use this learned knowledge to detect machine drift and recognize patterns associated with anomalies, quality issues, and machine degradation during production.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect potential issues before they impact production, rather than only identifying what has already happened.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Predict production outcomes, including potential scrap, developing machine issues, and maintenance needs.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Give production teams earlier, actionable insights so they can intervene before an issue becomes a larger production problem.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production where impact matters most.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The priority. The action. The performance that follows.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Use production intelligence and actionable insights to identify where improvement matters most.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Help teams focus improvement efforts on the factors that have the greatest impact on production performance.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Use learned production patterns and predictions to support better, faster production decisions.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build toward increasingly adaptive and continuously optimized production.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers around the world are already using Quantiix to optimize production, improve performance, and turn real-time machine data into measurable results.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "They clamp onto existing power leads with no rewiring, no PLC integration, and no production downtime.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The dEdge converts analog machine signals to digital and uploads them, encrypted, to the cloud. One unit serves the machines around it, with no PLC integration.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Early detection of defective parts or scrap before the process is completed.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers face a constant gap between what is planned and what actually happens on the shop floor. Lost capacity, downtime, inefficiencies, scrap, blind spots and problems discovered too late all affect production performance.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "By connecting directly to machines and turning their physical signals into real-time production insights, Quantiix gives manufacturers a clear view of what is actually happening across production, where performance is being lost, and where action is needed.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix is the evolution of 3dSignals, with more than a decade of experience working directly with manufacturers, machines, and real production environments.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Over that time, we have learned how to filter noise from raw machine signals and turn them into clean, accurate production data. This experience provides a stronger data foundation for training AI models on real production behavior.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Performance",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides real-time OEE, giving manufacturers clear visibility into production performance across the shop floor.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to work with the factory you already have, Quantiix connects non-invasively to machines of any age, manufacturer, or type, without relying on PLC integration or disrupting production. Its machine-agnostic approach brings legacy and modern equipment into the same production environment, with installation in up to 90 minutes.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix works across diverse manufacturing environments, where different machines, processes, production requirements, and operational challenges coexist.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides the people responsible for running, planning, and managing manufacturing operations with a shared view of production reality.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Production & Operations",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time visibility into production performance, machine availability, downtime, and where production is being lost.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A clearer view of actual production performance to improve planning accuracy and reduce the gap between planned and actual production.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Greater visibility into OEE, efficiency, and production performance to support decisions focused on productivity, ROI, and profitability.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The path to Physical AI starts with the production environment itself. By connecting machines and capturing real production data and context, Quantiix provides real-time OEE today, while building the foundation for AI models to learn the factory’s machines, processes, products, and operating patterns.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect machines across the production floor and capture real-time machine signals, production data, and context.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Train AI models on real production data to learn the behavior and patterns of the specific production environment.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognize machine drift and developing conditions to identify potential scrap earlier and support Predictive Maintenance (PdM) before machine failures or unplanned stoppages occur.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn predictive insights into action to reduce production losses, improve performance, and optimize production where impact matters most.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect → Train → Predict → Optimize",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix brings more than a decade of experience turning noisy machine signals into clean, accurate production data. That experience creates a strong foundation for training AI models on real production behavior and building toward Physical AI.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand production performance as it happens and see where performance is being lost.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "No PLC integration. No production disruption. Installation in up to 90 minutes.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Years of experience filtering noise from raw machine signals provide clean, accurate production data for training AI models and building toward predictive capabilities.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From Machine Signals to Optimized Production.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Results on the Machines You Already Own",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase factory utilization and productivity with your existing resources. Reduce operating costs by identifying bottlenecks with machine monitoring.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased productivity by 30% within 4 months from installation, across all weekdays, shifts, and production halls.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Hall productivity, Nov to Feb — availability up 30% across Hall-4 and Hall-5.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminated idles that are unnecessary and easy to prevent. The result: 10% productivity increase, with no heavy investment.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Workforce cost reduction",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring improved the efficiency of the morning and afternoon shifts. The night shift, carried on by temporary, less experienced, and more expensive employees, was eliminated.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy consumption reduced by preventing idle machine periods. Machines are either operating and manufacturing parts or turned off.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Production floor energy, Jan–Sep: 2.27 GWh in 2018 to 1.95 GWh in 2019 — over €60,000 saved.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "High-mix production with frequent changeovers.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix works across diverse manufacturing environments, where different machines, processes, production requirements, and operational challenges coexist.",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Physical AI for Manufacturing",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix, formerly 3dSignals, brings years of proven experience helping manufacturers improve production performance through real-time machine data and operational intelligence.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix connects the physical world of manufacturing with AI, capturing real-time",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "data from any machine, regardless of age, manufacturer, or PLC integration, in up",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "It transforms that data into trusted production intelligence, giving manufacturers visibility into what’s happening today while enabling the transition to Physical AI that can learn, predict, and optimize production performance.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your Shop Floor, Live",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers around the world are already using Quantiix to optimize production, improve performance, and turn real-time machine data into measurable results.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Five ways Quantiix creates value on the factory floor",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy efficiency analysis at the machine, line, and plant levels.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers face a constant gap between what is planned and what actually happens on the shop floor. Lost capacity, downtime, inefficiencies, scrap, blind spots and problems discovered too late all affect production performance.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "By connecting directly to machines and turning their physical signals into real-time production insights, Quantiix gives manufacturers a clear view of what is actually happening across production, where performance is being lost, and where action is needed.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on More Than a Decade of Manufacturing Experience",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix is the evolution of 3dSignals, with more than a decade of experience working directly with manufacturers, machines, and real production environments.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides real-time OEE, giving manufacturers clear visibility into production performance across the shop floor.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to work with the factory you already have, Quantiix connects non-invasively to machines of any age, manufacturer, or type, without relying on PLC integration or disrupting production. Its machine-agnostic approach brings legacy and modern equipment into the same production environment, with installation in up to 90 minutes.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Real Manufacturing Environments",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix works across diverse manufacturing environments, where different machines, processes, production requirements, and operational challenges coexist.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Discrete Manufacturing",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Machinery & Heavy Equipment",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From the Shop Floor to Management",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides the people responsible for running, planning, and managing manufacturing operations with a shared view of production reality.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The path to Physical AI starts with the production environment itself. By connecting machines and capturing real production data and context, Quantiix provides real-time OEE today, while building the foundation for AI models to learn the factory’s machines, processes, products, and operating patterns.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, Clean, Accurate Data. Built for the Factory You Already Have.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect legacy and modern equipment, regardless of age, manufacturer, or type.",
+    "url": "https://www.quantiix.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase factory utilization and productivity with your existing resources. Reduce operating costs by identifying bottlenecks with machine monitoring.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy consumption reduced by preventing idle machine periods. Machines are either operating and manufacturing parts or turned off.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace & Defense (A&D)",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Real Manufacturing",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix works across diverse manufacturing environments, where different machines, processes, production requirements, and operational challenges coexist.",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Discrete Manufacturing",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Machinery & Heavy Equipment",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "From the Shop Floor to Management",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides the people responsible for running, planning, and managing manufacturing operations with a shared view of production reality.",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect equipment from any manufacturer, generation, or automation system without replacing existing infrastructure.",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The path to Physical AI starts with the production environment itself. By connecting machines and capturing real production data and context, Quantiix provides real-time OEE today, while building the foundation for AI models to learn the factory’s machines, processes, products, and operating patterns.",
+    "url": "https://www.quantiix.ai/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Machine Monitoring & OEE — Quantiix",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In automotive, pace is everything. A few seconds lost each cycle become lost units by the end of a shift, and one underperforming bottleneck holds back the whole line.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "For automotive plants, the next step is earlier warnings of drift and potential machine failures that could stop the line, predictive maintenance, and production planning based on how your lines actually run.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Why do small production losses have such a significant impact on automotive throughput?",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive production depends on consistent pace and repeatability. Recurring micro-stops, idle periods, and performance losses can accumulate across a shift and reduce throughput. Quantiix captures actual machine activity, helping production teams identify where productive time is being lost.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantiix provides machine-level availability and performance data across production, helping manufacturers identify where losses are occurring and which assets are affecting production throughput.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Quantiix connect machines from different manufacturers and generations?",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Quantiix uses non-invasive current and acoustic sensing and does not require PLC integration, allowing legacy and modern machines from different manufacturers and control environments to contribute to the same production data layer.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What role could Physical AI play in automotive manufacturing?",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As predictive capabilities develop, manufacturers will be able to identify potential quality issues and machine failures earlier, supporting predictive maintenance and more advanced production planning based on real production data.",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discrete Manufacturing",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Machinery & Heavy Equipment",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discrete Manufacturing Machine Monitoring — Quantiix",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discrete Manufacturing",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In discrete manufacturing, different jobs bring different machines, setups, cycle times, and routings. Jobs start late, run long, or wait between operations, and the plan doesn't always reflect what happens on the shop floor. Quantiix shows you what is actually happening, so you can act on facts instead of averages.",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Different manufacturers, generations, and levels of automation. All on one production floor.",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "For discrete manufacturers running constantly changing jobs, the next step is moving from seeing problems to predicting them: earlier warnings of potential quality issues and machine failures, predictive maintenance, and planning based on how your plant actually runs.",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Where is unused production capacity hiding on the shop floor?",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Capacity can be lost through machine downtime, idle periods, recurring interruptions, waiting time, and performance losses. Quantiix captures actual machine availability and utilization, helping manufacturers understand where productive time is being lost across existing equipment.",
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Real-time monitoring improved the efficiency of the morning and afternoon shifts. The night shift, carried on by temporary, less experienced, and more expensive employees, was eliminated.",
+    "url": "https://www.quantiix.ai/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Quantiix uses non-invasive current and acoustic sensing and does not require PLC integration, allowing legacy and modern machines from different manufacturers and generations to become part of the same production data environment.",
+    "url": "https://www.quantiix.ai/industries/aerospace-defense/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "設備モニタリングとリアルタイム OEE — Quantiix — 設備の信号から 最適化された生産へ Quantiix（旧 3dSignals）は、リアルタイムの設備データと現場のオペレーショナルインテリジェンスによって、製造業の生産性能向上を支えてきた長年の実績を持っています。",
+    "url": "https://www.quantiix.ai/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "設備モニタリングの導入成果と事例 — Quantiix — 既存設備のままで実証された成果をご紹介します。稼働率 30% 向上、400 万ユーロの受注獲得、人件費を年間 70 万ユーロ削減。設備モニタリングの導入事例をご覧ください。",
+    "url": "https://www.quantiix.ai/ja/solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Monitoring Software & Real-Time OEE — Quantiix — Connect any machine in up to 90 minutes with no PLC integration. Real-time production visibility and Physical AI that predicts and optimizes performance.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Monitoring Software & Real-Time OEE — Quantiix — Quantiix connects the physical world of manufacturing with AI, capturing real-time data from any machine, regardless of age, manufacturer, or PLC integration, in up to 90 minutes.",
+    "url": "https://www.quantiix.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "About — Quantiix — Quantiix, formerly 3dSignals, connects to any machine in up to 90 minutes with no PLC integration and delivers real-time OEE, building toward Physical AI.",
+    "url": "https://www.quantiix.ai/ja/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sebastian (@quantiix) / Posts / X quantiix Joined: Jan 24, 2017 2Posts 25Following 3Followers Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/quantiix",
+    "pass": 3
+   },
+   {
+    "quote": "Sebastian (@quantiix) / Posts / X Jan 24, 2017 · quantiix Joined: Jan 24, 2017 2Posts 25Following 3Followers Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/quantiix",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Quantiix - LinkedIn Quantiix, formerly 3dSignals, brings years of proven experience helping manufacturers improve production performance through real-time machine data and operational intelligence. Quantiix connects the physical world of manufacturing with AI, capturing real-time data from any machine, regardless of age, manufacturer, or PLC integration, in up to 90 minutes. It transforms that dat",
+    "url": "https://ca.linkedin.com/company/3dsignals",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.quantiix.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/automotive-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/discrete-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/pharmaceutical-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/aerospace-defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantiix.ai/industries/industrial-machinery-heavy-equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.quantiix.ai/_astro/automotive-manufacturing-hero.CPl1rUA2_ZTGNpx.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.quantiix.ai/_astro/discrete-manufacturing-hero.CNOvpERS_Z1AML4C.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.quantiix.ai/_astro/pharmaceutical-manufacturing-hero.DzB1VHpw_ZD20d8.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.quantiix.ai/_astro/automotive-manufacturing-hero.CPl1rUA2_ZTGNpx.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2604/14/news018.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/ja/company/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuonitumlare.com/ja/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantix.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantix.solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantixgpu.com/local/gpu-server-supplier-suppliers-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quantixscs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.qualys.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/quantixccm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/11074-24",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/quantix/__CEZkN2hwTEPn3EKjfCHCAJSfz4EijNdAOarmPDIXmsQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/quantix-energy-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/quantiix",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/3dsignals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/quantiix",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Quantiix 日本 導入",
+   "results": [
+    "https://www.quantiix.ai/ja/",
+    "https://www.quantiix.ai/ja/solutions",
+    "https://www.itmedia.co.jp/enterprise/articles/2604/14/news018.html",
+    "https://www.nutanix.com/ja/company/customers",
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "https://quantomics.co.jp/",
+    "https://www.wikifx.com/ja/dealer/8705759742.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quantiix 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.quantiix.ai/",
+    "https://www.kuonitumlare.com/ja/about-us",
+    "https://www.quantix.com/",
+    "https://www.quantix.solutions/",
+    "https://www.quantiqpartners.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.toyo-invx.com/company/location/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Quantiix Japan",
+   "results": [
+    "https://www.quantiix.ai/",
+    "https://www.quantiix.ai/ja/about/",
+    "https://www.quantixgpu.com/local/gpu-server-supplier-suppliers-in-japan/",
+    "https://www.quantixscs.com/",
+    "https://jp.linkedin.com/company/quantixscs",
+    "https://www.quantix360.com/",
+    "https://www.quantix.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quantiix manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Quantiix white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.qualys.com/partners",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.equinix.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quantiix founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/quantixccm-revenue",
+    "https://pitchbook.com/profiles/company/11074-24",
+    "https://tracxn.com/d/companies/quantix/__CEZkN2hwTEPn3EKjfCHCAJSfz4EijNdAOarmPDIXmsQ",
+    "https://prospeo.io/c/quantix-energy-revenue",
+    "https://compworth.com/company/quantixscscom",
+    "https://compworth.com/company/quantix",
+    "https://rocketreach.co/quantix-profile_b6c3e127c7933c3a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Quantiix",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/akasakaakino",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/c_c_a/n/n1f46e33e3c60",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Quantiix",
+   "results": [
+    "https://x.com/quantiix",
+    "https://x.com/quantixllc",
+    "https://x.com/quantixto",
+    "https://x.com/quantixnft",
+    "https://x.com/quantixfinance",
+    "https://x.com/01Quantix",
+    "https://x.com/QuantixMarket"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Quantiix",
+   "results": [
+    "https://www.linkedin.com/company/quantixscs",
+    "https://www.linkedin.com/company/quantiix12",
+    "https://ca.linkedin.com/company/3dsignals",
+    "https://in.linkedin.com/company/quantiixx",
+    "https://de.linkedin.com/company/3dsignals",
+    "https://in.linkedin.com/company/quantixnft",
+    "https://ie.linkedin.com/company/quantixccm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Quantiix",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/quantixllc/",
+    "https://www.facebook.com/p/Quantix-61575018006078/",
+    "https://www.facebook.com/groups/quantixworld/",
+    "https://www.facebook.com/QuantixWorld/",
+    "https://www.facebook.com/BlockQuantix/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quantiix note 社長",
+   "results": [
+    "https://www.quantiix.ai/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.quantiix.ai/ja/",
+    "https://www.quantixscs.com/team/nate-gesse/",
+    "https://www.bizjournals.com/houston/news/2026/07/14/quantix-new-ceo-nate-gesse-restructuring.html",
+    "https://www.quantixscs.com/newsroom/quantix-announces-planned-ceo-transition-following-successful-financial-restructuring/",
+    "https://www.bulktransporter.com/fleet-management/article/55417186/quantix-strengthens-capital-structure-appoints-new-board"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quantiix X 投稿",
+   "results": [
+    "https://x.com/quantiix",
+    "https://www.quantiix.ai/",
+    "https://x.com/quantixto",
+    "https://x.com/QuantixPQB",
+    "https://x.com/quantixnft",
+    "https://x.com/QuantixMarket",
+    "https://x.com/quantixfinance"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部18頁・検索12回）"
+ }
+}

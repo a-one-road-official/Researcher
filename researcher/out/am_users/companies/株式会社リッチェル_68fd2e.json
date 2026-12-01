@@ -1,0 +1,1339 @@
+{
+ "name": "株式会社リッチェル",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:11:34.370078+00:00",
+ "official_url": "http://www.richell.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒939-0592　富山県富山市水橋桜木136 電話番号 076-478-2155 　FAX 076-478-5335 お客様相談室：電話番号 076-478-2957 （受付時間：土日、祝日、弊社休日を除く平日9:00～17:00）",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒939-0592 富山県富山市水橋桜木136",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒930-0357 富山県中新川郡上市町正印515",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒330-0802 埼玉県さいたま市大宮区宮町2-25 イーストゲート大宮ビルB館5階",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒532-0004 大阪市淀川区西宮原二丁目1-3 SORA新大阪21 9階",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒816-0912 福岡県大野城市御笠川4丁目11-19 オフィスパレア御笠川VI 1号室",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒939-0546　富山県富山市水橋桜木136",
+    "url": "https://www.richell.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒930-0357 富山県中新川郡上市町正印515",
+    "url": "https://www.richell.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒939-0592　富山県富山市水橋桜木136",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   },
+   {
+    "label": "対面（富山本社",
+    "value": "富山県富山市水橋桜木136）",
+    "url": "https://www.richell.co.jp/recruit/event/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "江本 千之",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　江本 千之",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "308名　（2026年（令和8年）3月31日現在）",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "308名 （2026年（令和8年）3月31日現在）",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "上市工場（富山） 東日本事務所（埼玉） 西日本営業所（大阪） 福岡営業所（福岡）",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "ハウスウェア用品、ペット用品、ベビー用品、ライフケア用品、ガーデン用品、環境用品、エクステリア用品の企画製造販売",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "利其尔（上海） 華宇實業有限公司（香港） Richell U.S.A., Inc.（テキサス州グランドプレーリー） Richell Korea Corporation（ソウル市） 他",
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ベビー用品「ベビーチェア ポージー」製品回収のご案内",
+    "url": "https://www.richell.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "香港に合弁会社「華宇塑膠製品有限公司」設立",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "リッチェル製品が、",
+    "url": "https://www.richell.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1998年よりリサイクル工場の稼働を始め、製品の成形工程で発生する調整品や不良品、スプール、ランナーを、押し出し機でペレット状のリサイクル材に再生し、園芸用プランター等の生産に活用しております",
+    "url": "https://www.richell.co.jp/company/sdgs/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品情報 アーカイブ - リッチェル【公式】",
+    "url": "https://www.richell.co.jp/news/newitem/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関する重要なお知らせ アーカイブ - リッチェル【公式】",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "平素より弊社製品をご愛用いただき、誠にありがとうございます",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "平素はリッチェル製品をご愛用くださいまして、誠にありがとうございます",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品「階段の上でも使える木のバリアフリーゲート」を取付する際、以下についてご注意ください",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品「階段の上でも使える木のバリアフリーゲー…",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "ベビー用品「ベビーチェア ポージー」製品回収のご案内",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "重大現象であり、万一の事故の発生を防ぐため、本製品につき…",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "ベビー用品「バランスはぐくむ ぴょんぴょんクッション」製品回収のご案内",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "ライフケア用品「アルキュート UL」のお詫びと製品交換のご案内",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "ベビー用品「すり鉢セット」の製品交換のご案内",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "この度、平成23年6月から販売していますリッチェル製「すり鉢セット」において、主に信越、北陸地区で販売した一部の製品の「すり鉢」に関し、本来ならばポリプロピレン製のものを入れるべきところを誤…",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "この度、平成23年6月から販売していますリッチェル製「すり鉢セット」において、主に信越、北陸地区で販売した一部の製品の「…",
+    "url": "https://www.richell.co.jp/news/important/",
+    "pass": 1
+   },
+   {
+    "quote": "自分の設計した製品が世の中の人の生活を豊かに出来たときにやりがいを感じます",
+    "url": "https://www.richell.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ベビー用品「ベビーチェア ポージー」製品回収のご案内 - リッチェル【公式】",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "ベビー用品「ベビーチェア ポージー」製品回収のご案内",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "重大現象であり、万一の事故の発生を防ぐため、本製品につきまして製品の回収をお願いすることといたしました",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "該当製品をご使用のお客様は、下記「WEB受付フォーム」からご連絡いただきますようお願いいたします",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社にて製品の到着を確認後、銀行口座振込にてメーカー小売価格をご返金させていただきます",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "１．対象製品",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "２．対象製品の確認方法",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "「メーカー名」「製造ロット番号」「製品名」をご確認ください",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "①WEB受付フォームからお名前や製品回収日時などをご記入いただきます",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "②製品回収日時に回収業者（佐川急便）が箱とテープを持って伺います",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "その場で箱を組み立てて、製品を箱に入れてください",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "③当社にてご送付いただいた製品を確認します",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "④到着から2～3週間後、ご指定の口座に製品の代金（18,700円または15,400円）をお振込みいたします",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品の取扱説明書・図面を提供しています",
+    "url": "https://www.richell.co.jp/manual",
+    "pass": 1
+   },
+   {
+    "quote": "製品ご使用時や、ご購入の検討時にご活用ください",
+    "url": "https://www.richell.co.jp/manual",
+    "pass": 1
+   },
+   {
+    "quote": "なお、当社が発売したすべての製品の取扱説明書・図面を掲載しているわけではありません",
+    "url": "https://www.richell.co.jp/manual",
+    "pass": 1
+   },
+   {
+    "quote": "自分の設計した製品が世の中の人の生活を豊かに出来たときにやりがいを感じます",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCADソフトを使用し、製品の形を作り込んでいきます",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザのニーズに応えるための機能を考え、構造を検討、3DCADソフトを使用して、製品の形を作りこんでいきます",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "人の役に立つ製品のものづくりに関わりたいと考えていたからです",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "世の中の人の役に立つ製品のものづくりに関わりたいと考えていたことが一番の決め手です",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "また、就職活動を行っていた時に、リッチェル製品を使っている人が身近にいたことで、この会社を知りました",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品のコンセプト立案、既存製品の改良",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面検討、金型の仕様検討",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作、試作品の品質検査",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形作業、製品加工、検査、梱包、運搬作業",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "※製品仕様、梱包仕様、色、及び価格は予告なく変更することがあります",
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2026/11/%E5%90%B8%E3%81%9B%E3%81%A4%E3%83%A9%E3%83%9C-%E3%81%8A%E3%81%97%E3%82%83%E3%81%B6%E3%82%8A2610-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "購入時にはSGマーク（製品安全協会が認証する安全基準）が付いているかどうかも、ひとつの目安になります",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "滑り止めの有無や耐荷重も、製品ごとの説明書で必ず確認してください",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "A. 製品によって異なりますが、目安は新生児〜6ヶ月頃までの短期タイプと、1歳〜4歳頃まで使える長期タイプに分かれます",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "富山県富山市にて「シルバー樹脂工業所」を創業",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "法人に改組し、「シルバー樹脂工業株式会社」設立",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "又、マシニングセンターでの樹脂切削試作品を短納期でご用意できます",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "材質/飽和ポリエステル樹脂、",
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2026/11/%E5%90%B8%E3%81%9B%E3%81%A4%E3%83%A9%E3%83%9C-%E3%81%8A%E3%81%97%E3%82%83%E3%81%B6%E3%82%8A2610-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質/ポリプロピレン、シリコーンゴム",
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2026/11/%E5%90%B8%E3%81%9B%E3%81%A4%E3%83%A9%E3%83%9C-%E3%81%8A%E3%81%97%E3%82%83%E3%81%B6%E3%82%8A2610-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "リッチェルのベビーサークルは樹脂製で比較的軽量なため、掃除や模様替えの際に動かしやすいといわれています",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル ベビーサークルのパネルは、樹脂素材で軽いとはいえ、",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "製造国や材質が明確に示されていることは、品質を重視する家庭にとって判断しやすいポイントです",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "ポリプロピレンなどの樹脂素材が使われており、落としても割れにくいつくりです",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型工場 （ISO9001取得）",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、創業から培ってきた設計・加工の技術を生かし、医療機器分野にも展開しています",
+    "url": "https://www.richell.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型事業部の前身豊田精工は昭和38年（1963年）に創業しました",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "ペット、ベビー、ハウスウェア、ガーデン、ライフケアまで全てのライフスタイルで使われるプラスチック金型の設計・製作を行っております",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は年間で製作する新型は50～60型で、これまでの製作金型は約4,000型にのぼります",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の無い古い金型でも修理・改造を行っております",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面検討、金型の仕様検討",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ホーチミン市に「Richell Vietnam Co.,Ltd」設立",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "バクザン省に「Richell U Kwong Plastics Vietnam Co.,Ltd」設立",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "Richell Vietnam Co., Ltd.",
+    "url": "https://www.richell.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "Richell U Kwong Plastics Vietnam Co., Ltd.",
+    "url": "https://www.richell.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "CN-02-06,CＮ-02-07,Van Trung Industrial Park, Nenh Ward, Bac Ninh City, Vietnam.",
+    "url": "https://www.richell.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "KanagataMailBox@richell.jp",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "{@ member.last_name @}",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "{@ member.first_name @}",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "{@ member.last_name @} {@ member.first_name @} 様こんにちは",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトはAmazonアソシエイトに参加しています",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "【Amazon】リッチェル ふかふかベビーバスKを今すぐチェック！",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、楽天市場とAmazonの両方で購入できる代表的な3ブランド「リッチェル」「ストッケ」「スキップホップ」を取り上げ、それぞれの特徴や口コミをまとめました",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれの特徴を踏まえ、ご家庭の使い方に合った一台を楽天市場・Amazonで比較しながら選んでみてください",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトはAmazonアソシエイトに参加しています",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "楽天やAmazonのレビュー、実際に1年以上使っている方の体験談を中心に、悪い評判と良い評判の傾向を整理しています",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "又、マシニングセンターでの樹脂切削試作品を短納期でご用意できます",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作・評価を繰り返すことで、より良い形になるようにしていきます",
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作、試作品の品質検査",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "KanagataMailBox@richell.jp",
+    "url": "https://www.richell.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "※受付時に自動返信メールが届きますが、以降のご連絡を差し上げることはございません",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたは電話（076-478-2957）にてご連絡させていただきます",
+    "url": "https://www.richell.co.jp/news/9145/",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはメールでご連絡後、書面にて通知いたします",
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "pass": 1
+   },
+   {
+    "quote": "ショップ お問い合わせ | リッチェル公式ウェブショップ",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力アドレスに、確認メールをお送りしますのでご確認ください",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルからのメールは「@richell.jp」ドメインとなります",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "確認メールが、迷惑メールやごみ箱フォルダに入る場合があります",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご注文に関するお問い合わせには、必ず「ご注文番号」をご記入ください",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "商品に関するお問い合わせ（使い方、仕様、不具合など）はこちら",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの商品名、あるいは用品名",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "※注文後の方は下記のお問い合わせ内容欄に注文番号をご記入ください",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社リッチェル — 日本のプラスチック製品の製造・販売メーカーリッチェルのHPです。「豊かさ」を感じてもらう商品を提供しています。",
+    "url": "https://www.richell.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 - リッチェル【公式】 — ニュース 新製品情報 プレスリリース お知らせ 受賞歴 製品に関する重要なお知らせ 関連サイト リッチェルLIFE+ 特設サイト一覧 公式ウェブショップ べびちぇる くらしひろば 採用情報 Global Richell USA Richell Korea Richell SHANGHAI Richell Vietnam Richell Thailand Richell Taipei ...",
+    "url": "https://www.richell.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ペット用品 - リッチェル公式ウェブショップ — リッチェルウェブショップ限定 ES しつけ用ステップメッシュ ワイド アイボリー リッチェルウェブショップ限定 ES しつけ用ステップメッシュ レギュラー アイボリー リッチェルウェブショップ限定 ES ペット用 サークル・ゲート固定ネジ（短）4本セット",
+    "url": "https://www.richell-shop.jp/c/pet",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル - Wikipedia — リッチェルが35年ぶりロゴ刷新 （北日本新聞Webun、2022年7月2日） 『北日本新聞』2023年4月12日付10面全面広告『Richell 本社R&Dセンター 本日竣工』より。",
+    "url": "https://ja.wikipedia.org/wiki/リッチェル",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - リッチェル【公式】会社情報 - リッチェル【公式】リッチェル - Wikipedia株式会社リッチェル - 会社概要(株)リッチェルの新卒採用・会社概要 | マイナビ2027(株)リッチェルの会社概要 | マイナビ2028株式会社リッチェルの魅力・事業 | 企業検索 | 富山県公式 就活ライン... — 株式会社リッチェルの会社概要、沿革、事業内容、事業所についてご覧いただけます。 リッチェルLIFE+ 特設サイト一覧 公式ウェブショップ べびちぇる くらしひろば 採用情報 Global Richell USA Richell Korea Richell SHANGHAI Richell Vietnam Richell Thailand Richell Taipei 関係会社 リッチェル物流 ライブリード OFFICIAL BABY リッチェルが35年ぶりロゴ刷新 （北日本新",
+    "url": "https://www.richell.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - リッチェル【公式】 — リッチェルLIFE+ 特設サイト一覧 公式ウェブショップ べびちぇる くらしひろば 採用情報 Global Richell USA Richell Korea Richell SHANGHAI Richell Vietnam Richell Thailand Richell Taipei 関係会社 リッチェル物流 ライブリード OFFICIAL BABY",
+    "url": "https://www.richell.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リッチェル - 会社概要 — 株式会社リッチェルの製品・技術・サービス 日本国内では富山県富山市水橋（本社）と富山県中新川郡上市町（上市工場）の2生産拠点を持ち本社工場では家庭用品、園芸用品、ベビー用品、ペット用品、ライフケア用品、環境用品などを製造しております。",
+    "url": "https://www.atengineer.com/pr/richell_micro/company",
+    "pass": 3
+   },
+   {
+    "quote": "(株)リッチェルの新卒採用・会社概要 | マイナビ2027(株)リッチェルの会社概要 | マイナビ2028株式会社リッチェルの魅力・事業 | 企業検索 | 富山県公式 就活ライン... — (株)リッチェルの会社概要ページです。マイナビ2027は、(株)リッチェルの採用情報や企業情報で、就職活動をサポートします。 1 day ago · (株)リッチェルの会社概要ページです。マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。 May 7, 2026 · 株式会社リッチェルの事業内容や働く魅力、就活に向けたメッセージなど、動画や画像でわかりやすく企業の特徴をご紹介 ...",
+    "url": "https://job.mynavi.jp/27/pc/search/corp99921/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ショップ お問い合わせ | リッチェル公式ウェブショップ — 注文に関するお問い合わせ ご入力アドレスに、確認メールをお送りしますのでご確認ください。 リッチェルからのメールは「@richell.jp」ドメインとなります。 受信できるように設定をお願いいたします。",
+    "url": "https://www.richell-shop.jp/f/contact",
+    "pass": 3
+   },
+   {
+    "quote": "法人のお客様向け お問い合わせ ... - richell.co.jp — 法人のお客様向け お問い合わせフォーム ご入力アドレスに、確認メールをお送りしますのでご確認ください。 リッチェルからのメールは「@richell.jp」ドメインとなります。 受信できるように設定をお願いいたします。",
+    "url": "https://www.richell.co.jp/form/business/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "金型事業部 お問い合わせフォーム - richell.co.jp — 金型事業部 お問い合わせフォーム ご入力アドレスに、確認メールをお送りしますのでご確認ください。 リッチェルからのメールは「@richell.jp」ドメインとなります。 受信できるように設定をお願いいたします。",
+    "url": "https://www.richell.co.jp/form/metal/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リッチェル - お問い合わせ — 株式会社リッチェル ＠engineerへのメンバー登録はお済みですか？ ＠engineerは、\"ものづくり\"に特化したポータル＆メンバー交流サイトです。 メンバー同士の意見交換や情報共有を可能にし、未来を担うソリューションサービスを提供しております。 ＠engineerにログインしておくと、あなた様のご ...",
+    "url": "https://www.atengineer.com/pr/richell_micro/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 確認 - richell-logistics.jp — 株式会社リッチェル物流 〒939-0546 富山県富山市水橋桜木136 TEL 076-478-2920 Google Map",
+    "url": "https://richell-logistics.jp/mail.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "リッチェル ベビー サークルの口コミを徹底調査！実際に使った人の評... Mar 2, 2026 · リッチェル ベビーサークルの悪い口コミ・評判傾向まとめ ①フローリングでズレやすい ②扉の開閉が固いと感じる場合がある ③設置スペースを取る リッチェル ベビーサークルの良い口コミ・評判傾向まとめ ①組み立てが簡単 ②デザインが部屋になじむ ③サークルとパーテーションの2WAYで ...",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】リッチェル「ふかふかベビーバス」は本当に神？後悔した？... 【口コミ】リッチェル「ふかふかベビーバス」は本当に神？後悔した？リアルな評判と耐久性を徹底レビュー！ でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成 2025年7月2日 22:36",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】ベビーバス・沐浴グッズ徹底比較｜リッチェル・ストッ... Aug 31, 2026 · この記事では、楽天市場とAmazonの両方で購入できる代表的な3ブランド「リッチェル」「ストッケ」「スキップホップ」を取り上げ、それぞれの特徴や口コミをまとめました。 価格は変動するため、最新情報は各ECサイトでご確認ください。 ブランド比較表",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルのストローマグの口コミを徹底調査！実際に使った人の評判... Jul 18, 2026 · リッチェルのストローマグの3つのデメリット 口コミとは別に、仕様の面で知っておきたい点をまとめました。 ①対象月齢の目安がある ストロータイプは生後7カ月頃から、コップタイプは6カ月頃からが目安と案内されています。",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "リッチェル ベビー サークルの口コミを徹底調査！実際に使った人の評判傾向まとめ！｜モノログ（monolog）｜調べてスッキリ",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル ベビー サークルの口コミを徹底調査！実際に使った人の評判傾向まとめ！",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "モノログ（monolog）｜調べてスッキリ",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事には広告リンク（PR）を含みます。当サイトはAmazonアソシエイトに参加しています。",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、リッチェル ベビーサークルの口コミを調査した結果をまとめました。",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "結論からお伝えすると、リッチェル ベビーサークルは",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "「工具不要で組み立てやすい点」と「サークル・パーテーションの2WAYで長く使える点」に満足",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、「フローリングではズレやすい」「設置スペースを取る」「価格がやや高め」といった点は事前に確認しておきたいポイントです。",
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】リッチェル「ふかふかベビーバス」は本当に神？後悔した？リアルな評判と耐久性を徹底レビュー！｜でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】リッチェル「ふかふかベビーバス」は本当に神？後悔した？リアルな評判と耐久性を徹底レビュー！",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "初めての赤ちゃんの沐浴、想像するだけでドキドキしますよね。",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "「ちゃんと支えられるかな…」「滑って落としたらどうしよう…」",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "そんな新米ママ・パパの不安を、ふかふかのクッションで優しく包み込んでくれるのが、大定番の**",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "「たまひよ赤ちゃんグッズ大賞」の常連で、多くの産院や先輩ママ・パパから絶大な信頼を得ているこの商品。",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その一方で「すぐに穴が空いた」「正直使いにくい」といった厳しい声も…。",
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】ベビーバス・沐浴グッズ徹底比較｜リッチェル・ストッケ・スキップホップの口コミをチェック｜ユウ",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】ベビーバス・沐浴グッズ徹底比較｜リッチェル・ストッケ・スキップホップの口コミをチェック",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "＊この記事はアフィリエイト広告を含みます。",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "新生児のお世話が始まると、最初にぶつかる悩みのひとつが「沐浴」です。首がすわらない赤ちゃんを片手で支えながら洗うのは思った以上に緊張するもの。そこで頼りになるのがベビーバスです。とはいえ種類が多く、素材や形状もさまざまで、どれを選べばいいのか迷ってしまう方も多いはず。",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、楽天市場とAmazonの両方で購入できる代表的な3ブランド「リッチェル」「ストッケ」「スキップホップ」を取り上げ、それぞれの特徴や口コミをまとめました。価格は変動するため、最新情報は各ECサイトでご確認ください。",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル｜安定感とコストパフォーマンスが魅力",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルのベビーバスは、底面にクッション性のある素材を使った「ふかふか」設計が特徴です。新生児のやわらかい体をやさしく支えてくれるので、初めての沐浴でも安心感があります。腰への負担を減らせる高さに置けるタイプが多く、シンクでも浴室でも使いやすいのもポイント。価格が手頃で、初めてのベビーバス選びに選ばれやすいブランドです。",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "コンパクトに折りたためるため収納場所を取らず、里帰りや帰省時の持ち運びにも便利です。一方で、ビニールやプラスチック素材のため、お湯を入れた後の移動はしにくいという声も。設置場所を先に決めてから給水するのがコツです。長く使える多機能タイプもあり、新生児期から1歳頃まで形を変えて活用できます。",
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルのストローマグの口コミを徹底調査！実際に使った人の評判傾向まとめ！｜モノログ（monolog）｜調べてスッキリ",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルのストローマグの口コミを徹底調査！実際に使った人の評判傾向まとめ！",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "モノログ（monolog）｜調べてスッキリ",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事には広告リンク（PR）を含みます。当サイトはAmazonアソシエイトに参加しています。",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、リッチェルのストローマグの口コミについて調査した結果をまとめました。",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "「パーツが少なくて洗いやすい」「漏れにくい」「中身が見えて残量が分かる」",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "「蓋が開いてしまって漏れた」「取っ手が邪魔になることがある」",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   },
+   {
+    "quote": "ストローマグは毎日洗うものだからこそ、洗いやすさと漏れにくさのどちらを優先するかで迷いますよね。",
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "リッチェル (@richell_jp) / X 株式会社リッチェルはプラスチック製品を主にした総合メーカーです。家庭用品・ペット用品・ベビー用品・園芸用品・介護用品などを企画・開発・製造しています。",
+    "url": "https://x.com/richell_jp",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルベビー (@Richell_baby) / Posts / X リッチェルベビー (@Richell_baby) - Posts - 株式会社リッチェルはプラスチック製品を主にした総合メーカーです。毎日の暮らしを彩る製品の企画・開発・製造を通して、赤ちゃんのすこやかな成長を願う家族を応援します。 | X (formerly Twitter)",
+    "url": "https://x.com/Richell_baby",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェルベビー (@Richell_baby) / Posts / X Feb 19, 2010 · リッチェルのトライマグシリーズが 新たなデザインになってリニューアル発売🤍 発売を記念してストローマグのモニターをしてくださる方を大募集！ 抽選で25名様に当たるチャンス🎁 応募方法・詳細はInstagramのキャンペーン投稿をチェック！",
+    "url": "https://x.com/Richell_baby",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "リッチェル | Toyama-shi Toyama - Facebookリッチェル - こんにちは、リッチェル公式アカウントです ... | Faceb...Richell TW 利其爾 - Facebookリッチェル ベビー - FacebookRichelle gadget - Facebookリッチェル Reels | FacebookRichell Thailand - Facebook リッチェル, Toyama-shi. 443 followers · 2 talking about this · 142 were here. 「良い商品をつくろう」、デザインや品質・使い勝手の良い「お客様に喜 Aug 4, 2022 · こんにちは、リッチェル公式アカウントです この度、「ベビー」「ガーデン」「ハウスウェア」「ペット」に関するお役立ち情報をお届けする『リッチェルLife+』をオ",
+    "url": "https://www.facebook.com/richell.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル - こんにちは、リッチェル公式アカウントです ... | Faceb... Aug 4, 2022 · こんにちは、リッチェル公式アカウントです この度、「ベビー」「ガーデン」「ハウスウェア」「ペット」に関するお役立ち情報をお届けする『リッチェルLife+』をオープンしました これから、リッチェルの商品に関する情報やみなさんの暮らしのヒントになるような情報を発信していきます ...",
+    "url": "https://www.facebook.com/richell.jp/posts/こんにちはリッチェル公式アカウントですこの度ベビーガーデンハウスウェアペットに関するお役立ち情報をお届けするリッチェルlifeをオープンしましたこれからリッチェ/5360867907314195/",
+    "pass": 3
+   },
+   {
+    "quote": "Richell TW 利其爾 - Facebookリッチェル ベビー - FacebookRichelle gadget - Facebookリッチェル Reels | FacebookRichell Thailand - Facebook Richell TW 利其爾. 5,619 followers · 631 talking about this. 來自日本富山縣的利其爾，自 1960 年設立開始，持續著眼於日常生活中的各種情境，除了在嬰幼兒領域獲得許多家長肯定之外，也以日本品牌獨有的細膩心思與企劃力展開寵物用品、家庭用品等不同領域。 Jul 6, 2026 · \\リッチェルベビーがムーミンベビーとコラボ😍／ リッチェルベビー用品がムーミンベビーとコラボしま す🥳🥳 今回はムーミンベビー×リッチェルベビーの商品の一 部をご紹介します ①ムーミンベビー PPSU哺乳びん 160mL/2",
+    "url": "https://www.facebook.com/Richelltw/",
+    "pass": 3
+   },
+   {
+    "quote": "リッチェル ベビー - FacebookRichelle gadget - Facebookリッチェル Reels | FacebookRichell Thailand - Facebook Jul 6, 2026 · \\リッチェルベビーがムーミンベビーとコラボ😍／ リッチェルベビー用品がムーミンベビーとコラボしま す🥳🥳 今回はムーミンベビー×リッチェルベビーの商品の一 部をご紹介します ①ムーミンベビー PPSU哺乳びん 160mL/240mL 「赤ちゃんのペースで飲める ... 5 days ago · Richelle gadget, San Juan. 386,691 followers · 1,630 talking about this. 100 percent legit and trusted Stall#-XB-04 2nd Floor Greenhills shopp",
+    "url": "https://www.facebook.com/richell.baby/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.richell.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/health-and-productivity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/sdgs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/company/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/gardening/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/pet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/baby/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/lifecare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/house/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/products/pro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/news/newitem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/news/important/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/news/9145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/news/12607/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/manual",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/event/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/new-graduate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/mid-career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/interview/interview-529/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/new-graduate/job-information-2027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2026/11/%E5%90%B8%E3%81%9B%E3%81%A4%E3%83%A9%E3%83%9C-%E3%81%8A%E3%81%97%E3%82%83%E3%81%B6%E3%82%8A2610-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/about/logo-region.svg?20220411",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2023/05/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81_20230508_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2024/09/health-and-productivity-top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/company/sdgs-eng/sdgs-12.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/uploads/2022/03/m_product-top-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/wp/wp-content/uploads/2025/12/title_img_04-scaled.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/recruit/wp/wp-content/uploads/2025/12/icon_img_04-150x150.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/top/banner_productsite.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/top/company_image_2023.jpg?202305",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/top/plastic.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.richell.co.jp/corp/wp-content/themes/RichellTheme_ver2025/images/top/recruit.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%83%E3%83%81%E3%82%A7%E3%83%AB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.richell-shop.jp/f/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mono_search/n/nfeb32a894504",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_tucan2717/n/n918e81277904",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mono_search/n/n4e23e06794d1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/richell_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Richell_baby",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/richell.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/richell.jp/posts/こんにちはリッチェル公式アカウントですこの度ベビーガーデンハウスウェアペットに関するお役立ち情報をお届けするリッチェルlifeをオープンしましたこれからリッチェ/5360867907314195/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Richelltw/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/richell.baby/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/richell_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Richell_baby",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "リッチェル 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.richell.co.jp/",
+    "https://www.richell.co.jp/products/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.trust-gr.com/business-special/fill/service/",
+    "https://www.richell-shop.jp/c/pet",
+    "https://www.riken-spring.com/product/prototype/",
+    "https://www.richell-shop.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リッチェル 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/リッチェル",
+    "https://www.richell.co.jp/company/outline/",
+    "https://www.richell.co.jp/company/",
+    "https://www.atengineer.com/pr/richell_micro/company",
+    "https://job.mynavi.jp/27/pc/search/corp99921/outline.html",
+    "https://job.mynavi.jp/28/pc/search/corp99921/outline.html",
+    "https://shukatsu-line.pref.toyama.lg.jp/corporation/1451/charm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リッチェル お問い合わせ メール",
+   "results": [
+    "https://www.richell-shop.jp/f/contact",
+    "https://www.richell.co.jp/form/business/contact.php",
+    "https://www.richell.co.jp/form/metal/contact.php",
+    "https://www.atengineer.com/pr/richell_micro/inquiry",
+    "https://richell-logistics.jp/mail.php",
+    "https://www.richell-shop.jp/f/guide",
+    "http://richell-logistics.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com リッチェル",
+   "results": [
+    "https://note.com/mono_search/n/nfeb32a894504",
+    "https://note.com/calm_tucan2717/n/n918e81277904",
+    "https://note.com/hearty_sloth1708/n/nd09500817d5d",
+    "https://note.com/mono_search/n/n4e23e06794d1",
+    "https://note.com/mono_search/n/n1c0efe206796",
+    "https://note.com/calm_tucan2717/n/n9cdbfeac69b8",
+    "https://note.com/calm_tucan2717/n/n9753fd74f1fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com リッチェル",
+   "results": [
+    "https://x.com/richell_jp",
+    "https://x.com/Richell_baby",
+    "https://x.com/richellusa",
+    "https://x.com/RichillOfficial",
+    "https://x.com/RICHELLERYAN/status/2024211841489285499",
+    "https://x.com/RichelleRyan",
+    "https://x.com/recherche_12"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com リッチェル",
+   "results": [
+    "https://www.linkedin.com/company/richell-corporation",
+    "https://www.linkedin.com/in/richelldizon",
+    "https://uk.linkedin.com/in/martinrichell",
+    "https://ph.linkedin.com/in/richell-valdez-9364b6257",
+    "https://ph.linkedin.com/in/richell-liguid-bab072373",
+    "https://ca.linkedin.com/in/richell-fajardo-a4b7ab21",
+    "https://uk.linkedin.com/in/richell-sanchez"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com リッチェル",
+   "results": [
+    "https://www.facebook.com/richell.jp/",
+    "https://www.facebook.com/richell.jp/posts/こんにちはリッチェル公式アカウントですこの度ベビーガーデンハウスウェアペットに関するお役立ち情報をお届けするリッチェルlifeをオープンしましたこれからリッチェ/5360867907314195/",
+    "https://www.facebook.com/Richelltw/",
+    "https://www.facebook.com/richell.baby/",
+    "https://www.facebook.com/richell.jp/reels_tab/",
+    "https://www.facebook.com/p/Richelle-gadget-100063787764547/",
+    "https://www.facebook.com/richell.thailand/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リッチェル note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/江本千之",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.richell.co.jp/company/message/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.richell.co.jp/news/8438/",
+    "https://www.wikiwand.com/ja/江本千之",
+    "https://ja.wikid.org/江本千之"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リッチェル X 投稿",
+   "results": [
+    "https://x.com/richell_jp",
+    "https://x.com/Richell_baby",
+    "https://www.richell-community.jp/",
+    "https://www.richell.co.jp/",
+    "https://www.instagram.com/richell_official_jp/",
+    "https://www.richell-community.jp/announcements/l1e6mz49idiqtpxi",
+    "https://www.richell-shop.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部15頁・検索9回）"
+ }
+}

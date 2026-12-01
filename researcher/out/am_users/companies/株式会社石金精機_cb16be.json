@@ -1,0 +1,1089 @@
+{
+ "name": "株式会社石金精機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:09:56.292708+00:00",
+ "official_url": "http://www.ishigane-fas.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒939-8032 富山県富山市流杉255（富山市第二機械工業センター内）",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒939-8032 富山県富山市流杉255",
+    "url": "https://www.atengineer.com/pr/ishigane-fas/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　清水克洋",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長　清水 哲",
+    "url": "https://www.atengineer.com/pr/ishigane-fas/company",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "9億5100万円(2025年9月期実績）",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "男子67名　女子15名　計82名（2025年9月現在） （平均年齢41.7歳）",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工作機械、半導体装置、HDD組立装置、省力機械等の精密機械部品の設計・製作、 自動車部品等の試作、医療関連・航空機関連部品の製作",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社　エフ・エーサービス",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "（株）不二越、（株）KOKUSAI ELECTRIC、中村留精密工業（株）、（株）西田機械工作所、(株）アイシン福井、（株）松浦機械製作所、（株）スギノマシン、（株）アビリカ、コマツNTC（株）、ＹＫＫ（株）、田中精密工業（株）、　川崎重工業（株）、旭金属工業（株）",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車から医療、航空事業における試作品から冶具の製作等まで、",
+    "url": "https://www.ishigane-fas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット生産にて幅広い分野の加工を承っております",
+    "url": "https://www.ishigane-fas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の試作、医療関連・航空機関連部品の製作",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "ハイブリッド車用のプライマリーシャフトの試作品を製作、納入",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "そして今、100周年という大きな節目に向かう原動力とすべく、これまで培ってきた技術と企業理念である「創意工夫」を強みに、新たに航空機、医薬機器、設計・製作、試作品の4事業を第3次創業の柱として掲げ邁進しています",
+    "url": "https://www.ishigane-fas.co.jp/division",
+    "pass": 1
+   },
+   {
+    "quote": "試作品事業部の立ち上げに繋がるなど、ものづくり企業としての意識改革にも大きく役立っています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "試作品事業 | 鉄・非鉄の複合加工なら、石金精機",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその完成品の成果を左右する重要な役割を担っています",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "1個、5個といった小ロットでも発注できること",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、試作用部品は時間と初期費用がかかる量産品の製造工程とは異なり、金属を直接加工する削り出しという工法がとられます",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機では、航空機事業で培った削り出し加工の技術を活かし、要望レベルを上回る精度で試作品製作に取り組んでいます",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "精度と共に試作品製造時に重要となる要素として、「スピード」が挙げられます",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "いち早く製品を完成させ、市場での競争力を上げることも製品開発の大命題であるため、試作品用の部品は短期間で製作・納品できることが重要です",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発では、時に試作用部品の精度が成果に大きな影響を与えることもあるため、要求精度を厳守するための環境整備にも力を入れています",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造は、温度変化のない恒温工場で行います",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "【試作品事業】多品種小ロット生産 石金精機 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機事業で培った削り出し加工の技術を活用！要望レベルを上回る精度で試作品製作に取組みます",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "1個、5個といった小ロットでも発注",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、試作用部品は時間と初期費用がかかる量産品の製造工程とは",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "創業より積み重ねてきた石金精機の技術力で、自動車・工作機械から医療、試作品から冶具の製作等まで、多品種小ロット生産にて幅広い分野の加工を承っております",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車から医療、航空事業における試作品から冶具の製作等まで、",
+    "url": "https://www.ishigane-fas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械、半導体装置、HDD組立装置、省力機械等の精密機械部品の設計・製作、",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の試作、医療関連・航空機関連部品の製作",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "三協アルミ工業（株）等、県内アルミ企業のアルミサッシ用ダイセット金型の製作を始める",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "（株）不二越のツーリング部品・ロボット部品加工を開始",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "新工場を増築し、自動車メーカー向け大型搬送装置の製作を開始",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "日立国際電気（株）他、半導体関連の需要増大に対応するため、マシニングセンタ、NCフライスの増強を行う",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "JIS Q 9100(航空機製品用機械加工部品の製造)認証取得",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "5軸マシニングセンタの専用工場として、第4工場を建設し航空機部品の生産を本格化させる",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "交代制勤務をすることなく生産能力拡大を目指し、第四工場に自立走行型ロボットWH-",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道、富山ICより車で30分です",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機はマイクロメーターなどの測定器具に始まり、工作機械部品や半導体製造装置など、時代のニーズに即し、生み出すものの形を変えながら、研鑽を積んできました",
+    "url": "https://www.ishigane-fas.co.jp/division",
+    "pass": 1
+   },
+   {
+    "quote": "そして今、100周年という大きな節目に向かう原動力とすべく、これまで培ってきた技術と企業理念である「創意工夫」を強みに、新たに航空機、医薬機器、設計・製作、試作品の4事業を第3次創業の柱として掲げ邁進しています",
+    "url": "https://www.ishigane-fas.co.jp/division",
+    "pass": 1
+   },
+   {
+    "quote": "航空機事業 | 鉄・非鉄の複合加工なら、石金精機",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "「いつか航空機部品を作れる会社にしたい」―",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "第3次創業を掲げた石金精機の今後を担う事業の一つとして立ち上げた航空機の部品製造",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "2008年、これまで培ってきた機械加工技術への揺るぎない自信を胸に、航空機産業での事業活動を開始",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "ほどなく、航空機用アクチュエータに関する部品加工の初受注を獲得しました",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "これらの実績に加え、2013年、以前より準備していた航空宇宙産業における品質マネジメントシステム規格、JISQ9100認証を取得したことで事業は急拡大",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "航空機の需要拡大や20年以上ぶりに大手メーカーで新機の開発が行われるという千載一遇のチャンスにも恵まれ、本格的に航空機事業への参入を果たしました",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "現在では、およそ300品目の航空機部品を製造",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機で加工した部品が、大手航空機メーカーや防衛省向けの機体、人工衛星打ち上げ用ロケットで使われています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品の製造には、高度かつ多様な技術が求められます",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品加工から派生した技術向上への意識は、航空機事業部だけにとどまらず社内に幅広く波及",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品は、万が一、不適合を起こせば、直接人命に影響を及ぼすことにもなりかねないため、品質や精度はもちろん製造方法やその過程も品質保証の対象となります",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機では、ICチップ入り社員証による航空機部品専用工場への入退室管理により情報漏洩防止の対策を講じているほか、常に現状への検討を重ね、より良い品質保証体制の維持・向上に努めています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "2016年4月、航空機部品の共同受注に向け、富山県内の機械加工や表面処理などを行う企業が新組織「ソラトヤマ」を発足しました",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "富山県内にある高い技術力を有する企業で航空機産業のクラスター（集合体）化を図り、各社の得意分野を活かしながら受注の獲得を目指しています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "あるデータによれば、今後20年で航空機を利用する旅客数は現在の2倍と予想されており、新規に必要となる航空機は4万機とも言われています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "既存機の更新需要と合わせるとその数はさらに跳ね上がり、航空機製造業の拡大は疑う余地がありません",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "一方で、LCCの台頭で安価な航空機を求められることが増えており、今後、航空機部品に携わる企業には製造拡大とコスト削減という2つの大きなテーマが突きつけられています",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機では、2014年に5軸マシニングセンタの専用工場を建設し、航空機部品の製造を本格化",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "今後目指すのは、航空機の心臓部であるエンジン部品の加工に携わること",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "他社ではできない加工技術を持った企業となって、航空機業界での更なる飛躍を目指します",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や航空機部品などの製品は、全てこの機械から生まれるためマザーマシンとも呼ばれております",
+    "url": "https://www.ishigane-fas.co.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "ヒントとなったのは、関連する技術を育成して街の中に集約し、地域全体で経済的な発展を遂げた愛知県の自動車産業",
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、石金精機には同じく人命に直結する航空機部品製造で厳しい基準をクリアし、高いニーズに応えてきた実績があります",
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機はこれまで自動車や半導体部品を生産する設備の製造を主事業として技術を磨いてきました",
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機では、自動車製造用の工作機械や生産ラインを立ち上げてきた実績から、医薬品メーカーからの依頼を受け、動かなくなっていたヨーロッパ製の医薬品製造機器6台のオーバーホールを行い、再び稼働させた経験があります",
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその完成品の成果を左右する重要な役割を担っています",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "石金精機では、航空機事業で培った削り出し加工の技術を活かし、要望レベルを上回る精度で試作品製作に取り組んでいます",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "航空機事業で培った削り出し加工の技術を活用！要望レベルを上回る精度で試作品製作に取組みます",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、航空機事業で培った削り出し加工の技術を活かし要望レベルを",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "創業より積み重ねてきた石金精機の技術力で、自動車・工作機械から医療、試作品から冶具の製作等まで、多品種小ロット生産にて幅広い分野の加工を承っております",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "省力機械、半導体装置、工作機械の精密機械部品等の設計製作",
+    "url": "https://www.atengineer.com/pr/ishigane-fas/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社白井金型 | 富山県小矢部市矢水町５９２番地の１",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社森崎金型 | 富山県射水市作道２８２番地２",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社北越金型 | 富山県小矢部市岡６９５番地の１",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "イワキ金型株式会社 | 富山県魚津市大光寺５番地の３",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社高陵金型製作所 | 富山県高岡市西藤平蔵１４６０番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社金刺金型製作所 | 富山県高岡市福田六家２４番地の８",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高岡金型センター | 富山県高岡市内島１６０番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "相互金型工業株式会社 | 富山県富山市永久町５番１４号",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社広世金型 | 富山県滑川市四ツ屋２６４番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・フラットパネルディスプレイ製造装置製造業",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "株式会社石金精機は、より信頼される製品を提供することによりお客様満足度の向上を図り、また当社の事業活動が社会から信頼され、地球に優しい活動となるべく統合マネジメントシステムを構築し、下記の行動を行う事とする",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "（株）不二越より転造ヘッドの生産移譲を受け、自社製品としてJIMTOF2002",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "JIS Q 9100(航空機製品用機械加工部品の製造)認証取得",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "これは、加工工程によって発注元と受注先とを製品が何度も往復するノコギリ型から、原料の調達から表面処理まで工程管理も含めて1社に任せる、多工程一括型の発注スタイルへの変化に対応するためです",
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や航空機部品などの製品は、全てこの機械から生まれるためマザーマシンとも呼ばれております",
+    "url": "https://www.ishigane-fas.co.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "製品が完成するまでの全工程を間近で見ることができ、どのような加工をすれば次工程がスムーズに進むのかといったフィードバックを実際の作業を通して得られる環境は、職人として成長しようとする意欲を引き出します",
+    "url": "https://www.ishigane-fas.co.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "医薬品は人の健康に直接関わる製品であり、製造には高い精度と細やかな基準が要求されます",
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその完成品の成果を左右する重要な役割を担っています",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発は、メーカーの未来をかけて投資を行うプロジェクトなだけに、部品製造にも高い要望が寄せられます",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "いち早く製品を完成させ、市場での競争力を上げることも製品開発の大命題であるため、試作品用の部品は短期間で製作・納品できることが重要です",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発では、時に試作用部品の精度が成果に大きな影響を与えることもあるため、要求精度を厳守するための環境整備にも力を入れています",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 1
+   },
+   {
+    "quote": "誰でも造れるものでなく、誰にも造れない製品を手かけてみせる",
+    "url": "https://www.ishigane-fas.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や半導体などの製品開発において、試作用部品の製造はその",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発は、メーカーの未来をかけて投資を行うプロジェクトなだけに、",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (14)",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "マイクロメーターや基準ゲージなどの測定器具製作で 培った技術を活かし、常にお客様から求められる材質で、求められる納期で精一杯対応してまいりました",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "これからも常識を超越した技術の確立に挑戦しながら、より難度が高いお客様の要求に応えられるよう 「図面の要求精度が厳しくて…」 「材質が削りにくいから…」 「納期が短いので…」といったお客様の困り事を見つけて、 それを解決させていただくために日々チャレンジしていきます",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "チタンやインコネル、ハステロイといった難削材加工でも高い評価をいただいています",
+    "url": "https://www.ishigane-fas.co.jp/machine",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dモデル/CAM 5軸対応",
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-35V(N)",
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-70V",
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "CDH-3AM",
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "WH-AMR10",
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "鉄・非鉄の複合加工なら、石金精機 — 創業より積み重ねてきた石金精機の技術力で、 工作機械・自動車から医療、航空事業における試作品から冶具の製作等まで、 多品種小ロット生産にて幅広い分野の加工を承っております。",
+    "url": "https://www.ishigane-fas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品事業 | 鉄・非鉄の複合加工なら、石金精機 — 1個、5個といった小ロットでも発注できること。 その他、多種多様な部品を製造することも求められます。 そのため、試作用部品は時間と初期費用がかかる量産品の製造工程とは異なり、金属を直接加工する削り出しという工法がとられます。",
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "pass": 3
+   },
+   {
+    "quote": "【試作品事業】多品種小ロット生産 石金精機 | イプロスものづくり — 創業より積み重ねてきた石金精機の技術力で、自動車・工作機械から医療、試作品から冶具の製作等まで、多品種小ロット生産にて幅広い分野の加工を承っております。 何か困りごとがございましたら、石金精機に是非お気軽にお声かけください。",
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "pass": 3
+   },
+   {
+    "quote": "石金精機の製品・サービス一覧｜イプロスものづくり — Feb 19, 2024 · 創業より積み重ねてきた石金精機の技術力で、自動車・工作機械から医療、試作品から冶具の製作等まで、多品種小ロット生産にて幅広い分野の加工を承っております。 何か困りごとがございましたら、石金精機に是非お気軽にお声かけください。",
+    "url": "https://mono.ipros.com/company/detail/2033399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 鉄・非鉄の複合加工なら、石金精機鉄・非鉄の複合加工なら、石金精機株式会社石金精機 - 会社概要(株)石金精機の新卒採用・会社概要 | マイナビ2027(株)石金精機の会社概要 | マイナビ2028株式会社石金精機 - 製造業界の会社の企業情報 | Baseconnect株式会社石金精機の会社概要・製品情報 | Metoree — 社員満足の向上を図るため、会社と社員が協力しながら作業環境の改善を継続的に日々行う。 当社に関連する法規制と、その他の要求事項を明確にして、これを遵守する。 省資源、省エネ、廃棄物の削減活動などを通じて、汚染防止、予防に取り組む。 創業より積み重ねてきた石金精機の技術力で、 工作機械・自動車から医療、航空事業における試作品から冶具の製作等まで、 多品種小ロット生産にて幅広い分野の加工を承っております。 企業プロフィール 企業名 株式会社石金精機 企業",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社石金精機 - 会社概要 — 企業プロフィール 企業名 株式会社石金精機 企業名かな いしがねせいき 住所 〒939-8032 富山県富山市流杉255 代表者名 代表取締役社長 清水 哲 ホームページ 株式会社石金精機のホームページ",
+    "url": "https://www.atengineer.com/pr/ishigane-fas/company",
+    "pass": 3
+   },
+   {
+    "quote": "(株)石金精機の新卒採用・会社概要 | マイナビ2027(株)石金精機の会社概要 | マイナビ2028株式会社石金精機 - 製造業界の会社の企業情報 | Baseconnect株式会社石金精機の会社概要・製品情報 | Metoree — 4 days ago · 会社紹介記事 若手を中心に、インターンシッププロジェクトを結成しました。 楽しく学びのある体験になるよう活動中です。 職場環境や、新人OJT内容の改善も、同時に行っています。 4 days ago · 最近、航空機部品だけではなく、高度1万メートルを越える成層圏に達する部品の製造も行い始めました。 ついに石金精機の部品も宇宙へと乗り出したのです。 その「ワクワク感」を共有しながら事業を推進していきたいと思っています。 自動車・乗り物業界の会社 自動車部品・カー用品製造業界の会社 医療・福祉業界の会社 医療機器・実験機器メーカー業界",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91764/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)石金精機の会社概要 | マイナビ2028株式会社石金精機 - 製造業界の会社の企業情報 | Baseconnect株式会社石金精機の会社概要・製品情報 | Metoree — 4 days ago · 最近、航空機部品だけではなく、高度1万メートルを越える成層圏に達する部品の製造も行い始めました。 ついに石金精機の部品も宇宙へと乗り出したのです。 その「ワクワク感」を共有しながら事業を推進していきたいと思っています。 自動車・乗り物業界の会社 自動車部品・カー用品製造業界の会社 医療・福祉業界の会社 医療機器・実験機器メーカー業界の会社 機械業界の会社 半導体・半導体関連装置製造業界の会社 株式会社石金精機は1969年に設立された富山県富山市流杉255に本社が所在する会社です。 精密機械加工、機械加工、鏡面加工、インコネル加工、指サック等を取り扱っています。 株式会社石金精機の基本情",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91764/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 石金精機 富山県 富山市 — Jan 8, 2024 · サービスについて 会員サービスについて ホームページ制作 動画制作 メディア・リサーチ事業 メールマガジンの配信停止 NCネットワークについて 企業サイト 会社案内 NCネットワークが目指すもの 採用情報 会社案内 特定商取引に基づく表記 広告掲載 個人 ...",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・非鉄の複合加工なら、石金精機 — 工作機械・自動車から医療、航空事業における試作品から冶具の製作等まで、 多品種小ロット生産にて幅広い分野の加工を承っております。 何か困りごとがございましたら、石金精機に是非お気軽にお声かけください。",
+    "url": "https://www.ishigane-fas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 石金精機 富山県 富山市 — 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 鉄・非鉄の複合加工なら、石金精機 — 石金精機は、超越した技術の確立に挑戦しながら、より難度が高いお客様の要求に応えられるよう、日々チャレンジしています。 ”高付加価値部品の世界トップブランド”を目指して、世界のモノづくりの発展に貢献し続けていきます。",
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社 石金精機 富山県 富山市",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "富山県の主要な生産用機械器具製造業関連企業一覧 Jul 31, 2025 · 株式会社石金精機 | 富山県富山市流杉255番地 TSM株式会社 | 富山県富山市婦中町高日附852番地 株式会社興和電機システム | 富山県富山市町村12番地の2 株式会社森田製作所 | 富山県富山市婦中町添島1062番地1",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "富山県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "富山県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "日本カーボンエンジニアリング株式会社 | 富山県富山市高内１２２番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "北日本興業株式会社 | 富山県高岡市長慶寺７５０番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社バンセイ | 富山県射水市かもめ台１１１番",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Ｄ－Ｆａｃｔｏｒｙ | 富山県下新川郡朝日町泊２６０番地",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "岩城工業株式会社 | 富山県富山市新庄本町２丁目７番４５号",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社アルツー | 富山県富山市下番１１番地１",
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ミニ四駆 TOYAMA CUP (@TOYAMA_CUP) / X G-1GP2025デザインコンテスト優勝は株式会社石金精機さんでした！ ビートル風ボディは5軸マシニングセンタによるアルミ削り出し！ ！ 超薄肉で超軽量！ しかも提灯として稼働します笑 素晴らしい加工技術でした！ おめでとうございます！ ！",
+    "url": "https://x.com/TOYAMA_CUP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "石金雨 - 百度 - 深度学习技术平台部 - 领英石金堯 - 副所長 | LinkedIn日本の石金精機 倒産の求人0件 - LinkedIn 日本（株）小金井精機製作所 | LinkedInDan Vykhopen - Massive | LinkedIn 百度 - 深度学习技术平台部 · IT行业 · 工作经历: 百度 · 教育经历: 北京大学 · 地点: 北京市 · 5 位领英好友。 在领英 (一个拥有 10 亿会员的职业社区) 查看石金雨的职业档案。 副所長 · 工作經歷：梁律國際法律事務所 · 教育背景：國立臺北大學NATIONAL TAIPEI UNIVERSITY · 地點：Kaohsiung City。 上 LinkedIn 查看石金堯的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 本日の日本での石金精機 倒産のトップ求人は0件です。 プロフェッショナルな人",
+    "url": "https://cn.linkedin.com/in/金雨-石-58a749186",
+    "pass": 3
+   },
+   {
+    "quote": "石金堯 - 副所長 | LinkedIn日本の石金精機 倒産の求人0件 - LinkedIn 日本（株）小金井精機製作所 | LinkedInDan Vykhopen - Massive | LinkedIn 副所長 · 工作經歷：梁律國際法律事務所 · 教育背景：國立臺北大學NATIONAL TAIPEI UNIVERSITY · 地點：Kaohsiung City。 上 LinkedIn 查看石金堯的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 本日の日本での石金精機 倒産のトップ求人は0件です。 プロフェッショナルな人脈を構築することで、キャリアアップにつながります。 LinkedInでは、毎日石金精機 倒産に関連する求人が掲載されています。 （株）小金井精機製作所 自動車製造業 入間市、埼玉県 3人のフォロワー Vision is nothing without e",
+    "url": "https://tw.linkedin.com/in/金堯-石-057b44279",
+    "pass": 3
+   },
+   {
+    "quote": "日本の石金精機 倒産の求人0件 - LinkedIn 日本 本日の日本での石金精機 倒産のトップ求人は0件です。 プロフェッショナルな人脈を構築することで、キャリアアップにつながります。 LinkedInでは、毎日石金精機 倒産に関連する求人が掲載されています。",
+    "url": "https://jp.linkedin.com/jobs/石金精機-倒産-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 石金精機 - Facebook 株式会社 石金精機",
+    "url": "https://www.facebook.com/株式会社-石金精機-1419781724908304/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 石金精機 - Facebook 株式会社 石金精機. Metal Fabricator",
+    "url": "https://www.facebook.com/people/株式会社-石金精機/100063718487104/",
+    "pass": 3
+   },
+   {
+    "quote": "石金精機 - Facebook 石金精機",
+    "url": "https://www.facebook.com/石金精機-143438905687078/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ishigane-fas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/division",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/aircraft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/pharmaceutical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/plan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/trial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/6a2ba24d08888b7a5a593873.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/69cb2e1af249b416adb8564e.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/69844372d970ea686c0a65fe.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/6930f26d02294a066799d5f8.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/690a905d9bfa0e0c713f8914.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/688dd1737cdbd3480184b03f.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/68da214c1435b01ef7d8006f.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ishigane-fas.co.jp/library/537993116d975a124e0034a3/688880b703f9383cbbbc413f.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000534044/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ishigane-fas/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TOYAMA_CUP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/金雨-石-58a749186",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/金堯-石-057b44279",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/jobs/石金精機-倒産-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-石金精機-1419781724908304/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-石金精機/100063718487104/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/石金精機-143438905687078/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "石金精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ishigane-fas.co.jp/",
+    "https://www.ishigane-fas.co.jp/trial",
+    "https://mono.ipros.com/product/detail/2000534044/",
+    "https://mono.ipros.com/company/detail/2033399/category/",
+    "https://www.nikkoss.jp/",
+    "https://dainichi-seiki.com/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石金精機 会社概要 事業内容",
+   "results": [
+    "https://www.ishigane-fas.co.jp/company",
+    "https://www.ishigane-fas.co.jp/",
+    "https://www.atengineer.com/pr/ishigane-fas/company",
+    "https://job.mynavi.jp/27/pc/search/corp91764/outline.html",
+    "https://job.mynavi.jp/28/pc/search/corp91764/outline.html",
+    "https://metoree.com/companies/7856/",
+    "https://baseconnect.in/companies/f823e6cd-06f3-4e65-9b6b-42950b90d214"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石金精機 お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/76491/inquiry/",
+    "https://www.ishigane-fas.co.jp/",
+    "https://ja.nc-net.or.jp/company/76491/inquiry/input/",
+    "https://www.ishikin.co.jp/inquiry/",
+    "https://www.ishigane-fas.co.jp/company",
+    "https://jico.online/お問い合わせ/",
+    "https://ishikin-stone.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 石金精機",
+   "results": [
+    "https://note.com/clipcorporation/n/ncfcd5ddfd8a8",
+    "https://note.com/yuta_hosoi/n/n24d4073cd4fe",
+    "https://note.com/selvanakayama/n/n2534ccf1de34",
+    "https://tales.note.com/tender_broom3755/wxh2tfnhmr1a1",
+    "https://tales.note.com/rosadasrosas0702/wuhwd8ck08v02",
+    "https://note.com/proper_dog8806/n/n362964f5efff",
+    "https://note.com/moneykeeper/n/n9b888f8990ea"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 石金精機",
+   "results": [
+    "https://x.com/TOYAMA_CUP",
+    "https://x.com/kikaiTOYAMA",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Hakusekikan_/status/2120428298207715409",
+    "https://x.com/SeikiLtd",
+    "https://x.com/koganeiseiki",
+    "https://x.com/tukasawa02/status/2127548632312500444"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 石金精機",
+   "results": [
+    "https://www.linkedin.com/pub/dir/金燕/石",
+    "https://cn.linkedin.com/in/金雨-石-58a749186",
+    "https://tw.linkedin.com/in/金堯-石-057b44279",
+    "https://jp.linkedin.com/jobs/石金精機-倒産-jobs",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://jp.linkedin.com/company/（株）小金井精機製作所",
+    "https://cn.linkedin.com/in/金伟-石-62577b14a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 石金精機",
+   "results": [
+    "https://www.facebook.com/株式会社-石金精機-1419781724908304/",
+    "https://www.facebook.com/people/株式会社-石金精機/100063718487104/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/石金精機-143438905687078/",
+    "https://www.facebook.com/katsuhiro.shimizu.92/",
+    "https://www.facebook.com/hashtag/石金精機/",
+    "https://www.facebook.com/AGTECHNIKS/posts/加工株式会社-石金精機-様以前真鍮にて加工したものを若干形状変更しインコネル718でトライ非常にきれいな仕上がりですターボファンエンジン型コマスペック直-径φ2/1178448935552220/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石金精機 note 社長",
+   "results": [
+    "https://www.ishigane-fas.co.jp/company",
+    "https://www.ishigane-fas.co.jp/",
+    "https://www.tonio.or.jp/joho/tonionews/laboratory/bn73.html",
+    "https://compalyze.co.jp/company/4230001000220",
+    "https://www.atengineer.com/pr/ishigane-fas/company",
+    "https://www.tonio.or.jp/cms/wp-content/uploads/27_03.pdf",
+    "https://sakuranote.net/sponsor/sihiganeseiki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "石金精機 X 投稿",
+   "results": [
+    "https://www.ishigane-fas.co.jp/",
+    "https://www.instagram.com/ishiganeseiki/",
+    "https://www.ishigane-fas.co.jp/company",
+    "https://tenshoku.mynavi.jp/plst/stories/24744/",
+    "https://www.instagram.com/p/DDLqlYuxrz8/",
+    "https://bakusai.com/sch_all/acode=6/word=石金精機/",
+    "https://x.com/ishiidojo/status/2127195358963085536"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {}
+}

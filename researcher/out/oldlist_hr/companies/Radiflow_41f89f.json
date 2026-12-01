@@ -1,0 +1,1305 @@
+{
+ "name": "Radiflow",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T12:39:26.829774+00:00",
+ "official_url": "https://www.radiflow.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "UK Pre-Sales Solution Director, FUJITSU UK",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow provides CISOs full ICS network visibility including all device properties and vulnerabilities, as well as the threat landscape it operates in and its current level of exposure to risk – in addition to threat detection and asset management. Radiflow’s solutions are designed for both in-house SOC operation and cloud-based security at an MSSP’s premises and are fully IEC 62443-compatible.",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow’s solutions employ non-intrusive, non-destructive methods to protect, monitor and assess risk in OT networks, to ensure continuous uptime. This includes Smart Collectors at remote sites for bandwidth-efficient transfer of mirrored data streams to the SOC for analysis and the use of digital images, rather than the actual OT network, for running breach and attack simulations.",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow’s entire approach to ongoing ICS protection and hardening is business-driven. As such it provides the flexibility for C-Level executives to plan their network protection activities and expenditure based on custom operational needs, long-term budget constraints and compliance regulations and preferences.",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We empower our customers to manage their threats with top notch innovative OT cyber security solutions and to optimize OT-security expenditure with ROI based solutions. (see also “McKinsey Risk based approach to cybersecurity”)",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a world-class provider of technological solutions in the field of cyber security. By working together with top-class technology vendors and manufacturers we are able to offer our clients even better synergistic solutions for protecting, monitoring and managing critical industrial automation networks.",
+    "url": "https://www.radiflow.com/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow works with a network of sales and service partners throughout the world. Each partner possesses the expertise and experience needed when implementing the most critical OT security and management projects. Radiflow ensures that sales partners are kept up to date on the latest developments with regular training sessions in order to maintain their Radiflow certification",
+    "url": "https://www.radiflow.com/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "UK Pre-Sales Solution Director, FUJITSU UK",
+    "url": "https://www.radiflow.com/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a world-class provider of technological solutions in the field of cyber security. By working together with top-class technology vendors and manufacturers we are able to offer our clients even better synergistic solutions for protecting, monitoring and managing critical industrial automation networks.",
+    "url": "https://www.radiflow.com/partnership/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Identity & Privileges Management",
+    "url": "https://www.radiflow.com/partnership/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow works with a network of sales and service partners throughout the world. Each partner possesses the expertise and experience needed when implementing the most critical OT security and management projects. Radiflow ensures that sales partners are kept up to date on the latest developments with regular training sessions in order to maintain their Radiflow certification",
+    "url": "https://www.radiflow.com/partnership/sales-service/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow provides its sales partners with all the know-how, documentation & marketing materials, demo kits, and participation in joint promotional activities needed to sell and support Radiflow’s products and services.",
+    "url": "https://www.radiflow.com/partnership/sales-service/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that critical infrastructures and industrial enterprises should not compromise on security. You don’t want to realize the importance of cybersecurity after the fact. We believe that you can’t protect what you can’t see, and you can’t detect what you don’t know.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is on a mission to take the guesswork out of OT security. We empower our customers to prioritize their threats with risk management solutions.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2009, Radiflow’s solutions are successfully deployed by major industrial enterprises and utilities protecting over 8,000 critical facilities worldwide.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Yossi Tarnopolsky joined Radiflow in 2023, bringing OT-security expertise from Microsoft Defender for IoT, CyberX and Waterfall Security. He leads product management, and go-to-market strategy for Radiflow’s critical-infrastructure security solutions.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our office culture is based on respect and teamwork, striving for excellence and encouragement to aim high, develop professionally and get the job done. ​For more information, contact us at",
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re not hiring at the moment, but feel free to check back soon!",
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "pass": 1
+   },
+   {
+    "quote": "In June 2021, global meat-processing giant JBS fell victim to a ransomware attack which resulted in halting its entire US operations network for almost four days. The shutdown led to severe meat distribution disruptions as JBS supplies almost 25% of beef in the U.S.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unfortunately, the JBS attack is not unique: using widely available tools, criminals, and increasingly nation-state actors have set their sights on critical infrastructures, manufacturing facilities and other industrial operations that utilize ICS systems due to their inherent vulnerabilities and the huge financial impact of prolonged production downtimes.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturing has become increasingly reliant on automation since the industrial revolution, helping drive down costs and speed up production. The process culminated with the advent of Industry 4.0 which introduced almost-fully network-based automation control.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As with other OT systems, the challenge presented by this change is due to the complexity of today’s automation systems, which typically host an array of devices from multiple vendors, including both new and legacy assets, as well as IT systems.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The widespread reliance on IIoT-based automation, and the subsequent need to grant network access to in-house as well as 3rd-party (vendors, system integrators) maintenance personnel, greatly increases manufacturers’ exposure to cyber-threats, through both malicious and erroneous human activity.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Adequate cyber-protection for networked devices (DCS, PLC and others) requires a multi-prong approach to OT security. Radiflow provides manufacturers with the tools to protect, visualize and safely maintain their systems:",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Implementation: based on the simulation results, an ROI-optimized OT security plan is generated, accounting for the user’s security preferences and budget constraints. The user is presented with a prioritized list of mitigation measures toward strengthening and optimizing OT security, in accordance with IEC62443.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "• SEE (VISUALIZE): Radiflow’s iSID industrial threat detection and monitoring system generates a visual model of the entire manufacturing network including all assets, connections, protocols and vulnerabilities.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "• ACT – Preparation and implementation of a security roadmap based on your long-and short-term security preferences (e.g. strengthening a single business unit vs. reducing overall risk) and budgetary constraints.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "• MONITOR – Detection of abnormal behavior indicating breach attempts and changes to various manufacturing components and continuously monitoring the network at the corporate or cloud-based OT security provider’s (OT-MSSP) SOC.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed especially for OT, Radiflow’s solutions support most relevant OT protocols (e.g. BACnet, Profibus) for accurate modeling and anomaly detection (new devices, topology changes, abnormal memory access, and firmware changes).",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about our products",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive platform of effective cyber and risk management solutions for safeguarding cyber physical systems and advancing compliance",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "The Radiflow platform delivers next-generation OT cybersecurity and risk management solutions that ensure continuous cyber protection for industrial companies and critical infrastructure operators.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Enables prompt and frequent data-driven risk assessments per site and overall",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Guides journey toward compliance with standards, directives, and industry best practices",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Platform of Industrial Cyber Solutions",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "iSID Continuous OT Security Posture Monitoring and Protection",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "party solutions, CIARA executes frequent risk assessments that empower CISOs and other stakeholders to optimize their OT-security expenditure and ensure the effectiveness of threat-mitigation controls in accordance with NIS2, IEC62443, NIST CSF, and industry best practices.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Large enterprises with multiple sites may monitor and manage their remote iSID installations centrally via iCEN, eliminating the need for remote security staff.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Via a user-friendly, web interface, iCEN delivers a unified view of enterprise-wide and site-specific security and risk posture. With a click, users can dive into the results at any site.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a leading, global provider of OT security solutions and services for critical infrastructure and industrial automation. With broad and deep industrial cyber experience, we enable operators to continuously safeguard their operations while they manage risk, optimize their security budget, and comply with regulations and industry best practices.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Products | OT security solutions | Radiflow",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "In June 2021, global meat-processing giant JBS fell victim to a ransomware attack which resulted in halting its entire US operations network for almost four days. The shutdown led to severe meat distribution disruptions as JBS supplies almost 25% of beef in the U.S.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unfortunately, the JBS attack is not unique: using widely available tools, criminals, and increasingly nation-state actors have set their sights on critical infrastructures, manufacturing facilities and other industrial operations that utilize ICS systems due to their inherent vulnerabilities and the huge financial impact of prolonged production downtimes.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturing has become increasingly reliant on automation since the industrial revolution, helping drive down costs and speed up production. The process culminated with the advent of Industry 4.0 which introduced almost-fully network-based automation control.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As with other OT systems, the challenge presented by this change is due to the complexity of today’s automation systems, which typically host an array of devices from multiple vendors, including both new and legacy assets, as well as IT systems.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The widespread reliance on IIoT-based automation, and the subsequent need to grant network access to in-house as well as 3rd-party (vendors, system integrators) maintenance personnel, greatly increases manufacturers’ exposure to cyber-threats, through both malicious and erroneous human activity.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Adequate cyber-protection for networked devices (DCS, PLC and others) requires a multi-prong approach to OT security. Radiflow provides manufacturers with the tools to protect, visualize and safely maintain their systems:",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation: based on the simulation results, an ROI-optimized OT security plan is generated, accounting for the user’s security preferences and budget constraints. The user is presented with a prioritized list of mitigation measures toward strengthening and optimizing OT security, in accordance with IEC62443.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "SEE (VISUALIZE): Radiflow’s iSID industrial threat detection and monitoring system generates a visual model of the entire manufacturing network including all assets, connections, protocols and vulnerabilities.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "ACT – Preparation and implementation of a security roadmap based on your long-and short-term security preferences (e.g. strengthening a single business unit vs. reducing overall risk) and budgetary constraints.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "MONITOR – Detection of abnormal behavior indicating breach attempts and changes to various manufacturing components and continuously monitoring the network at the corporate or cloud-based OT security provider’s (OT-MSSP) SOC.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed especially for OT, Radiflow’s solutions support most relevant OT protocols (e.g. BACnet, Profibus) for accurate modeling and anomaly detection (new devices, topology changes, abnormal memory access, and firmware changes).",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Manufacturing Company Protects its OT Assets from Cyber Attacks",
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Securing a Large Financial Enterprise",
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow regards this policy as complying with its duty with Schedule 19 Finance Act 2016. This policy applies for the financial year ending 30 April 2022. Radiflow publishes this tax strategy as part of a process of transparency with respect to the public and its stakeholders.",
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "pass": 1
+   },
+   {
+    "quote": "Our company maintains a transparent and cooperative relationship with HMRC and other local tax authorities. We also collaborate with external tax advisors to ensure to comply with local tax authorities’ requirements. Tax returns and other notifications are submitted timely and accurately. In case of potential disputes with tax authorities, we adopt a constructive and solution-oriented approach.",
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "pass": 1
+   },
+   {
+    "quote": "Over the years, Radiflow has gained widespread recognition as an innovator in industrial cybersecurity and for its groundbreaking threat detection and risk management solutions.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow won for Outstanding New Cyber Security Product.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow won for Most Comprehensive OT Security and Most Innovative Risk Management.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow’s CIARA platform won three Excellence Awards in manufacturing, critical infrastructure security, and ICS/SCADA Security is reflective of their decade-long approach to OT security.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "sites globally, focusing on securing operational technology (OT) and industrial environments, especially in sectors where cyber incidents can disrupt critical operations>>>",
+    "url": "https://www.radiflow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a world-class provider of technological solutions in the field of cyber security. By working together with top-class technology vendors and manufacturers we are able to offer our clients even better synergistic solutions for protecting, monitoring and managing critical industrial automation networks.",
+    "url": "https://www.radiflow.com/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a world-class provider of technological solutions in the field of cyber security. By working together with top-class technology vendors and manufacturers we are able to offer our clients even better synergistic solutions for protecting, monitoring and managing critical industrial automation networks.",
+    "url": "https://www.radiflow.com/partnership/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that critical infrastructures and industrial enterprises should not compromise on security. You don’t want to realize the importance of cybersecurity after the fact. We believe that you can’t protect what you can’t see, and you can’t detect what you don’t know.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2009, Radiflow’s solutions are successfully deployed by major industrial enterprises and utilities protecting over 8,000 critical facilities worldwide.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "David Moss brings over 18 years of experience in Sales and Sales Channel management in the EMEA region. His experience spans various industries including Critical National Infrastructure, Manufacturing, and Oil & Gas.",
+    "url": "https://www.radiflow.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IRGC-Linked Cyberattack on Small Hydroelectric Plants in France, October 2026",
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "pass": 1
+   },
+   {
+    "quote": "Why the Same Vulnerability Creates Different Risk in Different Plants",
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Cyber Security | Radiflow",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Cyber Security",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unfortunately, the JBS attack is not unique: using widely available tools, criminals, and increasingly nation-state actors have set their sights on critical infrastructures, manufacturing facilities and other industrial operations that utilize ICS systems due to their inherent vulnerabilities and the huge financial impact of prolonged production downtimes.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Securing Manufacturing Facilities",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturing has become increasingly reliant on automation since the industrial revolution, helping drive down costs and speed up production. The process culminated with the advent of Industry 4.0 which introduced almost-fully network-based automation control.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The widespread reliance on IIoT-based automation, and the subsequent need to grant network access to in-house as well as 3rd-party (vendors, system integrators) maintenance personnel, greatly increases manufacturers’ exposure to cyber-threats, through both malicious and erroneous human activity.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Staying Ahead of the Hackers: Finding Creative Solutions for Securing Manufacturing ICSs",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Adequate cyber-protection for networked devices (DCS, PLC and others) requires a multi-prong approach to OT security. Radiflow provides manufacturers with the tools to protect, visualize and safely maintain their systems:",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow Solutions for Smart Manufacturing",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow offers a complete suite of cyber security solutions especially designed for OT systems, which along with our in-depth understanding of the unique challenges of securing smart manufacturing facilities ensure the best path to mitigating down-time losses:",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "• SEE (VISUALIZE): Radiflow’s iSID industrial threat detection and monitoring system generates a visual model of the entire manufacturing network including all assets, connections, protocols and vulnerabilities.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "• MONITOR – Detection of abnormal behavior indicating breach attempts and changes to various manufacturing components and continuously monitoring the network at the corporate or cloud-based OT security provider’s (OT-MSSP) SOC.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Radiflow platform delivers next-generation OT cybersecurity and risk management solutions that ensure continuous cyber protection for industrial companies and critical infrastructure operators.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Platform of Industrial Cyber Solutions",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow’s OT visibility and threat detection solution, iSID, bolsters operational resilience against cybersecurity threats across industrial operations and critical infrastructure. It maximizes security posture and compliance with emerging cyber regulations and directives, delivering significant business value.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow CIARA is the first-of-its-kind ROI-driven risk assessment and management solution for industrial organizations. Receiving data automatically from iSID/Active Scanner/3",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is a leading, global provider of OT security solutions and services for critical infrastructure and industrial automation. With broad and deep industrial cyber experience, we enable operators to continuously safeguard their operations while they manage risk, optimize their security budget, and comply with regulations and industry best practices.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is part of the Sabanci Group, an international conglomerate involved in financial services, energy, cement, retail, and other critical infrastructure and industrial sectors.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "for distributed industrial networks",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "CIARA Cyber Industrial Automated Risk Analysis",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "iSID Industrial Threat Detection",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "iSIM Industrial Service Manager",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "IRGC-Linked Cyberattack on Small Hydroelectric Plants in France, October 2026",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Why the Same Vulnerability Creates Different Risk in Different Plants",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity for Manufacturing Facililities | Radiflow",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity for Manufacturing Facililities",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unfortunately, the JBS attack is not unique: using widely available tools, criminals, and increasingly nation-state actors have set their sights on critical infrastructures, manufacturing facilities and other industrial operations that utilize ICS systems due to their inherent vulnerabilities and the huge financial impact of prolonged production downtimes.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Download Manufacturing Use Case",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Challenge: Securing Manufacturing Facilities",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturing has become increasingly reliant on automation since the industrial revolution, helping drive down costs and speed up production. The process culminated with the advent of Industry 4.0 which introduced almost-fully network-based automation control.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The widespread reliance on IIoT-based automation, and the subsequent need to grant network access to in-house as well as 3rd-party (vendors, system integrators) maintenance personnel, greatly increases manufacturers’ exposure to cyber-threats, through both malicious and erroneous human activity.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Challenge: Staying Ahead of the Hackers: Finding Creative Solutions for Securing Manufacturing ICSs",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Adequate cyber-protection for networked devices (DCS, PLC and others) requires a multi-prong approach to OT security. Radiflow provides manufacturers with the tools to protect, visualize and safely maintain their systems:",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow Solutions for Smart Manufacturing",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow offers a complete suite of cyber security solutions especially designed for OT systems, which along with our in-depth understanding of the unique challenges of securing smart manufacturing facilities ensure the best path to mitigating down-time losses:",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "SEE (VISUALIZE): Radiflow’s iSID industrial threat detection and monitoring system generates a visual model of the entire manufacturing network including all assets, connections, protocols and vulnerabilities.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "MONITOR – Detection of abnormal behavior indicating breach attempts and changes to various manufacturing components and continuously monitoring the network at the corporate or cloud-based OT security provider’s (OT-MSSP) SOC.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IRGC-Linked Cyberattack on Small Hydroelectric Plants in France, October 2026",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Why the Same Vulnerability Creates Different Risk in Different Plants",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Securing an International Plastics Manufacturer",
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Manufacturing Company Protects its OT Assets from Cyber Attacks",
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "IRGC-Linked Cyberattack on Small Hydroelectric Plants in France, October 2026",
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "pass": 1
+   },
+   {
+    "quote": "Why the Same Vulnerability Creates Different Risk in Different Plants",
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "pass": 1
+   },
+   {
+    "quote": "Over the years, Radiflow has gained widespread recognition as an innovator in industrial cybersecurity and for its groundbreaking threat detection and risk management solutions.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow’s CIARA platform won three Excellence Awards in manufacturing, critical infrastructure security, and ICS/SCADA Security is reflective of their decade-long approach to OT security.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "The 2020 Cybersecurity Industry Solution Award recognizes iSID as best cybersecurity solution for manufacturing by a company of 0-49 employees.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity for Manufacturing Facililities",
+    "url": "https://www.radiflow.com/category/use-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Manufacturing Company Protects its OT Assets | Radiflow",
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Manufacturing Company Protects its OT Assets from Cyber Attacks",
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "pass": 1
+   },
+   {
+    "quote": "Download a PDF for this case study",
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "pass": 1
+   },
+   {
+    "quote": "of the iSID Industrial Threat Detection System",
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "pass": 1
+   },
+   {
+    "quote": "This was the case with a multi-billion-turnover manufacturer whose operations had been shut down multiple times due to attacks originating from its mail servers. After a thorough evaluation process, the customer turned to Fujitsu (as Global Systems Integrator) and Radiflow (solution developer & vendor) to take on the project.",
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Our office culture is based on respect and teamwork, striving for excellence and encouragement to aim high, develop professionally and get the job done. ​For more information, contact us at",
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As with other OT systems, the challenge presented by this change is due to the complexity of today’s automation systems, which typically host an array of devices from multiple vendors, including both new and legacy assets, as well as IT systems.",
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow is part of the Sabanci Group, an international conglomerate involved in financial services, energy, cement, retail, and other critical infrastructure and industrial sectors.",
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "pass": 1
+   },
+   {
+    "quote": "As with other OT systems, the challenge presented by this change is due to the complexity of today’s automation systems, which typically host an array of devices from multiple vendors, including both new and legacy assets, as well as IT systems.",
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow regards this policy as complying with its duty with Schedule 19 Finance Act 2016. This policy applies for the financial year ending 30 April 2022. Radiflow publishes this tax strategy as part of a process of transparency with respect to the public and its stakeholders.",
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "pass": 1
+   },
+   {
+    "quote": "Radiflow was shortlisted for the 2019 SC Awards Europe, affirming Radiflow’s continued position as market leader in the OT (ICS/SCADA) cybersecurity space.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "The 2020 Cybersecurity Industry Solution Award recognizes iSID as best cybersecurity solution for manufacturing by a company of 0-49 employees.",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   },
+   {
+    "quote": "St. Louis, Missouri, October 23, 2026 – Radiflow, a leading global provider of OT cybersecurity solutions and services for critical infrastructure and industrial automation, particularly within discrete industries, today announced a strategic partnership with Belden Inc. (NYSE: BDC), a leading global provider of complete connection solutions.",
+    "url": "https://www.radiflow.com/news/belden-and-radiflow-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "David Moss, Chief Revenue Officer, Radiflow –",
+    "url": "https://www.radiflow.com/news/belden-and-radiflow-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity M&A Roundup: CrowdStrike’s Record-Breaking Zscaler Acquisition, Palo Alto Pursues AI Security",
+    "url": "https://www.infosecurity-magazine.com/directory/radiflow-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "3. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow has 60 total employees.",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "What is Radiflow’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Radiflow is",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "When was Radiflow acquired?",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow was acquired on 29-Apr-2022.",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired Radiflow?",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow was acquired by DxBV.",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Radiflow has earned this 451 Firestarter award for its OT MSSP partner program and its offering for managed security service providers (MSSPs).",
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OT Cyber Security | Risk Management | Radiflow — Radiflow offers risk assessment and management solutions grounded in deep understanding of the OT/ICS security arena. Leading cyber-security threat detection solutions for ICS/SCADA. We empower users to maintain visibility and control of their OT networks.",
+    "url": "https://www.radiflow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Products | OT security solutions | Radiflow — Discover Radiflow's robust range of cutting-edge OT security solutions tailored for safeguarding critical industrial networks.",
+    "url": "https://www.radiflow.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "RadiFlow：省エネ・省スペースを実現する遠心ファン — RadiFlow 630は、床下に設置するのではなく、コンピュータ室のエアハンドラー内の熱交換器の上部に設置されます。 これにより、設置スペースを節約できるほか、メンテナンス作業の際のアクセスも容易になります。",
+    "url": "https://www.ebmpapst.com/jp/ja/products/centrifugal-fans/radiflow.html",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow LTD - Infosecurity Magazine — Nov 4, 2026 · Radiflow is an OT Cyber Security company that develops unique tools to secure digital assets for the long term. The company works directly with Managed Security Service Providers to oversee the discovery and management of all relevant data security points.",
+    "url": "https://www.infosecurity-magazine.com/directory/radiflow-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow | LinkedIn — Radiflow’s team is known for its cybersecurity expertise and reputation in the OT world. Backed by research and led by innovation, we are committed to exceeding expectations by tailoring...",
+    "url": "https://jp.linkedin.com/company/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Radiflow — May 5, 2025 · Read here our case studies about OT security. We believe that you can’t protect what you can’t see, and you can’t detect what you don’t know.",
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "case Archives | Radiflow — case All case Company Radiflow Labs Blog eBooks White Papers Use Cases Case Studies News Events & Webinars Media Coverage OT Cyber Knowledge",
+    "url": "https://www.radiflow.com/category/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow B2B Case Studies & Customer Successes — See how Radiflow solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Large Hospital Campus achieves OT security and ... — Large Hospital Campus partnered with Radiflow (Computer & Network Security) to solve key challenges. \"Large Hospital Campus - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/radiflow/case-study/large-hospital-campus-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Incorporating Radiflow’s — In recent months, Radiflow, a leading provider of industrial cybersecurity solutions for critical infrastructure, has launched a new program to enable its value-added partners to offer managed Security Operations Center (SOC) services for Operational Technology (OT) networks with industrial control systems (ICS) and supervisory control and data ...",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/radiflow_leading-industrial-cybersecurity-solutions-provider_636350.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow – Valuation, Revenue & Market Scope – 2026 – Mahwah — Radiflow Revenue & Valuation Current figures suggest that Radiflow earns about $15.5M per year. Radiflow’s operational efficiency results in $204K revenue per employee. Radiflow has received total funding worth $28M.",
+    "url": "https://compworth.com/company/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow - 2026 Company Profile, Team, Funding & Competitors ... — Mar 7, 2026 · Radiflow is an acquired company based in Tel Aviv (Israel), founded in 2009 by Ilan Barda. It operates as a Cyber threat detection and prevention for SCADA systems.",
+    "url": "https://tracxn.com/d/companies/radiflow/__ke4QPaMU4A2eOMJBiVJMBnOg1rQiOr789cJMC5jQ31M",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow 2026 Company Profile: Valuation, Investors ...Radiflow Information - RocketReachRadiflow — Funding, Team & Competitive Intelligence | Mandos ...Radiflow — Company Profile, Funding & InvestorsRadiflow: Revenue, Competitors, Alternatives - Growjo — Information on acquisition, funding, cap tables, investors, and executives for Radiflow. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow Information - RocketReachRadiflow — Funding, Team & Competitive Intelligence | Mandos ...Radiflow — Company Profile, Funding & InvestorsRadiflow: Revenue, Competitors, Alternatives - Growjo — Radiflow is a Computer and Network Security, Software Development & Design, and Network Management Software company located in IL with $155.8 million in revenue and 35 employees. Jul 11, 2026 · Radif",
+    "url": "https://rocketreach.co/radiflow-profile_b5ced5e6f42e0985",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow — Funding, Team & Competitive Intelligence | Mandos ... — Jul 11, 2026 · Radiflow is a cybersecurity company specializing in Cyber-Physical Security, founded in 2009 and headquartered in Tel Aviv, Israel. It has raised $28M in total funding, employs about 34 people, and was acquired by Sabancı Holding in 2022.",
+    "url": "https://mandos.io/data/companies/radiflow",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Radiflow (@RadiflowSec) / Posts / X Michael Langer, CPO at Radiflow, explores the DP World Australia cyber breach in Radiflow's OT Security video. Hackers exploited vulnerabilities, impacting major ports.",
+    "url": "https://x.com/radiflowsec",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow on X: \"Do you lack confidence in your #manufacturing ... Radiflow on X: \"Do you lack confidence in your #manufacturing facilities ability to recongize #cybersecurity threats? Radiflow offers a complete suite of cyber security solutions especially designed for #OTsystems!",
+    "url": "https://x.com/RadiflowSec/status/1546454648264998912",
+    "pass": 3
+   },
+   {
+    "quote": "#radiflow - Search / X See posts about #radiflow on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "CVE-2025-3497 The Linux distribution underlying the Radiflow ... CVE-2025-3497 The Linux distribution underlying the Radiflow iSAP Smart Collector (CentOS 7 - VSAP 1.20) is obsolete and reached end of life (EOL) on June 30, 2024.",
+    "url": "https://x.com/CVEnew/status/1942924458362290391",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Radiflow - LinkedIn Radiflow is on a mission to take the guesswork out of OT security. We empower our customers to prioritize their actions with our industrial threat detection and risk management solutions.",
+    "url": "https://www.linkedin.com/company/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow | LinkedIn Radiflow is on a mission to take the guesswork out of OT security. We empower our customers to prioritize their actions with our industrial threat detection and risk management solutions.",
+    "url": "https://in.linkedin.com/company/radiflow",
+    "pass": 3
+   },
+   {
+    "quote": "#ics #nac #networkaccesscontrol #radiflow #belden ... - LinkedIn How it works: 🔹 Radiflow iSID passively monitors OT/SCADA traffic — zero active probing — and builds a continuously updated asset inventory enriched with device type, vendor, network zone ...",
+    "url": "https://www.linkedin.com/posts/radiflow_ics-nac-networkaccesscontrol-activity-7500900383356190720-RQXO",
+    "pass": 3
+   },
+   {
+    "quote": "Danielle H - Radiflow | LinkedInJosh Smith - OT/ICS Cyber Security | Channel & Partnerships ...Yossi (Konstantin) Tarnopolsky - Radiflow | LinkedInRadiflow Introduces Radiflow360, AI-Enhanced OT Cybersecurity ... Experience: Radiflow · Location: London Area, United Kingdom · 368 connections on LinkedIn. View Danielle H’s profile on LinkedIn, a professional community of 1 billion members. As Sales ",
+    "url": "https://uk.linkedin.com/in/danielle-h-988a71248",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Belden Inc. - We and Radiflow are partnering to close the ... Oct 23, 2026 · We and Radiflow are partnering to close the gap between OT threat detection and network response. OT security platforms are good at finding...",
+    "url": "https://www.facebook.com/BeldenInc/posts/we-and-radiflow-are-partnering-to-close-the-gap-between-ot-threat-detection-and-/1527501692744587/",
+    "pass": 3
+   },
+   {
+    "quote": "Radiflow Extends its Industrial... - Quantum Earth TV - QETV ... Sep 12, 2019 · About Radiflow Radiflow is a leading provider of cybersecurity solutions for critical industrial automation networks (ICS/SCADA), such as power utilities, wastewater. Radiflow’s security tool set validates the behavior of both M2M applications and H2M (Human-to-Machine)",
+    "url": "https://www.facebook.com/quantumearthtv/posts/radiflow-extends-its-industrial-threat-detection-solution-with-business-oriented/2683700451674602/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.radiflow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/partnership/technology-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/partnership/sales-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/about-us/work-at-radiflow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/industries/cyber-security-for-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/use-cases/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/company/radiflow-tax-strategy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/about-us/awards-affiliations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/category/use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/products/ot-security-and-risk-Management-Platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/case-studies/how-a-global-manufacturing-company-protects-its-ot-assets-from-cyber-attacks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/news/belden-and-radiflow-partner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.radiflow.com/partnership/sales-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.radiflow.com/wp-content/uploads/belden-radiflow-partnership.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.radiflow.com/wp-content/uploads/industry-tn-300x188.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.radiflow.com/wp-content/uploads/manufacturing.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://jp.ecoflow.com/collections/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://raddist.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebmpapst.com/jp/ja/products/centrifugal-fans/radiflow.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infosecurity-magazine.com/directory/radiflow-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/radiflow",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/radiflow/case-study/large-hospital-campus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/radiflow",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/radiflow/__ke4QPaMU4A2eOMJBiVJMBnOg1rQiOr789cJMC5jQ31M",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/102103-66",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/radiflow-profile_b5ced5e6f42e0985",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/radiflowsec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RadiflowSec/status/1546454648264998912",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/radiflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CVEnew/status/1942924458362290391",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/radiflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/radiflow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/radiflow_ics-nac-networkaccesscontrol-activity-7500900383356190720-RQXO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/danielle-h-988a71248",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BeldenInc/posts/we-and-radiflow-are-partnering-to-close-the-gap-between-ot-threat-detection-and-/1527501692744587/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/quantumearthtv/posts/radiflow-extends-its-industrial-threat-detection-solution-with-business-oriented/2683700451674602/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/radiflowsec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/radiflow",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Radiflow 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Radiflow 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jp.ecoflow.com/collections/all",
+    "https://raddist.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.radix.ad.jp/",
+    "https://flowserve.co.jp/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow Japan",
+   "results": [
+    "https://www.radiflow.com/",
+    "https://www.radiflow.com/products/",
+    "https://www.ebmpapst.com/jp/ja/products/centrifugal-fans/radiflow.html",
+    "https://www.infosecurity-magazine.com/directory/radiflow-ltd/",
+    "https://jp.linkedin.com/company/radiflow",
+    "https://industrialcyber.co/vndrs/radiflow-ltd/",
+    "https://www.highperformr.ai/company/radiflow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow manufacturing customer case study",
+   "results": [
+    "https://www.radiflow.com/category/case-studies/",
+    "https://www.radiflow.com/category/case/",
+    "https://www.casestudies.com/company/radiflow",
+    "https://www.casestudies.com/company/radiflow/case-study/large-hospital-campus-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/radiflow_leading-industrial-cybersecurity-solutions-provider_636350.pdf",
+    "https://www.featuredcustomers.com/vendor/radiflow/case-studies",
+    "https://hurvitz-institute.sites.tau.ac.il/case-studies/radiflow?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/radiflow",
+    "https://tracxn.com/d/companies/radiflow/__ke4QPaMU4A2eOMJBiVJMBnOg1rQiOr789cJMC5jQ31M",
+    "https://pitchbook.com/profiles/company/102103-66",
+    "https://rocketreach.co/radiflow-profile_b5ced5e6f42e0985",
+    "https://mandos.io/data/companies/radiflow",
+    "https://acquirezy.com/organization/radiflow-3926693",
+    "https://growjo.com/company/Radiflow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Radiflow",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Radiflow",
+   "results": [
+    "https://x.com/radiflowsec",
+    "https://x.com/RadiflowSec/status/1546454648264998912",
+    "https://x.com/hashtag/radiflow",
+    "https://x.com/CVEnew/status/1942924458362290391",
+    "https://x.com/marketwirenews/status/2113703148732731870",
+    "https://x.com/Lucid_Watcher/status/2117674893055513034",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Radiflow",
+   "results": [
+    "https://www.linkedin.com/company/radiflow",
+    "https://in.linkedin.com/company/radiflow",
+    "https://www.linkedin.com/posts/radiflow_ics-nac-networkaccesscontrol-activity-7500900383356190720-RQXO",
+    "https://uk.linkedin.com/in/danielle-h-988a71248",
+    "https://uk.linkedin.com/in/josh-smith-49a414b9",
+    "https://il.linkedin.com/in/yossi-konstantin-tarnopolsky-461ba9a1",
+    "https://www.linkedin.com/posts/activity-7381597823387054080-8WcM"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Radiflow",
+   "results": [
+    "https://www.facebook.com/BeldenInc/posts/we-and-radiflow-are-partnering-to-close-the-gap-between-ot-threat-detection-and-/1527501692744587/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/quantumearthtv/posts/radiflow-extends-its-industrial-threat-detection-solution-with-business-oriented/2683700451674602/",
+    "https://www.facebook.com/ebmpapstSG/videos/space-is-a-valuable-resource-in-modern-data-center-design-with-the-radiflow-630-/2113003676004258/",
+    "https://www.facebook.com/ebmpapstSG/videos/𝗛𝗶𝗴𝗵𝗲𝗿-𝗽𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲-𝗱𝗲𝗻𝘀𝗶𝘁𝘆-𝗼𝗽𝗲𝗻𝘀-𝗻𝗲𝘄-𝗽𝗼𝘀𝘀𝗶𝗯𝗶𝗹𝗶𝘁𝗶𝗲𝘀-𝗶𝗻-𝘀𝘆𝘀𝘁𝗲𝗺-𝗱𝗲𝘀𝗶𝗴𝗻-by-maintaini/1060555670342416/",
+    "https://www.facebook.com/fujitsuuk/videos/we-had-a-great-time-at-smart-factory-expo-last-week-with-our-partner-radiflow-me/699965354894778/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow note 社長",
+   "results": [
+    "https://www.radiflow.com/",
+    "https://www.radiflow.com/about-us/",
+    "https://securitycurrent.com/ilan-barda-founder-and-ceo-radiflow/",
+    "https://www.cbinsights.com/company/radiflow/people",
+    "https://www.infosecurity-magazine.com/profile/ilan-barda/",
+    "https://www.crunchbase.com/person/ilan-barda",
+    "https://rocketreach.co/radiflow-management_b5ced5e6f42e0985"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Radiflow X 投稿",
+   "results": [
+    "https://x.com/radiflowsec",
+    "https://www.radiflow.com/",
+    "https://x.com/hashtag/radiflow",
+    "https://www.radiflow.com/login-register/",
+    "https://www.ebmpapst.com/de/en/products/centrifugal-fans/radiflow.html",
+    "https://www.radflow.ai/",
+    "https://radflow.collaborativeimaging.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部28頁・検索12回）"
+ }
+}

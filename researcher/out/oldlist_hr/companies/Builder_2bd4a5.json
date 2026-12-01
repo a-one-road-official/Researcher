@@ -1,0 +1,2290 @@
+{
+ "name": "Builder",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T12:18:44.950078+00:00",
+ "official_url": "https://www.builder.io",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "1. Seed Round",
+    "value": "01-Oct-2020 $3.25M $3.25M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "4,635,611 $0.000010 8% $0.7 $0.7 1x $0.7 9.07%",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Create real product experiences that stay",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Create real product experiences",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "PR #2841 • hero.tsx",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Make the CTA primary — Try Builder free",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Try new directions, refine layouts, and ship polished UI in the real product with your design system already wired in. The details you obsess over stay intact all the way to production.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Act on customer feedback, stakeholder requests, and experiment ideas from Slack or Jira. Review the change in your real app, get sign-off, and ship without waiting for the next sprint.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Create pages, update content, and run campaign changes on the real product. Preview, get approvals, and publish when it’s ready, with brand and code still in sync.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Production code,",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A visual canvas wired directly into your components and design tokens. Make changes that are always on-brand and always production-ready.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Publish dynamic content",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask Builder to create and manage content, run A/B tests, personalize, and schedule updates. Your team can preview, approve, and publish with brand and workflow intact.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Build together, from first idea to production",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn prompts, ideas, and designs into working prototypes your team can review, test, and validate with stakeholders before you commit to building.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Build new apps, product features, and internal tools with the shared context teams and agents need to move from idea to shipped product faster.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Create and update landing pages, campaign pages, and site content visually, with your brand system and approval workflows built in.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Two products to go from idea",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Create, optimize, and publish on-brand content and experiences to any site or app.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Ship every change through the same review process your engineering team already trusts.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect content and commerce",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Thanks to Builder, we diverted 20% of our development budget from content management maintenance to strategic growth initiatives like optimizing conversions and increasing member loyalty.\"",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With Builder, we have launched more than 250 new pages, which attract an average of around one million monthly visitors. Also, we can now run website experiments that helped to improve homepage conversion rate.\"",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With Builder, we’re able to see the same quality results that were only previously possible through reliance on our engineering team, who now have capacity to tackle higher-value projects.\"",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "engineering hours saved per sprint",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our developer team is ecstatic about working with Builder. They're far and away the best vendor that we work with in terms of customer service, development processes, and documentation.\"",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With our old tool, if [growth marketers] asked me for something, I'd probably say it wasn't possible or would take a long time to update even a small thing. Now, everything they ask, I say: yeah, it's doable.\"",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Get help from a certified agency partner to build your product or service with Builder, adopt best practices, or improve an existing project.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "GSPANN is a boutique tech consultancy helping B2B and B2C brands elevate commerce, marketing, and customer experiences through tailored digital solutions.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Paloma incubates, creates, and accelerates digital products and technology companies across Australia and North America.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "RAD helps B2C enterprises grow by delivering exceptional tech solutions, strategy, and enabling clients to own their digital future.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We don’t just build businesses—we craft bold, creator-driven digital experiences at the intersection of content and commerce.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Create and capture business value with a customer-centered vision. We create new channels, products, and services.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A software development company providing a range of software products, apps, multi-tenant SaaS applications, API, & mobile app development.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We provides high-growth tech companies with the design, development and marketing technology resources necessary to transform their website into a product.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Provides strategic agile development expertise. We design & build software to accelerate growth, drive business outcomes & inspire users.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Start with either Code or Content. Combine both into the ultimate AI-accelerated workflow.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For individuals and small teams shipping projects",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For teams building and iterating on larger projects",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Everything in Pro, plus:",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Password-protected previews",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with Bitbucket Enterprise, GitLab Enterprise, Azure DevOps",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Training opt-out by default",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Uptime and Premium Support SLAs",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding & deployed engineering support",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with self-hosted or custom git providers",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Private Slack channel",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Plan features, pricing, and limits are subject to change. See FAQ below.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What's the difference between Code and Content?",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Code enables product, design, and development teams to generate, iterate, and ship enterprise-ready web apps using your design system and codebase with full visual control.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Content allows marketing and content teams to generate, visually iterate, and optimize web and app experiences with the powerful combination of AI and the market-leading drag and drop visual editor.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can I use both Code and Content together?",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Components created in Code can be used by your whole team as part of your design system in Content.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Content created in Content can be pulled into apps and UIs built in Code.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Code is meant to accelerate and democratize code development. You don't want content living in code, so use Content instead.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Spaces keep your code, content, and projects organized. There are two types of spaces: Code spaces (for code generation projects) and Content spaces (for the content, models, and data powering your web and app experiences).",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For Code, if you have completely separate teams working on entirely different projects and apps, it could make sense to create separate spaces.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "An Agent credit is Builder's unified usage metric for generative AI operations across the Builder platform. Each Agent credit represents a fixed dollar value that covers the underlying model costs plus Builder's service margin.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Daily credits reset at midnight UTC and monthly credits reset on the first day of each calendar month. If you run out of credits, you will need to wait until those times, or upgrade to a Pro or Team plan.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "On the Pro and Team plans for Code, you get 500 Agent credits per user per month, which resets every month on the same date that you started your subscription. If you need more, you can purchase in increments of 500 monthly AI credits for $25/month.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No problem! Our Pro and Team plans come with one seat included. If you need additional user seats, you can purchase them directly on the platform.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "By submitting this form, I confirm that I have read and understood the Builder.io Privacy Statement and agree to receive marketing email communications. View our",
+    "url": "https://www.builder.io/demo",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Create and update landing pages, campaign pages, and site content visually, with your brand system and approval workflows built in.",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency Partners — Builder.io",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get help from a certified agency partner to build your product or service with Builder, adopt best practices, or improve an existing project.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Search agency partners",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "・Government agencies / Local government",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "・Property buyers & resellers",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our publication focuses on showcasing innovations, new technologies, construction methodologies, equipment and machinery, with particular emphasis on roads, highways and sustainable infrastructure. Over 100 multinational and Indian OEMs have partnered with us for advertising and editorial coverage over the past three decades, reflecting our credibility, reach and leadership in the sector.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "The website is strategically marketed worldwide to appeal to architects as well as real estate developers/owners, investors, business managers, institutions, facility managers, government agencies, and the media.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "OEM To OPM Conversion for Critical Manufacturing Spare Parts",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how an OEM to OPM conversion for critical spare parts resulted in cost savings for a biopharmaceutical company.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "OTT Builder — White-Label Streaming Apps",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label streaming apps for OTT operators & resellers",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Launch your own branded streaming apps —",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OTT Builder designs, builds and maintains white-label player apps for streaming services and resellers. Your logo, your colors, your app name — on iPhone, iPad, Mac, Apple TV, Android, Android TV, Fire TV, Samsung and LG TVs, Windows and Xbox. You own the customer; we handle the technology.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand on every screen",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand on phones, tablets, computers, TVs, Xbox and the web",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand, not ours",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Every app ships under your identity. We stay invisible so your brand takes center stage.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Apply your brand palette across every screen, from splash to settings.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A complete streaming player app, ready to carry your brand on every major screen.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Full white-label branding",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A native Mac app for MacBook and iMac, published under your brand.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A native Windows app for PCs and laptops, in the Microsoft Store under your brand.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded player in any web browser — hosted by us, no app store needed.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand in every browser",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Send your brand assets",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded app on the App Store for iPhone and iPad.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand: logo, colors, app name, splash screen",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded app for Android phones, tablets and Amazon devices.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded app on Samsung’s Tizen TV store.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded app on LG’s webOS TV store.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded Web TV player on your own domain — hosted by us.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your branded app for Windows PCs and laptops, in the Microsoft Store.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Launch your branded streaming apps",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Put your brand on every screen your customers use. Pick your apps, send us your logo, colors and app name, and we’ll handle the rest.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Website Builder | IM Creator Pro",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Whitelabel Website Builder",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "A Scalable White Label Solution for Startups,",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Resellers & Hosting Companies",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Creator Pro is the industry's leading white label website builder,",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "White Label for Independent",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "With an affordable starting point of just $350/year our white label solution is ideal for independent web-designers who wish to create a subscription-based relationship with their clients.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "White Label for Design-Firms",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "White Label for Domain & Hosting",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "As the industry experiences commoditization, many hosting and domain providers understand that creating their own website-builder is not cost effective. With our deep integrations and fully white label solution, these companies can offer their clients a state-of-the-art builder and keep 100% of the revenues.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "White Label for Internal Corporate Usage",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Use your own brand, domain name, support and even your own templates. With IM White Label you're getting a fully customized editor, without any third-party branding.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you are a designer building websites for your clients or have an online business and looking to expand into new areas, IM White Label is the best way to go.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Use our step-by-step wizard to start your own white-label. It takes minutes to be ready to start selling your new fully-self-branded website-building service.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "SETUP YOUR WHITE-LABEL",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Our White Label Solutions & Customizing-Options",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Fully White-labelled,",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Use your own brand, logo, colors and packages.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "The white-label solution comes with a built-in CRM so you'll be able to track your clients' progress, manage their accounts and sites and communicate with them. We use the same tools to manage our users as well.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "The white-label solution is based on our commercial IM Creator, an industry-leading HTML site-builder with proven conversion and success rates, serving millions of customers. Give it a try.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label support team are at your service 24/7, and your own business consultant will be happy to help you with any marketing question you might have.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Videos, digital files and printable materials, all white-labelled. As part of the license, you'll get access to our ever-growing support knowledge base. All provided white-labeled or with your brand embedded.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, we got a simple API that allows you to integrate your white-labeled site-builder to any server you choose.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, we got website templates especially for white labels. You will still need to add your own photos and content.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Invoices will not show your logo, they will just mention a purchase of a 'website builder'. Emails will contain your brand name and are sent through a generic domain name not related to IM Creator.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Senior Manager of Growth Engineering at Harry's",
+    "url": "https://www.builder.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Globant, digitally-native company with $2.5B+ revenue and 29,000+ employees in 33 countries, excels in digital transformation + innovative tech solutions.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Nagarro, a global digital engineering and consulting leader, helps clients become fluidic, innovative, digital-first companies.",
+    "url": "https://www.builder.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Components created in Code can be used by your whole team as part of your design system in Content.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify Hydrogen & Builder Help Turtle Beach Nearly Double YoY Revenue",
+    "url": "https://www.builder.io/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "We visualize real software, so anyone — any team, any skillset — can be part of building it.",
+    "url": "https://www.builder.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "of medical, dental and vision premiums paid for US employees",
+    "url": "https://www.builder.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every posting carries a range. Compensation may vary based on location and is discussed early in the hiring process, so nobody wastes weeks before finding a mismatch. Final offers are based on experience, role-related knowledge, skills, and qualifications demonstrated through the interview process.",
+    "url": "https://www.builder.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "・Customer acquisition/sales support systems",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "It’s been a nice experience since I knew japanese-architects.com. Professional advice and warm help on every part of work we had. Big thanks to Megumi-san.",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall, I found the japanese-architects.com platform to be of high quality and japanese-architects.com staff to be polite, engaging and practical. japanese-architects.com has become an indispensable part of my house building process.",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese modern architecture is popular around the world and we can help you be a part of the culture",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Exterior of a passive house in New Hope, PA showing solar array and green roof",
+    "url": "https://www.custombuilderonline.com/custom-builder/editorial-topical/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Allen Harrison Company",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Bailey-Harris Construction",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Procore's BIM Helps Bailey-Harris Drive Digital Transformation",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "With Procore, Moss can take risks without risking revenue",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Peridot Mechanical triples annual revenue using the Procore Construction Network",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how we helped a refining plant install an OSHA-compliant access system within 72 hours, saving $1.7 million per day in operating revenue.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "vii.You will not circumvent or modify, or attempt to or assist another in circumventing or modifying, any security technology or software that is part of the Website;",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "You represent and warrant that any information You provide to Us is accurate, current, and complete and that You will maintain and promptly update Your information to keep it accurate, current, and complete. If any information You provide to Us is untrue, inaccurate, not current, or incomplete, We reserve the right to terminate Your use of the Website.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "DISCLAIMER; NO WARRANTIES; LIMITATION ON LIABILITY AND DAMAGES.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "c) YOU ALSO SPECIFICALLY AGREE THAT FERGUSON IS NOT RESPONSIBLE FOR ANY CONTENT SENT AND/OR INCLUDED ON THE WEBSITE BY ANY THIRD PARTY. YOU FURTHER AGREE THAT FERGUSON AND/OR ITS RESPECTIVE LICENSORS, AFFILIATES, AND SUPPLIERS MAY MAKE IMPROVEMENTS AND/OR CHANGES TO THE WEBSITE AND/OR MAY DISCONTINUE ANY PART OF THE WEBSITE AT ANY TIME.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "a) Product Descriptions. Ferguson attempts to provide product descriptions that are as accurate as possible. However, Ferguson does not warrant that product descriptions or other content of this Website is accurate, complete, reliable, current, or error-free. If a product You purchase from us is not as described, Your sole remedy is to return it in unused condition.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "You may not assign these Terms, or any of Your rights or obligations hereunder, without the prior written consent of Ferguson. Ferguson may assign all or any part of its rights and obligations under these Terms, and any assignment will inure to the benefit of Our successors, assigns, and licensees.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A complete streaming player app, ready to carry your brand on every major screen.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Can the apps carry my brand?",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bigger design firms use IM to create their own online brands. Instead of losing clients with limited budgets to external website-builders, these firms can now offer their own DIY website builder under their brand and generate additional revenues.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "As the industry experiences commoditization, many hosting and domain providers understand that creating their own website-builder is not cost effective. With our deep integrations and fully white label solution, these companies can offer their clients a state-of-the-art builder and keep 100% of the revenues.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Decide how much you want to charge and how - subscription based or one time, with or without trial. Create your own tiers, packages and coupons. Keep 100% of your revenues.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Videos, digital files and printable materials, all white-labelled. As part of the license, you'll get access to our ever-growing support knowledge base. All provided white-labeled or with your brand embedded.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.ai Revenue 2025: $156.5M Est., $379.5M Raised",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.ai has not published its revenue. GetLatka estimates it at about $156.5M a year (July 2025).",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.ai CEO & employees",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sachin Dev Duggal is CEO of Builder.ai. Builder.ai has 1,423 employees (July 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Builder.ai's revenue?",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Builder.ai's revenue at about",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Builder.ai have?",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of July 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.io has 148 total employees.",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "What is Builder.io’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Builder.io is",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "Builders Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Builders",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Builders?",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Builders generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Builders have?",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "\"There are no home builders that fit my budget\" is listed on our website as one of the common concerns people face. Generally, it is said that when misunderstandings like the following overlap, every builder starts to look expensive.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Generally, homes that keep costs down by narrowing down specifications are called \"low-cost housing.\" If you understand what has been scaled back and it aligns with your non-negotiables, it can be an excellent option.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With Amazon's Store Builder, you can edit brand store pages, listed products, and more.",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "changing the ASINs of listed products",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Components created in Code can be used by your whole team as part of your design system in Content.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "・Housing manufacturers",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "・Factories / Warehouses",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Launched in 1994 by PSA Publishers Ltd in Switzerland, World-Architects pioneered the online publishing of architecture. Today, over 20 online national and regional platforms represent architects, landscape architects, interior designers, engineers, lighting designers, manufacturers, and architectural photographers from over 50 countries.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Scaling for success for industrial tenants and owners",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Deploying Procore AI to cut through industrial complexity",
+    "url": "https://www.procore.com/casestudies",
+    "pass": 3
+   },
+   {
+    "quote": "Central Energy Plant Upgrade",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Read how Ferguson created a seamless scan-to-fabrication process to upgrade a Miami-area energy plant ahead of schedule and with no rework.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Fire System Fabrication for Auto Manufacturing Hub",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Ferguson Industrial leveraged nationwide resources to quickly deliver pipe and stainless steel fittings at a competitive price.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Compressed Air Piping System for Quartz Processing Plant",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Emergency HRSG Tube Replacement at Energy Plant",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "See how Ferguson secured the right solution for a still in a water-for-injection plant for a biopharmaceutical company, resulting in minimal downtime.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oil and Gas Equipment Manufacturer Supply Integration",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how integrating our Automated Supply Program helped a manufacturer realize 24.2% TCO savings in the first year alone.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how we delivered expert technical assessment, material selection and PP-RCT supply to help a quartz processing plant replace aging PVC piping.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore how we refurbished and shipped an actuator within 36 hours of receipt to get an energy plant back to running at full speed.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Read how Ferguson Industrial built 22 solar-powered systems to enable remote operation for a leading produced water management company.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Cost Savings on Fertilizer Plant Logistics",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how we leveraged our logistics network to help a fertilizer plant customer save more than $500,000 across three months.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how we helped a refining plant install an OSHA-compliant access system within 72 hours, saving $1.7 million per day in operating revenue.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Valve Configuration for Energy Plant",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Ferguson Industrial helped an oil and gas refinery expedite a molecular sieve upgrade with compliance to quality control standards.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "OEM To OPM Conversion for Critical Manufacturing Spare Parts",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Megaproject Support for Global Tech Manufacturer",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Ferguson helped a leading tech manufacturer overcame unique scaling and material challenges during a large-scale construction project.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label streaming apps for OTT operators & resellers",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Everything operators need to ship",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Built for operators who sell",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Creates Sites, Users, Licenses and more with a secured and robust API, used by some of the web's largest brands to seamlessly integrate their IM-powered builder to their entire ecosystem",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Builders, Inc. is a full-service real estate company that owns and manages multi-family, commercial and industrial property. In addtion we also do third-party management for multi-family and commercial properties.",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Feel free to contact us for more details.",
+    "url": "https://www.builder.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "By submitting this form, I confirm that I have read and understood the Builder.io Privacy Statement and agree to receive marketing email communications. View our",
+    "url": "https://www.builder.io/demo",
+    "pass": 1
+   },
+   {
+    "quote": "-'Visitor badge' will be sent by email three weeks before the exhibition.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "-Please check that you have received an e-mail from the Show Management with the title 'Thank you for your registration'. (so that you can properly receive the subsequent email later on) *Please do not forget to check your 'junk mail box' if you cannot find the email.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "-'Visitor badge' will be displayed on the registration completion screen and you will also receive an email titled 'Thank you for your registration' (with your 'visitor badge').",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "No fee, no risk. Just your name and email.",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "You can ask your questions over a video call or via email.",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to receive email about product launches, events, deals & more!",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferguson reserves the right to limit the quantity of items purchased per person, per household or per order. These restrictions may be applicable to orders placed by the same payment account and also to orders that use the same billing and/or shipping address, or same email address. We will contact You should such limits be applied. Ferguson also reserves the right to prohibit sales to dealers.",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "d) Contact information for the complaining party, including full name, postal address, telephone number, and if available, an email address at which the complaining party may be contacted;",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "If You have any questions about these Terms, please contact Us at:",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: customer.support@ferguson.com",
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "From the simplest turn-key solution to customized integrations. You can use our system to manage your clients and billing or use your own and integrate. Contact us and we'll help you find the best implementation for your exact needs.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "You can choose between our domain registration platform to your own domain reselling plan. We also offer free email solutions to you and your clients.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "How about invoices and emails?",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Invoices will not show your logo, they will just mention a purchase of a 'website builder'. Emails will contain your brand name and are sent through a generic domain name not related to IM Creator.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "With IM's White-Label program, you can offer your clients a one-stop-shop of website creation, hosting, email and domain – all in one place.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us with anything you want to know about the white label solution.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "コンテンツ管理（CMS）のオープンソースを実測で比較（ライセンス・日本語対応・更新）",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "OSSを自分で立てて日本語化する代わりに、日本語で作った当社の製品を自社のサーバーに置く方法もあります",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語サイト向けのSEO診断を自社サーバーで",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、この土台に対して日本語化、画面や項目の変更、権限、帳票、既存システムとの連携を加えて、御社の業務に合う状態にします",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "builderには日本語のファイルがありません",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "機能の一覧、日本語ファイルの実測、同じ分類のOSSとの比べ方など、技術者向けの情報は",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "builderの日本語化・改修・導入（バイブOSS）を、御社のお客様に販売できます",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "ライセンス、日本語対応、規模を比べて選べます",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "かかるのはサーバー代と、日本語化や自社向けの変更にかかる費用です",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "判定は、GitHubの公開ファイル一覧から日本語ロケールの実ファイルを数えた結果です（配布用のビルド成果物は除外）",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語化が必要な場合は、当社がその作業を含めて導入します",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "この用途に使えるオープンソースとして公開されており、当社ではこれを土台に日本語化と自社向けの変更を行って導入します",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "PowerBuilder Japan Portal",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "食品製造業向け基幹システム「Misuzu8」進化の舞台裏～30年間選ばれ続けるPowerBuilder～ ジュピターアドバンスシステムズ株式会社様事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "始発から終電まで365日25年間止まらない鉄道システムを支える開発環境「PowerBuilder」～JR九州の選択～ JR九州システムソリューションズ株式会社様事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "菓子卸業界の基幹システムを30年以上支え続けるPowerBuilderとその進化 株式会社エヌエスシーエス様事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "～物流を止めない～ PowerBuilderで実現する自動車整備業界のDX 株式会社滝川自工様事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "帳票デザイン機能を搭載し、個別のカスタマイズを大幅に削減 NRI社会情報システム株式会社様 事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「蔵王から世界へ」国内外で活躍する研削盤のトップメーカー「ミクロン精密」を支えるPowerBuilder ミクロン精密株式会社様事例",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "#12｜日本企業も「AI Builder」を探しはじめている",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "・日本企業でも「AI Builder」「AIエージェントビルダー」という職種名が使われ始めているが、仕事内容や必要な専門性は企業によって異なる",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、そこから一度視点を引き、最近の日本企業の動きを見てみたいと思います",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "この連載を始めた当初、私が使っていた「Builder」という言葉は、日本の一般的な職種名ではありませんでした",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、調べていくと海外の大手テック企業だけでなく、日本企業の採用情報にも「AI Builder」「AIエージェントビルダー」という名称が現れ始めています",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業でも「AI Builder」が職種になり始めている",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月時点で、株式会社LayerXは、バクラク事業の募集職種として「AI Builder」を掲げています",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "一方、株式会社カカクコムは、「AIエージェントビルダー」という職種を募集しています",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "一方、現在日本企業で使われ始めているAI Builderは、AIを課題解決の中心的な手段として使い、試作品やAIエージェントを実際につくる役割として語られています",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "連載を始めた後、日本企業が実際にAI Builderという職種名を使い始め、その役割を具体的に示していることは、このテーマを考えるうえで非常に興味深い動きです",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "B Market Builder Japan｜B Corp日本公式",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "B Market Builder Japan｜B Corp日本公式 読み込まれました",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本での新基準(V2.2)の審査開始は、2027年を予定しております",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本における新基準での申請開始スケジュールと料金について",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2027年1月より、B Labでは新基準（B Lab Standards V2）における日本法人向けの監査を開始いたします",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では「企業のパーパス」という切り口で、B Lab共同創業者のバート・ホウラハンによるセッションや、日本から登壇したB Corp 4社のトーク内容を振り返ってい...",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でのイベント情報、メディア掲載、そのほか最新ニュースはこちら",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "B Market Builder Japanでは、以下の日本語コンテンツを提供しています",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "B Labから発信されている情報、B Corpに関する基礎知識などを日本語で調べられるガイド",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "の公式アカウントのほか、日本語でも連絡可能な窓口も開設いたします",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でB Corpムーブメントに携わりたいみなさまからのご連絡お待ちしております",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "B Market Builder Japan",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人 B Market Builder Japan",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都世田谷区太子堂３丁目２８−５",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN BUILD - International Building & Home Week",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Leading Fair for Building & Housing Industries!",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "< Tokyo Show Register as a Visitor >",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Leading Show for Building & Housing Industries!",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN BUILD is a Japan's leading show covering building and housing industries, held twice a year in Tokyo and Osaka. It consists of 11 shows which gather Smart Building Technology, Home AI/IoT Solution, Building Material, Housing Equipment, Renovation Technology, Construction Technology, IT for Real Estate etc. from around the world!",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "1-5-102, Nanko-Kita, Suminoe-ku, Osaka, 559-0034",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "3 Chome-11-1 Ariake, Koto City, Tokyo 135-0063 Japan",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka Show 2026",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Show 2025",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Concurrent Show (Only for Tokyo Edition)",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "We also share industry news and insights on housing and construction, as well as columns about Japan Build on our blog.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN BUILD is organised by RX Japan GK - Japan's Largest Exhibition Organiser",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "RX Japan organises 109 exhibitions* a year at large exhibition halls such as Tokyo Big Sight, Makuhari Messe and Intex Osaka across a wide variety of 38 fields including jewellery, fashion, gift items, electronics, energy, IT, cosmetics and medical.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "Please visit the RX Japan website for details of 109 exhibitions in 38 fields annually organised by RX Japan.",
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "japanese-architects.com | Build a house in Japan",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A Japan-based platform of",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   },
+   {
+    "quote": "japanese-architects.com offers a wide range of Japan-based architects with proven track record and designing skills.",
+    "url": "https://japanese-architects.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "builderでコンテンツ管理（CMS）｜業務での使い方と導入 — Jul 25, 2026 · builderをコンテンツ管理（CMS）の業務にどう使うかと、導入の進め方をまとめました。 ReactやVueなどの主要フレームワークに対応したビジュアル開発ツールです。 名古屋のシステム開発会社が日本語化から導入まで行います。",
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "pass": 3
+   },
+   {
+    "quote": "PowerBuilder Japan Portal — PowerBuilder Japan Portalは、業務アプリケーションを迅速、簡単に開発できる PowerBuilder を中心とした日本の Appeon 製品ユーザー向け情報ポータルサイトです。",
+    "url": "https://www.powerbuilder.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "#12｜日本企業も「AI Builder」を探しはじめている。｜横田幸平 racco... — Jul 31, 2026 · 今回は、そこから一度視点を引き、最近の日本企業の動きを見てみたいと思います。 この連載を始めた当初、私が使っていた「Builder」という言葉は、日本の一般的な職種名ではありませんでした。",
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "pass": 3
+   },
+   {
+    "quote": "B Market Builder Japan｜B Corp日本公式 — 日本における新基準での申請開始スケジュールと料金について 2027年1月より、B Labでは新基準（B Lab Standards V2）における日本法人向けの監査を開始いたします。 それに伴い、認証取得および再認証・継続にあたっての新たな料金体系を導入します。",
+    "url": "https://bcorporation.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "建機遠隔操作装置を開発するBuilderXと総代理店契約を締結 | 住友商事 — May 21, 2024 · ICTソリューションやAIを活用する事で「実用的で使い勝手の良い遠隔操作」の実現を目指しており、中国国内では業界のリーディングプレイヤーとして鉱山や港湾などの現場を中心に既に100台超の導入実績があります。",
+    "url": "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240521",
+    "pass": 3
+   },
+   {
+    "quote": "10 Biggest House Builders in Tokyo (with Specialities and ... — Oct 31, 2025 · With that being said, here’s a breakdown of Tokyo’s major homebuilders – organized by price by tsubo (3.3m2 or 35.58ft2) – and what sets them apart in terms of design, materials, and philosophy. At this price point, you’re looking at standardized designs with limited customization.",
+    "url": "https://tokyoportfolio.com/articles/a-guide-to-10-of-the-biggest-house-builders-in-tokyo-specialities-and-prices/",
+    "pass": 3
+   },
+   {
+    "quote": "BUILDER JAPAN 人の繋がりでデジタルに新たな道を — ビルダージャパンプロジェクトでは、人と人、そして企業同士のアナログなつながり「ヒューマンネット」による、世界最大の情報網「インターネット」を媒体とした、世界に誇れる精神性、道徳観を持つ日本人ならではの「道徳ある経済戦略」を構築しています。 現在、この経済戦略によって創られた独自の経済サイクルに参画している企業・事業主は1 万社を超え、皆様の事業をお互いに助け合い、学び合い、高め合う、活気溢れる「人や企業が輝くステージ」を共に創り続けています。",
+    "url": "https://bj.kumu2.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Custom Builder Online — Nov 4, 2026 · Various case studies on Residential Projects, and Products in the Residential Remodeling and Building industry.",
+    "url": "https://www.custombuilderonline.com/custom-builder/editorial-topical/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "John Hulson Builders - Customer Case Study — \"John Hulson Builders - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/pitchco/case-study/john-hulson-builders-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "OTT Builder — White-Label Streaming Apps — Launch your own branded streaming apps — on every screen OTT Builder designs, builds and maintains white-label player apps for streaming services and resellers. Your logo, your colors, your app name — on iPhone, iPad, Mac, Apple TV, Android, Android TV, Fire TV, Samsung and LG TVs, Windows and Xbox. You own the customer; we handle the technology.",
+    "url": "https://ottbuilder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Website Builder | IM Creator Pro — Creator Pro is the industry's leading white label website builder, empowering over 2,500 companies (and millions of their clients), including some of the web's biggest brands.",
+    "url": "https://www.imcreator.com/whitelabel",
+    "pass": 3
+   },
+   {
+    "quote": "Builder – Financials, Industry Trends & Funding Info – 2026 — Founded in 2012, the company reports $365.8M revenue and 1800+ employees. Builder provides tools and services to create, scale, and manage software for enterprises and startups.",
+    "url": "https://compworth.com/company/builderai",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.ai Revenue 2025: $156.5M Est., $379.5M Raised — Oct 30, 2026 · Builder.ai 2025 estimated revenue: $156.5M. Total funding: $379.5M across 3 rounds. 1.4K employees. Founded 2012. HQ: United Kingdom. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/builder.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.io 2026 Company Profile: Valuation, Funding ...Builders Revenue, Funding & Valuation - prospeo.ioBuilder - 2025 Company Profile, Team, Funding & Competitors ...Builders Incorporated Revenue, Funding & ValuationBuilder.ai - 2026 Company Profile, Team, Funding ... - Tracxn — Information on valuation, funding, cap tables, investors, and executives for Builder.io. Use the PitchBook Platform to",
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "pass": 3
+   },
+   {
+    "quote": "Builders Revenue, Funding & Valuation - prospeo.io — Builders, Inc. is a full-service real estate company that owns and manages multi-family, commercial and industrial property. In addtion we also do third-party management for multi-family and commercial properties.",
+    "url": "https://prospeo.io/c/builders-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Builder - 2025 Company Profile, Team, Funding & Competitors ...Builders Incorporated Revenue, Funding & ValuationBuilder.ai - 2026 Company Profile, Team, Funding ... - Tracxn — Nov 27, 2025 · Builder has raised $37.2M in funding from investors like Greylock, Imaginary and M12. The company has 170 active competitors, including 35 funded and 9 that have exited. Currently led by Hill’s son, Gregory, ",
+    "url": "https://tracxn.com/d/companies/builder/__zMk_yU3jacqgr1EizCSxRt5LPyjSjapmfvi9jqYABvk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "What to Do When You Can't Find a Home Builder You're ... When you cannot find a home builder that satisfies you within your budget, the quickest shortcut is to pause and reorganize your budget and desired criteria before continuing your search.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can't access a client's Store Builder via the Amazon Solution ... Store Builder has view-only permissions and edit permissions; edit permissions allow you to create pages and edit existing ones. When requesting an external service provider to modify an Amazon Brand Store, it is safer to set only the necessary permissions according to the work required, rather than handing over all Seller Central p",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Builder's Website | Why I Looked Back at It After Our ... A Builder's Website | Why I Looked Back at It After Our MeetingHello! This is Kana from Kanaly Design.It has gotten cold so quickly over the past few days, hasn't it?",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【Copilot】 Copilot Studio Agent Builder：ナレッジ追加の正しい設... Mar 15, 2026 · この記事では、Microsoft Learn の 「Add knowledge to your agent」 を基に、Copilot Studio Agent Builder にナレッジを追加する仕組みと設計のポイントを整理しました。 今日の持ち帰りポイント： ナレッジ追加はエージェントが組織情報に基づき回答するための中核機能",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "What to Do When You Can't Find a Home Builder You're Satisfied with Within Your Budget｜青森市の住宅相談窓口",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What to Do When You Can't Find a Home Builder You're Satisfied with Within Your Budget",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you cannot find a home builder that satisfies you within your budget, the quickest shortcut is to pause and reorganize your budget and desired criteria before continuing your search. At RE CREST Co., Ltd. (Home Consultation Counter ReCREST), housing professionals organize your desired criteria in advance and verify them with home builders before introducing them to you. You can also broaden y",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Speaker: Home Consultation Counter ReCREST / Based on records: Our website's \"Home Consultation Counter\" page and official LINE menu",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why It Feels Like \"No Builder Fits the Budget\"",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"There are no home builders that fit my budget\" is listed on our website as one of the common concerns people face. Generally, it is said that when misunderstandings like the following overlap, every builder starts to look expensive.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is unclear whether the budget covers only the building itself, or is a total amount including land and miscellaneous expenses.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are many wishes, and they are all given equal weight.",
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can't access a client's Store Builder via the Amazon Solution Provider Portal (SPP)? My real-world experience and solution after being granted permissions｜pilina",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can't access a client's Store Builder via the Amazon Solution Provider Portal (SPP)? My real-world experience and solution after being granted permissions",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When providing external support for Amazon product registration and store operations, there are opportunities to access and work within a client's Seller Central.",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I used the Amazon Solution Provider Portal (SPP) to have the client formally grant me permissions to edit their Amazon Brand Store via the \"Store Builder\".",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I couldn't enter the Store Builder even though it was approved on the client's side.",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I encountered this state.",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was quite confused, wondering if I lacked permissions, if there was an issue with my SPP registration, or if the client needed to reconfigure things, but the final cause was much simpler.",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "switching to the client account using the \"Switch Account\" option at the top of the SPP",
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Builder's Website | Why I Looked Back at It After Our Meeting｜Webデザイナー│Kana",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Builder's Website | Why I Looked Back at It After Our Meeting",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello! This is Kana from Kanaly Design.",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It has gotten cold so quickly over the past few days, hasn't it? The autumn foliage is also coming to an end, and I noticed that trees that were full of colorful leaves just the other day now have far fewer leaves left.",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "November is almost over, too. Just one month left in this year. There are still so many things I want to do, so I want to make the most of the remaining time.",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Our home-building journey is also moving forward step by step.",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In a previous Note post, I wrote about how we found our builder through a referral and checked out their website after wrapping up our first meeting.",
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【Copilot】 Copilot Studio Agent Builder：ナレッジ追加の正しい設計と実装ガイド #0195｜Shinichi Kawara",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "【Copilot】 Copilot Studio Agent Builder：ナレッジ追加の正しい設計と実装ガイド #0195",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の中堅メーカーで社内デジタル推進を担当する30代のIT技術者「近畿さん」は、最近 Microsoft Copilot と社内データを連携させるプロジェクトを任されました。",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "社内では「Copilot に社内マニュアルを読ませたい」「FAQ を覚えさせたい」「倉庫管理の資料を理解させたい」などの要望が次々と上がり、情報システム部としても何とか応えたいところです。",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、実際に Copilot Studio（旧 Power Virtual Agents）に触れてみると、",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "Web サイト、SharePoint、OneDrive… どれをどう使い分けるのか",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "ファイル形式の制限は？ 更新はどう反映されるのか？",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   },
+   {
+    "quote": "大量のドキュメントを読み込ませるときの注意点は？",
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "builderonline (@builderonline) / X 💧 Energy-efficient homes leave less room for error when it comes to moisture. Builders Jimmy Tanghongs and Walt Tomala share strategies for reducing risk and improving long-term performance. Watch the BUILDER Session: bit.ly/3SvCLlS #UnderwrittenContent #HenryCompany",
+    "url": "https://x.com/builderonline",
+    "pass": 3
+   },
+   {
+    "quote": "ChudTheBuilder (@ChudTheBuilder) / X Free Speech Patriot ☦️Christ is King. 🇺🇸America First. Live IRL On PumpFun @ChudTheBuilder",
+    "url": "https://x.com/ChudTheBuilder",
+    "pass": 3
+   },
+   {
+    "quote": "X API Query Builder Query Builder Easily craft working queries or filtered stream rules for the v2 search and streaming endpoints. Note: Enrollment into relevant API access plans is required to use these endpoints How to use this tool?",
+    "url": "https://developer.x.com/apitools/query",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.io (@builderio) / X You can now move faster with AI in Publish, Builder’s visual headless CMS. Ask AI to generate and update pages, refine content to match your brand voice, check SEO and readability, cross-link content, and get more reliable results across everyday workflows.",
+    "url": "https://x.com/builderio",
+    "pass": 3
+   },
+   {
+    "quote": "Builderx (@BuilderxRobotic) / Posts / X Feb 4, 2024 · Feb 4 🚀 We're excited and thankful to share that our company's Tele+AI Operation system has been reported in International Mining! 🎉 At Builder [X] Robotics, empowering operators to work safely and effectively is our mission. Follow us to see our latest updates!🔥",
+    "url": "https://x.com/BuilderxRobotic",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・本文）": [
+   {
+    "quote": "Easily craft working queries or filtered stream rules for the v2 search and streaming endpoints.",
+    "url": "https://developer.x.com/apitools/query",
+    "pass": 3
+   },
+   {
+    "quote": "Enrollment into relevant",
+    "url": "https://developer.x.com/apitools/query",
+    "pass": 3
+   },
+   {
+    "quote": "is required to use these endpoints",
+    "url": "https://developer.x.com/apitools/query",
+    "pass": 3
+   },
+   {
+    "quote": "Explore more X API tools",
+    "url": "https://developer.x.com/apitools/query",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "builder - LinkedIn builder Construction About us BUILDER Website http://dsbldr.com Industry Construction Company size 11-50 employees",
+    "url": "https://www.linkedin.com/company/builder",
+    "pass": 3
+   },
+   {
+    "quote": "Builder.io - LinkedIn Builder is the collaborative development platform for building software with your team and AI agents. Teams build from one codebase, so everyone ships directly and ideas reach production faster.",
+    "url": "https://www.linkedin.com/company/builder-io",
+    "pass": 3
+   },
+   {
+    "quote": "MS Builder | LinkedIn At MS Builder, we don’t just build homes; we create foundations for future success and happiness. We understand that a home is more than a place to live—it’s where life’s most important moments...",
+    "url": "https://ge.linkedin.com/company/ms-builder",
+    "pass": 3
+   },
+   {
+    "quote": "Frappe Builder | LinkedIn Frappe Builder | Frappe Builder is a low-code website builder designed for simplicity, speed, and flexibility. Craft beautiful websites effortlessly with intuitive visual builder and modern design principles. Whether you're a designer looking for ease or a developer seeking customization, Frappe Builder empowers you.",
+    "url": "https://as.linkedin.com/products/frappe-technologies-frappe-builder/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Builder Magazine - FacebookSilent Builder - FacebookTREKYARDS - STAR TREK Model Building Showcase | FacebookInput-Inc. Builder Community | FacebookParameter Builder Library - Meta for DevelopersMeta Developer Documentation | Meta APIs, SDKs & GuidesMyBuilder - Facebook Nov 17, 2026 · Smart-home features can improve the buyer experience, but they can also create disconnected apps, confusing setup, ",
+    "url": "https://www.facebook.com/buildermagazine/",
+    "pass": 3
+   },
+   {
+    "quote": "Silent Builder - Facebook 17 hours ago · Silent Builder . 1,785,727 followers · 511,315 talking about this. Visual timelapse of bunkers & creative builds ️ Turning AI & DIY ideas into reality Paid collaborations / sponsorships:...",
+    "url": "https://www.facebook.com/silentbuilderofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "TREKYARDS - STAR TREK Model Building Showcase | Facebook 4 days ago · I am a model builder and Star Trek models are my favorites. I have created this page for people to show off their finished projects, tutorials, custom builds, kit bashes, dioramas, and any other created by you Star Trek awesomeness.",
+    "url": "https://business.facebook.com/groups/trekyardsmodelshowcase/",
+    "pass": 3
+   },
+   {
+    "quote": "Input-Inc. Builder Community | Facebook Public CAD https://www.github.com/input-inc/opensaint Patreon https://www.patreon.com/inputinc Part Store https://store.opensaint.org TEAM MEMBER...",
+    "url": "https://business.facebook.com/groups/inputinc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.builder.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builder.io/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builder.io/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builder.io/demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builder.io/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.builder.io/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://exbridge.jp/ai-system/builder/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powerbuilder.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/racco39/n/na8cf5de94b47",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bcorporation.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-build.jp/hub/en-gb.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-build.jp/hub/ja-jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese-architects.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyoportfolio.com/articles/a-guide-to-10-of-the-biggest-house-builders-in-tokyo-specialities-and-prices/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.custombuilderonline.com/custom-builder/editorial-topical/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.procore.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/pitchco/case-study/john-hulson-builders-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ottbuilder.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.imcreator.com/whitelabel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/builderai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/builder.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/407232-55",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/builders-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagen_shin/n/n85540c91133c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/builderonline",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ChudTheBuilder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://developer.x.com/apitools/query",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/builderio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/builder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/builder-io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ge.linkedin.com/company/ms-builder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://as.linkedin.com/products/frappe-technologies-frappe-builder/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/buildermagazine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/silentbuilderofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/trekyardsmodelshowcase/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/inputinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuilderxRobotic",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Builder 日本 導入",
+   "results": [
+    "https://exbridge.jp/ai-system/builder/",
+    "https://www.powerbuilder.jp/",
+    "https://note.com/racco39/n/na8cf5de94b47",
+    "https://bcorporation.jp/",
+    "https://www.sumitomocorp.com/ja/jp/news/topics/2024/group/20240521",
+    "https://bj.kumu2.co.jp/",
+    "https://blogs.jp.infragistics.com/column/legacy-app-web-app/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder Japan",
+   "results": [
+    "https://www.japan-build.jp/hub/en-gb.html",
+    "https://www.japan-build.jp/hub/ja-jp.html",
+    "https://japanese-architects.com/",
+    "https://tokyoportfolio.com/articles/a-guide-to-10-of-the-biggest-house-builders-in-tokyo-specialities-and-prices/",
+    "https://bj.kumu2.co.jp/",
+    "https://www.sekisuihouse-global.com/",
+    "https://japanbuilders.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder manufacturing customer case study",
+   "results": [
+    "https://www.custombuilderonline.com/custom-builder/editorial-topical/case-studies",
+    "https://www.procore.com/casestudies",
+    "https://www.ferguson.com/content/ideas-and-learning-center/case-studies/",
+    "https://www.casestudies.com/company/pitchco/case-study/john-hulson-builders-customer-case-study",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.builder.io/m/customers",
+    "https://goldresearchinc.com/case-studies/manufacturing-for-construction-company-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://ottbuilder.com/",
+    "https://partner.vw.com/partner",
+    "https://www.imcreator.com/whitelabel",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/builderai",
+    "https://getlatka.com/companies/builder.ai",
+    "https://pitchbook.com/profiles/company/407232-55",
+    "https://prospeo.io/c/builders-revenue",
+    "https://tracxn.com/d/companies/builder/__zMk_yU3jacqgr1EizCSxRt5LPyjSjapmfvi9jqYABvk",
+    "https://prospeo.io/c/builders-incorporated-revenue",
+    "https://tracxn.com/d/companies/builderai/__qy7nvX2ktAfC5cYTjxUiLzTZZ9Gx2EMXZyRXOv7Ba8A"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Builder",
+   "results": [
+    "https://note.com/recrest/n/n9a4e74f27be3?hl=en",
+    "https://note.com/pilina/n/n5d05509df7d4?hl=en",
+    "https://note.com/kanaly_design/n/nd76610df4e82?hl=en",
+    "https://note.com/kagen_shin/n/n85540c91133c",
+    "https://note.com/brand_builder01",
+    "https://note.com/rinotopapa/n/na82108b7280b?hl=en",
+    "https://note.com/shiromarublog/n/nee67763d7b98?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Builder",
+   "results": [
+    "https://x.com/builderonline",
+    "https://x.com/ChudTheBuilder",
+    "https://developer.x.com/apitools/query",
+    "https://x.com/builderio",
+    "https://x.com/BuilderLab2K",
+    "https://x.com/AI___Builder",
+    "https://help.x.com/en/business-and-advertising/custom-audiences"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Builder",
+   "results": [
+    "https://www.linkedin.com/company/builder",
+    "https://www.linkedin.com/company/builder-io",
+    "https://ge.linkedin.com/company/ms-builder",
+    "https://as.linkedin.com/products/frappe-technologies-frappe-builder/",
+    "https://gl.linkedin.com/products/aha-labs-inc--aha-builder/",
+    "https://gh.linkedin.com/in/nonsoonwuzulike",
+    "https://sg.linkedin.com/company/lct-builder-1971-pte-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Builder",
+   "results": [
+    "https://www.facebook.com/buildermagazine/",
+    "https://www.facebook.com/silentbuilderofficial/",
+    "https://business.facebook.com/groups/trekyardsmodelshowcase/",
+    "https://business.facebook.com/groups/inputinc/",
+    "https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameter-builder-library/",
+    "https://www.facebook.com/MyBuilder/",
+    "https://developers.facebook.com/docs/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.gn-app.com/en",
+    "https://shachomeikan.jp/industry_article/5902"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Builder X 投稿",
+   "results": [
+    "https://www.builderx.org/home",
+    "https://www.builderxrobotics.com/",
+    "https://builderx.fun/register",
+    "https://x.com/BuilderxRobotic",
+    "https://x.com/BUILDERS_NOTE",
+    "https://jp.builderxrobotics.com/",
+    "https://jp.builderxrobotics.com/technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部41頁・検索12回）"
+ }
+}

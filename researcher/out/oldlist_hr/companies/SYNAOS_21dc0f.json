@@ -1,0 +1,794 @@
+{
+ "name": "SYNAOS",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜未接触",
+ "researched_at": "2026-12-01T12:19:57.382768+00:00",
+ "official_url": "https://www.synaos.com/en",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$6,900,000",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Goseriede 4, Hannover, Niedersachsen 30159, DE",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "info@synaos.com",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Watch On-demand Demo Video",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "You're being redirected to the video.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With SYNAOS' fleet management, we have a solution that allows us to scale our fleet effectively and use resources efficiently. Every quarter, we will take another step forward because the system is reliable, highly available, and process-stable. In the end, this ensures the long-term viability of our site.‍",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "SYNAOS solves it with one integrated platform that scales from manual forklift workflows to large, automated robot fleets and hybrid processes.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industry proven and enterprise ready",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Keep production moving by controlling buffers and tracking loads in real time. Automate supply from storage to every work center.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Create a precise, cloud-based replica of your facility to model workflows, traffic patterns, and layout changes and identify bottlenecks, test new robot paths or buffer strategies. Fine-tune your deployment before touching the shop-floor.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Let us help: Proven Expertise for Your Automation Journey",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Let our experts lead your project from discovery and detailed planning to implementation and ongoing optimization, leveraging insights from numerous successful deployments.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "“Alongside the performance of the SYNAOS Intralogistics Platform, we were impressed by its interoperability. It is the key to our growing automation projects.”",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Software Development, Production, Optimization, Innovations, Logistics, Industry 4.0, Scrum, AGV, Production Scheduling",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and warehouses.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Headquartered in Germany, SYNAOS partners with enterprises worldwide to drive software-defined automation.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS has approximately",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by industry leaders",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer-Independent Mobile Robot Fleet Control",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize and orchestrate AMRs & AGVs from different manufacturers based on VDA 5050 and the largest partner network in the industry.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Rich Moore, US Automotive OEM",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "“Today, every OEM plant has its own optimization logic. A uniform platform such as SYNAOS' Intralogistics Platform enables standardization and scaling.”",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and warehouses.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The SYNAOS Intralogistics Platform seamlessly integrates mobile robots, IoT devices, manual vehicles, and human workers on the shop floor. Built on advanced cloud technology and the VDA 5050 standard, it delivers greater flexibility and scalability while reducing costs and enhancing operational resilience.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Rich Moore, US Automotive OEM",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "“Today, every OEM plant has its own optimization logic. A uniform platform such as SYNAOS' Intralogistics Platform enables standardization and scaling.”",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "車両メーカー（OEM）は、ROKIT LocatorやROKIT Navigatorといったモジュラー型オープンコンポーネントの活用により、開発サイクルを大幅に短縮し、市場展開を加速できる",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "For Schaeffler, AGVs are an important part of the autonomization of intralogistics. We are pleased to have a partner at our side in SYNAOS with whom we can further accelerate the global rollout of our fleet.",
+    "url": "https://www.synaos.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "SYNAOS Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SYNAOS",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SYNAOS?",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SYNAOS have?",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The All-in-One Intralogistics Platform - SYNAOS — Some customers are hesitant to fully automate intralogistics due to interoperability issues between mobile robot vendors. The SYNAOS Intralogistics Platform solves this, leveraging AWS to integrate multiple robot brands seamlessly.",
+    "url": "https://www.synaos.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS - LinkedIn 日本 — SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and warehouses. The SYNAOS Intralogistics Platform seamlessly integrates mobile robots, IoT...",
+    "url": "https://jp.linkedin.com/company/synaos",
+    "pass": 3
+   },
+   {
+    "quote": "The All-in-One Intralogistics Platform - SYNAOS — SYNAOS solves it with one integrated platform that scales from manual forklift workflows to large, automated robot fleets and hybrid processes. Vendor-agnostic control: Manage AMRs, AGVs and forklifts from a central fleet management system. No vendor lock-in, full scalability.",
+    "url": "https://www.synaos.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS | LinkedIn — SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and warehouses. The SYNAOS Intralogistics Platform seamlessly integrates mobile robots, IoT...",
+    "url": "https://jp.linkedin.com/company/synaos",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS expands into Asia Strategic partnership with NFQ ... — Mar 31, 2025 · SYNAOS develops software for intralogistics, orchestrating material flows in factories and warehouses. The SYNAOS Intralogistics Platform manages mobile robots, IIoT devices, manually operated vehicles, and shopfloor personnel.",
+    "url": "https://www.synaos.com/en/blog/synaos-expands-into-asia-strategic-partnership-with-nfq-sealed",
+    "pass": 3
+   },
+   {
+    "quote": "References & Success Stories | SYNAOS Intralogistics Platform — Leaders from industries such as automotive, food & beverage and pharmaceuticals are using the SYNAOS Intralogistics Platform to bring their intralogistics to the next level. Take a look at some of our favorite success stories.",
+    "url": "https://www.synaos.com/en/customers",
+    "pass": 3
+   },
+   {
+    "quote": "| SYNAOS Intralogistics Platform — SYNAOS has already impressively proven its performance with its AI-based software for intralogistics at other customers. In addition to the performance of SYNAOS IMP, the know-how and passion of the SYNAOS team convinced us.\"",
+    "url": "https://www.synaos.com/en/customer-stories/zf",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS Revenue, Funding & Valuation - prospeo.io — SYNAOS has raised a total of $6,900,000 across 1 funding rounds. This investment has helped the company grow and expand its operations. SYNAOS has revenue of $7,101,065, estimated valuation of $22,800,000, $6,900,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Synaos 2026 Company Profile: Valuation, Funding & Investors ...SYNAOS - 2026 Company Profile, Team, Funding, Competitors ...SYNAOS – Strategic Position & Company Metrics – 2026SYNAOS: Revenue, Competitors, Alternatives - growjo.comSYNAOS - Products, Competitors, Financials, Employees ...SYNAOS - Overview, News & Similar companies | ZoomInfo.com — Information on valuation, funding, cap tables, inve",
+    "url": "https://pitchbook.com/profiles/company/343311-94",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS - 2026 Company Profile, Team, Funding, Competitors ...SYNAOS – Strategic Position & Company Metrics – 2026SYNAOS: Revenue, Competitors, Alternatives - growjo.comSYNAOS - Products, Competitors, Financials, Employees ...SYNAOS - Overview, News & Similar companies | ZoomInfo.com — Apr 4, 2026 · SYNAOS is a seed company based in Hannover (Germany), founded in 2018 by Wolfgang Hackenberg, Tobias",
+    "url": "https://tracxn.com/d/companies/synaos/__7T2bsjKJiK3sQcMJHkVLtnbg0v-oy9NWs20jplglc14",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS – Strategic Position & Company Metrics – 2026 — Discover SYNAOS's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/synaos",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS: Revenue, Competitors, Alternatives - growjo.com — SYNAOS is synchronizing autonomous systems in production and logistics. We offer innovative software solutions for connectivity, controlling and planning of logistics and production entities.",
+    "url": "https://growjo.com/company/SYNAOS",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@synaos.com",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ボッシュ・レックスロスとSYNAOS、K.Hartwall製AMRの統合に成功 Oct 14, 2025 · VDA 5050準拠のFMSプロバイダーも統合期間の大幅な短縮が可能だ。 K.Hartwall製A-MATE® Liteに加え、ボッシュ レックスロス自社製のAMR「ACTIVE Shuttle」も、SYNAOS FMSなどVDA 5050互換のフリート管理システムへ効率的かつ迅速に統合できる。",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ボッシュ・レックスロスとSYNAOS、K.Hartwall製AMRの統合に成功｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスとSYNAOS、K.Hartwall製AMRの統合に成功",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "・VDA 5050標準で実現する次世代フリート管理",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "ローア・アム・マイン（ドイツ）発、ボッシュ・レックスロス社とマテリアルフロー管理のスペシャリストである",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "社の自律走行搬送ロボット（AMR）「A-MATE® Lite」を、SYNAOSイントラロジスティクスプラットフォームへ統合することに成功した。VDA 5050準拠のボッシュ・レックスロス製ROKITソフトウェアを搭載した同車両は、すでに生産現場で稼働している。本プロジェクトは、オープン標準であるVDA 5050が、異種混合フリートの自動化を柔軟かつスケーラブルに実現できることを実証するものだ。",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行車両の種類が増加し、メーカーも多様化する中、オペレーターは既存ワークフローへの統合、混合フリートの管理、システム間のシームレスな通信といった課題に直面している。こうした状況で注目されるのが、イントラロジスティクス分野の標準化を推進するVDA 5050規格だ。",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスのVDA 5050準拠ナビゲーションソフトウェア「ROKIT Navigator」は、異なるメーカーの車両と集中型フリート管理システム間のシームレスな通信を可能にする。A-MATE® Liteに統合されることで、ロボットの完全なVDA 5050互換性と標準化された通信を保証。高精度測位ソフトウェア「ROKIT Locator」と組み合わせることで、車両は自動化フリートシステムにおけるインテリジェントで柔軟な構成要素となる。",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   },
+   {
+    "quote": "一方、SYNAOSイントラロジスティクスプラットフォームはフリート全体を統括。両社のソリューションにより、オープンで統合的、かつ将来性のあるイントラロジスティクスシステムが実現される。",
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#SYNAOS\" - Results on X | Live Posts & Updates „ #Synaos setzt sich aus den Begriffen Synchronisieren und Chaos zusammen: Künstliche Intelligenz soll helfen, Industrieprozesse besser abzuwickeln. Dieses Feld dürfe man „nicht China und dem Silicon Valley überlassen“, sagt Synaos-Chef Hackenberg.",
+    "url": "https://x.com/hashtag/SYNAOS",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SYNAOS - LinkedIn Intelligent material flow orchestration with mobile robots, forklifts, and people. | SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and...",
+    "url": "https://www.linkedin.com/company/synaos/",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS | LinkedIn SYNAOS is a leading provider of intralogistics software, orchestrating material flows in factories and warehouses. The SYNAOS Intralogistics Platform seamlessly integrates mobile robots, IoT...",
+    "url": "https://mx.linkedin.com/company/synaos",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS - LinkedIn SYNAOS Retail Création et édition de Jeu de Société About us Industry Retail Company size 1 employee",
+    "url": "https://www.linkedin.com/company/sylvainsynaos",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Wolfgang Hackenberg – SYNAOS CEO & Co-Founder | VDMA ...Dr. Lennart Bochmann – CPO, CRO & Co-Founder at SYNAOS ...Synaps - LinkedInSynaps - LinkedIn SYNAOS develops software solutions based on artificial intelligence and state-of-the-art cloud technologies to orchestrate the factory and logistics center of the future. Taking care of all market-facing departments at SYNAOS ranging from Marketin",
+    "url": "https://de.linkedin.com/in/wolfgang-hackenberg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SYNAOS GmbH - FacebookSynavos Global | Lahore - FacebookSynaos Pc - FacebookSynaps - FacebookSYNAOS - We are incredibly proud to present the new SYNAOS ...Del Synaos - FacebookSynaps Ad - Facebook Jun 3, 2025 · 🎉 Party time! SYNAOS is nominated for the IFOY AWARD 2022. We are so thrilled! Nominated as Special of the Year is our Vehicle Localization, which is a camera-based sensor kit for cost-effi",
+    "url": "https://www.facebook.com/SYNAOS/",
+    "pass": 3
+   },
+   {
+    "quote": "Synaos Pc - Facebook Synaos Pc is on Facebook. Join Facebook to connect with Synaos Pc and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/p/Synaos-Pc-100086625639403/",
+    "pass": 3
+   },
+   {
+    "quote": "Synaps - FacebookSYNAOS - We are incredibly proud to present the new SYNAOS ...Del Synaos - FacebookSynaps Ad - Facebook Oct 26, 2026 · Synaps. 2,773 followers · 2 talking about this. Synaps is an emerging network nurturing local talent in the service of organizations seeking to understand complex environments at the grassroots level. Mar 4, 2022 · Join us in our quest to shape a software driven i",
+    "url": "https://www.facebook.com/synaps.world/",
+    "pass": 3
+   },
+   {
+    "quote": "SYNAOS - We are incredibly proud to present the new SYNAOS ... Mar 4, 2022 · Join us in our quest to shape a software driven industrial future to supercharge our society. https://en.synaos.com/career #synaos #synchronizingchaos #rebranding | Facebook",
+    "url": "https://www.facebook.com/SYNAOS/photos/we-are-incredibly-proud-to-present-the-new-synaos-identityas-a-company-with-an-i/730022238381597/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.synaos.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/synaos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.proglenth.com/cdmo/c/syneos-health-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.syneoshealth.com/who-we-are",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-maker",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/synaos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.synapse-j.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://synapse360.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/synaos-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/343311-94",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/synaos/__7T2bsjKJiK3sQcMJHkVLtnbg0v-oy9NWs20jplglc14",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/synaos",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n5013d68724d9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/SYNAOS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/synaos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/synaos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sylvainsynaos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/wolfgang-hackenberg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SYNAOS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Synaos-Pc-100086625639403/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/synaps.world/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SYNAOS/photos/we-are-incredibly-proud-to-present-the-new-synaos-identityas-a-company-with-an-i/730022238381597/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SYNAOS 日本 導入",
+   "results": [
+    "https://www.synaos.com/en",
+    "https://jp.linkedin.com/company/synaos",
+    "https://www.proglenth.com/cdmo/c/syneos-health-japan",
+    "https://jp.syneoshealth.com/who-we-are",
+    "https://jp.syneoshealth.com/",
+    "https://jp.syneoshealth.com/solutions",
+    "https://www.synapse-i.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.sunwa.co.jp/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS Japan",
+   "results": [
+    "https://www.synaos.com/en",
+    "https://jp.linkedin.com/company/synaos",
+    "https://www.synaos.com/en/blog/synaos-expands-into-asia-strategic-partnership-with-nfq-sealed",
+    "https://www.synapse-j.co.jp/",
+    "https://jp.syneoshealth.com/",
+    "https://jp.syneoshealth.com/who-we-are",
+    "https://www.synopsys.com/ja-jp.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS manufacturing customer case study",
+   "results": [
+    "https://www.synaos.com/en/customers",
+    "https://www.synaos.com/en/customer-stories/zf",
+    "https://synapse360.com/category/case-studies/",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "https://www.synology.com/en-us/company/case_study",
+    "https://acquire-one.com/customer-success/synaos/",
+    "https://aws.amazon.com/blogs/industries/from-chaos-to-control-transforming-intralogistics-using-synaos-on-aws/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/synaos-revenue",
+    "https://pitchbook.com/profiles/company/343311-94",
+    "https://tracxn.com/d/companies/synaos/__7T2bsjKJiK3sQcMJHkVLtnbg0v-oy9NWs20jplglc14",
+    "https://compworth.com/company/synaos",
+    "https://growjo.com/company/SYNAOS",
+    "https://www.cbinsights.com/company/synaos",
+    "https://www.zoominfo.com/c/synaos-gmbh/473842527"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SYNAOS",
+   "results": [
+    "https://note.com/sankituushin/n/n5013d68724d9",
+    "https://note.com/dashboard",
+    "https://note.com/synapse_jra/n/n3b9a8224f928?hl=en",
+    "https://note.com/onemorevision/n/n8e0ba857ca22?hl=en",
+    "https://note.com/onemorevision/n/n8e0ba857ca22",
+    "https://note.com/synapse_maki/n/n356ef3916737",
+    "https://note.com/kanmuinc/n/naf33dea5389e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SYNAOS",
+   "results": [
+    "https://x.com/hashtag/SYNAOS",
+    "https://x.com/Synapse144",
+    "https://x.com/synapsloans",
+    "https://x.com/SynapsNetwork",
+    "https://x.com/getsynaps",
+    "https://x.com/synapseupdates",
+    "https://x.com/SynapseGardenAI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SYNAOS",
+   "results": [
+    "https://www.linkedin.com/company/synaos/",
+    "https://mx.linkedin.com/company/synaos",
+    "https://www.linkedin.com/company/sylvainsynaos",
+    "https://de.linkedin.com/in/wolfgang-hackenberg",
+    "https://de.linkedin.com/in/lennart-bochmann/de",
+    "https://fr.linkedin.com/company/synaps-id",
+    "https://www.linkedin.com/company/synapsapp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SYNAOS",
+   "results": [
+    "https://www.facebook.com/SYNAOS/",
+    "https://www.facebook.com/p/Synaos-Pc-100086625639403/",
+    "https://www.facebook.com/synaps.world/",
+    "https://www.facebook.com/SYNAOS/photos/we-are-incredibly-proud-to-present-the-new-synaos-identityas-a-company-with-an-i/730022238381597/",
+    "https://www.facebook.com/delsynaos/",
+    "https://www.facebook.com/synavosglobal/",
+    "https://www.facebook.com/people/Synaps-Ad/61587204576757/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/chronos_shacho",
+    "https://www.synaos.com/en",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.synaos.com/",
+    "https://www.cbinsights.com/company/synaos/people",
+    "https://jp.syneoshealth.com/who-we-are"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNAOS X 投稿",
+   "results": [
+    "https://www.synaos.com/en",
+    "https://www.synaos.com/",
+    "https://academy.synaos.com/",
+    "https://x.com/retion_synapse/status/2118539651879440706",
+    "https://synanpass.com/",
+    "https://x.com/Synapse2000hs/status/2099063480548757905",
+    "https://x.com/a_synapse/reposts",
+    "https://www.youtube.com/watch?v=UhPUWIwHVio",
+    "https://www.youtube.com/watch?v=BEDo6pGHq2Y",
+    "https://x.com/inusamazo/status/2127312047432224829"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

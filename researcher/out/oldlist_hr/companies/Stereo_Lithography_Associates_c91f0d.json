@@ -1,0 +1,422 @@
+{
+ "name": "Stereo Lithography Associates",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:26:10.452545+00:00",
+ "official_url": "https://slasales.wixsite.com/website",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Investment Casting Post Production Experts",
+    "url": "https://slasales.wixsite.com/website",
+    "pass": 1
+   },
+   {
+    "quote": "Have your process traced to NIST standards. EIT Radiometers are valuable tools for establishing, validating and maintaining your UV process window. Today's UV materials need the proper exposure. Know your process is optimized with an EIT radiometer.",
+    "url": "https://slasales.wixsite.com/website",
+    "pass": 1
+   },
+   {
+    "quote": "April 8-9, 2018",
+    "url": "https://slasales.wixsite.com/website/about",
+    "pass": 1
+   },
+   {
+    "quote": "Your go to for all UV spot cure needs and repairs. We believe in providing great service and responding quickly to all our customers needs. SLA Sales has worked with the 3D / SLA printing market since 1993. Our",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   },
+   {
+    "quote": "were developed closely with 3D Systems in their post processing lab. These adhesive systems have grown to a line that has been used by the top SLA Printers in the world. Our investment casting grade adhesive has shown very low ash and has no antimony. Our water clear adhesive is perfect for today’s super clear vat resins. Our",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   },
+   {
+    "quote": "make post production with our Aptek adhesives quick and easy.",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We service most Spotcure units and have a full service department in-house. Contact us today for any needed repairs or technical help.",
+    "url": "https://slasales.wixsite.com/website",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive Manufacturing Users Group",
+    "url": "https://slasales.wixsite.com/website/about",
+    "pass": 1
+   },
+   {
+    "quote": "were developed closely with 3D Systems in their post processing lab. These adhesive systems have grown to a line that has been used by the top SLA Printers in the world. Our investment casting grade adhesive has shown very low ash and has no antimony. Our water clear adhesive is perfect for today’s super clear vat resins. Our",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Repair Resin | Stereo Lithography Associates Sales Company — UVIBOND and UVIFILL: Stereolithography Rapid Repair Penetrant / Tracking Adhesives. Ultra-fast UV adhesive designed exclusively for Stereolithography! For QuickCast and Solid-build styles. Pinpoint syringe application that has excellent adhesion to most epoxy and acrylated resin. Fix parts without rebuilding.",
+    "url": "https://slasales.wixsite.com/website/repair-resin",
+    "pass": 3
+   },
+   {
+    "quote": "SLA Sales Co. | Stereo Lithography Associates Sales Company — Ultra-fast UV adhesive designed exclusively for Stereolithography! For QuickCast and Solid-build styles. Pinpoint syringe application that has excellent adhesion to most epoxy and acrylated resin. Fix parts without rebuilding. UV Spot cure systems available today.",
+    "url": "https://slasales.wixsite.com/website",
+    "pass": 3
+   },
+   {
+    "quote": "SLA Sales Co. | Stereo Lithography Associates Sales Company — Our APTEK adhesives / resins were developed closely with 3D Systems in their post processing lab. These adhesive systems have grown to a line that has been used by the top SLA Printers in the world. Our investment casting grade adhesive has shown very low ash and has no antimony.",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   },
+   {
+    "quote": "Spare Parts | Stereo Lithography Associates Sales Company — Start Now.",
+    "url": "https://slasales.wixsite.com/website/spare-parts",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "are the best in the industry. SLA SALES replacement PCA ballasts are the best available. They basically don’t burn out like the OEM ballasts. Our full spectrum and",
+    "url": "https://www.doctoruv.com/sla-sales",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://slasales.wixsite.com/website",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://slasales.wixsite.com/website/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000095.000050375.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/guide-to-3d-printing/technologies-and-materials/stereolithography-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/3d-printers/printer-catalog/stereolithography",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/jp/printers/stereolithography/neo-stereolithography",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.starlinger.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stereolithography",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/stereo-lithography-market-key-players-japan-south-2q2of/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.doctoruv.com/sla-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stereolithography",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/stereolithography-predicts-product-life/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://purpleplatypus.com/wp-content/uploads/2022/09/Silverstone-Composites-Neo-Stereolithography-Case-Study-Purple-Platypus.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2214860419314356",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/stereo-lithography-assoc-sales-co/356541072",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/stereo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/stereo-optical-company-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/94998-61",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stereo Lithography Associates 日本 導入",
+   "results": [
+    "https://prtimes.jp/main/html/rd/p/000000095.000050375.html",
+    "https://www.stratasys.co.jp/guide-to-3d-printing/technologies-and-materials/stereolithography-technology/",
+    "https://www.stratasys.co.jp/3d-printers/printer-catalog/stereolithography",
+    "https://support.stratasys.com/jp/printers/stereolithography/neo-stereolithography",
+    "https://news.sharelab.jp/study/stereolithography-method/",
+    "https://support.stratasys.com/jp/materials/stereolithography",
+    "https://ja.3dsystems.com/stereolithography"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://slasales.wixsite.com/website/repair-resin",
+    "https://www.starlinger.com/en/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.tmuws.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stereolithography",
+    "https://slasales.wixsite.com/website",
+    "https://www.linkedin.com/pulse/stereo-lithography-market-key-players-japan-south-2q2of/",
+    "https://www.doctoruv.com/sla-sales",
+    "https://slasales.wixsite.com/website/spare-parts",
+    "https://starlite.co.jp/",
+    "https://www.stratasys.co.jp/guide-to-3d-printing/technologies-and-materials/stereolithography-technology/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stereolithography",
+    "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/stereolithography-predicts-product-life/",
+    "https://purpleplatypus.com/wp-content/uploads/2022/09/Silverstone-Composites-Neo-Stereolithography-Case-Study-Purple-Platypus.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S2214860419314356",
+    "https://www.researchgate.net/publication/385620327_StereolithographySLA_An_Innovative_Additive_Manufacturing_Process",
+    "https://www.oglemodels.com/wp-content/uploads/2023/07/Stereolithography-Case-Study_FINAL_140723.pdf",
+    "https://www.stratasys.co.in/contentassets/6ae3ccf003f4474286c321260822c4df/neo-case-studies-overview.pdf?v=49d1ba"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.daniel-one.com/create-reseller-channel-partner-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/stereo-lithography-assoc-sales-co/356541072",
+    "https://prospeo.io/c/stereo-revenue",
+    "https://prospeo.io/c/stereo-optical-company-revenue",
+    "https://pitchbook.com/profiles/company/94998-61",
+    "https://www.crunchbase.com/organization/stereolithography",
+    "https://tracxn.com/d/companies/stereolabs/__fs1ngvzP5iy0AWJXecjUG0gtF8H_823qxpNht8J0jsM",
+    "https://slasales.wixsite.com/website/service"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Stereo Lithography Associates",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/hirokimiyano",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/ikedanob",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Stereo Lithography Associates",
+   "results": [
+    "https://x.com/StereoAssoc",
+    "https://jf.x.com/images/media-preview/2105854550779265028",
+    "https://about.x.com/en",
+    "https://x.com/RealMrBean99/status/2099521259134411202",
+    "https://x.com/Spirit532_/status/2113137230587826671",
+    "https://x.com/davidluhnow/status/2123761450250600595",
+    "https://x.com/Emzyl_/status/2119735910480613715"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Stereo Lithography Associates",
+   "results": [
+    "https://ca.linkedin.com/company/stereo.associates",
+    "https://www.linkedin.com/in/tony-davis-99898420",
+    "https://www.linkedin.com/pulse/stereo-lithography-market-competitive-landscape-vlwzf",
+    "https://uk.linkedin.com/in/phill-adamson-3600671",
+    "https://uk.linkedin.com/in/warren-amsellem-ab73a9177",
+    "https://it.linkedin.com/in/gianlucazappini",
+    "https://ca.linkedin.com/in/huub-van-esbroeck"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Stereo Lithography Associates",
+   "results": [
+    "https://www.facebook.com/stereo.associates/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/stereo.associates/videos/2347620128844601/",
+    "https://www.facebook.com/stereo.associates/posts/metroen-copenhagen-airport-today-the-first-metro-line-in-denmark-is-turning-10-t/334610397000912/",
+    "https://www.facebook.com/stereo.associates/posts/right-now-we-are-working-with-a-swedish-medical-device-company-on-transforming-t/191125241349429/",
+    "https://www.facebook.com/stereo.associates/posts/come-work-in-our-office-we-have-room-a-room-with-a-view-read-more-at-the-link-or/553712771757339/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/wiki/Stereolithography",
+    "https://stereo.associates/",
+    "https://www.doctoruv.com/sla-sales",
+    "https://stereo.associates/about-us/",
+    "https://slasales.wixsite.com/website/about",
+    "https://slasales.wixsite.com/website/service"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stereo Lithography Associates X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stereolithography",
+    "https://www.doctoruv.com/sla-sales",
+    "https://slasales.wixsite.com/website/repair-resin",
+    "https://www.sciencedirect.com/science/article/pii/S2238785423031332",
+    "https://pdfs.semanticscholar.org/fa6f/11f6f1280c3962ae8f6d935c3bb58971bbff.pdf",
+    "https://slasales.wixsite.com/website/lightguides",
+    "https://www.sciencedirect.com/science/article/pii/S2405886624000320"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

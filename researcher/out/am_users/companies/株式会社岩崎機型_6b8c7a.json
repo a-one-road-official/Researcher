@@ -1,0 +1,468 @@
+{
+ "name": "株式会社岩崎機型",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:18:08.127464+00:00",
+ "official_url": "http://iwasakikigata.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "航空機部品用金型、一般製品用金型の製造 ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型、各種試作用金型、及び関連部品製造、加工 3Dモデリング、3Dスキャン及び測定",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒910-0251 福井県坂井市丸岡町一本田福所31-1-2 ⇒アクセス TEL：0776-67-0565 FAX：0776-67-1907 E-Mail： info@iwasakikigata.com",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役会長　岩﨑恭一 代表取締役社長　岩﨑恭忠 ⇒代表者挨拶",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "9名（男性：7名　女性：2名）",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "金型工場",
+    "value": "719.4ｍ 2 （218坪）",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "金型工場2",
+    "value": "89.91ｍ 2 （27坪）",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "※写真はイメージであり、自社製品の型で作製したものではありません",
+    "url": "https://iwasakikigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "守秘義務のため、お客様の製品に関わるものの掲載は控えさせて頂きます",
+    "url": "https://iwasakikigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品用金型、一般製品用金型の製造",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品用金型、一般製品用金型の製造",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がより良い製品を生み出すための金型を確かな品質で提供し、人と地球の未来を繋げる「縁の下の力持ち」として、持続可能な社会へ貢献できる会社を目指します",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の事業内容は、航空機部品用金型と一般製品用金型の製造を主とし、ロストワックス用金型、鋳造用各種金型、プラスチック成形用金型と北陸唯一の営業品目を取り扱っております",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は、軽くて強い材料として注目される複合材製品用の金型の製造に取組んでおり、「設備投資を抑えることができる金型とは？」を課題に、異業種企業様と連携確立や、大学等のご協力やご指導を賜りながら研究に力を注いでいます",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "iwasakikigata.co.ltd | ロストワックス用金型・鋳造用各種金型・プラスチック成形用金型",
+    "url": "https://iwasakikigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型工場2（木型場）",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品用金型、一般製品用金型の製造",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型・・・",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "●北陸自動車道 丸岡インターチェンジから約10分（約5ｋｍ）",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品用金型、一般製品用金型の製造",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型、各種試作用金型、及び関連部品製造、加工",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "●北陸自動車道 丸岡インターチェンジから約10分（約5ｋｍ）",
+    "url": "https://iwasakikigata.com/information/access/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がより良い製品を生み出すための金型を確かな品質で提供し、人と地球の未来を繋げる「縁の下の力持ち」として、持続可能な社会へ貢献できる会社を目指します",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "をモットーに、弊社は昭和39年より半世紀に渡り日本の製造業の原点である金型作りに邁進してまいりました",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の事業内容は、航空機部品用金型と一般製品用金型の製造を主とし、ロストワックス用金型、鋳造用各種金型、プラスチック成形用金型と北陸唯一の営業品目を取り扱っております",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "AS/EN/JISQ 9100（航空・宇宙及び防衛分野の組織に対する品質マネジメントシステム）",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は、軽くて強い材料として注目される複合材製品用の金型の製造に取組んでおり、「設備投資を抑えることができる金型とは？」を課題に、異業種企業様と連携確立や、大学等のご協力やご指導を賜りながら研究に力を注いでいます",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型・・・",
+    "url": "https://iwasakikigata.com/information/",
+    "pass": 1
+   },
+   {
+    "quote": "ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型、各種試作用金型、及び関連部品製造、加工",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "FCC（ふくいCFRP研究開発・技術経営センター）",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は、軽くて強い材料として注目される複合材製品用の金型の製造に取組んでおり、「設備投資を抑えることができる金型とは？」を課題に、異業種企業様と連携確立や、大学等のご協力やご指導を賜りながら研究に力を注いでいます",
+    "url": "https://iwasakikigata.com/information/message/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ロストワックス用金型、鋳造用各種金型、プラスチック射出成形用金型、CFRP/CFRTP用金型、各種試作用金型、及び関連部品製造、加工",
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD/CAM",
+    "url": "https://iwasakikigata.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAM",
+    "url": "https://iwasakikigata.com/equipment/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 岩崎機型 | Sakai-shi Fukui - Facebook株式会社 岩崎機型 - 【水害のお知らせ-2】 2026年8月31日（月）被害...株式会社 岩崎機型 - 【HPリニューアルのお知らせ】 弊社HPをリニュー...株式会社 岩崎機型 - 今更？と言われそうではありますが・・・ 弊社の...株式会社 岩崎機型 - CFRP製品の金型製作ご相談、試作金型、現在お持...株式会社 岩崎機型 - 福井大学フォーミュラーカー製作プロジェクトの...株式会社 岩崎機型 - お蔭様で“いいね！”を頂けておりますm (__)m... ... Sep 9, 2026 · 一番気になる問題、NC高速加工機や放電加工機、こち らは (株)牧野技術サービスに連絡。 当日午後には対応 頂き、V77・V56・a61nx・EDNC65Sと主要機械の電 気回路や加工液への浸水がなかったことを確認",
+    "url": "https://www.facebook.com/Iwasaki.kigata/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岩崎機型 - 【HPリニューアルのお知らせ】 弊社HPをリニュー... Jul 31, 2019 · 株式会社 岩崎機型 - 【HPリニューアルのお知らせ】 弊社HPをリニューアル致しました！ ... | Facebook 株式会社 岩崎機型 Jul 31, 2019 【HPリニューアルのお知らせ】",
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/hpリニューアルのお知らせ弊社hpをリニューアル致しました社内でひたすらコツコツと取り組んだリニューアル作業にて何かと至らぬ点も多いかと思いますぜひ一度ご訪問頂/2532208386810155/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岩崎機型 - 今更？と言われそうではありますが・・・ 弊社の... Nov 23, 2012 · 今更？ と言われそうではありますが・・・ 弊社のHPを立ち上げました！ (^^♪ ぜひ、一度覗いて見て下さいm (__)m http://iwasakikigata.com/ iwasakikigata.com 株式会社岩﨑機型 - ロストWax、鋳造用、プラスチック成型用、各種金型製作ならお任せください",
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/今更と言われそうではありますが弊社のhpを立ち上げましたぜひ一度覗いて見て下さいm__mhttpiwasakikigatacom/483871291663177/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岩崎機型 - 福井大学フォーミュラーカー製作プロジェクトの... Jul 28, 2017 · Recent Posts 株式会社 岩崎機型 Jan 12, 2025 【新機能性材料展】 開催場所：東京ビッグサイト 開催日：2025年1月29日（水）～31日（金） ブースNo. 東5ホール 5L-26 出展者名：株式会社ミライ化成 弊社スタッフも開催時の3日間、お手伝いさせて頂き ます。",
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/1577428285621508/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iwasakikigata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/information/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/information/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/information/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/equipment/details/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasakikigata.com/information/message/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/69669/product/detail/23277/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsu.co.jp/ems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwasakinet.co.jp/information/summary-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwasaki-kogyo.co.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iwasakinet.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsu.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Iwasaki.kigata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/hpリニューアルのお知らせ弊社hpをリニューアル致しました社内でひたすらコツコツと取り組んだリニューアル作業にて何かと至らぬ点も多いかと思いますぜひ一度ご訪問頂/2532208386810155/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/今更と言われそうではありますが弊社のhpを立ち上げましたぜひ一度覗いて見て下さいm__mhttpiwasakikigatacom/483871291663177/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Iwasaki.kigata/posts/1577428285621508/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩崎機型 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/69669/product/detail/23277/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.iwatsu.co.jp/ems/",
+    "https://iwasakikigata.com/",
+    "https://www.i-model.jp/",
+    "https://iwasakikigata.com/information/aboutus/",
+    "http://www.i-model.jp/syourot.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩崎機型 会社概要 事業内容",
+   "results": [
+    "https://www.iwasakinet.co.jp/information/summary-4/",
+    "https://www.iwasaki-kogyo.co.jp/company/",
+    "https://iwasakikigata.com/information/aboutus/",
+    "http://www.k-iwasaki.co.jp/about.html",
+    "https://www.i-w-a.co.jp/business",
+    "https://iwasakikigata.com/information/",
+    "https://www.iwasakinet.co.jp/information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩崎機型 お問い合わせ メール",
+   "results": [
+    "https://www.iwasakinet.co.jp/contact/",
+    "https://iwasakikigata.com/contact/",
+    "https://www.iwatsu.co.jp/contact/",
+    "https://iwasaki-kogyo.com/mailto/",
+    "https://www.iwasakinet.co.jp/cgi/support/kajima/contact/",
+    "https://iwasakikigata.com/",
+    "https://www.iwasaki.co.jp/contact/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岩崎機型",
+   "results": [
+    "https://tales.note.com/yuiba_yu/board/threads/t2lfcfrcwrxy7",
+    "https://note.com/shiny_otter8/n/nc8d14beefcc2",
+    "https://note.com/taktak592/n/nf9491d22a467",
+    "https://tales.note.com/haruhisa2026/wt4bjq6uew6xg",
+    "https://note.com/ohba_artlife/n/n13c9ac1d28ab",
+    "https://note.com/pilot_echium9601/n/nfdabb947671d",
+    "https://note.com/bonustrack/n/n99a271118f80"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岩崎機型",
+   "results": [
+    "https://x.com/iwatsu01print",
+    "https://x.com/leicageo_japan",
+    "https://x.com/nami_iwasaki",
+    "https://x.com/iwasaki_123",
+    "https://x.com/jimmy_iwasaki",
+    "https://x.com/Graphtec_Japan/status/2072184207074627639",
+    "https://x.com/iwasakitama"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩崎機型",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 岩崎機型",
+   "results": [
+    "https://www.facebook.com/Iwasaki.kigata/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/hpリニューアルのお知らせ弊社hpをリニューアル致しました社内でひたすらコツコツと取り組んだリニューアル作業にて何かと至らぬ点も多いかと思いますぜひ一度ご訪問頂/2532208386810155/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/今更と言われそうではありますが弊社のhpを立ち上げましたぜひ一度覗いて見て下さいm__mhttpiwasakikigatacom/483871291663177/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/1577428285621508/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/お蔭様でいいねを頂けておりますm__m殆ど更新も出来ないのにありがとうございます今後もよろしくお願い致します/292345317463151/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/水害のお知らせ-22026年8月31日月被害状況工場内全てに浸水場内は泥だらけ水により浮いた物が散乱被害があった社員には自宅を優先するよう連絡人的被害はなかった/1634717111772732/",
+    "https://www.facebook.com/Iwasaki.kigata/posts/cfrp製品の金型製作ご相談試作金型現在お持ちの金型の改造等いかにコスト削減出来るかお客様と一緒に考えますロット数が少ない射出成形品のご対応も可能ですまずは一度/1917171188313881/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩崎機型 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/satoshiiwasaki/all",
+    "https://iwasakikigata.com/",
+    "https://iwasakikigata.com/information/aboutus/",
+    "https://note.com/satoshiiwasaki/n/na2d9eb476dc3",
+    "https://www.iwasakinet.co.jp/information/greeting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩崎機型 X 投稿",
+   "results": [
+    "https://x.com/443iwasaki",
+    "https://iwasakikigata.com/",
+    "https://search.yahoo.co.jp/realtime/search/岩崎/",
+    "https://x.com/iwski/status/2111268794287223026",
+    "https://iwasakikigata.com/information/aboutus/",
+    "https://prtimes.jp/main/html/rd/p/000000126.000097099.html",
+    "https://iwasaki-kikai.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

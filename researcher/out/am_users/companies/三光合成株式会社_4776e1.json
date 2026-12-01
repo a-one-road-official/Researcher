@@ -1,0 +1,1662 @@
+{
+ "name": "三光合成株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:31:03.712487+00:00",
+ "official_url": "https://www.sankogosei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　会長　黒田 健宗 代表取締役　社長　久住 アーメン",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役 会長",
+    "value": "黒田 健宗",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役 社長",
+    "value": "久住 アーメン",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役会長 黒田健宗 代表取締役社長 久住アーメン",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒939-1698 富山県南砺市土生新1200番地 TEL. 0763-52-1000 FAX. 0763-52-1925",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "エスバンス株式会社　本社 <Web>",
+    "value": "〒573-0144 大阪府枚方市野村中町62番1号 [地図] TEL：072-858-1121　　FAX：072-859-0522",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "(2)所在地",
+    "value": "Prachin Buri 25140, Thailand",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260803506894/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "label": "本社 所在地",
+    "value": "日本 〒 939-1698 富山県 南砺市 土生新1200番地 北緯36度31分54.2秒 東経136度52分29.5秒 ﻿ / ﻿ 北緯36.531722度 東経136.874861度 ﻿ / 36.531722; 136.874861 座標 : 北緯36度31分54.2秒 東経136度52分29.5秒 ﻿ / ﻿ 北緯36.531722度 東経136.874861度 ﻿ / 36.531722; 136.874861",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "単体：730名 連結：2,867名 （2026年5月31日現在）",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "単体733人（2024年5月）",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "１．合成樹脂成形品の製造並びに販売 ２．機械、電子部品の製造並びに組立加工 ３．合成樹脂成形用金型の設計、製造並びに販売 ４．工業製品用のデザイン、設計、試作並びに販売 ５．工業用ロボット、各種機械器具の自動制御装置の設計、製造並びに販売 ６．前各号に附帯関連する一切の事業",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "1.合成樹脂成形品の製造並びに販売 2.機械、電子部品の製造並びに組立加工 3.合成樹脂成形用金型の設計、製造並びに販売 4.工業製品用のデザイン、設計、試作並びに販売 5.工業用ロボット、各種機械器具の自動制御装置の設計、製造並びに販売 6.前各号に附帯関連する一切の事業",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "富山工場",
+    "value": "〒939-1698　富山県南砺市土生新1200番地 [地図] TEL：0763-52-7111　　FAX：0763-52-3437",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "大窪工場",
+    "value": "TEL：0763-62-7111　　FAX：0763-62-7117 （〒939-1855 富山県南砺市大窪１８５ [地図] ）",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "群馬工場",
+    "value": "〒370-3403　群馬県高崎市倉渕町水沼３８５番地 [地図] TEL：027-378-2522　　FAX：027-378-2524",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "伊勢崎工場",
+    "value": "〒372-0855　群馬県伊勢崎市長沼204番地2 [地図] TEL：0270-32-5551　　FAX：0270-32-9575",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "熊谷工場",
+    "value": "〒360-0012　埼玉県熊谷市上之 2961-3 番地 [地図] TEL：048-580-6005　　FAX：048-580-6007",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "静岡工場",
+    "value": "〒437-1434　静岡県掛川市下土方3560番地 [地図] TEL：0537-74-2512　　FAX：0537-74-3443",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "滋賀工場",
+    "value": "〒527-8542　滋賀県東近江市蛇溝町1554番地 [地図] TEL：0748-22-6100　　FAX：0748-24-1160",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "工場技術",
+    "value": "富山、埼玉、群馬、静岡",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/newgraduate.html",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "単体225億円、連結561億円 （2017年5月期）",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "最高の精度の製品を、最短の納期＆最低のコストでお客さまにお届けする…",
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ナントテックショップは樹脂製品の製造・販売に携わる",
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は、工業用電機機器や情報通信機器、車両、家庭用電化製品、",
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は、工業用電機機器や情報通信機器、車両、家庭用電化製品、住宅設備、介護用品など、あらゆる分野で幅広く活用されています",
+    "url": "https://www.sankogosei.co.jp/ja/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品はすべて微細精度と安定した品質を誇り、自社設計による金型精度の高さを実証しています",
+    "url": "https://www.sankogosei.co.jp/ja/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックは、「軽く、強く、美しく、腐食に強い」などすぐれた性質を持ち、現代社会の中であらゆる産業製品に使用され、豊かな暮らしづくりの一端を担っています",
+    "url": "https://www.sankogosei.co.jp/ja/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社はプラスチックの利点を極限まで引き出して製品や部品に実現させます",
+    "url": "https://www.sankogosei.co.jp/ja/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要品目：大型内外装製品、大型機能部品",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械 | 製品紹介 | 三光合成株式会社",
+    "url": "https://www.sankogosei.co.jp/ja/product/industrial.html",
+    "pass": 1
+   },
+   {
+    "quote": "４．工業製品用のデザイン、設計、試作並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂製品の製造及び販売を目的として有限会社寶化學工業所を創業",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品の需要増大に対応し、群馬県に群馬工場を新設",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "みなさんの暮らしに身近なプラスチック製品をつくっています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが手掛ける製品は工業用から家庭用まであらゆる分野で幅広く活用され最先端の製品の機能とデザインを支えています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "テレビやエアコンなどの家電製品のパーツも手掛けています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質なプラスチック成形技術で、日常生活に欠かせない製品を支えています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは高品質なプラスチック製品を作るための「金型」から設計・製造しています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "この様な状況のもと、当社グループでは前連結会計年度に引き続き、付加価値の高い製品の受注と生産体制",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "商品及び製品 2,467 2,398",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「イノベーション」（高精度な製品開発、高度な加工技術、経営システム）",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260731504546/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「イノベーション」（高精度な製品開発、高度な加工技術、経営システム）",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループは、製品設計・金型製作・成形・塗装・組立から省力化機器の製作まで一貫した生産体制を構築",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループとしましては、より付加価値の高い製品や金型の受注活動を積極的に行うとともに、安定した収",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "① 収益力のさらなる向上のため、グループ各社をあげて、高付加価値製品の受注拡大を図り、製品開発時間の短",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "努め、お客様に満足いただける業界でのトップクラスの品質、価格、納期及び製品開発をも含めた生産競争力の",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループが行う事業活動及び製品、サービスが環境に与える影響を鑑み、それらがもたらすリスク及び機会を特定",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループの事業は、欧州・アジア・北米における製品の生産と販売が含まれており、各地域における売",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループで製造している製品の中には、自動車のブレーキ倍力装置に使用されるボデーバルブのような重",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "には慎重を期しておりますが、万一当社の製品に不良があり、それが原因で事故等が発生した場合、当社グルー",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（注2）重要保安部品：その製品の不適合が直接人命に係わる事故又は火災の原因になる部品のこと",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループの事業における原材料価格は、原油価格の動向等により大きく変動する可能性があり、製品価格",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(9)新製品開発について",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループは、他社製品と差別化できる技術とノウハウを蓄積してきましたが、これらの独自の技術とノウ",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "この様な状況のもと、当社グループにおきましては、前連結会計年度に引き続き、付加価値の高い製品の受注",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループの研究開発活動においては、高品質・高付加価値の製品開発を継続するとともに、生産のムダを省き",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "生産コストを押えたものづくりができる製品の開発を進めております",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ＯＡ機器及び家電分野の製品開発においては、海外での受注拡大及び収益向上のため、金型設計及び成形技術によ",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "これらの技術を広く他の製品にも活用できる様に、さらなる技術開",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "めとする各種車両の製品開発に積極的に取り組み、製品コストを大幅に低減する取り組みの展開を図っています",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "年、車両に用いられる電池ケースなどは大型化が進んでおり、より大きな製品を低コストで生産するための検討をこ",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、製品設計の観点からもお客様の開発部門との連携を進め将来の製品要求に対応するような機能を盛り込む",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "射出成形などの研究開発に取り組むとともに、複合材料を用いた製品開発を進めることで、軽量化と高強度を実現す",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材料を用いた製品に対して、これまで蓄積した加工方法の展開や製品試作を積極的に進めており、量産化に向けた課",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "解析モデルと製品モデルとの間で製品形状のデータ",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、成形品の使用環境下における変形を予測や製品の廃棄時のプラスチックリサイクル",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4.工業製品用のデザイン、設計、試作並びに販売",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "成形品およびその関連製品を製造販売する企業である",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "当初は単純な部品からスタートしましたが、顧客である自動車メーカーからの厳しい要求に応え続ける中で、徐々に技術力を高め、内外装部品からエンジン周辺の重要保安部品まで、幅広い製品を手掛けるようになりました",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品は、人の命を預かる製品です",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "同社のビジネスモデルの核心は、顧客の新車開発や製品開発の、非常に早い**「企画・設計段階」から深く関与していく**ことにあります",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "顧客の設計者と三光合成の技術者が一体となり、「どのような形状にすれば、強度を保ちつつ軽量化できるか」「この機能を実現するには、どのようなプラスチック材料が最適か」といった議論を重ね、二人三脚で製品を作り上げていきます",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "このプロセスの中で、製品の心臓部である**「金型」**も、顧客との共同開発に近い形で設計・製作されます",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "製品の品質とコストを決定づける最も重要な要素である金型を、自社内で高精度に作り上げる技術力",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "日本のマザー工場で開発された金型や生産技術を各海外拠点に展開することで、世界中どこでも、日本と同じ品質の製品を供給できる体制を構築",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成は、単に図面通りに製品を作るだけではありません",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "耐熱性、耐薬品性、摺動性、電磁波シールド性など、製品に求められる様々な機能を実現する最適な材料と成形法を提案します",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "利益面では、原材料である石油化学製品の価格変動が、利益率を左右する大きな要因となります",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "原材料価格が高騰した場合は、それを製品価格に転嫁できるかが焦点となりますが、顧客との強い信頼関係と、コストダウン提案力によって、一定の利益水準を確保するビジネスモデルを構築しています",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品・サービスの深堀り：プラスチックに命を吹き込む技",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "金型は、たい焼きの型のように、溶かしたプラスチックを流し込んで製品を作るための金属製の型ですが、その精度はミクロン（0.001ミリ）単位で管理されます",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ナントテックショップは樹脂製品の製造・販売に携わる",
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は合成樹脂成形品の製造・販売およびその金型の設計・製造なども行っております",
+    "url": "https://www.sankogosei.co.jp/ja/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来の樹脂成形技術では、金型内に残留する空気の影響により、樹脂を極めて細い流路の先端まで充填することが難しく、流路幅は10µm程度が限界とされていました",
+    "url": "https://www.sankogosei.co.jp/ja/news/news20260707_0000000000000001.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂、熱硬化性樹脂の生産実績がございます",
+    "url": "https://www.sankogosei.co.jp/ja/product/industrial.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：PS、PP",
+    "url": "https://www.sankogosei.co.jp/ja/product/appliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：PPS-GF50%",
+    "url": "https://www.sankogosei.co.jp/ja/product/appliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：AS-G10%",
+    "url": "https://www.sankogosei.co.jp/ja/product/appliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：PBT-GF15%",
+    "url": "https://www.sankogosei.co.jp/ja/product/appliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "１．合成樹脂成形品の製造並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "３．合成樹脂成形用金型の設計、製造並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "合成樹脂製品の製造及び販売を目的として有限会社寶化學工業所を創業",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社三光化学工作所を設立、合成樹脂成形品の製造並びに販売を開始",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社目的を変更し、「合成樹脂材料積層品、レジンの製造並びに販売」を追加",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "商号を株式会社三光化学工作所から三光合成樹脂工業株式会社に変更",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐衝撃性フェノール樹脂の成形材料の開発により電灯器具用配線器具の生産を開始",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製フェノール樹脂成形材料の研究により、ナイロン撚糸用ボビンを開発",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "関西地区の製造拠点として、子会社大阪三光合成樹脂工業株式会社を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "静岡県及び関東地区の製造拠点として、子会社東京三光合成樹脂工業株式会社を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "東海地区の製造拠点として、子会社名古屋三光合成樹脂工業株式会社を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "商号を三光合成樹脂工業株式会社から三光合成株式会社に変更",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は合成樹脂成形品の製造・販売およびその金型の設計・製造なども行っております",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "1944年９月 株式会社三光化学工作所を設立、合成樹脂成形品の製造並びに販売を開始",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1948年３月 商号を株式会社三光化学工作所から三光合成樹脂工業株式会社に変更",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1990年６月 商号を三光合成樹脂工業株式会社から三光合成株式会社に変更",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "炭素繊維を用いた新技術の開発では、熱硬化性のＣＦＲＰ（CarbonFiberReinforced Plastics）の加工技術や、",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "熱可塑性のＣＦＲＴＰ（CarbonFiberReinforced Thermo Plastics）の加工技術の開発、炭素繊維複合材料による",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "射出成形などの研究開発に取り組むとともに、複合材料を用いた製品開発を進めることで、軽量化と高強度を実現す",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1.合成樹脂成形品の製造並びに販売",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "3.合成樹脂成形用金型の設計、製造並びに販売",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和23年）3月 - 三光合成樹脂工業株式会社に社名変更",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "高い耐熱性と、電磁波を遮断する性能が必要とされ、特殊な機能性樹脂が使用されます",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "製品の図面をもとに、CAE（Computer Aided Engineering）と呼ばれるシミュレーション技術を駆使し、金型の中での樹脂の流れ方や固まり方を予測",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "ウェルドライン（樹脂の合流痕）やヒケ（窪み）といった成形不良が起きないよう、最適な金型構造を設計します",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888） ★3.0 樹脂部品の世界展開、利益成長と借入負担の分岐点｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888） ★3.0 樹脂部品の世界展開、利益成長と借入負担の分岐点",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成株式会社（証券コード：7888、東証プライム上場）は、1940年創業の合成樹脂成形品メーカーです",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "製品はすべて微細精度と安定した品質を誇り、自社設計による金型精度の高さを実証しています",
+    "url": "https://www.sankogosei.co.jp/ja/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は合成樹脂成形品の製造・販売およびその金型の設計・製造なども行っております",
+    "url": "https://www.sankogosei.co.jp/ja/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "おもに、自動車部品、情報・通信機器部品や家電用部品、医療用機器部品などに用いられています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "本事業では、当社が保有する特許技術である「ガス透過性金型」を活用し、医療・バイオ分野で需要が高まる使い捨てマイクロ流路チップの量産技術開発に取り組みます",
+    "url": "https://www.sankogosei.co.jp/ja/news/news20260707_0000000000000001.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来の樹脂成形技術では、金型内に残留する空気の影響により、樹脂を極めて細い流路の先端まで充填することが難しく、流路幅は10µm程度が限界とされていました",
+    "url": "https://www.sankogosei.co.jp/ja/news/news20260707_0000000000000001.html",
+    "pass": 1
+   },
+   {
+    "quote": "本研究では、当社独自のガス透過性金型技術により金型内部のガスを効率的に排出することで、従来比約1/10となる1µmレベルの極微細流路成形技術の確立を目指します",
+    "url": "https://www.sankogosei.co.jp/ja/news/news20260707_0000000000000001.html",
+    "pass": 1
+   },
+   {
+    "quote": "三光合成では自動車の機能モジュールに搭載される超精密成形品からスタイル形成になくてはならない外観部品、また車両のEV化の流れに追随するバッテリ部品に至るまで多様なレンジで対応可能です",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要品目：大型射出成形金型およびメンテナンス、オリジナルホットランナーシステム",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要品目：大型車両部品、大型射出成形金型",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要品目：中型～大型車両部品、医療部品",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要品目：中型～大型射出成形金型の製作販売、修理メンテ",
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "pass": 1
+   },
+   {
+    "quote": "情報通信機器、電力計量器、バッテリー、医療機器、浄水器など幅広い分野での実績、経験があります",
+    "url": "https://www.sankogosei.co.jp/ja/product/industrial.html",
+    "pass": 1
+   },
+   {
+    "quote": "2024年にクリーンブースを設置し、医療機器分野にも積極的に取り組んでいます",
+    "url": "https://www.sankogosei.co.jp/ja/product/industrial.html",
+    "pass": 1
+   },
+   {
+    "quote": "３．合成樹脂成形用金型の設計、製造並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "５．工業用ロボット、各種機械器具の自動制御装置の設計、製造並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作を目的として子会社三光精機株式会社を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "定款目的に「金型設計製作、デザイン設計、省力機器の設計製作」を追加",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "英国に金型の製造と販売子会社SET EUROPE LTD.を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "マレーシアに関連会社の車両金型製造会社 PST MOULD SDN BERHADを設立（現社名：SANKO TATEMATSU PP MOULD SDN BERHAD）",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "インドに関連会社（金型製作会社）SANKO SEKISUI JRG TOOLING INDIA PRIVATE LTD.を設立",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "伊勢湾岸自動車道 豊明インター下車 国道23号線上重原インターより15分",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "伊勢湾岸自動車道 豊田南インター下車 国道155号線～県道51号線を走り30分",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は合成樹脂成形品の製造・販売およびその金型の設計・製造なども行っております",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "おもに、自動車部品、",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "情報・通信機器部品や家電用部品、医療用機器部品",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のバンパーやドアパネルなどの外装部品、内装の操作パネルやエアコンの吹き出し口など、快適性や安全性を高めるプラスチック部品を製造しています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "機能部品とは、モーターやバッテリーなどの自動車の基本性能を支える重要部品で、これがないと車は動きません",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社の高度な金型技術で軽量化やデザイン性の向上にも貢献しています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは高品質なプラスチック製品を作るための「金型」から設計・製造しています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "高い精度が求められるため、最先端の技術を活用し、長く使える耐久性の高い金型を提供しています",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産技術、金型設計、品質管理、営業、生産管理、",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/newgraduate.html",
+    "pass": 1
+   },
+   {
+    "quote": "（成形、金型、測定、CAD、英語、中国語、",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/newgraduate.html",
+    "pass": 1
+   },
+   {
+    "quote": "（成形、金型、測定、CAD、英語、",
+    "url": "https://www.sankogosei.co.jp/ja/recruit/career.html",
+    "pass": 1
+   },
+   {
+    "quote": "に生産拠点を有し、自動車部品向けをはじめとする精密プラスチック射出成形品の製造・販売を手掛",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループは、自動車用部品、情報・通信機器用部品、家電用部品等のプラスチック成形品及",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "び関連金型の製造販売を主力事業とし、北米においては米国インディアナ州（連結子会社「Sanko",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "米国自動車業界では、電動化を巡る需要動向が変化する中、通商政策の影響等を背景に自動車部品",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "部地域における自動車関連サプライチェーンへのアクセスを強化するため、米国南部における生産",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「Cumberland Plastic Systems, LLC」は、自動車業界に加え、電動工具業界向けなど非自動車",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（４）事業内容 自動車部品向けプラスチック成形品の製造・販売",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型 3,300 5.9",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型は減収となりましたが、車両用内外装部品及び家電その他の部品の増収により、売上高は8,584百万",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型は減収となりましたが、車両用内外装部品の増収により、売上高は2,561百万円（前年同期比4.8%",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "車両用内外装部品及び金型の増収により、売上高は8,127百万円（前年同期比8.3%増）、セグメント利益",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "車両用内外装部品及び金型の増収により、売上高は5,444百万円（前年同期比17.0%増）、セグメント利益",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型事業 2,282 312 375 107 3,077",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型事業 1,905 13 556 809 3,284",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1991年６月 三光精機株式会社及び三光エンジニアリング株式会社の２子会社を吸収合併し、金型及び省力化機",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2015年４月 株式会社積水工機製作所（連結子会社）の株式を追加取得し金型事業を強化",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（情報・通信機器用部品、自動車用部品、家電用部品など）並びにプラスチック成形用金型の製造販売を主要な事",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SET EUROPE LTD. 英国ランカシャー州 千スターリングポンド1,000 プラスチック成形用金型の製造販売 100.0 当社よりプラスチック成形用金型等の供給を受けております",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＊１ 中国天津市 千米ドル3,600 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 100.0",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "限公司 中国上海市 千米ドル300 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 90.0 当社よりプラスチック成形用金型及び同原材料等の供給を受けております",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "司 中国廣州市 千米ドル500 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 100.0 当社よりプラスチック成形用金型及び同原材料等の供給を受けております",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＊１ 大阪府枚方市 百万円100 プラスチック成形用金型の製造販売 100.0",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "中国孝感市 千米ドル5,400 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 100.0",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "東莞三樺塑膠有限公司 中国東莞市 千米ドル1,000 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 100.0 当社よりプラスチック成形用金型及び同原材料等の供給を受けております",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "三光合成九州株式会社 大分県宇佐市 百万円100 プラスチック成形品の製造販売及びプラスチック成形用金型の販売 100.0",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループは、製品設計・金型製作・成形・塗装・組立から省力化機器の製作まで一貫した生産体制を構築",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループとしましては、より付加価値の高い製品や金型の受注活動を積極的に行うとともに、安定した収",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Make your dreams of life more colorful and vivid",
+    "url": "https://www.sankogosei.co.jp/ja/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのためにコンピュータを標準的に開発プロセスで利用し、CAEをはじめCAD/CAMによる高い技術水準と豊富なノウハウを活かして、お客様のご要望にお応えしています",
+    "url": "https://www.sankogosei.co.jp/ja/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ferropuerto 205 Rincon de Tamayo Celaya Guanajuato C.P.38150",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "Eastern Seaboard Industrial Estate, 64/20 Moo 4, Soi E16, Tambon Pluakdaeng, Amphur Plunakdaeng, Rayong 21140, Thailand",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "Rojana industrial park Phase 2, 21/14 Moo 9, T.Kanham, A.U-Thai, Phranakorn Sri Ayutthaya 13210, Thailand",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "Jl. Surya Utama Kav I-21A, Kawasan Industri Suryacipta, Karawang, West Java 41363 Indonesia",
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "（２）所在地 Opelika, Alabama, U.S.A.",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金属光造形複合加工機（３Ｄプリンター）を用いた金型作りを積極的に行い、生産性の良い金型を製作しておりま",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "STLは、SIAM AISIN CO.,LTDより自動車用ブレーキ部品に関する損害賠償請求について、タイ国仲裁機関へ",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260803506894/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1)名 称： SIAM AISIN CO.,LTD.",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260803506894/pdfFile.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "４．工業製品用のデザイン、設計、試作並びに販売",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "動車メーカーなど顧客に向けた技術の紹介を行い、多くの企業から試作検討の依頼を受けており、これらの技術を市",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材料を用いた製品に対して、これまで蓄積した加工方法の展開や製品試作を積極的に進めており、量産化に向けた課",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "囲を拡げるために大学や公設試験所との共同研究を行っており、客先からの試作依頼もあり量産に向けた技術開発の",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4.工業製品用のデザイン、設計、試作並びに販売",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成の収益は、国内外の自動車メーカーや大手部品メーカー（ティア1）からの受注生産によって成り立っています",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "社外取締役（社外監査役）への情報伝達は電話・メール等にて担当部署にて実施し、取締役会の議案・資料については事前に配布し検討期間を",
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260731504546/pdfFile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ | 三光合成 テックショップ",
+    "url": "https://en.sankogosei.shop/contact-5",
+    "pass": 3
+   },
+   {
+    "quote": "mail:m.okitsu@sankogosei.co.jp",
+    "url": "https://en.sankogosei.shop/contact-5",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三光合成株式会社 | プラスチック精密工業部品のグローバルサプライヤ... — 三光合成株式会社は富山県南砺市に本社を置くプラスチック製精密工業部品のグローバルサプライヤーです。 製品の企画・設計から、金型製造、生産・組立まで全ての工程を自社で行えます。 世界各地の工場で生産した製品をお客様にお届けします。",
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成 - Wikipedia — 沿革 1940年 （昭和 15年）10月 - 有限会社寶化學工業所創業 [2]。 1944年 （昭和19年）9月 - 株式会社三光化学工作所設立 [2]。 1948年 （昭和23年）3月 - 三光合成樹脂工業株式会社に社名変更 [2]。 1990年 （平成 2年）6月 - 現社名に変更 [2]。",
+    "url": "https://ja.wikipedia.org/wiki/三光合成",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社情報 | 三光合成株式会社会社情報 | 三光合成株式会社 プラスチック精密工業部品のグローバル...事業内容 - 三光株式会社会社情報 | 三光株式会社三光合成 - Wikipedia会社概要・沿革｜三光化成株式会社｜プラスチック精密部品の設計・製...Sanko Gosei Ltd (7888) について - Investing.com 日本 — 本企業の会社概要をご覧いただけます。 当社、三光合成（株）は1940年にプラスチック工業部品メーカーとして創業、以来80余年にわたりたゆみない努力を重ね、今日のプラスチック製精密工業部品製造のリーディングカンパニーとして実績と基盤を築いてまいりました。 Distributor Distributor 私たちは化学専門会社として、創業以来化学製品の取り扱いに特化してまいりました。 実際に海外へ足を運び、国内で製品化されていない材",
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 三光合成株式会社 プラスチック精密工業部品のグローバル... — 当社、三光合成（株）は1940年にプラスチック工業部品メーカーとして創業、以来80余年にわたりたゆみない努力を重ね、今日のプラスチック製精密工業部品製造のリーディングカンパニーとして実績と基盤を築いてまいりました。",
+    "url": "https://www.sankogosei.co.jp/ja/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 三光合成 テックショップ — ☞こちらをクリック☜ お見積り・技術的なご相談などお気軽にお問合せください お問い合わせ 電話・メールでの お問い合わせ 富山県南砺市是安4185番地 TEL:0763-62-3899 mail:m.okitsu@sankogosei.co.jp",
+    "url": "https://en.sankogosei.shop/contact-5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【徹底解剖】三光合成(7888) - EV時代のキープレイヤーか？世界を走る... Jul 12, 2025 · 今回、徹底的にデュー・デリジェンス（企業精査）を行うのは、東証プライムに上場する三光合成（7888）。 自動車部品を主軸とする、精密プラスチック成形品のグローバルメーカーです。",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888） ★3.0 樹脂部品の世界展開、利益成長と借入負担の分... Oct 19, 2026 · ¥250 / 月 参加手続きへ ログイン #日本株 #NISA #企業分析 #個別株 #決算分析 #決算短信 #三光合成 AIによる個別株情報分析室 フォロー トップ 投資・マネー 日本株",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "【決算分析】三光合成株式会社（7888）2026年5月期 決算短信〔日本基... Jul 15, 2026 · 今回の決算を簡単に表すと「一時的な大きな費用で利益は減ったが、本業と北米事業は力強く成長した決算」 出典情報 ・出典資料: 2026年5月期 決算短信〔日本基準〕（連結） ・発行元: 三光合成株式会社 ・発行日: 2026年7月14日 ・URL: https://www.sankogosei.co.jp",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888）EPS×PERレンジ分析と今後の展望 1. 企業概要 三光合成株式会社（証券コード：7888、東証プライム上場）は、1940年創業の合成樹脂成形品メーカーです。 本社は富山県南砺市にあり、自動車部品を主力に、情報通信機器、家電向け部品などを幅広く展開。",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【徹底解剖】三光合成(7888) - EV時代のキープレイヤーか？世界を走るクルマを支える「見えない巨人」の実力｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "【徹底解剖】三光合成(7888) - EV時代のキープレイヤーか？世界を走るクルマを支える「見えない巨人」の実力",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "世界中の道を走る、無数の自動車。その洗練されたデザインの内部には、数万点もの精密な部品が複雑に組み合わさっています。インパネの滑らかな曲線、ドアハンドルの確かな触感、そしてエンジンやモーターの性能を支える機能部品。これらの多くが、実は「プラスチック」で作られていることを、あなたは意識したことがあるでしょうか。",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "今回、徹底的にデュー・デリジェンス（企業精査）を行うのは、東証プライムに上場する",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "。自動車部品を主軸とする、精密プラスチック成形品のグローバルメーカーです。富山県に本社を置くこの企業は、決してメディアで大きく報じられるような派手な存在ではありません。しかし、その技術力とグローバルな供給網は、国内外の主要な自動車メーカーから絶大な信頼を獲得し、世界の自動車産業にとってなくてはならない「見えない巨人」として、確固たる地位を築いています。",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "今、自動車業界は「CASE（コネクテッド、自動運転、シェアリング、電動化）」という、100年に一度の革命の渦中にあります。特に「EVシフト」は、従来の部品サプライヤーにとって、存亡をかけた試練であると同時に、千載一遇のチャンスでもあります。",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "エンジンがモーターに置き換わる時代、三光合成はどのような未来を描くのか。同社が誇る「金型技術」と「グローバルネットワーク」は、この大変革期において、いかにして競争優位性となるのか。本記事では、プロの株式アナリストの視点から、この実直な「ものづくり企業」の真の実力に迫ります。その技術の深淵から、世界中に広がる生産拠点、そしてEV時代に向けた成長戦略まで、多角的に、そして深く掘り下げていきます。この記事を読み終える頃、あなたは日本のものづくりの底力と、三光合成という企業の未来の可能性を、鮮やかに描き出すことができるでしょう。",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要：富山から世界へ、プラスチック技術の探求者",
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888） ★3.0 樹脂部品の世界展開、利益成長と借入負担の分岐点｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888） ★3.0 樹脂部品の世界展開、利益成長と借入負担の分岐点",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "本稿は 有償の生成AIを活用して作成したレポートです。掲載データは企業 IR 資料などをもとにまとめました。必ず元データもご確認ください。10年以上の長期投資を前提に評価するよう、2026年6月に評価基準を見直しております。",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "本ページをご覧いただき、ありがとうございます。実験的に始めた記事作成です…",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "本プロジェクトをご支援いただける方用のプランです。",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "限定コンテンツを閲覧いただけます。過去掲載記事が増えてきたため、過去の全記事について、一覧表示と絞り込みができるページもご利用いただけます（掲示板をご覧ください）",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "サポーターズプランの全機能に加え、本プランでは米国株およびJ-REITの分析記事も提供。Note掲載前の未公開記事も閲覧可。二重課金を防ぐため、すでにサポーターズプランに参加いただいている方は、既存プランを解約した上でご参加ください。どうぞよろしくお願いいたします。",
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "pass": 3
+   },
+   {
+    "quote": "【決算分析】三光合成株式会社（7888）2026年5月期 決算短信〔日本基準〕（連結）｜かぶばけ",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "【決算分析】三光合成株式会社（7888）2026年5月期 決算短信〔日本基準〕（連結）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・売上高: 979億7,900万円（前年比: +7.6％）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・営業利益: 70億9,100万円（前年比: +25.4％）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・経常利益: 63億5,100万円（前年比: +22.3％）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・純利益: 7億5,800万円（前年比: ▲80.3％）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・売上営業損益率: 9.3％[4Q単体]（前年比: ＋2.6Pt）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "・売上高: 1,050億円（前年比: +7.2％）",
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888）EPS×PERレンジ分析と今後の展望｜カワヤス",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成（7888）EPS×PERレンジ分析と今後の展望",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成株式会社（証券コード：7888、東証プライム上場）は、1940年創業の合成樹脂成形品メーカーです。本社は富山県南砺市にあり、自動車部品を主力に、情報通信機器、家電向け部品などを幅広く展開。海外にも生産・販売拠点を持ち、グローバルに事業を展開しています。(",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "業績面では、2025年5月期の売上高は前年割れしたものの、営業利益・経常利益・純利益はそれぞれ30〜50%増加。収益性の改善が明確に見られました。(",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "直近決算（2025年5月期実績、2026年5月期見通し）は、会社予想・コンセンサスに対して次の通りです：",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "実績はいずれも会社予想・コンセンサスを下回り",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "ました。ただし前年からは大幅な増益を達成しています。(",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   },
+   {
+    "quote": "EPSはプラスで安定しており、赤字年度も見当たらない",
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "三光合成 テックショップ 【公式】 (@Sankogosei_Tech) / X 三光合成 テックショップ 【公式】 @Sankogosei_Tech Jan 11, 2024 テックショップでは 樹脂製品の製造・販売に携わる三光合成（株）が 今まで蓄えた技術情報やノウハウを公開しております sankogosei.shop",
+    "url": "https://x.com/Sankogosei_Tech",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成 テックショップ 【公式】 三光合成 テックショップ 【公式】 (@Sankogosei_Tech). 8 likes 29 views. 誰でも利用できる簡易的な樹脂流動解析アプリを作ってみました！ ゲート位置や射出タイミングを調整できます！",
+    "url": "https://x.com/Sankogosei_Tech/status/2074303410216784229",
+    "pass": 3
+   },
+   {
+    "quote": "\"#三光合成\" - Results on X | Live Posts & Updates Results for \"#三光合成\" on X (Twitter). Find the latest posts, discussions, and updates about #三光合成. 20 results found.",
+    "url": "https://x.com/hashtag/三光合成",
+    "pass": 3
+   },
+   {
+    "quote": "三光合成 テックショップ 【公式】 on X: \"いよいよ本日より INTERMOL... ポートメッセなごや 10:00〜17:00 【小間番号：1-315】 (松浦機械製作所様のブースにて出展) ガス抜き入れ子 (SG-POROUS)の展示もございますので、 ぜひお立ち寄りください！ #INTERMOLD #INTERMOLD2026 #ものづくり #三光合成 #展示会",
+    "url": "https://x.com/Sankogosei_Tech/status/2056953979696005274",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "三光合成テックショップ - Facebook Feb 4, 2024 · 三光合成テックショップ Oct 25, 2023 新しいブログ記事を追加しました #newblogpost SANKOGOSEI.SHOP 第12回プラスチックジャパン (高機能プラスチック展) 展示品レポート⑤ 前回の続きです。 【ケンモールド株式会社】ECO V... Atsushi Kaneko and 鈴木護 ...",
+    "url": "https://www.facebook.com/people/三光合成テックショップ/100083705905328/",
+    "pass": 3
+   },
+   {
+    "quote": "三光製作株式会社 - Facebook三光産業株式会社 | Hiroshima Hiroshima - Facebook株式会社三光産業 - Facebook三光合成株式会社滋賀工場本館事務所 | Higashiomi-shi Shiga Jul 8, 2026 · 三光製作株式会社. 62 likes · 14 were here. 「ざ・めっき」をコンセプトとした新たな付加価値創造へ。「少数精鋭、 三光産業株式会社, Hiroshima. 82 followers · 1 talking about this · 14 were here. 広島の三菱電機総合代理店です！ Dec 20, 2022 · 弊社の年末年始休業日のお知らせです。 株式会社三光産業 株式会社高橋商事 株式会社ウイングコーポレーション タイヤワールド館BEST帯広店 タイヤワールド館BEST清田店 タイヤワールド",
+    "url": "https://www.facebook.com/sankoseisaku/",
+    "pass": 3
+   },
+   {
+    "quote": "三光産業株式会社 | Hiroshima Hiroshima - Facebook株式会社三光産業 - Facebook三光合成株式会社滋賀工場本館事務所 | Higashiomi-shi Shiga 三光産業株式会社, Hiroshima. 82 followers · 1 talking about this · 14 were here. 広島の三菱電機総合代理店です！ Dec 20, 2022 · 弊社の年末年始休業日のお知らせです。 株式会社三光産業 株式会社高橋商事 株式会社ウイングコーポレーション タイヤワールド館BEST帯広店 タイヤワールド館BEST清田店 タイヤワールド館BEST苫小牧店 タカハシタイヤ タイヤセンター三光産業 12月29日 (木)〜1月4日 (水) ※店舗：12月28日 (水)は18 ... 三光合成株式会社滋賀工場本館事務所, Higashiomi.",
+    "url": "https://www.facebook.com/sankosangyo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sankogosei.co.jp/ja/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/news/news20260707_0000000000000001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/news/news-382031755978437459.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/industrial.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/appliance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/recruit/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/recruit/newgraduate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/recruit/career.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20261021553952/pdfFile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260907532204/pdfFile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260731504546/pdfFile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260828103500_S100YZ2B/pdfFile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/ir/irnews/auto_20260803506894/pdfFile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/main/0/teaserItems1/0/binaryNodeName/product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/main/0/teaserItems1/00/binaryNodeName/product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/main/0/teaserItems1/01/binaryNodeName/product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/company/main/00/teaserItems1/015/binaryNodeName/icon_kaisyagaiyo_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/image/Material3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/0/teaserItems1/0/binaryNodeName/car2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/00/teaserItems1/0/binaryNodeName/AFproducts_.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/00/teaserItems1/00/binaryNodeName/EIBUj.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/02/teaserItems1/0/binaryNodeName/a1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/02/teaserItems2/0/binaryNodeName/a2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/01/teaserItems1/0/binaryNodeName/F2Material.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sankogosei.co.jp/ja/product/auto/main/03/teaserItems1/0/binaryNodeName/STU_320.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.slkco.jp/faq/01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/68609/product/detail/235191/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%89%E5%90%88%E6%88%90",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.sankogosei.shop/contact-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanko-chem.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankosangyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabubake/n/n294d501e9c27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Sankogosei_Tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sankogosei_Tech/status/2074303410216784229",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/三光合成",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sankogosei_Tech/status/2056953979696005274",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/三光合成テックショップ/100083705905328/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sankoseisaku/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sankosangyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三光合成 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.slkco.jp/faq/01",
+    "https://www.sankogosei.co.jp/ja/index.html",
+    "https://ja.nc-net.or.jp/company/68609/product/detail/235191/",
+    "https://www.sanko-kikai.co.jp/usage/model-for-small-lots?post_types=products",
+    "https://mono.ipros.com/product/detail/2001278749/",
+    "https://mono.ipros.com/product/detail/2000745139/",
+    "https://injection-plastic.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三光合成 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三光合成",
+    "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "https://www.sankogosei.co.jp/ja/company.html",
+    "https://www.sanko-kasei.co.jp/company/about.html",
+    "https://sanko-chem.com/services/",
+    "https://jp.investing.com/equities/sanko-gosei-ltd-company-profile",
+    "https://sanko-chem.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三光合成 お問い合わせ メール",
+   "results": [
+    "https://en.sankogosei.shop/contact-5",
+    "https://sanko-chem.com/contact/",
+    "https://www.sankosangyo.co.jp/contact/",
+    "https://sankokk-net.co.jp/contact/",
+    "https://www.sankousenzai.net/contact.html",
+    "https://www.sankogosei.co.jp/ja/contact.html",
+    "https://en.sankogosei.shop/複製-お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三光合成",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/nf47c9429a491",
+    "https://note.com/pocoa_420/n/n1ee22a10d12a",
+    "https://note.com/kabubake/n/n294d501e9c27",
+    "https://note.com/kawayasblog/n/n9688ff8ff858",
+    "https://note.com/ishiwill/n/n94437acac492",
+    "https://note.com/jobhuntkeyence/n/n9a2ae4b0f438",
+    "https://note.com/glad_auklet4142/n/n3501dc007f34"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三光合成",
+   "results": [
+    "https://x.com/Sankogosei_Tech",
+    "https://x.com/Sankogosei_Tech/status/2074303410216784229",
+    "https://x.com/hashtag/三光合成",
+    "https://x.com/Sankogosei_Tech/status/2056953979696005274",
+    "https://x.com/Sankogosei_Tech/status/2089876926521602451",
+    "https://x.com/Sankogosei_Tech/status/2123238770506178635",
+    "https://x.com/Sankogosei_Tech/status/2112706114920034397"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三光合成",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 三光合成",
+   "results": [
+    "https://www.facebook.com/people/三光合成テックショップ/100083705905328/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/sankoseisaku/",
+    "https://www.facebook.com/sankosangyo/",
+    "https://www.facebook.com/people/三光合成株式会社滋賀工場本館事務所/100067023227805/",
+    "https://www.facebook.com/sankosangyogroup/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "三光合成 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.sankogosei.co.jp/ja/company/outline.html",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ir.note.jp/message",
+    "https://shachojp.com/p/sanko-gosei",
+    "https://kigyo-scope.jp/company/7888/ceo/",
+    "https://www.sankogosei.co.jp/ja/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三光合成 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像17件／外部17頁・検索9回）"
+ }
+}

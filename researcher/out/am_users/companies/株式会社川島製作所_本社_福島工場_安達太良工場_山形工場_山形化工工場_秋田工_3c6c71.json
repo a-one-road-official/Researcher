@@ -1,0 +1,1070 @@
+{
+ "name": "株式会社川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T12:36:28.399330+00:00",
+ "official_url": "http://www.kmco.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の得意とする技術、製品について",
+    "url": "https://www.kmco.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品の同軸コネクタ、光コネクタを掲載しています",
+    "url": "https://www.kmco.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "同軸コネクタ「KPC135」を新規に製品化いたしましたので、是非ご覧ください",
+    "url": "https://www.kmco.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "我々はコネクタという製品を作っているのではない",
+    "url": "https://kmco.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバアレイを設計、製造することができます",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバフィールドスルーを設計、製造することができます",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "[新製品]KPC135カタログ[pdf]",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、IECではまだ標準化されて間もない(IEC 61169-65は本年1月発行)状況であり、IEEE 287はリリース前である中で、E帯(60～90GHz)の新たな製品の先行開発を行う企業様に使い勝手の良いKPC135をリリースしました",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ＯＤＵ対応として、外部導体をステンレス鋼により耐候性を向上させた製品も対応可能です",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "我々はコネクタという製品を作っているのではない",
+    "url": "https://www.kmco.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバアレイを設計、製造することができます",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバフィールドスルーを設計、製造することができます",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "[新製品]KPC135カタログ[pdf]",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、IECではまだ標準化されて間もない(IEC 61169-65は本年1月発行)状況であり、IEEE 287はリリース前である中で、E帯(60～90GHz)の新たな製品の先行開発を行う企業様に使い勝手の良いKPC135をリリースしました",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ＯＤＵ対応として、外部導体をステンレス鋼により耐候性を向上させた製品も対応可能です",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "光コネクタ組立 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/optical-connector-assy/",
+    "pass": 1
+   },
+   {
+    "quote": "光ファイバアレイ | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/array/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバアレイを設計、製造することができます",
+    "url": "https://kmco.co.jp/products/array/",
+    "pass": 1
+   },
+   {
+    "quote": "光ファイバフィードスルー | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/feedthrough/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品に合わせた光ファイバフィールドスルーを設計、製造することができます",
+    "url": "https://kmco.co.jp/products/feedthrough/",
+    "pass": 1
+   },
+   {
+    "quote": "レセプタクル、光軸YAG溶接 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/receptacle/",
+    "pass": 1
+   },
+   {
+    "quote": "同軸コネクタ「KPC」 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/kpc/",
+    "pass": 1
+   },
+   {
+    "quote": "[新製品]KPC135カタログ[pdf]",
+    "url": "https://kmco.co.jp/products/kpc/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、IECではまだ標準化されて間もない(IEC 61169-65は本年1月発行)状況であり、IEEE 287はリリース前である中で、E帯(60～90GHz)の新たな製品の先行開発を行う企業様に使い勝手の良いKPC135をリリースしました",
+    "url": "https://kmco.co.jp/products/kpc/",
+    "pass": 1
+   },
+   {
+    "quote": "精密同軸コネクタ「KPCシリーズ」の説明 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/kpc/kpc-connector/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の精密同軸コネクタ「KPCシリーズ」は、高周波特性および、信頼性を実現する製品として、誇りと自信をもって皆様にお届けいたします",
+    "url": "https://kmco.co.jp/products/kpc/kpc-connector/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、時代の最先端となる製品を開発してまいりますので、世の中にまだないコネクタや、非常に実現が難しいコネクタなど、新たなご用命を承りますので、お問い合わせいただけると幸いです",
+    "url": "https://kmco.co.jp/products/kpc/kpc-connector/",
+    "pass": 1
+   },
+   {
+    "quote": "SMA形コネクタ | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/sma-type/",
+    "pass": 1
+   },
+   {
+    "quote": "品名に”（Ｓ）”と表示されているものは、外部導体がパッシベート処理品もラインナップされています",
+    "url": "https://kmco.co.jp/products/sma-type/",
+    "pass": 1
+   },
+   {
+    "quote": "N形コネクタ | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/n-type/",
+    "pass": 1
+   },
+   {
+    "quote": "テラヘルツ導波管 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "溝幅0.058mmと壁幅0.06mmを複数に設けた形状で、加工難易度が高い製品でしたが、お客様での評価で特性も良く、ご満足していただくことができました",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、次期バージョンの製品に向けた加工をトライしています",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "製品は9部品で構成されており、各々のブロックの位置精度、および中央の部品2点(導波管フィルター)の加工精度が重要となります",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "ケーブル性能評価器「CaPE」 | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "高周波機器の開発において、製品の性能測定時に実際に測定器やアンテナをケーブルで接続していると、そのケーブルを少し動かしただけで受信レベルやエラーレートが変わったり、周波数特性が動いたり、という経験をお持ちの方も多いかと思います",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "のオプションとして使用できる形で製品化しました",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品はアンリツ株式会社製、",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "(1) 本製品に関するお問い合わせは、当社の開発担当者にお願いします",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "ドーム型フェイスシールド | 製品情報 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "pass": 1
+   },
+   {
+    "quote": "新型コロナウイルスの感染拡大に伴い、 飛沫などの感染リスクを低減させるために、ドーム型フェイスシールドを製品化致しました",
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "pass": 1
+   },
+   {
+    "quote": "川島製作所は、幅広い金属加工に精通し、精密かつ高品質な製品を提供しております",
+    "url": "https://kmco.co.jp/technology1/cut1/",
+    "pass": 1
+   },
+   {
+    "quote": "当社プレス加工は、金型設計及び製作、そして製品加工までを自社内で一貫して行うことで、進化し続けるプレス技術を製品に吹き込みます",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "また、プレス製品の自社内めっき等、当社保有の各種加工技術との組み合わせも可能です",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "そのために、高周波コネクタ、光コネクタ等の製品知識とともに、旋盤加工、フライス加工、プレス加工、めっき技術などの幅広い知識を持つエキスパートになっていただくことを期待しております",
+    "url": "https://kmco.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ケーブル性能評価器の製品化 | KMCO 株式会社川島製作所",
+    "url": "https://kmco.co.jp/info/%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E6%80%A7%E8%83%BD%E8%A9%95%E4%BE%A1%E5%99%A8%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%83%9A%E3%83%BC%E3%82%B8%E4%BD%9C%E6%88%90/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "pass": 3
+   },
+   {
+    "quote": "川島製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品は、医療従事者を新型コロナウイルスをはじめとする",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社の精密部品は自動車部品をはじめ、光通信部品、高周波(RF)デバイス部品、衛星搭載部品、医療部品等の様々な分野でご採用いただいております",
+    "url": "https://www.kmco.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新型コロナウイルスなどの飛沫感染から医療従事者を守るドーム型フェイスシールドです",
+    "url": "https://kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "新型コロナウイルスなどの飛沫感染から医療従事者を守るドーム型フェイスシールドです",
+    "url": "https://www.kmco.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ベッドなどに設置して、医療従事者を飛沫感染から守る手段としてご活用いただけます",
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "pass": 1
+   },
+   {
+    "quote": "・医療品ではありませんので、特別な消毒等は行っておりません",
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "pass": 1
+   },
+   {
+    "quote": "川島製作所は、「精密かつ高品質」を基本に電気通信用部品をはじめ、自動車用機構部品等の産業システム用精密機工部品の生産を行っております",
+    "url": "https://kmco.co.jp/technology1/cut1/",
+    "pass": 1
+   },
+   {
+    "quote": "当社プレス加工は、金型設計及び製作、そして製品加工までを自社内で一貫して行うことで、進化し続けるプレス技術を製品に吹き込みます",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作は試作型、単発型、順送型に対応し、生産能力は門型200ｔプレス機をはじめ15台以上のプレス機を保有",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "金型用ＭＣ・・・1台",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "医療従事者を新型コロナウイルスをはじめとする",
+    "url": "https://kmco.co.jp/wp-content/uploads/FaceShield.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "株式会社川島製作所の精密部品は、自動車産業をはじめ、光通信、高周波デバイス、衛星搭載・宇宙開発、医療等の様々な分野にご提供しております",
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "pass": 3
+   },
+   {
+    "quote": "当製品は、医療従事者を新型コロナウイルスをはじめとする",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社川島製作所の精密部品は、自動車産業をはじめ、光通信、高周波デバイス、衛星搭載・宇宙開発、医療等の様々な分野にご提供しております",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "外径寸法は基本的にオーダーメイドになります",
+    "url": "https://kmco.co.jp/products/array/",
+    "pass": 1
+   },
+   {
+    "quote": "・光ファイバフィードスルーの形状は基本的にオーダーメイドになります",
+    "url": "https://kmco.co.jp/products/feedthrough/",
+    "pass": 1
+   },
+   {
+    "quote": "特注工具を用いてテーパー形状を生成後、特注溝入れバイトを使用して1回の切削量をμm単位で制御して加工を行うことで実現したものになります",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "特注工具を用いてテーパー形状を生成後、特注溝入れバイトを使用して1回の切削量をμ単位で制御して加工を行うことで実現したものになります",
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作は試作型、単発型、順送型に対応し、生産能力は門型200ｔプレス機をはじめ15台以上のプレス機を保有",
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "pass": 1
+   },
+   {
+    "quote": "※機械加工部品単品での受託生産もお引き受けいたします",
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工部品単品での受託生産もお引き受けいたします",
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "更に、時代の最先端となる製品を開発してまいりますので、世の中にまだないコネクタや、非常に実現が難しいコネクタなど、新たなご用命を承りますので、お問い合わせいただけると幸いです",
+    "url": "https://kmco.co.jp/products/kpc/kpc-connector/",
+    "pass": 1
+   },
+   {
+    "quote": "(1) 本製品に関するお問い合わせは、当社の開発担当者にお願いします",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "(2) ベクトルネットワークアナライザの運用方法などの詳細は、アンリツ株式会社のご担当者にお問い合わせ願います",
+    "url": "https://kmco.co.jp/products/cape/",
+    "pass": 1
+   },
+   {
+    "quote": "電話にてご連絡いただくか、またはお問い合わせフォームに記入願います",
+    "url": "https://kmco.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、山形県、秋田県、福島県の各工場勤務に関するお問い合わせも歓迎いたします",
+    "url": "https://kmco.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "Kawasaki 214-0031 JAPAN https://kmco.co.jp/en/ e-mail: sales@kmco.co.jp",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC135x100x.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "https://kmco.co.jp/ E-mail: sales-j@kmco.co.jp",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Kawasaki 214-0031 JAPAN https://kmco.co.jp/en/ e-mail: sales@kmco.co.jp",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Kawasaki 214-0031 JAPAN https://kmco.co.jp/en/ e-mail: sales@kmco.co.jp Kawashima Manufacturing Co., Ltd.",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) The tip of the pin contacts with \"pin convex\" in a final assembly.",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4-Slots Socket Contact",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "https://kmco.co.jp/ E-mail: sales-j@kmco.co.jp",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Kawasaki 214-0031 JAPAN https://kmco.co.jp/en/ e-mail: sales@kmco.co.jp",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Kawasaki 214-0031 JAPAN https://kmco.co.jp/en/ e-mail: sales@kmco.co.jp Kawashima Manufacturing Co., Ltd.",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) The tip of the pin contacts with \"pin convex\" in a final ass embly.",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4-Slots Socket Contact",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "② 材質 ボディ：プラスチック段ボール、 フィルム：ペット材",
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "pass": 1
+   },
+   {
+    "quote": "非鉄系・・・アルミニウム合金(A5056、等）、銅及び銅合金(C1020、C3601、等)、コバール、チタン、ニッケル合金、等",
+    "url": "https://kmco.co.jp/technology1/cut1/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：無酸素銅、テルル銅、アルミニウム、ステンレス",
+    "url": "https://kmco.co.jp/technology1/precision-processing/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "1-3-5 Higashi-ikuta, Tama-ku, TEL: +81-44-911-7073 FAX: +81-44-911-9621",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC135x100x.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of adapter-pair samples: 5 pcs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC135x100x.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1-3-5 Higashi-ikuta, Tama-ku, TEL: +81-44-911-7073 FAX: +81-44-911-9621",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 4 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 7 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of adapter-pair samples: 4 pcs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "cables (Example: KMCO \"KPC240MF\")",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 13 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 7 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 10 pcs Number of samples: 3 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 10 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "He Leak Rate (*) < 1x10-10 Pam3/sec (< 1x10-9 atm cc /sec)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Example of 4 Adapters Mounted to",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "70 mm diameter. Vacuum Flange",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 5 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[1] Chamfer: < 0.05 mm",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of samples: 2 pairs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "He Leak Rate < 1x10-10 Pam3/sec",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of samples: 5 pairs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Outer Conductor 1.19 mm Diameter Copper",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "For example: CA100MM0035 (Length: 35 mm)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 5 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Outer Conductor 2.2 mm Diameter Copper",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "For example: CA185MM0035 (Length: 35 mm)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "In order to prevent any damage in the",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "damaged by applying a",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "For example: CA185M100M0035 (Length: 35 mm)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1-3-5 Higashi-ikuta, Tama-ku, TEL: +81-44-911-7073 FAX: +81-44-911-9621",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 4 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 7 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "10 samples",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "5 samples each",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of adapter-pair samples: 3 pcs) KPC100F080F + KPC100M080M",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of adapter-pair samples: 5 pcs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "cables (Example: KMCO \"KPC240MF\")",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 13 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 7 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 10 pcs Number of samples: 3 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 10 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "He Leak Rate (*) < 1x10 -10 Pam 3/sec (< 1x10 -9 atm cc /sec)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Example of 4 Adapters Mounted to",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "70 mm diameter. Vacuum Flange",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of samples: 5 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[1] Chamfer: < 0.05 mm",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of samples: 2 pairs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "He Leak Rate < 1x10 -10 Pam 3/sec",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(Number of samples: 5 pairs)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Outer Conductor 1.19 mm Diameter Copper",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "For example: CA100MM0035 (Length: 35 mm)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Number of Samples: 5 pcs",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Outer Conductor 2.2 mm Diameter Copper",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "For example: CA185MM0035 (Length: 35 mm)",
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kmco.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kmco.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kmco.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/optical-connector-assy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/array/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/feedthrough/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/receptacle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/kpc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/kpc/kpc-connector/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/sma-type/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/n-type/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/waveguide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/cape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/products/faceshield/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/technology1/cut1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/technology1/press1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/technology1/precision-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/map/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco.co.jp/info/%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E6%80%A7%E8%83%BD%E8%A9%95%E4%BE%A1%E5%99%A8%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%83%9A%E3%83%BC%E3%82%B8%E4%BD%9C%E6%88%90/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC135x100x.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_J_20210415.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/KPC-ConnectorCatalog_20240626J.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/FaceShield.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/Assembly.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/Products1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kmco.co.jp/wp-content/uploads/Products2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066432/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco-yc.com/custom3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmco-yc.com/custom3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066432/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fmc.fmddsc.jp/db/33/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2066432/",
+    "https://mono.ipros.com/company/detail/2066432/category/",
+    "https://kmco-yc.com/custom3.html",
+    "https://kmco.co.jp/map",
+    "https://www.kmco.co.jp/company/",
+    "https://www.kawashima-pack.co.jp/about/",
+    "https://www.y-kmco.com/川島グループ拠点紹介"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場 お問い合わせ メール",
+   "results": [
+    "https://kmco-yc.com/custom3.html",
+    "https://mono.ipros.com/company/detail/2066432/",
+    "https://fmc.fmddsc.jp/db/33/",
+    "https://kmco.co.jp/map",
+    "https://mono.ipros.com/company/detail/2066432/catalog/",
+    "https://www.kmco.co.jp/company/",
+    "https://www.y-kmco.com/川島グループ拠点紹介"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場",
+   "results": [
+    "https://note.com/elevationspace/n/nbe1c6d7afbb6",
+    "https://note.com/ominosuke_method/n/n5409d15bf123",
+    "https://note.com/yuri_75/n/ne47c447aaf56",
+    "https://note.com/sankituushin/n/n1c63bdb17987",
+    "https://note.com/kyonssykazoo/n/ne44f64feb878",
+    "https://note.com/denso_yamagata/n/ne68cd841b153",
+    "https://note.com/nifty_whale1778/n/n02dd10c6d843"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場",
+   "results": [
+    "https://jf.x.com/images/media-preview/2098559270643957901",
+    "https://jf.x.com/images/media-preview/2100238441044660474",
+    "https://jf.x.com/images/media-preview/2094585800117617141",
+    "https://jf.x.com/images/media-preview/2097498039841591571",
+    "https://x.com/towa_yakuhin/status/1922819254853759473",
+    "https://x.com/TSR_NEWS/status/2099656038291321120"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com 川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場",
+   "results": [
+    "https://jp.linkedin.com/in/晃成-阿部-641355355",
+    "https://www.linkedin.com/company/川島コーポレーション",
+    "https://www.linkedin.com/jobs/川島製作所-kmco-jobs?countryRedirected=1",
+    "https://jp.linkedin.com/in/川島製作所-伊早坂-a02046111",
+    "https://jp.linkedin.com/in/高志-渕上-a67010268",
+    "https://jp.linkedin.com/in/優治-川嶋-b10a9a372",
+    "https://jp.linkedin.com/company/kawashima-pack"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場",
+   "results": [
+    "https://www.facebook.com/KiyomiChiba.adataranochichi/",
+    "https://www.facebook.com/city.nanyo/posts/sws東日本株式会社山形工場を訪問しました商工観光課商工労政係です４月９日火sws東日本山形工場さんに白岩市長と商工観光課職員が訪問し佐藤部品製造部工場長堀野ハ/2071934356238833/",
+    "https://www.facebook.com/Fukushima.Robot/posts/ロボット部材掘り起こし隊企業訪問その1-9月16日株式会社川島製作所-安達太良工場大玉村を訪問し光ファイバ組立技術やハーメチックシール技術精密切削加工技術を紹介/3839774722707506/",
+    "https://www.facebook.com/100083077973141/posts/工場紹介3つある工場の内の1つこちらが山形工場です住所は山形県南陽市漆山1206-7最寄り駅はおりはた駅です生産力の増強と近代工場建設の為山形県南陽市に開設弊社/164314436347821/",
+    "https://www.facebook.com/KiyomiChiba.adataranochichi/posts/2026年4月25日土工場直売店販売のご案内いつもきよミルクをご愛顧いただきありがとうございます我が家のヤマザクラが満開です田んぼの水が張られ田植えの準備が始ま/1604819764428813/",
+    "https://www.facebook.com/KiyomiChiba.adataranochichi/posts/2023年5月の工場直売店販売情報いつもきよミルクをご愛顧いただき誠にありがとうございます5月も土日曜日のみの営業ですｇｗの月金曜日は祝日でもお休みです営業時間/786208896289908/",
+    "https://www.facebook.com/KiyomiChiba.adataranochichi/posts/2023年7月1日土工場直売店販売のご案内いつもきよミルクをご愛顧いただきありがとうございます本日は10時16時まで営業いたします暑くなってきましたのでお客様が/832088978368566/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場 note 社長",
+   "results": [
+    "https://kmco-yc.com/custom3.html",
+    "https://mono.ipros.com/company/detail/2066432/",
+    "https://mono.ipros.com/company/detail/2066432/category/",
+    "https://www.kmco.co.jp/company/",
+    "https://kmco.co.jp/map",
+    "https://www.kawashima-pack.co.jp/about/",
+    "https://www.y-kmco.com/川島グループ拠点紹介"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川島製作所 本社、福島工場、安達太良工場、山形工場、山形化工工場、秋田工場 X 投稿",
+   "results": [
+    "https://kmco-yc.com/custom3.html",
+    "https://mono.ipros.com/company/detail/2066432/",
+    "https://mono.ipros.com/company/detail/2066432/catalog/",
+    "https://www.kmco.co.jp/company/",
+    "https://baseconnect.in/branch_offices/4ba16c87-b26d-4eca-9a31-bb7c9589976d",
+    "https://kmco.co.jp/map",
+    "https://www.y-kmco.com/川島グループ拠点紹介"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式22頁／PDF・画像7件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "name": "池上金型工業株式会社 技術開発グループ",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T12:01:55.302247+00:00",
+ "official_url": "https://www.ikegami-mold.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ikegami-mold.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000207772/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermold.jp/2023/nagoya/outline/search_2023_detail/101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045856/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tbts.co.jp/case/spscan/usercase07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermold.jp/2023/nagoya/outline/search_2023_detail/101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045856/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ninesigma.com/jp/keisoku-kakou/images/lp/ikegami.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "池上金型工業 技術開発グループ 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000207772/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.intermold.jp/2023/nagoya/outline/search_2023_detail/101/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/company/detail/2045856/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "池上金型工業 技術開発グループ 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2045856/",
+    "https://www.tbts.co.jp/case/spscan/usercase07/",
+    "https://www.intermold.jp/2023/nagoya/outline/search_2023_detail/101/",
+    "https://www.ikegami-mold.co.jp/modules/contents/chugataogata.html",
+    "https://www.aperza.com/company/page/3315/",
+    "https://kyushu-ikegami-mold.com/",
+    "https://www.ninesigma.com/jp/keisoku-kakou/images/lp/ikegami.pdf",
+    "https://metoree.com/companies/5903/",
+    "https://mono.ipros.com/product/detail/2000207772/",
+    "https://www.ikegami-mold.co.jp/modules/contents/outline.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "池上金型工業 技術開発グループ お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2045856/",
+    "https://www.ninesigma.com/jp/keisoku-kakou/images/lp/ikegami.pdf",
+    "https://www.ikegami-mold.co.jp/modules/contents/chugataogata.html",
+    "https://unifiedsearch.jcdbizmatch.jp/nanotech2025/jp/invitation/w5bDTFdsNZc",
+    "https://kanagata-shimbun.com/211110interview-ikegamimold/",
+    "https://ejp.or.jp/members/s-4-%E6%B1%A0%E4%B8%8A%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89/",
+    "https://metoree.com/companies/5903/",
+    "https://www.intermold.jp/2023/nagoya/outline/search_2023_detail/101/",
+    "https://www.pref.saitama.lg.jp/robotics/database/578.html",
+    "http://www.ikegami-mold.co.jp/modules/contents/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 池上金型工業 技術開発グループ",
+   "results": [
+    "https://note.com/tag/%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0",
+    "https://note.com/bldg_phys/n/nc6af7a3701f3",
+    "https://note.com/birdsea730/n/n0fb2009a4e58",
+    "https://note.com/masaikeg/n/n09ea787691de",
+    "https://note.com/philosociety_cj/n/nc2f15da9cc90",
+    "https://note.com/shownet/n/n0e6ea7ea97f1",
+    "https://note.com/takeshisumida_/n/n4d510b7099c8",
+    "https://note.com/muratsubaki/n/n39ac90a9483b",
+    "https://note.com/tag/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2",
+    "https://note.com/vegeana/n/n3642df47a41b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 池上金型工業 技術開発グループ",
+   "results": [
+    "https://x.com/iapmirai",
+    "https://x.com/bisai_matsuura",
+    "https://x.com/abstractengine",
+    "https://x.com/nishiwaki_taka/with_replies",
+    "https://x.com/locob_local_job",
+    "https://x.com/nikkeinewsnext",
+    "https://x.com/NanoTerasu",
+    "https://x.com/hyk1911",
+    "https://x.com/bgnori/status/1868975184667156888?lang=ar",
+    "https://x.com/takashimakeizan"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 池上金型工業 技術開発グループ",
+   "results": [
+    "https://cn.linkedin.com/in/kazuhiko-watanabe-b36a2236",
+    "https://jp.linkedin.com/directory/posts/w",
+    "https://jp.linkedin.com/in/takashi-yasu-6b32a1141",
+    "https://jp.linkedin.com/in/hiroki-%E5%86%A8%E5%B2%A1%E8%A3%95%E5%96%9C-017ab0a2",
+    "https://jp.linkedin.com/in/tatsuro-amano",
+    "https://jp.linkedin.com/in/hiroki-nakahara-88733b64",
+    "https://jp.linkedin.com/in/tomoyuki-yanagimoto-1426b648",
+    "https://jp.linkedin.com/in/koichi-nakano-39aa002b6",
+    "https://jp.linkedin.com/in/%E6%8B%93%E5%8F%B2-%E5%90%89%E4%BA%95-310741ba",
+    "https://jp.linkedin.com/in/武弥-東海林-1b1b742a8"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 池上金型工業 技術開発グループ",
+   "results": [
+    "https://www.facebook.com/p/%E4%B8%89%E7%AB%8B%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100076567532002/",
+    "https://www.facebook.com/mutsumikako/",
+    "https://www.facebook.com/p/%E6%98%AD%E5%92%8C%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063941383332/",
+    "https://www.facebook.com/100063941383332/posts/%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E6%96%B0%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8Bhp%E3%81%AE%E5%86%99%E7%9C%9F%E6%92%AE%E5%BD%B1%E3%82%92%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%AE%8C%E6%88%90%E3%81%8C%E6%A5%BD%E3%81%97%E3%81%BF%E3%81%A7%E3%81%99-%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5-%E3%83%97%E3%83%AC%E3%82%B9%E9%83%A8%E5%93%81-%E6%9D%BF%E3%83%90%E3%83%8D-%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9-%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0-%E3%83%97%E3%83%AC%E3%82%B9%E6%A9%9F-%E3%83%97%E3%83%AC%E3%82%B9%E6%A9%9F%E6%A2%B0-%E9%87%91%E5%9E%8B%E8%A8%AD%E8%A8%88-%E5%AF%8C%E7%94%B0%E6%9E%97-%E9%87%91/887802143361157/",
+    "https://www.facebook.com/100063941383332/posts/%E5%BC%8A%E7%A4%BE%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%82%E3%82%8Bshowa-create-cebu-inc%E3%81%A7%E3%81%AF2022%E5%B9%B49%E6%9C%88%E3%81%AB%E3%83%84%E3%83%AA%E3%83%BC%E3%83%97%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E3%83%84%E3%83%AA%E3%83%BC%E3%83%97%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AF%E7%92%B0%E5%A2%83%E4%BF%9D%E5%85%A8%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A7%E7%9A%86%E3%82%93%E3%81%AA/582183163923058/",
+    "https://www.facebook.com/YUKIHoldings/",
+    "https://www.facebook.com/inobech/",
+    "https://www.facebook.com/groups/596057804345950/posts/2173464509938597/",
+    "https://www.facebook.com/100063941383332/posts/ssp%E6%9D%AF4%E6%9C%8815%E6%97%A5%E3%81%AE%E5%BC%8A%E7%A4%BE%E5%89%B5%E7%AB%8B%E8%A8%98%E5%BF%B5%E6%97%A5%E3%81%AB%E5%85%88%E7%AB%8B%E3%81%A1%E3%81%8A%E5%8F%96%E5%BC%95%E6%A7%98%E6%96%B9%E3%81%AB%E3%82%82%E3%81%94%E5%8F%82%E5%8A%A0%E9%A0%82%E3%81%8Dssp%E6%9D%AF%E8%A6%AA%E7%9D%A6%E3%82%B4%E3%83%AB%E3%83%95%E3%82%B3%E3%83%B3%E3%83%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%A4%A7%E9%9B%A8%E3%81%A7%E3%81%AE%E9%96%8B%E5%82%AC%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E6%98%A8%E5%B9%B4%E3%81%A8%E9%81%95%E3%81%84%E4%BB%8A%E5%B9%B4%E3%81%AF%E5%A4%A7%E5%A4%89%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%AE%E8%89%AF%E3%81%84/863260139148691/",
+    "https://www.facebook.com/taiyotool/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "池上金型工業 技術開発グループ note 社長",
+   "results": [
+    "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "https://www.nikkei.com/article/DGXZQOCC254TH0V21C21A0000000/",
+    "https://kanagata-shimbun.com/211110interview-ikegamimold/",
+    "https://www.nikkan.co.jp/articles/view/543805",
+    "https://note.com/intern385/n/nf07fd513ac1f",
+    "https://www.nc-net.or.jp/up/article/80363/8e994e0db4a376a6b91b0cfec8c12b3a.pdf",
+    "https://jobtalk.jp/companies/141303/answers?question_codes=president",
+    "https://note.com/zenschool/n/nf0ea53915b1b",
+    "https://www.projectdesign.jp/articles/news/146599f9-7701-4325-8026-b9f76a57be03",
+    "https://www.ikegami-mold.co.jp/modules/contents/outline.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "池上金型工業 技術開発グループ X 投稿",
+   "results": [
+    "https://kanagata-shimbun.com/211110interview-ikegamimold/",
+    "https://www.nikkei.com/article/DGXNASDD0105W_R01C10A1000000/",
+    "https://syukatsu-kaigi.jp/companies/53608/word_mouths",
+    "https://www.nc-net.or.jp/up/article/80363/8e994e0db4a376a6b91b0cfec8c12b3a.pdf",
+    "https://www.nikkan.co.jp/articles/view/568239",
+    "https://x.com/kanagatashimbun",
+    "https://www.jspe.or.jp/supporting_member/list/",
+    "https://plastics-japan.com/archives/8731",
+    "https://mono.ipros.com/product/detail/2000207772/",
+    "https://mono.ipros.com/company/detail/2045856/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

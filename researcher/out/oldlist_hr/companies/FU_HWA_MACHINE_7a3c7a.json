@@ -1,0 +1,323 @@
+{
+ "name": "FU-HWA MACHINE",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信失敗",
+ "researched_at": "2026-12-01T12:16:15.941784+00:00",
+ "official_url": "https://www.fuhwae.com.tw/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "Metal Carrier/ Metal Cassette",
+    "url": "https://www.ziliancorp.com/fu-hwa-machine",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FU-HWA MACHINE | Ziliancorp — Fu-Hwa Machine Co., Ltd. High Temperature Wafer Cassette High Temperature Wafer Cassette",
+    "url": "https://www.ziliancorp.com/fu-hwa-machine",
+    "pass": 3
+   },
+   {
+    "quote": "fu-hwa machine co.,ltd - ExportHub — Leading supplier of Wafer Ring & Stack Maazine from Kaohsiung Kaohsiung Taiwan. View profile, contact info, product catalog & credit report of fu-hwa machine co.,ltd",
+    "url": "https://www.exporthub.com/fu-hwa-machine-coltd/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hans Lee - sales manager at Fu-Hwa Machine Co.,Ltd | LinkedIn10+ \"Fu Hwa\" profiles | LinkedIn高雄李 - Sales Manager at FU HWA Machine CO LTD., | LinkedIn2 \"Fu Hwa\" profiles | LinkedInFUWA Global Heavy Industry | 领英 - 领英 (中国)LIN HWA FU - Managing Director at CL Air Express Co.,Ltd ...Fu Hwa Tan - 中国 上海市 嘉定区 | 职业档案 | 领英 sales manager at Fu-Hwa Machine Co.,Ltd · 工作經歷：Fu-Hwa Machine Co.,Ltd · 地點：台灣。 上 Li",
+    "url": "https://tw.linkedin.com/in/hans-lee-92981b21",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sieplus Products for... - Silicon Exponents Sieplus | Facebook Apr 22, 2020 · Sieplus Products for Electronic, Semiconductor, Solar & LCD Industry. FU-HWA MACHINE CO., LTD. Automation Hardwares. Wafer frames and cassettes Conform...",
+    "url": "https://www.facebook.com/siliconexponents/posts/sieplus-products-for-electronic-semiconductor-solar-lcd-industry-fu-hwa-machine-/2806358446145284/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fuhwae.com.tw/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ziliancorp.com/fu-hwa-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exporthub.com/fu-hwa-machine-coltd/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howa.co.jp/en/products/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.venture-source.com/blog/Blog+Post+Title+One-3zaa9-zlxng-cs86w-56fjh-rlnl5-hmhym-x3hfn-yzapl-k46tr",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fu-hwa.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Fu_Hwa_Machine_Co_Ltd__Fu_Hwa_Machine_Co_Ltd__en_7268951.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/fu-hwa-machine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huaweicloud.com/eu/partners/programs/reseller/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huaweicloud.com/intl/en-us/partners/programs/reseller/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.huaweicloud.com/eu/usermanual-bpconsole/app_000001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Fu_Hwa_Machine_Co_Ltd__Fu_Hwa_Machine_Co_Ltd__en_7268951.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://databasesets.com/national-company/id/173039828",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/fu-hwa-mirror",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/in/hans-lee-92981b21",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/siliconexponents/posts/sieplus-products-for-electronic-semiconductor-solar-lcd-industry-fu-hwa-machine-/2806358446145284/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FU-HWA MACHINE 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FU-HWA MACHINE 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FU-HWA MACHINE Japan",
+   "results": [
+    "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "https://www.ziliancorp.com/fu-hwa-machine",
+    "https://www.exporthub.com/fu-hwa-machine-coltd/",
+    "https://www.howa.co.jp/en/products/",
+    "https://www.emis.com/php/company-profile/TW/Fu_Hwa_Machine_Co_Ltd__Fu_Hwa_Machine_Co_Ltd__en_7268951.html",
+    "https://discovery.patsnap.com/company/fu-hwa-machine/",
+    "https://procurevedas.com/supplier/fu-hwa-machine-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FU-HWA MACHINE manufacturing customer case study",
+   "results": [
+    "https://www.venture-source.com/blog/Blog+Post+Title+One-3zaa9-zlxng-cs86w-56fjh-rlnl5-hmhym-x3hfn-yzapl-k46tr",
+    "https://www.fu-hwa.com.tw/",
+    "https://www.emis.com/php/company-profile/TW/Fu_Hwa_Machine_Co_Ltd__Fu_Hwa_Machine_Co_Ltd__en_7268951.html",
+    "https://discovery.patsnap.com/company/fu-hwa-machine/",
+    "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "https://www.ziliancorp.com/fu-hwa-machine",
+    "http://fuhwae.com.tw/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FU-HWA MACHINE white label OR reseller OR partner program",
+   "results": [
+    "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "https://www.huaweicloud.com/eu/partners/programs/reseller/index.html",
+    "https://www.huaweicloud.com/intl/en-us/partners/programs/reseller/index.html",
+    "https://support.huaweicloud.com/eu/usermanual-bpconsole/app_000001.html",
+    "https://support.huaweicloud.com/intl/en-us/rg-marketplace/Reseller+Guide-pdf.pdf",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.ekahau.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FU-HWA MACHINE founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TW/Fu_Hwa_Machine_Co_Ltd__Fu_Hwa_Machine_Co_Ltd__en_7268951.html",
+    "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "https://databasesets.com/national-company/id/173039828",
+    "https://www.crunchbase.com/organization/fu-hwa-mirror",
+    "https://www.infobel.com/en/taiwan/fu_hwa_machine_co_ltd/xiaogang_district/TW100234088-078715770/businessdetails.aspx",
+    "https://prospeo.io/c/hwa-revenue",
+    "https://discovery.patsnap.com/company/fu-hwa-machine/funding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FU-HWA MACHINE",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/urumaicizhi",
+    "https://note.com/tag/ファーストボイス",
+    "https://note.com/tag/フランスデモ",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FU-HWA MACHINE",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com FU-HWA MACHINE",
+   "results": [
+    "https://tw.linkedin.com/in/hans-lee-92981b21",
+    "https://www.linkedin.com/pub/dir/Fu+Hwa/+",
+    "https://tw.linkedin.com/in/李-高雄-0031b51b",
+    "https://www.linkedin.com/pub/dir/Fu/Hwa",
+    "https://kh.linkedin.com/in/lin-hwa-fu-251152173",
+    "https://cn.linkedin.com/in/fu-hwa-tan-6097",
+    "https://cn.linkedin.com/company/fuwa-global"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FU-HWA MACHINE",
+   "results": [
+    "https://www.facebook.com/Fu-Hwa-Medical-Ltd-101757283199560/",
+    "https://www.facebook.com/siliconexponents/posts/sieplus-products-for-electronic-semiconductor-solar-lcd-industry-fu-hwa-machine-/2806358446145284/",
+    "https://www.facebook.com/fuhwamirror/",
+    "https://www.facebook.com/fu.hwa.5/",
+    "https://www.facebook.com/FU-HWA-VACUUM-BOTLE-COLTD-TAINANTAIWAN-311650262179794/",
+    "https://www.facebook.com/fuhwacoffee/",
+    "https://www.facebook.com/100075760971876/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FU-HWA MACHINE note 社長",
+   "results": [
+    "https://www.findcompany.com.tw/FU+HWA+MACHINE+CO.,+LTD.",
+    "https://www.fu-hwa.com.tw/",
+    "https://www.findcompany.com.tw/en/FU+HWA+MACHINE+CO.,+LTD.",
+    "https://qiye.tw/co/復華機械",
+    "https://www.twfile.com/復華機械股份有限公司/85290085",
+    "http://fuhwae.com.tw/",
+    "https://www.twincn.com/42921491"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FU-HWA MACHINE X 投稿",
+   "results": [
+    "https://x.com/fu_clow13/status/2111842430635106664",
+    "https://x.com/fuhwa_V",
+    "https://www.fu-hwa.com.tw/",
+    "https://expo.semi.org/taiwan2027/Public/eBooth.aspx?BoothID=691495&Nav=False",
+    "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=652844&Nav=False",
+    "https://www.findcompany.com.tw/FU+HWA+MACHINE+CO.,+LTD.",
+    "http://fuhwae.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

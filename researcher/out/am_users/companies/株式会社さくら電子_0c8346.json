@@ -1,0 +1,650 @@
+{
+ "name": "株式会社さくら電子",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:33:21.507029+00:00",
+ "official_url": "http://www.sakura-elec.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒481-0043　愛知県北名古屋市沖村西ノ郷4番地 TEL:0568-25-4811　FAX:0568-25-4812",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒481-0043 愛知県北名古屋市沖村西ノ郷4番地",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 藤井　広樹",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 藤井 広樹",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "(1) 各種プリント基板設計・製作・実装・組立・販売 (2) 電子部品の輸入・製造販売(各種基板・ユニット品・ハーネス等） (3) 各種ハーネス・ケーブル加工 (4) メタルマスク製造・販売・半田パレット設計・製作 (5) 各種試験機・検査機・治具作成・各種装置組立調整・成形品組立 (6) 電子機器開発・開発支援（各種ソフト・ハード開発） (7) OEM一括受注（開発、試作、評価、解析、量産、組立、梱包） (8) 機構設計・筐体設計・電子回路設計・シュミレーション (9) 安全商品（LED応用製品）の開発・製造・販売 (10)熱中症対策商品・空調服・空調服べストの販売",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "各種プリント基板設計・製作・実装・組立・販売、電子部品の輸入・製造販売、ハーネス・ケーブル加工、メタルマスク製造・販売・半田パレット設計製作、試験機・検査機・治具の作成、電子機器開発・開発支援、OEM 一括受注、機構・筐体・電子回路の設計、安全商品（LED 応用製品）の開発・製造・販売など",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "名古屋市工業研究所 東洋電機株式会社 株式会社三機 日本電産モビリティ株式会社 イクイップ株式会社 豊田合成株式会社 株式会社富永製作所 OSD株式会社 産業機器 医療機器 車載機器 遊技機器 OA機器 FA機器 LED照明機器など500社。",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "実装ライン（協力工場）",
+    "value": "Mサイズ（50×70〜250×320）・L／Lワイド・LL（560×610）各10ライン、長尺基板（560×1200）5ライン",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "label": "検査装置（協力工場）",
+    "value": "外観検査装置30台、半田印刷検査機10台、X線検査装置10台",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "(9) 安全商品（LED応用製品）の開発・製造・販売",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "さくら電子では創業20年以上の製品開発(設計・試作・完成品)の実績で",
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "pass": 1
+   },
+   {
+    "quote": "使用現場の「困り事」「現場の声」を製品化に活かし",
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "pass": 1
+   },
+   {
+    "quote": "「人の命を守る」さくら電子のLED応用製品",
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "pass": 1
+   },
+   {
+    "quote": "さくら電子では「人の命を守る」に焦点を当てた、LED製品の設計・製造・販売を行っています",
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者の安全対策を第一に考えた製品を日々開発しています",
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "pass": 1
+   },
+   {
+    "quote": "客先に応じたカスタム製品の試作・量産製作を承ります",
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "pass": 1
+   },
+   {
+    "quote": "の製品一覧｜さくら電子｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/34416/category/7717/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(19)",
+    "url": "https://mono.ipros.com/company/detail/34416/category/7717/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(19)",
+    "url": "https://www.ipros.com/company/detail/34416/category/7716/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板設計・製作・実装・組立・販売、電子部品の輸入・製造販売、ハーネス・ケーブル加工、メタルマスク製造・販売・半田パレット設計製作、試験機・検査機・治具の作成、電子機器開発・開発支援、OEM 一括受注、機構・筐体・電子回路の設計、安全商品（LED 応用製品）の開発・製造・販売など",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "(7) OEM一括受注（開発、試作、評価、解析、量産、組立、梱包）",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "さくら電子では創業20年以上の製品開発(設計・試作・完成品)の実績で",
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器開発、プリント基板の設計、試作、実装、量産まで対応しています",
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "pass": 1
+   },
+   {
+    "quote": "国内生産のメリットを最大限に生かし、多品種・小ロット生産を実現しています",
+    "url": "https://www.sakura-elec.com/jigyo/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "試作短納期品より量産まで実績多数ございます",
+    "url": "https://www.sakura-elec.com/jigyo/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "客先に応じたカスタム製品の試作・量産製作を承ります",
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "pass": 1
+   },
+   {
+    "quote": "企業紹介｜プリント基板の設計・試作・実装、厚銅・フレキ・金属基板、ハーネス加工、メタルマスク、電子機器の開発支援",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知で、プリント基板の設計から試作・実装までを受ける、厚銅・フレキに対応する会社",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "基板の設計から国内の特急試作・海外のイニシャル不要試作、試作実装、量産、完成品までの物作りに対応する",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "リジットフレキ基板は4層〜12層まで試作・量産に対応し、フレキ基板の実装も試作から量産まで国内で受けるとしている",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "基板を1枚から急いで試作・実装したい",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "ハーネスケーブル加工は、国内生産で多品種・小ロット、試作の短納期から量産まで対応するとしている",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトの電子事業部のメニューには、開発支援、基板設計、試作、試作実装、量産、ハーネス加工、メタルマスク、フローパレットなどが並んでいます",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "国内の特急試作（UL 認定工場）と、海外のイニシャル不要試作を用意している",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "国内生産で、多品種・小ロット、試作の短納期から量産まで対応するとしている",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "面倒な1枚からの試作実装を引き受けるとしている",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "リジットフレキは4層〜12層まで試作・量産に対応するとしている",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要）／500社 取引先（会社概要の記載）／40層 多層基板の層数の上限（各種基板試作）／2000μ 厚銅基板の銅厚（量産対応）",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "国内特急・海外・量産工場の試作で納期が違う",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "試作のハーネスを1本から受け、月産10万台の量産まで対応するとしている、愛知県碧南市と長野県飯田市に工場をもつワイヤーハーネスの会社",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "線径0.02mmからの空芯コイルやコアレスコイルを巻き、鉄芯の加工から組立までモーターの試作を社内で行う、静岡県磐田市の会社",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "(5) 各種試験機・検査機・治具作成・各種装置組立調整・成形品組立",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "取引先は産業機器・医療機器・車載機器・FA 機器・LED 照明機器など500社としています",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板設計・製作・実装・組立・販売、電子部品の輸入・製造販売、ハーネス・ケーブル加工、メタルマスク製造・販売・半田パレット設計製作、試験機・検査機・治具の作成、電子機器開発・開発支援、OEM 一括受注、機構・筐体・電子回路の設計、安全商品（LED 応用製品）の開発・製造・販売など",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用のハーネスやスイッチの組付けから、ポッティング・低圧封止成形による防水・防塵加工まで自社工場で引き受ける、愛知県新城市の電装部品メーカー",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "浜松市に本社を置き、車載電装品、家電用の制御基板、ワイヤーハーネスを手がけ、電動モビリティ用電源や医療機器も開発する会社",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMP、MOLEX、JST 計104台",
+    "url": "https://www.sakura-elec.com/jigyo/harness/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社さくら電子 — 基板開発・基板設計・基板試作・基板実装・基板の事なら株式会社さくら電子へにお任せください。 創業20年以上の実績と豊富な経験で、さくら電子はこれまで様々なお客様の「困ったな」を解決してきました。",
+    "url": "https://www.sakura-elec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板試作実装 の製品一覧｜さくら電子｜イプロスものづく... — Nov 13, 2023 · 電子機器開発・回路設計・アートワーク設計・プリント基板設計・基板試作・基板実装・LED基板・大電流基板・基板の事ならさくら電子へ 当社は、電子機器の開発・筐体設計・機構設計・電子回路設計・基板設計・基板試作・基板実装・解析・評価・量産 ...",
+    "url": "https://mono.ipros.com/company/detail/34416/category/7717/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板試作 の製品一覧｜さくら電子｜イプロス — 電子機器開発・回路設計・アートワーク設計・プリント基板設計・基板試作・基板実装・LED基板・大電流基板・基板の事ならさくら電子へ 当社は、電子機器の開発・筐体設計・機構設計・電子回路設計・基板設計・基板試作・基板実装・解析・評価・量産 ...",
+    "url": "https://www.ipros.com/company/detail/34416/category/7716",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板試作実装 の製品一覧｜さくら電子｜イプロス — 電子機器開発・回路設計・アートワーク設計・プリント基板設計・基板試作・基板実装・LED基板・大電流基板・基板の事ならさくら電子へ 当社は、電子機器の開発・筐体設計・機構設計・電子回路設計・基板設計・基板試作・基板実装・解析・評価・量産 ...",
+    "url": "https://www.ipros.com/company/detail/34416/category/7717/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プリント基板試作 の製品一覧｜さくら電子｜イプロスものづくり — Nov 13, 2023 · 電子機器開発・回路設計・アートワーク設計・プリント基板設計・基板試作・基板実装・LED基板・大電流基板・基板の事ならさくら電子へ 当社は、電子機器の開発・筐体設計・機構設計・電子回路設計・基板設計・基板試作・基板実装・解析・評価・量産 ...",
+    "url": "https://mono.ipros.com/company/detail/34416/category/7716/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社さくら電子 — さくら電子のサービス さくら電子では創業20年以上の製品開発 (設計・試作・完成品)の実績で 電子機器開発、プリント基板の設計、試作、実装、量産まで対応しています。",
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社さくら電子株式会社さくら電子 - 会社概要株式会社さくら電子 | ものづくり技術百科株式会社さくら電子の会社概要・製品情報 | Metoree株式会社サカエ電子会社概要｜会社情報｜株式会社ササクラ — お客様、ご協力会社様、社員の一人一人を大切にして、皆様が幸せになる企業にします。 愛知県を中心に、東京、大阪など、全国対応可能です。 お困り事などあれば、お気軽にご相談ください。 ・安全商品事業部を設置して、LEDを利用した自社製品（安全商品の開発・設計・製作）を行っています。 品質・耐久性に拘り、品質保証 (業界初）をするLED安全ベスト・LEDバンドなどを製作・販売しています。 Oct 20, 2026 · 会社概要の事業内容には、プリント基板の設計・製作・実装・組立、ハーネス・ケーブル加工、メタルマスクの製造・半田パレットの設計製作、電子機器の開発・開発支援、OE",
+    "url": "https://www.sakura-elec.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社さくら電子 | ものづくり技術百科 — Oct 20, 2026 · 会社概要の事業内容には、プリント基板の設計・製作・実装・組立、ハーネス・ケーブル加工、メタルマスクの製造・半田パレットの設計製作、電子機器の開発・開発支援、OEM の一括受注などを挙げています。",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社さくら電子の会社概要・製品情報 | Metoree株式会社サカエ電子会社概要｜会社情報｜株式会社ササクラ — 会社概要 株式会社さくら電子は、1995年に設立された企業で、創業32年目を迎えました。 各種プリント基板設計から基板作成・実装・組み立て・販売等を手掛けるメーカーです。 ハード・ソフト開発も31年の実績があります。 株式会社サカエ電子 〒486-0928 愛知県春日井市妙慶町2丁目3番地 JR中央線「勝川駅」下車 徒歩10分 Support お問い合わせ 当社へのお問い合わせは、こちらのお問い合わせフォームをご利用ください。 お問い合わせ",
+    "url": "https://metoree.com/companies/19981/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社さくら電子 - 会社概要 — ・安全商品事業部を設置して、LEDを利用した自社製品（安全商品の開発・設計・製作）を行っています。 品質・耐久性に拘り、品質保証 (業界初）をするLED安全ベスト・LEDバンドなどを製作・販売しています。",
+    "url": "https://www.atengineer.com/pr/sakura-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談・お問合せ | 株式会社さくら電子 — ご相談・お問合せ お問い合わせは、下記お問い合わせフォーム またはお電話、FAXでも受け付けております。 TEL：0568-25-4811（受付時間：8:30～17:30） FAX：0568-25-4812（24時間受付。 返答は翌営業日以降になります。 ）",
+    "url": "https://www.sakura-elec.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | さくらのサポート情報株式会社さくら電子 - お問い合わせお問い合わせフォーム - 株式会社ササクラさくら電算 | お問合せページお問い合わせ | さくらコーポレーション — メールソフトの「送受信サーバー名」の設定によって、2026年11月10日以降、「確認できないセキュリティ証明書」や「対象のプリンシパル名が間違っています」といった警告が表示される場合があります。 詳細と対処方法は上記ページをご確認ください。 ＠engineerへのメンバー登録はお済みですか？ ＠engineerは、\"ものづくり\"に特化したポータル＆メンバー交流サイトです。 メンバー同士の意見交換や情報共有を可能にし、未来を担うソリューションサービスを提供しております。 お問い合わせフォーム Contact お問い合わせについての注意事項 お問い合わせの内容によっては、回答に時間がかかる場合や回答できか",
+    "url": "https://help.sakura.ad.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "特殊基板・金属基板のページに「セラミック基板」として掲載",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "問い合わせは、公式サイトのお問い合わせフォームと電話・FAX で受け付けています",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせは、公式サイトのお問い合わせフォームで受け付けています",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   },
+   {
+    "quote": "ボタンを押すとさくら電子の公式サイトのお問い合わせフォームが開きます",
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "さくら電子出版社小野敬人｜note Apr 11, 2020 · 1ページのホームページを作り、1週間以内に起業（副業）を開始する方法をお伝えしています。",
+    "url": "https://note.com/ozglinda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "コロナショック直撃の学習塾、トレーニングジム、各種スクールに朗報！",
+    "url": "https://note.com/ozglinda",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用0円でオンラインスクールを開校する方法とは？",
+    "url": "https://note.com/ozglinda",
+    "pass": 3
+   },
+   {
+    "quote": "1ページのホームページを作り、1週間以内に起業（副業）を開始する方法をお伝えしています。",
+    "url": "https://note.com/ozglinda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "小野 敬人 - さくら電子出版社 - 代表 | LinkedIn株式会社ARCH | LinkedIn100+ \"敬人\" profiles | LinkedIn#sakuradeeptechshibuya #sds #サクラディープテックシブヤ #渋谷 #sh...LinkedIn | LinkedInAna Cristina Varga - Business & Marketing | Digital ...Naoko Yamamoto - Freelance Journalist / Advisor | LinkedIn さくら電子出版社 - 代表 · 職歴: さくら電子出版社 · 場所: 東京 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで小野 敬人さんのプロフィールを閲覧しましょう。 🩺ソリューション 婦人科・",
+    "url": "https://jp.linkedin.com/in/yukihitoono",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社さくら電子 - Facebook Jun 21, 2015 · こんにちは、さくら電子です。 今日はGW最終日です。 皆様どのようにお過ごしにな られましたか。 旅行、家族サービスなどんどと言った ところでしょうか。 昨日は子供の日でしたので、大人 ですがお風呂に菖蒲を入れて雰囲気を味わいながらリ",
+    "url": "https://www.facebook.com/p/株式会社さくら電子-100068703376429/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社さくら電子 - Facebook 【楽天市場】災害防止用品・作業用品を取り扱っています。 ：安全商品のさくら電子 [トップページ] ・お支払いは、楽天バンク決済・銀行振込・代金引換・コンビニエンス決済・楽天Edy決済がご利用いた...",
+    "url": "https://www.facebook.com/100068703376429/",
+    "pass": 3
+   },
+   {
+    "quote": "さくら電子出版社 | Suginami-ku Tokyo - Facebookさくら電子出版 - Facebook株式会社hset | Kitanagoya-shi Aichi - Facebook月刊サクラサクライフ | Mito-shi Ibaraki - FacebookSakura Tomoda Nakada AI - Facebook Sep 12, 2023 · 社商品を研究するところから。 売れているコンテンツ 販売のコピーライティングをパクれ！ コンテンツビジ ネス売れてる商品広告の さくら電子出版社 3y · Public 最近国会でも話題に出た「chatGPT」の登場は、2007 年の「iPhone」以来の大きな社会変革だと言わ ... May 14, 2023 · さくら電子出版 1 さくら電子出版 3y · Public A4たった三枚で2,000億円以上売り上げた",
+    "url": "https://www.facebook.com/ktojapan/",
+    "pass": 3
+   },
+   {
+    "quote": "さくら電子出版 - Facebook May 14, 2023 · さくら電子出版 1 さくら電子出版 3y · Public A4たった三枚で2,000億円以上売り上げた伝説の広告文 があります。 その広告は20年間全く同じものが使われ、世界最高の コピーライティングと言われています。 それをほぼほぼ真似て広告を作ったらどうなるのか？",
+    "url": "https://www.facebook.com/profile.php/?id=100082826402808",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sakura-elec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/jigyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/jigyo/harness/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/jigyo/setsubi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakura-elec.com/jigyo/led/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/34416/category/7717/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/34416/category/7716/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.sakura.ad.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ozglinda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yukihitoono",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社さくら電子-100068703376429/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100068703376429/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ktojapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100082826402808",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "さくら電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sakura-elec.com/",
+    "https://mono.ipros.com/company/detail/34416/category/7717/",
+    "https://www.ipros.com/company/detail/34416/category/7716",
+    "https://www.ipros.com/company/detail/34416/category/7717/",
+    "https://mono.ipros.com/company/detail/34416/category/7716/",
+    "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "https://www.sakura-elec.com/jigyo/prototype/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "さくら電子 会社概要 事業内容",
+   "results": [
+    "https://www.sakura-elec.com/jigyo/",
+    "https://www.sakura-elec.com/company/",
+    "https://gijutsu-hyakka.com/companies/sakura-elec/",
+    "https://metoree.com/companies/19981/",
+    "https://www.atengineer.com/pr/sakura-elec/company",
+    "https://www.sasakura.co.jp/corporate/outline",
+    "https://sakaedenshi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "さくら電子 お問い合わせ メール",
+   "results": [
+    "https://www.sakura-elec.com/contact/",
+    "https://www.sakura-elec.com/",
+    "https://help.sakura.ad.jp/contact/",
+    "https://www.sasakura.co.jp/contact",
+    "https://www.sakuracorporation.com/contacts",
+    "https://www.atengineer.com/pr/sakura-elec/inquiry",
+    "http://www.sakura-densan.com/mail.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com さくら電子",
+   "results": [
+    "https://biz.note.com/n/nd79c6186f1a6",
+    "https://note.com/ozglinda",
+    "https://note.com/sakura_pr",
+    "https://tales.note.com/sage_dialog/wnemtinzgsf8m",
+    "https://tales.note.com/sizuku_1118?sort=PUBLISHED_AT_DESC",
+    "https://note.com/nikonikonikorasu/n/nff81031f2e55",
+    "https://note.com/sakura_pr/n/nf4e35fe1fb64"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com さくら電子",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com さくら電子",
+   "results": [
+    "https://jp.linkedin.com/in/yukihitoono",
+    "https://www.linkedin.com/pub/dir/敬人/+",
+    "https://in.linkedin.com/company/linkedin",
+    "https://nl.linkedin.com/in/naoko-yamamoto-87a348101",
+    "https://jp.linkedin.com/company/arch-torch",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://www.linkedin.com/posts/sakura-deeptech-shibuya_sakuradeeptechshibuya-sds-サクラディープテックシブヤ-activity-7498546809603039232-OUTa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com さくら電子",
+   "results": [
+    "https://www.facebook.com/p/株式会社さくら電子-100068703376429/",
+    "https://www.facebook.com/100068703376429/",
+    "https://www.facebook.com/ktojapan/",
+    "https://www.facebook.com/profile.php/?id=100082826402808",
+    "https://www.facebook.com/p/株式会社hset-61590271934634/",
+    "https://www.facebook.com/sakurasakulife/",
+    "https://www.facebook.com/sakura517/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "さくら電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/田中邦裕",
+    "https://www.sakura-elec.com/",
+    "https://www.sakura-elec.com/company/",
+    "https://note.com/kunihirotanaka",
+    "https://www.sakura.ad.jp/corporate/corp/officers/",
+    "https://x.com/kunihirotanaka"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "さくら電子 X 投稿",
+   "results": [
+    "https://www.sakura-elec.com/",
+    "https://www.sakura-elec.com/jigyo/",
+    "https://x.com/saku__ra__0808",
+    "https://x.com/lq_saku/status/2062006364822708511",
+    "https://atsoho.com/blog/fake-review-gig-illegality",
+    "http://sakurasaku.tv/special/ebook.html",
+    "https://sakuramml.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

@@ -1,0 +1,1039 @@
+{
+ "name": "永進テクノ株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:03:13.133202+00:00",
+ "official_url": "http://www.eishin.info",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 鈴木道雄",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "25名（平均年齢39歳）",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒252-0134 神奈川県相模原市緑区下九沢 1630-2",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒585-0005 大阪府南河内郡河南町大宝 1-4-1",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "36/161 RKbiz center,Motorway Road,Kwang Klongsongtonnun,Ladkrabang Bangkok 10520",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒252-0134 神奈川県相模原市緑区下九沢1630-2",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "1）エネルギー事業",
+    "value": "自家発電関連コジェネ熱交換ユニットの設計製造",
+    "url": "https://eishin.info/greeting.html",
+    "pass": 1
+   },
+   {
+    "label": "2）自動化装置事業",
+    "value": "各種ロボットシステムの設計製造",
+    "url": "https://eishin.info/greeting.html",
+    "pass": 1
+   },
+   {
+    "label": "3）自社商品事業",
+    "value": "自社ブランド「ｅｃｏｅｉｔ（エコイット）」の設計製造販売",
+    "url": "https://eishin.info/greeting.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "工業系製造業の会社です",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 1
+   },
+   {
+    "label": "大阪事業所",
+    "value": "〒585-0005 大阪府南河内郡河南町大宝 1-4-1",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社ＩＨＩ\nMHIさがみハイテック株式会社\n岡谷鋼機株式会社\n株式会社オハラ\n株式会社兼松KGK\nキャタピラージャパン株式会社\n栗田工業式会社\n佐藤商事株式会社\n昭和電線ホールディングス株式会社\n株式会社常磐製作所\n株式会社日伝\n株式会社不二越\n三菱重工業株式会社 相模原製作所\n三菱重工業株式会社 横浜製作所\n三菱重工工作機械販売株式会社\n菱重エステート株式会社 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "カタログ情報更新しました！（製品オプション）",
+    "url": "https://eishin.info/",
+    "pass": 1
+   },
+   {
+    "quote": "エアー駆動で電気を使わず、安心安全（一部電源使用製品有）",
+    "url": "https://eishin.info/products/fujoyu.html",
+    "pass": 1
+   },
+   {
+    "quote": "2019年11月より、ブルー・スターR&D社製品の販売を開始！",
+    "url": "https://eishin.info/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "2010年、全国展開を試みる中、TVで自社製品が取り上げられた際に出演しPR",
+    "url": "https://eishin.info/products/interview1.html",
+    "pass": 1
+   },
+   {
+    "quote": "３．２ｍｍまでの薄物板金から、９ｍｍまでの厚物板金、アングル、チャンネル等鋼材を使用した製缶加工を駆使し、お客様の求める製品作りを行っております",
+    "url": "https://eishin.info/business/oomono.html",
+    "pass": 1
+   },
+   {
+    "quote": "①自社ブランド製品「eco eit」エコイットシリーズを開発・製造・販売している事業、",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品PRやデモPRでお客様と接して感じた内容や改良点を設計部や製造部に伝えます",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "浮遊物・浮上油回収装置 洗浄機専用モデル「EF-TW-SJ」が『産業洗浄優秀新製品賞』を受賞",
+    "url": "https://eishin.info/pdf/2025/invitation_wash-clean2025.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "産業洗浄優秀新製品賞 受賞 ・高精度フィルターにより",
+    "url": "https://eishin.info/pdf/2025/invitation_wash-clean2025.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・実機デモ公開：受賞製品「EF-TW-SJ」の実機デモと各種製品の事例をブースで公開",
+    "url": "https://eishin.info/pdf/2025/invitation_wash-clean2025.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "わった」など、日々変わる加工内容や働き方対して本当にマッチする製品を導入いただきたいと考えて",
+    "url": "https://eishin.info/pdf/2025/catalog_subscription_2025.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対応 フィルター / オプション ラインナップ",
+    "url": "https://eishin.info/pdf/2025/catalog_es-wf_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "本資料の記載内容は、製品の改良等のために予告なく変更する場合がございます",
+    "url": "https://eishin.info/pdf/2025/catalog_es-wf_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ものづくり中小企業製品開発支援補助金計画を採択",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ラインナップ：1 / 10 / 50 μ",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ラインナップ：0.5/ 1 / 10 μ",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対応フィルター / オプションラインナップ",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品事業 ・ロボットシステム事業 ・設備事業",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "生産工場設備に対して培ってきた４０年の経験と実績を武器に、経営者が使わせたくなり現場が使いたくなる製品開発に取り組んでおります",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "eco eit series ＝ 工場省力化製品 としてのコンセプトです",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "1 省力化製品の製造販売事業：エコイットシリーズ",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (7)",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "2017国際ロボット展に出展します！",
+    "url": "https://eishin.info/",
+    "pass": 1
+   },
+   {
+    "quote": "6軸ハンドリングロボット",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "7軸ハンドリングロボット",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "1.ロボットシステムの設計・製造及び据付工事",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "特定ロボットメーカー機種に、ユーザー様にとって適切なロボットシステムを提案いたします",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "FMS溶接ロボットシステム２号機納入",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "2.天吊り溶接ロボットシステム",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "仮付け済みのワークを搬送台車より受け取り、天吊り式スライダーで走行する溶接ロボットと、１軸両持ちポジショナーにより、本溶接を自動で行う",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ロボット：パナソニック TA-1600G2+2 6軸",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "大型金型自動搬送装置2号機納入",
+    "url": "https://eishin.info/business/robot.html",
+    "pass": 1
+   },
+   {
+    "quote": "2 ロボット事業・エネルギー・設備",
+    "url": "https://eishin.info/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "1）ロボットシステムの設計・製造",
+    "url": "https://eishin.info/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、必要であれば塗装や、治具製作で行っている機械加工を組み合わせることも可能です",
+    "url": "https://eishin.info/business/oomono.html",
+    "pass": 1
+   },
+   {
+    "quote": "2）自動化装置事業：各種ロボットシステムの設計製造",
+    "url": "https://eishin.info/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "③工場設備事業として、ロボットや自働機など工場内設備の修理・改造・移設などを請け負う事業",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から相談されたロボットや自働化の案件に対して技術的な提案をします",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "事例1 A社 自動車部品加工会社 浮遊物・浮上油回収装置 EF-TW",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事例2 B社 自動車部品加工会社 スラッジ回収装置 ES-A5L0",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事例3 C社 自動車部品加工会社 スラッジ回収装置 ES-A5L0",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品事業 ・ロボットシステム事業 ・設備事業",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "単純、けれどなくてはならない作業をロボットや専用装置に移行し、",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "新ブランドロゴとロボットシステム、回収装置シリーズと共に進む",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "3）ロボットセル",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "4）ロボットハンド",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "2 エネルギー・設置・ロボット事業",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "1）ロボットシステムの設計・製造",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "5）生産治具",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "(Metalex Thailand 2019 /Metalex Vietnam 2019 )",
+    "url": "https://eishin.info/",
+    "pass": 1
+   },
+   {
+    "quote": "METALEX Vietnam 2018に出展します！",
+    "url": "https://eishin.info/",
+    "pass": 1
+   },
+   {
+    "quote": "TAMAﾋﾞｼﾞﾈｽﾌﾟﾗﾝｺﾝﾃｽﾄ2009努力賞受賞",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "そして、その想いを込めたブランドメッセージが “streamline your factory”",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "“streamline your factory”",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社従業員を語った不審メール（なりすましメール）にご注意ください",
+    "url": "https://eishin.info/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail : techno@eishin.info HP : http://www.eishin.info/",
+    "url": "https://eishin.info/pdf/nenga2023.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "弊社従業員を語った不審メール（なりすましメール）にご注意ください",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "この度、弊社従業員を装った第三者からの不審メールが送信されている事が確認されました",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "メールの送信の対象となりました皆様には多大なご迷惑をお掛けしていますことをお詫び申し上げます",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "弊社では、＠マーク以下が「*****＠eishin.info」のメールアドレスを使用しております",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社社員を装ったメールで、内容に心当たりがないメールや業務に無関係なメールを受信された場合は、",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ウイルス感染や不正アクセスなどの危険がありますので、添付ファイルの開封やメール本文中のURL の",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "クリックを行わず、メールごと削除していただくようお願いいたします",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■弊社従業員名で、弊社メールアドレス「*****＠eishin.info」とは異なったアドレスが",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■不審メール等の、不審な添付ファイルを開くこと、不審な URL リンクをクリックすること、",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■弊社からの不審メールでご不明な点がございましたら、お手数ですが下記までお問合せください",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "mail techno@eishin.info HP http://www.eishin.info/",
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質もＳＳ、ＳＵＳ、熱処理材などにも対応しております",
+    "url": "https://eishin.info/business/oomono.html",
+    "pass": 1
+   },
+   {
+    "quote": "そもそも切削工具は、加工するワークの材質や加工内容に対し、加工精度と切削工具の耐摩耗性をベースに選定しています",
+    "url": "https://eishin.info/problem/pro_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "面相度の問題を解決していくには、刃物や砥石そのものの材質や 形状の変更することによる改善",
+    "url": "https://eishin.info/problem/pro_3.html",
+    "pass": 1
+   },
+   {
+    "quote": "機種名 ECO EiT 浮遊物・浮上油回収装置 EF-TW（ステンレスタンク及び樹脂タンク仕様）",
+    "url": "https://eishin.info/pdf/2025/catalog_ef-tw_2025.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※1 EF-TW：分離槽部 樹脂タンク仕様／EF-WKS・WD-A・MS-A：分離層部 ステンレスタンク仕様",
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "発電機用ボンネット部品で培った多品種少量生産の対応力を活用し、試作、組立部品を受注しております",
+    "url": "https://eishin.info/business/oomono.html",
+    "pass": 1
+   },
+   {
+    "quote": "6）試作品の設計・製造",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "永進テクノ 株式会社 浮上油回収装置・スラッジ回収装置/清潔 ... — 永進テクノ 株式会社 浮上油回収装置・スラッジ回収装置/清潔 ... 永進テクノ https://eishin.info",
+    "url": "https://eishin.info/",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社 - 製品ナビ — 永進テクノ 株式会社 - 製品ナビ 製品ナビ https://www.incom.co.jp > 企業情報",
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=5355",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社の会社概要・ 製品 情報 - Metoree — 永進テクノ 株式会社の会社概要・ 製品 情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/41645/",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ | 企業情報 - イプロス ものづくり — 永進テクノ | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社 - 相模原市産業振興財団 — 永進テクノ 株式会社 - 相模原市産業振興財団 相模原市産業振興財団 https://ssz.or.jp > archives > companysdata > eishintechno",
+    "url": "https://ssz.or.jp/archives/companysdata/eishintechno",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 永進テクノ株式会社 — 会社概要 - 永進テクノ株式会社 永進テクノ株式会社 https://eishin.info > company",
+    "url": "https://eishin.info/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社の 会社概要 ・製品情報 - Metoree — 永進テクノ 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/41645/",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式 会社 - 相模原市産業振興財団 — 永進テクノ 株式 会社 - 相模原市産業振興財団 相模原市産業振興財団 https://ssz.or.jp > archives > companysdata > eishintechno",
+    "url": "https://ssz.or.jp/archives/companysdata/eishintechno",
+    "pass": 3
+   },
+   {
+    "quote": "採用情報 永進テクノ — 採用情報 永進テクノ 永進テクノ株式会社 https://eishin.info > recruit",
+    "url": "https://eishin.info/recruit.html",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社の会社概要・製品情報 - Metoree — 永進テクノ 株式会社の会社概要・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/41645/",
+    "pass": 3
+   },
+   {
+    "quote": "浮上油回収装置『エコイット』 永進テクノ — 浮上油回収装置『エコイット』 永進テクノ 永進テクノ株式会社 https://eishin.info > products > fujoyu",
+    "url": "https://eishin.info/products/fujoyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社 | 企業詳細 - FOOD TOWN — 永進テクノ 株式会社 | 企業詳細 - FOOD TOWN food-town.jp https://food-town.jp > corporation > detail > product",
+    "url": "https://food-town.jp/customer/corporation/detail/m646/product",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "eishintechno - 永進テクノ 株式会社【S3046/JIMTOF2026】 - X eishintechno - 永進テクノ 株式会社【S3046/JIMTOF2026】 - X X https://x.com > eishintechno",
+    "url": "https://x.com/eishintechno",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社 on X: \"周辺機器部門で滑り込み参加 ... 永進テクノ 株式会社 on X: \"周辺機器部門で滑り込み参加 ... X https://x.com > @eishintechno",
+    "url": "https://x.com/eishintechno/status/1727915376565276940?ref_src=twsrc%5Etfw",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社【S3046/JIMTOF2026】 on X 永進テクノ 株式会社【S3046/JIMTOF2026】 on X X https://x.com > @eishintechno",
+    "url": "https://x.com/eishintechno/status/2114886046412681560",
+    "pass": 3
+   },
+   {
+    "quote": "永進テクノ 株式会社【S3046/JIMTOF2026】 on X: \"#2025洗浄 ... 永進テクノ 株式会社【S3046/JIMTOF2026】 on X: \"#2025洗浄 ... X https://x.com > @eishintechno",
+    "url": "https://x.com/eishintechno/status/1996042790288195889",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "鈴木 道雄 - 永進テクノ 株式会社 - 代表取締役 | LinkedIn 鈴木 道雄 - 永進テクノ 株式会社 - 代表取締役 | LinkedIn LinkedIn https://jp.linkedin.com > 道雄-鈴木-37775a114",
+    "url": "https://jp.linkedin.com/in/%E9%81%93%E9%9B%84-%E9%88%B4%E6%9C%A8-37775a114",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "永進テクノ 株式会社 | Sagamihara-shi Kanagawa - Facebook 永進テクノ 株式会社 | Sagamihara-shi Kanagawa - Facebook Facebook https://www.facebook.com > ... > Brand > Tools/Equipment",
+    "url": "https://www.facebook.com/eishintechno/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eishin.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/products/fujoyu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/business/robot.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/activitie/koujousetsubi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/products/catalog.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/products/sludge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/products/interview1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/business/cogene.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/business/oomono.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/business/3jigen.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/greeting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/problem/pro_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eishin.info/problem/pro_3.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eishin.info/pdf/2025/invitation_wash-clean2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/nenga2023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/notion_220303.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/souryou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/2025/catalog_subscription_2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/2025/catalog_es-wf_2025-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/2025/catalog_ef-tw_2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/pdf/2025/catalog_master_2025-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eishin.info/products/img/logo_brand.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/ico_arrow_down.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/img_mv.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_movie.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_point_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_point_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_point_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_point_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_point_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_merit_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_merit_point_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eishin.info/products/img/fujoyu/img_merit_point_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://eishin.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=5355",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/41645/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eishin.info/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/41645/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/305449/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/41645/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eishin.info/products/fujoyu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://food-town.jp/customer/corporation/detail/m646/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/eishintechno",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eishintechno/status/1727915376565276940?ref_src=twsrc%5Etfw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eishintechno/status/2114886046412681560",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eishintechno/status/1996042790288195889",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E9%81%93%E9%9B%84-%E9%88%B4%E6%9C%A8-37775a114",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eishintechno/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eishintechno",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "永進テクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://eishin.info/",
+    "https://www.incom.co.jp/corporation/top.php?company_id=5355",
+    "https://metoree.com/companies/41645/",
+    "https://mono.ipros.com/company/detail/305449/",
+    "https://ssz.or.jp/archives/companysdata/eishintechno",
+    "https://www.youtube.com/channel/UC6RSEfuUKsCDriX5NLt___Q/videos",
+    "https://www.fact-link.com/mem_content.php?pl=jp&mem=00002451&page=00021015",
+    "https://www.youtube.com/watch?v=NL3GvQc8kio",
+    "https://seikouken.com/members/1804",
+    "http://eishin.info/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "永進テクノ 会社概要 事業内容",
+   "results": [
+    "https://eishin.info/company.html",
+    "https://metoree.com/companies/41645/",
+    "https://mono.ipros.com/company/detail/305449/",
+    "https://ssz.or.jp/archives/companysdata/eishintechno",
+    "https://eishin.info/recruit.html",
+    "https://bangkokcp.com/corporateinfo/eishin-thailand-co-ltd/",
+    "https://compalyze.co.jp/company/2021001011387",
+    "https://www.incom.co.jp/corporation/top.php?company_id=5355",
+    "https://seikouken.com/members/1804",
+    "http://eishin.info/business.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "永進テクノ お問い合わせ メール",
+   "results": [
+    "https://metoree.com/companies/41645/",
+    "https://eishin.info/products/fujoyu.html",
+    "https://food-town.jp/customer/corporation/detail/m646/product",
+    "https://ssz.or.jp/archives/companysdata/eishintechno",
+    "https://bangkokcp.com/corporateinfo/eishin-thailand-co-ltd/",
+    "https://www.eishin0106.com/contact",
+    "https://industry.city.sagamihara.kanagawa.jp/company/sgm-42/",
+    "https://www.eidai.com/contact/",
+    "https://www.jp.usedmachinery.bz/machines/general_view/348684",
+    "https://eishin.info/thanks.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 永進テクノ",
+   "results": [
+    "https://note.com/ohnoseiko_pr/n/n886145c14d6c",
+    "https://note.com/clipcorporation/n/nc339e8ea7cee",
+    "https://note.com/ukiyoe_shimoi/n/n0713d99abb05",
+    "https://note.com/anon_press/n/n75911adf968b",
+    "https://note.com/amakuchi_note/n/n05db37d78b8d",
+    "https://note.com/kishinoyuichi/n/n24f27a3d5858",
+    "https://note.com/yofukashifriend/n/n422192b0b286",
+    "https://note.com/clipcorporation/n/n6ab14eba9f24",
+    "https://note.com/toraho/n/n5a16a68306d5",
+    "https://note.com/tpopsreryo/n/n79a6609a9803"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 永進テクノ",
+   "results": [
+    "https://x.com/eishintechno",
+    "https://x.com/eishintechno/status/1727915376565276940?ref_src=twsrc%5Etfw",
+    "https://x.com/eishintechno/status/2114886046412681560",
+    "https://x.com/eishintechno/status/1996042790288195889",
+    "https://x.com/nidec_mt/status/1844643783599849699",
+    "https://x.com/shimizuss_omono/reposts",
+    "https://x.com/FpTyunnomidesu",
+    "https://x.com/hashtag/%E3%82%B7%E3%83%84%E3%83%81%E3%83%A7%E3%82%A4%E3%82%B9?src=hash&ref_src=twsrc%5Etfw",
+    "https://x.com/seikouken",
+    "https://x.com/eishintechno/status/2114543273255788698"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 永進テクノ",
+   "results": [
+    "https://jp.linkedin.com/in/%E9%81%93%E9%9B%84-%E9%88%B4%E6%9C%A8-37775a114",
+    "https://www.linkedin.com/pub/dir/%E9%81%93%E9%9B%84/+",
+    "https://www.linkedin.com/pub/dir/+/Terashita",
+    "https://jp.linkedin.com/in/kuan-chen-28a735231",
+    "https://hk.linkedin.com/in/kar-him-mo-02482811",
+    "https://tw.linkedin.com/in/zi-hao-fu-a72185324",
+    "https://hk.linkedin.com/in/mandy-yuen-shan-chan",
+    "https://jp.linkedin.com/pub/dir/+/Terashita",
+    "https://de.linkedin.com/in/michael-sheng-hung-chung-168a0693",
+    "https://jp.linkedin.com/in/道雄-鈴木-37775a114"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 永進テクノ",
+   "results": [
+    "https://www.facebook.com/eishintechno/",
+    "https://www.facebook.com/eishintechno/videos/%E5%BC%8A%E7%A4%BE%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%82%AF%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%88%E3%82%92%E7%B6%BA%E9%BA%97%E3%81%AB%E3%81%99%E3%82%8B%E8%A3%85%E7%BD%AE%E3%81%A8%E3%81%97%E3%81%A6-%E6%B2%88%E6%AE%BF%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B8%E5%9B%9E%E5%8F%8E%E8%A3%85%E7%BD%AE%E6%B5%AE%E9%81%8A%E7%89%A9%E6%B5%AE%E4%B8%8A%E6%B2%B9%E5%9B%9E%E5%8F%8E%E8%A3%85%E7%BD%AE%E3%82%92%E8%A8%AD%E8%A8%88%E8%A3%BD%E9%80%A0%E8%B2%A9%E5%A3%B2%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%82%A2%E3%83%AB%E3%83%9F%E9%89%84%E9%8B%B3%E7%89%A9%E6%A8%B9%E8%84%82%E7%A0%94%E5%89%8A%E7%A0%94%E7%A3%A8%E5%8A%A0%E5%B7%A5%E3%81%AA%E3%81%A9%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B/1038045690960983/",
+    "https://www.facebook.com/Busicompost/posts/%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E7%8B%AC%E8%87%AA%E3%81%AE%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E3%81%9F%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E6%8F%90%E6%A1%88%E9%AB%98%E3%81%84%E6%8A%80%E8%A1%93%E5%8A%9B%E3%81%A8%E8%B1%8A%E5%AF%8C%E3%81%AA%E7%B5%8C%E9%A8%93%E5%80%A4%E3%82%92%E6%B4%BB%E3%81%8B%E3%81%97%E8%87%AA%E5%8B%95%E5%8C%96%E7%9C%81%E4%BA%BA%E5%8C%96%E3%81%AE%E3%83%8B%E3%83%BC%E3%82%BA%E3%81%AB%E5%AF%BE%E5%BF%9C%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%88%E3%83%A9%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%89%E5%8F%96%E7%B7%A0/884975670322806/",
+    "https://www.facebook.com/p/Towa-Kosan-Co-Ltd-61550933220164/",
+    "https://www.facebook.com/maltaryugaku/posts/%E7%9A%86%E3%81%95%E3%82%93%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%83%9E%E3%83%AB%E3%82%BF%E7%95%99%E5%AD%A6%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0%E7%89%B9%E6%B4%BE%E5%93%A1%E3%81%AEnagisa%E3%81%A7%E3%81%99%E7%A7%81%E3%81%AF%E4%BB%8A2%E5%B9%B4%E6%8C%AF%E3%82%8A%E3%81%AB%E3%83%9E%E3%83%AB%E3%82%BF%E3%81%AB%E3%81%8D%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%A1%E3%81%AA%E3%81%BF%E3%81%AB%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF%E3%81%B8%E5%90%91%E3%81%8B%E3%81%86%E3%83%90%E3%82%B9%E3%81%AE%E4%B8%AD%E3%81%A7%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%BE%E3%81%99%E7%AC%912%E5%B9%B4%E9%96%93%E3%81%9A%E3%81%A3%E3%81%A8%E6%9D%A5%E3%81%9F%E3%81%8B/925624386445925/",
+    "https://www.facebook.com/maltaryugaku/posts/%E3%83%9E%E3%83%AB%E3%82%BF%E3%81%AE%E9%A2%A8%E6%99%AF%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%99%E3%82%A4-%E3%83%AA%E3%83%93%E3%82%A8%E3%83%A9%E3%83%93%E3%83%BC%E3%83%81%E9%9D%92%E3%81%84%E7%A9%BA%E3%81%A8%E9%9D%92%E3%81%84%E6%B5%B7%E3%81%8C%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%82%E7%B6%9A%E3%81%8D%E3%81%BE%E3%81%99%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%99%E3%82%A4%E3%81%A8%E3%83%AA%E3%83%93%E3%82%A8%E3%83%A9%E3%83%93%E3%83%BC%E3%83%81%E3%81%AE%E9%96%93%E3%81%AB%E3%81%82%E3%82%8B%E5%B4%96%E3%81%8B%E3%82%89%E5%9C%B0%E4%B8%AD%E6%B5%B7%E3%81%AE%E7%B5%B6%E6%99%AF%E3%81%8C%E6%9C%9B%E3%82%81%E3%81%BE%E3%81%99%EF%B8%8F%E5%8B%89%E5%BC%B7%E4%BC%9A%E9%96%8B%E5%82%AC%E3%83%9E%E3%83%AB/3660270753997903/",
+    "https://www.facebook.com/muneki.kawakami/videos/%E7%88%B6%E3%81%AE%E6%97%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A0%84%E9%80%B2%E3%83%86%E3%82%AF%E3%83%8Etentialbakune%E5%AE%B6%E6%97%8F%E5%AD%90%E4%BE%9B/1649391369693315/",
+    "https://www.facebook.com/100046319717472/posts/1732059228348051/",
+    "https://www.facebook.com/muneki.kawakami/videos/",
+    "https://www.facebook.com/public/永進テクノ株式会社/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "永進テクノ note 社長",
+   "results": [
+    "https://eishin.info/",
+    "https://journal.meti.go.jp/future/13837/",
+    "https://www.nikkan.co.jp/articles/view/162413",
+    "https://michioszk.main.jp/author/michioszk/",
+    "https://www.buffett-code.com/company/d81fsm1j05/",
+    "https://eishin.info/products/interview1.html",
+    "https://syukatsu-kaigi.jp/companies/155851/word_mouths/employee/sex/male",
+    "https://en-gage.net/eishin_jobs/",
+    "http://eishin.info/products/interview1.html",
+    "https://eishin.info/products/interview2.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "永進テクノ X 投稿",
+   "results": [
+    "https://x.com/eishintechno",
+    "https://eishin.info/",
+    "https://www.youtube.com/channel/UC6RSEfuUKsCDriX5NLt___Q/videos",
+    "https://michioszk.main.jp/category/ecoeit/",
+    "https://eishin.info/products/catalog.html",
+    "https://syukatsu-kaigi.jp/companies/155851/word_mouths/employee/employments/regular_employee",
+    "https://metoree.com/categories/2591/",
+    "https://michioszk.main.jp/ecoeit/kutikomi/192/",
+    "https://x.com/eishintechno/with_replies",
+    "https://mobile.twstalker.com/eishintechno"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像20件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式16頁／PDF・画像20件／外部16頁・検索9回）"
+ }
+}

@@ -1,0 +1,735 @@
+{
+ "name": "株式会社リ・フォース",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:29:06.924861+00:00",
+ "official_url": "http://www.re-force.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社Ｊ工場 〒210-0826　神奈川県川崎市川崎区塩浜4-1-1(JR貨物敷地内) TEL 044-276-1161      FAX 044-276-1163 周辺地図は こちら 塩浜四丁目工場 〒210-0826　神奈川県川崎市川崎区塩浜4-5-1 周辺地図は こちら TOKYO BAY富津工場 〒299-1607　千葉県富津市湊1268 TEL 0439-29-5916　FAX 0439-29-5917",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "椛沢　瑛一",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "男65人、女15人　合計80人",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "1.製造部 ゲーム機部品・電子機器部品の製造、各種精密板金及びそれに関る商品の開発 2.組立事業部 電子機器部品・産業用機械の組立、エクステリア部品の組立 3.塗装部 ゲーム機部品・電子機器部品の粉体塗装、各種精密板金及びそれに関わる製品の塗装 4.販売事業部 各種営業活動、自社商品の販売",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "4丁目工場 自動倉庫",
+    "value": "1 5ASP12",
+    "url": "https://re-force.co.jp/machine/machine/",
+    "pass": 1
+   },
+   {
+    "label": "4丁目工場 自動倉庫",
+    "value": "1 5ASP12",
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "付加価値の高い製品づくりと環境負荷の低減を行います",
+    "url": "http://re-force.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲーム機部品・電子機器部品の粉体塗装、各種精密板金及びそれに関わる製品の塗装",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる情報が流れたり、製品やサービス、あるいは心理的価値や、技術・ノウハウなどいろいろなカタチでの交換・提供がなされています",
+    "url": "https://re-force.co.jp/company/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社のスタッフと最新の設備導入により、より少ない資源で加工技術を無限に引き出し、付加価値の高い製品と環境負荷の低減を目指してまいります",
+    "url": "https://re-force.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "品質と環境マネジメントシステムを運用することにより、顧客のニーズを的確にとらえ、信頼に応える確かな製品を提供するために品質環境方針を以下のように定めます",
+    "url": "https://re-force.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "また、曲げなどの加工技術のみならず、長年の経験と継続してきた改善により組立や製品検査の精度が高く、高品質の裏付けとなっています",
+    "url": "https://re-force.co.jp/company/results/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、お客様のご要望に最大限お応えすべく、最適な製品・工程を検討してご提案を行います",
+    "url": "https://re-force.co.jp/company/results/",
+    "pass": 1
+   },
+   {
+    "quote": "ワンストップ生産を行うことで、別の会社に輸送し段取りを行う手間も省け、製品づくりをより効率的に行うことができます",
+    "url": "https://re-force.co.jp/company/results/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な業界の板金部品・関係製品を制作しています",
+    "url": "https://re-force.co.jp/company/results/",
+    "pass": 1
+   },
+   {
+    "quote": "電子製品・・ゲーム機・電子機器・デジタルサイネージ",
+    "url": "https://re-force.co.jp/company/results/",
+    "pass": 1
+   },
+   {
+    "quote": "」を基本理念とし、精密板金のエキスパートとして、「高品質」「高い生産力」を活かした板金加工製品などを、お客様との交流の中で、従来以上の付加価値を創造し、提供していきます",
+    "url": "https://re-force.co.jp/company/dx/",
+    "pass": 1
+   },
+   {
+    "quote": "このような環境のなか、当社は、デジタル技術を活用して、精密板金加工製品のさらなる品質向上や新たな市場獲得を通じた収益の維持拡大と、サービスを下支えする各業務の生産性向上を通じた事業基盤の強化の両立を実現していきたいと考えています",
+    "url": "https://re-force.co.jp/company/dx/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品種別毎の設計・仕様データ等の分析を通じた、「設計ノウハウ」の形式知化",
+    "url": "https://re-force.co.jp/company/dx/",
+    "pass": 1
+   },
+   {
+    "quote": "窒素ガスを使用してのカットでは切断面が酸化せずバリの発生も抑えられるので、そのまま製品として使えるほどきれいな仕上がりになります",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "加工機に棚状の材料集積装置を取り付けることで、材料の搬入～加工した製品の集積までが",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "また一つ一つ作業者が材料を機械にセットし加工後に製品を取り出す手間を省くことができるので、",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "窒素ガスを使用してのカットでは切断面が酸化せずバリのページ発生も抑えられるので、そのまま製品として使えるほどきれいな仕上がりになります",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "リ・フォースでは製品を製作するにあたって、別途専用の金型を要する場合に、簡易金型を製作することで対応することも可能となっております",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "短期の案件等でご依頼頂くことで、本来であれば数十万円かかる金型代を限りなく抑えながら、製品を製作することが可能です",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "この2種類の溶接方法を製品ごとに使い分けることで、幅広い製品に対して設計者が意図した機能を追及することが可能となっています",
+    "url": "https://re-force.co.jp/technology/technology/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "なため、非常に幅広い用途をもった製品です",
+    "url": "https://re-force.co.jp/technology/technology/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "製品が大きくなればなるほどコストパフォーマンスが高い",
+    "url": "https://re-force.co.jp/technology/technology/reveting/",
+    "pass": 1
+   },
+   {
+    "quote": "素材供給、製品集積システム サイクルローダー",
+    "url": "https://re-force.co.jp/machine/machine/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる情報が流れたり、製品やサービス、あるいは心理的価値や、技術・ノウハウなどいろいろなカタチでの交換・提供がなされています",
+    "url": "https://re-force.co.jp/recruit/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "付加価値の高い製品づくりと環境負荷の低減を行います",
+    "url": "https://re-force.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "今では7台のファイバーレーザーカッティングマシンに、最新型のパネルベンダーに加え、曲げ加工、溶接加工、塗装工程において、多数の産業用ロボットを導入し、",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "2015年11月 ファイバーレーザー溶接ロボットを導入",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "パンチング加工ではパンチ（抜き型）とダイ（下型）と呼ばれる金型の間に板状の母材を挟み、上からプレスすることで穴あけや成形加工をします",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "タレパン加工ではタレットと呼ばれる金型ホルダーに金型を装着し、加工したい形状に合わせてNC制御によって金型を入れ替えながら打ち抜き加工を行います",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "タレットには一度に何十種類もの金型を同時に装着できるので、その都度交換する手間が省けます",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型の形状(丸・角・長丸・長角・異形・成型等)・サイズ共に多岐にわたります",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスブレーキを使用した曲げ加工では、バックゲージに突き当てた材料をパンチとダイと呼ばれる2種類の金型で挟み込み、目標の角度まで徐々に圧力を加えていきます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ボトミングより高い精度の曲げ加工が可能ですが、圧力の調整が難しいこと・必要な圧力がボトミングの約5～8倍程度必要になること・高い圧力をかけるため金型に大きな負担がかかってしまう一面もあります",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なV曲げのように短時間でのR曲げが可能となりますが、金型の製作をしなければならなくなる場合もあります",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "は、プレスブレーキで専用の金型を用いずにRの加工を行う方法です",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "FR曲げでは通常のR曲げのように専用の金型を必要とせず、汎用の金型で加工できるという大きなメリットがありますが、加工に時間が掛かるというデメリットもあります",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "リ・フォースでは曲げロボットシステム「ASTRO 100NT」「EG 6013AR」の2種類のロボットを計5台保有しています",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "各種ロボットには自動金型交換機能が搭載されており、あらかじめプログラムしておいた図面データのプログラムコードを入力することで金型の交換をしてくれます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "加工に関しても曲げ順番・寸法数値・圧力数値等が上記のプログラムコードに紐づけされており、金型の交換後すぐに加工を開始する事が出来ます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "材料の補充や完成品の回収は人間の手で行う必要がありますが、24時間の自動運転も可能なロボットとなっています",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットでの加工中は、オペレーターは違う作業をする事もでき、生産性が非常に高いロボットといえます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げロボットシステム同様、自動金型交換機のほか、角度センサー及び荷重制御機能のついた「HG1003ATC」を導入することで、多品種小ロットのアセンブリ生産に対応可能となりました",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、プログラムを5つまで同時に読み取り、金型のセットをすることが可能なため、効率よく、多品種の生産を行う事が出来ます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "前述のとおり、通常のプレスブレーキではパンチとダイと呼ばれる2種類の金型で挟み込み、目標の角度まで徐々に圧力を加えていくことで加工を行います",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "リ・フォースでは製品を製作するにあたって、別途専用の金型を要する場合に、簡易金型を製作することで対応することも可能となっております",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型といっても、「品質が悪い物が出来てしまう」なんてことはありません",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "短期の案件等でご依頼頂くことで、本来であれば数十万円かかる金型代を限りなく抑えながら、製品を製作することが可能です",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、金型屋へ依頼する形で金型を製作することも可能となっておりますので、お気軽にご相談ください",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "リ・フォースではファイバーレーザー、CO2、MAG、YAGレーザーなど、各種溶接方法に対応したロボットを計8台保有しています",
+    "url": "https://re-force.co.jp/technology/technology/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "また、パナソニック社製の「TM-1400WGⅢ」はMAG溶接とCO2溶接の切り替えが可能な溶接ロボットとなっています",
+    "url": "https://re-force.co.jp/technology/technology/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "自動金型交換付きプレスブレーキ 100t",
+    "url": "https://re-force.co.jp/machine/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "自動金型交換付きプレスブレーキ 60t",
+    "url": "https://re-force.co.jp/machine/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "金型収納付きプレスブレーキ 40t",
+    "url": "https://re-force.co.jp/machine/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "CO2/MAG溶接ロボット",
+    "url": "https://re-force.co.jp/machine/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "リ･フォースでは様々なベンダーが有り、パネルベンダーやロボットベンダーを主力に曲げ加工を行っています",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラム入力による自動金型交換機能や、事前シミュレーションにより、段取りの時間を大幅に短縮が可能になっており、通常のベンダーでは加工時の段取りに時間のかかる正逆90°、鋭角、鈍角曲げ、ヘミング、R曲げ、クロージング、クリップ曲げ等を１台でこなすことができる、生産性向上を実現する加工機です",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "金型交換の時間も大幅にスピードアップしているので、作業性の向上につながりました",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットベンダーは正確な曲げ加工を行うことができる為、品質の安定力が高くお客様からも高い評価を頂いております",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "リ･フォースでは専門のオペレーターがロボットの設定を行っております",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "金型交換作業を自動化することで、",
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装ロボットも導入したことにより生産能力を強化し、より安定した品質を追求することが可能になりました！！",
+    "url": "https://re-force.co.jp/machine/machine/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "自動金型交換付きプレスブレーキ 100t",
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "pass": 1
+   },
+   {
+    "quote": "自動金型交換付きプレスブレーキ 60t",
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "pass": 1
+   },
+   {
+    "quote": "金型収納付きプレスブレーキ 40t",
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "pass": 1
+   },
+   {
+    "quote": "CO2/MAG溶接ロボット",
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "抜き工程としての時間を短縮できるので、少量多品種の仕事でも大活躍します",
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げロボットシステム同様、自動金型交換機のほか、角度センサー及び荷重制御機能のついた「HG1003ATC」を導入することで、多品種小ロットのアセンブリ生産に対応可能となりました",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、プログラムを5つまで同時に読み取り、金型のセットをすることが可能なため、効率よく、多品種の生産を行う事が出来ます",
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質や切断状態により、3種類の機械を使い分けてバリ取りすることが出来ます",
+    "url": "https://re-force.co.jp/machine/machine/special/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社リ・フォース — タレパン、レーザー加工・溶接なら精密板金加工のエキスパート株式会社リ・フォース（神奈川県川崎市）におまかせください。 「スピード」「柔軟な対応」を特徴とし、試作から大量生産まで承ります。",
+    "url": "https://re-force.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 株式会社リ・フォースRe Force株式会社（リフォース）株式会社リ・フォース - 会社概要会社概要資料 - Re Force株式会社事業内容 - Re force株式会社アール・フォース（公式ホームページ）リ・フォース | 企業情報 | イプロスものづくり — タレパン、レーザー加工・溶接なら精密板金加工のエキスパート株式会社リ・フォース（神奈川県川崎市）におまかせください。 「スピード」「柔軟な対応」を特徴とし、試作から大量生産まで承ります。 金融系企業の新規事業立ち上げにおける、営業システム、バックオフィスシステムの構築及び改修のプロジェクト。 新規事業における業務の一覧化、業務フロー作成や改善提案、「To-Be」を明確にした。 株式会社リ・フォースの事業概要 1.製造部 ゲーム機部品・電子機器部品の製造、各種精密板金及びそれに関わる商品の開発 2.組立事業部 ゲーム機",
+    "url": "https://re-force.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社リ・フォース - 会社概要 — 株式会社リ・フォースの事業概要 1.製造部 ゲーム機部品・電子機器部品の製造、各種精密板金及びそれに関わる商品の開発 2.組立事業部 ゲーム機部品・電子機器部品の組立 3.鋼管事業部 各種鋼管切断・加工・販売",
+    "url": "https://www.atengineer.com/pr/re-force/company",
+    "pass": 3
+   },
+   {
+    "quote": "リ・フォース | 企業情報 | イプロスものづくり — Jun 24, 2026 · リ・フォースは、精密板金のエキスパートとしてあらゆる金属加工や製作に対応し、お客様のニーズにあわせた『スピード』と『柔軟な対応』を特徴としております。 2022年冬の新工場完成により、工場が拡大することで各工程の効率が大幅にUP致しました。",
+    "url": "https://mono.ipros.com/company/detail/140074/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 リ・フォース | Kawasaki-shi KanagawaRe Force GYM 大宮店（リフォースジム） - FacebookRe Force Golf Studio | Narashino-shi Chiba - FacebookRealforce | Sagamihara-shi Kanagawaライスフォース ( RICE FORCE ) - FacebookRe Force Golf | Shinjuku-ku Tokyo | Facebook株式会社アールフォース・エンターテインメント | Shibuya-ku Tokyo Jun 17, 2013 · 製品事例｜コストダウンならリ・フォースへ！ - 精密板金加工のエキスパート【株式会社リ・フォー... コストダウンのことなら精密板金加工のエキスパー... レベラーとは・・・ | ものづくりアドバイザーのコラム｜コ",
+    "url": "https://www.facebook.com/reforce.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://re-force.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/dx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/technology/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/technology/technology/blanking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/technology/technology/bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/technology/technology/welding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/technology/technology/reveting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine/blanking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine/bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine/special/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine/painting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/machine/machine_list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/recruit/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://re-force.co.jp/wp/wp-content/uploads/jr_attention.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://re-force.co.jp/wp/wp-content/uploads/aroundmap_new.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://re-force.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E9%87%8F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/re-force/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-fourth.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.realforce.co.jp/support/inquiry/mail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://redforce-grp.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re-force.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/reforce.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "リ・フォース 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://re-force.co.jp/",
+    "https://mono.ipros.com/cg2/小ロット量産/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.rebirth.co.jp/",
+    "https://techforce.co.jp/こんな仕様の製品、どこに頼めばいい？――少量/",
+    "https://mono.ipros.com/cg1/試作/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リ・フォース 会社概要 事業内容",
+   "results": [
+    "https://re-force.co.jp/company/about/",
+    "https://www.atengineer.com/pr/re-force/company",
+    "https://www.r-fourth.jp/",
+    "https://mono.ipros.com/company/detail/140074/",
+    "https://reforce.co.jp/",
+    "https://reforce.co.jp/会社概要資料/",
+    "https://re-force.jp/work/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リ・フォース お問い合わせ メール",
+   "results": [
+    "https://www.realforce.co.jp/support/inquiry/mail.php",
+    "https://redforce-grp.com/contact.html",
+    "https://re-force.co.jp/",
+    "http://4th.co.jp/contact.html",
+    "http://reinforce.co.jp/contact.html",
+    "https://regionforce.co.jp/contact/",
+    "https://re-4th-labo.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com リ・フォース",
+   "results": [
+    "https://note.com/liforce",
+    "https://note.com/akiyama_s/n/nb0ef9d5b86ed",
+    "https://note.com/liforce/n/n7599fee36cdf",
+    "https://note.com/issei_takeyama/n/n4a1553809b24",
+    "https://note.com/mocchan/n/nfd4c3c93fefe",
+    "https://note.com/suke0318/n/ne4feb05d029a",
+    "https://note.com/akiyama_s/n/ne4bed020270a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com リ・フォース",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com リ・フォース",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com リ・フォース",
+   "results": [
+    "https://www.facebook.com/reforce.jp/",
+    "https://www.facebook.com/reforcegym/",
+    "https://www.facebook.com/p/Re-Force-Golf-Studio-100084796391005/",
+    "https://www.facebook.com/topre.realforce/",
+    "https://www.facebook.com/riceforce/",
+    "https://www.facebook.com/rforceenter/",
+    "https://www.facebook.com/ReForceGolf/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リ・フォース note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/hideyakato",
+    "https://re-force.co.jp/",
+    "https://note.com/riseforce"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リ・フォース X 投稿",
+   "results": [
+    "https://re-force.co.jp/",
+    "https://reforce.co.jp/",
+    "https://x.com/TOPRE_REALFORCE",
+    "https://x.com/TOPRE_REALFORCE/status/2100472319571550266",
+    "https://help.x.com/ja/using-x/repost-faqs",
+    "https://x-force.thinkforce.co.jp/archives/category/x-tips",
+    "https://x-force.thinkforce.co.jp/archives/461"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部10頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部10頁・検索9回）"
+ }
+}

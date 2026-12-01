@@ -1,0 +1,871 @@
+{
+ "name": "Nanolike",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜未接触",
+ "researched_at": "2026-12-01T12:06:07.044347+00:00",
+ "official_url": "https://www.nanolike.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Completed Nanolike Sas -",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our solutions provide real-time data and alerts, so you can make informed decisions and take action quickly.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline your ordering process with our mobile app, receive inventory level alerts, and take action by placing a new order!",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How to start your project with us in",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide ongoing support, including regular check-ins, KPIs monitoring and adjustments to ensure a successful large-scale deployment.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We support you through the process of rolling out our solution across your organization and customers, ensuring a successful integration and long-term usage.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A human-centered approach",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The BinConnect solution enables our farmers to efficiently monitor their inventory and prevent any feed shortages. Its user-friendly interface meets the needs of users and enables them to anticipate orders, which benefits both the customer and Axéréal Elevage. It’s an innovative opportunity that we have seized to broaden the range of services we offer to our customers.”",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "President of Molesworth Farm Supply Ltd.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "– Being able to geolocate containers at our customers’ sites at any time, allowing us to optimize their turnover and, consequently, their profitability.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our innovative solutions are designed to withstand the toughest weather conditions and help you optimize your logistics processes. We provide full support tailored to your needs in 22+ countries. From Canada to Europe, from Latin America to Asia, we are there for you.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to our team of specialists and AI algorithms specifically developed for each of our solutions, we provide reliable and relevant data to drive your business forward confidently.",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Nanolike's expertise goes beyond level measurement. Our teams stay at the forefront of innovation, continuously preparing to meet your evolving requirements.",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At Nanolike, customer satisfaction is a top priority. Our team of experts is dedicated to providing comprehensive assistance wherever and whenever you need it.",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Member of the board representing Holcim",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "President and co-founder",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales & Marketing Director",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our global presence with distributors across the globe. With our European and North American entities, we are committed to serving businesses worldwide. Wherever you are, we have a solution for you! Find us worldwide and connect with our team to expand our network together.",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From visibility to profitability: Holcim Mexico’s logistics evolution",
+    "url": "https://www.nanolike.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "From harsh winters to seamless logistics: Molesworth Farm Supply Ltd. leads the way in Canada",
+    "url": "https://www.nanolike.com/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Before adopting BinConnect, Meuneries Mondou was stuck in a constant cycle of last-minute emergencies. Feed orders disrupted production several times a day — especially for medicated batches, which required full system shutdowns and restarts. The result: lost time, mounting stress, and a drop in productivity.",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliveries were equally unpredictable. Without clear stock visibility, drivers were sent out in a rush — often at night or on weekends — leading to team fatigue, customer frustration, and",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Prix initiative responsable",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "for deploying an innovative and socially impactful inventory management project. By implementing BinConnect sensors across their customer network, they significantly improved production predictability and working conditions—earning recognition for their leadership in sustainable workplace practices.",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Thanks to BinConnect, our teams no longer have to reorganize everything to respond to emergencies. It has completely changed our planning dynamic and improved our daily work environment.\"",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Supply Chain & Procurement Manager, Meuneries Mondou",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "A more predictable workday",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "By eliminating recurring emergencies and enabling 24/7 visibility into inventory levels, BinConnect allowed Mondou teams to work more calmly and with better structure. It reduced weekend and evening disruptions, improved focus, and directly contributed to employee retention.",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "With farmers now able to monitor their stock from their smartphone and receive automated alerts, Meuneries Mondou offers a premium service that simplifies their clients’ day-to-day operations. This value-added offering helps strengthen long-term loyalty.",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven environmental impact",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "To learn more about how the solution has impacted operations, employee satisfaction, and client relations, watch the behind-the-scenes video created by Meuneries Mondou showcasing their BinConnect deployment:",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the video testimonial",
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "pass": 1
+   },
+   {
+    "quote": "Through the use of the Nanolike solution of real-time data and sensors attached to the silos in a non-invasive way, Holcim is automating the replenishment process. Real-time information on inventory levels can flow between parties and systems to level up efficiency.",
+    "url": "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "pass": 3
+   },
+   {
+    "quote": "Starting with a pilot project Holcim Greece through our Venture Client approach, the team in Greece piloted the Nanolike solution on their cement silos in Holcim Ready-Mix sites. By gaining insights into their actual inventory levels, they could optimize deliveries and gain efficiencies in the coordination of their cement deliveries and concrete demand planning.",
+    "url": "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike’s robust plug-and-play SiloConnect® solution can be easily deployed at any time, enabling consistent inventory of cement levels while preserving ongoing production and optimizing logistics processes. Holcim’s investment marks the beginning of a collaboration to deploy thousands of sensors connecting silos worldwide over the next three years.",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up for Holcim's Building Progress newsletter",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   },
+   {
+    "quote": ") and uncertainties related to the market conditions and the implementation of our plans. Accordingly, we caution you against relying on forward-looking statements. Holcim does not undertake to provide updates of these forward-looking statements.",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike Sas Asset Profile | Preqin | BlackRock",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Private Markets Research",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Premier performance data",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Private markets data for AI workflows",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Preqin Sustainability",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Data Solutions",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluate prospective investments",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Navigate private credit investing",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "See the latest in private markets",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Search News & Content",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Search Private Markets Research",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Lessons on private markets",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Data powering private markets",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Private markets data, powered by AI",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "See Preqin Benchmarks in action",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Have updates for this profile?",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "You are viewing a preview of this profile. Request a",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "for full access to all profiles and underlying data.",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": ", you gain an unobstructed view of all alternative asset class activity across institutional investors, fund managers, funds, portfolio companies, deals, exits, and service providers.",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise value (Mn)",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "for full access to this profile.",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   },
+   {
+    "quote": "Get Preqin Pro for unrestricted access to 600,000+ detailed profiles on fund managers, investors, funds, companies, and other alternative asset players. Unlock exclusive data on future plans, company financials, fundraising history, track records, and more.",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Discover why feed manufacturers, cement companies, and even chemical industry leaders choose to work with our solutions.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IoT Automotive, Smart Agriculture IoT, Logistics IoT, Infrastructure IoT, IoT Smart City",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Agriculture IoT, Industrial Automation IoT",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "IoT Automotive, Smart Agriculture IoT, Logistics IoT, Infrastructure IoT, IoT Smart City",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Agriculture IoT, Industrial Automation IoT",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike offers non-intrusive sensors and associated software solutions for fill-level monitoring of industrial metallic tanks and silos.",
+    "url": "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Make sure your employees are focused on tasks that add value to your business",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Holcim completes acquisition of Burdett Group to advance circular construction in Australia",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Holcim completes acquisition of Xella",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Get email or notification alerts on inventory status changes and have your customers get the same alerts. Customize your alert with just a few clicks.",
+    "url": "https://www.nanolike.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nanolike– IoT導入事例 | 1NCE",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "マクセルフロンティア株式会社は1NCE IoT接続技術を採用した「害獣捕獲監視システム マタギっ娘」を開発し、わなの見回り時間を約3分の１に短縮し、通信コストを削減しました",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "1974年に設立され、長野県に本社を置く株式会社カウベルエンジニアリングは、ホテルカードロック、NFCリーダー、IoTゲートウェイ／IoTエッジデバイスの開発、製造、販売を行う企業です",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "1NCE株式会社",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "日本全国で野生動物による農作物被害が深刻化する中、近年では熊による人への被害も増加しており、野生鳥獣管理は農業問題だけでなく公共安全問題にもなっています",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "マクセルフロンティア株式会社は、電子・精密機器の開発・設計から製造・検査まで一貫したサービスを提供する日本の技術企業です",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "日本の地方自治体は、野生鳥獣による被害防止プログラムの一環として、捕獲装置を購入し、狩猟者に配布することがよくあります",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "— マクセルフロンティア株式会社 DMS事業本部 事業企画部 新事業開拓課 課長 高野 響",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "マクセルフロンティア株式会社は1NCE IoT接続技術を採用した「害獣捕獲監視システム マタギっ娘」を開発し、わなの見回り時間を約3分の１に短縮し、通信コストを削減しました",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "1974年に設立され、長野県に本社を置く株式会社カウベルエンジニアリングは、ホテルカードロック、NFCリーダー、IoTゲートウェイ／IoTエッジデバイスの開発、製造、販売を行う企業です",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   },
+   {
+    "quote": "1NCE株式会社",
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nanolike – IoT 導入 事例 - 1NCE — Nanolike – IoT 導入 事例 - 1NCE 1NCE https://www.1nce.com > resources > references > nanolike",
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike : Optimize your supply chain logistics with smart ... — Nanolike : Optimize your supply chain logistics with smart ... Nanolike https://www.nanolike.com",
+    "url": "https://www.nanolike.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike | LinkedIn — Nanolike | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/nanolike-sas",
+    "pass": 3
+   },
+   {
+    "quote": "NANOLIKE : LEVERAGING AI FOR AUTOMATED INVENTORY ... — NANOLIKE : LEVERAGING AI FOR AUTOMATED INVENTORY ... Holcim Maqer Ventures https://holcimmaqerventures.com > n...",
+    "url": "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike | Toulouse - Facebook — Nanolike | Toulouse - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/Nanolikesilo/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike - IoT Customer Story - 1NCE — Nanolike - IoT Customer Story - 1NCE 1NCE https://www.1nce.com > nanolike",
+    "url": "https://www.1nce.com/en-eu/resources/references/nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories - Nanolike — Success Stories - Nanolike Nanolike https://www.nanolike.com > success-s...",
+    "url": "https://www.nanolike.com/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Holcim invests in digital construction tech company Nanolike — Holcim invests in digital construction tech company Nanolike Holcim https://www.holcim.com > media > in...",
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "pass": 3
+   },
+   {
+    "quote": "We are building the future of supply chain logistics - Nanolike — We are building the future of supply chain logistics - Nanolike Nanolike https://www.nanolike.com > about",
+    "url": "https://www.nanolike.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike Sas Asset Profile | Preqin | BlackRock — Nanolike Sas Asset Profile | Preqin | BlackRock Preqin https://www.preqin.com > nanolike-sas",
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nanolike | LinkedIn Nanolike | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/nanolike-sas",
+    "pass": 3
+   },
+   {
+    "quote": "Mathieu Crochin - Nanolike - LinkedIn Mathieu Crochin - Nanolike - LinkedIn LinkedIn South Africa https://za.linkedin.com > mathieu-cro...",
+    "url": "https://za.linkedin.com/in/mathieu-crochin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nanolike | Toulouse - Facebook Nanolike | Toulouse - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/Nanolikesilo/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanolike 飼料料位感測器僅提供一次性購買方案 ... - Facebook Nanolike 飼料料位感測器僅提供一次性購買方案 ... - Facebook Facebook https://www.facebook.com > posts > nanolike-感測器租賃...",
+    "url": "https://www.facebook.com/61563876035103/posts/nanolike-%E6%84%9F%E6%B8%AC%E5%99%A8%E7%A7%9F%E8%B3%83%E6%96%B9%E6%A1%88%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BA-introducing-the-new-nanolike-sensor-rental-solution-%E5%A4%9A%E5%B9%B4%E4%BE%86nano/122203615796462534/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nanolike.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanolike.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanolike.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanolike.com/case_study/meuneries-mondou-finds-new-balance-with-binconnect/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://roms.inc/product/ec-logistics/nano-stream",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://logiwill.com/2024/703/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanikoresolutions.com/RECRUIT/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mindup.co.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanotech-system.com/%E3%83%8A%E3%83%8E%E3%83%86%E3%83%83%E3%82%AF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%AD%A3%E8%A6%8F%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myoridge.co.jp/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanolike-sas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Nanolikesilo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9634P_KDHlSIhTvCziOECwkySm3fuU5MYDSDfoKztXO5OL8Vu4az",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nulogy.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanolike-sas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanolike-sas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/in/mathieu-crochin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nanolikesilo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61563876035103/posts/nanolike-%E6%84%9F%E6%B8%AC%E5%99%A8%E7%A7%9F%E8%B3%83%E6%96%B9%E6%A1%88%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BA-introducing-the-new-nanolike-sensor-rental-solution-%E5%A4%9A%E5%B9%B4%E4%BE%86nano/122203615796462534/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nanolike 日本 導入",
+   "results": [
+    "https://www.1nce.com/ja-jp/resources/references/nanolike",
+    "https://roms.inc/product/ec-logistics/nano-stream",
+    "https://www.1nce.com/ja-jp/resources/references/maxell-frontier",
+    "https://logiwill.com/2024/703/",
+    "https://www.tsuhanshimbun.com/products/detail/8431",
+    "https://www.unabiz.com/ja/%E8%A3%BD%E5%93%81/",
+    "https://www.aishin-nanotech.co.jp/company.html",
+    "https://digital-shift.jp/flash_news/s_210308_3",
+    "https://portal.brexa-tech.jp/node/2916"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nanikoresolutions.com/RECRUIT/index.html",
+    "https://mindup.co.jp/distributors/",
+    "https://www.nanotech-system.com/%E3%83%8A%E3%83%8E%E3%83%86%E3%83%83%E3%82%AF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%AD%A3%E8%A6%8F%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://myoridge.co.jp/distributor/",
+    "https://bbguide.jp/shop/",
+    "https://and-pro.jp/company-info-40605/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://jncainter.com/",
+    "https://compalyze.co.jp/api/company/5130001079883/export"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike Japan",
+   "results": [
+    "https://www.nanolike.com/",
+    "https://www.linkedin.com/company/nanolike-sas",
+    "https://holcimmaqerventures.com/portfolio/nanolike-leveraging-ai-for-automated-inventory-management/",
+    "https://www.facebook.com/Nanolikesilo/",
+    "https://www.1nce.com/en-eu/resources/references/nanolike",
+    "https://www.iottechexpo.com/europe/partners/nanolike/",
+    "https://www.foodpackautomation.com/companies/1598-nanolike-news",
+    "https://www.nanolike.com/about/",
+    "https://www.preqin.com/data/profile/asset/nanolike-sas/163801"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9634P_KDHlSIhTvCziOECwkySm3fuU5MYDSDfoKztXO5OL8Vu4az",
+    "https://www.nanolike.com/success-stories/",
+    "https://nulogy.com/resources/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://synergylogistics.ai/case-studies",
+    "https://nextlevelpartners.com/case-studies/",
+    "https://www.onelineage.com/about-us/case-studies",
+    "https://taller.us/case-studies/industry/industrial-manufacturing-supply-chain",
+    "https://www.molex.com/en-us/about/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "https://www.nanolike.com/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike founded funding employees revenue",
+   "results": [
+    "https://www.holcim.com/media/company-news/investment-tech-nanolike",
+    "https://www.linkedin.com/company/nanolike-sas",
+    "https://www.nanolike.com/about/",
+    "https://www.preqin.com/data/profile/asset/nanolike-sas/163801",
+    "https://growjo.com/company/Nanome",
+    "https://www.1nce.com/en-eu/resources/references/nanolike",
+    "https://www.foodpackautomation.com/companies/1598-nanolike-news",
+    "https://www.owler.com/company/nlign",
+    "https://tracxn.com/d/companies/nanoclean/__kDSRFKzGy0XnfBYLQfR0glmbUl9lWfPeq01EH8QSd7s"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Nanolike",
+   "results": [
+    "https://note.com/kumaboo/n/n4f23f281c4fb?hl=en",
+    "https://note.com/sutero/n/ncdd48490b2f0?hl=en",
+    "https://note.com/hagetamaboti/n/n8db83c18dd6a?hl=en",
+    "https://note.com/otomo_ni/n/n23d792f8298a?hl=en",
+    "https://note.com/panayoyellow161/n/n54daefdc4823?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:x.com Nanolike",
+   "results": [
+    "https://x.com/PopBase/status/2056227905508688344",
+    "https://x.com/nuphystudio/status/2086990377702375530",
+    "https://x.com/ficemcemento",
+    "https://x.com/tanep3/status/2002585492408447433",
+    "https://x.com/kai_drums"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com Nanolike",
+   "results": [
+    "https://www.linkedin.com/company/nanolike-sas",
+    "https://fr.linkedin.com/in/ing-francisco-iglesias",
+    "https://za.linkedin.com/in/mathieu-crochin",
+    "https://fr.linkedin.com/company/binconnect-solution",
+    "https://www.linkedin.com/posts/leonardolovricic_cement-buildingprogress-holcim-activity-7432834207011348481-4k29",
+    "https://fr.linkedin.com/in/poirot-david",
+    "https://fr.linkedin.com/in/jjbois",
+    "https://fr.linkedin.com/in/samuel-behar-39169313b",
+    "https://fr.linkedin.com/showcase/siloconnect/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Nanolike",
+   "results": [
+    "https://www.facebook.com/Nanolikesilo/",
+    "https://www.facebook.com/61563876035103/posts/nanolike-%E6%84%9F%E6%B8%AC%E5%99%A8%E7%A7%9F%E8%B3%83%E6%96%B9%E6%A1%88%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BA-introducing-the-new-nanolike-sensor-rental-solution-%E5%A4%9A%E5%B9%B4%E4%BE%86nano/122203615796462534/",
+    "https://www.facebook.com/NadipathyGoshala/videos/mrs-bindhus-visit-to-nadipathy-exploring-home-raised-cattle-breeds-created-by-dr/1469579711180544/",
+    "https://www.facebook.com/LearnGaelic/videos/m%C3%ACosachan-na-nollaig-advent-calendar-an-d-fhuair-thusa-m%C3%ACosachan-na-nollaig-am-b/1712702759704978/",
+    "https://www.facebook.com/PHinFrance/videos/he-eduardo-jos%C3%A9-de-vega-calls-on-toulouse-mayor-jean-luc-moudenc-discusses-stren/2072917873260475/",
+    "https://www.facebook.com/letelegramme.fr/posts/la-cooperl-acquiert-le-logiciel-binconnect-cette-solution-de-suivi-des-stocks-da/1812179640629252/",
+    "https://www.facebook.com/groups/1589777364643957/posts/4849984441956550/",
+    "https://www.facebook.com/Nutrinza/posts/another-silosure-sensor-installed-and-ready-to-go-precision-meets-peace-of-mind/1386167090184797/",
+    "https://www.facebook.com/parisluxehn/posts/lv-diane-nano-like-new-98-99-full-set-box-dust-bill-2025-4x/1742809077774598/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike note 社長",
+   "results": [
+    "https://note.com/neonankiti",
+    "https://note.com/sakurasaku_negio/m/m561aa3e8ae0a",
+    "https://note.com/fusion_ltd/m/m72ded779aa56",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/nozawahibiki",
+    "https://note.jp/followers?page=16",
+    "https://note.com/jgc_parallel/n/n4e0c028f1334",
+    "https://note.com/routinenew100",
+    "https://agenda-note.com/about/id=689"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nanolike X 投稿",
+   "results": [
+    "https://www.nanolike.com/",
+    "https://sigfox.com/nanolike-silo-fill-level-monitoring-optimum-efficiency/",
+    "https://www.foodpackautomation.com/companies/1598-nanolike-news",
+    "https://www.nanolike.com/news/",
+    "https://fr.linkedin.com/company/nanolike-sas",
+    "https://www.facebook.com/nanoflowx/",
+    "https://www.nanorustx.com/",
+    "https://x.com/nanopore/photo",
+    "https://www.instagram.com/p/DLcUAyQNirZ/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

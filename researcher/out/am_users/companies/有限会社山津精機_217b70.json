@@ -1,0 +1,866 @@
+{
+ "name": "有限会社山津精機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:31:11.583705+00:00",
+ "official_url": "http://sanshin-s.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　楠 雅彦",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒410-0873　静岡県沼津市大諏訪811番地",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "アルミニウム・マグネシウム・亜鉛ダイカスト金型及びスクイーズキャスト金型の設計・製作。3次元モデリング、NC加工、放電加工及びワイヤーカット放電加工請負。トリミング・プレス型の設計・製作。",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構造上、湯（アルミ）の入れ方が難しい製品です",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜製品紹介",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜製品紹介",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "それは、卓越した技能と最先端の機器が融合して生み出す、高品質な製品",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、お客様にお喜びいただける価格と納期でご提供することができる製品です",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "山津精機は金型設計・ダイカストで静岡の皆様の発展を支えます",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来培ってきた伝統的な金型製作技術に加えて、最先端のCAEシステムと新鋭設備の積極的な導入により、金型クオリティの大幅なレベルアップを実現しました",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "先進3DCADシステムと、データ互換に優れたPARASOLID系のCADを基軸に、お客様から託された3Dデータを忠実に金型再現",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜会社情報",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "1977年の創業以来、弊社は15t～650tのアルミダイカスト・マグネシウムダイカスト・亜鉛ダイカスト・スクイズダイカスト金型の設計製作を主要業務として歩んでまいりました",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、先進設備機器とスタッフの蓄積した力とを融合し、高精度で高品質な金型という「モノづくり」を通じ、お客様の企業活動に貢献させていただきたいと願っております",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・マグネシウム・亜鉛ダイカスト金型及びスクイーズキャスト金型の設計・製作",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜事業案内",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "これも、ガス器具部品の金型です",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜製品紹介",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工機新規導入｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜放電加工機新規導入",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜製品紹介",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計で全国シェアを目指す沼津の有限会社 山津精機",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "未来と可能性を切り拓く金型設計・製作は、静岡県の山津精機におまかせください",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来の伝統的な金型製作技術を受け継ぐ者はもちろん、日本のものづくりの最先端を支える製造業の出身者など、",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "山津精機は金型設計・ダイカストで静岡の皆様の発展を支えます",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来培ってきた伝統的な金型製作技術に加えて、最先端のCAEシステムと新鋭設備の積極的な導入により、金型クオリティの大幅なレベルアップを実現しました",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "先進3DCADシステムと、データ互換に優れたPARASOLID系のCADを基軸に、お客様から託された3Dデータを忠実に金型再現",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 金型設計で全国シェアを目指す沼津の有限会社 山津精機",
+    "url": "http://sanshin-s.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜お問い合わせ",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作は、静岡の【有限会社山津精機】へ",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型設計・製作15t～650t",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、リードタイムの短縮・低コスト化・金型の長寿命化の視点で考え、長年の蓄積技術により、独自の刃物経路を生成し、出来る限りリブ形状を切削としました",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！金型設計だけでなく、試作段階から一貫してのご依頼も承ります",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "1977年の創業以来、弊社は15t～650tのアルミダイカスト・マグネシウムダイカスト・亜鉛ダイカスト・スクイズダイカスト金型の設計製作を主要業務として歩んでまいりました",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム・マグネシウム・亜鉛ダイカスト金型及びスクイーズキャスト金型の設計・製作",
+    "url": "http://sanshin-s.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜製品紹介 — 【営業時間】 8:00～17:00 【定休日】 土・日（社内カレンダーをご確認ください） ダイカスト金型の製作なら「技術力」に定評がある、静岡の【有限会社山津精機】へご依頼ください！ 金型設計だけでなく、試作段階から一貫してのご依頼も承ります。",
+    "url": "http://www.sanshin-s.jp/product.php",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計で全国シェアを目指す沼津の有限会社 山津精機 — それは、卓越した技能と最先端の機器が融合して生み出す、高品質な製品。 そして、お客様にお喜びいただける価格と納期でご提供することができる製品です。 「山津精機に頼んでよかった」と感じていただけることが、 私たちの何よりの喜びです。",
+    "url": "http://sanshin-s.net/",
+    "pass": 3
+   },
+   {
+    "quote": "山津精機は金型設計・ダイカストで静岡の皆様の発展を支えます — 私たちは、ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします。",
+    "url": "http://www.sanshin-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "山津精機の製品・サービス一覧｜イプロスものづくり — May 17, 2022 · ダイカスト金型の製作ばかりでなく、量産前の試作3Dモデルの製作から、 時に依っては金型製作時の製品形状の問題点をお客様にフィードバックし、 より良いご提案をさせて頂くことで、更なるお客様の躍進をお手伝いいたします。",
+    "url": "https://mono.ipros.com/company/detail/2100807/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 金型設計で全国シェアを目指す沼津の有限会社 山津精... — 金型設計で静岡はもとより全国シェアを目指す沼津の有限会社 山津精機ではでグラファイト放電加工の導入により精密な仕上がりをご提供しております。 熟練のベテラン作業者の技術は皆様に安定した品質の製品をお届けいたします。 | お問い合わせ",
+    "url": "http://sanshin-s.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜お問い合わせお問い合わせ - 有限会社 山津精機 静岡県 沼津市お問い合わせ | サン精機ご依頼について ｜ 金型設計で全国シェアを目指す沼津の有限会社 山津...お問い合わせフォーム - 神津精機株式会社株式会社 山津電機 - お問合せフォーム — お電話・FAXの方はこちら メールフォーム メール受付確認のため、メール送信後に自動受信確認メールをお送りいたします。 メールを送信されてからしばらくしても受信確認メールが届かない場合は、お手数ですがお電話にてその旨、お問い合わせください。 有限会社 山津精機へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル 【 ご利用上の",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 山津精機 静岡県 沼津市 — 有限会社 山津精機へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ ｜ 金型設計で全国シェアを目指す沼津の有限会社 山津精機",
+    "url": "http://sanshin-s.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせはお電話とメールフォームにて承っております",
+    "url": "http://sanshin-s.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ダイカスト金型設計は、静岡の山津精機",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "静岡のダイカスト金型設計は山津精機｜お問い合わせ",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "メール受付確認のため、メール送信後に自動受信確認メールをお送りいたします",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "・お問い合わせの返事、ご連絡等",
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 山津精機 静岡県 沼津市",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "山津精機 (@sanshinseiki) / Posts / X sanshinseiki Joined: Apr 20, 2017 1 0 4 山津精機sanshinseiki 0 Jun 1 新規マシニングセンター導入 sanshin-s.net/news01/808/ 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/sanshinseiki",
+    "pass": 3
+   },
+   {
+    "quote": "新規マシニングセンター導入 山津精機sanshinseiki 0 Jun 1 新規マシニングセンター導入 sanshin-s.net/news01/808/ 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/sanshinseiki/status/870520549994143748",
+    "pass": 3
+   },
+   {
+    "quote": "山津精機 (@sanshinseiki) / Posts / X Apr 20, 2017 · sanshinseiki Joined: Apr 20, 2017 1 0 4 山津精機sanshinseiki 0 Jun 1 新規マシニングセンター導入 sanshin-s.net/news01/808/ 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/sanshinseiki",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://sanshin-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.jp/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.jp/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.jp/about.php",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/sangyo002-thumb-650xauto-41.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/car003-thumb-650xauto-36.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/gas003-thumb-650xauto-39.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/about/assets_c/2017/07/setsubi014-thumb-650xauto-73.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/about/assets_c/2016/03/setsubi007-thumb-650xauto-49.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/about/assets_c/2017/11/AQ55L-thumb-650xauto-78.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/news/2016/07/news_post-1.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://sanshin-s.jp/image/nav04_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/image/h2_product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/image/nav04_on.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/car003-thumb-180xauto-36.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/car002-thumb-180xauto-35.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/car001-thumb-180xauto-34.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/gas003-thumb-180xauto-39.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/gas002-thumb-180xauto-38.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/gas001-thumb-180xauto-37.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/sangyo002-thumb-180xauto-41.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/03/sangyo001-thumb-180xauto-40.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sanshin-s.jp/product/assets_c/2016/07/hungerlug-thumb-180xauto-67.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.sanshin-s.jp/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanshin-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanshin-s.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/5566/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sanshinseiki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sanshinseiki/status/870520549994143748",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sanshinseiki",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "山津精機 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.sanshin-s.jp/product.php",
+    "http://sanshin-s.net/",
+    "http://www.sanshin-s.jp/",
+    "https://mono.ipros.com/company/detail/2100807/category/",
+    "https://www.zen.co.jp/",
+    "https://ja.nc-net.or.jp/company/5566/product/",
+    "http://sanshin-s.net/product/page/2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "山津精機 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "山津精機 お問い合わせ メール",
+   "results": [
+    "http://sanshin-s.net/contact/",
+    "https://main-sanshin-s.ssl-lolipop.jp/contact.php",
+    "https://ja.nc-net.or.jp/company/5566/inquiry/",
+    "https://www.sun-seiki.jp/contact/",
+    "https://www.kohzu.co.jp/contact/",
+    "http://sanshin-s.net/request/",
+    "https://www.yamatu.co.jp/form.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 山津精機",
+   "results": [
+    "https://note.com/tag/国立公園",
+    "https://note.com/clipcorporation/n/neda5c4946c92",
+    "https://tales.note.com/",
+    "https://note.com/clipcorporation/n/na522faa48a5e",
+    "https://note.com/zuttosoko/n/n1803a768c6da",
+    "https://note.com/zuttosoko/n/n0f10016529a6",
+    "https://note.com/clipcorporation/n/ncfcd5ddfd8a8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 山津精機",
+   "results": [
+    "https://x.com/sanshinseiki",
+    "https://x.com/sanshinseiki/status/870520549994143748",
+    "https://x.com/CollectShizuoka",
+    "https://x.com/yamachan_1967",
+    "https://x.com/abulasumasi",
+    "https://x.com/xia4xi1/status/2126242616576815343",
+    "https://x.com/HowaSeiki/status/2126880170074419316"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 山津精機",
+   "results": [
+    "https://jp.linkedin.com/in/裕樹-山津-900b083a3",
+    "https://jp.linkedin.com/in/康義-山津-167592307",
+    "https://tw.linkedin.com/company/yihshan",
+    "https://www.linkedin.com/in/shimna-sameer-1360b5ab",
+    "https://www.linkedin.com/in/cynthia-mchugh-cfp®-crps®-1874505",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 山津精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "山津精機 note 社長",
+   "results": [
+    "http://sanshin-s.net/gijutsusha/",
+    "http://www.sanshin-s.jp/company.php",
+    "http://sanshin-s.net/",
+    "http://www.sanshin-s.jp/",
+    "https://katahamasangyo.com/members/有限会社-山津精機/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.yamatoseiki.com/company/greeting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "山津精機 X 投稿",
+   "results": [
+    "https://x.com/sanshinseiki",
+    "http://www.sanshin-s.jp/",
+    "http://sanshin-s.net/",
+    "http://sanshin-s.net/gijutsusha/",
+    "https://x.com/sanshinseiki/status/870520549994143748",
+    "https://www.instagram.com/explore/tags/津根精機/",
+    "https://www.yamatu.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

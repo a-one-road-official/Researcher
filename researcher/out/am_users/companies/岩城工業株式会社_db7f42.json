@@ -1,0 +1,470 @@
+{
+ "name": "岩城工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:34:56.272322+00:00",
+ "official_url": "http://www.iwakikogyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　岩城 敏雄",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場 富山県富山市新庄本町二丁目7番45号 TEL：076-451-1121 FAX：076-451-1123",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "15名",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "太平洋製鋼㈱（原子力発電部品、火力発電部品、造船部品）",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "岩城工業は昭和23年創立以来65年以上の年月の間、顧客が要求する製品を供給するため、常に最新の技術を取り込み機械加工を通じて社会に貢献してまいりました",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも各産業から求められる製品につきましても品質、価格、納期など十分に満足していただけるよう、全社をあげて一層の努力を重ね特色のある優れた製品を供給してまいる所存であります",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "岩城工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2102489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2102489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2102489/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容：線材の曲げ加工と溶接などを含んだ金属製品の製造",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社では、各産業の試作部品製造や小ロット部品製造に大きく関わり手作り的な匠の技で制作し、またその特徴を生かしつつ更なる研鑽をつみ、あらゆる要望に答えております",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴：工場にある手持ちの型を工夫して組み合わせるため、専用の金型が不要で小ロットから対応できる",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター 設置",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "700ton粉末成型機を開発製作に成功",
+    "url": "https://www.iwa-ki.com/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "岩城工業株式会社岩城工業の製品・サービス一覧｜イプロスものづくり岩城工業のカタログ一覧 | イプロスものづくり株式会社岩城工業｜油圧プレス機メーカー・熱プレス・成形機製造・修...製品一覧 | 油圧プレス製造メーカー・修理〜岩城工業岩城工業株式会社 | 加工会社ナビ会社概要 – 岩城工業株式会社 — 岩城工業株式会社 〒930-0996 富山県富山市新庄本町二丁目7番45号 Jul 12, 2022 · ご要望に幅広くお応えする富山の機械加工メーカー 当社は、各産業の試作部品製造や小ロット部品製造に大きく関わり 手作り的な匠の技で製作し、またその特長を生かしつつ更なる研鑽を積み、 様々なご要望にお応えする富山の機械加工メーカーです。 Jul 12, 2022 · 岩城工業は、ご要望に幅広くお応えする富山の機械加工メーカー当社は、各産業の試作部品製造や小ロット部品製造に大きく関わり手作り的な",
+    "url": "https://iwakikogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "岩城工業の製品・サービス一覧｜イプロスものづくり — Jul 12, 2022 · ご要望に幅広くお応えする富山の機械加工メーカー 当社は、各産業の試作部品製造や小ロット部品製造に大きく関わり 手作り的な匠の技で製作し、またその特長を生かしつつ更なる研鑽を積み、 様々なご要望にお応えする富山の機械加工メーカーです。",
+    "url": "https://mono.ipros.com/company/detail/2102489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "岩城工業のカタログ一覧 | イプロスものづくり — Jul 12, 2022 · 岩城工業は、ご要望に幅広くお応えする富山の機械加工メーカー当社は、各産業の試作部品製造や小ロット部品製造に大きく関わり手作り的な匠の技で製作し、またその特長を生かしつつ更なる研鑽を積み、様々なご要望にお応えする富山の機械加工 ...",
+    "url": "https://mono.ipros.com/company/detail/2102489/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岩城工業｜油圧プレス機メーカー・熱プレス・成形機製造・修... — 愛知県弥富市の株式会社岩城工業のホームページをご覧いただき誠にありがとうございます。 岩城工業は油圧プレス機の「プロフェッショナル」を自負している油圧プレス機メーカーです。",
+    "url": "https://www.iwa-ki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "岩城工業株式会社 | 加工会社ナビ — 同社は、長年にわたり機械加工を通じて、各産業向けの試作部品や小ロット部品の製造を手がけています。 大型の産業用機械、造船、火力・水力・原子力発電設備を構成する部品",
+    "url": "https://eigyo-mfg.com/service/navi/company/6D75G6JCgSSi",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 油圧プレス製造メーカー・修理〜岩城工業会社概要 – 岩城工業株式会社岩城工業株式会社株式会社岩城工業｜油圧プレス機メーカー・熱プレス・成形機製造・修...事業内容｜株式会社 岩城株式会社岩城工業 - 会社概要株式会社 岩城 — 油圧プレス機、油圧成型機（油圧成形機）メーカーの愛知県、岩城工業にお任せください。 日本製プレス機、中古プレスや台湾製プレス機もございます。 まずはお気軽にご相談を。 会社概要 岩城工業は昭和23年創立以来65年以上の年月の間、顧客が要求する製品を供給するため、常に最新の技術を取り込み機械加工を通じて社会に貢献してまいりました。 岩城工業株式会社 〒930-0996 富山県富山市新庄本町二丁目7番45号 愛知県弥富市の株式会社岩城工業のホームページをご覧いただき誠にありがとうございます。 岩城工業は油圧プレス機の「プロフェッショナル」を自負している油圧",
+    "url": "https://www.iwa-ki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 岩城工業株式会社岩城工業株式会社株式会社岩城工業｜油圧プレス機メーカー・熱プレス・成形機製造・修...事業内容｜株式会社 岩城株式会社岩城工業 - 会社概要株式会社 岩城 — 会社概要 岩城工業は昭和23年創立以来65年以上の年月の間、顧客が要求する製品を供給するため、常に最新の技術を取り込み機械加工を通じて社会に貢献してまいりました。 岩城工業株式会社 〒930-0996 富山県富山市新庄本町二丁目7番45号 愛知県弥富市の株式会社岩城工業のホームページをご覧いただき誠にありがとうございます。 岩城工業は油圧プレス機の「プロフェッショナル」を自負している油圧プレス機メーカーです。 Business Content 事業内容 営業品目 水管橋製作架設工事 パイプビーム形式水管橋 トラス補剛形式水管橋 フランジ補剛形式水管橋 ランガー補剛形式水管橋 アーチ形式水管橋 橋梁添架形",
+    "url": "https://iwakikogyo.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "岩城工業株式会社株式会社岩城工業｜油圧プレス機メーカー・熱プレス・成形機製造・修...事業内容｜株式会社 岩城株式会社岩城工業 - 会社概要株式会社 岩城 — 岩城工業株式会社 〒930-0996 富山県富山市新庄本町二丁目7番45号 愛知県弥富市の株式会社岩城工業のホームページをご覧いただき誠にありがとうございます。 岩城工業は油圧プレス機の「プロフェッショナル」を自負している油圧プレス機メーカーです。 Business Content 事業内容 営業品目 水管橋製作架設工事 パイプビーム形式水管橋 トラス補剛形式水管橋 フランジ補剛形式水管橋 ランガー補剛形式水管橋 アーチ形式水管橋 橋梁添架形式水管橋 二重保温管水管橋 水管橋耐震補強工事 伸縮管補強 リング ... 株式会社岩城工業の事業概要 自動車関連及び電気機器等に使用されるゴム、プラスチック、樹脂などを金型により成形する為のプ",
+    "url": "http://www.iwakikogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 岩城工業株式会社 — 岩城工業株式会社 〒930-0996 富山県富山市新庄本町二丁目7番45号",
+    "url": "https://iwakikogyo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボット事業の為工場増設・ロボット事業開始",
+    "url": "https://www.iwa-ki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "伊勢湾岸自動車道 湾岸弥冨インターから北へ5㎞（10分）",
+    "url": "https://www.iwa-ki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "特徴：工場にある手持ちの型を工夫して組み合わせるため、専用の金型が不要で小ロットから対応できる",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "この前たまたまラジオで明日の朝は宇宙ステーションが見えるって言うから、明け方に起きて",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社岩城工業（油圧プレス設計、製作） | Yatomi-shi Aichi株式会社岩城工業（油圧プレス設計、製作） Reels今月の岩城工業、工場風景です。... - 株式会社岩城工業（油圧プレス...Yuriko Iwaki - Facebook株式会社岩城工業（油圧プレス設計、製作） - 台湾事務所からおいしそ...台湾子会社とweb会議してます ... - 株式会社岩城工業（油圧プレス設...こんにちは！ 岩城工業FA事業部です 本日の動画は プレス機で成形され... 株式会社岩城工業（油圧プレス設計、製作）, Yatomi. 181 likes · 2 talking about this · 222 were here. 油圧プレス機、各種設計、製作、販売、の専門メーカー！ 株式会社岩城工業（油圧プレス設計、製作） Reels, Yatomi. 164 likes · 4 t",
+    "url": "https://www.facebook.com/iwaki.press/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岩城工業（油圧プレス設計、製作） Reels 株式会社岩城工業（油圧プレス設計、製作） Reels, Yatomi. 164 likes · 4 talking about this · 222 were here. 油圧プレス機、各種設計、製作、販売、の専門メーカー！ Watch the latest reel from...",
+    "url": "https://www.facebook.com/iwaki.press/reels/",
+    "pass": 3
+   },
+   {
+    "quote": "今月の岩城工業、工場風景です。... - 株式会社岩城工業（油圧プレス... Aug 26, 2025 · 10月の岩城工業の工場内風景と 台湾工場内風景です。 この日、台湾工事では機械の出荷作業が行われていま した。 まず普通の工場では見ることの無い大型フオークリフ トを使用して、コンテナへの積み込み作業です。",
+    "url": "https://www.facebook.com/iwaki.press/posts/今月の岩城工業工場風景ですブルーシートの奥では工場の拡張工事が進んでいますエンジニア初心者-新入社員奮闘記-新入社員頑張るぞ-岩城工業-油圧プレス-油圧プレス機/1451853402586286/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岩城工業（油圧プレス設計、製作） - 台湾事務所からおいしそ... Feb 24, 2022 · こんにちは！ 岩城工業新入社員です！ 先日2026年度新入社員内定式を行いました！ 内定式を行ってから一年経ったと考えるとすごく時間 が過ぎるのが早いと感じます。 来春、新入社員が入っ てくる時に恥ないような先輩になれるように精進して いきたい ...",
+    "url": "https://www.facebook.com/iwaki.press/photos/7388723944485918/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "職人の話Vol.1 岩城工業株式会社 岩城和裕さん｜足立道具店 Dec 9, 2022 · 記念すべき第一回目は、岩城工業株式会社の岩城和裕さんです。 岩城和裕 現足立4丁目生まれ。 岩城工業株式会社 代表取締役。 1997年から2017年までの20年間、足立区異業種交流会『イコーの会』の会長を務める。 謙虚で包容力のある親分肌。 趣味はテニス。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "職人の話Vol.1 岩城工業株式会社 岩城和裕さん｜足立道具店",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "職人の話Vol.1 岩城工業株式会社 岩城和裕さん",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "足立区の工場で働いている人に日々のお仕事から暮らしまで作り手の人柄にスポットを当てた「職人の話」。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "記念すべき第一回目は、岩城工業株式会社の岩城和裕さんです。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "現足立4丁目生まれ。岩城工業株式会社 代表取締役。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "1997年から2017年までの20年間、足立区異業種交流会『イコーの会』の会長を務める。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "謙虚で包容力のある親分肌。趣味はテニス。最近はめっぽう朝型人間。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容：線材の曲げ加工と溶接などを含んだ金属製品の製造。",
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iwakikogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/work/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/machines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://iwakikogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2102489/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2102489/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwa-ki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwakikogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ganjyo.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwakiseiyaku.co.jp/contact_list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/iwaki.press/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iwaki.press/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iwaki.press/posts/今月の岩城工業工場風景ですブルーシートの奥では工場の拡張工事が進んでいますエンジニア初心者-新入社員奮闘記-新入社員頑張るぞ-岩城工業-油圧プレス-油圧プレス機/1451853402586286/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iwaki.press/photos/7388723944485918/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩城工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://iwakikogyo.co.jp/",
+    "https://mono.ipros.com/company/detail/2102489/category/",
+    "https://mono.ipros.com/company/detail/2102489/catalog/",
+    "https://www.iwa-ki.com/",
+    "https://eigyo-mfg.com/service/navi/company/6D75G6JCgSSi",
+    "https://iwakikogyo.co.jp/about/",
+    "https://www.iwa-ki.com/pdt/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩城工業 会社概要 事業内容",
+   "results": [
+    "https://www.iwa-ki.com/company/",
+    "https://iwakikogyo.co.jp/about/",
+    "http://www.iwakikogyo.co.jp/",
+    "https://www.iwa-ki.com/",
+    "https://www.iwaki-spc.co.jp/business/",
+    "https://www.atengineer.com/pr/iwa-ki/company",
+    "https://www.iwaki-spc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩城工業 お問い合わせ メール",
+   "results": [
+    "https://iwakikogyo.co.jp/contact/",
+    "https://www.ganjyo.com/contact/",
+    "https://www.iwakiseiyaku.co.jp/contact_list.html",
+    "https://www.lustro-global.com/contact/",
+    "https://iwagi-zosen.com/contact/",
+    "https://www.iwa-ki.com/contact/",
+    "https://www.iwaki-spc.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岩城工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 岩城工業",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/bikekoboiwaki",
+    "https://x.com/rakyou0302",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/kota_iwaki",
+    "https://x.com/iwakibb",
+    "https://x.com/y_iwashiro_plc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩城工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 岩城工業",
+   "results": [
+    "https://www.facebook.com/iwaki.press/",
+    "https://www.facebook.com/iwaki.press/reels/",
+    "https://www.facebook.com/iwaki.press/posts/今月の岩城工業工場風景ですブルーシートの奥では工場の拡張工事が進んでいますエンジニア初心者-新入社員奮闘記-新入社員頑張るぞ-岩城工業-油圧プレス-油圧プレス機/1451853402586286/",
+    "https://www.facebook.com/iwaki.press/photos/7388723944485918/",
+    "https://www.facebook.com/iwaki.press/posts/台湾子会社とweb会議してます岩城工業油圧プレス油圧プレス機油圧プレス機がある幸せ制御盤自動成形機工場ヒーターオーダーメイドものづくり機械メーカー町工場hydr/6128305237194468/",
+    "https://www.facebook.com/iwaki.press/videos/こんにちは岩城工業fa事業部です本日の動画はプレス機で成形された部品のバリを取るロボットの様子ですプレス機とロボットを組み合わせ様々なシナジーを生み出すためfa/869839941363619/",
+    "https://www.facebook.com/yuriko.iwaki/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩城工業 note 社長",
+   "results": [
+    "https://note.com/adachidoug_ten/n/n763972f9cab4",
+    "https://www.iwa-ki.com/company/",
+    "https://adachi-brand.jp/column/iwakikogyo/",
+    "http://www.iwakikogyo.co.jp/",
+    "https://www.iwa-ki.com/2023/09/25/5596/",
+    "https://ameblo.jp/iwakipress/entry-12769032873.html",
+    "https://ameblo.jp/iwakipress/entry-12254153245.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩城工業 X 投稿",
+   "results": [
+    "https://x.com/Kasasagi0803",
+    "https://x.com/Kasasagi0803/status/2126590874012512441",
+    "https://x.com/iwashirojoe",
+    "https://x.com/IWAKIYUKIHIRO",
+    "https://x.com/iwaking83/status/2117000577347617063",
+    "https://x.com/Kasasagi0803/status/2121096439812296756",
+    "https://search.yahoo.co.jp/realtime/search/岩城/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部13頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

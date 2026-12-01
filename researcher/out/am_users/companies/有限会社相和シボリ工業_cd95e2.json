@@ -1,0 +1,560 @@
+{
+ "name": "有限会社相和シボリ工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:13:19.567243+00:00",
+ "official_url": "http://aiwasibori.com",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "4名",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "3名",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "神奈川県川崎市高津区新作3−3−2",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "大浪　友和",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "MAIL:mail@aiwasibori.com",
+    "url": "http://aiwasibori.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 044-888-6361 FAX 044-888-6306 メールアドレス aiwa@f7.dion.ne.jp",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 044-888-6361 FAX 044-888-6306 メールアドレス aiwa@f7.dion.ne.jp",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "手絞りの熟練した技術により、写真のような深い絞りや難形状の製品も製作いたします",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "写真のような、深絞りの製品の量産にも対応いたします",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "へら絞りでは加工が難しいとされる深い製品の加工は、パイプを使用して加工します",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品深さ 400mm位",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品深さ 300mm位",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "父親からへら絞りの基本を学び、それらの技術をさらに高め、初めての自社製品となるステンレスタンブラーを完成することができました",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "またそういった経験はこれまでのへら絞り製品加工にも影響を与え、製品のキズ防止や加工限界を知るきっかけにもなり、現在では毎回改善を行いながら日常の作業を進めております",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後もこういった経験を活用しまして、お客様に対して良質な製品を提供しつづけられるよう、今後とも精進してまいります",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "相和シボリ工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期を実現！深い絞りや難形状の製品、難加工材にも対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熟練した技術により、深い絞りや難形状の製品も製作いたします",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "優れた五感と培った技術でつくる自信のへら絞り製品",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "この経験を活用いたしまして、お客様に対して良質な製品を提供しつづけられるよう、今後とも精進してまいります",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品径 １０Φ～１０００Φ、材圧ＳＵＳ：３mm、鉄：５mm、",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ：５mm程度、製品深さ５５０mm程度まで",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ステンレスやアルミ等一般的な材料から、インコネル、チタン等の難加工材にも対応いたします",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：アルミ2.0t",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス2.0t",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：アルミ１．５ｔ",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス、アルミ、鉄、真鍮、銅のほか難加工材（モリブデン、インコネル、タンタル、チタン等）の絞り加工にも対応",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "○加工材質は、ＳＵＳ、アルミ、鉄、真鍮、銅のほか、難加工材",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "（モリブデン、インコネル、タンタル、チタン等）の絞り加工にも対応",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作単品加工から、自動機による量産（2万個程度）まで",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "○試作単品加工から、自動機による量産（２万個程度）まで",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "また、切削加工用の刃物や絞り金型も自社で加工しているため、短納期を実現できます",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を自社内で製作、急ぎの案件にも迅速な対応",
+    "url": "http://aiwasibori.com/jigyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工用の刃物をはじめ、絞り金型も自社で製作しているため、",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "○金型を自社内で製作、急ぎの案件にも迅速な対応",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "6尺旋盤 YAMAZAKI社製 1台",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA社製（AMADAN-SS 104 SP-30）",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後コーディネーターやデザイナーとの出会いにより、金属に漆を施した「金胎麗漆」や表面の経年変化を楽しんでもらう「Onami」、アルミの廃材から作られる「Re-shibo」といった3つのブランドを持つまでに至りました",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社相和シボリ工業へようこそ へら絞り加工 川崎市高津区 — 神奈川県川崎市高津区新作3丁目3-2のヘラシボリ加工及び板金加工一般の製造業社 有限会社相和シボリ工業,機械加工からへら絞り（スピニング）もやります,加工可能な大きさは、10㎜から1000㎜位まで,量産は 10000個以上（15000個の製造実績有）も対応可能です ...",
+    "url": "http://aiwasibori.com/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社相和シボリ工業 事業内容 へら絞り加工 川崎市高津区相和シボリ工業の製品・サービス一覧｜イプロスものづくりヘラ絞り加工 相和シボリ工業 | イプロスものづくり技術・製品 - 有限会社 相和シボリ工業 神奈川県 川崎市 高津区有限会社相和シボリ工業｜製造業チャンネルポータルサイト｜製造業 製...有限会社 相和シボリ工業 神奈川県 川崎市 高津区 — 有限会社相和シボリ工業,神奈川県川崎市高津区新作3丁目3-2のヘラシボリ加工及び板金加工一般の製造業社,へら絞り（スピニング）やります,加工可能な大きさは、10㎜から1000㎜位まで,量産は 10000個以上（15000個の製造実績有）も対応可能です,相和シボリ ... Mar 11, 2014 · 有限会社相和シボリ工業では、このような困難な課題を避けることなく、長年チャレンジし続けてきました。 新たな課題があるからこそ、どれだけ長い",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 3
+   },
+   {
+    "quote": "相和シボリ工業の製品・サービス一覧｜イプロスものづくり — Mar 11, 2014 · 有限会社相和シボリ工業では、このような困難な課題を避けることなく、長年チャレンジし続けてきました。 新たな課題があるからこそ、どれだけ長い期間同じ仕事を続けていても、へら絞りが「飽きない（商い）」のです。",
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社相和シボリ工業｜製造業チャンネルポータルサイト｜製造業 製... — 相和シボリ工業は、へら絞り加工を中心に、アルミ・ステンレスなどの金属加工を行う町工場です。 試作・小ロットから量産まで柔軟に対応し、職人技術を活かした丁寧な加工を得意としています。",
+    "url": "https://seizogyo-channel.com/seizogyo/aiwasibori-com/",
+    "pass": 3
+   },
+   {
+    "quote": "ヘラ絞り加工 相和シボリ工業 | イプロスものづくり — 短納期を実現！ 深い絞りや難形状の製品、難加工材にも対応可能です。 『ヘラ絞り加工』は、金属を焼きなまさずに絞ることで、 金属へのダメージや後処理などへの費用や時間を抑えることが 可能な昔ながらの加工技術です。",
+    "url": "https://mono.ipros.com/product/detail/2000553261/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社相和シボリ工業 事業内容 へら絞り加工 川崎市高津区相和シボリ工業 | 企業情報 | イプロスものづくり有限会社相和シボリ工業 | 加工会社ナビ有限会社相和シボリ工業（神奈川県）の会社概要・役員 | Compalyze会社案内 | 有限会社 相和シボリ工業 有限会社相和シボリ工業有限会社 相和シボリ工業 - タカツクラフト ... — 有限会社相和シボリ工業,神奈川県川崎市高津区新作3丁目3-2のヘラシボリ加工及び板金加工一般の製造業社,へら絞り（スピニング）やります,加工可能な大きさは、10㎜から1000㎜位まで,量産は 10000個以上（15000個の製造実績有）も対応可能です,相和シボリ ... Mar 11, 2014 · 相和シボリ工業の企業情報や製品・サービス、関連カタログをご紹介。 優れた五感と培った技術でつくる自信のへら絞り製品 イプロスものづくりでは、製造・加工受",
+    "url": "http://aiwasibori.com/kaisya.html",
+    "pass": 3
+   },
+   {
+    "quote": "相和シボリ工業 | 企業情報 | イプロスものづくり有限会社相和シボリ工業 | 加工会社ナビ有限会社相和シボリ工業（神奈川県）の会社概要・役員 | Compalyze会社案内 | 有限会社 相和シボリ工業 有限会社相和シボリ工業有限会社 相和シボリ工業 - タカツクラフト ... — Mar 11, 2014 · 相和シボリ工業の企業情報や製品・サービス、関連カタログをご紹介。 優れた五感と培った技術でつくる自信のへら絞り製品 イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 同社はへら絞り加工、パイプ加工、板金加工を主力としています。 手絞りによる難形状加工から自動機を用いた量産まで幅広く対応可能です。 半導体製造装置部品、医療用機器部 事業概要 有限会社相和シボリ工業は、へら絞り加工、パイプ加工、板金加工を手掛ける金属加工会社である。 同社は熟練者による手絞りと3",
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社相和シボリ工業（神奈川県）の会社概要・役員 | Compalyze — 事業概要 有限会社相和シボリ工業は、へら絞り加工、パイプ加工、板金加工を手掛ける金属加工会社である。 同社は熟練者による手絞りと3台の自動絞り機を使い分け、試作品や一品物から約2万個の量産まで受託する。",
+    "url": "https://compalyze.co.jp/company/5020002089406",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 有限会社 相和シボリ工業 有限会社相和シボリ工業 — 相和シボリ工業は、神奈川県川崎市のヘラ絞り加工メーカーです。 ヘラ絞りとは、雄型となる金型に金属の板をセットして、ロクロの様に回転させたその板にヘラを押し当てて、金型に沿わせる様に板を絞っていく、昔ながらの加工技術です。",
+    "url": "https://www.big-advance.site/c/157/1820/profile",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社相和シボリ工業 SDGs取組から生まれたreshibo 川崎市高津区 — 【価格】 ・お取引向け： オープン価格のため、お取引条件により御見積りをご提案いたします。 ・個人販売向けRe-shiboショッピングサイトをご利用ください。 【お問い合わせ】 有限会社相和シボリ工業 メール info@re-shibo.com 電話 044-888-6361",
+    "url": "https://aiwasibori.com/reshibo.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 相和シボリ工業 神奈川県 川崎市 高津区 — ”へら絞り（スピニング）”やります!加工可能な大きさは、10㎜～1000㎜位まで! (それ以外でも相談に乗ります)試作は1つから可能です。 量産は自動シボリ機が二台あるので10000個以上（15000個の製造実績有）でも対応可能です。",
+    "url": "https://ja.nc-net.or.jp/company/64072/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#有限会社相和シボリ工業\" - Results on X | Live Posts & Updates Results for \"#有限会社相和シボリ工業\" on X (Twitter). Find the latest posts, discussions, and updates about #有限会社相和シボリ工業. 0 results found.",
+    "url": "https://x.com/hashtag/有限会社相和シボリ工業",
+    "pass": 3
+   },
+   {
+    "quote": "わたなべ on X: \"おはよーございます。 金属板を回転させながら「へら... おはよーございます。 金属板を回転させながら「へら」と呼ばれる棒のような工具を押し当てて変形させ回転体の形にする金属加工技術「へらしぼり」。今日8月4日は神奈川県川崎市の有限会社相和シボリ工業、株式会社大矢製作所、今野工業株式会社3社により「へらしぼりの日」と記念日 ...",
+    "url": "https://x.com/i/status/2084390691984289819",
+    "pass": 3
+   },
+   {
+    "quote": "\"#へらしぼりの日\" - Results on X | Live Posts & Updates 《 おはよう相模原 》 在門司 #へらしぼりの日 ｢へらしぼり｣とは金属板を回転させながらへら (棒状工具)を押当て変形させ回転体の形にする金属加工技術,半導体検査装置にも使用,若手職人育成,技術の継承支援が制定目的,金属加工の相和シボリ工業/大矢 ...",
+    "url": "https://x.com/hashtag/へらしぼりの日",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "相和シボリ 工業 - Facebook 相和シボリ 工業 is on Facebook. Join Facebook to connect with 相和シボリ 工業 and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/aiwasibori1982/",
+    "pass": 3
+   },
+   {
+    "quote": "Sesame Factory - Facebook slitter is in 神奈川県川崎市高津区. spreodoSnt06cSth72ua3r6h94eu7ileb6m71,8if50g20emc577g018p7 · Shared with Public 先日、在籍する協同組合でお世話になっている 相和シボリ工業さんに取材で伺いました 興味深いお話を色々と聞くことができました",
+    "url": "https://www.facebook.com/sesamefactory/posts/894383774049708/",
+    "pass": 3
+   },
+   {
+    "quote": "CRAFTSTORE.jp - タンブラー90 シルキー｜相和シボリ工業... | Facebo... Feb 7, 2017 · タンブラー90 シルキー｜相和シボリ工業 購入はこちらから：https://goo.gl/ejKk06 ※クラフト公式ストア（craft-store.jp）へ遷移します。 ¥5,292（税込） 側面に残された穏やかな波目模様と、テーブルに馴染むシンプルなシルエットが目を引くこちらのタンブラー。 ...",
+    "url": "https://www.facebook.com/craftstore.jp/posts/1808367416068627/",
+    "pass": 3
+   },
+   {
+    "quote": "Re‐shibo／相和シボリ工業の「Re‐shibo」 | 【ギフト・ショーTV 出展... ユニークで心温まる、環境に優しい商品です。 相和シボリ工業と佐野デザイン事務所が共同で製作・販売しています。 新型コロナウイルスの感染拡大に伴い、消費の最前線が激変しています。",
+    "url": "https://www.facebook.com/businessguidesha/videos/ｒｅｓｈｉｂｏ相和シボリ工業のｒｅｓｈｉｂｏ/1711903162283291/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://aiwasibori.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://aiwasibori.com/jigyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://aiwasibori.com/kaisya.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://aiwasibori.com/kaisya_menu.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://aiwasibori.com/aiwa_top_img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://aiwasibori.com/top_title_620.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2043450/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2043450/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://souwa.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/有限会社相和シボリ工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/status/2084390691984289819",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/へらしぼりの日",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aiwasibori1982/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sesamefactory/posts/894383774049708/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/craftstore.jp/posts/1808367416068627/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/businessguidesha/videos/ｒｅｓｈｉｂｏ相和シボリ工業のｒｅｓｈｉｂｏ/1711903162283291/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/有限会社相和シボリ工業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "相和シボリ工業 取扱製品 試作 小ロット",
+   "results": [
+    "http://aiwasibori.com/",
+    "http://aiwasibori.com/kaisya.html",
+    "https://mono.ipros.com/company/detail/2043450/category/",
+    "https://seizogyo-channel.com/seizogyo/aiwasibori-com/",
+    "https://mono.ipros.com/product/detail/2000553261/",
+    "https://ja.nc-net.or.jp/company/64072/product/1/",
+    "https://ja.nc-net.or.jp/company/64072/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "相和シボリ工業 会社概要 事業内容",
+   "results": [
+    "http://aiwasibori.com/",
+    "http://aiwasibori.com/kaisya.html",
+    "https://mono.ipros.com/company/detail/2043450/",
+    "https://compalyze.co.jp/company/5020002089406",
+    "https://www.big-advance.site/c/157/1820/profile",
+    "https://eigyo-mfg.com/service/navi/company/0GugyEGs9ViX",
+    "https://www.takatsucraft.com/post/pr_aiwa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "相和シボリ工業 お問い合わせ メール",
+   "results": [
+    "http://aiwasibori.com/",
+    "https://aiwasibori.com/reshibo.html",
+    "https://souwa.jp/contact/",
+    "https://www.big-advance.site/c/157/1820/profile",
+    "https://ja.nc-net.or.jp/company/64072/inquiry/",
+    "https://www.souwa-press.co.jp/contact/",
+    "https://onami-sibori.com/?page_id=22"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 相和シボリ工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 相和シボリ工業",
+   "results": [
+    "https://x.com/hashtag/有限会社相和シボリ工業",
+    "https://x.com/fuwa_k_com",
+    "https://x.com/i/status/2084390691984289819",
+    "https://x.com/hashtag/へらしぼりの日",
+    "https://x.com/souwass",
+    "https://x.com/shiborilab",
+    "https://x.com/5870Hirosi/status/2097454202947788902"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 相和シボリ工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 相和シボリ工業",
+   "results": [
+    "https://www.facebook.com/aiwasibori1982/",
+    "https://www.facebook.com/sesamefactory/posts/894383774049708/",
+    "https://www.facebook.com/craftstore.jp/posts/1808367416068627/",
+    "https://www.facebook.com/businessguidesha/videos/ｒｅｓｈｉｂｏ相和シボリ工業のｒｅｓｈｉｂｏ/1711903162283291/",
+    "https://www.facebook.com/craftstore.jp/posts/1814264092145626/",
+    "https://www.facebook.com/scintiller.co.jp/posts/419312857355254/",
+    "https://www.facebook.com/teteteconsortium/posts/出展者のご紹介cc-12-onamihttponami-siboricomonami_sibori神奈川県川崎市のヘラ絞りメーカー相和シボリ工業が手掛けるブラン/3332381203644553/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "相和シボリ工業 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/5020002089406",
+    "http://aiwasibori.com/",
+    "http://aiwasibori.com/kaisya.html",
+    "https://www.nikkan.co.jp/articles/view/780431",
+    "https://www.nikkan.co.jp/articles/view/00780431",
+    "https://www.city.kawasaki.jp/280/page/0000020877.html",
+    "https://monoist.itmedia.co.jp/mn/articles/1206/29/news012.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "相和シボリ工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/有限会社相和シボリ工業",
+    "http://aiwasibori.com/",
+    "https://www.instagram.com/onami_sibori/",
+    "http://aiwasibori.com/kaisya.html",
+    "https://x.com/i/status/2084390691984289819",
+    "https://www.youtube.com/playlist?list=PLaksTJMrxK30",
+    "https://www.instagram.com/p/DdyQsWnTNTo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部11頁・検索9回）"
+ }
+}

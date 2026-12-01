@@ -1,0 +1,1249 @@
+{
+ "name": "Abeeway",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜未接触",
+ "researched_at": "2026-12-01T12:31:25.303347+00:00",
+ "official_url": "https://www.abeeway.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Abeeway low-power tracking solutions are making it economically viable to explore new use cases and create innovative IoT-based business models. It provides accurate and responsive location, adaptability to a range of environments, and easy third-party software integration. We provide you with the location-based services you need, whether for industrial or personal use.",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Surprise! It’s possible. We combined all these in one powerful solution through Abeeway’s &",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vertical Solution Providers",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you looking for opportunities to do joint business with Abeeway? Do you want to embed Abeeway products and services into a solution? Then become one of our Solution Provider Partners! Together we build new solutions that transform the market and businesses. Come onboard with Abeeway!",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "is an adaptive registration dashboard with micro-modules for asset tracking and supply chain management. It takes inputs from Abeeway devices via APIs, processing and managing the data to facilitate your use cases.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "provides the WiFi Fingerprinting technique leverage by Abeeway to create a seamless indoor-outdoor tracking system, with precision under 5m. The solution is used in warehouse management, supply chain, and people safety.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "is multi-connectivity, device management and codeless application generation platform. Associated with CommonSense geofencing and real time data processing tools, Abeeway devices enable tracking, inventory and incident management use cases.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise Indoor Tracking",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "provides BLE-based beaconing system perfectly integrated with Abeeway tracking devices and LoRaWAN connectivity as a full solution for indoor tracking of assets, equipment, material and also people, allowing you to improve logistics, workflow and people’s safety.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "enables precise indoor positioning and navigation, proximity functions as well as asset and person tracking. The integration of Abeeway’s tracking devices and LoRaWAN connectivity guarantees full coverage indoor and outdoor.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Penguinin offers a software-based, cloud-hosted indoor tracking solution with market leading accuracy and performance. It works with off-the-shelf tags and does not require proprietary hardware. Whether it is venue-wide presence or room-level accuracy, their machine learning algorithms ensure that clients get the best accuracy with cost efficiency to satisfy their use cases.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise Indoor-Outdoor Location Services",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Quuppa’s Intelligent Locating System™ is a powerful engine for various location-based services and applications. It provides accurate and real-time positioning data for tracked Bluetooth® devices, by using advanced proprietary algorithms.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "National and local operators around the globe have deployed LoRaWAN networks to serve their country’s businesses and communities, providing them with valuable geolocation services and offers from Abeeway, leading to a common success. If you are a LoRaWAN operator, let’s work together!",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "manage their assets and logistics and supply chain processes,",
+    "url": "https://www.abeeway.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/product/universal-broadband-fr4-embedded-lte-lpwa-antenna-1004795/",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/product/wifi-bluetooth-zigbee-ceramic-antenna-1001312/",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://sequans.com/wp-content/uploads/2026/01/PI-GM02S-17-20260122_WEB.pdf",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/products/supercapacitors/scm-series/",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "This guide helps you get started with Abeeway tracker devices as quickly as possible. You'll find all information needed about our product and the firmware they run. All our devices share the same unified firmware so integrating one allow you to integrate all.",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": ". Nevertheless, we continue providing product running our previous unified platform,",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": ". If you have any project and want to understand, you can use our",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "In this quickstart guide, you will find the informations helping you to have quickly a first touch with our product:",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't hesitate to make suggestion about products, our platform, our tool or this documentation.",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Circuit Protection",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "News / Events / Press",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The cattle industry holds significant economic importance, particularly with beef cattle, which often command higher prices than other meats due to their meat quality and market demand. Beef cattle contribute substantially to global food supply, providing essential protein.",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "for the latest company news, product updates, and promotions.",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Circuit Protection",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway’s goal is to develop a new Ruggedized, light-weight compact tracker for heavy duty tracking that achieves high precision positioning due to its multi-mode device with embedded sensors combining Cellular, GPS, Low-power GPS, Wi-Fi Sniffer, BLE and LoRa geolocation technology. This device is required to be ATEX Certified.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "The primary challenge in bringing this type of tracker to market is the fundamental difficulty of having a compact size, the need for robust, the multi-technology integration with GPS, LoRa, Wi-Fi, BLE, LTE-M/NB-IoT in the same device while maintaining high performance.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "The tough, protective casing, while essential for harsh environments, also weakens radio signals, creating a significant obstacle for reliable communication. This makes it extremely difficult to effectively integrate and fine-tune multiple antennas within such a small space.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "All the components integrated in the PCB along with the high precision requirements also create a substantial demand for power, making it a major engineering hurdle to achieve the desired long battery life, even with a high-capacity battery design.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, the small PCB makes simultaneous coverage of all global frequency bands very complicated, requiring a design compromise that relies on a switching mechanism between technologies (LoRa and cellular modules).",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Antenna solution proposed",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "The second antenna integrated into this device is the 1001312 covering Wi-Fi/BT 2.4 GHz. Its small 2.0 x 1.2 x 0.55 mm size constitutes its biggest advantage of its implementation in any design. With an average of 68% efficiency in such a small footprint, this antenna fits perfectly in this tracker.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "During the deployment, the Combo LoRa/LTE tracker dynamically selected the most appropriate network based on energy consumption, network availability, and message criticality.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "In areas covered by LoRa, the tracker primarily used LoRa transmissions, enabling frequent event-based messaging with minimal impact on battery life. Cellular LTE communication was automatically used as a fallback when LoRa was unavailable or when higher data volumes were required, such as for periodic reports or critical events.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "This hybrid communication strategy resulted in improved battery autonomy while maintaining reliable data delivery across heterogeneous network conditions, demonstrating the robustness and efficiency of the tracker in real-world operation.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/product/universal-broadband-fr4-embedded-lte-lpwa-antenna-1004795/",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/product/wifi-bluetooth-zigbee-ceramic-antenna-1001312/",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://sequans.com/wp-content/uploads/2026/01/PI-GM02S-17-20260122_WEB.pdf",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kyocera-avx.com/products/supercapacitors/scm-series/",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "For Abeeway tracker/products questions or inquiries:",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "The new KYOCERA AVX Antenna Integrator Studio is designed to streamline, accelerate, and optimize the antenna selection process for RF ...",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "We are so proud to see our #KYOCERAAVX Iridium LDS Cap antenna play a key role in this successful satellite ...",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "News / Events / Press",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "for the latest company news, product updates, and promotions.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "private ThingPark Enterprise LoRaWAN network.",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "the Blainville plant alone, producing 70-100 vehicles daily and tracking 5,000-6,000",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "reduced search time and sped up processes",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "fleet management. Knowing the exact usage rate allows to ease billing processes ,",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Benefit: productivity gains with simplified and contactless",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Warehouses & Indoor Facilities",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manageable ATEX beacon",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are trusted by leading brands",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Abeeway low-power tracking solutions are making it economically viable to explore new use cases and create innovative IoT-based business models. It provides accurate and responsive location, adaptability to a range of environments, and easy third-party software integration. We provide you with the location-based services you need, whether for industrial or personal use.",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go the extra mile with the diversity of industries and use cases we serve – whether it’s industrial or personal.",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & indoor facilities",
+    "url": "https://www.abeeway.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & Indoor Facilities",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manageable ATEX beacon",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "provides the WiFi Fingerprinting technique leverage by Abeeway to create a seamless indoor-outdoor tracking system, with precision under 5m. The solution is used in warehouse management, supply chain, and people safety.",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Application Environment and out-of-the-box industrial applications integrate seamlessly many different source systems such as Abeeway &",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "National and local operators around the globe have deployed LoRaWAN networks to serve their country’s businesses and communities, providing them with valuable geolocation services and offers from Abeeway, leading to a common success. If you are a LoRaWAN operator, let’s work together!",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & indoor facilities",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & Indoor Facilities",
+    "url": "https://www.abeeway.com/resources-copy/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manageable ATEX beacon",
+    "url": "https://www.abeeway.com/resources-copy/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & indoor facilities",
+    "url": "https://www.abeeway.com/resources-copy/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & Indoor Facilities",
+    "url": "https://www.abeeway.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial manageable ATEX beacon",
+    "url": "https://www.abeeway.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses & indoor facilities",
+    "url": "https://www.abeeway.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Circuit Protection",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study – A solid, light-weight device built for heavy-duty tracking – Abeeway, a customer success story.",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Abeeway – Compact Tracker | KYOCERA AVX",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Circuit Protection",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "This case study illustrates the successful implementation of a hybrid LoRa/LTE tracker through close collaboration among Abeeway, KYOCERA AVX and Sequans.",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "The Volvo Group uses Abeeway Industrial Trackers devices on its assembly plants in",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "assembly line, sensors allow to easily find them on huge factory yards when moved for",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "with operators spending dozens of hours to find them in the storage yard. The",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturer estimated to save over 100,000 € per year due to search time savings in",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "the Blainville plant alone, producing 70-100 vehicles daily and tracking 5,000-6,000",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Truck manufacturing optimization in France",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "20,000 Compact and Industrial Trackers are deployed. Continious outdoor-indoor",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "GM’s first fully dedicated EV assembly plant (for ex. for Chevrolet’s all-electric",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Silverado pickup), renamed in 2020 to Factory ZERO, to reflect GM’s vision of a future",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "100% coverage of the plant of 15 million sq ft (1,4 km2) managed by MachineQ",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Car manufacturing worker safety in the USA",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "1,000 Micro Trackers, 30 Industrial Trackers and 5 gateway are deployed in the",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "staff on its various industrial plants, specifically steel factories where various fatal",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Steel factory workforce safety monitoring",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Olympus Corporation, a major Japanese manufacturer of optics and reprography",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "700 Micro Trackers are currently in operation at two factories, monitoring the",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "factories, when an infected person was confirmed, the entire production line had to",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "take a leave of absence, which affected the manufacturing and repair operations.",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Aviation, an international French aircraft manufacturer of military and",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "equipment and tools between different production sites and warehouses in France, as",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Trackers are used to find the wagons using the Swisscom national",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "so that the operators could locate them and intervene quickly.",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Larsen & Toubro, operates a tractor manufacturing facility in Baroda, India, where it",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "location in real-time allows factory operators to save dozens of hours and improve",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Tractor factory yard monitoring in India with",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Hardware Distributors and Resellers",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are renowned for our innovative, high-performance GPS tracking devices for the Internet of Things. Our Distributor and Reseller Partners have access to the world’s leading tracking and IoT technologies and unbeatable technical support. Become one of them and expand your business with us!",
+    "url": "https://www.abeeway.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Beresa is the 3rd biggest Mercedes reseller, operating 18 workshop sites across",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "White-labeled Abeeway Micro Trackers were coupled with a propriatory Mobilar",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Passionate, dynamic, fun – these three qualities combined with leadership skills and the openness to work in an international environment are what we are looking for in our future employees.",
+    "url": "https://www.abeeway.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "以前はActilityの子会社でしたが、現在はNetmore Groupの一員となり、バッテリー駆動の屋内および屋外トラッキングにおけるマーケットリーダーとして認められています",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "arrival (ETA) for vehicles.",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Solution, set up by Walbridge construction company as part oft their COVID-19",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "vehicles and employees, with notification is case of short distance.",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "L&T Hydrocarbon Engineering, a subsidiary of the Indian multinational conglomerate",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "contact status of 380 and 320 employees respectively. Badges allow up to 1 year of",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "The solution allows to quickly narrow down the list of people based on accurate and",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "When trains arrive at shunting yard, the train operator needs to assign different",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "L&T Technology Services, a subsidiary of the Indian multinational conglomerate",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Saint Martin (French island) offering Abeeway devices as part of their services to track",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "the interaction with customers, and also to get additional revenues. For its further",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "アンテナ.info@kyocera-avx.com",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to our emails",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "For KYOCERA AVX Antenna questions or inquiries: Email:",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "antenna.info@kyocera-avx.com",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to our emails",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ケーススタディ | Abeeway – コンパクトトラッカー | KYOCERA AVX — Abeewayの目標は、セルラー、GPS、低消費電力GPS、Wi-Fiスニファー、BLE、LoRa位置情報技術を組み合わせたセンサーを内蔵したマルチモードデバイスにより、高精度な測位を実現する、高負荷追跡に対応した堅牢で軽量コンパクトな新型トラッカーの開発です。",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN GPS trackers for Mobile Assets and People - Abeeway — Abeeway offers a complete low-power geolocation solution for the Internet of Things that surpasses simple GPS, providing simultaneously indoor and outdoor solutions. Through location intelligence, we enable efficient management of your mobile and fixed assets, protecting people and monitoring animals. We give organizations, industries, ",
+    "url": "https://www.abeeway.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway Compact Tracker - Siemens — なぜでしょうか Abeeway ロラワンコンパクトトラッカー。 Abeeway Compact Tracker は、屋外と屋内のジオロケーションをサポートするマルチテクノロジートラッカー（GNSS、LP-GPS、Wi-Fiスニファー、BLE）です。また、加速度計も組み込まれています。コンパクトで頑丈なフォームファクターは、過酷な ...",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Quick Start | Abeeway Guide — Quick Start This guide helps you get started with Abeeway tracker devices as quickly as possible. You'll find all information needed about our product and the firmware they run. All our devices share the same unified firmware so integrating one allow you to integrate all. We launched, by the end of 2025, our new unified firmware AT3. Nevertheless, we continue providin",
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway マニュアルとユーザーガイド - Manuals+ — Abeeway ABEW-DEABE001-LNA マイクロ トラッカー ユーザー ガイド マイクロ トラッカー Abeeway マイクロ トラッカーは、GPS、低電力 GPS (LPGPS)、Wi-Fi、LoRaWAN®、BLE 無線と組み込みセンサーを組み合わせたマルチモード トラッカーです。",
+    "url": "https://manuals.plus/ja/abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Track & Trace - Abeeway — TRACK & TRACE SOLUTION Location tracking of mobile non-powered assets Abeeway enables tracking and tracing of vehicles, goods, and mobile resources With our Track & Trace solution, we bring organizations, logistics companies, and the entire supply chain automated solutions, transparency, and more effective processes. How It Works Small, battery-powered Abeeway tracking de",
+    "url": "https://www.abeeway.com/track-trace/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN GPS trackers for Mobile Assets and People - Abeeway — Abeeway offers patented ultra-low power tracking solutions that surpasse simple GPS. Our smart LoRaWAN trackers enable efficient management of your mobile and fixed assets, protecting people and monitoring animals, and offer the best autonomy on the market.",
+    "url": "https://www.abeeway.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ケーススタディ | Abeeway – コンパクトトラッカー | KYOCERA AVX — 京セラAVXのトップレベルのエンジニアリングとテストサポートにより、Abeewayは製品開発を共同で進める信頼を得て、設計の成功を保証しました。",
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway Compact Tracker - Siemens — Abeeway Compact Tracker 搭載 Actility Actility yは、LoRaWAN® テクノロジーの共同発明者であり、LoRaAlliance 創設メンバーであり、モノのインターネット（IoT）向けの長距離広域ネットワーク（LoRaWAN）の世界的リーダーです。",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway | LinkedIn — Abeeway is a leading provider of disruptive IoT solutions for battery-powered tracking, based on innovative LPWA (Low Power Wide Area) network connectivity and a patented cloud-powered technology that makes positioning low power and more valuable. Abeeway offers its expertise and services to achieve powerful and complete geolocation solutions with shortest time-to-market, allo",
+    "url": "https://jp.linkedin.com/company/abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway Smart Badge with panic button for personal safety — Abeeway Smart Badgeは、パニックボタン付きのIDカード形式のポータブルトラッカーです。屋外と屋内のシームレスなジオロケーションをサポートします。",
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-smart-badge-with-panic-button-for-personal-safety/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - KYOCERA AVX — Case Studies Abeeway – Compact Tracker Case Study – A solid, light-weight device built for heavy-duty tracking – Abeeway, a customer success story. Learn More →",
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Abeeway – Compact Tracker | KYOCERA AVX — Sep 17, 2026 · CASE STUDY A solid, light-weight device built for heavy-duty tracking – Abeeway, a customer success story. INTRODUCTION The Multi-Mode Ruggedized Tracker That Never Loses Sight Abeeway is a leading provider of multi-technology, low-power geolocation solutions for the Internet of Things (IoT).",
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway Use Cases Deck V1.1 [2305843009283790330] (1).pdf — The document outlines various implementations of Abeeway tracking devices across multiple industries, highlighting significant operational cost savings and improved efficiency through enhanced tracking capabilities. Companies like Volvo, Mercedes, and Bouygues have adopted these solutions to optimize asset and workforce management, result",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway trackers for transport and logistics - Abeeway — Abeeway provides managed solutions for companies whose fleets and other assets move between multiple suppliers, customers, and manufacturers. Through Internet of Things (IoT), our trackers can wirelessly track vehicles, containers, bins, crates – virtually any asset, anywhere.",
+    "url": "https://www.abeeway.com/tracking-for-transportation-and-logistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Actility Case Study: Port of Barcelona – Actility, Abeeway ... — Port of Barcelona (Wholesale Import and Export) partnered with Actility (Technology, Information and Internet) to solve key challenges. \"Actility, Abeeway, Cisco and Tracktio pioneer state of the art IoT geolocation in the Port of Barcelona\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/actility-com/case-study/actility-abeeway-cisco-and-tracktio-pioneer-state-of-the-art-iot-geolocation-in-the-port-of-barcelona",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway – Revenue Estimate & Market Landscape – 2026 — Abeeway reflects strength in estimated revenue of $1.6M, team of around 10+ employees, in Valbonne, marking consistent forward movement.",
+    "url": "https://compworth.com/company/abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway - 2026 Company Profile, Team, Funding & Competitors ...Abeeway 2026 Company Profile: Valuation, Investors ...Abeeway: Revenue, Competitors, Alternatives - GrowjoAbeeway Information - RocketReachAbeeway - Crunchbase Company Profile & FundingAbeeway Stock Price, Funding, Valuation, Revenue & Financial ... — May 16, 2026 · Abeeway - About the company Abeeway is an acquired company based in Me",
+    "url": "https://tracxn.com/d/companies/abeeway/__61LheAiZ6_E0JGPQgthkhVi3uxX1cbs4EHJjspyHF-s",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway 2026 Company Profile: Valuation, Investors ...Abeeway: Revenue, Competitors, Alternatives - GrowjoAbeeway Information - RocketReachAbeeway - Crunchbase Company Profile & FundingAbeeway Stock Price, Funding, Valuation, Revenue & Financial ... — When was Abeeway founded? Abeeway was founded in 2014. Where is Abeeway headquartered? Abeeway is headquartered in Biot, France. What is the size of",
+    "url": "https://pitchbook.com/profiles/company/173425-69",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway: Revenue, Competitors, Alternatives - Growjo — Abeeway top competitors are QuantiTech, ChipRewards and Dynetics Technical Solutions and they have annual revenue of $1.6M and 18 employees.",
+    "url": "https://growjo.com/company/Abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway Information - RocketReach — Abeeway is a Software General, Government, and Software company located in Meylan, Auvergne-Rhone-Alpes with $5.9 million in revenue and 0 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/abeeway-profile_b445dbe7fa493e85",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Olympus Corporation, a major Japanese manufacturer of optics and reprography",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "tracing in Japan with Olympus",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Badges on its production facility in Tokyo in order to show the Public Health",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "Contrary to Japanese government’s mobile application, Zoetis needed a solution",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   },
+   {
+    "quote": "tracing in Japan with Zoetis",
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BGS Group on X: \" Abeeway joins Automa 2026 as Principal ... 🤝 Abeeway joins Automa 2026 as Principal Sponsor. Their ATEX/IECEx-certified trackers keep people and assets visible in the field, from refineries to offshore sites.",
+    "url": "https://x.com/BGSgroup_eu/status/2081627796007260228",
+    "pass": 3
+   },
+   {
+    "quote": "IoThink Solutions on X: \"@iothink we've created 2 dashboards ... @iothink we've created 2 dashboards to monitor #SocialProximity and #CleaningFrequency. - Toilet Supervision: to view the amount of times toilets have been cleaned; - Social Distancing: created for our partners @ABEEWAY and @Actility, can be used to trace people or check #contact",
+    "url": "https://x.com/IoThinkOfficial/status/1316418395852754945",
+    "pass": 3
+   },
+   {
+    "quote": "@abeeway | X The latest posts from @abeeway",
+    "url": "https://x.com/abeeway",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Abeeway - LinkedIn Abeeway is a leading provider of disruptive IoT solutions for battery-powered tracking, based on innovative LPWA (Low Power Wide Area) network connectivity and a patented cloud-powered technology ...",
+    "url": "https://www.linkedin.com/company/abeeway",
+    "pass": 3
+   },
+   {
+    "quote": "Andreas Eriksson, Abeeway Executive Director | Abeeway - LinkedIn Abeeway is pleased to announce the appointment of Andreas Eriksson to a leadership role, marking an important milestone in the company’s development. Andreas brings strong expertise across ...",
+    "url": "https://www.linkedin.com/posts/abeeway_andreas-eriksson-abeeway-executive-director-activity-7427781985592311808-b5Ng",
+    "pass": 3
+   },
+   {
+    "quote": "Edon Sequeira - Travail avec les produits Abeeway dessous ... Travail avec les produits Abeeway dessous Actility SA dans une contexte international · From 2015, I had a certain inclination towards Sales and Guiding companies to take smarter decisions by gaining trust. This is tough and needs nurturing. Building startegic partnership is key specially in the tech domain. Inspired to Sci-fiction:0, I",
+    "url": "https://in.linkedin.com/in/edon-sequeira-68b50011a/fr",
+    "pass": 3
+   },
+   {
+    "quote": "Fabien Philippe - Abeeway | LinkedIn#abeeway #netmore #promoteq #totalförsvarsmässan2026 #lorawan ...How Industrial IoT Improves Worker Safety in Oil & Gas ...Patrick Beatini - abeeway | LinkedIn Expérience : Abeeway · Formation : Grenoble Ecole de Management · Lieu : Le Bourget-du-Lac · 500 relations ou plus sur LinkedIn. Consultez le profil de Fabien Philippe sur LinkedIn, une communauté profess",
+    "url": "https://fr.linkedin.com/in/fabienphilippe",
+    "pass": 3
+   },
+   {
+    "quote": "Abeeway | LinkedIn Abeeway is a leading provider of disruptive IoT solutions for battery-powered tracking, based on innovative LPWA (Low Power Wide Area) network connectivity and a patented cloud-powered technology that makes positioning low power and more valuable. Abeeway offers its expertise and services to achieve powerful and complete geolocation solutions with shortest time-to-market, allowi",
+    "url": "https://jp.linkedin.com/company/abeeway",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kingfin - Stay connected. Stay safe. The Abeeway Smart ... May 20, 2026 · 👷 Stay connected. Stay safe. The Abeeway Smart Badge helps you track people in real time for better safety and coordination 📡👤 ️ Lightweight wearable...",
+    "url": "https://www.facebook.com/kingfinafrica/posts/-stay-connected-stay-safethe-abeeway-smart-badge-helps-you-track-people-in-real-/1577957251002178/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.abeeway.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abeeway.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abeeway.com/resources-copy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abeeway.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://docs.abeeway.io/quickstart/introduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alway.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.straight-japan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/abeeway",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kyocera-avx.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/abeeway",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/abeeway/__61LheAiZ6_E0JGPQgthkhVi3uxX1cbs4EHJjspyHF-s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/173425-69",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Abeeway",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BGSgroup_eu/status/2081627796007260228",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IoThinkOfficial/status/1316418395852754945",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/abeeway",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/abeeway_andreas-eriksson-abeeway-executive-director-activity-7427781985592311808-b5Ng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/edon-sequeira-68b50011a/fr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/fabienphilippe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kingfinafrica/posts/-stay-connected-stay-safethe-abeeway-smart-badge-helps-you-track-people-in-real-/1577957251002178/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/abeeway",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/abeeway",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Abeeway 日本 導入",
+   "results": [
+    "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "https://www.abeeway.com/",
+    "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "https://docs.abeeway.io/quickstart/introduction/",
+    "https://manuals.plus/ja/abeeway",
+    "https://www.siemens.com/ja-jp/products/actility-abeeway-smart-badge-with-panic-button-for-personal-safety/",
+    "https://www.abbyy.com/ja/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Abeeway 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.abeeway.com/track-trace/",
+    "https://www.alway.co.jp/",
+    "https://www.straight-japan.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://asian-way.com/",
+    "https://abi-inc.co.jp/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.abeeway.com/",
+    "https://www.amwaylive.com/shopping/home",
+    "https://www.abbvie.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Abeeway Japan",
+   "results": [
+    "https://www.abeeway.com/",
+    "https://ja.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "https://www.siemens.com/ja-jp/products/actility-abeeway-compact-tracker/",
+    "https://jp.linkedin.com/company/abeeway",
+    "https://www.siemens.com/ja-jp/products/actility-abeeway-smart-badge-with-panic-button-for-personal-safety/",
+    "https://docs.abeeway.io/",
+    "https://www.abeeway.com/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Abeeway manufacturing customer case study",
+   "results": [
+    "https://www.kyocera-avx.com/category/case-studies/",
+    "https://www.kyocera-avx.com/news/abeeway-compact-tracker/",
+    "https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029",
+    "https://www.abeeway.com/tracking-for-transportation-and-logistics/",
+    "https://www.casestudies.com/company/actility-com/case-study/actility-abeeway-cisco-and-tracktio-pioneer-state-of-the-art-iot-geolocation-in-the-port-of-barcelona",
+    "https://www.abeeway.com/resources/",
+    "https://www.saelig.com/supplier/abeeway/tracking-for-construction-and-public-works.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Abeeway white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Abeeway founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/abeeway",
+    "https://tracxn.com/d/companies/abeeway/__61LheAiZ6_E0JGPQgthkhVi3uxX1cbs4EHJjspyHF-s",
+    "https://pitchbook.com/profiles/company/173425-69",
+    "https://growjo.com/company/Abeeway",
+    "https://rocketreach.co/abeeway-profile_b445dbe7fa493e85",
+    "https://www.crunchbase.com/organization/abeeway",
+    "https://www.cbinsights.com/company/abeeway/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Abeeway",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Abeeway",
+   "results": [
+    "https://x.com/BGSgroup_eu/status/2081627796007260228",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/IoThinkOfficial/status/1316418395852754945",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Abeeway",
+   "results": [
+    "https://www.linkedin.com/company/abeeway",
+    "https://www.linkedin.com/posts/abeeway_andreas-eriksson-abeeway-executive-director-activity-7427781985592311808-b5Ng",
+    "https://in.linkedin.com/in/edon-sequeira-68b50011a/fr",
+    "https://fr.linkedin.com/in/fabienphilippe",
+    "https://www.linkedin.com/posts/abeeway_abeeway-netmore-promoteq-activity-7516869963387674624-ZmpJ",
+    "https://www.linkedin.com/pub/dir/Patrick/Beatini/",
+    "https://www.linkedin.com/posts/activity-7531326224380370944-f0rF"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Abeeway",
+   "results": [
+    "https://www.facebook.com/abeeway/",
+    "https://www.facebook.com/kingfinafrica/posts/-stay-connected-stay-safethe-abeeway-smart-badge-helps-you-track-people-in-real-/1577957251002178/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ONCMARKET/posts/the-abeeway-smart-badge-is-a-portable-multi-mode-tracker-in-id-card-format-with-/214329291643370/",
+    "https://www.facebook.com/ONCMARKET/videos/powerful-and-power-efficient-geolocation-endless-possibilitiesabeeway-tracking-s/392145586695141/",
+    "https://www.facebook.com/public/Products-Similar-To-Abeeway-Smart-Badge/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Abeeway note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.abeeway.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://jp.linkedin.com/company/abeeway",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.abeeway.com/resources-copy/",
+    "https://note.com/abe875/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Abeeway X 投稿",
+   "results": [
+    "https://www.abeeway.com/",
+    "https://x.com/abeeway",
+    "https://docs.abeeway.io/",
+    "https://www.abeeway.com/user-guide/",
+    "https://www.abeeway.com/resources-copy/",
+    "https://x.com/abe_belnon/status/2126905241966916057",
+    "https://x.com/housousakkaMK/status/2127703115961188418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

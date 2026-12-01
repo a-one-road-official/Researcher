@@ -1,0 +1,783 @@
+{
+ "name": "有限会社オクギ製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:09:58.812290+00:00",
+ "official_url": "https://okugiss.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場　〒203-0042　東京都東久留米市八幡町3丁目14番27号",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主たる取引先",
+    "value": "サンユー工業(株)、エレマテック(株)、OP電子(株)、(株)雄島試作研究所、 (株)笠作エレクトロニクス、(株)長谷川製作所、独立行政法人産業技術総合研究所 その他企業多数",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "5名",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "来週から始まる「テクニカルショウヨコハマ2025」に出展いたします！実はこの展示会、首都圏最大級の工業技術・製品に関する総合見本市なんです",
+    "url": "https://okugiss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品は内径が40H6の要求が求められています",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "最近は加工依頼が、微細で精密な製品になってきました",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "板厚も0.1mmと、コピー用紙と同じぐらいの厚さで、2mm角ぐらいの製品の依頼です",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "このような小さな製品の加工は特殊な加工条件のもと、形状がきれいに上がるような加工方法 …",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "細線（0.05）ワイヤー線で製品の形状を溝を切りながら、加工していきます",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "製品はベリリウム銅の厚さ0.12㎜、一番細いところは0.14㎜し …",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "最近は加工依頼が、微細で精密な製品になってきました",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "板厚も0.1mmと、コピー用紙と同じぐらいの厚さで、2mm角ぐらいの製品の依頼です",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "このような小さな製品の加工は特殊な加工条件のもと、形状がきれいに上がるような加工方法 …",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "先日は0.045の溝を11本加工し、外径を3ｍｍ角で加工する製品の依頼も来まし …",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "仕事が一段落しているので、展示会用の製品をワイヤー加工で、 作りくりました",
+    "url": "https://okugiss.jp/category/original-product/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー加工の超微細な製品作り | 有限会社オクギ製作所",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "最近は加工依頼が、微細で精密な製品になってきました",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "板厚も0.1mmと、コピー用紙と同じぐらいの厚さで、2mm角ぐらいの製品の依頼です",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "このような小さな製品の加工は特殊な加工条件のもと、形状がきれいに上がるような加工方法で行います",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品も60個程ありますが、比較のため1円玉を置いてみましたが、ほんのわずかな量です",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会等ではこのような微細製品を展示してみていただくとこはできませんが、当社の技術力の一部をわかりやすい形で見ていただきます",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "週末の土曜は、このような長時間かかる製品作りを加工機2台を動かしながら行っています",
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "大きさにして1.2ｍｍＸ2ｍｍ程の製品を2000個以上加工します",
+    "url": "https://okugiss.jp/2021/10/02/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%AE%E5%BE%AE%E7%B4%B0%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "他社に追随を許さない製品作りを追求していくつもりです",
+    "url": "https://okugiss.jp/2021/07/13/sus301%E6%9D%90%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のような特殊な製品作りを担う企業としては、なるべく最新の機械を用意する必要があります",
+    "url": "https://okugiss.jp/2021/03/10/ap-250l%E3%81%AE%E5%B0%8E%E5%85%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "他の会社で出来ないもの、その製品を作る技術を社内で保有し、新たなものづくりを目指すために厳しい環境の中ではありますが、あえて導入の決意をいたしました",
+    "url": "https://okugiss.jp/2021/03/10/ap-250l%E3%81%AE%E5%B0%8E%E5%85%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "写真の製品の直径は約5mm,その中に細い溝加工の要求です",
+    "url": "https://okugiss.jp/2021/03/01/0-06mm%E4%BB%A5%E4%B8%8B%E3%81%AE%E6%A5%B5%E7%B4%B0%E6%BA%9D%E3%81%AE%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "細線（0.05）ワイヤー線で製品の形状を溝を切りながら、加工していきます",
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "製品はベリリウム銅の厚さ0.12㎜、一番細いところは0.14㎜しかありません",
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験から加工条件を作り、製品加工をしています",
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は製品を144個作っていますが、加工に約28時間ほどかかる予定です",
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "他社ではなかなか出来ないような微細な製品作りができるよう、経験と努力、最新の機械をフルに利用しています",
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "小さくて最後に金メッキ処理をする製品の場合、錆は絶対に厳禁です",
+    "url": "https://okugiss.jp/2019/09/21/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "非常に重要な製品で、高い精度と品質を求められます",
+    "url": "https://okugiss.jp/2019/09/21/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品は内径が40H6の要求が求められています",
+    "url": "https://okugiss.jp/2021/06/14/%E3%83%94%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%81%A7%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "ピンゲージは高価なのですべてを取りそろえることは難しいですが、要求される製品を作るため準備したいと思います",
+    "url": "https://okugiss.jp/2021/06/14/%E3%83%94%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%81%A7%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "コロナ禍が過ぎた時代には、より高度な製品作りが求められると思い、常にいろいろな分野の材料の加工にトライをしております",
+    "url": "https://okugiss.jp/2021/05/19/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E6%B2%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2003360/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/okugi/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社オクギ製作所の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/okugi/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ワイヤーカット放電加工は一般的に金型製作に用いられるものとして認識されておりますが、部品加工も可能です",
+    "url": "https://okugiss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少しづつ半導体関連の仕事が動き始めているようで、当社にも注文が入っています",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連のコンタクトの製造で、小さくて非常に高い精度が求められます",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造工場の休業、人が動かないことによる運輸、観光業、気分的な落ち込みなど飲食店などにも大きな影響が出てきています",
+    "url": "https://okugiss.jp/category/original-product/",
+    "pass": 1
+   },
+   {
+    "quote": "HARUの文字と、花マークの文字が消える金型を作りました",
+    "url": "https://okugiss.jp/category/original-product/",
+    "pass": 1
+   },
+   {
+    "quote": "電気部品、事務機器部品、液晶部品の金型製作",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "少しづつ半導体関連の仕事が動き始めているようで、当社にも注文が入っています",
+    "url": "https://okugiss.jp/2021/10/02/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%AE%E5%BE%AE%E7%B4%B0%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連のコンタクトの製造で、小さくて非常に高い精度が求められます",
+    "url": "https://okugiss.jp/2019/09/21/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット内蔵プレス精密加工、プラスチック各種精密打抜加工金型設計及び製作",
+    "url": "https://www.atengineer.com/pr/okugi/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※お問い合わせフォームを通しての営業のご案内が非常に増えておりますが、そういった売込みはお断りさせていただきます",
+    "url": "https://okugiss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "掲載されていない場合もあるかと思いますが、お急ぎの場合は、こちらのフォームでお問い合わせいただいた上で、よくあるご質問ページもご覧になっていただけると幸いです",
+    "url": "https://okugiss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "でお困りごとがありましたら、ぜひお気軽にお問い合わせフォームよりご連絡ください",
+    "url": "https://okugiss.jp/2026/03/16/%E4%B8%8A%E4%B8%8B%E7%95%B0%E5%BD%A2%E7%8A%B6%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%83%86%E3%83%BC%E3%83%91%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E3%81%AF%EF%BC%9F%C2%B10-01mm/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質純チタンサイズ（おおよそ）10㎜×5㎜×4㎜最小公差+5㎛～0（㎛は1㎜の1000分の1の単位です）依頼個数3個リードタイム約1週間 ◎依頼背景 弊社の近 …",
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はベリリウム銅と、SK5の鋼板です",
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "「樹脂材料の力学特性とせん断特性評価に関する研究」を行いました",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、両タイプの放電加工機を保有しているため、求められる形状・精度や材質に応じて水タイプ・油タイプを適宜使い分けています",
+    "url": "https://okugiss.jp/wirecut-column/principle-wire-edm/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の加工機でいうと、同じ材質・同じ形状・同じ様な精度を求める加工でも、2〜4倍差が出てしまいます",
+    "url": "https://okugiss.jp/wirecut-column/water-vs-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "特に微小部品で材質が鉄系の場合は、サビの発生が大きく影響します",
+    "url": "https://okugiss.jp/wirecut-column/water-vs-oil/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はベリリウム銅と、SK5の鋼板です",
+    "url": "https://okugiss.jp/2019/09/21/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "放電ギャップの大きさは加工物の材質や加工液・加工する際の条件（≒ワイヤー線の太さ）によって変わります",
+    "url": "https://okugiss.jp/wirecut-column/discharge_gap/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー線の材質も真鍮合金やピアノ線を芯材に使った特殊線も出ていますが、当社では以前より真直性やテンション・使いやすさの面からタングステンワイヤーを使用しております",
+    "url": "https://okugiss.jp/2021/05/19/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E6%B2%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "サンユー工業(株)、エレマテック(株)、OP電子(株)、(株)雄島試作研究所、",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "平成18年2月に、西武信用金庫東久留米支店を通じ、TAMA協会のコーディネータの方に、弊社の評価をしていただきました",
+    "url": "https://okugiss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ワイヤーカット放電加工に特化した町工場 - 有限会社オクギ製作所 — 東京都東久留米市のワイヤーカット放電加工に特化した町工場「オクギ製作所」です。 ようやく弊社も繁忙期のピークを越え、少しずつですが落ち着きを取り戻し始めました。 ふと昨年のブログ更新数を確認してみたところ……なんと数件しか更新できて……",
+    "url": "https://okugiss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社オクギ製作所パンフレット一覧 | 有限会社オクギ製作所 — 1. オクギ製作所技術紹介パンフレット 一部抜粋したものです。 2. ワイヤーカット放電加工機メーカーソディック（Sodick）のUser Report記事 ソディック通信（WEBサイト）はこちらから",
+    "url": "https://okugiss.jp/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "オクギ製作所のカタログ一覧 | イプロスものづくり — Sep 1, 2020 · 量産、ワイヤー試作においては、社内行程表を独自に作り、不良ゼロを目指しております。 金型の精度向上、微細加工のため、油加工専用ワイヤーカット機は2台、水加工機1台あり、短納期の対応出来ます。",
+    "url": "https://mono.ipros.com/company/detail/2003360/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "オクギ製作所の製品・サービス一覧｜イプロスものづくり — Sep 1, 2020 · 量産、ワイヤー試作においては、社内行程表を独自に作り、不良ゼロを目指しております。 金型の精度向上、微細加工のため、油加工専用ワイヤーカット機は2台、水加工機1台あり、短納期の対応出来ます。",
+    "url": "https://mono.ipros.com/company/detail/2003360/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社紹介 - 有限会社オクギ製作所ワイヤーカット放電加工に特化した町工場 - 有限会社オクギ製作所有限会社オクギ製作所 - 会社概要ORC - 株式会社オーク製作所株式会社 オーク製作所 -ORC MANUFACTURING CO.,LTD.-オクギ製作所 | 企業情報 | イプロスものづくり有限会社オクギ製作所の会社概要とプレスリリース — 会社概要 ... アクセス 〒203-0042 東京都東久留米市八幡町3-14-27 TEL 042-471-0867 FAX 042-420-6565 バスでご来社の場合 ・JR中央線武蔵小金井駅北口より東久留米駅西口行き または 清瀬駅南口行きに乗車して「前沢十字路」で下車徒歩5分です。 東京都東久留米市のワイヤーカット放電加工に特化した町工場「オクギ製作所」です。 ようやく弊社も繁忙期のピークを越え、少しずつですが落ち着きを取り戻し始めました。",
+    "url": "https://okugiss.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社オクギ製作所 - 会社概要 — 有限会社オクギ製作所 事業概要 設備紹介 東京都にある 有限会社オクギ製作所 の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。",
+    "url": "https://www.atengineer.com/pr/okugi/company",
+    "pass": 3
+   },
+   {
+    "quote": "オクギ製作所 | 企業情報 | イプロスものづくり — Sep 1, 2020 · オクギ製作所の企業情報や製品・サービス、関連カタログをご紹介。 ワイヤーカット加工は、油加工を中心に精密加工に特化しております イプロスものづくりでは、電子部品・半導体など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2003360/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社オクギ製作所の会社概要とプレスリリース — 法人概要 有限会社オクギ製作所（オクギセイサクショ）は、2015年設立の東京都東久留米市八幡町3丁目14番27号に所在する法人です（法人番号: 4011302001895）。 最終登記更新は2023/02/13で、国内所在地の変更を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/4011302001895/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社オクギ製作所 — 加工に関するご質問やその他ご意見・メッセージ等お気軽にお問い合わせください。 ※お問い合わせフォームを通しての営業のご案内が非常に増えておりますが、そういった売込みはお断りさせていただきます。",
+    "url": "https://okugiss.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカット放電加工に特化した町工場 - 有限会社オクギ製作所 — お問い合わせ 加工に関するご質問やその他ご意見・メッセージ等お気軽にお問い合わせください。 ※お問い合わせフォームを通しての営業のご案内が非常に増えておりますが、そういった売込みはお断りさせていただきます。",
+    "url": "https://okugiss.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "超精密微細ワイヤー加工・フィルム抜型製作 ≫ (有)オクギ製作所 https... 東久留米ショッピング情報 (@hkurumeinfo). 超精密微細ワイヤー加工・フィルム抜型製作 ≫ (有)オクギ製作所 https://t.co/TTXXWWcFDu",
+    "url": "https://x.com/hkurumeinfo/status/675862131518996481",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ワイヤーカットのオクギ製作所 | Higashikurume-shi Tokyoワイヤーカットのオクギ製作所 - この度、新たなワイヤーカット放電加...ワイヤーカットのオクギ製作所 - この度WEBサイトをリニューアルしま...ワイヤーカットのオクギ製作所 - こんにちは、有限会社オクギ製作所で...ワイヤーカットのオクギ製作所ワイヤーカットのオクギ製作所 - 最近は、ワイヤー加工で難加工材の依...ワイヤーカットのオクギ製作所 - 3Dプリンターで何でも作れる時代に、... Feb 4, 2025 · この機械 は、水タイプのワイヤーカット放電加工機であり、オ プション仕様で直径0.05mmのワイヤーにも対応して います。 これにより、私たちの加工の幅がさらに広が り、お客様により精密で迅速なサービスを提供できる ようになりました。 Mar 9, 2021 · ヨコハマ2025に、私た",
+    "url": "https://www.facebook.com/okugijp/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカットのオクギ製作所 - この度、新たなワイヤーカット放電加... Mar 9, 2021 · ヨコハマ2025に、私たちオクギ製作所が元気に出展し ています！ 現地から速報として、ブースの写真が届きました！ の様子をちょっとだけお見せしちゃいますね。 ブースは私たちの技術力をしっかりアピールできる素 敵な空間に仕上がっています。",
+    "url": "https://www.facebook.com/okugijp/posts/この度新たなワイヤーカット放電加工機ap250lを導入いたしましたコロナ禍で難しい判断となりましたが直径003mmワイヤーにも対応した最新機種ですより良い加工を/3520100141433052/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカットのオクギ製作所 - この度WEBサイトをリニューアルしま... ワイヤーカットのオクギ製作所 - この度WEBサイトをリニューアルしました！ ... ワイヤーカットのオクギ製作所 · August 3, 2020 · Shared with Public",
+    "url": "https://www.facebook.com/okugijp/posts/2933604010082671/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカットのオクギ製作所 - こんにちは、有限会社オクギ製作所で... ワイヤーカットのオクギ製作所 eoodsSrptngJucuy16nh90utaf79521hi1115r277cf1561amc22m5514gl · Shared with Public",
+    "url": "https://www.facebook.com/okugijp/posts/1134171402044502/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカットのオクギ製作所 | Higashikurume-shi Tokyo Feb 4, 2025 · 今回の導入によって、オクギ製作所の水タイプの加工 機は3台となり、これまで以上にスピーディーに加工 を進められる体制になりました。 おかげさまで、作業 効率が格段に向上し、より多くのご依頼に対応するこ とが可能となっています。",
+    "url": "https://www.facebook.com/okugijp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://okugiss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/category/microfabrication/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/category/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/category/wirecut-in-oil/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/category/original-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/wirecut-column/principle-electrical-discharge-process/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/wirecut-column/principle-wire-edm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/wirecut-column/water-vs-oil/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/news/new-wedm-ap250l/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2026/03/16/%E4%B8%8A%E4%B8%8B%E7%95%B0%E5%BD%A2%E7%8A%B6%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%83%86%E3%83%BC%E3%83%91%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E3%81%AF%EF%BC%9F%C2%B10-01mm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2019/11/30/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%B6%85%E5%BE%AE%E7%B4%B0%E3%81%AA%E8%A3%BD%E5%93%81%E4%BD%9C%E3%82%8A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/10/02/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%AE%E5%BE%AE%E7%B4%B0%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/07/13/sus301%E6%9D%90%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/10/30/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%A9%9F%E3%81%AE%E6%90%AC%E5%87%BA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/03/10/ap-250l%E3%81%AE%E5%B0%8E%E5%85%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/02/12/%E6%B2%B9%E4%B8%AD%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5%E6%A9%9F%E3%81%AE%E4%BF%AE%E7%90%86/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/03/01/0-06mm%E4%BB%A5%E4%B8%8B%E3%81%AE%E6%A5%B5%E7%B4%B0%E6%BA%9D%E3%81%AE%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2020/11/07/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E7%B7%9A%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2019/09/21/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88%E6%B2%B9%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/wirecut-column/discharge_gap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/03/10/ap-250l%E3%81%AE%E5%B0%8E%E5%85%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/equipment/ap250l/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/06/14/%E3%83%94%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%81%A7%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2020/11/06/business-fair-online-%E3%81%AE%E5%87%BA%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/wirecut-column/cut-count/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2021/05/19/0-05%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E6%B2%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okugiss.jp/2020/10/29/%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%80%80%E6%96%B0%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%80%81%E6%96%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B1%95%E3%81%AE%E5%87%BA%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2003360/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/okugi/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aokiss.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hkurumeinfo/status/675862131518996481",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okugijp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okugijp/posts/この度新たなワイヤーカット放電加工機ap250lを導入いたしましたコロナ禍で難しい判断となりましたが直径003mmワイヤーにも対応した最新機種ですより良い加工を/3520100141433052/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okugijp/posts/2933604010082671/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okugijp/posts/1134171402044502/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okugijp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オクギ製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://okugiss.jp/",
+    "https://okugiss.jp/catalog/",
+    "https://mono.ipros.com/company/detail/2003360/catalog/",
+    "https://mono.ipros.com/company/detail/2003360/category/",
+    "https://www.kubo-co.net/column/3572.html",
+    "https://otokogi-llc.jp/manufacturing-assembly/",
+    "http://www.orc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクギ製作所 会社概要 事業内容",
+   "results": [
+    "https://okugiss.jp/company/",
+    "https://okugiss.jp/",
+    "https://www.atengineer.com/pr/okugi/company",
+    "https://mono.ipros.com/company/detail/2003360/",
+    "https://companydata.tsujigawa.com/company2/4011302001895/",
+    "http://www.orc.co.jp/",
+    "https://www.orc.co.jp/about.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクギ製作所 お問い合わせ メール",
+   "results": [
+    "https://okugiss.jp/inquiry/",
+    "https://okugiss.jp/",
+    "https://www.aokiss.co.jp/contact.html",
+    "https://www.okazaki-mfg.com/contact/",
+    "http://okabe-seisakusho.co.jp/mail/index.html",
+    "http://orc.co.jp/inquiry/",
+    "https://orc.co.jp/inquiry/form01.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com オクギ製作所",
+   "results": [
+    "https://note.com/tag/オクギ",
+    "https://note.com/kinacom/n/n542ac6604fe6",
+    "https://note.com/so_c/n/n32c6db4e21e0?hl=en",
+    "https://tales.note.com/",
+    "https://note.com/34nobell/n/neadacbbc9e27",
+    "https://note.com/nag_project/n/n43c1f35d6e84",
+    "https://note.com/p_genshin/n/n347c3a4220e5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com オクギ製作所",
+   "results": [
+    "https://x.com/hkurumeinfo/status/675862131518996481",
+    "https://x.com/unimozu9/status/2127685382406123565",
+    "https://x.com/ignis_daisuki_/status/2125954243417031056",
+    "https://x.com/JRanako0077/status/2078371929669664912",
+    "https://x.com/miishyagames/status/2127333670000435483",
+    "https://x.com/araradamono/status/2078537096864973092",
+    "https://x.com/AKEndfieldJP/status/2077234196683108426"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com オクギ製作所",
+   "results": [
+    "https://www.linkedin.com/check/en",
+    "https://tw.linkedin.com/in/rickylee76",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://kr.linkedin.com/jobs/view/【子ども製作所】ワクワクをつくる児童指導員募集｜時給1-300円～時給1-500円-at-株式会社ネットアーツ-4445173265",
+    "https://kr.linkedin.com/jobs/view/【子ども製作所】ワクワクをつくる保育士募集｜時給1-300円～時給1-500円-at-株式会社ネットアーツ-4445188082",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://www.linkedin.com/in/lindseymkirk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com オクギ製作所",
+   "results": [
+    "https://www.facebook.com/okugijp/",
+    "https://www.facebook.com/okugijp/posts/この度新たなワイヤーカット放電加工機ap250lを導入いたしましたコロナ禍で難しい判断となりましたが直径003mmワイヤーにも対応した最新機種ですより良い加工を/3520100141433052/",
+    "https://www.facebook.com/okugijp/posts/2933604010082671/",
+    "https://www.facebook.com/okugijp/posts/1134171402044502/",
+    "https://www.facebook.com/okugijp/posts/皆さんこんにちは有限会社オクギ製作所です今年もあと1週間と少しですね時が経つのは本当に早いものです-さて年末年始の休業についてご案内いたします当社の最終営業日は/1122197896575186/",
+    "https://www.facebook.com/okugijp/posts/最近はワイヤー加工で難加工材の依頼が多く来ています-銀タングステン銅タングステンタンタルインコネルなどの加工依頼です特殊な材料なので希望する大きさの最良が入手で/832148650228228/",
+    "https://www.facebook.com/okugijp/posts/３dプリンターで何でも作れる時代にhttpswwwyoutubecomwatchvg0ejmbolq-g/638061549636940/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクギ製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://okugiss.jp/company/",
+    "https://okugiss.jp/",
+    "https://www.kaisyahakken.metro.tokyo.lg.jp/old/kigyou/okugi/",
+    "https://www.youtube.com/watch?v=gB5ialPWqZk",
+    "https://note.com/okanovalve_take/n/nc76ffd95e63e",
+    "https://digiport.tokyo/wp-content/uploads/case01.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクギ製作所 X 投稿",
+   "results": [
+    "https://okugiss.jp/",
+    "https://okugiss.jp/wirecut-blog/",
+    "https://www.facebook.com/okugijp/",
+    "https://okugi.exblog.jp/m2026-04-01/",
+    "https://okugi.exblog.jp/i2",
+    "https://x.com/OBITSU_PR/status/2127265389675704726",
+    "https://x.com/Plastic_night_Q/status/2079545826800808079"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式29頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式29頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式29頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式29頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

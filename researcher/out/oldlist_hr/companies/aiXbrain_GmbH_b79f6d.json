@@ -1,0 +1,504 @@
+{
+ "name": "aiXbrain GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜maintenance_iot｜送付済み",
+ "researched_at": "2026-12-01T12:08:18.021135+00:00",
+ "official_url": "https://www.aixbrain.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wir adressieren die Herausforderungen des KI-Praxiseinsatzes mit einem klaren Ansatz:",
+    "url": "https://www.aixbrain.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Framework für produktive KI-Agenten",
+    "url": "https://www.aixbrain.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Integration in IT & Prozesse",
+    "url": "https://www.aixbrain.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bewährt in Predictive Maintenance & Quality",
+    "url": "https://www.aixbrain.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Software für Produktionssteuerung (MES) und Workforce Management",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Dienstleister für Enterprise Software und Systemintegration",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Software für automatisierte Produktionsplanung",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionstechnik, Werkzeugmaschinen, Automation",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Fraunhofer-Institut für Produktionstechnologie IPT",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Vernetzte, adaptive und nachhaltige Produktion",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessmodellierung & -simulation für Metalle, Glas, Keramik",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Optimizes user experience and positive experience with products/services",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Forschungsvereinigung Programmiersprachen für Fertigungseinrichtungen e.V.",
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "aiXbrain GmbH - LinkedIn — aiXbrain GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/aixbrain-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Benjamin Schmitt (@BeSchmitt) / Posts / X Sep 26, 2013 · Die @QSCAG investiert in die aiXbrain GmbH und macht #KI für die #Industrie zum Fokusthema. Als #IoT Tochter stärken wir so unser #Qloud #Edge #Computing für #Industrie40 @vernetzdich #aixbrain #QSCIoT #Digitalisierung #Mittelstand qloud.li/2Ofzzpn",
+    "url": "https://x.com/BeSchmitt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "aiXbrain GmbH - LinkedIn aiXbrain GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/aixbrain-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Alexander Engels, Ph.D. – CEO at aiXbrain GmbH - Industrial AI Alexander Engels, Ph.D. – CEO at aiXbrain GmbH - Industrial AI LinkedIn https://de.linkedin.com > alexander-e...",
+    "url": "https://de.linkedin.com/in/alexander-engels-phd",
+    "pass": 3
+   },
+   {
+    "quote": "Saeed Shojaee – Dr. Ing. | AI developer at aiXbrain GmbH Saeed Shojaee – Dr. Ing. | AI developer at aiXbrain GmbH LinkedIn https://de.linkedin.com > shojaee-saeed",
+    "url": "https://de.linkedin.com/in/shojaee-saeed",
+    "pass": 3
+   },
+   {
+    "quote": "aiXbrain GmbH - LinkedIn aiXbrain GmbH | 950 followers on LinkedIn. AI MADE IN AACHEN | aiXbrain stands for reliable, secure, and sovereign AI. We develop, integrate, and operate AI as a product, not as an experiment.",
+    "url": "https://www.linkedin.com/company/aixbrain-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aixbrain.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aixbrain.de/referenzen/partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.intra-mart.jp/dcms_media/other/im_case_boehringer-ingelheim.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/%E7%B2%BE%E5%AF%86%E5%8C%BB%E7%99%82%E3%81%AE%E6%9E%B6%E3%81%91%E6%A9%8B-%E6%AC%A7%E5%B7%9E%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%90%E3%82%A4%E3%82%AAai%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B9%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6-jean-philippe-vert-iedne",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4v5PH1shFfE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://axxzia.jp/en?srsltid=AY6E9601BAKGi-pg5W2vRRIBxi4tDAvxO09L52aAzd6RkxOigm47M5-n",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agbiz.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aixjapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ALqCHvPM6T4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aixinc.io/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://de.linkedin.com/company/aixbrain-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963x-3FSpUoJi0d1CRs1D54NhdNE19w31IPGh-_Bn0d7r3xq3c27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iotusecase.com/en/companies/ixon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cardmarket.com/en/Policies/PrivacyPolicy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/carloholly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.iotusecase.com/en/person/dr-peter-schopf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://axelera.ai/news/european-ai-startup-axelera-ai-closes-27-million-series-a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.crunchbase.com/venture/ai-funding-boom-drives-unicorn-board-shuffle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/resources/personal-ai-agent-startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aixa-ai.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BeSchmitt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/aixbrain-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/alexander-engels-phd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/shojaee-saeed",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aixbrain-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "aiXbrain GmbH 日本 導入",
+   "results": [
+    "https://www.aixbrain.de/en",
+    "https://www.intra-mart.jp/dcms_media/other/im_case_boehringer-ingelheim.pdf",
+    "https://www.linkedin.com/pulse/%E7%B2%BE%E5%AF%86%E5%8C%BB%E7%99%82%E3%81%AE%E6%9E%B6%E3%81%91%E6%A9%8B-%E6%AC%A7%E5%B7%9E%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%90%E3%82%A4%E3%82%AAai%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B9%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6-jean-philippe-vert-iedne",
+    "https://www.youtube.com/watch?v=4v5PH1shFfE",
+    "https://www.aixinc.io/en",
+    "https://times.gesher.co.jp/article/axelera-ai-japan-growth-plan",
+    "https://aixinc.co.jp/",
+    "https://www.nec-nexs.com/sl/erp/explanner_ja/case/",
+    "https://prtimes.com/story/detail/zxgm4vTYnQb",
+    "https://www.aixbrain.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "aiXbrain GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.aixbrain.de/en",
+    "https://axxzia.jp/en?srsltid=AY6E9601BAKGi-pg5W2vRRIBxi4tDAvxO09L52aAzd6RkxOigm47M5-n",
+    "https://agbiz.jp/",
+    "https://www.linkedin.com/company/aixjapan",
+    "https://exbrain.jp/",
+    "https://mono.ipros.com/en/company/detail/2053652/category/",
+    "https://www.axbrain.com/company/",
+    "https://aixinc.co.jp/contact",
+    "https://www.aixcross.com/ai",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "aiXbrain GmbH Japan",
+   "results": [
+    "https://www.aixbrain.de/",
+    "https://www.youtube.com/watch?v=ALqCHvPM6T4",
+    "https://www.aixinc.io/en",
+    "https://de.linkedin.com/company/aixbrain-gmbh",
+    "https://www.forrester.com/blogs/from-digital-transformation-fatigue-to-ai-transformation-urgency-japans-second-digital-awakening/",
+    "https://marketplace.ixon.cloud/en/partners/aixbrain",
+    "https://www.semi.org/en/blogs/semi-news/six-leading-startups-driving-japans-ai-development",
+    "https://www.youtube.com/watch?v=ERmhubJXhbI",
+    "https://www.riken.jp/en/research/labs/aip/",
+    "https://www.bloomberg.com/profile/company/1764411D:GR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "aiXbrain GmbH manufacturing customer case study",
+   "results": [
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963x-3FSpUoJi0d1CRs1D54NhdNE19w31IPGh-_Bn0d7r3xq3c27",
+    "https://www.factbird.com/resources/case-studies",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://www.synera.ai/case-studies",
+    "https://eightgen.ai/case-studies/case-study-4",
+    "https://www.ibm.com/case-studies",
+    "https://tryleverage.ai/case-study-manufacturing",
+    "https://www.aixbrain.de/en/referenzen/kundenprojekte"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "aiXbrain GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.iotusecase.com/en/companies/ixon",
+    "https://www.cardmarket.com/en/Policies/PrivacyPolicy",
+    "https://de.linkedin.com/in/carloholly",
+    "https://www.iotusecase.com/en/person/dr-peter-schopf",
+    "https://www.linkedin.com/company/meteoviva-gmbh",
+    "https://cy.linkedin.com/in/emiliobalda",
+    "https://de.linkedin.com/in/ovidiu-rohozneanu-3b6b4486",
+    "https://de.linkedin.com/in/anna-kron",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "aiXbrain GmbH founded funding employees revenue",
+   "results": [
+    "https://axelera.ai/news/european-ai-startup-axelera-ai-closes-27-million-series-a",
+    "https://news.crunchbase.com/venture/ai-funding-boom-drives-unicorn-board-shuffle/",
+    "https://dealroom.co/resources/personal-ai-agent-startups/",
+    "https://getlatka.com/companies/aixa-ai.com",
+    "https://ca.finance.yahoo.com/news/ai-native-firms-lead-revenue-123243205.html",
+    "https://www.landbase.com/blog/top-ai-sales-gtm-startups",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://www.calcalistech.com/ctechnews/article/rk00dqrmdee",
+    "https://eqvista.com/ai-startup-fundraising-trends/",
+    "https://prospeo.io/c/aixbrain-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com aiXbrain GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com aiXbrain GmbH",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/BeSchmitt",
+    "https://x.com/humilliatedTina",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/hashtag/shraddha"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com aiXbrain GmbH",
+   "results": [
+    "https://de.linkedin.com/company/aixbrain-gmbh",
+    "https://de.linkedin.com/in/alexander-engels-phd",
+    "https://de.linkedin.com/in/shojaee-saeed",
+    "https://de.linkedin.com/in/mridul-mani-tripathi-b3b92175",
+    "https://de.linkedin.com/in/simongoertzen",
+    "https://de.linkedin.com/posts/aixbrain-gmbh_digitalpioneer-digitalsummit-aachenarea-activity-7533109449801273344-azMs",
+    "https://www.linkedin.com/posts/eas-batteries-gmbh_sipafeb-batterycellmanufacturing-batterytechnology-activity-7511336352052047873-X1Wf",
+    "https://de.linkedin.com/in/carloholly",
+    "https://be.linkedin.com/company/math2market-gmbh",
+    "https://www.linkedin.com/company/aixbrain-gmbh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com aiXbrain GmbH",
+   "results": [
+    "https://www.facebook.com/RWTHAachenUniversity/posts/diskussion-zum-thema-ki-sicherheit-mit-ua-dem-rwth-experten-prof-dr-holger-hoos-/1604933805005988/",
+    "https://www.facebook.com/WirtschaftsfoerderungAachen/posts/echt-falsch-oder-gef%C3%A4hrlich-ki-und-die-sicherheit-unseres-alltags-k%C3%B6nnen-wir-uns/1446882734300107/",
+    "https://www.facebook.com/DIRKRA.SONDERMASCHINENBAU/mentions/",
+    "https://www.facebook.com/AGIT.TechnologieregionAachen/posts/digitalpioneer-2026-die-top-10-stehen-fest-danke-f%C3%BCr-die-tollen-bewerbungen-f%C3%BCr/1704614781668173/",
+    "https://www.facebook.com/AGIT.TechnologieregionAachen/posts/frischer-wind-im-zbmt-willkommen-cimon-medical-wir-freuen-uns-sehr-das-unternehm/1375206247942363/",
+    "https://www.facebook.com/AGIT.TechnologieregionAachen/posts/tipps-infos-zur-neuen-euverpackungsverordnung-beim-business-break-am-5-mai-wurde/1691479946314990/",
+    "https://www.facebook.com/RWTHAachenUniversity/posts/niklas-von-der-a%C3%9Fen-ist-seit-2019-juniorprofessor-f%C3%BCr-das-fach-sustainable-life/10161615548298448/",
+    "https://www.facebook.com/RWTHAachenUniversity/posts/stadt-aachen-und-rwth-st%C3%A4rken-gemeinsam-den-wissenschafts-und-innovationsstandor/1546629687503067/",
+    "https://www.facebook.com/WirtschaftsfoerderungAachen/posts/-du-hast-eine-innovative-gr%C3%BCndungsidee-mit-dem-gr%C3%BCndungsstipendium-nrw-erh%C3%A4ltst-/1447939940861053/",
+    "https://www.facebook.com/GFOS.Essen/posts/aixbrain-gmbh-kombiniert-methoden-der-künstlichen-intelligenz-ki-und-der-digital/784557049325718/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "aiXbrain GmbH note 社長",
+   "results": [
+    "https://www.aixbrain.de/en",
+    "https://note.com/aixinc/n/n3159b4a70232",
+    "https://note.com/aicross_pr_team",
+    "https://www.facebook.com/daishi0611/posts/note%E3%82%92%E6%9B%B8%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E7%A4%BE%E5%93%A170%E5%90%8D%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%A7%E5%85%A8%E7%A4%BE%E3%81%ABai%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E4%BD%95%E3%81%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%8B%E3%81%A7%E3%81%99-ai%E3%81%A7%E4%BD%95%E6%99%82%E9%96%93%E6%B8%9B%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%84%E3%81%86%E8%A9%B1%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E5%A4%9A%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C%E3%81%9D%E3%81%93%E3%81%AF%E6%9C%AC%E8%B3%AA%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%81%A8%E6%80%9D%E3%81%A3/4565003907083148/",
+    "https://note.com/yo_caxo/n/ndcbae5c08361",
+    "https://x.com/aa_official/status/2110552018591023609",
+    "https://note.com/creativ_k/n/nf9e224c57319",
+    "https://note.com/aice_corp/n/n4db568a9d585",
+    "https://dot.asahi.com/articles/-/292205?page=2",
+    "https://www.aixbrain.de/en/unternehmen"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "aiXbrain GmbH X 投稿",
+   "results": [
+    "https://www.aixbrain.de/",
+    "https://www.aixbrain.de/en",
+    "https://www.linkedin.com/company/aixbrain-gmbh",
+    "https://go.aixbrain.de/",
+    "https://go.aixbrain.de/en",
+    "https://x.com/syuichiao89/status/2127164092830114036",
+    "https://www.xbrain.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

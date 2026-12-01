@@ -1,0 +1,1031 @@
+{
+ "name": "Nota AI",
+ "aliases": [],
+ "context": "旧営業リスト｜工場・物流向け画像AI｜AI送信済み",
+ "researched_at": "2026-12-01T12:30:01.365749+00:00",
+ "official_url": "https://www.nota.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Easily configure detection rule using simple natural language prompts",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Legacy Video Management Solution",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Manual video searches",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Intuitive natural language-based video search",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "and AI-generated summaries improve operational efficiency",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically generates event timelines and provides",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Plug-and-play ‘Gen AI Box’ with your current video management system",
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Industrial Sites—Protecting Workers, Minimizing Losses",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "to Prevent All Workplace Hazards",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Detection of PPE (Personal Protective",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Apron, protective suit, safety goggles, protective gloves, hard hat,",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "protective arm sleeves, safety harness, etc.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Heavy Equipment Collision Prevention",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Worker proximity to forklift operations, worker presence in crane operating zones",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our industrial safety solution is compatible with a wide range of CCTV equipment and video management systems.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "How is it different from traditional video",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "but the full context of actions and situations—without any prior training.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "—providing comprehensive coverage of unexpected hazards. It also autonomously detects unusual or evolving risk patterns",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "beyond predefined rules—enabled by generative AI.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional computer vision (CV) models often require time-consuming data collection, labeling, and training—taking weeks or even months to deploy.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "In contrast, Nota AI’s industrial safety solution is powered by a pre-trained Vision-Language Model (VLM), enabling rapid deployment in just 2–3 weeks",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "without the need for additional training.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Generative AI-Powered Video Monitoring for Public Safety and a Sustainable Environment",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "—All Precisely Identified",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our surveillance solution is compatible with a wide range of CCTV equipment and video management systems.",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "How is it different from traditional video",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "but the full context of actions and situations—without any prior training.",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "It also autonomously detects unusual or evolving risk patterns beyond predefined rules—enabled by generative AI.",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional computer vision (CV) models often require time-consuming data collection, labeling, and training—taking weeks or even months to deploy.",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "In contrast, Nota AI’s surveillance solution is powered by a pre-trained Vision-Language Model (VLM), enabling rapid deployment in just 2–3 weeks",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "without the need for additional training.",
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "pass": 1
+   },
+   {
+    "quote": "Generative AI-Powered Video Monitoring for Smarter, Safer Urban Mobility",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "proprietary AI model optimization (in cloud environments).",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "such as poor lighting or bad weather, enabling predictive road operations",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "Early incident detection and accident prevention",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "Detects unexpected road incidents at an early stage to prevent accidents,",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "proprietary AI model optimization. (in cloud environments)",
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "pass": 1
+   },
+   {
+    "quote": "Enhancing In-Cabin Safety and Security Through Real-Time, AI-Powered Video Monitoring",
+    "url": "https://www.nota.ai/ai-solutions-dms-fr",
+    "pass": 1
+   },
+   {
+    "quote": "Monitors driver fatigue and distractions to help prevent accidents.",
+    "url": "https://www.nota.ai/ai-solutions-dms-fr",
+    "pass": 1
+   },
+   {
+    "quote": "Provides secure identity checks with facial recognition.",
+    "url": "https://www.nota.ai/ai-solutions-dms-fr",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-series A funding (USD 1.2M)",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Product Development & Product Market Fit",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Established a contract with Deutsche Telekom for the Netspresso® FR Solution",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Secured commercial contracts with Arm and Renesas for the Netspresso® Platform",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Netspresso® Platform integrated with NVIDIA TAO",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Netspresso® Platform launched",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Netspresso® Platform integrated with Qualcomm AI Hub",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborations with global semiconductor providers: NVIDIA, Sony, Renesas, Qualcomm, MediaTek, NXP, Advantech, and more",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Nota AIの革新的技術｜NetsPresso®の仕組みと特徴",
+    "url": "https://generative-ai.co.jp/usecase/ai-startup-usecase-nota-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "AIモデル圧縮・最適化を専門とするNota AIは、2026年9月17日、AIビデオモニタリングソリューション「Nota Vision Agent（NVA）」と「Intel Arc Pro B70 GPU」を組み合わせた統合ソリューションの提供開始を発表しました",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、Nota AIのソフトウェア「Nota Vision Agent（NVA）」を、プロフェッショナル向けグラフィックスおよびAIワークロード向けに設計された「Intel Arc Pro B70 GPU」のアーキテクチャに合わせて最適化しました",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、単一のIntel Arc Pro B70 GPUで32のビデオチャンネルを同時に処理し、合計で毎秒540フレーム（FPS）、1チャンネルあたり平均16.9 FPSの処理速度を記録しました",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Launches Integrated NVA Solution on Intel Arc Pro B70, Expanding Customer Choice for Vision AI Infrastructure",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "（PR Newswire、2026年9月17日）",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "ソウル（韓国）、2025年7月30日 /PRNewswire/ -- AIモデルの最適化技術におけるリーディングカンパニーであるNota AIは本日、韓国取引所よりKOSDAQ上場に向けた予備承認を取得したことを発表しました",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Secures Preliminary Fast-Track KOSDAQ Approval, Highlighting Global Success in AI Optimization",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AIの価値提案の中核を成すのは、独自開発のプラットフォームであるNetsPresso®であり、軽量かつ高効率なAIモデルの開発から展開までを一貫して支援するエンドツーエンドのソリューションです",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Call Privacy toll-free: 877-297-8921",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Safety — Nota AI",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Industrial Sites—Protecting Workers, Minimizing Losses",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our industrial safety solution is compatible with a wide range of CCTV equipment and video management systems.",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "In contrast, Nota AI’s industrial safety solution is powered by a pre-trained Vision-Language Model (VLM), enabling rapid deployment in just 2–3 weeks",
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "pass": 1
+   },
+   {
+    "quote": "Secured a multi-year contract with Samsung Electronicsfor Mobile, Automotive, and AI PC Chip",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本企業がAIビデオモニタリングを導入する際も、ハードウェアとソフトウェアの適合性検証に多大な時間とコストを費やすケースが少なくありません",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "ディギーク株式会社は、業務の課題から逆算して、何を作るべきかを一緒に決める開発会社です",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、上記の公開情報をもとにディギーク株式会社が構成・解説したものです",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "その後、中東、日本、東南アジアを含む地域で急速に事業を拡大してきました",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "「Nota AI」とは？AIモデル最適化の最前線を担う革新的企業を徹底解説... — Jan 20, 2025 · 環境監視：大気・水質監視システムの省電力化 ロボティクス：産業用ロボットのAI処理最適化 Nota AIの技術は、 「より少ない資源で、より大きな成果を」 という企業哲学のもと、持続可能な社会の実現に向けてAI技術の民主化を推進しています。",
+    "url": "https://generative-ai.co.jp/usecase/ai-startup-usecase-nota-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AIがNVAとIntel GPUの統合版を発表。32ch同時処理を実現｜ディギ... — Sep 29, 2026 · Nota AIがNota Vision AgentとIntel GPUの統合ソリューションを発表。 ハードウェア選定の課題から、1つのGPUで32チャンネルを同時処理する成果まで、AI監視導入のポイントを解説します。",
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI — High-performance AI on Any Device Across Industries— Turning On-Device AI into Reality Unlocking the Infinite Possibilities of AI Through Global Collaboration",
+    "url": "https://www.nota.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI | LinkedIn — Founded in 2015, Nota AI is a compressed AI solutions and software optimization platform business with a focus on the B2B and B2G markets. Our mission is to accelerate and maximize the everyday...",
+    "url": "https://jp.linkedin.com/company/notaai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI、AI最適化での世界的成功を背景にKOSDAQの迅速な審査で予備承... — Jul 30, 2025 · ソウル（韓国）、2025年7月30日 /PRNewswire/ -- AIモデルの最適化技術におけるリーディングカンパニーであるNota AIは本日、韓国取引所よりKOSDAQ上場に向けた予備承認を取得したことを発表しました。 同社は、昨年12月に韓国の公式な技術評価において「A・A」等級を取得したのに続き、申請からわずか2か月でこの承認を獲得しました。 Nota...",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company — Nota AI — Established with a mission to develop an AI-based solution or reducing typing errors. Seed funding (USD 0.2M) Nota Inc. established.",
+    "url": "https://www.nota.ai/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI — Nota AI Signs Second-Year AI Chip Optimization Contract With HyperAccel for Data Center and Enterprise LLM Inference 2026.11.11",
+    "url": "https://www.nota.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Stock Price, Funding, Valuation, Revenue & Financial ... — See Nota AI's detailed income statement and balance sheet. Find out their revenue, expenses and profit or loss over the last fiscal year.",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Revenue 2025: $330K Est. ARR (Bootstrapped) — Aug 10, 2026 · In 2025, Nota AI's revenue reached $330K. Since its launch in 2023, Nota AI has shown consistent revenue growth. Nota AI is a bootstrapped SaaS startup. Founded in 2023, Nota AI has grown to $330K in revenue without raising any venture capital or outside funding.",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI: Revenue, Competitors, Alternatives - growjo.com — Nota AI 's total funding is $42M. Nota AI has 103 Employees. (i) Nota AI grew their employee count by 10% last year. What Is Nota AI? Founded in 2015, Nota is a compressed AI solutions and software optimization platform business with a focus on the B2B and B2G markets.",
+    "url": "https://growjo.com/company/Nota_AI",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "• AI最適化分野でKOSDAQ初の上場企業を目指し、グローバル展開を加速",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "ソウル（韓国）、2025年7月30日 /PRNewswire/ -- AIモデルの最適化技術におけるリーディングカンパニーであるNota AIは本日、韓国取引所よりKOSDAQ上場に向けた予備承認を取得したことを発表しました",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AIは、2025年後半のIPO完了を目指しており、主幹事はMirae Asset Securitiesが務めます",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "2025年前半にIPO承認件数が大幅に減少し、規制当局の審査が一層厳格化する中で、この迅速な承認は特に注目に値します",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "「現在の厳格なIPO環境下における迅速な承認は、Nota AIが単なる有望なスタートアップにとどまらず、技術力と事業インパクトの両面で実績を持つ、世界的に認められた企業であることを示しています",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "「今回のIPOを通じて、AI最適化における新たなグローバルスタンダードを確立し、さまざまな産業へのAIの実用化を加速させることを目指します",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "IPOによる調達資金は、研究開発（R&D）の推進およびグローバル事業の拡大加速に充てられる予定です",
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "2024 revenue",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "to see revenue data from 2025, 2024 and more.",
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI Revenue 2025: $330K Est.",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI has not published its revenue. GetLatka estimates it at about $330K a year (November 2025).",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI has 3 employees (November 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Nota AI's revenue?",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Nota AI's revenue at about",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nota AI have?",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "のた｜note AIをどこまで活用できるか、日々試行錯誤しているいち利用者です。 いまはAIを相棒にブログ運営（Nota Tech Log）に挑戦中。 ClaudeやChatGPTと壁打ちした過程を、うまくいったこともコケたことも等身大で発信しています。",
+    "url": "https://note.com/nota_ai_nikki",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nota AI (@nota_ai) / X Nota AI showcased our work on the Cheonan–Asan AI City, bringing AI optimization to city-scale infrastructure through edge AI, on-device AI, and LLM-based reporting.",
+    "url": "https://x.com/nota_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota: AI Notes & Voice (@noteswithnota) / Posts / X May 22, 2026 · Nota: AI Notes & Voice (@noteswithnota) - Posts - Turn voice, scans, sketches, and text into notes with AI | X (formerly Twitter)",
+    "url": "https://x.com/noteswithnota",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI on X: \"Nota AI is joining #PyTorchDayKorea2026 on Nov ... Nota AI on X: \"Nota AI is joining #PyTorchDayKorea2026 on Nov 21! 🎤 Our Tech Lead Shinkook Choi will discuss PyTorch optimization across ExecuTorch backends. Explore Arm AI Model Optimizer, built on NetsPresso, at our booth. Join the EAP & grab exclusive stickers! 📍 AWS Korea | 12–6 PM\" / X 19 Nov 2026 05:59:51",
+    "url": "https://x.com/nota_ai/status/2123295165989466556",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI on X: \"The number of GPUs you actually need depends ... Oct 22, 2026 · Nota AI on X: \"The number of GPUs you actually need depends on how far the model can be optimized. Nota AI Server cuts the model’s memory footprint and optimizes serving.",
+    "url": "https://x.com/nota_ai/status/2113155467900018991",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nota AI - LinkedIn Founded in 2015, Nota AI is a compressed AI solutions and software optimization platform business with a focus on the B2B and B2G markets. Our mission is to accelerate and maximize the everyday...",
+    "url": "https://www.linkedin.com/company/notaai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI - LinkedIn Nota AI Software Development Redwood City, CA 213 followers Your AI Agent for browser based automation for modern teams and applications. About us",
+    "url": "https://www.linkedin.com/company/nota-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI - LinkedIn Founded in 2015, Nota AI is a compressed AI solutions and software optimization platform business with a focus on the B2B and B2G markets. Our mission is to accelerate and maximize the everyday...",
+    "url": "https://kr.linkedin.com/company/notaai",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI | LinkedIn Founded in 2015, Nota AI is a compressed AI solutions and software optimization platform business with a focus on the B2B and B2G markets. Our mission is to accelerate and maximize the everyday...",
+    "url": "https://de.linkedin.com/company/notaai",
+    "pass": 3
+   },
+   {
+    "quote": "Myungsu Chae - CEO, Nota AI (KOSDAQ listed) / AI Inference ... CEO, Nota AI (KOSDAQ listed) / AI Inference Optimization startup / Business in US, Korea, Germany, UAE and more. · CEO of Nota AI (AI inference optimization startup).",
+    "url": "https://kr.linkedin.com/in/mschae/en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nota AI | Gangnam District - Facebook채명수 - FacebookNota AI - Nota AI is all set and already ... - FacebookNota - Thank you for visiting the Nota AI® booth at #GTC24 ...nota-ai.fr - FacebookMeet Nota AI, the AI notepad built for people stuck in back ...Nota AI is thrilled to announce that... - Nota Incorporated 실행한 LLM을 업무에 활용하려면 무엇부터 해야 할까요? 이번 라이브에서는 Nota AI와 Lablup Inc.이 모델 최적화부터 에이전트 활용까지, AI P",
+    "url": "https://www.facebook.com/NotaAI/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota AI - Nota AI is all set and already ... - Facebook Oct 14, 2024 · 📣 Nota AI is all set and already buzzing at ENS 2024! Our booth at Hall 1, Booth #14 (H1-F20), is alive with activity as visitors explore our cutting-edge VLM solutions and advanced Generative AI technology. Don’t miss out—come experience it for yourself!",
+    "url": "https://www.facebook.com/NotaAI/posts/-nota-ai-is-all-set-and-already-buzzing-at-ens-2024-our-booth-at-hall-1-booth-14/1040393567882033/",
+    "pass": 3
+   },
+   {
+    "quote": "Nota - Thank you for visiting the Nota AI® booth at #GTC24 ... Mar 21, 2024 · Nota - Thank you for visiting the Nota AI® booth at #GTC24! We want to extend a huge shout-out to everyone who stopped by our booth. 🙌 We're thrilled to have had the opportunity to showcase our AI optimization technology and VLM (Vision Language Model) demo.",
+    "url": "https://www.facebook.com/NotaAI/photos/thank-you-for-visiting-the-nota-ai-booth-at-gtc24-we-want-to-extend-a-huge-shout/908156384439086/",
+    "pass": 3
+   },
+   {
+    "quote": "nota-ai.fr - Facebook Jun 27, 2026 · nota-ai.fr. 9,872 followers. Scannez. C'est corrigé. https:// nota-ai.fr La correction d'essais français par intelligence artificielle — notes,...",
+    "url": "https://www.facebook.com/notaai.fr/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nota.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-industrialsafety",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-surveillance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-its",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-dms-fr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/ai-solutions-notavisionagent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nota.ai/aboutus",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/61af5d2d7a632327e6590167/18b5baf1-d4c0-4379-b6c8-798abf2fb739/partners_arm.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/61af5d2d7a632327e6590167/852294d6-5d0f-47b3-8dad-8b93b2280f4c/partners_Everocus.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/61af5d2d7a632327e6590167/dd783095-5863-4b50-80a0-4a022853b099/partners_Mircrosoft.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/61af5d2d7a632327e6590167/6dbb54a3-cf9e-4bee-9681-77ff7b64c920/partners_NVIDIA.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://generative-ai.co.jp/usecase/ai-startup-usecase-nota-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.notta.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.notta.ai/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nokia.com/ja_jp/about-us/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/notaai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heynota.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiformanufacturing.org/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiformanufacturing.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/nota/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/trynota.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/nota.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nota/__gvgRE0we6GwDmCHj28otqXoF-pOl7AEPWDcaKYJtiJE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/nota_ai_nikki",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nota_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/noteswithnota",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nota_ai/status/2123295165989466556",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nota_ai/status/2113155467900018991",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/notaai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nota-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/company/notaai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/notaai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NotaAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NotaAI/posts/-nota-ai-is-all-set-and-already-buzzing-at-ens-2024-our-booth-at-hall-1-booth-14/1040393567882033/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NotaAI/photos/thank-you-for-visiting-the-nota-ai-booth-at-gtc24-we-want-to-extend-a-huge-shout/908156384439086/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/notaai.fr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/mschae/en",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nota AI 日本 導入",
+   "results": [
+    "https://generative-ai.co.jp/usecase/ai-startup-usecase-nota-ai/",
+    "https://digeek.co.jp/blogs/nota-ai-nva-intel-gpu/",
+    "https://www.nota.ai/",
+    "https://www.notta.ai/",
+    "https://note.com/ai_labo26/n/nb6bdbf2c36a2",
+    "https://www.notta.ai/hardware/memo",
+    "https://www.notta.ai/cases"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://shop.notta.ai/ja-jp",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI Japan",
+   "results": [
+    "https://jp.linkedin.com/company/notaai",
+    "https://www.prnewswire.com/jp/news-releases/nota-aiaikosdaq-302516012.html",
+    "https://www.nota.ai/aboutus",
+    "https://www.nota.ai/",
+    "https://www.notta.ai/",
+    "https://nota.construction/",
+    "https://www.notta.ai/hardware/memo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI manufacturing customer case study",
+   "results": [
+    "https://www.nota.ai/",
+    "https://www.heynota.com/case-studies",
+    "https://aiformanufacturing.org/case-studies",
+    "https://aiformanufacturing.org/",
+    "https://artificial-intelligence-wiki.com/industry-ai/manufacturing-and-industrial-automation/ai-manufacturing-case-studies/",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://www.cbinsights.com/company/nota/customers"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI white label OR reseller OR partner program",
+   "results": [
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.n-able.com/partnerships/reseller-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/nota/financials",
+    "https://getlatka.com/companies/trynota.ai",
+    "https://getlatka.com/companies/nota.ai",
+    "https://tracxn.com/d/companies/nota/__gvgRE0we6GwDmCHj28otqXoF-pOl7AEPWDcaKYJtiJE",
+    "https://growjo.com/company/Nota_AI",
+    "https://www.cbinsights.com/company/nota",
+    "https://www.crunchbase.com/organization/nota-inc/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nota AI",
+   "results": [
+    "https://note.com/nota_ai_nikki",
+    "https://note.com/",
+    "https://note.com/ai_mitsukaru/n/n8698d1c5ac27",
+    "https://tales.note.com/",
+    "https://note.com/dapper_poppy7392/n/nba4e329d09bf",
+    "https://note.com/powertravelers/n/n23d91ea6bc2e",
+    "https://note.com/powertravelers/n/naa33d338bcb7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nota AI",
+   "results": [
+    "https://x.com/nota_ai",
+    "https://x.com/noteswithnota",
+    "https://x.com/nota_ai/status/2123295165989466556",
+    "https://x.com/nota_ai/status/2113155467900018991",
+    "https://x.com/nota_ai/status/2094707440235471132",
+    "https://x.com/nota_md",
+    "https://x.com/nota_ai/status/2107659562547597766"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nota AI",
+   "results": [
+    "https://www.linkedin.com/company/notaai",
+    "https://www.linkedin.com/company/nota-ai",
+    "https://kr.linkedin.com/company/notaai",
+    "https://de.linkedin.com/company/notaai",
+    "https://kr.linkedin.com/in/ktho22",
+    "https://br.linkedin.com/company/anotaaibots",
+    "https://in.linkedin.com/posts/myungsu-chae-8a017786_nota-ai-co-works-with-t-labs-for-3d-contents-activity-7026912006360236034-Xayo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nota AI",
+   "results": [
+    "https://www.facebook.com/NotaAI/",
+    "https://www.facebook.com/NotaAI/posts/-nota-ai-is-all-set-and-already-buzzing-at-ens-2024-our-booth-at-hall-1-booth-14/1040393567882033/",
+    "https://www.facebook.com/NotaAI/photos/thank-you-for-visiting-the-nota-ai-booth-at-gtc24-we-want-to-extend-a-huge-shout/908156384439086/",
+    "https://www.facebook.com/notaai.fr/",
+    "https://www.facebook.com/wavespace.agency/videos/meet-nota-ai-the-ai-notepad-built-for-people-stuck-in-back-to-back-meetings-no-m/1481156413642714/",
+    "https://www.facebook.com/NotaAI/posts/nota-ai-is-thrilled-to-announce-that-two-of-nota-ais-papers-were-presented-at-th/963469955574395/",
+    "https://www.facebook.com/mschae89/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nota.ai/aboutus",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kr.linkedin.com/in/mschae/en",
+    "https://newfor.jp/founders/nota/ceo/",
+    "https://www.nota.ai/",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nota AI X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,658 @@
+{
+ "name": "株式会社ミツヤ",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:21:10.343767+00:00",
+ "official_url": "http://www.kk-mitsuya.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "染色加工、炭素繊維複合材料製造、製品販売、織布",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容/繊維製品の製造・販売、輸出入",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "アイスクリーム、乳製品の製造販売",
+    "url": "https://www.mitsuya.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品やサービス、施工に関するお問合せは、こちらからお願いいたします",
+    "url": "https://mitsuya-mtec-co-jp.prm-ssl.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "染色加工、炭素繊維複合材料製造、製品販売、織布",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "薄層化した炭素繊維複合シート（プリプレグシート）を開発",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "福井県・IHIグループ・㈱ミツヤが共同で、「先端技術実証・評価設備整備費等補助金事業」に採択され、炭素繊維複合材料を用いた航空機のジェットエンジン部品の開発に着手",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "米国連邦航空局（FAA）より型式承認されたエアバス社「A320neo」用エンジン「PW1100G-JM」の構造案内翼に当社が製造する炭素繊維複合材料基材（薄層プリプレグシート）が採用される",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "福井県工業技術センターが開発した炭素繊維複合材料技術の橋渡しによる地場産業の航空機分野進出の功績が認められ、第13回産学官連携功労者表彰にて科学技術政策担当大臣賞を受賞",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "「航空機エンジン部材用複合材料の品質向上」をテーマとして、国の「ものづくり・商業・サービス革新補助金事業」に当社の炭素繊維強化複合材料事業が採択される",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "「ふくい独自の繊維加工技術を応用した航空機エンジン部材用炭素繊維複合材料の開発」により第14回福井県科学学術大賞を受賞",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省より当社が手掛ける炭素繊維複合材料（熱可塑性薄層プリプレグシート）が評価され、世界市場のニッチ分野で優良な実績を挙げている企業として「2020年版グローバルニッチトップ企業100選」に選定される",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業時から現在に至るまで、私たちは長年培ってきた繊維加工の技術をベースに、一般アパレルだけでなく、医療・自動車・航空機部品などの産業資材を含めた幅広い分野に進出しています",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "福井県・IHIグループ・㈱ミツヤが共同で、「先端技術実証・評価設備整備費等補助金事業」に採択され、炭素繊維複合材料を用いた航空機のジェットエンジン部品の開発に着手",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "米国連邦航空局（FAA）より型式承認されたエアバス社「A320neo」用エンジン「PW1100G-JM」の構造案内翼に当社が製造する炭素繊維複合材料基材（薄層プリプレグシート）が採用される",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "福井県工業技術センターが開発した炭素繊維複合材料技術の橋渡しによる地場産業の航空機分野進出の功績が認められ、第13回産学官連携功労者表彰にて科学技術政策担当大臣賞を受賞",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "「航空機エンジン部材用複合材料の品質向上」をテーマとして、国の「ものづくり・商業・サービス革新補助金事業」に当社の炭素繊維強化複合材料事業が採択される",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "「ふくい独自の繊維加工技術を応用した航空機エンジン部材用炭素繊維複合材料の開発」により第14回福井県科学学術大賞を受賞",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の一貫...会社概要│心斎橋ミツヤ - mitsuya.co.jp会社概要 - company｜株式会社ミツヤ事業内容 - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の一貫...会社紹介 - ミツヤ | ミツヤ - mitsuya-mitsuya.com — 会社概要 プラスの技術が ひろがる未来へ 創業時から現在に至るまで、私たちは長年培ってきた繊維加工の技術をベースに、一般アパレルだけでなく、医療・自動車・航空機部品などの産業資材を含めた幅広い分野に進出しています。 関西発の「アンミツ」のミツヤ、「軽食喫茶」という業態の開発、 関西発のセルフ式のカフェ業態の展開…。 創業以来、心斎橋ミツヤは、お客様のニーズと時代の変遷とともに、 業界のパイオニアとして歩み続けて参りました。 Apr 8, 1992 · 〒932-0",
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要│心斎橋ミツヤ - mitsuya.co.jp — 関西発の「アンミツ」のミツヤ、「軽食喫茶」という業態の開発、 関西発のセルフ式のカフェ業態の展開…。 創業以来、心斎橋ミツヤは、お客様のニーズと時代の変遷とともに、 業界のパイオニアとして歩み続けて参りました。",
+    "url": "https://www.mitsuya.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - company｜株式会社ミツヤ事業内容 - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の一貫...会社紹介 - ミツヤ | ミツヤ - mitsuya-mitsuya.com — Apr 8, 1992 · 〒932-0135 富山県小矢部市藤森5025番地 TEL： 0766-69-1100 FAX： 0766-69-7750 会社概要 保有設備 製品事例 新着情報 採用情報 アクセス お問い合わせ 株式会社ミツヤ 〒910-0108 福井県福井市山室町69-1 TEL： 0776-55-1055 (代) FAX：0776-55-1620 お問い合わせはこちら 【ミツヤ】について紹介します。 太陽光発電工事・蓄電池工事を手がける当社では、社員一人ひとりが仕事に真摯に向き合う姿勢を持って、関わるすべての人との信頼関係を大切に業務に取り組んでいます。",
+    "url": "http://www.kk-mitsuya.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の一貫... — 株式会社ミツヤ 〒910-0108 福井県福井市山室町69-1 TEL： 0776-55-1055 (代) FAX：0776-55-1620 お問い合わせはこちら",
+    "url": "http://www.e-mitsuya.jp/jigyou/",
+    "pass": 3
+   },
+   {
+    "quote": "会社紹介 - ミツヤ | ミツヤ - mitsuya-mitsuya.com — 【ミツヤ】について紹介します。 太陽光発電工事・蓄電池工事を手がける当社では、社員一人ひとりが仕事に真摯に向き合う姿勢を持って、関わるすべての人との信頼関係を大切に業務に取り組んでいます。",
+    "url": "https://mitsuya-mitsuya.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の... — この度は、株式会社ミツヤのホームページにご訪問頂きまして、誠にありがとうございます。 お問い合わせは下記の方法にてお受付いたしております。 お電話でのお問い合わせ TEL 0776-55-1055 (代) FAXでのお問い合わせ FAX 0776-55-1620 メールでのお問い合わせ",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ミツヤ — ミツヤお客様相談室 0120-474-138 受付時間 9:00〜17:00 （土日祝日、年末年始および弊社指定の休業日を除く）",
+    "url": "https://www.mitsuya-web.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社ミツヤ — 電話番号 ※半角入力 FAX ※半角入力 メールアドレス ※ ※半角入力 お問合せ内容 ※",
+    "url": "https://mitsuya-mtec-co-jp.prm-ssl.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ│心斎橋ミツヤ - mitsuya.co.jp — 私達と一緒に「ミツヤ」で働きませんか？ 株式会社 心斎橋ミツヤでは各店舗で正社員・アルバイトの採用を行っております。 心斎橋ミツヤをはじめとした様々な飲食店で 私達と一緒にお客様が心から喜んでいただけるサービスをご提供しましょう。",
+    "url": "https://www.mitsuya.co.jp/etc/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ – 株式会社ミツヤお問い合わせ | 株式会社ミツヤ電器製作所お問い合わせ - contact｜株式会社ミツヤ — お名前 * メールアドレス * タイトル * メッセージ * 1 + 6 = ?Please prove that you are human by solving the equation * 以下項目にご記入いただき送信してください。折り返し担当よりご連絡いたします。 お急ぎの方はお電話にてご連絡 ... お問い合わせは24時間お受けしておりますが、 回答は当社営業時間内での返信とさせていただきます。 お問い合わせの内容により、回答までにお時間をいただく場合がございますので、予めご了承下さい。",
+    "url": "http://mitsuya-kurashiki.com/お問合せ/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社ミツヤ | 織物・編物等の製織から染色仕上の一貫加工",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは下記の方法にてお受付いたしております",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話でのお問い合わせ TEL 0776-55-1055(代)",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "FAXでのお問い合わせ FAX 0776-55-1620",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "下記のお問い合わせフォームに必要事項をご入力の上、送信してください",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "特にスマートフォンなどからのお問い合わせを頂く際に、迷惑メールの設定により、弊社からのメールでのご回答が届かない場合がございます",
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ミツヤ｜note ミツヤ 主に就活、転職、公務員試験、キャリアのことなど、自分の体験談と今後について独断と偏見を交えながら文章を書いてます。 偉そうなことをたくさん書きますがまだまだ発展途上の20代です。 ぜひ気軽に読んでいってください。",
+    "url": "https://note.com/quirky_rue7222",
+    "pass": 3
+   },
+   {
+    "quote": "京橋で「伝説のミツヤライス」ジャンボをシェア｜心斎橋ミツヤ京阪モ... Oct 11, 2026 · ミツヤってどんなお店？ 調べたところ、ミツヤは1943年（昭和18年）に、大阪市福島区の甘味喫茶として始まったお店だそうです。 その後、心斎橋に「心斎橋ミツヤ」を開き、今では大阪や兵庫を中心に、約30店まで広がっています。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "伝説のミツヤライス (心斎橋ミツヤ)｜スパイス Aug 21, 2026 · 知らん間に完食 写真からもわかるように、ソースがもったいないのでカツで名残惜しく拭き取りながら食べた 普段は主役になり得るカツがソース収集要員になってしまう程の激強メンツで構成されたミツヤライス、非常に美味しゅうございました",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "ミツヤの記事一覧｜note（ノート） ミツヤさんの記事一覧です。 主に就活、転職、公務員試験、キャリア形成について自分の体験談をもとに独断と偏見で記事を書いてます。 とくに公務員試験は独学で上位合格することができたので、勉強方法や感想など、参考にしていただける点があるかもしれません。ぜひ気軽に読んでいっ ...",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【キャリア】自分の「得意な苦労」と「苦手な苦労」",
+    "url": "https://note.com/quirky_rue7222",
+    "pass": 3
+   },
+   {
+    "quote": "【キャリア】新卒入社した大手企業をすぐ辞めようと思ったときの話",
+    "url": "https://note.com/quirky_rue7222",
+    "pass": 3
+   },
+   {
+    "quote": "【雑談】公務員を辞める記事が多いと思った話",
+    "url": "https://note.com/quirky_rue7222",
+    "pass": 3
+   },
+   {
+    "quote": "独学で公務員試験合格｜試験勉強を振り返っての反省",
+    "url": "https://note.com/quirky_rue7222",
+    "pass": 3
+   },
+   {
+    "quote": "京橋で「伝説のミツヤライス」ジャンボをシェア｜心斎橋ミツヤ京阪モール店のランチ｜もぐラボ",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "京橋で「伝説のミツヤライス」ジャンボをシェア｜心斎橋ミツヤ京阪モール店のランチ",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "先日のランチは、京橋の京阪モールにある「心斎橋ミツヤ 京阪モール店」へ行ってきました。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "調べたところ、ミツヤは1943年（昭和18年）に、大阪市福島区の甘味喫茶として始まったお店だそうです。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "その後、心斎橋に「心斎橋ミツヤ」を開き、今では大阪や兵庫を中心に、約30店まで広がっています。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "あんみつや鉄板スパゲティなど、昔から親しまれてきたメニューがあり、喫茶と洋食の両方を楽しめるのが特徴です。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "親子三代で通う人もいる、地元に愛されてきたお店だと紹介されていました。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "店先には、秋らしい飾りと、パフェのサンプルが並んでいました。",
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "pass": 3
+   },
+   {
+    "quote": "伝説のミツヤライス (心斎橋ミツヤ)｜スパイス",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "金曜夜に冷蔵庫に何もない状態で家を出たので、帰りに三番街でご飯を食べることにした",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "前にやってた謎解きについてたクーポンで割引になるらしいので心斎橋ミツヤへ",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "前に2、3組待ってたが10分もせず順番が回ってきた、素晴らしい",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "モバイルオーダーらしいのでQR読み取って即注文",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "初見、ちょっととんでもないものを頼んでしまったなという後悔ととてつもない期待",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "左手から鮮やかな赤色トマトソースの海とチキンライス、その上にオムとトンカツ",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "知らん間にライスがスパゲッティに代わっていて、奥深そうな色のミートソースが右に広がる",
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "pass": 3
+   },
+   {
+    "quote": "【キャリア】自分の「得意な苦労」と「苦手な苦労」",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "【キャリア】新卒入社した大手企業をすぐ辞めようと思ったときの話",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "【雑談】公務員を辞める記事が多いと思った話",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "独学で公務員試験合格｜試験勉強を振り返っての反省",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "留学｜留学に行けば英語は話せるようになるのか",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "【雑談】人間はCPUよりもバッテリーの差が大きいかもという話",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "【雑談】本当に人生の夏休みがやってきたという話",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   },
+   {
+    "quote": "【雑談】大学生は入社までにタイピング練習した方がいいという話",
+    "url": "https://note.com/quirky_rue7222/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "みつこ@株式会社ミツヤ広報 (@mitsuya_mitsuko) / X 今朝の品川区の天気は晴れ☀ 11月もよろしくお願いいたします☺ 本日のおやつにはミツヤさんのイカリ豆を持って参りました。 そら豆好きとしては見逃せなく……！！ まだ出会ってないそら豆があることがうれしいです🎶 #企業公式が地元の天気を言い合う",
+    "url": "https://x.com/mitsuya_mitsuko",
+    "pass": 3
+   },
+   {
+    "quote": "ミツヤ (@mituya86) / X ミツヤ @mituya86 Sep 13 特殊形状のレバーにあまり興味はなかったんだけど、これはちょっと試してみたくなった…今度対戦会でおみさんに会えたら相談してみようかな",
+    "url": "https://x.com/mituya86",
+    "pass": 3
+   },
+   {
+    "quote": "ミツヤ 優@BOOTH 通販 (@mitssu) / X 4 14 591 ミツヤ 優@BOOTH🍊🌟通販 @mitssu 13h リョーガくんってスペイン生まれアメリカ育ち、悪そなやつはだいたい友達🤜🏻🫷🏻 って感じなのに和装がいーーーーーっちばんにあうの、ﾊｲﾊｲｴﾛｽｴﾛｽ",
+    "url": "https://x.com/mitssu",
+    "pass": 3
+   },
+   {
+    "quote": "ミツヤ (@mitsuyakun0602) / X ミツヤ @mitsuyakun0602 Oct 29 オデットの聖遺物厳選率ダメそのままで攻撃800盛る必要あると思ってたけど戦闘時のバフ込みの数値らしくて横転 余裕で超えてたわ",
+    "url": "https://x.com/mitsuyakun0602",
+    "pass": 3
+   },
+   {
+    "quote": "みつこ@株式会社ミツヤ広報 on X: \"毎月ミツヤから送り付けられるナッ... Sep 27, 2026 · #第9期ミツヤ公式アンバサダー希望 毎月ナッツが送られてくるなんて幸せすぎます😊 主人も私もナッツが大好きです 晩酌のお供に、小腹が空いた時につまんで食べることが多いです😌 ミツヤ様のアンバサダーに1度でもなれたらいいなと憧れてたので ...",
+    "url": "https://x.com/mitsuya_mitsuko/status/2099393120802898357",
+    "pass": 3
+   },
+   {
+    "quote": "みつこ@株式会社ミツヤ広報 on X: \"土曜日の朝に失礼します～ ♀️ 今... Mar 28, 2026 · 土曜日の朝に失礼します～🙇♀️ 今日3月28日は「ナッツのミツヤの日」 という事でこっそりプレゼントキャンペーンします🤫 抽選で38名様に私みつこ推しの6商品を各1袋プレゼント🎁 応募方法は 1⃣ @mitsuya_mitsuko をフォロー 2⃣この投稿をいいね ※全く ...",
+    "url": "https://x.com/mitsuya_mitsuko/status/2037650879407329692",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ミツヤ - FacebookミツヤEtsuji | Hamamatsu-shi Shizuoka - FacebookFacebook - log in or sign upLog Into Facebook株式会社ミツヤ - Facebook株式会社ミツヤ | Sapporo-shi Hokkaido - FacebookFacebook Aug 2, 2021 · 株式会社ミツヤ added 2 new photos from April 1, 2020. 【つぶ餅ピー】 うまかマンシリーズにつぶ餅ピーが仲間入り！ サクサク醤油風味の小粒なあられとバターピーの組み 合わせ。 #ミツヤETSUJI #営業のお知らせ #通常営業時間11:00〜18:30 #夏物こっそりセール中 #となりに駐車場あります [6月の営業のお知らせ] 5日 (木) 6日（金）お休みいたします。 7日（土",
+    "url": "https://www.facebook.com/mitsuyagroup/",
+    "pass": 3
+   },
+   {
+    "quote": "ミツヤEtsuji | Hamamatsu-shi Shizuoka - FacebookFacebook - log in or sign upLog Into Facebook株式会社ミツヤ - Facebook株式会社ミツヤ | Sapporo-shi Hokkaido - FacebookFacebook #ミツヤETSUJI #営業のお知らせ #通常営業時間11:00〜18:30 #夏物こっそりセール中 #となりに駐車場あります [6月の営業のお知らせ] 5日 (木) 6日（金）お休みいたします。 7日（土） 11:00〜16:00まで営業してます。 11日 (水)16時頃からの営業となります。 Connect with friends and the world around you on Facebook. Log into Facebook to start sharing",
+    "url": "https://www.facebook.com/328etsuji/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kk-mitsuya.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.marketplace.meviy.misumi-ec.com/info/ja/tips/prototype004_resin-casting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mytc.co.jp/products/precision-metal-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-mitsuya.jp/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuya.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-mitsuya.jp/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuya-web.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsuya-mtec-co-jp.prm-ssl.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/quirky_rue7222",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/quirky_rue7222/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mitsuya_mitsuko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mituya86",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mitssu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mitsuyakun0602",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mitsuyagroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/328etsuji/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mitsuya_mitsuko/status/2099393120802898357",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mitsuya_mitsuko/status/2037650879407329692",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ミツヤ 取扱製品 試作 小ロット",
+   "results": [
+    "https://jp.marketplace.meviy.misumi-ec.com/info/ja/tips/prototype004_resin-casting/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://mytc.co.jp/products/precision-metal-processing/",
+    "https://mixercoltd.com/production-system/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミツヤ 会社概要 事業内容",
+   "results": [
+    "http://www.e-mitsuya.jp/outline/",
+    "https://www.mitsuya.co.jp/company/",
+    "http://www.kk-mitsuya.com/company.html",
+    "http://www.e-mitsuya.jp/jigyou/",
+    "https://mitsuya-mitsuya.com/about/",
+    "https://www.mitsuya-web.co.jp/company/info.html",
+    "https://www.mitsuya-web.co.jp/company/business.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミツヤ お問い合わせ メール",
+   "results": [
+    "http://www.e-mitsuya.jp/otoiawase/",
+    "https://www.mitsuya-web.co.jp/contact/",
+    "https://mitsuya-mtec-co-jp.prm-ssl.jp/contact.html",
+    "https://www.mitsuya.co.jp/etc/contact.php",
+    "http://mitsuya-kurashiki.com/お問合せ/",
+    "http://www.kk-mitsuya.com/contact.html",
+    "https://www.nobel-mituya.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ミツヤ",
+   "results": [
+    "https://note.com/quirky_rue7222",
+    "https://note.com/joyful_echium583/n/nd07bea92e8cf",
+    "https://note.com/pommes_from_jp/n/n86c5493bff5b",
+    "https://note.com/quirky_rue7222/all",
+    "https://note.com/cactus_saboten/n/n8d50247ad1b5",
+    "https://note.com/mitsuya_yokohama/all",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ミツヤ",
+   "results": [
+    "https://x.com/mitsuya_mitsuko",
+    "https://x.com/mituya86",
+    "https://x.com/mitssu",
+    "https://x.com/mitsuyakun0602",
+    "https://x.com/mtya_cider",
+    "https://x.com/mitsuya_mitsuko/status/2036951875749384326",
+    "https://x.com/mitsuya_mitsuko/status/2068841773510885432"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ミツヤ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ミツヤ",
+   "results": [
+    "https://www.facebook.com/mitsuyagroup/",
+    "https://www.facebook.com/328etsuji/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/mitsuya.mtec/",
+    "https://www.facebook.com/p/株式会社ミツヤ-61557403780206/",
+    "https://www.facebook.com/toyonakamitsuya/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミツヤ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message.html",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミツヤ X 投稿",
+   "results": [
+    "https://x.com/mitsuya_mitsuko/status/2099393120802898357",
+    "https://x.com/mitsuya_mitsuko/status/2037650879407329692",
+    "https://www.mitsuya-web.co.jp/8.html",
+    "https://www.mitsuya-web.co.jp/twitter/",
+    "https://x.com/mitsuyamail",
+    "https://x.com/mitsuya_mitsuko/status/1947421830337151385",
+    "https://x.com/mitsuya_710/status/2127706846328999955"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）"
+ }
+}

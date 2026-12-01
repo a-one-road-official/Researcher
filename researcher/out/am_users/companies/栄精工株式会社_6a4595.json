@@ -1,0 +1,607 @@
+{
+ "name": "栄精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:24:37.597480+00:00",
+ "official_url": "http://www.sakae-seiko.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒474-0001 愛知県大府市北崎町井田121-2 TEL： 0562-46-7766 （代） FAX： 0562-46-7511",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "森田 浩太郎",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "取締役副社長",
+    "value": "竹谷 健二",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場長",
+    "value": "興梠 良徳",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "男子33名　女子7名",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "プレス順送金型 プレス部品 モールド金型部品 設備部品",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "旭精機株式会社 オイレス工業株式会社 株式会社デンソー DENSO MANUFACTURING MICHIGAN,INC Michigan Automotive Compressor,Inc DENSO MANUFACTURING CANADA,INC DENSO MANUFACTURING CZECH s.r.o DENSO MANUFACTURING UK LTD DENSO THERMAL SYSTEM S.P.A 台湾 DENSO 有限公司 株式会社デンソープレステック 株式会社ティラド 株式会社TF-METAL 豊通テック株式会社 豊田バンモップス株式会社 名古屋特殊鋼株式会社",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "1950年創業以来、長年にわたり順送プレス金型及び部品加工の製造にいたるまで確かな技術と経験で付加価値の高い製品づくりに邁進してまいりました",
+    "url": "http://www.sakae-seiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に寄り添った製品とサービスを提供し続け、",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "こだわりをもった独自の製品・サービスを提供し続けます",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "職人により１つ１つ手作業でブランク品（製品）に対して追加の加工を行います",
+    "url": "https://hakuei-seiko.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "LEDや電子機器を使った製品の開発、製造をする",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "積極的な設備投資を継続し、多品種にわたり超特急（超短納期対応）に特化することで、信頼性の高い企業として評価を頂き、着実な発展を続けています",
+    "url": "http://www.sakae-seiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種の金属加工を超短納期受注できる環境を整えてきました",
+    "url": "http://www.sakae-seiko.com/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料取り、加工、仕上げ、表面処理の受注から納品までスピード感をもって取り組み、社内設備の投資、多能工の人材育成、各協力メーカーとの連携、小回りの効く小規模だからこそできる特急受注への特化により多品種の短納期へのこだわりを持って取り組み、競争優位を築いてきました",
+    "url": "http://www.sakae-seiko.com/parts.html",
+    "pass": 1
+   },
+   {
+    "quote": "保有台数は30台ありますので多品種少量も1品種大量も対応可能です",
+    "url": "https://hakuei-seiko.com/service/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "1950年創業以来、長年にわたり順送プレス金型及び部品加工の製造にいたるまで確かな技術と経験で付加価値の高い製品づくりに邁進してまいりました",
+    "url": "http://www.sakae-seiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では樹脂、プレス等、各種金型の設計製作から金型部品の加工までを承ります",
+    "url": "http://www.sakae-seiko.com/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "研磨屋の作る精密金型を是非一度お試しください",
+    "url": "http://www.sakae-seiko.com/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "栄精工株式会社では各種金型、精密機械部品、各種精密治具など精密加工分野を通して社会に貢献しております",
+    "url": "http://www.sakae-seiko.com/case.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型紹介 -Mold introduction-",
+    "url": "http://www.sakae-seiko.com/case.html",
+    "pass": 1
+   },
+   {
+    "quote": "群馬県太田地区の精密金型メーカーとして、約半世紀に亘り、さまざまな製造業を支えてまいりました",
+    "url": "https://www.sakae-sk.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "3年生にはロボットを作る機会が増え、子どもの頃の夢だった",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "研究室では、ロボットと人間のコミュニケーションの研究をし、今の私自身を形作る経験になっています",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SAKAE SEIKO VIETNAM 設立",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "SAKAE SEIKO INTERNATIONAL AMERICA,INC. 設立",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "165 Avenue 3, Phuoc Binh Ward District HCM Vietnam",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Lot C3.1, Road D1, Dong An2 Industrial Park, Hoa Phu Ward, Thu Dau Mot City, Binh Duong, Vietnam",
+    "url": "http://www.sakae-seiko.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.sakae-sk.com/about_us",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社では樹脂、プレス等、各種金型の設計製作から金型部品の加工までを承ります",
+    "url": "http://www.sakae-seiko.com/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質も鉄、ステンレス、真鍮、銅など様々な鋼材に対応し、外径切削、穴加工、ネジ加工、フライス加工、ローレット加工など対応可能です",
+    "url": "https://hakuei-seiko.com/service/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "栄精工株式会社 — 革新的な 超短納期対応 1950年創業以来、長年にわたり順送プレス金型及び部品加工の製造にいたるまで確かな技術と経験で付加価値の高い製品づくりに邁進してまいりました。",
+    "url": "http://www.sakae-seiko.com/",
+    "pass": 3
+   },
+   {
+    "quote": "栄精工株式会社 — Japanese English 栄精工株式会社では各種金型、精密機械部品、各種精密治具など精密加工分野を通して社会に貢献しております。 栄精工株式会社 ひたむきに… そしてまっすぐに -solution with SAKAE SEIKO-",
+    "url": "http://www.sakae-seiko.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜有限会社栄精工 - sakae-sk.com白栄精工株式会社事業内容 - 白栄精工株式会社栄精工株式会社 - 自動車・乗り物業界の会社の企業情報 | Baseconnect共栄精工株式会社（公式ホームページ） — ABOUT US 会社案内 群馬県太田地区の精密金型メーカーとして、約半世紀に亘り、さまざまな製造業を支えてまいりました。 これからも地域の皆様とともに新しい時代への挑戦を続けてまいります。 Jul 6, 2026 · 高橋金属株式会社 非鉄金属事業と鋼板事業を核とした 金属総合コンサルティング業 〒501-6123 岐阜県岐阜市柳津町 流通センター1丁目12-4 株式会社チューブ製作所 配管などの切削・パイプ曲げ・ロウ付け部門 〒501-2602 岐阜県関市武芸川町 小知野350番地1 ISO14001 白栄精工では、環境に影響を与える要素を洗い出し、私たちの大切な環",
+    "url": "https://www.sakae-sk.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 白栄精工株式会社 — ISO14001 白栄精工では、環境に影響を与える要素を洗い出し、私たちの大切な環境を守っていくという目標に向け、たゆまぬ努力を行ってまいります。 当社では独自の指標で社内認定制度を設けています。 徹底した管理体制で、高品質商品をお届けします！",
+    "url": "https://hakuei-seiko.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "栄精工株式会社 - 自動車・乗り物業界の会社の企業情報 | Baseconnect — 栄精工株式会社の企業情報ページ。自動車・乗り物業界の会社・従業員数32名。事業内容・役員・連絡先をBaseconnectで確認 ...",
+    "url": "https://baseconnect.in/companies/7322bf65-5e3b-4e23-8664-917f4fc76ff9",
+    "pass": 3
+   },
+   {
+    "quote": "共栄精工株式会社（公式ホームページ） — Apr 27, 2026 · 共栄精工は、これらの要望に応えるべく高い技術力と新しい提案力を持ち、大きなメリットを提供いたします。 新たなプロジェクトには、共栄精工の高度な技術力をご検討ください。",
+    "url": "https://www.kyoei-seiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜栄精工株式会社 — なお、お返事をお送りするのに数日かかる場合がご座いますがご了承ください。 後日、担当者よりお返事いたします。 数日経っても返信がない場合は、エラーでメールが届いていない可能性がありますので、お手数ですがお電話にてご連絡ください。",
+    "url": "http://www.sakae-seiko.com/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ（エラー）｜栄精工株式会社 — 会社沿革 アクセス 海外拠点 業務内容 事業紹介 金型事業 部品事業 施工事例 金型紹介 部品紹介 設備紹介 お問い合わせ よくある質問 求人募集 個人情報保護について サイトマップ リンク 栄精工株式会社 〒474-0001 愛知県大府市北崎町井田121-2 TEL： 0562-46-7766 ...",
+    "url": "http://www.sakae-seiko.com/formmail/postmail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜有限会社栄精工 - sakae-sk.com — お急ぎの場合や、受付メールが届かない、当社より返信がないなどの送受信トラブルの可能性が考えられる場合は、お手数ですが、お電話にてご連絡をお願いいたします。 ※お電話等の お問い合わせ先はこちら",
+    "url": "https://www.sakae-sk.com/contact_us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 白栄精工株式会社 — 〒457-0821 愛知県名古屋市南区弥次ヱ町4-66 TEL：052-613-2831 お知らせ 事業内容 会社概要 採用情報 お問い合わせ プライバシーポリシー ©︎HAKUEI SEIKO 2025",
+    "url": "https://hakuei-seiko.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは、下記フォームよりお送りください",
+    "url": "https://www.sakae-sk.com/contact_us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によって、返信にお時間をいただく場合がございますので、予めご了承ください",
+    "url": "https://www.sakae-sk.com/contact_us/",
+    "pass": 3
+   },
+   {
+    "quote": "お急ぎの場合や、受付メールが届かない、当社より返信がないなどの送受信トラブルの可能性が考えられる場合は、お手数ですが、お電話にてご連絡をお願いいたします",
+    "url": "https://www.sakae-sk.com/contact_us/",
+    "pass": 3
+   },
+   {
+    "quote": "②内容：本名と連絡先（メールアドレスと電話番号）（＊個人情報を番組内で読み上げる等、情報公開は一切ありませんのでご安心ください",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "会社紹介（ありのまま その11） ｜共栄精工株式会社 Jun 18, 2026 · 大阪府柏原市のものづくり企業、共栄精工株式会社です。 冷間リングローリングマシンをはじめ、世界に一台の専用機をつくっています。 このnoteでは、工場の日常や社員のこと、仕事のリアルを発信中。 毎週木曜日更新。 https://www.kyoei-seiko.co.jp/",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "共栄精工株式会社｜note 共栄精工株式会社 大阪府柏原市のものづくり企業、共栄精工株式会社です。 冷間リングローリングマシンをはじめ、世界に一台の専用機をつくっています。 このnoteでは、工場の日常や社員のこと、仕事のリアルを発信中。 毎週木曜日更新。",
+    "url": "https://note.com/kyoei_seiko",
+    "pass": 3
+   },
+   {
+    "quote": "栃木のテクノロジーを牽引するビジネスをつくりたい｜ミヤラジ起業塾2... Feb 2, 2021 · 協栄精工株式会社 篠原淳さん 栃木県真岡市出身。 LEDや電子機器を使った製品の開発、製造をする 協栄精工株式会社 代表。 現在、新規事業の立ち上げとしてゴルフの撮影を検討し、ピッチコンテストで多数の賞を取り、新聞でも取り上げられている。",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "会社紹介（ありのまま その11） ｜共栄精工株式会社",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "6月も半ばになりました！！共栄精工の青木です＼( 'ω')／",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "もう今年も半年がすぎました。早くないですか？",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "新しい共栄精工をよろしくお願いいたします。",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "4月に新入社員が入り5月に社長交代でバタバタしていた共栄精工です",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "6月に入って落ち着いてきたのでnoteをちゃんと更新しないと…",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "と思っていたら早速遅刻しました。ドンマイ！自分★",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "っと心の中で突っ込み入れながら更新しています。",
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "pass": 3
+   },
+   {
+    "quote": "共栄精工の会社紹介です。表向きの綺麗な姿ではなくイチ社員から見た、ありのままの会社の姿を紹介してます。",
+    "url": "https://note.com/kyoei_seiko",
+    "pass": 3
+   },
+   {
+    "quote": "栃木のテクノロジーを牽引するビジネスをつくりたい｜ミヤラジ起業塾2期#3｜株式会社エンターテイン",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "栃木のテクノロジーを牽引するビジネスをつくりたい｜ミヤラジ起業塾2期#3",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "ミヤラジ起業塾2期は、毎週土曜20時〜FMプラプラにて放送中！1月は地元の起業家の方をゲストに迎え、起業に興味を持ってもらい、アントレプレナーシップ（起業家精神）知ってもらう期間となります。今回は、第3回放送のダイジェストとアーカイブ音声を公開します！",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "についてもお知らせがあるので、是非最後までご覧ください📢",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "第3回のゲストは、協栄精工株式会社 篠原淳さん",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   },
+   {
+    "quote": "栃木県真岡市出身。LEDや電子機器を使った製品の開発、製造をする",
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "栄精工株式会社 - Facebook 栄精工株式会社",
+    "url": "https://www.facebook.com/栄精工株式会社-402479796445818/",
+    "pass": 3
+   },
+   {
+    "quote": "栄精工 - Facebook 栄精工 - Facebook ... 栄精工",
+    "url": "https://www.facebook.com/栄精工-1463159703922760/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sakae-seiko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sakae-seiko.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sakae-seiko.com/mold.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sakae-seiko.com/parts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sakae-seiko.com/case.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sakae-seiko.com/facility.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakae-sk.com/about_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hakuei-seiko.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakae-sk.com/contact_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoei_seiko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/entertain2019/n/n957814197a4d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/栄精工株式会社-402479796445818/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/栄精工-1463159703922760/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "栄精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.zen.co.jp/",
+    "http://www.sakae-seiko.com/",
+    "https://www.dlchrs.com/",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.bane-shisaku.com/products/",
+    "https://mono.ipros.com/product/detail/2000703589/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栄精工 会社概要 事業内容",
+   "results": [
+    "http://www.sakae-seiko.com/",
+    "https://www.sakae-sk.com/about_us",
+    "https://hakuei-seiko.com/service/",
+    "https://baseconnect.in/companies/7322bf65-5e3b-4e23-8664-917f4fc76ff9",
+    "https://www.kyoei-seiko.co.jp/",
+    "http://www.sakae-seiko.com/company.html",
+    "https://hakuei-seiko.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栄精工 お問い合わせ メール",
+   "results": [
+    "http://www.sakae-seiko.com/inquiry.html",
+    "http://www.sakae-seiko.com/formmail/postmail.cgi",
+    "https://www.sakae-sk.com/contact_us/",
+    "https://hakuei-seiko.com/contact/",
+    "https://www.seikou-web.co.jp/contact/",
+    "https://sakae-win-win-corporation.co.jp/contact/",
+    "https://www.eiken.co.jp/form/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 栄精工",
+   "results": [
+    "https://note.com/kyoei_seiko/n/nbd9d6fd1d72c",
+    "https://note.com/kyoei_seiko",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/entertain2019/n/n957814197a4d",
+    "https://note.com/matananika/n/n2ee49f8872e9",
+    "https://note.com/tomoeiseimitsu/n/n344dc233c60c",
+    "https://note.com/fasmcckd/n/n6e377c994af6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 栄精工",
+   "results": [
+    "https://x.com/Ohnoseiko_pr/status/2100504301542265232",
+    "https://x.com/Ohnoseiko_pr/status/2116358673752879332",
+    "https://x.com/i/status/2096101275758973361",
+    "https://x.com/osk_official/status/2079717565308567916",
+    "https://x.com/Ohnoseiko_pr",
+    "https://x.com/Ohnoseiko_pr/status/2104779374893670750",
+    "https://x.com/clockwatchlover/status/2088118277952467285"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 栄精工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 栄精工",
+   "results": [
+    "https://www.facebook.com/栄精工株式会社-402479796445818/",
+    "https://www.facebook.com/栄精工-1463159703922760/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/kyoeiseiko.moka/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/katakenseiko/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栄精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://www.sakae-seiko.com/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/",
+    "http://www.sakae-seiko.com/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栄精工 X 投稿",
+   "results": [
+    "http://www.sakae-seiko.com/",
+    "http://shueiseiko.com/",
+    "https://www.sakae-sk.com/",
+    "http://www.sakae-seiko.com/company.html",
+    "https://hakuei-seiko.com/",
+    "https://x.com/KASHIMA_KobetU/status/2127639557571297294",
+    "https://x.com/NSK_PR_JP"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

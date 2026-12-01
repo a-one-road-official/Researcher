@@ -1,0 +1,817 @@
+{
+ "name": "株式会社名南ゴム工業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:35:05.570699+00:00",
+ "official_url": "http://meinan-rubber.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　岡本敏宏",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "岡本敏宏",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒478-0041 愛知県知多市日長字大曽根88-1 TEL：0569-47-5639 FAX：0569-47-5656",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒478-0001 愛知県知多市八幡字岩之脇105",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "ハーネス工場",
+    "value": "〒478-0001 愛知県知多市八幡字岩之脇34-6 TEL：0562-32-3846 FAX：0562-33-5183",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "27名（社員・パート・派遣で34名）",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ゴム製品やハーネス製造のお問い合わせはこちらまで",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、図面がなく漠然としたお話から製品の企画提案を得意としています",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "◆各種ゴム製品製造、販売",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品（自動車、OA、通信、家電、電力、水回り、建設、土木、農機具）",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "食品用ゴム製品、医療・福祉用ゴム製品",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属、樹脂、ベルトなどゴム製品との加硫接着品",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "スライス加工品、ノーバリ成型品、二色成型品、超低硬度ゴム製品（硬度0まで対応）",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光ゴム製品、ゴム製品への印刷（曲面やシリコンゴムにも可能）",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "配線切断、端末処理（カシメ、ハンダ付）、基盤組付、自社ゴム製品とのASSY",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "CADによる製品形状提案、金型設計",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/niji/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/material-production/",
+    "pass": 1
+   },
+   {
+    "quote": "金属または非金属とゴムとを加硫接着させた製品です",
+    "url": "http://meinan-rubber.co.jp/product1/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/product1/",
+    "pass": 1
+   },
+   {
+    "quote": "・バリが許されない精密部品や外観商品に最適（製品形状によりバリが出ることがあります）",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品にバリが無いため、バリ残りに伴う後加工や不具合が発生しません",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品形状は丸型だけでなく、異形状にも対応可能です",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/product5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/testfacility/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/harness-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "募集要項（ゴム製品製造工） | 株式会社名南ゴム工業所",
+    "url": "http://meinan-rubber.co.jp/equirements1/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/equirements1/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所は、創業以来ゴム製品を中心に独自性と差別化に注力したものづくりを心掛け、おかげさまで半世紀以上の社歴を重ねることができました",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "ハーネス事業では自社製ゴム製品との複合や芯線ベルト加工など、ゴムメーカーならではの製品を展開しています",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "◆各種ゴム製品製造、販売",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品（自動車、OA、通信、家電、電力、水回り、建設、土木、農機具）",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "食品用ゴム製品、医療・福祉用ゴム製品",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属、樹脂、ベルトなどゴム製品との加硫接着品",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "スライス加工品、ノーバリ成型品、二色成型品、超低硬度ゴム製品（硬度0まで対応）",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光ゴム製品、ゴム製品への印刷（曲面やシリコンゴムにも可能）",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "配線切断、端末処理（カシメ、ハンダ付）、基盤組付、自社ゴム製品とのASSY",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "CADによる製品形状提案、金型設計",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり補助事業採択(特殊シリコン製品）",
+    "url": "http://meinan-rubber.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社名南ゴム工業所はゴム製品やハーネスで世に必要とされるものを「ものづくり」を通じて実直に向き合い製造いたします",
+    "url": "http://meinan-rubber.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2095610/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "金属/樹脂とゴムとを加硫接着させたインサート成型品、OAローラーやパッキンなどのスライス加工品といった機能部品から、車輪やベルトの様な大型部品まで幅広いゴム製品を取扱っています",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社名南ゴム工業所の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "・チェーンを最も縮んだ状態でゴム内部に浮いた形で加硫接着させた消音防舷材（チェーンの防錆と伸張時の金属音防止を両立させた製品）",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "・異形スライス加工品（断面が円形ではなく異形状の製品にも対応）",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、ゴムと金属や樹脂など一体成型ができるため1ストップでお客様からのご要望にお応えすることができます",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属、樹脂、ベルトなどゴム製品との加硫接着品",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと樹脂（テフロン、ナイロン、ポリアセタール、超高分子ポリエチレンなど）の接着事例",
+    "url": "http://meinan-rubber.co.jp/product1/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属、樹脂、ベルトなどゴム製品との加硫接着品",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "第二工場竣工、樹脂射出成型を開始",
+    "url": "http://meinan-rubber.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金属/樹脂とゴムとを加硫接着させたインサート成型品、OAローラーやパッキンなどのスライス加工品といった機能部品から、車輪やベルトの様な大型部品まで幅広いゴム製品を取扱っています",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "また生分解性樹脂といった異なる分野においてもゴム製造の技術を生かして取り組んでいます",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "・金属-ゴム-樹脂の3層構造品（加硫接着による一体成型品）",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "・生分解性樹脂（生分解性樹脂に関する製造技術を有しています）",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、注型、光造形（高質、軟質）による試作対応",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/niji/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/material-production/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/product1/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/product5/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/testfacility/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/harness-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/equirements1/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、注型、光造形（高質、軟質）による試作対応",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光品、光造形、発泡品",
+    "url": "http://meinan-rubber.co.jp/access/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ゴム製品やハーネス製造のお問い合わせはこちらまで",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "切削加工、注型、光造形（高質、軟質）による試作対応",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、注型、光造形（高質、軟質）による試作対応",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "工業用ゴム製品（自動車、OA、通信、家電、電力、水回り、建設、土木、農機具）",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "食品用ゴム製品、医療・福祉用ゴム製品",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "CADによる製品形状提案、金型設計",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 1
+   },
+   {
+    "quote": "・スライス数を増やすことで少キャビの金型で大量生産ができ、金型費の低減が可能",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "(鮮やかな色調のゴムを使用、医療/福祉商品、自動車外装部品などで実績あり)",
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "pass": 1
+   },
+   {
+    "quote": "当社開発の特許素材（※SMP i-Fit）がイヤホンや医療用カツラの内貼りなどに採用されています",
+    "url": "http://meinan-rubber.co.jp/product5/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム事業では “材料配合”、“金型設計”、“加工方法”の技術を磨き、現在では国内外の特許を取得するに至ります",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品（自動車、OA、通信、家電、電力、水回り、建設、土木、農機具）",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "食品用ゴム製品、医療・福祉用ゴム製品",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   },
+   {
+    "quote": "CADによる製品形状提案、金型設計",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "名南ゴム工業所のカタログ一覧 | イプロスものづくり — Oct 7, 2021 · 名南ゴム工業所のカタログ一覧です。 無料でダウンロードできます。 名南ゴム工業所は、ゴム製品やハーネス製造のことなら当社にお任せください当社は、創業以来ゴム製品を中心に独自性と差別化に注力したものづくりを行っております。",
+    "url": "https://mono.ipros.com/company/detail/2095610/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社名南ゴム工業所 | ゴム、ハーネス製造 — また、ゴムと金属や樹脂など一体成型ができるため1ストップでお客様からのご要望にお応えすることができます。 また、図面がなく漠然としたお話から製品の企画提案を得意としています。 形状設計と配合設計には定評がございます。 詳細はこちらから",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 | 株式会社名南ゴム工業所 — ゴムと金属、樹脂、ベルトなどゴム製品との加硫接着品 ※インサート部材は自達可能 高付加価値ゴム製品 スライス加工品、ノーバリ成型品、二色成型品、超低硬度ゴム製品（硬度0まで対応） 蓄光ゴム製品、ゴム製品への印刷（曲面やシリコンゴムにも可能）",
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "pass": 3
+   },
+   {
+    "quote": "名南ゴム工業所の製品・サービス一覧｜イプロスものづくり — Oct 7, 2021 · 天然ゴムから各種合成ゴムまで幅広い材料を取り扱い、黒色だけでなく 色配合にも対応。 また、ゴム単品以外にインサート成型やスライス加工など高付加価値な 製品製造を行っています。 ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/company/detail/2095610/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社名南ゴム工業所 | ゴム、ハーネス製造 — 採用情報 名南ゴム工業所が選ばれる理由 名南ゴム工業所は天然ゴムから各種合成ゴムまで幅広い原料を取り扱い、色配合にも対応できます。 また、ゴムと金属や樹脂など一体成型ができるため1ストップでお客様からのご要望にお応えすることができます。",
+    "url": "http://meinan-rubber.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社紹介 | 株式会社名南ゴム工業所株式会社名南ゴム工業所 - 会社概要株式会社名南ゴム工業所 | 加工会社ナビ株式会社名南ゴム化成 - 会社概要名南ゴム工業所 | 企業情報 | イプロスものづくり株式会社名南ゴム工業所（愛知県知多市） 概要 - 企業情報 — ゴム事業では “材料配合”、“金型設計”、“加工方法”の技術を磨き、現在では国内外の特許を取得するに至ります。 ハーネス事業では自社製ゴム製品との複合や芯線ベルト加工など、ゴムメーカーならではの製品を展開しています。 株式会社名南ゴム工業所の事業概要 金属/樹脂とゴムとを加硫接着させたインサート成型品、OAローラーやパッキンなどのスライス加工品といった機能部品から、車輪やベルトの様な大型部品まで幅広いゴム製品を取扱っています。 株式会社名南ゴム工業所の 概要 同社は、ゴム製品とハーネスの製造を手がけています。 自動車、OA機器、通信",
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社名南ゴム工業所 - 会社概要 — 株式会社名南ゴム工業所の事業概要 金属/樹脂とゴムとを加硫接着させたインサート成型品、OAローラーやパッキンなどのスライス加工品といった機能部品から、車輪やベルトの様な大型部品まで幅広いゴム製品を取扱っています。",
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社名南ゴム工業所 | 加工会社ナビ — 株式会社名南ゴム工業所の 概要 同社は、ゴム製品とハーネスの製造を手がけています。 自動車、OA機器、通信、家電、電力、建設、医療・福祉など多岐にわたる業界向けに製品を提供しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/05sZJ7tuPzTl",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#導入事例 3Dデータ活用に最適な国産3D CAD『図脳CAD3D V2』、名南ゴ... #導入事例 3Dデータ活用に最適な国産3D CAD『図脳CAD3D V2』、名南ゴム工業所様の事例「3D CADソフトで複雑な形状を分かりやすく伝達 蓄積した技術力をさらに高めてオリジナル製品も視野に」を公開しました。 #3DCAD #3Dデータ #ユーザー事例 https://t.co/3iLrSRTsIw",
+    "url": "https://x.com/Photron_PR/status/1414407576435925001",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "(株)名南ゴム工業所 - Facebook (株)名南ゴム工業所",
+    "url": "https://www.facebook.com/株名南ゴム工業所-178411438874790/",
+    "pass": 3
+   },
+   {
+    "quote": "Tetsuji Gomi - Facebook 営業 at 株式会社 名南ゴム工業所 Went to 東海工業高等学校 Lives in Higashiomi Photos",
+    "url": "https://www.facebook.com/tetsuji.gomi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://meinan-rubber.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/business_guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/niji/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/material-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/product1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/product2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/product5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/testfacility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/harness-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/equirements1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://meinan-rubber.co.jp/corporate-info/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2095610/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsym-chemix.co.jp/special/20251215-rubber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/meinan-rubber/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Photron_PR/status/1414407576435925001",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株名南ゴム工業所-178411438874790/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tetsuji.gomi/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "名南ゴム工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2095610/catalog/",
+    "https://www.nsym-chemix.co.jp/special/20251215-rubber/",
+    "http://meinan-rubber.co.jp/",
+    "http://meinan-rubber.co.jp/business_guide/",
+    "https://mono.ipros.com/company/detail/2095610/category/",
+    "http://www.meinan56.co.jp/",
+    "https://ja.nc-net.or.jp/company/60583/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名南ゴム工業所 会社概要 事業内容",
+   "results": [
+    "http://meinan-rubber.co.jp/",
+    "http://meinan-rubber.co.jp/corporate-info/",
+    "https://www.atengineer.com/pr/meinan-rubber/company",
+    "https://eigyo-mfg.com/service/navi/company/05sZJ7tuPzTl",
+    "https://www.atengineer.com/pr/meinan56/company",
+    "https://mono.ipros.com/company/detail/2095610/",
+    "https://data-link-plus.com/jp/corporation/8180001094826"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名南ゴム工業所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 名南ゴム工業所",
+   "results": [
+    "https://note.com/kwtr237/n/n7b74759b6bbd",
+    "https://note.com/jfic2020/n/n9dfc38c39948",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://tales.note.com/noble_kiwi8849/w4ed0ov7s5j0u",
+    "https://note.com/lcg_japan/n/n7d7cf9eab182",
+    "https://note.com/shinji_ori890xp/n/na5c4eff45b3c",
+    "https://note.com/tk39fish/n/n98a16a307263"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 名南ゴム工業所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2121617062561005856",
+    "https://x.com/Photron_PR/status/1414407576435925001",
+    "https://x.com/miyagawagomu",
+    "https://x.com/MEINAN_KIKAI",
+    "https://x.com/akinoriotsu",
+    "https://x.com/f_lhsow",
+    "https://x.com/meinandental/status/1649322078653358082"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 名南ゴム工業所",
+   "results": [
+    "https://jp.linkedin.com/in/南-横田-943b54199",
+    "https://jp.linkedin.com/in/昌憲-南-a17642100",
+    "https://www.linkedin.com/in/archanasekhar",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/in/guirgis-nasief",
+    "https://za.linkedin.com/company/mibfa",
+    "https://tw.linkedin.com/in/tiffany-huang-4724a078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 名南ゴム工業所",
+   "results": [
+    "https://www.facebook.com/株名南ゴム工業所-178411438874790/",
+    "https://www.facebook.com/tetsuji.gomi/",
+    "https://www.facebook.com/tsroller/",
+    "https://www.facebook.com/pages/国宝ｺﾞﾑ工業所/1397938147196478/",
+    "https://www.facebook.com/mitomo.rubber/",
+    "https://www.facebook.com/株式会社名南ゴム化成-160066114088603/",
+    "https://www.facebook.com/hideaki.kanou.98/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名南ゴム工業所 note 社長",
+   "results": [
+    "http://meinan-rubber.co.jp/corporate-info/",
+    "http://meinan-rubber.co.jp/",
+    "https://review-dark.com/theme_detail?theme_id=1244291",
+    "https://works.aqsh.co.jp/companies/8180001094826",
+    "https://www.atengineer.com/pr/meinan56/company",
+    "https://meinankasei.com/",
+    "https://www.srigroup.co.jp/corporate/officer.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名南ゴム工業所 X 投稿",
+   "results": [
+    "http://meinan-rubber.co.jp/",
+    "http://meinan-rubber.co.jp/corporate-info/",
+    "https://www.instagram.com/586jwoaz/",
+    "https://pitact.com/companies/detail/332223_8180001094826",
+    "https://www.facebook.com/株名南ゴム工業所-178411438874790/",
+    "https://x.com/Photron_PR/status/1414407576435925001",
+    "https://x.com/nanamonwaaaaai/status/2127255417860579505"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

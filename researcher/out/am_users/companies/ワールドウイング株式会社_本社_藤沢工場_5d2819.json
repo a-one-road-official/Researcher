@@ -1,0 +1,435 @@
+{
+ "name": "ワールドウイング株式会社 本社・藤沢工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:14:45.512173+00:00",
+ "official_url": "http://www.worldwing.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "※ 金型費不要の既製品販売を20本程度から小口販売しております",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密深絞り加工のワールドウイング【深絞り製品の加工法】",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "製品絞り直径＝ｄと絞り深さ（高さ）＝ｈとの比率が以下の場合で、",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "生産性が高く大量生産品に向くが、 一般的には絞り比率の高い製品、",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "材料にランシングやキャリアーを含むレイアウトのため、深絞り加工製品の",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "場合では材料歩留まりが悪くなり、 高価な素材製品にはコスト的に不利になる場合が多い",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "コイル材などから先に製品形状に合ったブランク加工を行い、プレス機械に",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に絞り加工の場合、プログレッシブ加工に較べて製品搬送のために速度が遅くなる場合が多い",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "形状が単純で絞り深さの長い製品の場合、クロージング側の中央に自然な",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "精密深絞り加工のワールドウイング【製品概要】",
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/PRODUCT.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "※ 当社の精密プレス部品は、以下の製品に使用されています",
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/PRODUCT.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "※ 金型費不要の既製品販売を20本程度から行っております",
+    "url": "https://www.worldwing.co.jp/PROD_INF/deep_drawing/deep_drawing.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チタンについても精密深絞りの試作をしております",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "」ブランドとして提供させて頂けるように、 その材質や数量など、ご希望の仕様に最適な工法をご紹介させて頂いております",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスと新素材加工のための技術研究を開始する",
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "チタンについても精密深絞りの試作をしております",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "● 受注生産ですので、納期につきましては、ご注文時にお問合せください",
+    "url": "https://www.worldwing.co.jp/hanbai/hanbai.htm",
+    "pass": 1
+   },
+   {
+    "quote": "● 受注生産の為、お客様都合による返品はお受けしておりませんのでご了承ください",
+    "url": "https://www.worldwing.co.jp/hanbai/hanbai.htm",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "※ 金型費不要の既製品販売を20本程度から小口販売しております",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用にも使用される1mm以下の精密深絞りパイプ",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "素材の特性に最適化した金型設計により、お客様のニーズに合わせた",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作費は、プログレッシブ金型と同等かやや高額になる",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "一般に金型製作費が掛からずイニシャルコストは少ないが、",
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "※ 金型費不要の既製品販売を20本程度から行っております",
+    "url": "https://www.worldwing.co.jp/PROD_INF/deep_drawing/deep_drawing.html",
+    "pass": 1
+   },
+   {
+    "quote": "● 上記パックの場合、金型費不要です",
+    "url": "https://www.worldwing.co.jp/hanbai/hanbai.htm",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では熟練の金型設計技術で各部位のスプリングバックの発生量を制御することにより、ゆがみが小さく平坦度の高いフィンを製作する技術を開発しました",
+    "url": "https://www.worldwing.co.jp/PROD_INF/fin/fin.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工精度の高い打ち抜き加工としてファインブランキング加工がありますが、金型の製作・維持コストが大きい点と連続生産での生産性に難があります",
+    "url": "https://www.worldwing.co.jp/PROD_INF/blank/blank.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では金型の設計を工夫することにより、特別な金型を使用しないブランク加工でも平面度が良くバリの少ない高精度高生産性の加工ができます",
+    "url": "https://www.worldwing.co.jp/PROD_INF/blank/blank.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車向けのＡＴミッション部品等に採用され、高い信頼性をご評価いただいています",
+    "url": "https://www.worldwing.co.jp/PROD_INF/blank/blank.html",
+    "pass": 1
+   },
+   {
+    "quote": "軍需による航空機用無線通信機の製作をおこなう",
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "主要製造設備のパワープレス化と、金型の自社開発化をすすめ、",
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "設備の近代化をはかり、金型設計からの一貫責任生産を始め、",
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "pass": 1
+   },
+   {
+    "quote": "袋井工場 第2棟(A2棟)完成 医療用機器の加工を開始する",
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: new@worldwing.co.jp",
+    "url": "https://www.worldwing.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail: new@worldwing.co.jp",
+    "url": "https://www.worldwing.co.jp/hanbai/hanbai.htm",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.worldwing.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/deep_drawing/front_line.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/press_drawing/DRAW1.HTM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/PRODUCT.HTM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/deep_drawing/deep_drawing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/hanbai/hanbai.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/fin/fin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/blank/blank.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/condition/ZENSHA/HISTORY/HISTORY.HTM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/RECRUIT/RECRUIT.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/autobuhin.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/radiators.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/480VFT.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/SE-KA-8.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/EGRcooler.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/PRODUCT/pefcNEDO.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.worldwing.co.jp/PROD_INF/deep_drawing/Sensor0901.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/5695/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/5695/product/detail/5807/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワールドウイング 本社・藤沢工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.worldwing.co.jp/condition/FUJISAWA/FUJISAWA.HTM",
+    "https://ja.nc-net.or.jp/company/5695/",
+    "https://ja.nc-net.or.jp/company/5695/product/detail/5807/",
+    "https://mono.ipros.com/company/detail/2060169/",
+    "https://baseconnect.in/branch_offices/beeefd3b-f803-433b-a659-049140732bad",
+    "https://metoree.com/companies/45880/",
+    "https://www.worldwing.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワールドウイング 本社・藤沢工場 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ワールドウイング 本社・藤沢工場 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ワールドウイング 本社・藤沢工場",
+   "results": [
+    "https://note.com/daikoseiki/n/n09b93c914a5c",
+    "https://note.com/quiet_tern6604/n/n91cb5488fe3e",
+    "https://note.com/riukun_kainushi/n/n930b9e867d5a",
+    "https://note.com/riukun_kainushi/n/n11f1f611355c",
+    "https://note.com/jk1007kd/n/n9b44075b5cbf",
+    "https://note.com/jk1007kd/n/n69b5b0e78b08",
+    "https://note.com/jk1007kd/n/ndc7c1a9c9fe7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワールドウイング 本社・藤沢工場",
+   "results": [
+    "https://x.com/W_W_LIGHT",
+    "https://x.com/makotakayanagi/status/2125921252460367920",
+    "https://x.com/world_plala",
+    "https://x.com/azzurriproduce",
+    "https://x.com/wwshonan",
+    "https://x.com/WW_Kawasaki",
+    "https://x.com/wildwing_mcboot/status/2085669593109221462"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワールドウイング 本社・藤沢工場",
+   "results": [
+    "https://jp.linkedin.com/in/takashi-noguchi-3300aa220",
+    "https://www.linkedin.com/pub/dir/WORLD/WING",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/company/worldwingexports",
+    "https://in.linkedin.com/in/world-wing-a12bb5220",
+    "https://ch.linkedin.com/in/anatoltumencev",
+    "https://jp.linkedin.com/company/worldwings"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワールドウイング 本社・藤沢工場",
+   "results": [
+    "https://www.facebook.com/wwshonan/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/株式会社ワールドウイング-105856240806567/",
+    "https://www.facebook.com/pages/ワールド-ウイング/107124056014260/",
+    "https://www.facebook.com/people/株式会社ワールドウイング/100057664200470/",
+    "https://www.facebook.com/WORLDWINGGION/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワールドウイング 本社・藤沢工場 note 社長",
+   "results": [
+    "https://www.worldwing.co.jp/condition/ZENSHA/ZENSHA.HTM",
+    "https://compalyze.co.jp/company/7021001002381",
+    "https://www.worldwing.co.jp/condition/FUJISAWA/FUJISAWA.HTM",
+    "https://wise-with-work.com/683",
+    "https://houjin.jp/c/7021001002381",
+    "https://www.atengineer.com/pr/worldwing/company",
+    "https://www.townnews.co.jp/0601/2020/01/01/512567.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワールドウイング 本社・藤沢工場 X 投稿",
+   "results": [
+    "https://www.worldwing.co.jp/condition/FUJISAWA/FUJISAWA.HTM",
+    "https://worldwing.co.jp/condition/ZENSHA/GUIDE/GUIDE.HTM",
+    "https://baseconnect.in/branch_offices/beeefd3b-f803-433b-a659-049140732bad",
+    "https://map.yahoo.co.jp/v3/place/RSbI9OxQfUo",
+    "https://wise-with-work.com/683",
+    "https://www.townnews.co.jp/0601/2020/01/01/512567.html",
+    "https://x.com/WAT_FU_0623/status/2127321236477001776"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部2頁・検索9回）"
+ }
+}

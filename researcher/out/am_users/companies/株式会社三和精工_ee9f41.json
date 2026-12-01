@@ -1,0 +1,604 @@
+{
+ "name": "株式会社三和精工",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:05:02.174915+00:00",
+ "official_url": "http://www.sanwa-seiko.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒252-0244　神奈川県相模原市中央区田名4358-3 第二工場 〒252-0244　神奈川県相模原市中央区田名7199-4 TEL.042-763-8002（代） FAX.042-763-8003 E-Mail sun@sanwa-seiko.com",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "京セラ（株）、㈱小松製作所、（株）ムラコシ精工、（株）テックスEG、高遠工業（株） （株）テクノアソシエ、（株）協立工機、（株）タカシマ、その他≪順不同≫",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "OA・IT関連部品、光学部品関連、自動車部品 バルブ関係の加工、釣り具部品、建設機械部品、他",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "髙橋 勤吾",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=production",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile2",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、満足、安心、を提供する為、品質第一に徹し、価値のある製品作りを心掛けております",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=inspection",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、小ロッド製品から量産物まで幅広く対応致します",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「三和精工に頼んで良かった」と言って頂けることを一番の目標とし、高品質な製品をご提供できるよう、従業員一同日々「全力で」取り組んでおります",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "長年の知識、経験による選定眼でベストな切削条件を見極め製品を作り上げます",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1つの製品が完成するまでには様々な「対話」があります",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では顧客との出会いからはじまり価格や納期、困りごとのご相談、社内での打ち合わせ、納品後のフォローアップ等、沢山の「コミュニケーション」が良い製品を支えると考えています",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち三和精工は創業以来、自慢の設備力とそれを生かす長年のノウハウにより、ＯＡ機器部品・医療機器部品・半導体部品・リニア・光学部品・バルブ関係・自動車部品等、多品種生産しており幅広い業種の高精度の製品を手掛けてまいりました",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "品質第一に徹し価値のある製品作りとお客様に「満足」「安心」の提供を心掛けており、おかげさまで腕がいいとお客様からも高い評価を頂いております",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロン精度の精密加工、独自のアイディアとノウハウから生まれる他には無い製品",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "また弊社には豊富な素材の知識と他にない複合的な加工も行っており、独自のアイディアと提案力でお客様のご要望に応じた最適な製品を提供致します",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2061473/",
+    "pass": 3
+   },
+   {
+    "quote": "をもちましてお客様のニーズに更にお応えすべく、より良い製品造りに",
+    "url": "https://mono.ipros.com/company/detail/2061473/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2061473/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の要求に合った製品を造ってまいりました",
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "品質は私たちの心で創られ、私たちの心を込めてカタチ（製品）になるという信念のもとに",
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズに更にお応えすべく、より良い製品造りに励んでまいりますので",
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・加工に関するご相談や、その他のお問い合わせを承っています",
+    "url": "https://www.sanwaseiko1989.co.jp/mail/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "OA・IT関連部品、光学部品関連、自動車部品",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   },
+   {
+    "quote": "昭和58年の創業以来、ＮＣ旋盤による家電・自動車・各種電子機器・医療機器・油圧装置等に使用されるマイクロシャフト、パーツ等を受注・生産しております",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち三和精工は創業以来、自慢の設備力とそれを生かす長年のノウハウにより、ＯＡ機器部品・医療機器部品・半導体部品・リニア・光学部品・バルブ関係・自動車部品等、多品種生産しており幅広い業種の高精度の製品を手掛けてまいりました",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail sun@sanwa-seiko.com",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "pass": 1
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話、FAXまたは問い合わせフォームよりお願い致します",
+    "url": "https://sanwaseiko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "スパムメール防止のため、こちらのボックスにチェックを入れてから送信してください",
+    "url": "https://sanwaseiko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・加工に関するご相談や、その他のお問い合わせを承っています",
+    "url": "https://www.sanwaseiko1989.co.jp/mail/",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせ内容によっては、回答までにお時間をいただく場合がございます",
+    "url": "https://www.sanwaseiko1989.co.jp/mail/",
+    "pass": 3
+   },
+   {
+    "quote": "※印は、お問い合わせに必ず必要な事項となります",
+    "url": "http://www.sanwa-seiko.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の個人情報の取り扱いにつきましては、 お問い合わせメールを通じて、利用者の皆さまから個人情報を登録していただくことがあります",
+    "url": "http://www.sanwa-seiko.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "コンピュータ関連等超精密部品に対応し、また小ロット、多ロット等まで研磨、熱処理、メッキ等完成品までの体制を整え新工場を相模原市田名に移転する",
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile2",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、小ロッド製品から量産物まで幅広く対応致します",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "切削後の工程見直し、材質変更の試作など、取引先の細かなニーズにも柔軟に対応",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから量産品まで各種ステンレス部品のニーズにお応え致します",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち三和精工は創業以来、自慢の設備力とそれを生かす長年のノウハウにより、ＯＡ機器部品・医療機器部品・半導体部品・リニア・光学部品・バルブ関係・自動車部品等、多品種生産しており幅広い業種の高精度の製品を手掛けてまいりました",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "構想段階からの量産を見据えた試作品開発、小ロットから量産まで対応できる対応力",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "切削後の工程見直し、材質変更の試作など、取引先の細かなニーズにも柔軟に対応",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "得意としている加工素材としては、ステンレス、アルミ、銅合金等、金属加工全般ですが、樹脂の加工も取り扱っております",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三和精工 株式会社 - 堺技衆 — 三和精工 株式会社 - 堺技衆 堺技衆 PDF https://sakaiwazashu.com > 三和精工㈱_compressed",
+    "url": "https://sakaiwazashu.com/wp/wp-content/uploads/2014/11/%E4%B8%89%E5%92%8C%E7%B2%BE%E5%B7%A5%E3%88%B1_compressed.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三和精工 株式会社 – 茨城県古河市にあるステンレス部品切削 ... — 三和精工 株式会社 – 茨城県古河市にあるステンレス部品切削 ... sanwaseiko.co.jp https://sanwaseiko.co.jp",
+    "url": "https://sanwaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三和精工 神奈川県相模原市 精密機械加工の ... — 株式会社 三和精工 神奈川県相模原市 精密機械加工の ... sanwa-seiko.com https://sanwa-seiko.com > smart > contents",
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "pass": 3
+   },
+   {
+    "quote": "三和精工 | 企業 情報 | イプロスものづくり — 三和精工 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2061473/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 三和精工株式会社 — 会社概要 - 三和精工株式会社 三和精工株式会社 http://www.sanwa-seiko.co.jp > company",
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 有限会社三和精工 — 会社概要 - 有限会社三和精工 sanwaseiko.g-recruit.info https://sanwaseiko.g-recruit.info > company",
+    "url": "https://sanwaseiko.g-recruit.info/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三和精工 株式 会社 | 加工 会社 ナビ - 営業製作所 — 三和精工 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 大阪府の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/E4ZXtEuw6lI6",
+    "pass": 3
+   },
+   {
+    "quote": "三和精工 株式 会社 - SalesNow — 三和精工 株式 会社 - SalesNow SalesNow https://salesnow.jp > トップ > 都道府県 > 大阪府",
+    "url": "https://salesnow.jp/db/companies/jcbhmbpjtreh6ytf8",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 三和精工株式会社 — お問い合わせ - 三和精工株式会社 sanwaseiko.co.jp https://sanwaseiko.co.jp > contact",
+    "url": "https://sanwaseiko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社三和精工 — お問い合わせ - 有限会社三和精工 sanwaseiko1989.co.jp https://www.sanwaseiko1989.co.jp > mail",
+    "url": "https://www.sanwaseiko1989.co.jp/mail/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 三和精工株式会社 — お問い合わせ - 三和精工株式会社 三和精工株式会社 http://www.sanwa-seiko.co.jp > contact",
+    "url": "http://www.sanwa-seiko.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三和精工 神奈川県相模原市 精密機械加工の ... — 株式会社 三和精工 神奈川県相模原市 精密機械加工の ... sanwa-seiko.com https://sanwa-seiko.com > smart > contact",
+    "url": "https://sanwa-seiko.com/smart/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン商談 - 三和精工株式会社 — オンライン商談 - 三和精工株式会社 sanwaseiko.co.jp https://sanwaseiko.co.jp > online-deals",
+    "url": "https://sanwaseiko.co.jp/online-deals/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sanwa-seiko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/products.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=profile2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/contents.php?gr=inspection",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.sanwa-seiko.com/db/dbdata/1912-7-9813.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.sanwa-seiko.com/db/dbdata/1963-5-7256.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://sakaiwazashu.com/wp/wp-content/uploads/2014/11/%E4%B8%89%E5%92%8C%E7%B2%BE%E5%B7%A5%E3%88%B1_compressed.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sanwaseiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2061473/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwaseiko.g-recruit.info/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwaseiko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwaseiko1989.co.jp/mail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三和精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://sakaiwazashu.com/wp/wp-content/uploads/2014/11/%E4%B8%89%E5%92%8C%E7%B2%BE%E5%B7%A5%E3%88%B1_compressed.pdf",
+    "https://sanwaseiko.co.jp/",
+    "https://sanwa-seiko.com/smart/contents.php?gr=technology",
+    "https://www.tnksanwa.co.jp/media/detail.html?id=3348",
+    "https://ja.nc-net.or.jp/company/88732/product/detail/263814/",
+    "https://pr.mono.ipros.com/sanwa-creation/",
+    "https://site-de430cc3.dedn.worcox.com/",
+    "https://www.sanwa-seiki.co.jp/products/regular/machine-tools.html",
+    "https://www.sanwa-pc.jp/product/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三和精工 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2061473/",
+    "http://www.sanwa-seiko.co.jp/company.html",
+    "https://sanwaseiko.g-recruit.info/company/",
+    "https://eigyo-mfg.com/service/navi/company/E4ZXtEuw6lI6",
+    "https://salesnow.jp/db/companies/jcbhmbpjtreh6ytf8",
+    "https://sanwaseiko.co.jp/company/",
+    "https://metoree.com/companies/7028/",
+    "https://en-gage.net/sanwa-seiko_saiyo/",
+    "https://www.sanwaseiko1989.co.jp/access/",
+    "https://sanwa-seiko.com/contents.php?gr=profile"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三和精工 お問い合わせ メール",
+   "results": [
+    "https://sanwaseiko.co.jp/contact/",
+    "https://www.sanwaseiko1989.co.jp/mail/",
+    "http://www.sanwa-seiko.co.jp/contact.html",
+    "https://sanwa-seiko.com/smart/contact.php",
+    "https://sanwaseiko.co.jp/online-deals/",
+    "https://ja.nc-net.or.jp/company/72637/inquiry/input/",
+    "https://r.goope.jp/sanwaseiko/",
+    "https://sanwaseiko.co.jp/recruitment/",
+    "https://www.sanwa-pc.jp/contact/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 三和精工",
+   "results": [
+    "https://note.com/innoecho/n/n2f2e0ae9245e",
+    "https://note.com/hiro124vrc/n/n092bef608350",
+    "https://note.com/kabubake/m/maa792caa6a89/hashtag/%E3%82%AD%E3%82%AA%E3%82%AF%E3%82%B7%E3%82%A2%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "https://note.com/kmoriyama/n/n096d0bc70520",
+    "https://note.com/sugimuraseiko/n/nbc8788a2572c",
+    "https://note.com/teruemon/n/n9fcd5aa578c0",
+    "https://note.com/arcade/n/n53fc62227760",
+    "https://note.com/yoikaisha/n/n4aa3ce9461eb",
+    "https://note.com/easterngear/n/nef5ae87bcbd5",
+    "https://note.com/hiro124vrc/n/na54c4fae8df1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 三和精工",
+   "results": [
+    "https://x.com/sanwa_sys/status/2122815653208031265",
+    "https://x.com/sanwadenshi/status/1410781661277483008",
+    "https://x.com/sanwachemical/status/1852694881631907940",
+    "https://x.com/sanwaya_jp",
+    "https://x.com/tanabe4486/status/2121146059498131533",
+    "https://x.com/financial_lens/status/2121386611237966063",
+    "https://x.com/sanshin_saiyo2",
+    "https://x.com/kumagai_chiba/status/1859363176267251899",
+    "https://x.com/TERAOKASEIKOjp"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 三和精工",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Misaki/Nakamura/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/%E7%BE%8E%E5%92%B2/%E4%B8%AD%E6%9D%91?trk=prof-samename-searchmore",
+    "https://jp.linkedin.com/pub/dir/Misaki/Nakamura/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/%E7%BE%8E%E5%92%B2/%E4%B8%AD%E6%9D%91",
+    "https://jp.linkedin.com/pub/dir/%E7%BE%8E%E5%92%B2/%E4%B8%AD%E6%9D%91/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://aq.linkedin.com/jobs/view/%E9%93%B8%E9%80%A0%E6%8A%80%E5%B8%88-at-wanfeng-auto-holding-group-co-ltd-4435060122?position=55&pageNum=0&refId=6S6P3eYZ1OYbF8WTyc85Tg%3D%3D&trackingId=5A3W8XJFDhObHVzxIZUqYg%3D%3D",
+    "https://www.linkedin.com/pub/dir/%E3%81%BE%E3%81%95%E3%81%97/%E3%82%82%E3%82%8A",
+    "https://www.linkedin.com/posts/marina-nelen-79b49117_how-do-you-decide-what-your-next-role-will-activity-7517799292196208642-tBD0",
+    "https://jp.linkedin.com/directory/companies/s-2",
+    "https://www.linkedin.com/company/%E8%A5%BF%E6%AD%A6%E9%89%84%E9%81%93%EF%BC%88%E6%A0%AA%EF%BC%89?trk=similar-pages_result-card_full-click"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 三和精工",
+   "results": [
+    "https://www.facebook.com/100064038210525/posts/%E5%B1%95%E7%A4%BA%E4%BC%9A%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B77%E3%81%AB%E4%B8%89%E5%92%8C%E7%B2%BE%E6%A9%9F%E4%B8%BB%E5%82%AC%E3%81%AE%E5%B1%95%E7%A4%BA%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%AB%E5%BD%B9%E7%AB%8B%E3%81%A4%E8%A3%BD%E5%93%81%E6%8A%80%E8%A1%93%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E6%A7%98%E3%81%AB%E3%82%82%E3%81%94%E5%8D%94%E5%8A%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%95%E3%81%BE%E3%81%96%E3%81%BE%E3%81%AA%E8%A3%BD%E5%93%81%E3%82%92%E3%81%94%E8%A6%A7%E3%81%84/1455109333300327/",
+    "https://www.facebook.com/sanwaplating/videos/14%E6%A4%9C%E6%9F%BB%E3%81%AE%E6%97%A5%E4%B8%89%E5%92%8C%E3%83%A1%E3%83%83%E3%82%AD%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%97%A5%E5%B8%B8/5553676484858256/",
+    "https://www.facebook.com/nirasakiopenfactory/videos/1380640014167352/",
+    "https://www.facebook.com/61579713092079/videos/1806481190051208/",
+    "https://www.facebook.com/sanwaplating/videos/%E5%86%8D%E3%82%81%E3%81%A3%E3%81%8D%E3%81%AF%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E6%B3%A8%E6%84%8F%E3%81%A7%E3%81%99%E5%80%8B%E4%BA%BA%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%8B%E3%82%89%E3%81%94%E4%BE%9D%E9%A0%BC%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%8F%E8%A3%BD%E5%93%81%E3%81%AE%E5%A4%9A%E3%81%8F%E3%81%AF%E3%81%99%E3%81%A7%E3%81%AB%E3%82%81%E3%81%A3%E3%81%8D%E3%81%8C%E6%96%BD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E5%86%8D%E3%82%81%E3%81%A3%E3%81%8D%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%A7%E3%81%99%E8%A1%A8%E9%9D%A2%E3%81%AE%E9%8C%86%E3%82%92%E9%99%A4%E5%8E%BB%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E6%A2%A8%E5%9C%B0%E5%87%A6%E7%90%86%E3%82%84%E3%83%90%E3%83%95%E7%A0%94%E7%A3%A8%E3%82%92/2277426143049085/",
+    "https://www.facebook.com/sanwaplating/videos/%E3%82%81%E3%81%A3%E3%81%8D%E3%81%AE%E5%8E%9A%E3%81%95%E3%81%AF%E3%81%A9%E3%82%8C%E3%81%8F%E3%82%89%E3%81%84%E3%82%81%E3%81%A3%E3%81%8D%E3%81%AE%E6%9A%91%E3%81%95%E3%81%AF%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%CE%BCm%E3%81%A8%E3%81%84%E3%81%86%E5%8D%98%E4%BD%8D%E3%81%A7%E8%A1%A8%E3%81%99%E3%81%93%E3%81%A8%E3%81%8C%E5%A4%9A%E3%81%84%E3%81%A7%E3%81%991%CE%BCm%E3%81%AF1mm%E3%81%AE1000%E5%88%86%E3%81%AE1%E8%82%89%E7%9C%BC%E3%81%A7%E3%81%AF%E5%8E%9A%E3%81%95%E3%81%AE%E9%81%95%E3%81%84%E3%81%8C%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9%E5%88%86%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%E3%81%BB%E3%81%A9/1402649978720399/",
+    "https://www.facebook.com/sanwaplating/videos/%E6%B2%BB%E5%85%B7%E3%81%A3%E3%81%A6%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%99%E3%81%8B-%E3%82%81%E3%81%A3%E3%81%8D%E3%81%99%E3%82%8B%E9%9A%9B%E6%B2%BB%E5%85%B7%E3%81%A8%E3%81%84%E3%81%86%E9%81%93%E5%85%B7%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%93%E3%82%8C%E3%81%AF%E5%87%A6%E7%90%86%E3%81%99%E3%82%8B%E6%99%82%E3%81%AB%E8%A3%BD%E5%93%81%E3%82%92%E5%9B%BA%E5%AE%9A%E3%81%95%E3%81%9B%E3%82%8B%E3%82%82%E3%81%AE-%E8%A3%BD%E5%93%81%E3%81%AE%E5%BD%A2%E7%8A%B6%E3%82%84%E5%A4%A7%E3%81%8D%E3%81%95%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6-%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%B2%BB%E5%85%B7%E3%81%AE%E5%BD%A2%E3%82%82%E6%A7%98%E3%80%85%E3%81%A7%E3%81%99/1775808373453762/",
+    "https://www.facebook.com/sanwaplating/videos/%E3%81%A7%E3%81%8D%E3%82%8B%E6%9D%90%E8%B3%AA%E3%81%A8%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%9D%90%E8%B3%AA%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%8B%E3%82%89%E3%83%97%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%81%AB%E3%82%82%E3%82%81%E3%81%A3%E3%81%8D%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B-%E3%81%A8%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E5%BC%8A%E7%A4%BE%E3%81%A7%E3%81%AF%E9%89%84%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%AB%E3%83%9F%E7%9C%9F%E9%8D%AE%E3%81%AA%E3%81%A9%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE/2173542249861405/",
+    "https://www.facebook.com/p/%E4%B8%89%E8%BE%B0%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100083211076689/",
+    "https://www.facebook.com/people/三和精工/100093674478833/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三和精工 note 社長",
+   "results": [
+    "https://note.com/sanwa_seimitsu/n/nc161547860bb",
+    "https://www.youtube.com/watch?v=BY2Nc7Zx8VY",
+    "https://note.jp/n/n56b48da27f29",
+    "https://note.com/sugimuraseiko/n/nbc8788a2572c",
+    "https://note.com/tag/%E4%B8%89%E4%BB%A3%E7%9B%AE%E7%A4%BE%E9%95%B7",
+    "https://sanwa-seimitsu.com/company/",
+    "https://cnavi.g-search.or.jp/detail/3200001031418.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10009338069/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://sanwa-seiko.com/contents.php?gr=profile2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三和精工 X 投稿",
+   "results": [
+    "http://www.sanwa-seiko.co.jp/",
+    "https://sanwaseiko.co.jp/2022/07/26/hello-world/",
+    "https://www.instagram.com/p/DBf9_NEp_ZJ/",
+    "https://tango-tc.jp/company/2430/",
+    "https://en-gage.net/sanwa-seiko_saiyo/",
+    "https://sanwaseiko.tkc.best-hp.jp/",
+    "https://www.sanwa-pc.jp/",
+    "https://www.sanwaseiko1989.co.jp/",
+    "https://x.com/079HzJJlHSlPNIP",
+    "https://sanwa-seiko.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部9頁・検索9回）"
+ }
+}

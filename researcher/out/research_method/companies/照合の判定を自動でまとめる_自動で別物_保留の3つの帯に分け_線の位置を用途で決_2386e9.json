@@ -8,149 +8,143 @@
  ],
  "context": "照合",
  "kind": "market",
- "researched_at": "2026-11-10T14:25:20.459164+00:00",
+ "researched_at": "2026-12-01T12:12:17.180478+00:00",
  "evidence": {
-  "手順・やり方": [
+  "失敗・落とし穴": [
    {
-    "quote": "The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "quote": "records of distinct things are accepted as one identity; this includes a mistaken link that contaminates a larger group.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "how to evaluate entity resolution systems (Binette et al., 2024)",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "quote": "The review packet should expose both supporting and conflicting observations before presenting a disposition. Splink's labeling interface allows predictions to be hidden because they could bias the clerical labeler. An independent first judgment followed by comparison with the machine's recommendation is therefore a defensible evaluation design, though its usefulness should be tested locally.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "quote": "Mistaken Identity In Credit Report",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation",
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "How to Evaluate Entity Resolution Systems:",
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "An Entity-Centric Framework with Application to",
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of",
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "evaluation framework with the following components.",
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section",
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.",
+    "quote": "pairwise recall. Note that bias is below",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "represents the elements of the evaluation framework as well as their interdependencies.",
+    "quote": "The empirical bias is always smaller than",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": ". This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results",
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": ", we introduce the proposed methodology. In section",
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
     "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". Most of these data sets provide “ground truth” disambiguation (of various quality) of a specific subset of inventors for a given time period. They are all cluster samples that fit our evaluation framework. However, except for the new inventor benchmark data developed in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". All other linkages are classified as operational, such as linkages that support specific steps in a sample survey, e.g., frame maintenance operations, like removing duplicates or linking different sampling frames in a multi-frame survey. For all the linkages, regardless of their purpose, the accuracy of the linkage decisions is measured with clerical reviews or a statistical model.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We now describe our evaluation framework in detail.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". To evaluate the entity resolution system, we introduce a methodology that samples clusters",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "how to evaluate entity resolution systems (Binette et al., 2024)",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "HUMO partitions human and machine work, and r-HUMO prioritizes inspection using estimated risk.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimates an event frequency whose relationship to observed correctness has been assessed.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "asks whether the proposed action meets an explicit decision rule. These are separate tests. Guo and colleagues define calibration through probability estimates representative of actual correctness likelihood; Doidge and colleagues note that interpreting match weights as probabilities requires stronger assumptions than ranking candidates.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "identify whether the output is a distance, weight, ranking score, estimated probability, or rule outcome.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "state the source combinations and candidate-generation process on which probability estimates were assessed.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Cluster dependence, selective sampling, or uncertain audit labels invalidate that simple interpretation. Moreover, accepted-case audits do not establish recall: UK guidance says clerical review is more useful for precision, and ONS estimated recall by searching samples of unmatched records. Report the sampling frame alongside every bound.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A sample of only linked pairs estimates precision and says nothing about recall.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
     "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
@@ -266,75 +260,145 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is below",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The empirical bias is always smaller than",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "実例": [
+   {
+    "quote": ": accept a policy-admissible action, review a case where expertise or additional evidence can change the outcome, or hold it unresolved when identity cannot be established. UK government guidance explicitly recognizes that insufficient evidence can defeat both human and algorithmic classification; reject-option research treats abstention as a legitimate designed outcome.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Assigning such a case to a person does not itself supply distinguishing evidence.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The distinction is consistent with reject-option classification, which permits abstention in uncertain cases. Franc, Prusa, and Voracek analyze selective risk and coverage; Bartlett and Wegkamp model declining classification at a specified cost. These papers support treating abstention as a designed outcome, without supplying a ready-made identity policy.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "synthetic, hypothetical examples",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". Every disposition assumes the policy stated in its row; the examples are not measured vendor behavior.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The name-change and relationship examples reflect distinctions found in registry documentation. ROR updates an existing record for a simple name change and distinguishes temporal and structural relationships; GLEIF separately identifies parent and child legal entities. These sources support the distinctions, not the hypothetical case outcomes.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "selects labels to improve a model; Settles describes achieving greater accuracy with fewer labeled training examples.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "selects cases to correct consequential current outputs. Dedupe's uncertain-pair interface illustrates the learning objective, while r-HUMO explicitly uses risk analysis to prioritize inspection. These purposes may overlap but should be measured separately.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". The harm weights are explicit policy inputs, not learned facts or universal monetary values. A complete policy should also compare the consequences of holding a case unresolved, delaying action, and introducing an incorrect decision during review. Reject-option research explicitly treats declining classification as having a cost.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the date or evidence change that triggers reevaluation of an unresolved case.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Seek greater accuracy with fewer labeled training examples.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Select cases to correct consequential current outputs.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Fixed-capacity allocation (Hypothetical Example)",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "By use case and by industry.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data showcases and customer case studies.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "What does a ten-record example show?",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "that she spent about seven years trying to correct it and that she won a $5.3 million award in a federal case. No pair-level average would have shown that link.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "One wrong link costs five pairs in the ten-record example but one profile.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Who labelled, and how unresolved cases were scored",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Dropping unresolved pairs removes the hard cases; our",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The target has one last constraint: the sample must be able to prove it, and a hand-labelled extract is often too small. By the rule of three, zero errors in n independent cases put the 95% upper bound on the error rate at about 3 divided by n (the exact bound is 1 minus 0.05 to the power 1/n).",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "By use case and by industry.",
     "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
@@ -557,216 +621,366 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "These studies motivate allocation methods but do not guarantee production reviewer performance. HUMO's experiments supplied hidden ground-truth labels when manual verification was requested.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The research literature offers useful allocation methods.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", the human and machine cooperation framework described by Chen and colleagues, partitions entity-resolution work between humans and machines.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", developed by Hou and colleagues, prioritizes inspection using risk analysis informed by human labels. These are study-specific frameworks, rather than universal operating guarantees for every knowledge system.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "describes a comparison according to a particular method. A",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These are dataset- and method-specific experimental results.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/quality-assessment-in-data-linkage",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/longitudinal-linkage-of-administrative-data-design-principles-and-the-total-error-framework",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How should a bank run the measurement, step by step?",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "that the F-measure is a weighted sum of precision and recall whose weights depend on the linkage method, so the system sets the trade-off and not the bank. The UK Government’s",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Two vendors’ figures compare only when every choice above matches (the unit, the share of easy matches, the labels, the threshold, the sample and the candidate step), and read-outs rarely state them.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Build a Ground-Truth Dataset for Entity Resolution in 2026",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Monitor Entity Resolution Accuracy After Deployment: 7 Metrics for 2026",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "how to evaluate entity resolution systems (Binette et al., 2024)",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems:",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "An Entity-Centric Framework with Application to",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "evaluation framework with the following components.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "represents the elements of the evaluation framework as well as their interdependencies.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ", we introduce the proposed methodology. In section",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". Most of these data sets provide “ground truth” disambiguation (of various quality) of a specific subset of inventors for a given time period. They are all cluster samples that fit our evaluation framework. However, except for the new inventor benchmark data developed in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". All other linkages are classified as operational, such as linkages that support specific steps in a sample survey, e.g., frame maintenance operations, like removing duplicates or linking different sampling frames in a multi-frame survey. For all the linkages, regardless of their purpose, the accuracy of the linkage decisions is measured with clerical reviews or a statistical model.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We now describe our evaluation framework in detail.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". To evaluate the entity resolution system, we introduce a methodology that samples clusters",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "how to evaluate entity resolution systems (Binette et al., 2024)",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.",
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "A parent and subsidiary appear together in an ownership filing",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
+    "url": "https://arxiv.org/html/2404.05622",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ecalpro.com/ja/methodology",
+    "url": "https://arxiv.org/abs/2404.05622",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://joss.theoj.org/papers/10.21105/joss.05619.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.rootmetrics.com/ja-JP/methodology",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://ai.access-company.com/articles-18/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.concur.co.jp/products/three-way-match",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://www.doable.jp/concept/SMP/doablesmp.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lightech.co.jp/service-shogo",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://claudecodetec.com/blog/B02/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/html/2607.26298v1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/LanguageTechnology/comments/12h2b5y/evaluation_of_entity_resolution_entity_linking/",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
  "search_log": [
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） site:note.com",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "http://www.doable.jp/concept/SMP/doablesmp.html",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://lightech.co.jp/service-shogo"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） note",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "http://www.doable.jp/concept/SMP/doablesmp.html",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://lightech.co.jp/service-shogo"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） やり方",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "http://www.doable.jp/concept/SMP/doablesmp.html",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://lightech.co.jp/service-shogo"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） 事例",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://claudecodetec.com/blog/B02/",
-    "https://lightech.co.jp/service-shogo"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "entity resolution accept reject threshold human review band cluster-level precision recall evaluation",
    "results": [
-    "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://arxiv.org/html/2607.26298v1",
-    "https://dataladder.com/best-entity-resolution-software/",
-    "https://aws.amazon.com/blogs/industries/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/",
-    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "https://www.reddit.com/r/LanguageTechnology/comments/12h2b5y/evaluation_of_entity_resolution_entity_linking/",
-    "http://home.cse.ust.hk/~leichen/courses/mscit6000d/notes/entityresolution.pdf",
-    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "https://arxiv.org/html/2404.05622"
+    "https://arxiv.org/html/2404.05622",
+    "https://arxiv.org/abs/2404.05622",
+    "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "https://joss.theoj.org/papers/10.21105/joss.05619.pdf",
+    "https://www.refontelearning.com/blog/entity-resolution-record-confidence-governance"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）",
    "results": [
-    "https://note.com/tasty_dunlin998/n/n48e63a2c2e3a",
-    "https://note.com/masa_wunder/n/ne5540ae961f4",
-    "https://note.com/satoruhiguchi/n/n645bc9cbb946",
-    "https://note.com/paguinu/n/n18d688521707",
-    "https://note.com/sharoshiengineer/n/n213cdf0dafe7",
-    "https://note.com/karine_tln/n/n5504114a6081",
-    "https://note.com/cute_hebe442/n/n329cc3e5bc91",
-    "https://note.com/satoruhiguchi/n/n3c9284227d45",
-    "https://note.com/fuji_kururi/n/nf792931f9eb4",
-    "https://note.com/reading_monkey/n/n8896c76748c7"
+    "https://note.com/note_hanbai_lab/n/ne9fcabc98f46",
+    "https://note.com/greedybird/n/n07480693e19b",
+    "https://note.com/vaizo_ai/n/n85c441ad10c0",
+    "https://note.com/hike_inc/n/n56a0b2d540f7",
+    "https://note.com/hike_inc/n/nd4f1d3615192",
+    "https://note.com/kazu_sales_ai/n/n08aa6081db2e",
+    "https://note.com/hike_inc/n/nec8e77d11fbd"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）",
    "results": [
-    "https://x.com/toyokumo_/status/2082292528892825957",
+    "https://x.com/ai_commu_ito/status/2104402904027373806",
+    "https://x.com/minamisawa_h",
+    "https://x.com/minamisawa_h/status/2123743172274815139",
+    "https://x.com/kaikei_ai_lab/status/2121913758482395524",
     "https://x.com/kaikei_ai/status/2080047307937251726",
     "https://x.com/shippioinc/status/2087389357552640307",
-    "https://x.com/komoriku_ai/status/2101688725034185120",
-    "https://x.com/Brushup_jp/status/2067428337035903464",
-    "https://x.com/topipi_ai/status/2103092082730471433",
-    "https://x.com/taku_taku_taku7/status/2114122262131495302"
+    "https://x.com/komoriku_ai/status/2101688725034185120"
    ],
    "engines": [
     "ddgs:google"
@@ -777,12 +991,12 @@
    "query": "site:linkedin.com 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）",
    "results": [
     "https://www.linkedin.com/posts/sapfico_3分で分かる-sap-cash-application-の仕組み-sap-cash-activity-6370590946987507712-0GIU",
-    "https://jp.linkedin.com/pulse/how-i-revolutionized-bank-reconciliation-ai-from-30-balasubramanian-zrrhc?tl=ja",
     "https://jp.linkedin.com/pulse/robotic-process-automation-bank-reconciliation-sap-s4hana-bandara-z2fhc?tl=ja",
+    "https://jp.linkedin.com/pulse/how-i-revolutionized-bank-reconciliation-ai-from-30-balasubramanian-zrrhc?tl=ja",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7347495354709196801/",
     "https://jp.linkedin.com/pulse/how-reconciliation-automation-saves-time-improves-accuracy-koshai-fclyc?tl=ja",
     "https://jp.linkedin.com/pulse/bank-reconciliation-automation-explained-from-manual-processes-mtaac?tl=ja",
-    "https://jp.linkedin.com/posts/rakus-co-ltd-_ラクス楽楽請求に自動照合オプションを提供開始-ニュース-株式会社-activity-7495988611994054656-ZyeG",
-    "https://jp.linkedin.com/pulse/finally-automate-bank-reconciliation-ai-corporate-treasury-101-1e?tl=ja"
+    "https://jp.linkedin.com/posts/shearwater-japan_残高照合の自動化とは経理効率化を実現するoracle-netsuite活用法-activity-7375000779482460160-q4Wj"
    ],
    "engines": [
     "ddgs:google"
@@ -793,12 +1007,12 @@
    "query": "site:facebook.com 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）",
    "results": [
     "https://www.facebook.com/anlabjp/videos/製造業の図面業務をaiでもっと効率的に図面リーダーではaiが図面から必要な情報を自動で読み取りデータとして整理管理できます図番や部品名材質などから必要な図面をす/1395844352526726/",
+    "https://www.facebook.com/anlabjp/videos/製造業の図面業務をaiでもっと効率的に-図面リーダーではaiが図面から必要な情報を自動で読み取りデータとして整理管理できます-図番や部品名材質などから必要な図面/1395844352526726/",
     "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
-    "https://www.facebook.com/brushup.net/posts/原稿とpdfの自動照合にaiを搭載ウェビナーのお知らせ人の体力的精神的負担を大幅に減らすexcel原稿とpdfの自動照合本機能にaiを搭載し商品パッケージカタロ/1466474791944983/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/便利機能紹介gx-works3-照合機能シーケンサとパソコンにバックアップしている-gxworks3-のプロジェクトが不一致となって困ったことはありませんかその/595314109421130/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/便利機能紹介gx-works3-ユースケース編シーケンサの運用で既存プログラムからの変更箇所がわからなくなって困ったことはありませんかそのお悩みgxworks3/568435528775655/",
     "https://www.facebook.com/SansanJapan/posts/bill-oneに請求書の照合業務をアシストするai新機能を実装しました請求書と納品検収データに記載された品目をaiが比較し表記ゆれがあっても同一品目を特定照合/1436432445186761/",
-    "https://www.facebook.com/JapanKomori/videos/印刷機の機能紹介念のためもう一度確認しておこう版キズの見落としによる不正紙の発生を防ぐため何度も確認を重ねるその積み重ねが現場の負担になっていませんか刷版データ/1087052840354007/"
+    "https://www.facebook.com/brushup.net/posts/原稿とpdfの自動照合にaiを搭載ウェビナーのお知らせ人の体力的精神的負担を大幅に減らすexcel原稿とpdfの自動照合本機能にaiを搭載し商品パッケージカタロ/1466474791944983/",
+    "https://www.facebook.com/MitsubishiElectricFA.JP/photos/便利機能紹介gx-works3-照合機能シーケンサ-のプログラムを作成する際の便利機能をご紹介編集していたプログラムやパラメータの変更箇所がわからなくなったru/415578364041658/",
+    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/便利機能紹介gx-works3-ユースケース編シーケンサの運用で既存プログラムからの変更箇所がわからなくなって困ったことはありませんかそのお悩みgxworks3/568435528775655/"
    ],
    "engines": [
     "ddgs:google"
@@ -807,65 +1021,364 @@
   },
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） note 社長",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://lightech.co.jp/service-shogo",
-    "https://www.obayashi.co.jp/technology/shoho/088/2024_088_32.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら） X 投稿",
-   "results": [
-    "https://lefixea.jp/articles/tls-cultural-heritage-survey101",
-    "https://ecalpro.com/ja/methodology",
-    "https://www.mlit.go.jp/sogoseisaku/soukou/content/001635164.pdf",
-    "https://www.rootmetrics.com/ja-JP/methodology",
-    "https://ai.access-company.com/articles-18/",
-    "https://www.concur.co.jp/products/three-way-match",
-    "http://www.doable.jp/concept/SMP/doablesmp.html",
-    "https://www.lastepochtools.com/planner/ja/QdzkPdW1",
-    "https://lightech.co.jp/service-shogo"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "entity resolution accept reject threshold human review band cluster-level precision recall evaluation site:linkedin.com",
    "results": [
-    "https://in.linkedin.com/in/himanshugoel9725",
-    "https://www.linkedin.com/in/tim-flocke",
-    "https://www.linkedin.com/in/foyie",
-    "https://www.linkedin.com/in/sunil-p-sharma",
-    "https://sg.linkedin.com/in/arshi-saxena",
-    "https://www.linkedin.com/in/dr-soumik-dey-ab8549a1",
-    "https://www.linkedin.com/in/melisasever",
-    "https://content.linkedin.com/content/dam/help/tns/legal/01-LinkedIn-DSA-2025-SRA-Report-August-2025.pdf",
-    "https://uk.linkedin.com/in/domingosjoao",
-    "https://in.linkedin.com/in/kundan-sakargayen"
+    "https://www.linkedin.com/pulse/building-scalable-entity-resolution-pipeline-under-pressure-singhal-kcfrc/",
+    "https://www.linkedin.com/pulse/choosing-right-metrics-recall-precision-pr-curve-roc-juan-carlos-cfeef",
+    "https://pe.linkedin.com/pulse/evaluating-logistic-regression-models-precision-recall-rashid-rgcyc",
+    "https://jp.linkedin.com/pulse/llm-papers-reading-notes-may-2025-jean-david-ruvini-w2gjc?tl=ja",
+    "https://www.linkedin.com/pulse/entity-resolution-your-data-has-been-trying-tell-you-something-3nhme",
+    "https://www.linkedin.com/pulse/understanding-machine-learning-model-evaluation-metrics-ayush-gupta-5a73e/",
+    "https://www.linkedin.com/pulse/day-31-model-evaluation-metrics-accuracy-precision-recall-clemence-ax9fc/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
- "missing": {
-  "一次情報の探し方": "記載なし（読んだ16頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "records of distinct things are accepted as one identity; this includes a mistaken link that contaminates a larger group.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The review packet should expose both supporting and conflicting observations before presenting a disposition. Splink's labeling interface allows predictions to be hidden because they could bias the clerical labeler. An independent first judgment followed by comparison with the machine's recommendation is therefore a defensible evaluation design, though its usefulness should be tested locally.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Mistaken Identity In Credit Report",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "HUMO partitions human and machine work, and r-HUMO prioritizes inspection using estimated risk.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimates an event frequency whose relationship to observed correctness has been assessed.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "asks whether the proposed action meets an explicit decision rule. These are separate tests. Guo and colleagues define calibration through probability estimates representative of actual correctness likelihood; Doidge and colleagues note that interpreting match weights as probabilities requires stronger assumptions than ranking candidates.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "identify whether the output is a distance, weight, ranking score, estimated probability, or rule outcome.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "state the source combinations and candidate-generation process on which probability estimates were assessed.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Cluster dependence, selective sampling, or uncertain audit labels invalidate that simple interpretation. Moreover, accepted-case audits do not establish recall: UK guidance says clerical review is more useful for precision, and ONS estimated recall by searching samples of unmatched records. Report the sampling frame alongside every bound.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A sample of only linked pairs estimates precision and says nothing about recall.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": ": accept a policy-admissible action, review a case where expertise or additional evidence can change the outcome, or hold it unresolved when identity cannot be established. UK government guidance explicitly recognizes that insufficient evidence can defeat both human and algorithmic classification; reject-option research treats abstention as a legitimate designed outcome.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Assigning such a case to a person does not itself supply distinguishing evidence.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The distinction is consistent with reject-option classification, which permits abstention in uncertain cases. Franc, Prusa, and Voracek analyze selective risk and coverage; Bartlett and Wegkamp model declining classification at a specified cost. These papers support treating abstention as a designed outcome, without supplying a ready-made identity policy.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "synthetic, hypothetical examples",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". Every disposition assumes the policy stated in its row; the examples are not measured vendor behavior.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The name-change and relationship examples reflect distinctions found in registry documentation. ROR updates an existing record for a simple name change and distinguishes temporal and structural relationships; GLEIF separately identifies parent and child legal entities. These sources support the distinctions, not the hypothetical case outcomes.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "selects labels to improve a model; Settles describes achieving greater accuracy with fewer labeled training examples.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "selects cases to correct consequential current outputs. Dedupe's uncertain-pair interface illustrates the learning objective, while r-HUMO explicitly uses risk analysis to prioritize inspection. These purposes may overlap but should be measured separately.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". The harm weights are explicit policy inputs, not learned facts or universal monetary values. A complete policy should also compare the consequences of holding a case unresolved, delaying action, and introducing an incorrect decision during review. Reject-option research explicitly treats declining classification as having a cost.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the date or evidence change that triggers reevaluation of an unresolved case.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Seek greater accuracy with fewer labeled training examples.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Select cases to correct consequential current outputs.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Fixed-capacity allocation (Hypothetical Example)",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "By use case and by industry.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data showcases and customer case studies.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "What does a ten-record example show?",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "that she spent about seven years trying to correct it and that she won a $5.3 million award in a federal case. No pair-level average would have shown that link.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "One wrong link costs five pairs in the ten-record example but one profile.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Who labelled, and how unresolved cases were scored",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Dropping unresolved pairs removes the hard cases; our",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The target has one last constraint: the sample must be able to prove it, and a hand-labelled extract is often too small. By the rule of three, zero errors in n independent cases put the 95% upper bound on the error rate at about 3 divided by n (the exact bound is 1 minus 0.05 to the power 1/n).",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "These studies motivate allocation methods but do not guarantee production reviewer performance. HUMO's experiments supplied hidden ground-truth labels when manual verification was requested.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The research literature offers useful allocation methods.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", the human and machine cooperation framework described by Chen and colleagues, partitions entity-resolution work between humans and machines.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", developed by Hou and colleagues, prioritizes inspection using risk analysis informed by human labels. These are study-specific frameworks, rather than universal operating guarantees for every knowledge system.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "describes a comparison according to a particular method. A",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These are dataset- and method-specific experimental results.",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/quality-assessment-in-data-linkage",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/longitudinal-linkage-of-administrative-data-design-principles-and-the-total-error-framework",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How should a bank run the measurement, step by step?",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "that the F-measure is a weighted sum of precision and recall whose weights depend on the linkage method, so the system sets the trade-off and not the bank. The UK Government’s",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Two vendors’ figures compare only when every choice above matches (the unit, the share of easy matches, the labels, the threshold, the sample and the candidate step), and read-outs rarely state them.",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Build a Ground-Truth Dataset for Entity Resolution in 2026",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Monitor Entity Resolution Accuracy After Deployment: 7 Metrics for 2026",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation",
+    "url": "https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "A parent and subsidiary appear together in an ownership filing",
+    "url": "https://reliablecontext.com/articles/entity-resolution-decisions-human-review",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T00:53:57.522779+00:00"
 }

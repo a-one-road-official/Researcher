@@ -1,0 +1,413 @@
+{
+ "name": "Checkars",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T12:02:07.534959+00:00",
+ "official_url": "https://www.checkars.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.",
+    "url": "https://www.checkars.com/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Checkars Chile (@checkarscl) - Facebook Checkars Chile (@checkarscl) - Facebook Facebook https://www.facebook.com > ... > Motor vehicle company",
+    "url": "https://www.facebook.com/checkarscl/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.checkars.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qrnkYfVXRgQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kanayukawa/n/n43ee393e0421",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nihonkasetsu.co.jp/product/44.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jcct.co.jp/manufacturer/chasefilter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizresearch.net/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/plus/article/7044",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://surexs.com/ja/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Checkers_(Japanese_band)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/itm/315730770795",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.japanesecartrade.com/checker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=PsKVi35CeJE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963jYw8Cy5ESniBHc5_p55o9by6PFaAmab9iVCrDw_kZ-TujBRJs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DXeDHUJAkPh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.looksomething.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/checkr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/check-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Checkers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.restaurantdive.com/news/checkers-rallys-parent-lands-20m-in-private-equity-funding/593130/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/checkarscl/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Checkars 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BA",
+    "https://www.youtube.com/watch?v=qrnkYfVXRgQ",
+    "https://note.com/kanayukawa/n/n43ee393e0421",
+    "https://www.nihonkasetsu.co.jp/product/44.php",
+    "https://sites.google.com/site/japancheckersdraughts/",
+    "https://www.youtube.com/channel/UCByPvN5wFmTnsI3kejSpOsA/about",
+    "https://www.doppler-system.jp/02product/checkcars.htm",
+    "https://otn.fujitv.co.jp/the_checkers/",
+    "https://checkerslive.jp/",
+    "https://note.com/mici_ai/n/n275d19d1cd7a"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Checkars 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jcct.co.jp/manufacturer/chasefilter/",
+    "https://bizresearch.net/company",
+    "https://www.bgent.net/plus/article/7044",
+    "https://surexs.com/ja/index",
+    "https://hkn.jp/case/challenger/",
+    "https://www.cmsc.co.jp/index.php",
+    "https://www.kkhashi.com/",
+    "https://www.scpartners.co.jp/",
+    "https://compalyze.co.jp/company/7010001210714",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Checkars Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/The_Checkers_(Japanese_band)",
+    "https://www.ebay.com/itm/315730770795",
+    "https://www.japanesecartrade.com/checker/",
+    "https://www.youtube.com/watch?v=PsKVi35CeJE",
+    "https://help.checkr.com/s/article/6608562040471-Japan-Background-Screening",
+    "https://www.trustpilot.com/review/www.checkars.com",
+    "https://music.youtube.com/@checkerslove",
+    "https://jpop.fandom.com/wiki/THE_CHECKERS",
+    "https://groups.oist.jp/resource-center/shaken",
+    "https://ja.wikipedia.org/wiki/チェッカーズ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Checkars manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963jYw8Cy5ESniBHc5_p55o9by6PFaAmab9iVCrDw_kZ-TujBRJs",
+    "https://highqa.com/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.instagram.com/reel/DXeDHUJAkPh/",
+    "https://www.industryweek.com/leadership/strategic-planning-execution/article/21261091/winning-with-customer-case-studies-4-tips-6-pitfalls",
+    "https://www.manufacturingsuccess.org/case-studies",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://safetychain.com/resources/case-studies",
+    "https://www.protoexpress.com/blog/quickturn-pcb-case-study/",
+    "https://www.casestudies.com/customer/checkers-rallys"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Checkars white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.looksomething.com/resellers",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Checkars founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/checkr",
+    "https://getlatka.com/companies/check-technologies",
+    "https://growjo.com/company/Checkers",
+    "https://www.restaurantdive.com/news/checkers-rallys-parent-lands-20m-in-private-equity-funding/593130/",
+    "https://www.nteu.org/blog/2023/01/10/fact-checkers-set-record-straight",
+    "https://bullfincher.io/",
+    "https://finance.yahoo.com/sectors/technology/articles/5-billion-startup-checkr-employees-114506974.html",
+    "https://www.facebook.com/100094432740676/posts/checkers-sixty60-hit-r255-billion-in-revenue-thanks-to-two-people-donald-valoyi/940439829113767/",
+    "https://www.franchisetimes.com/issue-archive/2022/november/how-the-ceo-of-checkers-rally-s-is-embracing-new-technology/article_5b602712-50b2-11ed-a094-2ff832c63e1d.html",
+    "https://compworth.com/company/checkers"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Checkars",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/",
+    "https://note.com/ai_hisho_nikki/n/n78fcce246328?hl=en",
+    "https://note.com/gifted_sage8805/n/n360e5fed2ffb?hl=en",
+    "https://note.com/kkuramitsu/n/n21af97c49ced?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Checkars",
+   "results": [
+    "https://x.com/CheckersRallys",
+    "https://x.com/CheckersHockey",
+    "https://x.com/CheckersSA",
+    "https://x.com/Sixty60_Tweets",
+    "https://x.com/chexchess",
+    "https://x.com/Sixty60_Tweets/with_replies",
+    "https://x.com/CheckersFoods/reposts",
+    "https://x.com/vincemarrow/status/2126357160502149281",
+    "https://x.com/checker",
+    "https://x.com/CheckersRallys/status/1943802505156047235"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Checkars",
+   "results": [
+    "https://uy.linkedin.com/in/juancruzdelarua",
+    "https://mx.linkedin.com/in/germanacedo/es",
+    "https://es.linkedin.com/posts/juancruzdelarua_despu%C3%A9s-de-8-a%C3%B1os-entre-checkars-y-kavak-activity-7518310765540384768-4Ss5",
+    "https://de.linkedin.com/in/juliankortendieck",
+    "https://mx.linkedin.com/company/kavakcom",
+    "https://www.linkedin.com/company/satya-latam",
+    "https://www.linkedin.com/pub/dir/Nobuhle/Ntini",
+    "https://mx.linkedin.com/in/lucas-posbeyikian-63a819ab/es",
+    "https://www.linkedin.com/pub/dir/Amanda/Phakathi",
+    "https://www.linkedin.com/company/checkers-&-rally’s-drive-in-restaurants"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Checkars",
+   "results": [
+    "https://www.facebook.com/checkerscustardofficial/posts/some-custard-takes-are-simply-unacceptable-in-2026-you-cant-make-custardif-we-mi/1583243220515884/",
+    "https://www.facebook.com/checkarscl/",
+    "https://www.facebook.com/groups/3109385039275075/posts/4551567958390102/",
+    "https://www.facebook.com/groups/3109385039275075/posts/4551824468364451/",
+    "https://www.facebook.com/checkerssa/posts/welcome-to-xtra-xtra-weekend-at-checkers-its-the-biggest-sales-event-of-the-year/3762907643812858/",
+    "https://www.facebook.com/groups/pwlicenturion/posts/4379456032365581/",
+    "https://www.facebook.com/groups/1213511439756880/posts/1765140654593953/",
+    "https://www.facebook.com/checkerssa/",
+    "https://www.facebook.com/checkersrallys/",
+    "https://business.facebook.com/groups/onlnecheckerslibrary/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Checkars note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/tadkiyokawa",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Checkars X 投稿",
+   "results": [
+    "https://x.com/CheckersSA",
+    "https://www.cjr.org/analysis/x-twitter-ai-fact-checkers-community-notes-misinformation-bots.php",
+    "https://www.facebook.com/checkerssa/?locale=ja_JP",
+    "https://x.com/CheckersHockey",
+    "https://www.youtube.com/watch?v=5rLCYRbBIUI",
+    "https://opentweet.io/tools/x-card-validator",
+    "https://note.com/brushandprompt/n/n42346c45989f",
+    "https://jp.linkedin.com/company/checkers-safety",
+    "https://x.com/CheckeredArts",
+    "https://x.com/Checkers_x"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

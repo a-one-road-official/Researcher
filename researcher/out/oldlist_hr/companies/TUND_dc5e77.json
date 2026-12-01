@@ -1,0 +1,815 @@
+{
+ "name": "TUND",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:46:16.944974+00:00",
+ "official_url": "https://tund.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "TUND integriert UHF-RFID in bestehende Prozesse und IT – von der mobilen Erfassung per Smartphone über LED-geführte Kommissionierung bis zur automatischen Nachbestellung.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Adapter 14 Tage im eigenen Prozess testen.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkt · TUND Smart Adapter",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Gibt Tag-Daten wie eine Tastatur aus – direkt in Excel oder Ihre App, ohne Programmierung.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktdetails & technische Daten →",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Antippen. Aufleuchten. Bestätigt. Batterielose NFC-Tags und -Karten mit bis zu fünf farbigen LEDs – jedes Smartphone wird zum Reader. Für Asset-Status, Zutritts-Onboarding und Visitenkarten, mit ReadFind-IoT.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Röhrchen mit LED-RFID-Tag leuchten auf Abruf – Find-by-Light direkt am Probengefäß.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion · UHF-RFID",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktion · Find-by-Light",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Video 1",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Video 2",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "LED-Suchsystem für Objektträger & Proben",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Box scannen, gesuchten Objektträger oder die Probe per Licht finden, Entnahme dokumentieren.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ist-Prozesse aufnehmen, Einsparpotenzial beziffern.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Reader und Drucker verschiedener Hersteller stehen in unserem Testpark für Ihren Proof of Concept bereit.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "RFID-Projekte im eigenen Unternehmen umsetzen",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ja, mit passenden On-Metal-Tags und abgestimmten Antennen. Vor dem Rollout prüfen wir Ihre Umgebung vor Ort – wie bei Guth Ventiltechnik.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie beschreiben Ihren Anwendungsfall, wir stellen das passende Kit zusammen. Sie testen 14 Tage im eigenen Prozess und besprechen die Ergebnisse mit uns.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Testen Sie RFID in Ihrem eigenen Prozess.",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Lieber direkt sprechen?",
+    "url": "https://tund.de/",
+    "pass": 1
+   },
+   {
+    "quote": "日産新型アルマーダ 初PROグレード：日本発売期待のパトロール兄弟車 価格 850万円か",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部改良モデルが今冬に日本導入予定 - カー・アンド・ドライバーonline [CAR and DRIVER]",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部改良モデルが今冬に日本導入予定",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタが一部改良を果たした米国生産のピックアップトラック「タンドラ」を今冬に日本で発売すると予告",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車は2026年11月6日、米国工場で生産するピックアップトラック「タンドラ（Tundra）」の一部改良を実施し、今冬に日本で発売すると発表した",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "▲トヨタが一部改良した米国生産のピックアップトラック「タンドラ」を今冬に日本で発売すると発表",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "米国のTMMTXテキサス工場で生産するタンドラの日本導入は、日本市場での幅広いユーザーニーズに応えるとともに、より良い日米貿易関係に貢献していくことが目的",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "また、日米交渉を受けて本年2月16日に施行された、米国で製造され、米国の安全性に適合する車両について日本国内で追加の試験を行わずに販売できる新制度を活用している",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」が日本発売",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "まずは東京で販売を開始 - カー・アンド・ドライバーonline [CAR and DRIVER]",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタがより良い日米貿易関係への貢献と日本の幅広いユーザーへの対応を目的に、米国生産のピックアップトラック「タンドラ」を日本で発売",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "まずはトヨタモビリティ東京を通じて販売し、今夏以降に全国展開を予定",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車は2026年4月2日、米国工場で生産したピックアップトラック「タンドラ（Tundra）」を日本に導入し、同日よりトヨタモビリティ東京を通じて販売を開始した",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "▲トヨタ・タンドラ1794 Edition 価格：1200万円 全長5930×全幅2030×全高1980mm ホイールベース3700mm 車重2600kg 乗車定員5名 まずはトヨタモビリティ東京を通じて販売し、今夏以降に全国展開を予定",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "米国のTMMTXテキサス工場で生産するタンドラの日本導入は、日本市場での幅広いユーザーニーズに応えるとともに、より良い日米貿易関係に貢献していくことが目的",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "また、日米交渉を受けて本年2月16日に施行された、米国で製造され、米国の安全性に適合する車両について日本国内で追加の試験を行わずに販売できる新制度を活用している",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "本年2月16日に施行された、米国で製造され、米国の安全性に適合する車両について日本国内で追加の試験を行わずに販売できる新制度を活用して日本に導入する",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ タンドラってどんな車？米国から逆輸入 ピックアップトラック日本導入へ！価格・スペック解説 | 新型車解説の自動車メディアTRANS CAR（トランスカー）",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ タンドラってどんな車？米国から逆輸入 ピックアップトラック日本導入へ！価格・スペック解説",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタは2025年12月19日、米国で生産している「タンドラ」「カムリ」「ハイランダー」の3車種について、2026年から順次日本市場への導入を検討していることを正式発表しました",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "この計画は、米国関税対策の一環として、アメリカから日本への逆輸入という形で実現が目指されています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、この話題のトヨタ タンドラについて、そのデザインから性能、価格、そして日本での展開可能性まで、詳しく掘り下げていきます",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ カムリ日本復活、ハイランダー・タンドラ上陸へ！米国関税で逆輸入へ 日本のラインナップ拡大",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタが2025年12月19日、米国で生産する3車種を2026年から順次日本市場へ導入する検討を発表しました",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内での正式な価格設定はまだ発表されていませんが、トヨタが2026年から順次導入を検討している段階のため、今後の続報が待たれます",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "米国での価格を基準にすると、輸送コストや関税、日本仕様への対応などを考慮すれば、600万円台後半から1,200万円を超える価格帯になる可能性が高いと予想されます",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、現時点で日本国内の中古車市場では、並行輸入されたタンドラが300万円台から1,200万円台で取引されています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、日本市場への導入については、トヨタが2025年12月19日に正式発表を行い、2026年から順次導入を検討していることが明らかになりました",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "米国関税対策としてアメリカから日本への逆輸入という形をとることから、今後の関税政策や為替動向、さらには日本国内の規制対応などが発売時期に影響を与える可能性があります",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ タンドラ、今冬日本発売｜改良新型 価格1200万円",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本では通信・道路環境の違いによる機能制限があります",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ タンドラの日本正規導入は、トヨタが2025年12月19日に公式発表しており、2026年から順次日本市場への導入を検討しています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "これは、米国で生産されるカムリやハイランダーとともに進められる計画の一環であり、米国関税対策としてアメリカから日本への逆輸入という形で実現が目指されています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "この発表は、日本経済新聞によるスクープを受けてトヨタが正式にリリースしたもので、「逆輸入」ではなく「正規輸入」という形で位置づけられています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "フルサイズピックアップという、日本の道路事情や駐車場環境には必ずしもマッチしないサイズの車両だけに、販売台数は限定的になることが予想されますが、アメ車好きやピックアップトラック愛好家にとっては待望のニュースといえるでしょう",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "全長6,236mm、全幅2,037mmという巨体は、米国の広大な道路には適していますが、日本の狭い道路や駐車場では取り回しに苦労するでしょう",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のガソリン価格を考慮すれば、ランニングコストはかなりの負担となります",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本導入が検討されているとはいえ、価格設定はまだ不明瞭です",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本での実用性を考えれば、同じトヨタのハイラックスのほうが現実的な選択肢といえます",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内においては、同じトヨタのハイラックスがある意味でライバルといえるでしょう",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "サイズがひと回り小さく、日本の道路事情に適合しやすいハイラックスは、実用性重視のユーザーにとって現実的な選択肢となります",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタが2025年12月19日に発表した米国生産車の日本導入計画により、タンドラはカムリやハイランダーとともに2026年から順次日本市場への正規導入が検討されています",
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部... — Nov 24, 2026 · フロントデザインの刷新や安全機能のバージョンアップなどを実施 トヨタ自動車は2026年11月6日、米国工場で生産するピックアップトラック「タンドラ（Tundra）」の一部改良を実施し、今冬に日本で発売すると発表した。",
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」が日本... — Apr 2, 2026 · トヨタ自動車は2026年4月2日、米国工場で生産したピックアップトラック「タンドラ（Tundra）」を日本に導入し、同日よりトヨタモビリティ東京を通じて販売を開始した。 導入グレードは本国の上級仕様の「1794 Edition」で、車両価格は1200万円に設定する。",
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "pass": 3
+   },
+   {
+    "quote": "Tuned Japan - FacebookTuned Japan - YouTubeTUND – RFID-Integration, Smart Adapter & Find-by-LightTuned Japan | Visit www.tunedjapan.com for all the lastest ...Tuned Japan (@boostedka) / XTUND – RFID-Integration, Smart Adapter & Find-by-LightTUND - LinkedIn — Sep 16, 2022 · Tuned Japan. 14,307 followers · 1 talking about this. Your number 1 source for JDM goodies straight from the best tuning shops",
+    "url": "https://www.facebook.com/tunedinjapan/",
+    "pass": 3
+   },
+   {
+    "quote": "TUND – RFID-Integration, Smart Adapter & Find-by-Light — TUND integrates UHF RFID into your existing processes and IT – from mobile capture with a smartphone to LED-guided picking and automated replenishment. Test the Smart Adapter for 14 days in your own process. Six solutions, one goal: processes without searching and counting.",
+    "url": "https://tund.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Guth Ventiltechnik case study: Find-by-Light | TUND — Guth Ventiltechnik uses LED RFID labels on paternoster shelves: 60 % shorter lead time, 30 % more picks, almost error-free. Implemented by TUND.",
+    "url": "https://tund.de/en/references/guth-ventiltechnik-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "STIHL: RFID stocktaking in 2–3 instead of 14 days | TUND — Stocktaking was manual: every item was scanned by barcode or counted individually. This tied up staff for around two weeks, interrupted operations and produced stock figures that were outdated the following day. TUND labelled the items with UHF RFID transponders and switched capture to bulk reading.",
+    "url": "https://tund.de/en/references/stihl-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Tund Gmbh - Crunchbase Company Profile & Funding — With the RecoFID offering, TUND enables reuse of RFID labels in closed-loop applications to reduce tag consumption. TUND also provides consulting, training, feasibility studies and ongoing support for RFID projects across logistics, retail, healthcare and industrial supply chains.",
+    "url": "https://www.crunchbase.com/organization/tund-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TUND (@TUND) / Posts / X TUND Joined: Jul 17, 2008 1 1 30 TUNDTUND Jul 16 i am looking to find friends in CAli to help locate a good job 💬0 🔄0 🤍2 0 📎",
+    "url": "https://x.com/tund",
+    "pass": 3
+   },
+   {
+    "quote": "tund£ (@tunde_williams) / X Excited about the upcoming $ BUBBLE coin in the @ Imaginary_Ones Web3 entertainment ecosystem! With HUGE Web3 partnerships such as HUGO, Samsung, OKX and more. Let’s BUBBLE the world together 🫧 🫧 @ GetBubbleCoin 3 22 tund£ @tunde_williams Jan 3, 2024 @ DAgangawilliams @ CWEmbassy @ AirdropDao BitDegree @BitDegree Dec 21, 2023",
+    "url": "https://x.com/Tunde_williams",
+    "pass": 3
+   },
+   {
+    "quote": "Tund£ Manchester (@tunde_mcr) / Posts / X 🤍 2 0 📎 Tund£ Manchester tunde_mcr Aug 17 Tund£ Ft Joe Blow & AJ - Mob City [Music Video] | Link Up TV youtu.be/_DGq4d_GFVo via @YouTube Check out my new vid",
+    "url": "https://x.com/tunde_mcr",
+    "pass": 3
+   },
+   {
+    "quote": "tund! (@nosoap_rad1o) / Posts / X tund! 🩵 (@nosoap_rad1o) - Posts - alt account for personal venting and confidence talking to others. 18, bi i love 1-to-1s btw, if y... | X (formerly Twitter)",
+    "url": "https://x.com/nosoap_rad1o",
+    "pass": 3
+   },
+   {
+    "quote": "tund (@tundjt) / Posts / X Jul 9, 2012 · tund (@tundjt) - Posts - 💻 Frontend Developer 🎨 UI + UX Designer 🖼️ Moderator for Cosmic Labs | X (formerly Twitter)",
+    "url": "https://x.com/tundjt",
+    "pass": 3
+   },
+   {
+    "quote": "Tund3 (@__tund3) / X Tund3 @__tund3 Mar 13, 2025 I enjoyed interacting with @ malda_xyz x @ RiscZero testnet, it was an eye opener for me into the RiscZero world, and a knowledge update on DeFi 3 6 Tund3",
+    "url": "https://x.com/__tund3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TUND - LinkedIn TUND | 610 followers on LinkedIn. We help customers to improve their processes by using RFID technology. | We are a young and innovative startup.",
+    "url": "https://www.linkedin.com/company/tund-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Tund Theerawit - Robotics Researcher | Reinforcement Learning ... View Tund Theerawit’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/tund-theerawit",
+    "pass": 3
+   },
+   {
+    "quote": "tund n - Self Employed at self | LinkedIn Self Employed at self · Experience: self · Location: Greater Calgary Metropolitan Area. View tund n’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://ca.linkedin.com/in/tund-n-361380188",
+    "pass": 3
+   },
+   {
+    "quote": "Jj Tund - -- | LinkedInAgnessa Tund - Software developer | LinkedInTUND LAMIDI - TELL | LinkedIntund Salimon - A hardworking and motivated employee | LinkedIn -- · Experience: Bishop Challoner School · Location: RG21 3AA. View Jj Tund’s profile on LinkedIn, a professional community of 1 billion members. Software developer · Experience: Tervise ja Heaolu Infosüsteemide Keskus // Health and Welfare ",
+    "url": "https://uk.linkedin.com/in/jj-tund-125547313",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TUDN MEX | Mexico City - FacebookTUND - FacebookFacebook - log in or sign upLog Into FacebookTund | Vancouver BC - FacebookTuned Applications - FacebookTunde Baiyewu - Facebook 2 days ago · TUDN MEX, Mexico City. 15,781,473 followers · 2,280,685 talking about this · 21,083 were here. Las mejores historias se viven en el deporte y lo mejor del deporte se vive por TUDN. TUND. 5,576 followers · 125 t",
+    "url": "https://www.facebook.com/tudnmex/",
+    "pass": 3
+   },
+   {
+    "quote": "TUND - Facebook TUND. 5,576 followers · 125 talking about this. TUND CONCEPT",
+    "url": "https://www.facebook.com/Tundconcept/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tund.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.caranddriver.co.jp/newcar/128425/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caranddriver.co.jp/newcar/114898/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autocar.jp/post/1232503",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tun.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/tunedinjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/@tunedjapan8045",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/tunedinjapan/videos/tuned-japan/1358566984227507/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tungstenautomation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tuned-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/tuned",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/tund-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/516095-20",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/tund",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Tunde_williams",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tunde_mcr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nosoap_rad1o",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tund-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/tund-theerawit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/tund-n-361380188",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/jj-tund-125547313",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tudnmex/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Tundconcept/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tundjt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/__tund3",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TUND 日本 導入",
+   "results": [
+    "https://www.caranddriver.co.jp/newcar/128425/",
+    "https://www.caranddriver.co.jp/newcar/114898/",
+    "https://transcarweb.com/toyota-tundra-3rd-2026my-jp/",
+    "https://www.autocar.jp/post/1232503",
+    "https://www.automatch-jp.com/reverse-import-cars-2026-toyota-honda-nissan/",
+    "https://toyota.jp/tundra/",
+    "https://roadect.com/articles/news/toyota-tundra-japan-launch-2026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.toshin-dental.com/",
+    "http://tun.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://tnumber.timelyi.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "TUND Japan",
+   "results": [
+    "https://www.facebook.com/tunedinjapan/",
+    "https://www.youtube.com/@tunedjapan8045",
+    "https://tund.de/en/",
+    "https://www.facebook.com/tunedinjapan/videos/tuned-japan/1358566984227507/",
+    "https://x.com/boostedka",
+    "https://www.linkedin.com/company/tund-gmbh",
+    "https://tund.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND manufacturing customer case study",
+   "results": [
+    "https://tund.de/en/references/guth-ventiltechnik-case-study/",
+    "https://tund.de/en/references/stihl-case-study/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tungstenautomation.com/case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://github.com/ductu67/tund-docs/blob/master/database/case-study.md",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/tuned-revenue",
+    "https://startupintros.com/orgs/tuned",
+    "https://www.crunchbase.com/organization/tund-gmbh",
+    "https://pitchbook.com/profiles/company/516095-20",
+    "https://www.thecompanycheck.com/company/b/tuned/e5yql7m013w9mu26m",
+    "https://prospeo.io/c/tuned-global-revenue",
+    "https://compworth.com/company/founded"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TUND",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/hyosasa/n/nd36879962602",
+    "https://note.com/suesama/n/n21cd4a578bce",
+    "https://note.com/nobhori/n/na5470d891196"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TUND",
+   "results": [
+    "https://x.com/tund",
+    "https://x.com/Tunde_williams",
+    "https://x.com/tunde_mcr",
+    "https://x.com/nosoap_rad1o",
+    "https://x.com/tund_inc",
+    "https://x.com/tundrfid",
+    "https://x.com/TundraGhost"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TUND",
+   "results": [
+    "https://www.linkedin.com/company/tund-gmbh",
+    "https://www.linkedin.com/in/tund-theerawit",
+    "https://ca.linkedin.com/in/tund-n-361380188",
+    "https://uk.linkedin.com/in/jj-tund-125547313",
+    "https://ng.linkedin.com/in/tund-lamidi-1a887087",
+    "https://ng.linkedin.com/in/tund-salimon-193260a0",
+    "https://ee.linkedin.com/in/agnessa-tund-870611264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TUND",
+   "results": [
+    "https://www.facebook.com/tudnmex/",
+    "https://www.facebook.com/Tundconcept/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/tundcanada/",
+    "https://www.facebook.com/TunedApps/",
+    "https://www.facebook.com/TundeBaiyewu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://net.keizaikai.co.jp/archives/2379"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TUND X 投稿",
+   "results": [
+    "https://x.com/tundjt",
+    "https://x.com/__tund3",
+    "https://www.instagram.com/tund_9x/",
+    "https://tangbu.re/creators",
+    "https://www.youtube.com/@Tund_X/posts",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

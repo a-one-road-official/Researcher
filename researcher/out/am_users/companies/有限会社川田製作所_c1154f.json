@@ -1,0 +1,1144 @@
+{
+ "name": "有限会社川田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:23:32.282782+00:00",
+ "official_url": "http://www.kawada-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒250-0876 神奈川県小田原市中新田２９４−１",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社工場：神奈川県小田原市中新田294-1",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "神奈川県小田原市中新田294-1",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "川田俊介",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "約20名（パート含む）",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・精密プレス加工 ・タップ加工 ・プレス金型製作 ・治工具製作",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品が完成するまでの様々な悩み（板金かプレスか、また素材選定の判断適切か？試作から量産までの懸念点、プレス後の加工など）すべてをトータルでご相談いただけます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "テクニカルショウヨコハマは、神奈川県下最大級の工業技術・製品に関する総合見本市です",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日常的に使われる鍋や自動車部品、電子機器など、身近な製品や部品の加工に使われている加工方法がプレス加工です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工とは？加工方法の種類や製品の例をご紹介します",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は身の周りにある日用品から精密な精度を求められる医療機器の製造にまでたくさんの製品に使われている身近な加工方法です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や家電製品、電子機器など、身近なものにも多くのプレス加工品があります",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工で部品や製品を製作したいとお考えの際に、プレス加工を採用するにあたってどのようなコストがかかるのかや見積りの計算 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "身近な日用品や自動車・カメラなど、プレス加工によってさまざまな分野の製品が大量生産されていますが、そのプレス加工に欠かせない部品が「プレス金型」です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用すれば、わずか数秒で製品が作れ大量生産することで商品1つあ ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工によって作られた製品は身近な日用品から最先端のロケットまで、さまざまな分野で活用されています",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は製品が凸だとすれば、凹に相当する金型で板状の金属版を連続して打ち抜き大量に製品をつくります",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の基礎知識 プレス金型は、工業製品を大量生産のために採用する加工方法の一種「プレス加工」に必要なもの一つです",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな工業製品をつくるプレス加工に必須の要素が「金型」ですが、金型を使用すると製品を大量生産できます",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "家電や乗り物などさまざまな工業製品には、金属部品やプラスチックの樹脂部品が使用されていますが、その部品パーツを作るときに必ず必要となるのが「金型」です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使うことで製品を大量に生産できるため、同一の金型で大量に部品 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの生活に欠かせない、さまざまな製品の製造に活用されているプレス効果とその金型は部品や製品の質も左右するため、それを作 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の事業である「金属プレス加工」は、金属部品を低コストに生産する技術で、車、産業用機械、家電、OA機器等の様々な製品の製造に欠かせない技術として利用され発展してきました",
+    "url": "https://www.kawada-ss.co.jp/company/sdgs/",
+    "pass": 1
+   },
+   {
+    "quote": "この記事では、それぞれの金属プレス加工方法の特徴や、その加工方法によって作ることができる製品例、プレス加工でよく起きる不良について紹介いたします",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "せん断加工のみで製品を作ることは少なく他の加工方法と組み合わせることがほとんどです",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "絞り加工のみで製品を作ることもありますが、容器の厚みを薄く伸ばす「しごき」などと加工を複数回併用して製品に仕上げる事がほとんどです",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "物理的に絞りの回数（変形させる度合い）に限度があるため製品の幅が限られやすく難易度の高い加工方法です",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工に関わらず大量につくられる工業製品に不良はつきもなのがですが、不良品を減らすためにはその原因を知ることが大切です",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工は、自動車のドアや天井、ボウル、キッチンシンクなどの身近なものから、スペースシャトルの部品といった馴染みのないものまで、幅広い製品を生産しています",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "また、テレビやエアコンなど家電製品のボディや部品、スマートフォンなど電子機器の部品製造のほかに、プレス加工で作っている意外なものとして、いつも使っているけどとても気づきにくいものとして1円、10円、50円、500円玉といった硬貨もプレス加工で生産されています",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が欲しい部品の形状・数量・ご予算・納期などをお聞かせいただき、お客様にとってよりよい加工方法を用いて製品をご提供できればと考えております",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工とは？加工方法の種類や製品の例をご紹介します - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工とは？加工方法の種類や製品の例をご紹介します",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は身の周りにある日用品から精密な精度を求められる医療機器の製造にまでたくさんの製品に使われている身近な加工方法です",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "この記事では、プレス加工について詳しく知るためにプレス加工の種類や製品例を紹介します",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "鍋、シンクから自動車のボディまで、さまざまな製品に使われる加工法です",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工で作られた部品が使われている主な製品例",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工というと、自動車など大きな機械で使われるイメージがあるかもしれませんが、身近にある家電製品にもプレス加工は用いられています",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身近にある製品の多くがプレス加工で作られているといっても過言ではありません",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ形のものを大量生産できる製品は基本的にプレス加工でできていると言っていいほどです",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "また、眼鏡のフレームも複雑そうに見えてプレス加工による製品です",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "他にもプレス加工で作られる日用品はたくさんあるので、ぜひ身近なもので「これはプレス加工で作ったものかな？」という観点で工業製品をみてみるのもおもしろいと思います",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "このようなプレス加工の技術の進歩により身の回りの製品は日々より使いやすく、より便利になってきているのです",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が欲しい部品の形状・数量・ご予算・納期などをお聞かせいただき、お客様にとってよりよい加工方法を用いて製品をご提供できればと考えております",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工とは？メリットと製品例も紹介 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "また「曲げ加工の種類」や「製造された製品がどんな部品として使われるのか？」などの疑問についても分かりやすく解説していきます",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "コイニングの方が強い圧力で加工するため、より高い精度の製品が生産できるほか板厚が厚い被加工材も加工が可能です",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "ヘミング曲げは、断面が丸くなるため製品の安全性が高くなることが利点です",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "その理由はさまざまな金型で多種多様な製品の製造ができるためですが、曲げ加工の種類からもわかる通りV字型の金型だけでもさまざまな形に曲げることができます",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工は精度の高い製品が作れる一方で、正しい計算ができなければ理想の製品は作れません",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "被加工材の特性や板厚に応じて展開寸法をしないと、精度の高い製品が作れても寸法が合わないといった事態が起こります",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "多くの製品を生産している金属プレス加工ですが、曲げ加工も多くの製品生産に活用されています",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "特に曲げ加工では加工方法によって色々な形に成形できることから、さまざまな製品が生産されています",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "代表的な製品としてはブラケットや基盤ボックス、電源装置部品、PCのフレームなどがあり、これらは形状がどれも全く異なりますが、すべて曲げ加工によってさまざまな形に成形されたものなのです",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が欲しい部品の形状・数量・ご予算・納期などをお聞かせいただき、お客様にとってよりよい加工方法を用いて製品をご提供できればと考えております",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらにも弊社の技術・製品情報がございます",
+    "url": "https://kawata-mkkss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちが手掛ける製品は、完成品として目に触れるものばかりではありません",
+    "url": "https://www.kawata-ss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "これからも、培ってきた技術と設備力を活かし、仕事に誇りを持ちながら、信頼される製品づくりに努めてまいります",
+    "url": "https://www.kawata-ss.com/company.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産への移行も１社で対応できるのかな？",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット～大ロットまで様々なご要望にお応えできます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品が完成するまでの様々な悩み（板金かプレスか、また素材選定の判断適切か？試作から量産までの懸念点、プレス後の加工など）すべてをトータルでご相談いただけます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、板金加工は「曲げる」「切る」「穴を開ける」などの加工を板状の金属板に行う少量生産に適した加工方法です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "現代社会が、大量消費・大量生産の時代から消費の多様化・多品種小ロット生産に向かう中で、「金属プレス加工」はどうあるべきか",
+    "url": "https://www.kawada-ss.co.jp/company/sdgs/",
+    "pass": 1
+   },
+   {
+    "quote": "川田製作所では、3,000種以上の加工経験を活かし、試作から量産まで幅広い対応を得意としたプレス加工メーカーです",
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "pass": 1
+   },
+   {
+    "quote": "川田製作所では、3,000種以上の加工経験を活かし、試作から量産まで幅広い対応を得意としたプレス加工メーカーです",
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "pass": 1
+   },
+   {
+    "quote": "曲げたい形状の金型が無いときなど応急処置に多く利用され試作品の製造時にも利用されるケースが多い加工方法です",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "川田製作所では、3,000種以上の加工経験を活かし、試作から量産まで幅広い対応を得意としたプレス加工メーカーです",
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工・機械加工なら有限会社川田製作所｜短納期・小ロット対応",
+    "url": "https://www.kawata-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "手のひらサイズの小物部品加工を得意とし、1個からの小ロット生産から大量生産まで柔軟に承ります",
+    "url": "https://www.kawata-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所-リチウムイオン電池開発や試作量産をサポート",
+    "url": "https://kawata-mkkss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "リチウムイオン電池の開発者の構想を具体化・図面化し、試作から量産までお客様へご提案いたします",
+    "url": "https://kawata-mkkss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットのご依頼から量産品まで、また加工だけでなく溶接や各種処理を含めたご相談にも柔軟に対応し、",
+    "url": "https://www.kawata-ss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに電池製作の試作、量産の一貫ラインも手掛けております",
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作・部品製作、プレス、モールドの量産向け金型設計製造",
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "積層式リチウムイオン電池の試作開発用治工具の設計製造、量産向け電極抜き・ラミネート絞り型の一貫ライン、電池製造の一貫ライン",
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ファブレス化と積層式LiBの試作開発治具・金型、送りシステム",
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ホーム - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工で金型や加工の見積りを取ったが、価格が適正か分からない",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型外注にありがちな金型トラブルによる納期遅延",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の使用状況とメンテナンス実績を統合的に管理することで、トラブル発生時に迅速に対処するとともに、点検保守を通じてトラブル発生を未然に防ぎます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工はもちろん、社内に金型部門を持つことにより新規金型の製作から金型メンテナンスまで幅広い対応が可能",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現状使用されている金型や長期未使用の金型を保有している場合も、生産移管に必要な金型調査や修理、メンテナンスを一括しておまかせ頂けます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品加工の実績20年の製造/管理ノウハウ、外観検査専用の要員を積極的に育成、寸法検査はデータ化で統計的に管理、ISO9001認証取得、IATF16949のコアツール導入など、あらゆる角度から漏れのない徹底的な品質管理体制を実現しています",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費、材料費、プレス加工費、２次加工費（各種表面処理など）をワンストップでお見積り可能",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は「生産性が高い」という特徴がありますが、ひとつだけ造る場合も「金型が必要」です",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "下図のように1,000個以上生産する場合プレス加工のほうが、金型を含めてもトータルの費用が板金加工より安くなることが分かります",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※金型費が40万円の一例",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん掛かる費用は金型製作だけではありません",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の図面も無く修理も必要な状況だったのですが、同社に任せたお陰で、スピーディに生産を再開することが出来ました！",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界の取引先監査で高評価を頂くことも",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の場合、高い品質管理のレベルが求められます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "会社沿革 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "小田原市中新田に本社工場を建設，同工場内で金型部門を創設．",
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作事業を開始，資本金を900万円に増資",
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ファナック社製ロボットを利用した部品テーピングシステムを導入",
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CADを導入，自動金型設計システムの開発に着手",
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "設備情報 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工の種類 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "日常的に使われる鍋や自動車部品、電子機器など、身近な製品や部品の加工に使われている加工方法がプレス加工です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は、部品の材料となる金属板を凸と凹の２つの金型でプレスし金型の形に変形させる加工方法です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工の基礎 プレス加工に必要なものは「金型 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は身の周りにある日用品から精密な精度を求められる医療機器の製造にまでたくさんの製品に使われている身近な加工方法です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "金属やプラスチックの板を金型と呼ばれる専用の板で圧迫し、金型に沿った形に成形するのがプレス加工です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "金型と呼ばれる専用の型に金属の板を挟みプレスすることで、金型に沿った形に成形するのがプレス加工です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工の見積り - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の費用相場は？プレス加工にかかる費用と見積もり依頼のコツを解説",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や家電製品、電子機器など、身近なものにも多くのプレス加工品があります",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "そんなプレス加工にかかる費用は、そのベースとなる「プレス金型」により大きく変わ ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は主に家電や自動車などの部品製造に用いられることが多く身近な加工方法のことを指します",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "曖昧にしない！プレス金型の見積りと計算方法を解説します！",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "身近な日用品や自動車・カメラなど、プレス加工によってさまざまな分野の製品が大量生産されていますが、そのプレス加工に欠かせない部品が「プレス金型」です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用すれば、わずか数秒で製品が作れ大量生産することで商品1つあ ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の費用（料金）を出すには？内訳・見積の計算方法から説明",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工によって作られた製品は身近な日用品から最先端のロケットまで、さまざまな分野で活用されています",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工とは？ - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は製品が凸だとすれば、凹に相当する金型で板状の金属版を連続して打ち抜き大量に製品をつくります",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "「金属プレス加工」とは、プレス加工のうち「金属を変形・加工する」ことを指し、金型という「型」を使って素材となる金属板を変形させたり打ち抜きなどを行います",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "この方法は一度に大量生産ができコストを安く抑えられるため自動車や ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工の金型 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型によって生み出される部品やその加工方法や種類をご紹介",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の基礎知識 プレス金型は、工業製品を大量生産のために採用する加工方法の一種「プレス加工」に必要なもの一つです",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "この金型によって同じものを安定して大量に製造するための原型としてメンテナンスを繰り返しながら大切に使 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス加工に用いられる金型についてわかりやすく紹介",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな工業製品をつくるプレス加工に必須の要素が「金型」ですが、金型を使用すると製品を大量生産できます",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス加工に必要な金型とは？普通のプレス加工とどう違うの？について解説します！",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "家電や乗り物などさまざまな工業製品には、金属部品やプラスチックの樹脂部品が使用されていますが、その部品パーツを作るときに必ず必要となるのが「金型」です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使うことで製品を大量に生産できるため、同一の金型で大量に部品 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工に欠かせない金型とは？プレス金型の基礎知識と種類をご紹介します",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工では金属の薄い板を「凸と凹がついた２つの金型」で上下に挟み込み、大きな圧力で上からプレスし部品を作りますが、このプレス加工技術で薄い金属板をさまざまな形に加工することよって自動車や家電などの部品が製造できる ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工による金型の重要性と精度を上げる設計の方法",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工で部品成形をする上で金型は必ず必要となるプレス加工とは切っても切れない重要な存在です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの生活に欠かせない、さまざまな製品の製造に活用されているプレス効果とその金型は部品や製品の質も左右するため、それを作 ⋯",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   },
+   {
+    "quote": "ご挨拶 - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "SDGsへの取組み - 神奈川県小田原の精密プレス加工・金型製作 有限会社 川田製作所",
+    "url": "https://www.kawada-ss.co.jp/company/sdgs/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "電話/メールだけでなく、ZOOMやその他ITツールも積極活用、コロナ禍や遠方でも距離と情報不足を感じさないコミュニケーションが可能です",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォーム/お電話でお気軽に相談ください※図面等あれば、よりスピーディな対応が可能です",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電話・メール・リモート等、お客様が希望される手段で当社からご連絡差し上げます",
+    "url": "https://www.kawada-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "contact@kawata-mkkss.co.jp",
+    "url": "https://kawata-mkkss.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールでご連絡いただきました、お客様の個人情報につきましては、厳重に管理を行っております",
+    "url": "https://kawata-mkkss.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "取得した閲覧・購買履歴等の情報を分析し、ユーザーに適した新商品・サービスをお知らせするためのユーザーが利用しているサービスの新機能や更新情報、キャンペーン情報などをメール送付によるご案内",
+    "url": "https://www.kawata-ss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "第8条（お問い合わせ窓口）",
+    "url": "https://www.kawata-ss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見、ご質問、苦情のお申出その他個人情報の取扱いに関するお問い合わせは、下記の窓口までお願いいたします",
+    "url": "https://www.kawata-ss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT US! CONTACT US!",
+    "url": "https://www.kawata-ss.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "家電や乗り物などさまざまな工業製品には、金属部品やプラスチックの樹脂部品が使用されていますが、その部品パーツを作るときに必ず必要となるのが「金型」です",
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密部品加工・機械加工なら有限会社川田製作所｜短納期・小ロット対... — 手のひらサイズの小物部品加工を得意とし、1個からの小ロット生産から大量生産まで柔軟に承ります。 短納期対応やコスト面にも配慮し、お客様のご要望に合わせたものづくりをご提供します。",
+    "url": "https://www.kawata-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "フランジのことなら川田製作所にお任せください！ — 当社では、より多くのお客様に満足のいく製品をご提供するために、 鋭意努力しております。 規格品だけではなく、小ロット特殊フランジの製作にも 力を入れております。 また、試作加工なども可能な限り対応させて頂いております。",
+    "url": "https://www.kawata-kfs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所-リチウムイオン電池開発や試作量産をサポート — リチウムイオン電池の試作量産向けの金型、治工具、送り装置、プレス機の開発提案、製造の実績がある会社です。 精密金型設計の経験とアナログネットワークを活用し、順送金型、精密部品加工と積層式の液LiB、全固体LiBのモノづくりをしています。",
+    "url": "https://kawata-mkkss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜有限会社川田製作所 - kawata-ss.com — 手のひらサイズから長物（2m程度）の精密部品加工 機械部品加工のプロフェッショナルです。",
+    "url": "https://www.kawata-ss.com/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "☆有限会社川田製作所★ | つくるを つくる。生産装置メーカー川田製作... — Apr 29, 2025 · ロボット制御・加工・生産装置の設計製作のすべてに対して理解があるため、どのようなニーズにも対応することができます。 試作品1点からでも承りますので、まずはお気軽にご相談ください。",
+    "url": "https://kawata-factory.com/",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所 プラスチック切削加工 成形加工/成型加工－会社概要会社概要｜有限会社川田製作所 - kawata-ss.com川田製作所 プラスチック切削加工 成形加工/成型加工 室内物干し ディ...川田製作所│会社案内 - kawata-mkkss.co.jp会社情報 - 株式会社カワタ事業内容｜有限会社川田製作所 - kawata-ss.com株式会社川田製作所 - 会社概要 — プラスチック切削加工、成形加工。室内物干し、ハンダディップ治具、洗濯機防水パン、照明器具プーリー等を製造販売し ... これからも、培ってきた技術と設備力を活かし、仕事に誇りを持ちながら、信頼される製品づくりに努めてまいります。 今後とも、有限会社川田製作所をよろしくお願い申し上げます。 プラスチック切削加工、成形加工。室内物干し、ハンダディップ治具、洗濯機防水パン、照明器具プーリー等を製造販売し ... リチ",
+    "url": "http://www.kawata-ss.co.jp/outline/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜有限会社川田製作所 - kawata-ss.com — これからも、培ってきた技術と設備力を活かし、仕事に誇りを持ちながら、信頼される製品づくりに努めてまいります。 今後とも、有限会社川田製作所をよろしくお願い申し上げます。",
+    "url": "https://www.kawata-ss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所│会社案内 - kawata-mkkss.co.jp会社情報 - 株式会社カワタ事業内容｜有限会社川田製作所 - kawata-ss.com株式会社川田製作所 - 会社概要 — リチウムイオン電池の試作量産向けの金型、治工具、送り装置、プレス機の開発提案、製造の実績がある会社です。 精密金型設計の経験とアナログネットワークを活用し、順送金型、精密部品加工と積層式の液LiB、全固体LiBのモノづくりをしています。 会社情報 のページ。 粉体・粒体の加工現場における、省力化機器のリーディングカンパニー【カワタ】 1935年創業。 ゴム・プラスチックをはじめとしたあらゆる素材の加工機器やシステムを製造販売。 〒366-0001 埼玉県深谷市中瀬1881-1 TEL 048-587-4037 FAX 048-587-4543 ホーム 事業内容 設備紹介 会社概要 お問い合わせ To To",
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜有限会社川田製作所 - kawata-ss.com — 〒366-0001 埼玉県深谷市中瀬1881-1 TEL 048-587-4037 FAX 048-587-4543 ホーム 事業内容 設備紹介 会社概要 お問い合わせ To Top",
+    "url": "https://www.kawata-ss.com/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社川田製作所 - 会社概要 — 株式会社川田製作所の事業概要 プラスチック専門の加工メーカーです。 プラスチック成形・加工、プリント配線板製造・組立、照明器具用プーリー製造、プラスチック材料・グラスウール販売、住宅関連部材製造・販売をおこなっています。",
+    "url": "https://www.atengineer.com/pr/kawata-ss/company",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所│お問い合わせ — 個人情報のお取り扱いについて メールでご連絡いただきました、お客様の個人情報につきましては、厳重に管理を行っております。 法令等に基づき正規の手続きによって司法捜査機関による開示要求が行われた場合を除き、",
+    "url": "https://kawata-mkkss.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜有限会社川田製作所 — 取得した閲覧・購買履歴等の情報を分析し、ユーザーに適した新商品・サービスをお知らせするためのユーザーが利用しているサービスの新機能や更新情報、キャンペーン情報などをメール送付によるご案内。",
+    "url": "https://www.kawata-ss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "㈱川田製作所 問い合わせフォーム - kawata-kfs.com — ㈱川田製作所 問い合わせフォーム ㈱川田製作所 問い合わせフォーム",
+    "url": "http://www.kawata-kfs.com/form/form.htm",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所 プラスチック切削加工 成形加工/成型加工－お問い合わせ — 室内物干し「ルームハンガー」に関するお問い合わせは ルームハンガーのページ から プリント配線板治具に関するお問い合わせは プリント配線板治具のページ からお願いします。",
+    "url": "https://kawata-ss-co-jp.prm-ssl.jp/inquiry/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "川田製作所 川田製作所 ... 川田製作所",
+    "url": "https://www.facebook.com/川田製作所-411666395835399/",
+    "pass": 3
+   },
+   {
+    "quote": "川田製作所株式会社 - Facebook 川田製作所株式会社",
+    "url": "https://www.facebook.com/川田製作所株式会社-183756419844852/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)川田製作所 (有)川田製作所",
+    "url": "https://www.facebook.com/有川田製作所-166926396693592/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kawada-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_type/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_quote/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/press_working/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/category/useful_articles/pressing_die/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/company/sdgs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/entry-1317/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/entry-1239/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/entry-693/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/entry-675/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawada-ss.co.jp/entry-691/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kawata-ss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawata-kfs.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://kawata-mkkss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kawata-ss.co.jp/outline/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawata-ss.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawata-mkkss.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawata-mkkss.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawata-ss.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kawata-kfs.com/form/form.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/川田製作所-411666395835399/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/川田製作所株式会社-183756419844852/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有川田製作所-166926396693592/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "川田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kawata-ss.com/",
+    "https://www.kawata-kfs.com/",
+    "https://kawata-mkkss.co.jp/",
+    "https://www.kawata-ss.com/service.html",
+    "https://kawata-factory.com/",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.kawada-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川田製作所 会社概要 事業内容",
+   "results": [
+    "http://www.kawata-ss.co.jp/outline/outline.html",
+    "https://www.kawata-ss.com/company.html",
+    "https://kawata-mkkss.co.jp/company.html",
+    "https://www.kawata-ss.com/service.html",
+    "https://www.atengineer.com/pr/kawata-ss/company",
+    "http://www.kawata-ss.co.jp/",
+    "https://www.kawata.cc/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川田製作所 お問い合わせ メール",
+   "results": [
+    "https://kawata-mkkss.co.jp/contact.html",
+    "https://www.kawata-ss.com/contact.html",
+    "http://www.kawata-kfs.com/form/form.htm",
+    "https://www.kawada.co.jp/general/mailto.html",
+    "https://kawata-ss-co-jp.prm-ssl.jp/inquiry/inquiry.html",
+    "https://www.kawata-kfs.com/",
+    "https://kawata-factory.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 川田製作所",
+   "results": [
+    "https://note.com/kawadayuko",
+    "https://note.com/number2_kawata",
+    "https://note.com/kawadayuko/all",
+    "https://note.com/kawataamekabu",
+    "https://note.com/zenschool/n/ne8405979bfbd",
+    "https://tales.note.com/",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 川田製作所",
+   "results": [
+    "https://x.com/butanooomori",
+    "https://x.com/KTI_official",
+    "https://x.com/butanooomori/status/2057626999808778571",
+    "https://x.com/butanooomori/status/2071366997024395733",
+    "https://x.com/butanooomori/status/2055826598755254759",
+    "https://x.com/butanooomori/status/2055102997026533684",
+    "https://x.com/butanooomori/status/1999664309442666921"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 川田製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 川田製作所",
+   "results": [
+    "https://www.facebook.com/川田製作所-411666395835399/",
+    "https://www.facebook.com/川田製作所株式会社-183756419844852/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/有川田製作所-166926396693592/",
+    "https://www.facebook.com/shunsuke.kawada/",
+    "https://www.facebook.com/有限会社川田製作所-333906083420032/",
+    "https://www.facebook.com/people/有限会社川田製作所/100063769704657/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川田製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://dot.asahi.com/articles/-/292205?page=1",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川田製作所 X 投稿",
+   "results": [
+    "https://www.kawata-kfs.com/",
+    "https://x.com/kawatareno/status/2123828251449778672",
+    "https://x.com/kawada_g",
+    "https://x.com/kawada_g/status/2088964392344047961",
+    "https://x.com/kawada_g/with_replies",
+    "https://x.com/netatank/status/2076614376598200699",
+    "https://x.com/nanana_shiny/status/2127034744466792565"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部12頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部12頁・検索9回）"
+ }
+}

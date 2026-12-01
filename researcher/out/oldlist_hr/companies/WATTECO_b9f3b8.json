@@ -1,0 +1,988 @@
+{
+ "name": "WATTECO",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T12:01:49.643413+00:00",
+ "official_url": "https://www.watteco.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Improve living conditions in buildings",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BoB Assistant is a predictive maintenance and operational assistance technology that continuously monitors vibrations and recorded temperatures of isolated systems (pumps, air conditioning units, cooling units, fans, etc.).",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our design office is dedicated to your project and creates your future application tailored to your needs and uses.",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The advantages of working with WATTECO are numerous. Their sensors are not only innovative but also very reliable, integrating multiple functionalities into a single device, which greatly simplifies our data collection process.”",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“What I particularly appreciate about WATTECO is the reliability of their devices, especially their temperature, humidity, and legionella monitoring sensors, as well as their products like Triphas’O, Ventil’O, Vaga’O, and ATM’O, which we use with confidence in critical installations such as electric vehicle charging stations.”",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy Product Manager",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose WATTECO as our main partner for sensors because of the ease of use, robustness of their products, and their responsiveness in case of problems. For over five years, WATTECO has provided us with reliable technical solutions perfectly suited to our needs, with an extensive range of sensors covering various use cases, simplifying management and supervision of consumption for our clients.”",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IoT projects in ATEX zones: 7 common mistakes to avoid for a successful deployment",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renault Case study: Optimizing sectional door management for improved energy efficiency in factories",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renault, one of the global leaders in the automotive sector, launched an ambitious project to...",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance in ATEX zones: Boosting safety and performance",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Committed to a CSR approach with R3 impact",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve living conditions in buildings",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AiRiCOM Groupe has the sales and technical teams necessary to analyse your needs, integrate them into your business processes and train your teams.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AiRiCOM Group offers you innovative and long-lasting solutions, from sensors to IoT platform, including the appropriate Infrastructures and has a unique know-how in the IoT world.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The Alpha-Omega Technology GmbH & Co.KG is a main provider for IoT solutions. The company is based on three pillars:",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "1. IoT projects with project support, infrastructure development, product development and integration",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "3. IoT products with a broad range available on",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "While distributing IoT hardware via their online store, they also plan and support IoT projects for municipalities and companies in cooperation with their partners. Their clients range from energy suppliers, municipalities and airports to public authorities and hospitals.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "As a specialist for M2M and IoT solutions, m2m Germany GmbH has been supporting its customers for more than 15 years in the implementation of digitization projects and sees itself as an “enabler” of new business models and possibilities such as Big Data and Co. The company is based on three core segments: embedded IoT solutions, IoT network solutions & Distribution.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Focused on wireless technologies such as 5G, LTE, Bluetooth, LoRa or NB-IoT, m2m Germany has been supporting its customers since 2007, from the initial idea to project planning, prototype and series development and after-sales service.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With its strong team of 25 people and short decision-making paths, m2m Germany works at eye level with medium-sized companies and provides large companies with the necessary agility and flexibility in digitization projects.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "m2m Germany sees itself as a LoRaWAN full service provider and supplies the appropriate hardware & software as well as the suitable LoRaWAN network server solution.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "SmartMakers, founded in 2016, is a leading provider of IoT solutions. SmartMakers serve over 200 companies of all sizes and from a wide range of industries. From manufacturing, automotive, transportation and logistics to facility management, utilities and construction.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1992, ime mobile solutions combines more than 30 years of expertise in IT and operational technology. As a Value Added Distributor, ime provides tailored IoT and Industrial IoT solutions – ranging from advanced network infrastructure and high-performance software to expert consulting, workshops, and training.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With a strong focus on project-based services such as radio network planning, hardware configuration, and custom assembly, ime supports customers from concept to implementation, ensuring smooth integration into existing environments. From smart buildings to industrial automation, ime enables secure connectivity and gives clients full control over processes, data, and infrastructure.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Antratek Electronics is a European distributor of embedded electronics and industrial automation with offices in the Netherlands, Belgium and Germany. We represent more than 25 manufacturers. Over 30 years Antratek is recognized for its innovative and affordable products, including excellent service. We do not only supply to industry, but also to educational institutes and private persons.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Indesmatech is a North European Technology and Advisory company. We engage in the complete project value chain from Idea to Implementation. From Chip level to System level.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We serve our partner and customer engagements with the experiences we have obtained from involvement in 800+ projects over 30+ years.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AdriNet d.o.o. is a private company specializing in the distribution of advanced communication technologies in the Adria region.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AdriNet has a professional team of experienced people with top knowledge of communication technologies and distribution business. With its sales, technical and consulting activities, the company covers the Adria region – Albania, Bosnia and Herzegovina, Montenegro, Croatia, Kosovo, Romania, Northern Macedonia, Slovenia and Serbia.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The main criterion in choosing our suppliers is the quality and technological innovation of products and position in the global market.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By representing and distributing communication solutions from the world’s leading manufacturers, we offer our partners the best solutions available on the market and a complete service.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Marcom is a company fully committed to industrial and building communication systems. He has decades of experience in cellular communication systems, Wifi, Wired network. For some years it has been strongly committed to the use and diffusion of LPWAN solutions, in particular LoRaWAN and SIGFOX. It is equipped with technicians able to fully support you both in the pre-sale and post-sale phase.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With catalog of 40,000 active items from over 200 vendors Alternetivo’s ever expanding product portfolio covers broad line of customer requirements for building both enterprise and service provider networks. Our aim is to be a dignified and reliable representation for our suppliers.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Team of experienced engineers is ready to provide presales and aftersales support, training as well as consulting services. Some of the delivered solutions can be completed with in-house developed software to create an added value for end user.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DEPS is a system integrator that provides a variety of integrated solutions for the companies of any scale in infocommunications industry (TV, Internet, telecommunications, IoT).",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve living conditions in buildings",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Bob: your personal assistant. Artificial intelligence at the service of predictive maintenance",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "BoB Assistant is a technology for predictive maintenance and operational assistance by permanent monitoring of vibrations and recorded temperatures of isolated systems (pump, air conditioning, cooling unit, fan…)",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Committed to a CSR approach with R3 impact",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve living conditions in buildings",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "WATTECO assists its customers in the statement of need, recommendations according to intended uses, training, support during installation and commissioning!",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "WATTECO is a French company specialising in the capture of physical quantities and environmental data related to the industry, buildings, transport, and in the wireless transmission of this information over long range, low bit rate, low power radiofrequency networks (LPWAN) such as private or public LoRaWAN® and SigFox, IoT networks (Internet of connected objects).",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The design is carried out in France by an R&D team of 12 technicians and engineers specialising in onboard electronics and IT to provide solutions suited to the extensive needs of its customers.",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "WATTECO is a company that includes an engineering and design department in Lanester (56) and La Seyne-sur-Mer (83), a production workshop and a complete industrial and commercial organisation, with ISO 9001 certification.",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "in the design, development, industrialisation and manufacturing of electronic products",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "our production workshop is based in Lanester (56), France and the company is ISO 9001 certified",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Committed to a CSR approach with R3 impact",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Pipe Pressure Sensors",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Keypads/Switches/Buttons",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Temperature/Humidity Probes",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Prices excl. VAT · VAT-free for EU businesses",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "(11 products)",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-provisioning on request",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Watteco's LoRaWAN range includes energy and current sensors, pulse counters, analog and Modbus interfaces, outdoor temperature sensors, shock and tilt sensors for predictive maintenance, and network quality testers. Building operators and industrial sites use them to bring meters, machines and environmental readings onto one LoRaWAN network.",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Can you prepare Watteco sensors for my LoRaWAN network?",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. If you send us your LoRaWAN network server details with the order, we can pre-provision the devices so they are ready to add to your network.",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Price, low to high",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Price, high to low",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Optimize your industrial performance",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WATTECO is a European leader in the design and manufacturing of smart IoT devices tailored for all remote reading and data collection solutions. Our leadership is backed by over 30 years of experience in designing, developing, industrializing, and manufacturing electronic instruments for harsh or highly secure environments.",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renault Case study: Optimizing sectional door management for improved energy efficiency in factories",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renault, one of the global leaders in the automotive sector, launched an ambitious project to...",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX zones (ATmosphères EXplosibles) refer to industrial environments where explosive mixtures of...",
+    "url": "https://www.watteco.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your industrial performance",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions from m2m Germany are used in industrial automation, remote management & monitoring, telematics, fleet management and transport/logistics.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "SmartMakers, founded in 2016, is a leading provider of IoT solutions. SmartMakers serve over 200 companies of all sizes and from a wide range of industries. From manufacturing, automotive, transportation and logistics to facility management, utilities and construction.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1992, ime mobile solutions combines more than 30 years of expertise in IT and operational technology. As a Value Added Distributor, ime provides tailored IoT and Industrial IoT solutions – ranging from advanced network infrastructure and high-performance software to expert consulting, workshops, and training.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With a strong focus on project-based services such as radio network planning, hardware configuration, and custom assembly, ime supports customers from concept to implementation, ensuring smooth integration into existing environments. From smart buildings to industrial automation, ime enables secure connectivity and gives clients full control over processes, data, and infrastructure.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Antratek Electronics is a European distributor of embedded electronics and industrial automation with offices in the Netherlands, Belgium and Germany. We represent more than 25 manufacturers. Over 30 years Antratek is recognized for its innovative and affordable products, including excellent service. We do not only supply to industry, but also to educational institutes and private persons.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By representing and distributing communication solutions from the world’s leading manufacturers, we offer our partners the best solutions available on the market and a complete service.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Marcom is a company fully committed to industrial and building communication systems. He has decades of experience in cellular communication systems, Wifi, Wired network. For some years it has been strongly committed to the use and diffusion of LPWAN solutions, in particular LoRaWAN and SIGFOX. It is equipped with technicians able to fully support you both in the pre-sale and post-sale phase.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Alliot Technologies is the UK & Europe’s leading Distributor of IoT solutions. Specialising in LoRaWAN and cellular IoT technologies namely NB-IoT and CAT-M1/LTE-M. We provide all the critical components to develop your IoT solutions and have a comprehensive portfolio which includes gateways, sensors, server solutions and dashboards from the world’s leading manufacturers and service providers.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "They guide businesses through their digital transformation, leading the deployment of connected devices in industrial and commercial applications. The team spans experienced engineers, young innovators and enterprise experts to deliver pioneering building automation solutions bringing value directly to the company.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Transformation of connected objects into data that can be used by applications",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your industrial performance",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Movee®: range of connected solutions designed to maximize your industrial performances",
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Designer and manufacturer of IoT sensors - WATTECO",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your industrial performance",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and manufacturing 100% Made in France",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The design is carried out in France by an R&D team of 12 technicians and engineers specialising in onboard electronics and IT to provide solutions suited to the extensive needs of its customers.",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "WATTECO is a company that includes an engineering and design department in Lanester (56) and La Seyne-sur-Mer (83), a production workshop and a complete industrial and commercial organisation, with ISO 9001 certification.",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "in the design, development, industrialisation and manufacturing of electronic products",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Go to Industrial & Utility",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Metering & Industrial",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Metering & Industrial",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Watteco is a French manufacturer based in Lanester, Brittany, with more than 30 years of experience designing electronic instruments for harsh and secure environments. It makes IoT sensors for energy, environment and equipment monitoring, is a LoRa Alliance member and holds ISO 9001 certification.",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Watteco's LoRaWAN range includes energy and current sensors, pulse counters, analog and Modbus interfaces, outdoor temperature sensors, shock and tilt sensors for predictive maintenance, and network quality testers. Building operators and industrial sites use them to bring meters, machines and environmental readings onto one LoRaWAN network.",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "Professional LoRaWAN, cellular and industrial IoT hardware, shipped from Cyprus to the EU, UK and Switzerland. Operated by Cy.R.I.C – Cyprus Research & Innovation Center Ltd.",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "is a French designer and manufacturer of",
+    "url": "https://www.es-canada.com/brand/42-watteco?srsltid=AY6E963_TbhVGhcZu1qg4UQESWDbNJivUd8Y5yNuJGMrg00a5vI4Pkqo",
+    "pass": 3
+   },
+   {
+    "quote": "for building, industrial, environmental and utility monitoring applications.",
+    "url": "https://www.es-canada.com/brand/42-watteco?srsltid=AY6E963_TbhVGhcZu1qg4UQESWDbNJivUd8Y5yNuJGMrg00a5vI4Pkqo",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Based on the recent IDG’s ChannelWorld Magazine survey between resellers, Alternetivo has been named as the Distributor of the year 2017.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "DEPS provides integrated telecommunication solutions in accordance with customer requests, starting from design, planning and implementation, ending with the warranty and post warranty service.",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The design is carried out in France by an R&D team of 12 technicians and engineers specialising in onboard electronics and IT to provide solutions suited to the extensive needs of its customers.",
+    "url": "https://www.watteco.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Lighting (Surge) Arrestors",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NKE Watteco 社の産業用予知保全AIソリューション — NKE Watteco 社の産業用予知保全AIソリューション STMicroelectronics https://www.st.com > st-edge-ai-suite > case-studies > ai-so...",
+    "url": "https://www.st.com/content/st_com/ja/st-edge-ai-suite/case-studies/ai-solution-for-industrial-predictive-maintenance-with-nke-watteco.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our distributors and partners for connected sensors WATTECO — Our distributors and partners for connected sensors WATTECO watteco https://www.watteco.com > About",
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Watteco : IoT Sensors for Smart Buildings, Industry & Utilities — Watteco : IoT Sensors for Smart Buildings, Industry & Utilities watteco.com https://www.watteco.com",
+    "url": "https://www.watteco.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Watteco LoRaWAN Sensors | Energy, Pulse & Modbus Bridges — Watteco LoRaWAN Sensors | Energy, Pulse & Modbus Bridges shopioT https://shopiot.eu > watteco",
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "pass": 3
+   },
+   {
+    "quote": "WATTECO | ES Canada — WATTECO | ES Canada ES Canada https://www.es-canada.com > brand",
+    "url": "https://www.es-canada.com/brand/42-watteco?srsltid=AY6E963_TbhVGhcZu1qg4UQESWDbNJivUd8Y5yNuJGMrg00a5vI4Pkqo",
+    "pass": 3
+   },
+   {
+    "quote": "Technical support and configuration assistance- WATTECO — Technical support and configuration assistance- WATTECO watteco https://www.watteco.com > assistance",
+    "url": "https://www.watteco.com/assistance/technical-support/",
+    "pass": 3
+   },
+   {
+    "quote": "Atm'O LoRaWAN atmospheric sensor - NKE Watteco — Atm'O LoRaWAN atmospheric sensor - NKE Watteco IoT Mining https://www.iotmining.eu > 100-atm-...",
+    "url": "https://www.iotmining.eu/en/lorawan-sensor/100-atm-o-lorawan-atmospheric-sensor-nke-watteco.html",
+    "pass": 3
+   },
+   {
+    "quote": "Renault Case study : Optimizing sectional door management ... — Renault Case study : Optimizing sectional door management ... watteco https://www.watteco.com > optimizin...",
+    "url": "https://www.watteco.com/optimizing-sectional-door-management-for-improved-energy-efficiency-in-factories/",
+    "pass": 3
+   },
+   {
+    "quote": "Monitor the operation of your railway installations - WATTECO — Monitor the operation of your railway installations - WATTECO watteco.com https://www.watteco.com > challenges",
+    "url": "https://www.watteco.com/challenges/monitor-the-operation-of-your-railway-installations/",
+    "pass": 3
+   },
+   {
+    "quote": "Blog - WATTECO — Blog - WATTECO watteco https://www.watteco.com > blog",
+    "url": "https://www.watteco.com/blog/",
+    "pass": 3
+   },
+   {
+    "quote": "Challenges - WATTECO — Challenges - WATTECO watteco.com https://www.watteco.com > challenges",
+    "url": "https://www.watteco.com/challenges/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "nke Watteco (@nke_Watteco) / Posts / X Nke Watteco présente de nouveaux capteurs de télérelève des données d'équipements Modbus Devenu un des leaders européens dans la conception de capteurs intelligents et systèmes de télécollecte de données multi protocoles (GSM, LoRa, SigFox, Wireless MBus, ...), la s...",
+    "url": "https://x.com/nke_Watteco",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "WATTECO - LinkedIn WATTECO - LinkedIn LinkedIn https://fr.linkedin.com > watteco-iot",
+    "url": "https://fr.linkedin.com/company/watteco-iot",
+    "pass": 3
+   },
+   {
+    "quote": "Julien Lefort - IoT Product Manager at WATTECO - LinkedIn Julien Lefort - IoT Product Manager at WATTECO - LinkedIn LinkedIn https://fr.linkedin.com > lefortjulien",
+    "url": "https://fr.linkedin.com/in/lefortjulien",
+    "pass": 3
+   },
+   {
+    "quote": "Pierre Emmanuel Goudet - engineer at WATTECO - LinkedIn Pierre Emmanuel Goudet - engineer at WATTECO - LinkedIn LinkedIn https://fr.linkedin.com > ...",
+    "url": "https://fr.linkedin.com/in/pierre-emmanuel-goudet-0b255a9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Heriot- Watt Eco Society | Edinburgh - Facebook Heriot- Watt Eco Society | Edinburgh - Facebook Facebook https://www.facebook.com > HWEcoSociety",
+    "url": "https://www.facebook.com/HWEcoSociety/",
+    "pass": 3
+   },
+   {
+    "quote": "5 kilo watt eco lion lithium ion battery available in stock 5 kilo watt eco lion lithium ion battery available in stock Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/327149613069631/posts/1157538960030688/",
+    "pass": 3
+   },
+   {
+    "quote": "EcoFlow River Pro 2 with 195 watt Eco Worthy panel - Facebook EcoFlow River Pro 2 with 195 watt Eco Worthy panel - Facebook Facebook https://www.facebook.com > groups > ecoflowclub > posts",
+    "url": "https://www.facebook.com/groups/ecoflowclub/posts/1929537274205009/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.watteco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watteco.com/about/our-distributors-and-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watteco.com/products/bob-assistant-and-movee-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watteco.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.st.com/content/st_com/ja/st-edge-ai-suite/case-studies/ai-solution-for-industrial-predictive-maintenance-with-nke-watteco.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/1712/21/news035.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-hightech.com/jp/ja/products/ict-solution/design-manufacturing/thingworx/introduction.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.granbright.com/news.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=272883005696_1778716800150",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tektelic.com/ja/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.es-canada.com/brand/42-watteco?srsltid=AY6E963_TbhVGhcZu1qg4UQESWDbNJivUd8Y5yNuJGMrg00a5vI4Pkqo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watco.com/case-study/multimodal-strategy-supports-customer-growth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories/watlow-electric-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iox-connect.com/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenmesh.org/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/wakecap-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twaice.com/newsroom/new-funding",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://torch.io/newsroom/series-c/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nke_Watteco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/watteco-iot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/lefortjulien",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/pierre-emmanuel-goudet-0b255a9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HWEcoSociety/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/327149613069631/posts/1157538960030688/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/ecoflowclub/posts/1929537274205009/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WATTECO 日本 導入",
+   "results": [
+    "https://www.st.com/content/st_com/ja/st-edge-ai-suite/case-studies/ai-solution-for-industrial-predictive-maintenance-with-nke-watteco.html",
+    "https://monoist.itmedia.co.jp/mn/articles/1712/21/news035.html",
+    "https://www.hitachi-hightech.com/jp/ja/products/ict-solution/design-manufacturing/thingworx/introduction.html",
+    "https://www.granbright.com/news.html",
+    "https://www.nttsmc.com/wakuconeplus/",
+    "https://tektelic.com/ja/knowledge/news/",
+    "https://wjwtp.jp/2026/",
+    "https://www.kuroneko-v.com/news/news-case/1706/",
+    "https://www.se-digital.net/pressrelease_251128_local-ems/",
+    "https://www.watteco.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WATTECO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.watteco.com/about/our-distributors-and-partners/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=272883005696_1778716800150",
+    "https://tektelic.com/ja/distributors/",
+    "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.ubibot.co.jp/pages/partners?srsltid=AY6E963KqaBkjXA9PcLt-fZOKfF1abCR_kgRJ6mI6PKlbXshak3rjfai",
+    "https://product.tdk.com/ja/contact/distributer.html",
+    "https://metoree.com/companies/219/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=637"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WATTECO Japan",
+   "results": [
+    "https://www.watteco.com/",
+    "https://shopiot.eu/collections/watteco?srsltid=AY6E961jpagOpp6EUcyB3H23pgDF3oDI1e_9icxUk9RuFuBR3aZfRj4y",
+    "https://www.es-canada.com/brand/42-watteco?srsltid=AY6E963_TbhVGhcZu1qg4UQESWDbNJivUd8Y5yNuJGMrg00a5vI4Pkqo",
+    "https://www.watteco.com/assistance/technical-support/",
+    "https://www.iotmining.eu/en/lorawan-sensor/100-atm-o-lorawan-atmospheric-sensor-nke-watteco.html",
+    "https://fr.linkedin.com/in/lefortjulien",
+    "https://www.antratek.com/manufacturer/nke-watteco-lorawan-sensors?p=3",
+    "https://github.com/Watteco",
+    "https://www.st.com/content/st_com/ja/st-edge-ai-suite/case-studies/ai-solution-for-industrial-predictive-maintenance-with-nke-watteco.html",
+    "https://www.watteco.com/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WATTECO manufacturing customer case study",
+   "results": [
+    "https://www.watteco.com/optimizing-sectional-door-management-for-improved-energy-efficiency-in-factories/",
+    "https://www.watteco.com/challenges/monitor-the-operation-of-your-railway-installations/",
+    "https://www.watco.com/case-study/multimodal-strategy-supports-customer-growth/",
+    "https://www.infor.com/customer-stories/watlow-electric-manufacturing",
+    "https://www.watteco.com/blog/",
+    "https://www.watteco.com/",
+    "https://www.cabinet-miti.fr/en/references/",
+    "https://fr.linkedin.com/in/lefortjulien",
+    "https://www.watteco.com/challenges/connected-territory/",
+    "https://www.watteco.com/challenges/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WATTECO white label OR reseller OR partner program",
+   "results": [
+    "https://www.watteco.com/about/our-distributors-and-partners/",
+    "https://www.iox-connect.com/partner-program",
+    "https://greenmesh.org/partners",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://iotelo.com/iotelo-white-label-partnership-program/",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.voipcloud.online/partners/white-label",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WATTECO founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/wakecap-technologies",
+    "https://www.twaice.com/newsroom/new-funding",
+    "https://www.watteco.com/challenges/",
+    "https://torch.io/newsroom/series-c/",
+    "https://tracxn.com/d/companies/wati/__YSM9CJ2gJ_g1rNtUtjWRL6x7d9odtdWDGss_JAGIVxU",
+    "https://www.owler.com/company/wetaworkshop",
+    "https://www.wattalps.com/e11m-funding-secures-major-industrial-expansion-for-european-battery-maker-wattalps/",
+    "https://growjo.com/company/Watts_Water_Technologies",
+    "https://getlatka.com/companies/wakedata",
+    "https://prospeo.io/c/watteco-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com WATTECO",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/umaki11/n/nd082328d12e6",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WATTECO",
+   "results": [
+    "https://x.com/Actility",
+    "https://x.com/nke_Watteco",
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com WATTECO",
+   "results": [
+    "https://fr.linkedin.com/company/watteco-iot",
+    "https://fr.linkedin.com/in/lefortjulien",
+    "https://fr.linkedin.com/in/pierre-emmanuel-goudet-0b255a9",
+    "https://fr.linkedin.com/in/michaellukeparis/en",
+    "https://fr.linkedin.com/in/franck-przysiek-210492b",
+    "https://fr.linkedin.com/in/yann-sultan-a9603819",
+    "https://fr.linkedin.com/in/ludoviccallier",
+    "https://uk.linkedin.com/in/tony-hadley-170014208",
+    "https://se.linkedin.com/in/thomas-beneteau-345b41106",
+    "https://www.linkedin.com/company/watteco-iot"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com WATTECO",
+   "results": [
+    "https://www.facebook.com/HWEcoSociety/",
+    "https://www.facebook.com/diesis.coop/posts/social-economy-organisations-know-their-territories-and-communities-but-when-net/1452284733742251/",
+    "https://www.facebook.com/groups/327149613069631/posts/1157538960030688/",
+    "https://www.facebook.com/groups/ecoflowclub/posts/1929537274205009/",
+    "https://www.facebook.com/groups/2573968699280898/posts/8098894463454933/",
+    "https://www.facebook.com/groups/923721585727222/posts/1598625548236819/",
+    "https://www.facebook.com/groups/2573968699280898/posts/28157049797212770/",
+    "https://www.facebook.com/MedWavesCentre/posts/projects-last-week-medwaves-participated-in-the-final-cross-border-event-of-the/1101858298825103/",
+    "https://www.facebook.com/photo.php?fbid=122132570397363714&set=gm.29140349315585915&type=3",
+    "https://www.facebook.com/OfficialNIFL/videos/highlights-boylesportsprem-glentoran-win-on-the-opening-day-against-limavady-uni/2098696264364803/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "WATTECO note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "WATTECO X 投稿",
+   "results": [
+    "https://www.watteco.com/",
+    "https://support.watteco.com/milesight-wattecocodec-tutorial/",
+    "https://www.thethingsnetwork.org/device-repository/devices/nke-watteco/",
+    "https://www.forestrock.co.uk/discover-watteco/",
+    "https://cloudstudioiot.com/lorawan/devices/watteco-th-indoor",
+    "https://github.com/Watteco",
+    "https://manuals.plus/category/nke-watteco",
+    "https://shopiot.eu/collections/watteco?srsltid=AY6E962PdHGzsA7vGfeU68CtoWBUb8uKZ43pX-pqg3xEn2lGE3COBAkz",
+    "https://x.com/what_wat_",
+    "https://www.watteco.com/product/presso-sensor-lorawan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

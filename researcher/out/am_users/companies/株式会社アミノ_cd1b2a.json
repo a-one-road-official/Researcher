@@ -1,0 +1,1499 @@
+{
+ "name": "株式会社アミノ",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T12:15:56.358349+00:00",
+ "official_url": "http://www.amino.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者:",
+    "value": "網野雅章",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数:",
+    "value": "136名（2022年9月期）",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地:",
+    "value": "静岡県富士宮市三園平555",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主要事業:",
+    "value": "プレス機械及び周辺装置の製造販売とサービス",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "会社説明 工場見学会",
+    "value": "随時受付（事前連絡要）",
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは製品・サービスを通じ、",
+    "url": "https://amino.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アミノ - ｜Company 経営理念 私たちは自社製品で、社会に貢献します",
+    "url": "https://amino.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは製品・サービスを通じ、",
+    "url": "https://amino.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アミノ - ｜Product 製品 お客様のニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは製品・サービスを通じ、",
+    "url": "https://amino.co.jp/about/about-2.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/try.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/hot-stamping.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/drawing.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/cold-forging.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/resin-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/type-matching.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の多様化するニーズに応えるアミノの製品",
+    "url": "https://amino.co.jp/product/progressive.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの場合、製造コストが割高になるため、製品の単価が高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "製品を本格的に発売する前に、実際に想定ターゲットへ配布し、売れ行きや食感などを検証・改善できる支援策を準備しています",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、製造コストが割高になるため、製品の単価が高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OEM（Original Equipment Manufacturing）とは、自社ブランドの製品を他社に委託して製造する方法です",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OEMを活用することで、自社でのシェイカー製造設備への大規模投資を避けつつ、独自ブランド製品を市場に投入できるメリットがあります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、製品の品質管理や納期の管理などが課題となる可能性もあります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "まず、ターゲット顧客のニーズや市場トレンドを分析し、自社の強みを活かせる製品コンセプトを決定します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の特徴や自社の強みを活かしたマーケティング戦略を立て、販売チャネルの選定や価格設定を行います",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "過去のプロテインシェイカー製造の実績や、類似製品の製造経験を確認します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "健康意識の高まりから、BPA-free（ビスフェノールA不使用）製品が求められています",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの法規制や品質基準を満たすことは、製品の安全性を確保するだけでなく、ブランドの信頼性を高めることにもつながります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OEMメーカーと綿密に協力し、すべての基準を満たす製品づくりを心がけましょう",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、完全栄養食品や特定のプロテイン製品にも含まれています",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "肉、魚、卵、大豆製品などのタンパク質にも、ほかのアミノ酸とともに含まれています",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "工場にたとえるなら、届いた部品の一つが作業開始を知らせ、その部品自体も製品に使われる関係です",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "ほかの必要な部品が足りなければ、合図だけで製品を作り続けることはできません",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "卵、魚、肉、牛乳、ヨーグルト、大豆製品は、日常の食事に入れやすいタンパク質源です",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "豆類や大豆製品をタンパク質源として食事に入れ、穀物などと組み合わせる",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "パンを残したまま、卵や乳製品、大豆製品を組み合わせます",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "肉や魚、大豆製品を自己判断で増やしたり減らしたりせず、主治医や管理栄養士と食事内容を確認してください",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "植物性食品が中心なら、豆類や大豆製品と穀物などを組み合わせます",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "多く含む食品: 牛乳、チーズ、ヨーグルトなどの乳製品、大豆製品、バナナ、ナッツ類など",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ酸スコア100の食品は、9種類の必須アミノ酸がすべて基準値を満たしている「良質なタンパク質源」と言え、肉類、魚介類、卵、乳製品、大豆などがこれにあたります",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "特に、大豆製品・卵・肉・魚をバランス良く摂れば、効率良くアミノ酸を摂取出来ます",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "標準機からオーダーメイド機まで幅広い実績でお客様からのご支持を頂いております",
+    "url": "https://amino.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車ボデー部品の少量プレス生産システム（FPS）として",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "▍1989 年 自動車ボデー部品の少量プレス生産システム（FPS) として",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから始めるプロテインOEM - 費用・最低ロット・注意点などを解説- 原料・OEMナビ｜プロテイン・アミノ酸開発専門メディア",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから始めるプロテインOEM – 費用・最低ロット・注意点などを解説",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMのメリット・デメリット",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでのプロテインOEMは、少ない資金でオリジナルブランドのプロテインを販売できる魅力的な選択肢ですが、メリットだけでなく、デメリットも理解しておく必要があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットOEMでは、大量生産と比べて初期費用を抑えられます",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから販売を開始し、市場の反応をいち早く把握し、販売戦略を柔軟に修正できます",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "大規模な投資をせずに、まずは小ロットで試すことで、市場への参入リスクを最小限に抑えられます",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、製造コストが割高になるため、製品の単価が高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "また、小ロットといえど、最低ロット数が設定されている場合があり、少なすぎると受注可能なOEM業者が見つからない可能性があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでのプロテインOEMは、メリットもデメリットも理解した上で、慎重に検討する必要があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットといえども、最低ロット数は各業者によって異なります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、単価は高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、製造期間が長くなる可能性があります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "少量なので、すぐ終了すると思われがちですが、生産の優先度などが低くなることによって納期が遅い場合もあります",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMで成功するためには、以下の6つのポイントを意識することが重要です",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMは、少ない資金でオリジナルブランドのプロテインを販売できる魅力的な選択肢ですが、単価が高くなる、ロット数が少なすぎると受注できる業者が少ないなどのデメリットも存在します",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事が、小ロットプロテインOEMに挑戦しようと考えている方の参考になれば幸いです",
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "pass": 3
+   },
+   {
+    "quote": "プロテインOEM｜小ロット20袋〜・最短1週間納品 | プロテイン・サプリのOEM製造〜フィットネス&ダイエット業界特化〜ＲＥＤＡＳ（リーダス）",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "美味しくて楽しいプロテイン・サプリメント製造（OEM）｜高品質｜低価格｜短納期｜小ロット｜",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "プロテインOEM｜小ロット20袋〜・最短1週間納品",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "まずは小ロットで、",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "プロテイン・雑貨のOEM なら長田商事株式会社 - 高品質・小ロットのOEM製造を実現",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから始めるプロテインOEM – 費用・最低ロット・注意点などを解説",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMのメリット・デメリット",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでのプロテインOEMは、少ない資金でオリジナルブランドのプロテインを販売できる魅力的な選択肢ですが、メリットだけでなく、デメリットも理解しておく必要があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットOEMでは、大量生産と比べて初期費用を抑えられます",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから販売を開始し、市場の反応をいち早く把握し、販売戦略を柔軟に修正できます",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大規模な投資をせずに、まずは小ロットで試すことで、市場への参入リスクを最小限に抑えられます",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、製造コストが割高になるため、製品の単価が高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、小ロットといえど、最低ロット数が設定されている場合があり、少なすぎると受注可能なOEM業者が見つからない可能性があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでのプロテインOEMは、メリットもデメリットも理解した上で、慎重に検討する必要があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットといえども、最低ロット数は各業者によって異なります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、単価は高くなる傾向があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合、製造期間が長くなる可能性があります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "少量なので、すぐ終了すると思われがちですが、生産の優先度などが低くなることによって納期が遅い場合もあります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMで成功するためには、以下の6つのポイントを意識することが重要です",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットプロテインOEMは、少ない資金でオリジナルブランドのプロテインを販売できる魅力的な選択肢ですが、単価が高くなる、ロット数が少なすぎると受注できる業者が少ないなどのデメリットも存在します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事が、小ロットプロテインOEMに挑戦しようと考えている方の参考になれば幸いです",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "決定した仕様に基づいて試作品を製作し、品質、機能性、デザインなどを評価します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品が承認されたら、量産に移ります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、各社の見積もりを撮る際には最小ロットをまずは確認し、ロットごとの製造単価を確認した上で、自社が許容できる在庫リスクと製造原価と照らし合わせてOEM会社を剪定しましょう",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "使用開始時は少量から始め、体の反応を見ながら増やしていくことをおすすめします",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "体質によってはお腹を壊す場合があるため、初めは少量から試すのがおすすめ",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "麺の薬味や、おにぎりの少量の具だけで済ませず、主菜に当たる食品を一つ加えます",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "豆腐や豆が少量の飾りにならず、おかずの中心に入るようにします",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "炭素繊維強化樹脂材用メカニカルリンクサーボプレスシステム発表",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/try.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/hot-stamping.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/drawing.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/cold-forging.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/resin-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/type-matching.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金成形、ホットスタンピング成形、樹脂成形など様々なシーンに対応",
+    "url": "https://amino.co.jp/product/progressive.html",
+    "pass": 1
+   },
+   {
+    "quote": "この段階で、材質、サイズ、色、機能などを決定します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車業界、家電並びに電気機器業界、航空機業界、金型業界、医療機器業界、",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車ボデー部品の少量プレス生産システム（FPS）として",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "北米 ANAC 社にて対向液圧プレスによる自動車ボデー部品を量産開始",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "▍1989 年 自動車ボデー部品の少量プレス生産システム（FPS) として",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "▍2004 年 北米ANAC 社にて自動車ボデー部品を量産開始",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/try.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/hot-stamping.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/drawing.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/cold-forging.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/resin-molding.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/type-matching.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の合せ作業、修正作業を安全で 且つ容易に実施することができます",
+    "url": "https://amino.co.jp/product/progressive.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療的な判断が必要な場合は、医師または管理栄養士にご相談ください",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "北米（カナダ・オンタリオ州）Amino North America Corporation",
+    "url": "https://amino.co.jp/about/business-locations.html",
+    "pass": 1
+   },
+   {
+    "quote": "http://www.aminonac.ca/",
+    "url": "https://amino.co.jp/about/business-locations.html",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:00 ~ PM5:00",
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "kjn193055@mail.amino.co.jp",
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "関節痛改善系（SAMe、コンドロイチンなど）",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "店舗などのオフラインで販売するのか、AmazonのようなECモールで販売するのか、など販売チャネルが違う場合には競合する商品も大きく異なります",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "EAA（Essential Amino Acids）とは、必須アミノ酸のことを指します",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "EAAは主にサプリメントとして粉末やカプセル形態で販売されています",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "乳成分の独特の匂いが気になるプロテインと違い、EAAはスッキリと飲めるのでフルーツ系のフレーバーの味がついた粉末状のものが人気です",
+    "url": "https://www.osadas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "© Amino Co.,Ltd.",
+    "url": "https://umaisushikan.com/corporate/about-amino/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末タイプやドリンクタイプの方が即効性が高い",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "（Essential Amino Acids）",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "（Branched-Chain Amino Acids）と呼ばれます",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、必ず食事から摂取する必要があり、これらを**必須アミノ酸（EAA: Essential Amino Acids）**と呼びます",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "バリン、ロイシン、イソロイシンの3つは、分子構造が枝分かれしていることから**BCAA（Branched Chain Amino Acids / 分岐鎖アミノ酸）**と総称され、特に筋肉にとって重要な役割を果たします",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "kjn193055@mail.amino.co.jp",
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "※ エントリーをご希望の際は、電話またはメールでご連絡ください",
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "pass": 1
+   },
+   {
+    "quote": "主にEmail・TEL、またはWeb会議にてご要望をお聞きします",
+    "url": "https://redas.co.jp/protein-oem/",
+    "pass": 3
+   },
+   {
+    "quote": "AJINOMOTO PARKに関するお問い合わせ",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月本社移転に伴い、お問い合わせ先の電話番号は順次「0120-68-8181」へ統一いたします",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店様向け業務用商品に関するお問い合わせ",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "各グループ会社のお問い合わせページへリンクします",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "アミノインデックス技術に関するお問い合わせ",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "CLIENT INNOVATION CENTERに関するお問い合わせ",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームのタイトルは「CICについて」とご記入ください",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アミノ酸ミックス品 取扱企業一覧・比較｜原料バンク — 1 day ago · 各社の供給規格、最小ロット、価格帯目安、実績、認証情報を一覧で。 最適なサプライヤーを見つけ、サンプル請求や見積依頼へ。 貴社製品の競争力アップと開発スピード向上に貢献します。",
+    "url": "https://www.genryoubank.com/material/767",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ (企業) - Wikipedia — アミノ (企業) ... 株式会社アミノ は、 宮城県 仙台市 太白区 に本社を置く企業であり、「うまい鮨勘」「うまい鮨勘 ゆとろぎ」「別館 鮨正」「銀座 鮨正」「回転すし まるくに」を運営する。",
+    "url": "https://ja.wikipedia.org/wiki/アミノ_(企業)",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社アミノ｜うまい鮨勘・ゆとろぎ・回転すし まるく... — 株式会社アミノ、アミノグループの会社概要をご案内します。 株式会社アミノは、「うまい鮨勘」を旗艦ブランドとする回転寿司、本格寿司、海鮮居酒屋など複数業態の飲食店を国内外に約30店舗展開しております。",
+    "url": "https://umaisushikan.com/corporate/about-amino/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アミノ - ｜Company’s outline and History 会社概要・沿革株式会社アミノ - 企業情報｜株式会社アミノ会社概要 | 株式会社アリミノ | オフィシャルサイト会社概要｜アミノアップ 健康食品原料メーカー会社概要 | 株式会社アミノメ — 会社概要 ... 沿革 ... 1946 年 油圧プレス機器の製造開始 1965 年 ダイスポッティングプレス生産開始 1973 年 中心反転式ダイスポッティングプレス生産開始 1993 年 サーボプレス開発開始 1998 年 メカニカルリンクサーボプレス納入開始 現在は北米・中国に海外拠点を展開し、よりきめ細かな対応を目指し、グローバルな事業展開を図っています。 当社は小粒でも他とは一味違う企業を目指し、 お客様に信頼して頂けるベストパートナーになれる様、アミノは邁進してまいります。 アリミノの会社概要です。 東松山第",
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アミノ - 企業情報｜株式会社アミノ — 現在は北米・中国に海外拠点を展開し、よりきめ細かな対応を目指し、グローバルな事業展開を図っています。 当社は小粒でも他とは一味違う企業を目指し、 お客様に信頼して頂けるベストパートナーになれる様、アミノは邁進してまいります。",
+    "url": "https://amino.co.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 味の素株式会社 — 調味料・加工食品・ 「クノール®」スープ製品・ 甘味料・アミノ酸含有食品・ その他 0570-050-544 ナビダイヤル（通話料有料） ※ 2026年7月本社移転に伴い、お問い合わせ先の電話番号は順次「0120-68-8181」へ統一いたします。",
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | アミノ化学工業株式会社 — ホーム > お問い合せ 入力内容に下記のエラーがあります、内容をご確認の上、入力し直してください。 以下の項目は必須です。 お名前（姓） お名前（名） フリガナ（姓） フリガナ（名） 電話番号 メールアドレス メールアドレス（確認） お問い合せ内容",
+    "url": "https://www.aminochemical.co.jp/mailform/mpmail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アミノ - ｜Contact お問い合わせ — お問い合わせ Contact 商品やサービスの売り込みは ご遠慮ください 弊社製品導入に関するお問合せ 電話：0544-27-0361 中途採用に関するお問合せ アフターサービスについて",
+    "url": "https://amino.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "筋トレに欠かせない「アミノ酸」の役割を徹底解説｜筋肉を作るために... Oct 11, 2025 · たんぱく質を食事から摂取すると、体内で分解されてアミノ酸となり、再び組み立て直されて筋肉を作ります。 つまり、 アミノ酸は筋肉合成の最前線で働く重要な栄養素 なのです。",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？ 9種類の役割と食事から取るコツ｜栄養素シリーズ... Sep 15, 2026 · タンパク質はアミノ酸がつながったもので、必須アミノ酸はその材料の一部です。 体のタンパク質を構成する主なアミノ酸は20種類あり、そのうち9種類は食事から取る必要があります。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？9つの種類・働き・食品・アミノ酸スコアを徹底解説 Jun 18, 2025 · アミノ酸スコアは、食品に含まれるタンパク質中に、9種類の必須アミノ酸がそれぞれ基準値に対してどれだけ含まれているかを評価し、最も少ないアミノ酸の数値で表されます（上限は100）。 これは「桶の理論」でよく説明されます。",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ酸は生きる力の源！全20種類の驚きの効果とおすすめ食材を徹底... Jan 28, 2026 · まさに、生きる上で欠かせない栄養素です！ 実はアミノ酸には20種類もあり、それぞれ個性豊かな役割があるのはご存知でしょうか？ 今回は、全20種類のアミノ酸をわかりやすく紹介します。 「最近疲れやすい」「美容が気になる」と言う方に特に必見です。",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "Satoshi Ueno｜note 株式会社アミノ(うまい鮨勘) 代表取締役社長",
+    "url": "https://note.com/amino_id",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "筋トレに欠かせない「アミノ酸」の役割を徹底解説｜筋肉を作るために知っておくべき基礎知識｜keita",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "筋トレに欠かせない「アミノ酸」の役割を徹底解説｜筋肉を作るために知っておくべき基礎知識",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "手ぶらで通えるパーソナルジムFit-me西国分寺店です。（公式ページはコチラ）",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：アミノ酸は筋トレの“縁の下の力持ち”",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "「プロテインを飲めばOK」と思っている方も多いですが、実は",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "筋肉の合成に最も直接関わっているのはアミノ酸",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "特にトレーニングをする方にとって、アミノ酸の摂取は筋肥大・疲労回復・パフォーマンス維持の要になります。",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ酸とは？筋肉とカラダの材料になる栄養素",
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？ 9種類の役割と食事から取るコツ｜栄養素シリーズ｜機能性成分編｜vol.26｜ライフノート",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？ 9種類の役割と食事から取るコツ｜栄養素シリーズ｜機能性成分編｜vol.26",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "本記事の情報は個人の調査に基づいています。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "医療的な判断が必要な場合は、医師または管理栄養士にご相談ください。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "タンパク質と必須アミノ酸は、どう違うのでしょうか。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "食品のタンパク質を作っている材料のうち、体内で必要な量を十分に作れず、食事から取る必要がある9種類が必須アミノ酸です。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれの働きと食品による違いを知ると、いつもの朝食や昼食に何を組み合わせるかが見えてきます。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "肉や魚を食べると、そのタンパク質がそのまま筋肉になるのでしょうか。",
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？9つの種類・働き・食品・アミノ酸スコアを徹底解説｜ザナック",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "必須アミノ酸とは？9つの種類・働き・食品・アミノ酸スコアを徹底解説",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの体重の約20%を占めるタンパク質は、筋肉、内臓、皮膚、髪、爪、さらにはホルモンや酵素、血液中のヘモグロビンなど、生命維持に不可欠なあらゆるものの主成分です。この極めて重要なタンパク質を構成している最小単位がアミノ酸です。",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "自然界には数多くのアミノ酸が存在しますが、人間の体を作るために必要なアミノ酸は20種類。そのうち11種類は、体内で他のアミノ酸などから合成することができますが、残りの9種類は体内で作り出すことができません。そのため、必ず食事から摂取する必要があり、これらを**必須アミノ酸（EAA: Essential Amino Acids）**と呼びます。",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、9種類の必須アミノ酸一つひとつの詳細な働き、不足した場合の影響、それらを豊富に含む食品、そして効率的な摂取の鍵となる「アミノ酸スコア」や「タンパク質の補完効果」について、具体例を交えながら深く掘り下げて解説します。",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "9種類の必須アミノ酸―その多岐にわたる重要な働き",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "9種類の必須アミノ酸は、それぞれが独自の役割を持ち、互いに協力し合って私たちの体を支えています。一つでも不足すると、まるで工場の部品が一つ足りないかのように、体の機能に支障をきたしてしまいます。",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "BCAA（分岐鎖アミノ酸）― 筋肉のエネルギー源",
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ酸は生きる力の源！全20種類の驚きの効果とおすすめ食材を徹底解説｜こやしのアンチエイジング事務所",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ酸は生きる力の源！全20種類の驚きの効果とおすすめ食材を徹底解説",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの体の約20％はタンパクでできており、その原料となるのは“アミノ酸“です。",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "まさに、生きる上で欠かせない栄養素です！実はアミノ酸には20種類もあり、それぞれ個性豊かな役割があるのはご存知でしょうか？",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、全20種類のアミノ酸をわかりやすく紹介します。「最近疲れやすい」「美容が気になる」と言う方に特に必見です。",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "体内では作れない「必須アミノ酸（9種類）」",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "BCAA（バリン・ロイシン・イソロイシン）",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   },
+   {
+    "quote": "効果：幸せホルモンの原料・睡眠の質向上・アンチエイジング",
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アミノ ⑥巻『復讐姫ローラ』発売中！ (@89amn0) / X アミノ🌹⑥巻『復讐姫ローラ』発売中！ @89amn0 Sep 23 🔽Amazon🔽 復讐姫ローラ ~お姉様を生贄にしたこの国はもう要らない~ 6 (6) (少年チャンピオンコミックス) amzn.asia/d/06cbzKeV #Amazon @Amazon より",
+    "url": "https://x.com/89amn0",
+    "pass": 3
+   },
+   {
+    "quote": "アミノバイタル®︎【公式】 (@aminovital_jp) / X アミノバイタル®︎の公式アカウントです。 アミノバイタル®︎はスポーツ科学に基づくアミノ酸補給で、もっと長く、もっと気持ちよく動き続けたい、そんなあなたの挑戦をサポートします。",
+    "url": "https://x.com/aminovital_jp",
+    "pass": 3
+   },
+   {
+    "quote": "調子いいやつ！アミノ酸【公式】 (@amino_ajinomoto) / X \\リプライ祭り、開催決定／ 「調子いいやつ！ アミノ酸」の担当で、アミノおばさんことカワチです💬 今月も前回好評だったリプライ祭りを開催します。 みなさんの「おつかれスパイラル」あるあるエピソードを大募集します！",
+    "url": "https://x.com/amino_ajinomoto",
+    "pass": 3
+   },
+   {
+    "quote": "アミノさん (@aminosan10001) / X アミノさん @aminosan10001 Show translation ENTJ-A エニアグラム3w4 商業作品を中心に声優・ナレーション等で活動しています 出演・音声制作のご相談はDM / メールまで Xのメディア欄から様々な音声が確認いただけます 日本",
+    "url": "https://x.com/aminosan10001",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ (@Aminoooooon6s) / X Nov 3, 2021 · アミノ @Aminoooooon6s Nov 27 そもそも高齢者の数が多い社会なんだから若者だけに絞ったテーマの集会でもない限りそうなるのは当たり前だし、そうやって蔑む「高齢者ばかり」の世になったのも反戦叫ばれて抗議されてる長年の政治のせいなんですけどねっていう",
+    "url": "https://x.com/Aminoooooon6s",
+    "pass": 3
+   },
+   {
+    "quote": "午前アミノ on X: \"｢ごぜあみのXの投稿をメンバー複数名で遡る鑑賞会... Aug 10, 2026 · Post 午前アミノ @gozen484 ｢ごぜあみのXの投稿をメンバー複数名で遡る鑑賞会をした｣という情報が出てきて顔無い 9:49 PM · Aug 10, 2026 2KViews",
+    "url": "https://x.com/gozen484/status/2087038665436676545",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ惨 残4P on X: \"ベッターに投稿してなかったものもまとめて支部... Aug 17, 2026 · Post アミノ惨 残4P @amino_hpa ベッターに投稿してなかったものもまとめて支部に全部載せました 気がついたら20枚近くなってた 舞台感想まとめ From pixiv.net",
+    "url": "https://x.com/amino_hpa/status/2089313207026585888",
+    "pass": 3
+   },
+   {
+    "quote": "アミノ on X: \"なんか、「エロ二次創作はキャラをエロ改造して個人で... 2 days ago · なんか、「エロ二次創作はキャラをエロ改造して個人で楽しんでるだけだけど反戦云々は公共の場でアピールしててウザいから！」的なオタクの声もあったけど、「エロ二次創作してSNSで投稿する」は個人的利用じゃないだろ 不特定多数に見られるとこに出して拡散しながら個人的利用って ...",
+    "url": "https://x.com/Aminoooooon6s/status/2126851376261288174",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "日本のアミノ酸系界面活性剤メーカーと強み Oct 23, 2026 · アミノ酸系界面活性剤の分野で、日本メーカーはどの程度の存在感を持っているのでしょうか。 本記事ではアミノ酸系界面活性剤市場に参入している企業のうち、国内勢の位置づけを中心に整理します。",
+    "url": "https://jp.linkedin.com/pulse/日本のアミノ酸系界面活性剤メーカーと強み-irish-motor-rrs1e",
+    "pass": 3
+   },
+   {
+    "quote": "5-アミノインダン CAS 24425-40-9の日本メーカー2026年版 2 days ago · 5-アミノインダン CAS 24425-40-9の分野で、日本メーカーはどの程度の存在感を持っているのでしょうか。 本記事では5-アミノインダン CAS 24425-40-9市場に参入している企業のうち、国内勢の位置づけを中心に整理します。",
+    "url": "https://jp.linkedin.com/pulse/5-アミノインダン-cas-24425-40-9の日本メーカー2026年版-agrippa-insights-ughne",
+    "pass": 3
+   },
+   {
+    "quote": "Notes記事一覧｜渡 進 | 渡進 - LinkedIn 研究ポートフォリオのNotesを更新しました。 今回のテーマは「タンパク質の構造って、なぜこんなに面白いのか」。 アミノ酸配列と立体構造 ...",
+    "url": "https://www.linkedin.com/posts/進-渡-955a03297_notes記事一覧渡-進-activity-7531992132794978306-Kkbi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アミノアップ／Amino Up Co.,Ltd. - Facebookうまい鮨勘 株式会社 アミノ - FacebookFacebook - log in or sign upLog Into Facebook味の素グループアミノ酸肥料 | Chuo-ku Tokyoアミノサウルス - Facebook株式会社 アミノ | Nasukarasuyama-shi Tochigi - Facebook Oct 6, 2026 · この度、アミノアップ公式noteアカウントを作成し、 ウーマンズラボの記事を元に、一般向けに分かりやす く記事を作成しました。 今後も、noteを活用して、アミノアップの健康に役立 つ情報や取り組み、社員の想いなどをお届けしていく 予定です。 Jul 9, 2026 · 10月30日に一般社団法人日本フードサービス協会創立 50周年記念式典にて、株式会社アミノ",
+    "url": "https://www.facebook.com/AminoUp/",
+    "pass": 3
+   },
+   {
+    "quote": "うまい鮨勘 株式会社 アミノ - FacebookFacebook - log in or sign upLog Into Facebook味の素グループアミノ酸肥料 | Chuo-ku Tokyoアミノサウルス - Facebook株式会社 アミノ | Nasukarasuyama-shi Tochigi - Facebook Jul 9, 2026 · 10月30日に一般社団法人日本フードサービス協会創立 50周年記念式典にて、株式会社アミノが会員企業表彰 を受けました。 アミノは20年以上、日本フードサービス協会に加盟し ており、東北での協会の活動にも積極的に参加してい ます。 Connect with friends and the world around you on Facebook. Log into Facebook to start sharing and connec",
+    "url": "https://www.facebook.com/umaisushikan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://amino.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/about/business-locations.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/afterservices.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/about/about-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/try.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/hot-stamping.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/drawing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/cold-forging.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/resin-molding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/type-matching.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/product/progressive.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/technology/flow-3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/afterservices/specific-voluntary-inspection.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/afterservices/preventive-maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/afterservices/consumables-replacement-work.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/afterservices/relocation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/recruitment-information.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://amino.co.jp/media/attachments/2020/06/17/r1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://amino.co.jp/media/attachments/2020/06/17/r1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://amino.co.jp/images/manage/manage_image001-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/mlsp/m_mlsp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/dlnc/m_dlnc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/fp/m_fp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/sdp/m_sdp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/hlsp/m_hlsp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/utm/m_utm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/ffp/m_ffp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/rsp/m_rsp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/cfp/m_cfp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/hsp/m_hsp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://amino.co.jp/images/product/dsp/m_dsp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.osadas.co.jp/material-oem/protein/001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://redas.co.jp/protein-oem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.osadas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9F%E3%83%8E_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://umaisushikan.com/corporate/about-amino/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ajinomoto.co.jp/question/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aminoindex.jp/inquiry/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aminochemical.co.jp/mailform/mpmail.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keitayosida/n/n08e8d0a51224",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/life_study_notes/n/n1121f3913209",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/stay_young584/n/nb677fdd94f53",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/89amn0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aminovital_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amino_ajinomoto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aminosan10001",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/日本のアミノ酸系界面活性剤メーカーと強み-irish-motor-rrs1e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/5-アミノインダン-cas-24425-40-9の日本メーカー2026年版-agrippa-insights-ughne",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/進-渡-955a03297_notes記事一覧渡-進-activity-7531992132794978306-Kkbi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AminoUp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/umaisushikan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/amino_id",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Aminoooooon6s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gozen484/status/2087038665436676545",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amino_hpa/status/2089313207026585888",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Aminoooooon6s/status/2126851376261288174",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アミノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.osadas.co.jp/material-oem/protein/001/",
+    "https://redas.co.jp/protein-oem/",
+    "https://www.osadas.co.jp/",
+    "https://redas.co.jp/supple-oem/",
+    "https://www.genryoubank.com/material/767",
+    "https://takeuchi-md.jp/protein/",
+    "https://alpron.co.jp/oem-small-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アミノ 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アミノ_(企業)",
+    "https://umaisushikan.com/corporate/about-amino/profile/",
+    "https://amino.co.jp/about/company-s-outline-and-history.html",
+    "https://amino.co.jp/about",
+    "https://www.arimino.co.jp/company/about/",
+    "https://www.aminoup.jp/corporate/outline/",
+    "https://aminome.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アミノ お問い合わせ メール",
+   "results": [
+    "https://www.ajinomoto.co.jp/question/",
+    "https://aminoindex.jp/inquiry/",
+    "https://www.aminochemical.co.jp/mailform/mpmail.cgi",
+    "https://amino.co.jp/contact.html",
+    "https://www.sc-amano.jp/contact/",
+    "https://www.amano.co.jp/contact/",
+    "https://okyakusama.ajinomoto.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アミノ",
+   "results": [
+    "https://note.com/keitayosida/n/n08e8d0a51224",
+    "https://note.com/life_study_notes/n/n1121f3913209",
+    "https://note.com/kind_knot5/n/n92f7ff24c196",
+    "https://note.com/stay_young584/n/nb677fdd94f53",
+    "https://note.com/amino_ajinomoto",
+    "https://note.com/earthfoodhuman/n/nb87a1804180a",
+    "https://note.com/fine_hosta290/n/n80b549e3e9af"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アミノ",
+   "results": [
+    "https://x.com/89amn0",
+    "https://x.com/aminovital_jp",
+    "https://x.com/amino_ajinomoto",
+    "https://x.com/aminosan10001",
+    "https://x.com/aminosan99999",
+    "https://x.com/Aminoooooon6s/status/2118997684732502119",
+    "https://x.com/ranaqura_amino"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アミノ",
+   "results": [
+    "https://jp.linkedin.com/pulse/日本のアミノ酸系界面活性剤メーカーと強み-irish-motor-rrs1e",
+    "https://jp.linkedin.com/pulse/5-アミノインダン-cas-24425-40-9の日本メーカー2026年版-agrippa-insights-ughne",
+    "https://www.linkedin.com/posts/進-渡-955a03297_notes記事一覧渡-進-activity-7531992132794978306-Kkbi",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://jo.linkedin.com/in/فحل-نار-156782102",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/in/jasoncao01"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アミノ",
+   "results": [
+    "https://www.facebook.com/AminoUp/",
+    "https://www.facebook.com/umaisushikan/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/味の素グループアミノ酸肥料-61551843497731/",
+    "https://www.facebook.com/people/アミノサウルス/100064050337507/",
+    "https://www.facebook.com/p/株式会社-アミノ-100072072883742/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アミノ note 社長",
+   "results": [
+    "https://note.com/amino_id",
+    "https://umaisushikan.com/corporate/about-amino/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://umaisushikan.com/corporate/about-amino/message/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/amino_id/n/n58b554cb2526"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アミノ X 投稿",
+   "results": [
+    "https://x.com/Aminoooooon6s",
+    "https://x.com/gozen484/status/2087038665436676545",
+    "https://x.com/amino_hpa/status/2089313207026585888",
+    "https://x.com/Aminoooooon6s/status/2126851376261288174",
+    "https://x.com/Amino_3rd/status/2105237468173721857",
+    "https://www.youtube.com/@アミノx",
+    "https://x.com/ajinomoto/status/2112379745208045729"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像14件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式20頁／PDF・画像14件／外部27頁・検索9回）"
+ }
+}

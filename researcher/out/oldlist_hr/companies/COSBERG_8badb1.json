@@ -1,0 +1,664 @@
+{
+ "name": "COSBERG",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T12:01:59.622162+00:00",
+ "official_url": "https://cosberg.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "HOW MUCH PRODUCTIVITY WOULD YOU GAIN BY MINIMISING MACHINE DOWNTIMES?",
+    "url": "https://www.cosberg.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Idea becomes a product thanks to the method “Taylor-Made”",
+    "url": "https://www.cosberg.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Giovedì 2 Aprile vi aspettiamo in Cosberg per la Giornata del Made in Italy!",
+    "url": "https://www.cosberg.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Anche quest’anno, Cosberg sarà tra i protagonisti della \"GIORNATA NAZIONALE DEL MADE IN ITALY” - un'iniziativa istituita e...",
+    "url": "https://www.cosberg.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Idea becomes a product thanks to the method “Taylor-Made”",
+    "url": "https://www.cosberg.com/en/2/",
+    "pass": 3
+   },
+   {
+    "quote": "RESEARCH, A STRATEGIC PRIMARY COMMITMENT",
+    "url": "https://www.cosberg.com/en/codesign/",
+    "pass": 3
+   },
+   {
+    "quote": "In the philosophy of Cosberg, products are primarily made for people. Starting from this point of view, the company has adopted an approach to participative design, creating innovative solutions tailored for each customer",
+    "url": "https://www.cosberg.com/en/codesign/",
+    "pass": 3
+   },
+   {
+    "quote": "By applying the principles of Co-Design, Cosberg acts as a partner for customers offering customized solutions on automation processes, developing a deep sense of responsibility towards the result, that is result of sharing and of a common vision.",
+    "url": "https://www.cosberg.com/en/codesign/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg is a company in continuous growth and motion : it exports successfully its products to countries that leading in technology such as Germany and Japan, while its engineering efficiency is appreciated requested by the greatest companies.",
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "pass": 3
+   },
+   {
+    "quote": "Nowadays Cosberg designs and builds machinery in its two Italian and in its French branch factories; moreover it relies on the support of its branch offices based in Brazil and Slovenia for promoting sales in South America and East Europe.",
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "pass": 3
+   },
+   {
+    "quote": "Registered Office, Administration and Production Site",
+    "url": "https://www.cosberg.com/en/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.cosberg.com/en/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "Taiwan, Province of China",
+    "url": "https://www.cosberg.com/en/contacts/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Sales Offices and Plants",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Nowadays Cosberg designs and builds machinery in its two Italian and in its French branch factories; moreover it relies on the support of its branch offices based in Brazil and Slovenia for promoting sales in South America and East Europe.",
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "〒141-0032 東京都品川区大崎 2-6-15",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋市中区南辰巳町に資本金50万円にて株式会社産機を設立",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東京、大阪の各出張所を営業所に昇格",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東芝と圧電式パーツフィーダについて技術援助契約を締結",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "オーエス精機に資本参加、社名を株式会社九州産機に改称",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東産機を吸収、関東工場としてスタート",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ISO9001を本社・港工場・東京営業所・大阪営業所・仙台出張所にて認定取得",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都品川区大崎2丁目6番15号 恭和ビル201号",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社産機は安心・安全を第一に、ユーザーをはじめ社会における信頼と責任を全うできる製品づくりに努めます",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社産機はパーツフィーダやブレーキモータの開発、生産を基幹事業に据えています",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社産機は全ての企業活動において公平・公正を守ります",
+    "url": "https://www.sanki-web.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg is a company in continuous growth and motion : it exports successfully its products to countries that leading in technology such as Germany and Japan, while its engineering efficiency is appreciated requested by the greatest companies.",
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Innovaction - Cosberg — Innovaction - Cosberg Cosberg https://www.cosberg.com > ...",
+    "url": "https://www.cosberg.com/en/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg • Innovaction — Cosberg • Innovaction Cosberg https://www.cosberg.com",
+    "url": "https://www.cosberg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CODESIGN - Cosberg — CODESIGN - Cosberg Cosberg https://www.cosberg.com > codesign",
+    "url": "https://www.cosberg.com/en/codesign/",
+    "pass": 3
+   },
+   {
+    "quote": "Headquarter and Branch Offices - Cosberg — Headquarter and Branch Offices - Cosberg Cosberg https://www.cosberg.com > headquart...",
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "pass": 3
+   },
+   {
+    "quote": "Contacts - Cosberg — Contacts - Cosberg Cosberg https://www.cosberg.com > contacts",
+    "url": "https://www.cosberg.com/en/contacts/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Christina Osberg (@cosberg) / X 3 followers · 4 following. Joined Jun 2009. See the latest conversations with @cosberg",
+    "url": "https://x.com/Cosberg",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg (@CosbergSpA) / Posts / X Nov 13, 2015 · Cosberg fa la sua parte: organizza incontri per dipendenti e familiari su gestione stipendi, mutui, TFR, investimenti. Più si è consapevoli finanziariamente, più si è sereni.",
+    "url": "https://x.com/CosbergSpA",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg (@cosberg16) / Posts / X May 16, 2026 · Cosberg (@cosberg16) - Posts - Hayat anlamsız ve sıkıcı | X (formerly Twitter)",
+    "url": "https://x.com/cosberg16",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cosberg SpA | LinkedIn Cosberg SpA | LinkedIn LinkedIn Italia https://it.linkedin.com > cosberg-s-p-a-",
+    "url": "https://it.linkedin.com/company/cosberg-s-p-a-",
+    "pass": 3
+   },
+   {
+    "quote": "Gianluigi Viscardi Cosberg - Presidente Onorario presso ... Gianluigi Viscardi Cosberg - Presidente Onorario presso ... LinkedIn Italia https://it.linkedin.com > gianluigi-visc...",
+    "url": "https://it.linkedin.com/in/gianluigi-viscardi-cosberg-92188848",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Mihalic - Owner, Cosberg d.o.o. | LinkedIn Martin Mihalic - Owner, Cosberg d.o.o. | LinkedIn LinkedIn Slovenia https://si.linkedin.com > ...",
+    "url": "https://si.linkedin.com/in/martin-mihalic-99696ab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cosberg SpA (@cosberg1982) - Facebook Cosberg SpA (@cosberg1982) - Facebook Facebook https://www.facebook.com > cosberg1982",
+    "url": "https://www.facebook.com/cosberg1982/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg SpA (@cosberg1982) - Photos - Facebook Cosberg SpA (@cosberg1982) - Photos - Facebook Facebook https://www.facebook.com > cosberg1982 > photos",
+    "url": "https://www.facebook.com/cosberg1982/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "125 day aged Cumbrian Blue Grey, cosberg , alliums ... 125 day aged Cumbrian Blue Grey, cosberg , alliums ... Facebook https://www.facebook.com > ChefsRecipes1 > posts > 125...",
+    "url": "https://www.facebook.com/ChefsRecipes1/posts/125-day-aged-cumbrian-blue-grey-cosberg-alliums-bordelaise/1487012770197488/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosberg SpA added a new photo. - Facebook Cosberg SpA added a new photo. - Facebook Facebook https://www.facebook.com > cosberg1982 > photos",
+    "url": "https://www.facebook.com/cosberg1982/photos/1107261041201682/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cosberg.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://36kr.jp/502580/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpr.co.jp/case/12/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkan.co.jp/articles/view/00693421",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cosmic-eng.com/voice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosberg.com/en/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosberg.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosberg.com/en/codesign/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-web.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosberg.com/en/headquarter-and-offices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosberg.com/en/contacts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covestro.com/en/company/covestro-worldwide/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Toshiba%E2%80%93Kongsberg_scandal",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961HwcSS34zdUMBpGQ-TfnJjio8UXvlPDGksYIwNQ4N4A_nEdlay",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getquantic.com/become-white-label-software-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.costargroup.com/news-releases/news-release-details/costar-group-reports-record-third-quarter-revenue-952-million",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/cosm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosm.com/news/cosm-raises-over-250-million-in-funding-to-expand-experiential-entertainment-venues-globally",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Cosberg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CosbergSpA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cosberg16",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/cosberg-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/gianluigi-viscardi-cosberg-92188848",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://si.linkedin.com/in/martin-mihalic-99696ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosberg1982/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosberg1982/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChefsRecipes1/posts/125-day-aged-cumbrian-blue-grey-cosberg-alliums-bordelaise/1487012770197488/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosberg1982/photos/1107261041201682/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "COSBERG 日本 導入",
+   "results": [
+    "https://36kr.jp/502580/",
+    "https://www.jpr.co.jp/case/12/",
+    "https://www.nikkan.co.jp/articles/view/00693421",
+    "https://www.cosmic-eng.com/voice/",
+    "https://www.yrl.com/cotoka-for-pc/information/",
+    "https://www.cosmo-gi.com/flow",
+    "https://www.nikkei.com/article/DGXZQOUC095NZ0Z00C26A7000000/",
+    "https://www.tess-eng.co.jp/case/nipponkayaku",
+    "https://www.panaya.com/jp/news/196963/",
+    "https://www.cosberg.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "COSBERG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cosberg.com/en/2/",
+    "https://www.cosberg.com/",
+    "https://www.cosberg.com/en/codesign/",
+    "https://www.sanki-web.co.jp/company/",
+    "https://www.cosmobio.co.jp/agency/agency.asp",
+    "https://kobapage.com/jp/support/local-distributor-information",
+    "https://industrial-diagnostics.biz.sdc.shimadzu.co.jp/support/distributor/",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://messe.nikkei.co.jp/exhibitor/category/FS/ja/278",
+    "https://www.covestro.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "COSBERG Japan",
+   "results": [
+    "https://www.cosberg.com/en/headquarter-and-offices/",
+    "https://www.cosberg.com/en/contacts/",
+    "https://www.covestro.com/en/company/covestro-worldwide/japan",
+    "https://en.wikipedia.org/wiki/Toshiba%E2%80%93Kongsberg_scandal",
+    "https://www.cosel.com/en/company/group/local/",
+    "https://it.linkedin.com/company/cosberg-s-p-a-",
+    "https://www.iecee.org/members/cbtls/cosmos-corporation-matsusaka-lab-27728",
+    "https://www.johnnyseeds.com/vegetables/lettuce/romaine-lettuce-cos/bigelow-organic-lettuce-seed-5263G.html?srsltid=AY6E9632MczGu8vUR670Ne_1exrrNmRXWo0DPXj_p8E3AC_aRjxw4Vgt",
+    "https://www.formstands.com/ja/page-357",
+    "https://www.cosberg.com/en/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "COSBERG manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961HwcSS34zdUMBpGQ-TfnJjio8UXvlPDGksYIwNQ4N4A_nEdlay",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://c3.ai/customers",
+    "https://www.insightsoftware.com/resources/case-studies",
+    "https://www.infor.com/customer-stories",
+    "https://www.ceg.org/manufacturing-solutions/client-impacts-success-stories/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://abacusgroup.io/en/case-study/erp-cosberg/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "COSBERG white label OR reseller OR partner program",
+   "results": [
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wayfront.com/features/resellers",
+    "https://www.mycompanyworks.com/reseller",
+    "https://omc.cloud/partners-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://cascadiawebservices.com/agencies/white-label/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "COSBERG founded funding employees revenue",
+   "results": [
+    "https://investors.costargroup.com/news-releases/news-release-details/costar-group-reports-record-third-quarter-revenue-952-million",
+    "https://bullfincher.io/",
+    "https://multiples.vc/private-comps/cosm",
+    "https://www.cosm.com/news/cosm-raises-over-250-million-in-funding-to-expand-experiential-entertainment-venues-globally",
+    "https://www.youtube.com/watch?v=_h6VZEwAQ_4",
+    "https://cosmonic.com/blog/cosmonic-announces-8-5-million-seed-funding/",
+    "https://en.wikipedia.org/wiki/CoStar_Group",
+    "https://getlatka.com/companies/cosmo-tech",
+    "https://www.cosmohealthconfidence.com/news/64300770-h1-2026",
+    "https://www.cbinsights.com/company/cosberg-spa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com COSBERG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/Muse+Spark",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/ファーストボイス",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com COSBERG",
+   "results": [
+    "https://x.com/liverpool_in_th/status/486174177880068096",
+    "https://x.com/Cosberg",
+    "https://x.com/CosbergSpA",
+    "https://x.com/cosberg16",
+    "https://x.com/",
+    "https://x.com/nedalliantie/status/2120148236283359619",
+    "https://x.com/AouAndAbout/status/2126930897673028002",
+    "https://x.com/etheldaughter/status/2113940214804775104"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com COSBERG",
+   "results": [
+    "https://it.linkedin.com/company/cosberg-s-p-a-",
+    "https://it.linkedin.com/in/gianluigi-viscardi-cosberg-92188848",
+    "https://www.linkedin.com/posts/joiint-lab_joiintlab-joiintlab-cosberg-activity-7305982762837008384-kf3a",
+    "https://si.linkedin.com/in/martin-mihalic-99696ab",
+    "https://it.linkedin.com/in/mauro-viscardi-345771b",
+    "https://it.linkedin.com/in/andrea-ghilardi-93a7b7157",
+    "https://www.linkedin.com/in/william-young-0419b312",
+    "https://it.linkedin.com/in/michele-viscardi-63488848",
+    "https://www.linkedin.com/in/caronosberg",
+    "https://www.linkedin.com/company/cosberg-s-p-a-"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com COSBERG",
+   "results": [
+    "https://www.facebook.com/cosberg1982/",
+    "https://www.facebook.com/cosberg1982/photos/",
+    "https://www.facebook.com/ChefsRecipes1/posts/125-day-aged-cumbrian-blue-grey-cosberg-alliums-bordelaise/1487012770197488/",
+    "https://www.facebook.com/cosberg1982/photos/1107261041201682/",
+    "https://www.facebook.com/ruben.cosberg/",
+    "https://www.facebook.com/cosberg1982/posts/fino-a-venerd%C3%AC-31-marzo-a-fiera-mecspe-bolognafiere-pad-30-stand-e18-potete-stri/681822343745556/",
+    "https://www.facebook.com/muirsco/videos/at-ee-muir-sons-we-love-the-diversity-of-vegetable-crops-the-regions-and-the-gro/1581189642657377/",
+    "https://www.facebook.com/Alvarado.cosberg/",
+    "https://www.facebook.com/public/Jason-Cosberg/",
+    "https://www.facebook.com/COsberg/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "COSBERG note 社長",
+   "results": [
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://www.cosberg.com/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://ja.wikipedia.org/wiki/ノート:熊谷征男"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "COSBERG X 投稿",
+   "results": [
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://www.reddit.com/r/coralisland/comments/1hf27xx/i_saw_on_x_twitter_that_we_could_play_with_our/?tl=ja",
+    "https://note.com/bunsekiya_tech/n/n8bdd59eb97fd",
+    "https://taupe.site/entry/codex-x-auto-posting/",
+    "https://pro-marketing.jp/sns-marketing/x/x-cold-start/",
+    "https://mezha.net/jp/news/ac17548c_x_corp-_demands/",
+    "https://gaiax-socialmedialab.jp/post-36993/",
+    "https://www.bbc.com/japanese/articles/ced08n0v6d7o",
+    "https://kwmr.me/2025/11/24/obsidiankarax-twitter-tofacebookhetong-shi-tou-gao-situtu-daily-notenimoroguwocan-sufang-fa-ifttt-proban/",
+    "https://x.com/cosberg16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

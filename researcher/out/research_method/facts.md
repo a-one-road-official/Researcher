@@ -2544,22 +2544,23 @@
 ## デスクリサーチの自動化と引用の検証（DeskrexAI・Grata）（desk research automation citation verification private company revenue estimation）
 - 文脈：探し先
 - 手順・やり方：
+  - 「AIのスキルをチームに配るには？ClaudeとChatGPTのチームプランで「プラグインにして配布」する方法と論点」（https://media.deskrex.ai/）
+  - 「両社の組織配布の方法、GitHubを正本にして両製品へ配る可能性、承認と安全の論点、3段階の進め方を整理します」（https://media.deskrex.ai/）
+  - 「AIを使った自社サービスを外販するとき、推論の費用は誰が持つ？クレジット課金と、顧客のChatGPT・ClaudeからMCPで使ってもらう方法」（https://media.deskrex.ai/）
+  - 「自社のAPIをクレジットで回収する方法、顧客のChatGPT・ClaudeからMCPで使ってもらう方法、Sign in with ChatGPTとClaudeの規約の違いを、一次資料で整理します」（https://media.deskrex.ai/）
+  - 「AIで増えたアイデアをどう選ぶ？文章のうまさと中身を分けて評価する方法」（https://media.deskrex.ai/）
+  - 「J-PlatPatとは？AI特許調査で検索語と原文確認を分ける方法」（https://media.deskrex.ai/）
+  - 「規制動向調査のやり方｜確定度で分ける一次ソースと、条項を落とさないAIの使い方」（https://media.deskrex.ai/）
+  - 「競合カタログ分析のやり方｜公開商品情報を比較表にする6ステップ」（https://media.deskrex.ai/）
+  - 「印刷物の校正をAIにどこまで任せる？文字校正とチラシのデザイン校正で分ける確認手順」（https://media.deskrex.ai/）
+  - 「投資先候補のスタートアップ調査｜公開情報でロングリストを作る5ステップ」（https://media.deskrex.ai/）
+  - 「M&Aターゲットスクリーニング｜公開情報で候補台帳を作る6ステップ」（https://media.deskrex.ai/）
   - 「マルチエージェントとは？｜LLM協調の5類型を実務例で見分ける」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「Anthropicが単一Opus 4を90.2%上回った実測データと15倍トークンコストのトレードオフ、Orchestrator-Worker/Sequential/Parallel/Debate/Swarmの5類型、LangGraph・CrewAI・AutoGen・OpenAI Agents SDK・MetaGPT・Claude Code sub-agentの選び方まで、R&D・DX担当が明日から判断できる形で整理します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「How to Find Business Phone Numbers」（https://cufinder.io/blog/find-private-company-revenue/）
   - 「会話からルールやスキルを自動生成するには？CodexとClaude Codeで残す手順」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「作業会話から規約とSkillの下書きを自動生成する方法を紹介します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「MicrosoftのAI検索エンジンBingとは？使い方・他サービスとの比較やリサーチの使い分けを徹底レビュー！」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「情シスが遅い会社と進む会社の分岐点｜大企業でAIを回した6社の共通型」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「情シスが律速段階になる4つの構造と、パナソニックコネクト・DeNA・MUFG・SMBC・みずほ・旭化成の共通型を、一次データで解剖する業界オピニオン」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「本記事では、汎用型から専門型まで7つのAI製品を取り上げ、公開情報を用いて市場調」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「同じ入力でPoCを行い、単独採用か併用かを決める手順も示します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「コピーライティングのリサーチ方法｜AIでクライアント理解と空白訴求を見つける」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「競合コピーを50本並べて空白訴求を見つける6ステップ、Snorbeを使ったフロー、他ツールとの使い分けまで、コピーライターが明日から使える2026年版ガイド」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「AI Skillが増えすぎたらどう整理する？使われるSkillだけを残す棚卸し方法」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「架空の経費精算ヒアリングを例に、出所と適用条件を残し、同じ課題の出力を原典と照合して採否を決める方法を解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「過去の対象物と実際に返したフィードバックを10組並べて傾向を抽出し、SKILL.mdに落とす7ステップを、提案書・コードレビュー・契約書・スライド・論文査読の5事例で解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 突き合わせ・推定：
+  - 「AI Skillは論文から作る？現場の判断から作る？材料の選び方と検証」（https://media.deskrex.ai/）
   - 「論点設計を、判断・問い・仮説・証拠・反証の関係から説明します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「AI Skillは論文から作る？現場の判断から作る？材料の選び方と検証」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「資料整理、文章作成、複雑な仕事のどれに使うか、自分の資料で出力を照合して選ぶ方法を解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2574,8 +2575,9 @@
   - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ | DeskrexAIリサーチ」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「前工程で固定した判断課題と完了条件を満たすには、実際の調査プロセスを「収集」「検証」「統合」「更新」という4つの工程に分割し、前の作業から得られた成果を次の判断材料として滞りなく渡していく必要があります」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「ここでは人間が例外的な情報や出典の確からしさを承認し、検証済みの事実だけを次へ送ります」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 一次情報の探し方：
+  - 「J-PlatPatとは？AI特許調査で検索語と原文確認を分ける方法」（https://media.deskrex.ai/）
+  - 「情報漏洩はなぜ相次ぐのか？企業の被害・原因・ローカルAIの関与を統計から読む」（https://media.deskrex.ai/）
   - 「SessionEndでの受付、別処理でのAI生成、候補の保存と人による採用を、架空会話で試したサンプルとともに説明します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「同じ入力でPoCを行い、単独採用か併用かを決める手順も示します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「Patentfieldとは？特許検索・分析とAI査読の使い分け」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2589,8 +2591,6 @@
   - 「外部統計と社内実績をAIで前提台帳と三シナリオへ整理し、経営陣が目標と資源配分を決める6段階を解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「Statistaとは？AI調査で統計データを使う確認手順」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「AIリサーチエージェントの市場規模を、世界（Grand View 10.9B USD）、日本（IDC 2029年6.9兆円）、Deep Research・特許AI・論文AI・市場調査AIのカテゴリ別、資金調達、業界別導入率、2030年予測の5軸で一次ソースURL付きで整理します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「さらに、その情報を採用するかどうかの採否、利用における権限、次に見直すべき更新期限を判断します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「現場の状況や一次情報に基づく例外事象を人が補足し、調査結果へ反映させます」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 失敗・落とし穴：
   - 「Transformerの自己注意が抱えるO(N^2)の計算コストを、SSM（状態空間モデル、例：Mamba）のO(N)でどう回避するか」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「2025年時点におけるAIエージェントとAGI（汎用人工知能）の違いとは？OpenAIやDeepMindなど専門家が描くAGIへの進化ロードマップや定義、経営者が知るべき投資判断、先駆者企業の成功と失敗事例まで」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2608,6 +2608,8 @@
   - 「そのため、大量の論文を分けて保存した場合、一つのノートで得られた回答を「手持ちの全資料に対する調査結果」として扱わないよう注意してください」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
   - 「AIが生成した候補のリストや比較メモをそのまま調査の実績として鵜呑みにせず、AIの出力はあくまで探索の補助として、人が監督することが求められます」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
 - 実例：
+  - 「この事例から、Deskrexを使うことで、」（https://note.com/deskrex/n/nb8db55cfdf8f）
+  - 「毎週、生成AIに関するビジネス活用の事例をお届けしています」（https://media.deskrex.ai/）
   - 「Hermes Agentの使い方とユースケース6選を実機で解説」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「2026年7月24日にリリースされたClaude Opus 5と、Anthropic公式が公開した「Claude 5世代向けコンテキストエンジニアリング新ルール」を、Claude Codeシステムプロンプト80％削減の実例、残す3要素と削る4要素の判断基準、CLAUDE.mdを半分に減らす書き換え辞書7例、Fable 5との使い分けまで一気に整理します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「Anthropic・VS Code・GitHub Copilotの公式ドキュメントで確認できる条件付き許可の設定と、許可リストが破られた実例、そして今の判断の賞味期限までを扱います」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2621,8 +2623,6 @@
   - 「過去の対象物と実際に返したフィードバックを10組並べて傾向を抽出し、SKILL.mdに落とす7ステップを、提案書・コードレビュー・契約書・スライド・論文査読の5事例で解説します」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
   - 「新規事業テーマ探索・顧客課題深掘り・意思決定の3ユースケース別に、実物テンプレとそのまま使えるAIプロンプトを公開します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「市場の白地と特許の白地の違い、ナレッジグラフ型AI調査エージェントで白地を見つける手順、R&D企画・新規事業・知財の職種別実例、2026年のトレンド、月曜日から試せる3つの一歩まで」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「5つの専門AIエージェントを持つSkyworkとは？DeepResearchの性能、活用事例や比較を徹底レビュー！」（https://media.deskrex.ai/how-to-conference-survey-2026/）
-  - 「Claude Fable 5.1とは？使い方・料金・おすすめユースケースを解説」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
 
 ## 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）（intelligence tradecraft applied to business research alternative data proxy observation ethics）
 - 文脈：分析の型
@@ -5414,11 +5414,11 @@
 
 ## データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説（common data journalism mistakes averages totals denominators）
 - 文脈：失敗
-- 手順・やり方：記載なし（読んだ19頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
-- 実例：記載なし（読んだ19頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）（web main text extraction boilerplate removal evaluation precision recall）
 - 文脈：取り方
@@ -10014,22 +10014,30 @@
 ## 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）（entity resolution accept reject threshold human review band cluster-level precision recall evaluation）
 - 文脈：照合
 - 手順・やり方：
-  - 「The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「how to evaluate entity resolution systems (Binette et al., 2024)」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「How to Evaluate Entity Resolution Systems:An Entity-Centric Framework with Application toInventor Name Disambiguation」（https://arxiv.org/html/2404.05622）
-  - 「How to Evaluate Entity Resolution Systems:」（https://arxiv.org/html/2404.05622）
-  - 「An Entity-Centric Framework with Application to」（https://arxiv.org/html/2404.05622）
-  - 「In this article, we address evaluating the accuracy of entity resolution systems. Traditional evaluation methods often rely on manually reviewing pairs of records to validate linkage predictions. However, finding matching pairs, especially those missed by the entity resolution system, is much like looking for a needle in a haystack: in a database of」（https://arxiv.org/html/2404.05622）
-  - 「evaluation framework with the following components.」（https://arxiv.org/html/2404.05622）
-  - 「A methodology for creating a benchmark set of fully-resolved entities through manual data labeling (section」（https://arxiv.org/html/2404.05622）
-  - 「evaluation. That is, we evaluate the end result of an entity resolution system, without considering its specific architecture. This allows our framework to apply to any entity resolution system, as long as it produces a clustering as an output.」（https://arxiv.org/html/2404.05622）
-  - 「represents the elements of the evaluation framework as well as their interdependencies.」（https://arxiv.org/html/2404.05622）
-  - 「. This can lead to inaccurate representation of model performance and erroneous ranking of competing methods. In particular, the naive computation of pairwise precision on benchmark data sets has been shown to provide over-optimistic results」（https://arxiv.org/html/2404.05622）
-  - 「, we introduce the proposed methodology. In section」（https://arxiv.org/html/2404.05622）
-  - 「We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.」（https://arxiv.org/html/2404.05622）
+  - 「These studies motivate allocation methods but do not guarantee production reviewer performance. HUMO's experiments supplied hidden ground-truth labels when manual verification was requested.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「The research literature offers useful allocation methods.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「, the human and machine cooperation framework described by Chen and colleagues, partitions entity-resolution work between humans and machines.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「, developed by Hou and colleagues, prioritizes inspection using risk analysis informed by human labels. These are study-specific frameworks, rather than universal operating guarantees for every knowledge system.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「describes a comparison according to a particular method. A」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「. A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「These are dataset- and method-specific experimental results.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/quality-assessment-in-data-linkage」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/longitudinal-linkage-of-administrative-data-design-principles-and-the-total-error-framework」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「How should a bank run the measurement, step by step?」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
+  - 「that the F-measure is a weighted sum of precision and recall whose weights depend on the linkage method, so the system sets the trade-off and not the bank. The UK Government’s」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
+  - 「Two vendors’ figures compare only when every choice above matches (the unit, the share of easy matches, the labels, the threshold, the sample and the candidate step), and read-outs rarely state them.」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
+  - 「How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
 - 突き合わせ・推定：
+  - 「HUMO partitions human and machine work, and r-HUMO prioritizes inspection using estimated risk.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「estimates an event frequency whose relationship to observed correctness has been assessed.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「asks whether the proposed action meets an explicit decision rule. These are separate tests. Guo and colleagues define calibration through probability estimates representative of actual correctness likelihood; Doidge and colleagues note that interpreting match weights as probabilities requires stronger assumptions than ranking candidates.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「identify whether the output is a distance, weight, ranking score, estimated probability, or rule outcome.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「state the source combinations and candidate-generation process on which probability estimates were assessed.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Cluster dependence, selective sampling, or uncertain audit labels invalidate that simple interpretation. Moreover, accepted-case audits do not establish recall: UK guidance says clerical review is more useful for precision, and ONS estimated recall by searching samples of unmatched records. Report the sampling frame alongside every bound.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/linkagemethodsforcensus2021inenglandandwales」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「A sample of only linked pairs estimates precision and says nothing about recall.」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
   - 「argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
   - 「Measure both. The classic pairwise approach scores each candidate pair, but research on evaluating entity resolution systems argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pair-based metrics alone can misrepresent how well records are grouped into correct entities.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
   - 「2. Global Performance Metric Estimates:」（https://arxiv.org/html/2404.05622）
@@ -10037,15 +10045,12 @@
   - 「, we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section」（https://arxiv.org/html/2404.05622）
   - 「, even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice」（https://arxiv.org/html/2404.05622）
   - 「, we show the estimated numbers of citations to PatentsView in the academic literature over time and by Dewey Decimal subject classification.」（https://arxiv.org/html/2404.05622）
-  - 「Estimated number of citations to PatentsView in academic literature by year.」（https://arxiv.org/html/2404.05622）
-  - 「to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.」（https://arxiv.org/html/2404.05622）
-  - 「At Statistics Canada, accuracy measures are estimated primarily through clerical reviews」（https://arxiv.org/html/2404.05622）
-  - 「. These groups are essentially connected components in the graph where the vertices are the records and the edges are the links. To cut costs, Statistics Canada is also considering model-based estimates」（https://arxiv.org/html/2404.05622）
-  - 「), or estimated for the unknown ground truth clustering」（https://arxiv.org/html/2404.05622）
-  - 「clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.」（https://arxiv.org/html/2404.05622）
-  - 「), which then can be estimated in the same way.」（https://arxiv.org/html/2404.05622）
-  - 「can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities」（https://arxiv.org/html/2404.05622）
+- 一次情報の探し方：
+  - 「A parent and subsidiary appear together in an ownership filing」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
 - 失敗・落とし穴：
+  - 「records of distinct things are accepted as one identity; this includes a mistaken link that contaminates a larger group.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「The review packet should expose both supporting and conflicting observations before presenting a disposition. Splink's labeling interface allows predictions to be hidden because they could bias the clerical labeler. An independent first judgment followed by comparison with the machine's recommendation is therefore a defensible evaluation design, though its usefulness should be tested locally.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Mistaken Identity In Credit Report」（https://tilores.io/content/entity-resolution-accuracy-metrics-bank-poc-targets-2026/）
   - 「Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased」（https://arxiv.org/html/2404.05622）
   - 「, even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice」（https://arxiv.org/html/2404.05622）
   - 「to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.」（https://arxiv.org/html/2404.05622）
@@ -10058,22 +10063,21 @@
   - 「pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.」（https://arxiv.org/html/2404.05622）
   - 「Seeing the non-stars: (Some) sources of bias in past disambiguation」（https://arxiv.org/html/2404.05622）
 - 実例：
-  - 「By use case and by industry.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Data showcases and customer case studies.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「tied to your use case rather than a single universal cutoff, and a real-time API such as」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「The two error types pull in opposite directions, so a confidence threshold is a deliberate trade-off. The table summarises that trade-off; every formula and use-case below is carried verbatim from the full explanation that follows.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Missing matches is costly — e.g. customer database deduplication, or identifying potential fraud where missing a case is worse」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「When developing an entity resolution system, you might tune your matching thresholds or rules based on whether precision or recall is more important for your use case. For instance:」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Example use case: Identifying potential fraud cases where missing a fraudulent transaction is worse than flagging a legitimate one for review」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Example use case: Automated merging of patient medical records where incorrect matches could cause serious problems」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Using our previous example: With precision = 89% and recall = 80%:」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「A common production pattern scores each candidate pair and routes it by confidence: pairs above an accept threshold auto-merge, pairs below a reject threshold are auto-dismissed, and the ambiguous middle band goes to a human review queue — which preserves precision on hard cases while keeping throughput high.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Can you give a worked precision, recall and F1 example?」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/）
-  - 「Entity resolution systems typically employ machine learning and artificial intelligence models to tackle this challenge. The models use contextual information to predict whether or not two records refer to the same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors, employer, and location, in addition to first and last names」（https://arxiv.org/html/2404.05622）
-  - 「Instead of reviewing pairs of records, our evaluation approach utilizes a sample of fully-resolved entities, i.e., ground truth, or known clusters. In this approach, all pairs within a resolved cluster are known to match, and any pair that intersects a resolved cluster but is not contained within it is known to be a non-match. For example, a resolved cluster of」（https://arxiv.org/html/2404.05622）
-  - 「, we showcase its application to inventor name disambiguation and its validation in simulation studies. Finally, we conclude in section」（https://arxiv.org/html/2404.05622）
-  - 「We then discuss our motivating data and application in more detail. Finally, we provide additional information on current industry standards for the evaluation of entity resolution systems, using the methodology used by Statistics Canada as an example.」（https://arxiv.org/html/2404.05622）
-- 一次情報の探し方：記載なし（読んだ16頁・検索12回）
+  - 「: accept a policy-admissible action, review a case where expertise or additional evidence can change the outcome, or hold it unresolved when identity cannot be established. UK government guidance explicitly recognizes that insufficient evidence can defeat both human and algorithmic classification; reject-option research treats abstention as a legitimate designed outcome.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Assigning such a case to a person does not itself supply distinguishing evidence.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Traditional linkage methods already distinguish high-weight links, low-weight non-links, and an intermediate clerical-review region. The Australian Bureau of Statistics describes this arrangement and the resource demands of clerical review. The proposal here adds an explicit test for cases that should remain unresolved even after inspection.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「The distinction is consistent with reject-option classification, which permits abstention in uncertain cases. Franc, Prusa, and Voracek analyze selective risk and coverage; Bartlett and Wegkamp model declining classification at a specified cost. These papers support treating abstention as a designed outcome, without supplying a ready-made identity policy.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「synthetic, hypothetical examples」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「. Every disposition assumes the policy stated in its row; the examples are not measured vendor behavior.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「The name-change and relationship examples reflect distinctions found in registry documentation. ROR updates an existing record for a simple name change and distinguishes temporal and structural relationships; GLEIF separately identifies parent and child legal entities. These sources support the distinctions, not the hypothetical case outcomes.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「selects labels to improve a model; Settles describes achieving greater accuracy with fewer labeled training examples.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「selects cases to correct consequential current outputs. Dedupe's uncertain-pair interface illustrates the learning objective, while r-HUMO explicitly uses risk analysis to prioritize inspection. These purposes may overlap but should be measured separately.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「. The harm weights are explicit policy inputs, not learned facts or universal monetary values. A complete policy should also compare the consequences of holding a case unresolved, delaying action, and introducing an incorrect decision during review. Reject-option research explicitly treats declining classification as having a cost.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「. A relatively confident proposal can warrant inspection when an error would have much larger consequences. NIST's risk-management framework similarly prioritizes treatment using impact, likelihood, and available resources. Actual allocation should also account for reviewability: a costly but unresolvable case may warrant a hold rather than repeated inspection.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「the date or evidence change that triggers reevaluation of an unresolved case.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Seek greater accuracy with fewer labeled training examples.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Select cases to correct consequential current outputs.」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
+  - 「Fixed-capacity allocation (Hypothetical Example)」（https://reliablecontext.com/articles/entity-resolution-decisions-human-review）
 
 ## 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）（outcome switching registry publication comparison selective reporting audit method COMPare）
 - 文脈：報告の点検
@@ -10854,11 +10858,11 @@
 
 ## AIや他人が示した番号・統計・引用を原本で1件ずつ照合する手順（存在しない統計・番号は実在するが中身が違う・調べた範囲の記録）-求人 -就活（verify AI cited statistics identifiers against original source checklist scope record）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：記載なし（読んだ15頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
+- 実例：記載なし（読んだ15頁・検索12回）
 
 ## 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活（entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity）
 - 文脈：名寄せ
@@ -14592,11 +14596,39 @@
 
 ## 県・市の統計年鑑の用語の説明（製造品出荷額等・付加価値額の規模の境目・従業者の定義・凡例の無い x と -・市町村別と産業別の合計の照合）（prefectural statistical yearbook definitions manufacturing shipments value added size threshold）
 - 文脈：手法・統計
-- 手順・やり方：記載なし（読んだ15頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 手順・やり方：
+  - 「決して一極集中型のコンパクトシティをめざすのではなく、地域の特性や一人ひと」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「田植機 バインダー 自脱型コンバイン 米麦用乾燥機」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「区 分 総 数 小型縦びき ひき回し船びき網 ひき寄せ船びき網 板びき網 その他船びき網 小型底引き網 船びき網 地引き網」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「区 分 その他の刺し網 その他の敷網 大型定置網 小型定置網 その他網漁業 遠洋まぐろ その他のはえ縄 その他の釣 その他の漁業」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+- 突き合わせ・推定：
+  - 「※ 財田川の内、 本川 財田川、１支 帰来川については三豊市内分推定延長（市建設港湾課）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「※２ 標）は写真測量によって求められた標高点を、地）は地形図を等高線から推定した高さを、その他小」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「出典：環境省HP、部門別CO 排出量の現況推計より」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「※人口一人当たり排出量は各年10月1日現在の推計人口を総人口として算出」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：総務省統計局HP「平成22・27年国勢調査」、国立社会保障・人口問題研究所HP「日本の地域別将来推計人口（平成30年3月推計）」（各年10月1日）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：国立社会保障・人口問題研究所HP「日本の地域別将来推計人口（平成25年3月推計）」、総務省統計局HP「平成22年、27年国勢調査(確定値)」（各年10月1日）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+- 一次情報の探し方：
+  - 「化などの広い分野にわたる基礎的な統計データを」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「本書は、三豊市の市勢全般にわたる基本的な統計資料を収録したものです」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（１２） 国民健康保険事業特別会計決算状況 ・・・・・・・・・・・・・・・・・・ 90」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（９） 母子衛生統計 ・・・・・・・・・・・・・・・・・・ 103」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（１） 会計別決算の状況 ・・・・・・・・・・・・・・・・・・ 140」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（２） 普通会計の決算状況（歳入） ・・・・・・・・・・・・・・・・・・ 141」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（３） 普通会計の決算状況（歳出・性質別） ・・・・・・・・・・・・・・・・・・ 142」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（４） 普通会計の決算状況（歳出・目的別） ・・・・・・・・・・・・・・・・・・ 142」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「（６） 市税の決算状況 ・・・・・・・・・・・・・・・・・・ 144」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「出典：香川県統計年鑑（平成30年刊行）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「出典：香川県統計年鑑（平成31年刊行）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：総務省統計局HP「平成17、22、27年国勢調査」、香川県統計調査課HP「人口移動調査」（各年10月1日現在）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：総務省統計局HP「平成22、27年国勢調査」」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：総務省統計局HP「平成17年、22年、27年国勢調査」、香川県統計調査課HP「人口移動調査」(各年10月1日現在）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「資料：総務省統計局HP「平成27年国勢調査」（平成27年10月1日現在）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+- 失敗・落とし穴：
+  - 「ものについてはこの限りではありませんので、利用にあたっては特に注意してく」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+- 実例：
+  - 「出典：香川の農林業(農林業センサス結果報告書）」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
+  - 「出典：香川の農林業（2015年農林業センサス結果報告書）、平成27年2月1日現在」（https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf）
 
 ## 市場調査が「追認」になっていないかの点検（決める問いを先に1つに絞る・熱の数字でなく払う側の採算・コンサル・業界アナリストの随筆）（market research confirmation bias rubber stamp strategy operator economics consultant essay）
 - 文脈：手法・推定

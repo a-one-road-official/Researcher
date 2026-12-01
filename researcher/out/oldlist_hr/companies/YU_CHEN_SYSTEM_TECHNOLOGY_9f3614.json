@@ -1,0 +1,916 @@
+{
+ "name": "YU-CHEN SYSTEM TECHNOLOGY",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:09:56.715051+00:00",
+ "official_url": "https://www.yuchens.com/?lang=en",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "4F., No. 5, Ln. 91, Dongmei Rd., East Dist., Hsinchu City, Taiwan (R.O.C.)",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "9F., No. 26, Ln. 61, Sec. 1, Guangfu Rd., Sanchong Dist., New Taipei City, Taiwan (R.O.C.)",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "No. 13-10, Guangfu Rd., Daya Dist., Taichung City, Taiwan (R.O.C.)",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "No. 18, Guangfu 2nd St., Shanhua Dist., Tainan City, Taiwan (R.O.C.)",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "9F., No. 26, Ln. 61, Sec. 1, Guangfu Rd., Sanchong Dist., New Taipei City , Taiwan (R.O.C.)",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Building 7, No. 8, Orchid Road, Pukou District, Nanjing, Jiangsu Province",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "6F, 37 Nguyen Son Street, Bo De Ward, Hanoi City, Vietnam",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "10/2 Street No. 14, Binh Phu Ward, Ho Chi Minh City, Vietnam",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "706 E Bell road, Suite 218, Phoenix, AZ 85022",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Ostra-allee 20, Dresden, Germany",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "#09-43, Paya Lebar Square, 60 Paya Lebar Road, Singapore",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Committed to continuously improving our professional services and improving the quality of our products - I believe that quality is the soul of products and the life of enterprises.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Yuchen system total products",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a complete series of products, so that owners can improve the hardware with the update and iteration of technology, and solve the problem of equipment compatibility. Complete customized services to meet the needs of the owner, to achieve a full range of design services.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a platform for managers to effectively access historical data, and set up various reminders and early warning services to meet the customized presentation needs of customers in different industries.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "It provides automatic and unmanned monitoring functions, uses a small number of manpower to work on the machine in real time, and at the same time ensures the safety of the factory, and can ensure the smooth operation of the entire process with the least reaction time.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Provide automation engineering that integrates complete design and integration of software and hardware, saving manpower, time costs and unexpected risks, and greatly improving operational stability. We provide comprehensive services from initial design planning to after-sales maintenance support.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Compared to traditional cables, BUSWAY offers advantages such as smaller size, lower power consumption, higher expandability, and higher security, making it the best choice to replace traditional cables. Yuchen provides a complete service from power configuration and planning design to construction.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "We represent brands at all levels of the industrial pyramid, from raw material suppliers and component manufacturers to complete machine assemblers, providing a full range of high-quality products and services to ensure that every step of the way meets your needs.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Address: Building 7, No. 8, Orchid Road, Pukou District, Nanjing, Jiangsu Province",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Professional technology, service industry",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of ACME",
+    "url": "https://www.yuchens.com/team/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Yu Xiang System",
+    "url": "https://www.yuchens.com/team/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of YCS Germany",
+    "url": "https://www.yuchens.com/team/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal Data Protection Policy",
+    "url": "https://www.yuchens.com/partner/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal Data Protection Policy",
+    "url": "https://www.yuchens.com/%e5%88%a9%e5%ae%b3%e9%97%9c%e4%bf%82%e4%ba%ba/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Stabilizing Power Quality, Protecting Critical Equipment’s Continuous Operation – Schneider Electric DVRS Dynamic Voltage Compensation Equipment",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Event and Waveform Recording: Completely records voltage events and provides waveform viewing functions for the grid and load, supporting event tracking and power quality analysis.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Compensation: The supercapacitor provides the energy required by the load, and the DVRS quickly corrects the output voltage to the target value.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The entire panel (cabinet) perfectly integrates key units such as input/output and bypass circuit breakers, electronic bypass, power modules, supercapacitors, HMI, and multi-function meters. The power modules feature a hot-swappable design, significantly improving the convenience of module replacement and routine maintenance.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Suitable for critical loads with extremely high power quality requirements, such as semiconductor and electronics manufacturing, precision processes, automated production lines, and critical industrial equipment. (Actual configuration and applicable conditions should be confirmed based on site load conditions and project specifications.)",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please contact us. We are happy to assist you.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "You can also follow us on social media for more updates:",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal Data Protection Policy",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal Data Protection Policy",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us on social media for the latest updates:",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "YU-CHEN SYSTEM TECHNOLOGY CORP. | SEMICON Taiwan 2026 Exhibitor Profile",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Capabilities and products",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Related product topics",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Process Monitoring Systems",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Yu-Chen System Technology Corp. (Hsinchu City) (宇辰系统科技股份有限公司 Company Profile - Taiwan, China | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Net Profit/Loss for the Period",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Operating Profit Margin",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cheng Uei Precision Industry Co., Ltd.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Am-Power Machine International Enterprise Co.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kenly Precision Industrial Co., Ltd.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "High-tech plant management system",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Design and Assembly of Industrial Control Panels",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "It provides automatic and unmanned monitoring functions, uses a small number of manpower to work on the machine in real time, and at the same time ensures the safety of the factory, and can ensure the smooth operation of the entire process with the least reaction time.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AI applications for factory automation",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AI algorithms required by various industrial applications, combined with technical partners in advanced robot learning, AI vision, big data analysis, Internet of Things, logistics management system, manufacturing management system, and robotic arms, to develop complete solutions for intelligent warehousing and intelligent factories.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Number of manufacturers",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "We represent brands at all levels of the industrial pyramid, from raw material suppliers and component manufacturers to complete machine assemblers, providing a full range of high-quality products and services to ensure that every step of the way meets your needs.",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Yu Chen End-to-End Turnkey Integration: Solving the Pain Points of Plant Construction Management",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "A One-Second Downtime Costs Millions? High-Tech Manufacturing Uses PowerLogic Smart DVRS to Safeguard the Critical 1ms Line of Defense",
+    "url": "https://www.yuchens.com/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "High-Tech Factory Management System",
+    "url": "https://www.yuchens.com/partner/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Yu Chen End-to-End Turnkey Integration: Solving the Pain Points of Plant Construction Management",
+    "url": "https://www.yuchens.com/company_news/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "High-Tech Factory Management System",
+    "url": "https://www.yuchens.com/%e5%88%a9%e5%ae%b3%e9%97%9c%e4%bf%82%e4%ba%ba/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Yu Chen End-to-End Turnkey Integration: Solving the Pain Points of Plant Construction Management",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "(Source: “Yu Chen End-to-End Turnkey Integration: Solving the Pain Points of Plant Construction Management,” Economic Daily News, published October 28, 2026)",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "A One-Second Downtime Costs Millions? High-Tech Manufacturing Uses PowerLogic Smart DVRS to Safeguard the Critical 1ms Line of Defense",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Suitable for critical loads with extremely high power quality requirements, such as semiconductor and electronics manufacturing, precision processes, automated production lines, and critical industrial equipment. (Actual configuration and applicable conditions should be confirmed based on site load conditions and project specifications.)",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "High-Tech Factory Management System",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "High-Tech Factory Management System",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "MDS/EMS/VMS/E-MAP/FHM/RFID industrial software development",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "AI Agent/smart warehouse/smart factory solutions",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Factory Automation System Integration",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Smart-Factory System Integration",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Application Software Suite",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "All Other Miscellaneous Electrical Equipment and Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kenly Precision Industrial Co., Ltd.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please contact us. We are happy to assist you.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel:(06)583-2198 #32 | Mail : info@yuchens.com",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For more product information, please feel free to contact us. We look forward to serving you.",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Tel: +886-3-563-2228 | Email:",
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "宇辰配合台積電海外投資，在美國、德國、日本及新加坡均有分公司，上半年合計貢獻5億營收",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "宇辰配合台積電海外投資，在美國、德國、日本及新加坡均有分公司，上半年合計貢獻5億營收",
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "visual monitoring and data acquisition",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "YU-CHEN SYSTEM Technology Corp - Company Profile and NewsYuchen System Technology (YCS) partners with Blutech to ...YU-CHEN SYSTEM TECHNOLOGY CORP. | SEMICON Taiwan 2026 ... — Oct 1, 2010 · Company profile page for YU-CHEN SYSTEM Technology Corp including stock price, company news, executives, board members, and contact information Apr 15, 2025 · Founded in 2010, Yuchen System Technology focuses o",
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM TECHNOLOGY CORP. | SEMICON Taiwan 2026 ... — Multiple leading Taiwanese high-technology companies have designated the Yuchen VDC as a product for their operations. The company provides VDC system compatibility planning, equipment assessments and on-site construction evaluation before deployment.",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM TECHNOLOGY CORP.｜SEMICON Taiwan 2026 出展社情報 — 導入時にはPLCの構築と個別のグラフィカル監視画面を用意し、計画、設置、試験、導入後の保守まで対応します。 一般的な中小規模の機械室では、現場規模にもよりますが、計画から設置・試験まで通常2～4週間です。",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.ja.html",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM Technology Corp - Company Profile and NewsYu Chen System Technology Corp (7813) - Investing.comYu Chen System Technology Corp (7813) についてYUKEN - 油研工業株式会社 — Oct 1, 2010 · YU-CHEN SYSTEM Technology Corporation conducts energy businesses. The Company provides gasification and hydropower system instrumentation design and construction, power transmission and... Yu-Chen System Tech (Yu Ch",
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM TECHNOLOGY CO LTD - Rockwell Automation — To provide improved customer service, Yuchen has established offices in Taipei, Taichung, and Tainan, and is committed to realizing a global service vision by further expanding into the United States, Nanjing, and Vietnam.",
+    "url": "https://www.rockwellautomation.com/en-no/sales/partner-details.html?id=317fa07b-c114-53c7-9dae-b523600f96a0",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM TECHNOLOGY CORP. | SEMICON Taiwan 2026 ... — Automation engineering services begin with a site survey and customer-specific planning before detailed design, construction and commissioning. A broad hardware product range supports equipment upgrades and compatibility improvements as customers replace or modernize existing industrial systems.",
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "pass": 3
+   },
+   {
+    "quote": "7813.TW | Yu-Chen System Technology Corp. Company Profile ... — Company profile for Yu-Chen System Technology Corp. including key executives, insider trading, ownership, revenue and average growth rates. View detailed 7813.TW description & address.",
+    "url": "https://www.wsj.com/market-data/quotes/TW/7813/company-people",
+    "pass": 3
+   },
+   {
+    "quote": "Yu-Chen System Technology Corp. (Hsinchu City ... - EMIS — May 21, 2026 · Yu-Chen System Technology Corp. (Hsinchu City) (宇辰系统科技股份有限公司 (新竹市)) is a company based in Taiwan, China, with its head office in Hsinchu City. The enterprise operates in the All Other Miscellaneous Electrical Equipment and Component Manufacturing industry. It was established on 2010.",
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "pass": 3
+   },
+   {
+    "quote": "YU-CHEN SYSTEM Technology Corp - Company Profile and NewsYu-Chen SYSTEM Technology CORP. Company DescriptionYU-CHEN SYSTEM TECHNOLOGY CORP. - financialfilings.comYu-Chen SYSTEM Technology CORP. (TPEX:7813) Revenue ... — Oct 1, 2010 · Company profile page for YU-CHEN SYSTEM Technology Corp including stock price, company news, executives, board members, and contact information 6 days ago · Its produ",
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "pass": 3
+   },
+   {
+    "quote": "Yu-Chen SYSTEM Technology CORP. Company DescriptionYU-CHEN SYSTEM TECHNOLOGY CORP. - financialfilings.comYu-Chen SYSTEM Technology CORP. (TPEX:7813) Revenue ... — 6 days ago · Its products include electronic map f-jarvis, one facility hpm management, bottle management system, and automated storage retrievel system. The company was founded in 2010 and is based in Hsinchu City, Taiwan. The text incl",
+    "url": "https://stockanalysis.com/quote/tpex/7813/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yuchens.com/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/team/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/partner/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/%e5%88%a9%e5%ae%b3%e9%97%9c%e4%bf%82%e4%ba%ba/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e5%85%a8%e9%93%be%e6%95%b4%e5%90%88%e7%bb%9f%e5%8c%85-%e8%a7%a3%e5%86%b3%e5%bb%ba%e5%8e%82%e7%ae%a1%e7%90%86%e7%97%9b%e7%82%b9/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/product_info/%e5%81%9c%e6%a9%9f-1-%e7%a7%92%e7%97%9b%e5%a4%b1%e7%99%be%e8%90%ac%ef%bc%9f%e9%ab%98%e7%a7%91%e6%8a%80%e8%a3%bd%e9%80%a0%e6%a5%ad%e7%94%a8-powerlogic-smart-dvrs-%e5%ae%88%e4%bd%8f-1ms-%e9%97%9c/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b-2/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/%e5%ae%87%e8%be%b0%e7%b3%bb%e7%b5%b1-%e5%8d%8a%e5%b0%8e%e9%ab%94%e5%bb%a0%e5%8b%99%e6%99%ba%e6%85%a7%e5%8c%96%e6%8e%a8%e6%89%8b/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/%e6%89%93%e7%a0%b4ot%e8%88%87it%e5%a3%81%e5%a3%98%ef%bc%81%e5%ae%87%e8%be%b0%e8%bb%9f%e7%a1%ac%e6%95%b4%e5%90%88-%e5%8d%8a%e5%b0%8e%e9%ab%94%e4%be%9b%e6%87%89%e9%8f%88%e9%97%9c%e9%8d%b5%e8%a7%92/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yuchens.com/company_news/semicon-taiwan-2026/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blutech.com.tw/en/yuchen-system-technology-ycs-partners-with-blutech-to-support-corporate-esg-sustainability-development-and-enhance-green-competitiveness-through-wireless-instrument-electrical-transmission-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.investing.com/equities/yu-chen-system-tech",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rockwellautomation.com/en-no/sales/partner-details.html?id=317fa07b-c114-53c7-9dae-b523600f96a0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners/resellers-service-providers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/yuchen-system-technology-co",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsj.com/market-data/quotes/TW/7813/company-people",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7813:TT",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY 日本 導入",
+   "results": [
+    "https://www.yuchens.com/?lang=en",
+    "https://www.bloomberg.com/profile/company/7813:TT",
+    "https://www.blutech.com.tw/en/yuchen-system-technology-ycs-partners-with-blutech-to-support-corporate-esg-sustainability-development-and-enhance-green-competitiveness-through-wireless-instrument-electrical-transmission-systems/",
+    "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.ja.html",
+    "https://www.yuchens.com/",
+    "https://www.uhsystem.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY Japan",
+   "results": [
+    "https://www.yuchens.com/?lang=en",
+    "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "https://www.bloomberg.com/profile/company/7813:TT",
+    "https://jp.investing.com/equities/yu-chen-system-tech",
+    "https://jp.investing.com/equities/yu-chen-system-tech-company-profile",
+    "https://www.yuchens.com/technical_info/?lang=en",
+    "https://www.yuken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY manufacturing customer case study",
+   "results": [
+    "https://www.yuchens.com/?lang=en",
+    "https://www.rockwellautomation.com/en-no/sales/partner-details.html?id=317fa07b-c114-53c7-9dae-b523600f96a0",
+    "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "https://www.blutech.com.tw/en/yuchen-system-technology-ycs-partners-with-blutech-to-support-corporate-esg-sustainability-development-and-enhance-green-competitiveness-through-wireless-instrument-electrical-transmission-systems/",
+    "https://www.linkedin.com/in/yu-chen-pd",
+    "https://www.yuchens.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY white label OR reseller OR partner program",
+   "results": [
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.carahsoft.com/partners/resellers-service-providers",
+    "https://www.carahsoft.com/partners",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.zenlayer.com/partner/",
+    "https://www.text.com/blog/saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/yuchen-system-technology-co",
+    "https://www.wsj.com/market-data/quotes/TW/7813/company-people",
+    "https://www.emis.com/php/company-profile/TW/Yu-Chen_System_Technology_Corp__Hsinchu_City___宇辰系统科技股份有限公司__新竹市____宇辰系统科技股份有限公司__新竹市___Yu-Chen_System_Technology_Corp__Hsinchu_City____en_17697366.html",
+    "https://www.bloomberg.com/profile/company/7813:TT",
+    "https://stockanalysis.com/quote/tpex/7813/company/",
+    "https://financialfilings.com/companies/yu-chen-system-technology-corp/",
+    "https://www.investing.com/pro/TPEX:7813/explorer/total_rev"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com YU-CHEN SYSTEM TECHNOLOGY",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/",
+    "https://note.com/yuush10",
+    "https://note.com/tag/トモダチコレクション",
+    "https://note.com/dsystem/n/na560f45b8243?hl=en",
+    "https://note.com/oira_sunao/n/nb0f4fe1531f0?hl=en",
+    "https://note.com/sarusuberi_note/n/nb2caf0a61dec"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YU-CHEN SYSTEM TECHNOLOGY",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com YU-CHEN SYSTEM TECHNOLOGY",
+   "results": [
+    "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "https://tw.linkedin.com/in/simon-chow-28109096",
+    "https://tw.linkedin.com/in/sureshkumar-m-11851b237",
+    "https://cn.linkedin.com/in/yu-chen-2794b987",
+    "https://cn.linkedin.com/in/yu-chen-b8523aa6",
+    "https://www.linkedin.com/in/yuchen924",
+    "https://www.linkedin.com/company/yuxiang-system-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com YU-CHEN SYSTEM TECHNOLOGY",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY note 社長",
+   "results": [
+    "https://www.yuchens.com/?lang=en",
+    "https://www.bloomberg.com/profile/company/7813:TT",
+    "https://cn.investing.com/equities/yu-chen-system-tech-company-profile",
+    "https://opengovtw.com/ban/53161763",
+    "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "https://www.findcompany.com.tw/宇辰系統科技股份有限公司",
+    "https://www.yuchens.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YU-CHEN SYSTEM TECHNOLOGY X 投稿",
+   "results": [
+    "https://www.yuchens.com/?lang=en",
+    "https://www.rockwellautomation.com/en-no/sales/partner-details.html?id=317fa07b-c114-53c7-9dae-b523600f96a0",
+    "https://semicon-tw-2026.omnimatcher.com/info/exhibitors/yu-chen-system-technology-corp.en.html",
+    "https://www.linkedin.com/company/宇辰系統科技股份有限公司",
+    "https://www.linkedin.com/posts/宇辰系統科技股份有限公司_today-id-like-to-introduce-everyone-to-activity-7151479167463620608-Ixy8",
+    "https://www.yuchens.com/",
+    "https://shop.yuchens.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

@@ -1,0 +1,1103 @@
+{
+ "name": "Pickommerce",
+ "aliases": [],
+ "context": "旧営業リスト｜倉庫／物流最適化｜AI送信済み",
+ "researched_at": "2026-12-01T12:34:16.151278+00:00",
+ "official_url": "https://www.pickommerce.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Tel Aviv, Israel",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Em HaMoshavot, Petah Tikva, Israel",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2019",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3.4M (Seed)",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$3,400,000",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email provider",
+    "value": "Google Workspace",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deployed at enterprise scale",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Detects, classifies, and locates any product in 3D space - instantly.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solves unpredictable mixed-SKU complexity with zero-shot recognition, adaptive gripping, and load optimization, autonomously.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognizes any SKU instantly. No retraining, no catalogues, no limits.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "uses a triple-layer Physical AI engine, zero-shot box recognition and adaptive gripping to handle mixed SKU loads and changing pallet configurations in real time.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No programming, No manual labor.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "uses Physical AI to identify, grip, and handle any product across any surface, weight, or packaging.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No Programming, No manual labor.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At our core, we are problem-solvers and innovators.",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "Our diverse team, characterized by their exceptional skills and forward-thinking approach, thrives on tackling the complex challenges of modern logistics.",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "that detects, classifies, and reads 6-D pose;",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "that turns spatial complexity into precision.",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "proven at Teva Pharmaceuticals SLE Logistics Center",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "[1]. producebluebook.com",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse robot innovator secures new funding - Produce Blue Book",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce, a warehouse automation innovator, announced today it has secured $3.4 million in funding to advance the development, production and marketing of ...",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": "in funding to advance the development, production and marketing of its innovative PickoBot piece-picking robot. Pickommerce's technology is poised to disrupt the warehouse automation market, which is projected to grow at a CAGR of 53.4% and reach nearly",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "\"We appreciate the commitment from our investors, customers and partners, and we are seeing significant market demand for PickoBot,\" remarked",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": ", Marketing Manager, Pickommerce",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "Symbotic provides AI-powered robotics and software for end-to-end warehouse automation, optimizing supply chains.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Global robotics and automation company providing solutions for warehouses and factories.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "FORT Robotics develops safety and control systems for robots and autonomous machines, providing a trust layer for physical AI.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Every week the agent finds companies in your market that just got money or started hiring to spend it, and the person to talk to. You choose who to reach; nothing is sent for you.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring sales and marketing",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Strength of the site’s backlink profile, on Ahrefs’ 0-100 Domain Rating scale. Licensed third-party data, not our opinion.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Whether this company is a safe place to put your data: security posture, privacy signals, and reputation evidence we could verify.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": ". Check yours free in a few seconds, or let Marketing Agent rerun it daily.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Run it daily with Marketing Agent",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce is privately held, owned by its founders and investors. Investors on record include Khosla Ventures, InNegev, Fusion LA and Israel Innovation Authority. Exact stakes are not public.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "StartupHub's Data Trust & Reputation score for Pickommerce is 70 out of 100, a generally safe rating, based on site security posture, privacy practices, malware and phishing checks, and public reputation signals.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce has approximately 30 people on record.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "SEC filings, insider activity, nonprofit links and pay benchmarks",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Need more than this profile? Deep intel researches any company website: team, funding, customers and tech.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Let Marketing Agent watch",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "New competitors, funding rounds, pricing and product changes, and where you show up in AI answers, in one weekly report.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Companies that just raised or are hiring, with who to contact",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Shown on profiles like this one, where readers research startups.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "out of 100, Bottom 25%. Reproducibility. Open the scores section.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Reproducibility: 28/100. Bottom 25%. Graded by StartupHub.ai. Median 62.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics has approximately",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce’s primary industry is Other Hardware.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Is Pickommerce a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Vanderlande specializes in logistic process automation across various sectors including warehousing, airports, and parcel services. The company offers solutions that include systems, software, and services related to automation technology. Vanderlande serves sectors that require logistic and material handling systems. It was founded in 1949 and is based in Veghel, Netherlands.",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Autonomous physical AI system that brings human-like adaptability to warehouse operations.",
+    "url": "https://www.pickommerce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, our team unites brilliant AI developers, visionary engineers, and cutting-edge robotics experts, each contributing their unique expertise to push the boundaries of what's possible in warehouse automation.",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "of warehouse operations -",
+    "url": "https://www.pickommerce.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse robot innovator secures new funding - Produce Blue Book",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce, a warehouse automation innovator, announced today it has secured $3.4 million in funding to advance the development, production and marketing of ...",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": ", a warehouse automation innovator, announced today it has secured",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "in funding to advance the development, production and marketing of its innovative PickoBot piece-picking robot. Pickommerce's technology is poised to disrupt the warehouse automation market, which is projected to grow at a CAGR of 53.4% and reach nearly",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "Develops an autonomous pick and pack system for logistics warehouses using robotics.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Symbotic provides AI-powered robotics and software for end-to-end warehouse automation, optimizing supply chains.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "AI-driven robotics for e-commerce fulfillment, logistics, and manufacturing.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Shares Robotics, Industrial Robotics",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Global robotics and automation company providing solutions for warehouses and factories.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Shares Robotics, Warehouse Robotics",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Developing advanced physical AI and humanoid robots for industrial and domestic environments, focusing on real-world performance and learning through demonstration.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "More Warehouse companies",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "More Warehouse Robotics companies",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "More Industrial Robotics companies",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Every new Robotics and Warehouse startup, the day it is added.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Ofer Industrial Park WEST",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pickommerce - 倉庫内物流領域の資金調達スタートアップ一覧 | Deskre... — Jun 9, 2025 · スタートアップ名 : Pickommerce, 資金調達ラウンド : 資金調達, 調達金額（USD） : 3400000, 調達日 : , 事業内容の概要 : 倉庫自動化の革新企業で、ピースピッキングロボット「PickoBot」を開発。",
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics - LinkedIn — Pickommerce pioneers Physical AI for picking and palletizing. Human-similar performance, 100% SKU coverage. | We are pioneering Physical AI for the supply chain, developing autonomous robotic...",
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics - LinkedIn — Pickommerce AI Robotics | 2,288 עוקבים על לינקדאין. Pickommerce pioneers Physical AI for picking and palletizing. Human-similar performance, 100% SKU coverage. | We are pioneering Physical AI for the supply chain, developing autonomous robotic systems that seamlessly fuse digital intelligence with physical actuation. Our systems dynamically handle an infinite v",
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics - LinkedIn — Pickommerce pioneers Physical AI for picking and palletizing. Human-similar performance, 100% SKU coverage. We are pioneering Physical AI for the supply chain, developing autonomous robotic...",
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce Secures $3.4M Investment to Advance Innovative ... — Sep 17, 2024 · Pickommerce AI Robotics is transforming logistics with its fully autonomous pick-and-pack station, addressing the industry-wide shortage of human pickers in warehouses and logistics operations.",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce - Robotics - $3.4M Raised | StartupHub.ai化粧品OEM 化粧品輸入代行 大阪 関西 は ピコモンテ・ジャパン へ！Japan - eCommerce - International Trade Administration — Sep 26, 2026 · Pickommerce AI Robotics revolutionizes warehouse logistics with its autonomous Pick & Pack system, PickoBot. Leveraging advanced AI, computer vision, and patented gripper technology, PickoBot automates manual picking and packing processes ",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Israel Robotics Hub | Robotics & Physical AI Ecosystem — Founded in 2021, Pickommerce AI Robotics develops autonomous systems for warehouse picking, packing, and palletizing. Its Physical AI engine combines computer vision, real-time gripper selection, and packing optimization to handle varied products and boxes without per-SKU programming.",
+    "url": "https://www.israelrobotics.org/en/companies/pickommerce/",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics Revenue, Funding & Valuation — Pickommerce AI Robotics has revenue of $1,625,545, estimated valuation of $5,300,000, $3,400,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce 2026 Company Profile: Valuation, Funding ...Pickommerce Stock Price, Funding, Valuation, Revenue ...Pickommerce AI Robotics – Industry Ranking & Company Valuation…Pickommerce AI Robotics revenue, team size, customer count ...Pickommerce AI Robotics — Company Profile & FundingPickommerce - Products, Competitors, Financials, Employees ... — Information on valuation, funding, cap tables, ",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce Stock Price, Funding, Valuation, Revenue ... — Sep 17, 2024 · See Pickommerce funding rounds, investors, investments, exits and more. Evaluate their financials based on Pickommerce's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics – Industry Ranking & Company Valuation… — Pickommerce AI Robotics is driven by estimated revenue of $7.9M, team of around 20+ employees, active in Israel, with a strong focus on scaling operations.",
+    "url": "https://compworth.com/company/pickommerce-ai-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics revenue, team size, customer count ... — Explore the complete funding history and valuation milestones for this company. Below you'll find detailed information about each funding round, including investment amounts, lead investors, and key financial metrics that have shaped the company's growth trajectory.",
+    "url": "https://getlatka.com/companies/pickommerce.com",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ZIM Ventures is the technology-focused investment arm of ZIM Integrated Shipping Services Ltd. (NYSE:",
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "pass": 3
+   },
+   {
+    "quote": "People comparing tools land here. Get listed beside these.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce is privately held, owned by its founders and investors. Investors on record include Khosla Ventures, InNegev, Fusion LA and Israel Innovation Authority. Exact stakes are not public.",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Pickommerce have?",
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics Revenue",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Pickommerce AI Robotics",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Pickommerce AI Robotics?",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Pickommerce AI Robotics have?",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce has 19 total employees.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "What is Pickommerce’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Pickommerce is",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#Pickommerce\" - Results on X | Live Posts & Updates Results for \"#Pickommerce\" on X (Twitter). Find the latest posts, discussions, and updates about #Pickommerce. 6 results found.",
+    "url": "https://x.com/hashtag/Pickommerce",
+    "pass": 3
+   },
+   {
+    "quote": "#Pickommerce, a Petah Tikva, Israel-based warehouse ... #Pickommerce, a Petah Tikva, Israel-based warehouse automation technology developer, raised $3.4 million in funding.IL Ventures led the round and was joined by InNegev, Fusion VC, the Israel Innovation Authority, and ZIM Ventures. #technology",
+    "url": "https://x.com/SECTORAdvisors/status/1836391285042602432",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pickommerce AI Robotics - LinkedIn Pickommerce pioneers Physical AI for picking and palletizing. Human-similar performance, 100% SKU coverage. | We are pioneering Physical AI for the supply chain, developing autonomous robotic...",
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "#pickommerce #warehouseautomation #roboticpicking - LinkedIn Say goodbye to the limitations of manual picking and packing. Pickommerce's cutting-edge technology is here to transform your e-commerce fulfillment operations.",
+    "url": "https://www.linkedin.com/posts/pickommerce-ai-robotics_pickommerce-warehouseautomation-roboticpicking-activity-7212036006445740033-Rv_a",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics: The Future of Warehouse Automation As the $25 billion logistics automation market grows, Pickommerce AI Robotics is at the forefront of transforming warehouse operations.",
+    "url": "https://www.linkedin.com/posts/pickommerce-ai-robotics_logisticsautomation-ai-robotics-activity-7231925510107275264-GgX1",
+    "pass": 3
+   },
+   {
+    "quote": "Assaf Gedalia - VP Operations at Pickommerce | LinkedInOmer Kapelushnik - Helping brands get found in AI search ...Robotics Engineering - Job description | Pickommerce AI RoboticsWe are Pickommerce - \"Grasping the future\" Pickommerce AI ... VP Operations at Pickommerce · A strategic and analytical leader, data-driven and detailed-oriented, with a big picture understanding. My expertise lies in bui",
+    "url": "https://il.linkedin.com/in/assaf-gedalia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pickommerce AI Robotics - Facebook Oct 14, 2024 · Posts Pickommerce AI Robotics Oct 14, 2024 Hey there, new Facebook friends! 👋 Ready to meet the coolest new kid on the logistics block? Say hello to PickoBot! 🦾 This dynamo is about to revolutionize e-commerce warehouses faster than you can click \"add to cart.\"",
+    "url": "https://www.facebook.com/p/Pickommerce-AI-Robotics-61566716627270/",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce ai robotics ltd - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Pickommerce-ai-robotics-ltd-107641435550195/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing Pickommerce | e-commerce, startup company ... Aug 31, 2023 · Pickommerce is an autonomous pick-and-pack robotic station with innovative grasping technology, designed to revolutionize the e-commerce logistics landscape. The system is equipped with breakthrough technologies in the fields of grasping, identification and decision-making.",
+    "url": "https://www.facebook.com/PortOfAshdodEng/videos/introducing-pickommerce/1048311416100210/",
+    "pass": 3
+   },
+   {
+    "quote": "Pickommerce AI Robotics secures $3.4M to scale its ... - Facebook Oct 16, 2024 · Pickommerce AI Robotics secures $3.4M to scale its AI-powered PickoBot, a game-changing robot that automates the final \"pick and pack\" step in logistics....",
+    "url": "https://www.facebook.com/SingularitySouthAfrica/videos/pickommerce-ai-robotics-secures-34m-to-scale-its-ai-powered-pickobot-a-game-chan/564745326009625/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.pickommerce.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pickommerce.com/about-1",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pickcommerce.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1-president.com/services-japan-absence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startuphub.ai/startups/pickommerce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trade.gov/country-commercial-guides/japan-ecommerce-0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.gep.com/knowledge-bank/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507224-17",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/pickommerce/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/pickommerce-ai-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/Pickommerce",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SECTORAdvisors/status/1836391285042602432",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/pickommerce-ai-robotics_pickommerce-warehouseautomation-roboticpicking-activity-7212036006445740033-Rv_a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/pickommerce-ai-robotics_logisticsautomation-ai-robotics-activity-7231925510107275264-GgX1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/assaf-gedalia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Pickommerce-AI-Robotics-61566716627270/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Pickommerce-ai-robotics-ltd-107641435550195/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PortOfAshdodEng/videos/introducing-pickommerce/1048311416100210/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SingularitySouthAfrica/videos/pickommerce-ai-robotics-secures-34m-to-scale-its-ai-powered-pickobot-a-game-chan/564745326009625/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Pickommerce",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pickommerce 日本 導入",
+   "results": [
+    "https://app.deskrex.ai/discover/database/cmborsuz002fc8ggixnfdp4li/entity/cmborv1el02o98ggi8f7aq30b",
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://pickcommerce.com/about-us/",
+    "https://1-president.com/services-japan-absence/",
+    "https://prtimes.jp/main/html/rd/p/000000007.000128087.html",
+    "https://deeptech.nextblue.com/startups/pickommerce",
+    "https://labmemo.com/complete-guide-ai-adoption-2026/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://picomonte.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce Japan",
+   "results": [
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://www.prnewswire.com/news-releases/pickommerce-secures-3-4m-investment-to-advance-innovative-robotic-piece-picking-technology-302250052.html",
+    "https://www.startuphub.ai/startups/pickommerce",
+    "https://www.trade.gov/country-commercial-guides/japan-ecommerce-0",
+    "https://www.israelrobotics.org/en/companies/pickommerce/",
+    "https://pickcommerce.com/about-us/",
+    "https://picomonte.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://www.gep.com/knowledge-bank/case-studies",
+    "https://blog.contactpigeon.com/ecommerce-retail-case-studies/",
+    "https://fusionpr.com/portfolio_page/pickommerce-case-study/",
+    "https://fusionpr.com/case-study-tags/warehouse-and-distribution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/pickommerce-ai-robotics-revenue",
+    "https://pitchbook.com/profiles/company/507224-17",
+    "https://www.cbinsights.com/company/pickommerce/financials",
+    "https://compworth.com/company/pickommerce-ai-robotics",
+    "https://getlatka.com/companies/pickommerce.com",
+    "https://acquirezy.com/organization/pickommerce-ai-robotics-5365692",
+    "https://www.cbinsights.com/company/pickommerce"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Pickommerce",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/もしもの愛",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kotairaha/n/n1ac83ce4bbea",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pickommerce",
+   "results": [
+    "https://x.com/hashtag/Pickommerce",
+    "https://x.com/SECTORAdvisors/status/1836391285042602432",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://x.com/NaftaliHirschl/status/1836067302321639444",
+    "https://x.com/Gruntsman_G_Bid/status/2127630837902627283",
+    "https://x.com/szachmad/status/2119125449758413018"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Pickommerce",
+   "results": [
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://www.linkedin.com/posts/pickommerce-ai-robotics_pickommerce-warehouseautomation-roboticpicking-activity-7212036006445740033-Rv_a",
+    "https://www.linkedin.com/posts/pickommerce-ai-robotics_logisticsautomation-ai-robotics-activity-7231925510107275264-GgX1",
+    "https://il.linkedin.com/in/assaf-gedalia",
+    "https://pe.linkedin.com/posts/pickommerce-ai-robotics_robotics-engineering-job-description-activity-7275241752788107265-1BXr",
+    "https://www.linkedin.com/posts/pickommerce-ai-robotics_we-are-pickommerce-grasping-the-future-activity-6917714540117823488-5k1T",
+    "https://ca.linkedin.com/in/okapel"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Pickommerce",
+   "results": [
+    "https://www.facebook.com/p/Pickommerce-AI-Robotics-61566716627270/",
+    "https://www.facebook.com/Pickommerce-ai-robotics-ltd-107641435550195/",
+    "https://www.facebook.com/PortOfAshdodEng/videos/introducing-pickommerce/1048311416100210/",
+    "https://www.facebook.com/SingularitySouthAfrica/videos/pickommerce-ai-robotics-secures-34m-to-scale-its-ai-powered-pickobot-a-game-chan/564745326009625/",
+    "https://www.facebook.com/IsraelInnovationAuthority/videos/this-company-is-giving-robots-the-ability-to-understand-the-physical-world-and-i/1634055818195372/",
+    "https://www.facebook.com/B2BManufacturers/posts/pickommerce-a-warehouse-automation-startup-has-successfully-raised-34-million-to/939357221551512/",
+    "https://www.facebook.com/VisionSpectraMagazine/posts/pickommerce-ai-robotics-a-warehouse-automation-company-has-secured-34-million-in/451675721225940/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cbinsights.com/company/pickommerce/people",
+    "https://note.com/nekopresi",
+    "https://note.com/pico_shacho",
+    "https://pickcommerce.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pickommerce X 投稿",
+   "results": [
+    "https://x.com/hashtag/Pickommerce",
+    "https://il.linkedin.com/company/pickommerce-ai-robotics",
+    "https://www.youtube.com/@pickommerceairobotics",
+    "https://www.startuphub.ai/startups/pickommerce",
+    "https://www.israelrobotics.org/en/companies/pickommerce/",
+    "https://www.itmedia.co.jp/news/article/2608/06/2000000428/",
+    "https://labomipost.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

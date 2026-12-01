@@ -1,0 +1,1344 @@
+{
+ "name": "KEMARO",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:40:33.903929+00:00",
+ "official_url": "https://www.kemaro.ch/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "KEMARO industrial cleaning robots with sweeping and vacuum features ensure a cleaner, safer workspace by removing dust that can damage tools and compromise safety without using water or chemicals.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to the new standard for industry spaces. Our robots reduce maintenance costs and lower risk of downtime by removing dust, improved air quality, protected employees, and extended equipment lifespan.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep productivity high with clean air and safe environments through our high-performance robots that tackle dust in all areas−no water or chemicals needed.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase productivity",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliant with European and Swiss privacy regulations -",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": ": Strengthening privacy and security",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced maintenance costs and lower risk of downtime by removing dust, improved air quality, protected employees, and extended equipment lifespan.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how we are improving the industry inside and out with powerful, eco-friendly cleaning that minimises dust exposure for employees, cleans high-risk areas, and reduces workload with robot assistance.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "A true testament to Swiss engineering, the K900 is a one-of-a-kind cleaning solution, built to revolutionise industrial floor maintenance. Our mission is clear: to enhance health protection, drive ecological sustainability, and deliver unmatched cost savings.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2016 by engineers Thomas Oberholzer, Martin Gadient, and Armin Koller, our company was built on a vision to revolutionise industrial floor cleaning—enhancing health protection, ecological sustainability, and cost efficiency.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We meticulously engineer our robotic solutions, prioritising precision, reliability, and performance to deliver exceptional results in every industrial setting.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to creating cleaner, safer, and more productive industrial environments through our innovative cleaning technologies, promoting both efficiency and well-being.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Rooted in Swiss values of quality, precision, and reliability, we uphold the highest standards in everything we do, from product development to customer service.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're always looking for talented and like-minded professionals. Explore our career opportunities and be part of the journey.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "19-21 April 2027",
+    "url": "https://www.kemaro.ch/company/events",
+    "pass": 1
+   },
+   {
+    "quote": "department serves as the backbone of our organizational success. This team orchestrates vital functions including finance, logistics, and human resources, ensuring operational excellence and providing strategic support to our executive leadership.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "department provides the intelligence behind the machine, developing the operating systems, control algorithms, and intuitive interfaces that bring our robots to life. The team enables autonomous behavior, ensures seamless user interaction, and maintains a robust, cyber-secure IT infrastructure.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "department drives global growth by connecting forward-thinking industries with our innovative robotics solutions. The team executes strategic market entry, cultivates enduring client partnerships, and represents KEMARO at premier industry events to expand our international reach.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "department is dedicated to delivering an exceptional client experience. From comprehensive technical onboarding to proactive troubleshooting and software optimization, this team fosters long-term partnerships and serves as the primary advocate for our customers’ needs.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "department defines the voice and visual identity of KEMARO. The team crafts our brand narrative, executes high-impact campaigns, and leverages data-driven CRM strategies to nurture growth. They position the company as a global authority in autonomous industrial robotics through compelling content and world-class events.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO Production Team",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "is the engine room where Swiss precision meets operational readiness. Comprised of highly skilled specialists, this team is responsible for the final assembly, meticulous calibration, and rigorous quality assurance of every robot that leaves our facility.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO, designed and produced from",
+    "url": "https://www.kemaro.ch/company/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "We craft high-performance technology that delivers effortless, cost-effective, and continuous cleanliness. That's our promise.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Powered by autonomous navigation, the K900 Gen II is specially designed to clean vast industrial spaces with precision and speed.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "With a lower height of just 25 cm and a reduced diameter, the K700 Compact is designed to reach spaces that were previously inaccessible. Whether it’s cleaning under low shelves, machinery, or other tight spaces, this innovation makes it possible",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "A compact design with built-in dust extraction that tackles tough industrial dirt, no pre-installation needed.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Precise mapping, precise cleaning",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "With KEMARO, you can rely on quality customer service from our specialist support team and trained distribution network. Every client receives comprehensive guidance through demos and installations, 24/7 technical assistance, and lifetime access to the Knowledge Hub—your go-to page for tutorials, manuals, updates, and new features anytime, anywhere.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Say hello to sustainable dry sweeping. Our waterless, chemical-free cleaning solution protects packaged goods and sensitive areas and minimises environmental impact. Guaranteed to meet or exceed industry regulations.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "We support global logistics and industrial companies by reducing cleaning costs by up to 70%, enabling effortless labor, and delivering sustainable, cutting-edge robotic solutions. These savings can exceed €22,000 per year, providing significant financial relief for businesses worldwide.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "The robot is rated IP54, meaning electrical enclosure is protected from water spray from any direction. Therefore, the robot may be used in a wet indoor environment. Although it does not sweep liquids, small amounts of moisture do not affect the machine.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance",
+    "url": "https://www.kemaro.ch/buy",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the ideal cleaning robot for your needs. We promise: not a speck of dust will stand a chance. That’s our commitment.",
+    "url": "https://www.kemaro.ch/buy",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO, designed and produced from",
+    "url": "https://www.kemaro.ch/buy",
+    "pass": 1
+   },
+   {
+    "quote": ". KEMARO's single source for comprehensive operational knowledge.",
+    "url": "https://www.kemaro.ch/resources/customer-support",
+    "pass": 1
+   },
+   {
+    "quote": "This resource provides guides, everyday user interactions, essential servicing/maintenance protocols, deployment and configuration instructions, and troubleshooting assistance.",
+    "url": "https://www.kemaro.ch/resources/customer-support",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO, designed and produced from",
+    "url": "https://www.kemaro.ch/resources/customer-support",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO K900 | Product | Platform that connects humans and robots / PLiBOT",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to advanced algorithms and AI, even very large areas can be cleaned and no additional equipment is required for operation. Advanced navigation reacts to changes in the environment without adaptation or pre-programming.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "PLiBOT's products enable robots to collaborate and operate simultaneously.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "See products in similar categories",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Product information list",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "The K900 maps in real time with lidar and 3D sensors; no programming needed, just set it down and it cleans.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Customers and the KEMARO service team schedule runs, read reports, receive alerts and provide remote service in KEMARO Sphere.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO promises \"no installation, just set it down and it cleans\"; for a robot to be managed remotely the moment it arrives on site, connectivity has to be just as simple.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO's robots connect to the cloud at power-up and report status on schedule, so users can manage them remotely and see every cleaning record. The K900 product manual lists system connectivity as",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Plants often cover tens of thousands of square metres, and Wi-Fi rarely reaches every corner; connecting outside equipment to a customer's internal network usually needs IT approval and a security review. Cellular lets the robot connect wherever it is placed, and the data never passes through the customer's network, in line with the promise of \"no installation, plug and go\".",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Sources: Botomix technical specifications, the KEMARO K900 product manual and data sheet, distributor information. Parameters vary slightly between the Smart, ECO, TOP and other versions.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "The flagship K900 cleans autonomously without programming, with real-time monitoring, performance tracking, reports and remote service through the KEMARO web app and cloud.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide 4G cellular connectivity for KEMARO robots, so they reach the cloud at power-up in plants around the world.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2026",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Series B pre-close of USD 5 million; more than 1,500 robots sold to over 600 industrial customers, including Unilever, Nestlé, BMW and Amazon; launch of the K700 for lower spaces.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 Smart data sheet; distributor product information.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 Gen II product page.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO blog; The AI Insider, April 2026.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "A global data card proven over ten years",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss Kemaro Pre-Closes $5M in Series B Round",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": ", 28 April 2026.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 product manual (",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Autonomous Industrial Sweeper Robots | KEMARO",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous Industrial Sweeper Robots",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "KEMARO industrial cleaning robots with sweeping and vacuum features ensure a cleaner, safer workspace by removing dust that can damage tools and compromise safety without using water or chemicals.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by + 600 companies",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Remove dust and debris even in tricky industrial areas",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Our autonomous industrial sweepers enable fully automatic cleaning operations 24/7, ensuring clean and safe environments — even in the most hard-to-reach areas of your workplace. Using a water and chemical free dry cleaning system, KEMARO robots reduce waste, lower costs, and eliminate moisture related risks, making it both eco-friendly and efficient.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Other industrial applications",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "A true testament to Swiss engineering, the K900 is a one-of-a-kind cleaning solution, built to revolutionise industrial floor maintenance. Our mission is clear: to enhance health protection, drive ecological sustainability, and deliver unmatched cost savings.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our team has dedicated over 5,000 days to developing the world’s first industrial cleaning robot, the K900, designed for logistics and industrial companies.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From a bold vision in 2016 to becoming a leader in autonomous industrial cleaning robotics—explore the milestones that shaped our journey.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2016 by engineers Thomas Oberholzer, Martin Gadient, and Armin Koller, our company was built on a vision to revolutionise industrial floor cleaning—enhancing health protection, ecological sustainability, and cost efficiency.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "First group of robots installed at industrial facilities.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "K900 robots assisting industrial facilities all across Europe, United Kingdom, and Japan.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We meticulously engineer our robotic solutions, prioritising precision, reliability, and performance to deliver exceptional results in every industrial setting.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to creating cleaner, safer, and more productive industrial environments through our innovative cleaning technologies, promoting both efficiency and well-being.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Industrial Cleaning for Greater Efficiency Since 2016",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "department defines the voice and visual identity of KEMARO. The team crafts our brand narrative, executes high-impact campaigns, and leverages data-driven CRM strategies to nurture growth. They position the company as a global authority in autonomous industrial robotics through compelling content and world-class events.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Join us in our mission to offer the best possible solutions for industrial cleaning. We look forward to getting to know you!",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Invest in the future of cleaning. Find your perfect industrial robot.",
+    "url": "https://www.kemaro.ch/company/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "K900 Autonomous Industrial Sweeper Robot | KEMARO AG",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Powered by autonomous navigation, the K900 Gen II is specially designed to clean vast industrial spaces with precision and speed.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "A compact design with built-in dust extraction that tackles tough industrial dirt, no pre-installation needed.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Easily achieve results in all kinds of industrial areas",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "The K900 plays a vital role in the global industrial sector, with hundreds of robots already in operation across Europe, Asia, the Americas, and Australia in diverse applications. Bring us your toughest cleaning challenge—we’re ready to tackle it.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "We support global logistics and industrial companies by reducing cleaning costs by up to 70%, enabling effortless labor, and delivering sustainable, cutting-edge robotic solutions. These savings can exceed €22,000 per year, providing significant financial relief for businesses worldwide.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Using sophisticated algorithms and SLAM navigation, our robots efficiently clean large industrial areas with ease. KEMARO offers a range of GEN II cleaning solutions, including the K900 Smart, K900 ECO, K900 TOP, and K900 Integrated, each designed for specific industrial needs.",
+    "url": "https://www.kemaro.ch/product/k900",
+    "pass": 1
+   },
+   {
+    "quote": "Invest in the future of cleaning. Find your perfect industrial robot.",
+    "url": "https://www.kemaro.ch/buy",
+    "pass": 1
+   },
+   {
+    "quote": "Invest in the future of cleaning. Find your perfect industrial robot.",
+    "url": "https://www.kemaro.ch/resources/customer-support",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial autonomous dry-cleaning robot",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Capable of dealing with pallet debris, packaging residue and industrial dust, the KEMARO K900 is the world's first industrial dry-cleaning robot with dust extraction function for large areas and coarse dirt. It efficiently cleans the room 24 hours a day by autonomous driving.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer YouTube site",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Case · KEMARO autonomous industrial cleaning robots (Switzerland)",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "of industrial cleaning robots",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss KEMARO's K900 robots sweep factories, warehouses and logistics centres autonomously around the clock: they connect to the cloud at power-up, report status and cleaning records on schedule, and customers and the service team manage them remotely in the KEMARO Sphere web app. The MF833V data card gives each robot 4G connectivity independent of the plant's Wi-Fi, plug and go.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "K900 sweeping between crates in a warehouse",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "At night the plant is unattended and the robot keeps sweeping; every cleaning run and every alert reaches the manager in real time over 4G. Click a step below, or let it play.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "At night the KEMARO K900 sweeps the plant autonomously and reports its status on schedule; the MF833V data card plugged into the robot sends the data, encrypted, over 4G to the KEMARO cloud, where customers and the service team manage it in the web app",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Plant · unattended at night",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Not on the plant's Wi-Fi",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "The MF833V plugged into the robot uses the 4G network, not the plant's Wi-Fi, and goes online at power-up.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Why cellular rather than the plant's Wi-Fi",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Plants often cover tens of thousands of square metres, and Wi-Fi rarely reaches every corner; connecting outside equipment to a customer's internal network usually needs IT approval and a security review. Cellular lets the robot connect wherever it is placed, and the data never passes through the customer's network, in line with the promise of \"no installation, plug and go\".",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Pick-tower warehouses",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "From the world's first autonomous industrial dry-cleaning robot to more than 600 industrial customers.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Launch of the world's first fully autonomous dry-cleaning robot for industrial use: no water, no chemicals.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide 4G cellular connectivity for KEMARO robots, so they reach the cloud at power-up in plants around the world.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Series B pre-close of USD 5 million; more than 1,500 robots sold to over 600 industrial customers, including Unilever, Nestlé, BMW and Amazon; launch of the K700 for lower spaces.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "What it brings to the plant",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Robot–cloud communication is encrypted with HTTPS and authenticated with a token on the robot; the robot doesn't rely on 360° cameras or collect visual data, addressing customers' concerns about industrial espionage.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "The K900 is designed to clean large areas in a short time. Accordingly, it is optimized for use in warehouses. With its low height, the cleaning robot also cleans under warehouse shelving, areas where manual cleaning is otherwise difficult.",
+    "url": "https://kemaro.ee/en/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Be it machinery, materials, or packaging, these all generate considerable dirt, which is in turn deposited on products or equipment. With its 35-liter drum capacity and five-hour battery life, the K900 is the ideal cleaning solution for manufacturing operations.",
+    "url": "https://kemaro.ee/en/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "There are many and varied special applications for the K900, with new uses being added every day. Examples, including bottling plants and railway depots, demonstrate that the K900 can also function in very dirty and wet environments.",
+    "url": "https://kemaro.ee/en/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "– a Swiss-based leader in autonomous cleaning robots for industrial environments.",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO designs fully autonomous, eco-friendly industrial sweepers that keep large facilities clean, safe, and operational. Their robots are built for demanding application areas such as manufacturing plants, warehouses, logistics hubs, and even hazardous environments, where dust and debris can directly impact product quality, employee health, and equipment lifetime.",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Designed for industrial scale, capable of handling large and complex facilities",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "At a Volkswagen plant in Wolfsburg, KEMARO cleaning robots were successfully integrated into an existing fleet of mobile robots, all orchestrated by Navithor™.",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "in delivering cleaner, safer, and more sustainable industrial operations.",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an autonomous dry cleaning robot designed to reduce industrial cleaning costs.",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Welcome to the new standard for industry spaces. Our robots reduce maintenance costs and lower risk of downtime by removing dust, improved air quality, protected employees, and extended equipment lifespan.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced maintenance costs and lower risk of downtime by removing dust, improved air quality, protected employees, and extended equipment lifespan.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how we are improving the industry inside and out with powerful, eco-friendly cleaning that minimises dust exposure for employees, cleans high-risk areas, and reduces workload with robot assistance.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "We're always looking for talented and like-minded professionals. Explore our career opportunities and be part of the journey.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "department defines the voice and visual identity of KEMARO. The team crafts our brand narrative, executes high-impact campaigns, and leverages data-driven CRM strategies to nurture growth. They position the company as a global authority in autonomous industrial robotics through compelling content and world-class events.",
+    "url": "https://www.kemaro.ch/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Become part of our story",
+    "url": "https://www.kemaro.ch/company/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Become part of the KEMARO family!",
+    "url": "https://www.kemaro.ch/company/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "A high-performance, highly reliable floor scrubber robot equipped with various functions to reduce the hassle of employees.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO promises \"no installation, just set it down and it cleans\"; for a robot to be managed remotely the moment it arrives on site, connectivity has to be just as simple.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Typical applications listed by KEMARO; each needs the robot online around the clock and manageable remotely at any time.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Moves between narrow aisles and racks without interrupting picking.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro has 60 total employees.",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "What is Kemaro’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Kemaro is",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/kemaro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/kemaro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does KEMARO AG have?",
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Expansion to EU, UK & Japan",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "K900 robots assisting industrial facilities all across Europe, United Kingdom, and Japan.",
+    "url": "https://www.kemaro.ch/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "アスカ株式会社（愛知県自動車部品製造会社）",
+    "url": "https://www.plibot.co.jp/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMAROの導入でいつもキレイな倉庫を実現！倉庫の価値を高め、他の倉庫との差別化を図る（物流会社） | 導入事例 | 人とロボットを結ぶプラットフォーム PLiBOT",
+    "url": "https://www.plibot.co.jp/case/3037/",
+    "pass": 3
+   },
+   {
+    "quote": "アスカ株式会社（愛知県自動車部品製造会社）",
+    "url": "https://www.plibot.co.jp/case/3037/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales are basically limited to Japan.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "30+ markets, incl. FCC, PTCRB, CE, KC, Japan Giteki",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Our robots are available worldwide through a trusted network of licensed partners and distributors. Contact us today to find the best purchasing option for your region.",
+    "url": "https://www.kemaro.ch/company/where-to-find-us",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LOGISTIK-Online | Kemaro expands to Japan — The article covers the latest developments between Kemaro and the world’s leading robotics market, the path to the treasured logistics prize, our focus on cost efficiency, low-maintenance, and sustainability.",
+    "url": "https://www.kemaro.ch/blog/logistik-online-kemaro-expands-to-japan",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 | 製品情報 | 人とロボットを結ぶプラットフォーム PLiBO...KEMAROの導入でいつもキレイな倉庫を実現！倉庫の価値を高め、他の倉...トヨタ『カムリ』新型、米国生産の右ハンドルで日本導入…430万円から ...「カムリ」が3年ぶりに日本復活！ 米国生産の新型11代目を12月23日発...Autonomous Industrial Sweeper Robots | KEMAROPLiBOTの業務用清掃ロボット｜特徴・事例 — パレットの破片、包装残渣、産業用粉塵に対応可能なKEMARO K900は、大きな領域と粗い汚れのための粉塵抽出機能を備えた世界初の産業用乾式清掃ロボットです。 自律走行で部屋の中を、24時間体制で効率的に清掃します。 しかし、KEMAROを導入することで手軽に実現しました。 「新築の倉庫を長くキレイに保ちたい」誰でも思う当たり前の願い",
+    "url": "https://www.plibot.co.jp/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMAROの導入でいつもキレイな倉庫を実現！倉庫の価値を高め、他の倉... — しかし、KEMAROを導入することで手軽に実現しました。 「新築の倉庫を長くキレイに保ちたい」誰でも思う当たり前の願いです。 しかしながら、実際には多くのゴミや粉塵でキレイにし続けるのは難しい事です。",
+    "url": "https://www.plibot.co.jp/case/3037/",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Industrial Sweeper Robots | KEMARO — Using a water and chemical free dry cleaning system, KEMARO robots reduce waste, lower costs, and eliminate moisture related risks, making it both eco-friendly and efficient.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "PLiBOTの業務用清掃ロボット｜特徴・事例 — PLiBOTが提供する業務用清掃ロボット「KEMARO K900」と「UniRing MAX」の特徴や仕様、導入事例を紹介します。 粉塵や粗いごみの乾式回収から広い硬質床の水洗浄まで、工場や物流倉庫の清掃自動化と省人化を支援する製品情報を解説します。",
+    "url": "https://www.pikarobonavi.com/maker/plibot.html",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Industrial Sweeper Robots | KEMARO — Revolutionize industrial cleaning with KEMARO. The K900 and K700 are the world’s first autonomous sweeping robots for factories, logistics, and production.",
+    "url": "https://www.kemaro.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 | 製品情報 | 人とロボットを結ぶプラットフォーム PLiBO...KEMARO K900 | Product | Platform that connects humans and ...Autonomous Industrial Sweeper Robots | KEMAROIndustrial Cleaning Robot | Boost Efficiency & Safety | KemaroKEMARO K1 at Japan (JGSDF Trials) · DEPLOYK700 Compact - Kemaro — パレットの破片、包装残渣、産業用粉塵に対応可能なKEMARO K900は、大きな領域と粗い汚れのための粉塵抽出機能を備えた世界初の産業用乾式清掃ロボットです。 自律走行で部屋の中を、24時間体制で効率的に清掃します。 Capable of",
+    "url": "https://www.plibot.co.jp/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO K900 | Product | Platform that connects humans and ... — Capable of dealing with pallet debris, packaging residue and industrial dust, the KEMARO K900 is the world's first industrial dry-cleaning robot with dust extraction function for large areas and coarse dirt. It efficiently cleans the room 24 hours a day by autonomous driving.",
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Cleaning Robot | Boost Efficiency & Safety | Kemaro — As experts in the cleaning industry, we know what really works, and Kemaro is the solution that will transform industrial cleaning forever. This isn’t just a cleaning robot – it’s an investment in efficiency that frees up your employees for more valuable tasks.",
+    "url": "https://kemaro.ee/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO Cleaning Robots Managed Remotely over LTE · Case ... — Swiss KEMARO's K900 robots sweep factories, warehouses and logistics centres autonomously around the clock: they connect to the cloud at power-up, report status and cleaning records on schedule, and customers and the service team manage them remotely in the KEMARO Sphere web app.",
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Use cases - Kemaro — With its 35-liter drum capacity and five-hour battery life, the K900 is the ideal cleaning solution for manufacturing operations. There are many and varied special applications for the K900, with new uses being added every day.",
+    "url": "https://kemaro.ee/en/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Spotlight: Kemaro AG | Navitec Systems — May 6, 2026 · In the next episode of our Customer Spotlight series, we are excited to introduce KEMARO AG – a Swiss-based leader in autonomous cleaning robots for industrial environments. KEMARO designs fully autonomous, eco-friendly industrial sweepers that keep large facilities clean, safe, and operational.",
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro 2026 Company Profile: Valuation, Funding & Investors ...Kemaro Stock Price, Funding, Valuation, Revenue & Financial ...KEMARO AG: Funding, Investors & Team (Nov 2026) - FundedIQKemaro — Funding, Investors & Team | SeedtableKEMARO AG – Estimated Net Worth, Growth & Competitor Overview …kEMARO — Company Profile | The Company CheckkEMARO - 2025 Company Profile, Team, Funding & Competitors ... ",
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Stock Price, Funding, Valuation, Revenue & Financial ... — Apr 23, 2026 · See Kemaro funding rounds, investors, investments, exits and more. Evaluate their financials based on Kemaro's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/kemaro/financials",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO AG: Funding, Investors & Team (Nov 2026) - FundedIQ — KEMARO GmbH, headquartered in Eschlikon, Switzerland, was founded in August 2016 by three engineers specializing in the development and production of autonomous industrial robotics.",
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro — Funding, Investors & Team | Seedtable — Oct 18, 2026 · Kemaro: Kemaro is an autonomous cleaning robot manufacturer, founded in 2016. It has raised $5M across 3 funding rounds, most recently a $5M Series B in April 2",
+    "url": "https://seedtable.com/companies/kemaro",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO AG – Estimated Net Worth, Growth & Competitor Overview … — Discover KEMARO AG's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/kemaro-ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "David Kemaro (@DKemaro) / X David Kemaro @DKemaro Feb 18, 2012 @eddiebravo Hey Eddie I am coming to LA and touring CA what are the most attractive places to visit (420 friendly)",
+    "url": "https://x.com/dkemaro",
+    "pass": 3
+   },
+   {
+    "quote": "KEMARO AG (@KemaroAG) / X Die Firma KEMARO AG bringt mit dem KEMARO-x00 den weltweit ersten Trocken-#Reinigungsroboter für den industriellen Einsatz auf den Markt. #Logistik #Robotics",
+    "url": "https://x.com/KemaroAG",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro on X: \"Opening Emergency Commission slots for this ... Kemaro 🦊🥚 on X: \"Opening Emergency Commission slots for this style! PC broke and in need of possible replacement parts. Hoping it isn't the RAM because it won't go through BIOS screen. Opening slots for $50 USD! DM if interested~ Donations are welcome to support the cost of repair~ 🥹🙏\" Kemaro 🦊🥚 @Kemmyfolfy",
+    "url": "https://x.com/Kemmyfolfy/status/2110643342040301837",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by みけまろ (@3kemaro) / X みけまろ @3kemaro Oct 13 教えない方がいい🥺 プライベートとはやっぱわけたいし、投稿するたびにチェックされてると思うと何も投稿できんくなるし🥲 簡単な愚痴すらいえなくなる🫠 1 1 152",
+    "url": "https://x.com/3kemaro/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KEMARO AG - LinkedIn KEMARO AG Automation Machinery Manufacturing Eschlikon, Thurgau 7,471 followers Keep productivity high with clean air and safe environments through our high-performance robots. About us",
+    "url": "https://www.linkedin.com/company/kemaro-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Muir - Founder, PrimeLeaper | Process Recovery for ... View Kemaro Muir’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/kemaromuir",
+    "pass": 3
+   },
+   {
+    "quote": "Jasmin Meier – KEMARO AG | LinkedInHead of Sales EMEA (m/w/d) bei KEMARO AG — Eschlikon, Thurgau ...Romeo Naaman – Co-Founder på Kemaro Group AB | LinkedInKemaro Jobs in United States (9,000+ Open Roles) | LinkedInKemaro Davis - Lifestyle & Beauty Content Creator | UGC ... KEMARO AG · Berufserfahrung: KEMARO AG · Ausbildung: Universität Konstanz · Standort: Schweiz · 500+ Kontakte auf LinkedIn. Se",
+    "url": "https://ch.linkedin.com/in/jasmin-meier-42b7b8287",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Sales EMEA (m/w/d) bei KEMARO AG — Eschlikon, Thurgau ... Bei KEMARO übernimmst du die Verantwortung für unseren Vertrieb in EMEA und setzt die nächste Phase unserer Vertriebsstrategie um. Du entwickelst bestehende Prozesse und Strukturen gezielt weiter...",
+    "url": "https://ch.linkedin.com/jobs/view/head-of-sales-emea-m-w-d-at-kemaro-ag-4480331900",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kemaro - Facebook Aug 16, 2026 · Kemaro. 2,033 followers · 63 talking about this. Digital creator",
+    "url": "https://www.facebook.com/kemaro.kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Kemaro Profiles - Facebook View the profiles of people named Kemaro Kemaro. Join Facebook to connect with Kemaro Kemaro and others you may know. Facebook gives people the power to...",
+    "url": "https://www.facebook.com/public/Kemaro-Kemaro/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Gordon - Facebook Kemaro Gordon. 4,963 likes · 12 talking about this. Happy VYBZ 酪",
+    "url": "https://www.facebook.com/kemaro.gordon/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro Ikubor - Facebook Kemaro Ikubor is on Facebook. Join Facebook to connect with Kemaro Ikubor and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/profile.php/?id=61589074088578",
+    "pass": 3
+   },
+   {
+    "quote": "Kemaro - Facebook Kemaro. 2,033 followers · 63 talking about this. Digital creator",
+    "url": "https://www.facebook.com/kemaro.kemaro/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kemaro.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/company/events",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/company/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/company/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/company/where-to-find-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/product/k900",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/buy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemaro.ch/resources/customer-support",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.plibot.co.jp/products/kemaro_k900/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plibot.co.jp/case/3037/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.ellemoi.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plibot.co.jp/products/kemaro_k900/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiotrf.com/en/cases/kemaro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kemaro.ee/en/use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437033-35",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/kemaro/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/kemaro",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dkemaro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KemaroAG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Kemmyfolfy/status/2110643342040301837",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kemaro-ag/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kemaromuir",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/jasmin-meier-42b7b8287",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/jobs/view/head-of-sales-emea-m-w-d-at-kemaro-ag-4480331900",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kemaro.kemaro/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Kemaro-Kemaro/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kemaro.gordon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61589074088578",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3kemaro/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dkemaro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kemaro.kemaro/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KEMARO 日本 導入",
+   "results": [
+    "https://www.kemaro.ch/blog/logistik-online-kemaro-expands-to-japan",
+    "https://www.plibot.co.jp/products/kemaro_k900/",
+    "https://www.plibot.co.jp/case/3037/",
+    "https://www.kemaro.ch/",
+    "https://www.pikarobonavi.com/maker/plibot.html",
+    "https://response.jp/article/2026/11/25/419419.html",
+    "https://carview.yahoo.co.jp/article/detail/e7ad0f5bf18b7d4cb4b021c08933ad0e3dcb4050/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kemaro.ch/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://shop.ellemoi.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO Japan",
+   "results": [
+    "https://www.kemaro.ch/blog/logistik-online-kemaro-expands-to-japan",
+    "https://www.plibot.co.jp/products/kemaro_k900/",
+    "https://www.plibot.co.jp/en/products/kemaro_k900/",
+    "https://www.kemaro.ch/",
+    "https://kemaro.ee/en/",
+    "https://registry.deploy.report/deployments/kemaro-k1-japan",
+    "https://kemaro.ee/en/robot/k700-compact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO manufacturing customer case study",
+   "results": [
+    "https://www.kemaro.ch/",
+    "https://www.aiotrf.com/en/cases/kemaro/",
+    "https://kemaro.ee/en/use-cases/",
+    "https://navitecsystems.com/customer-spotlight-kemaro-ag/",
+    "https://kemaro.ee/en/",
+    "https://www.studocu.com/row/document/new-york-university-skopje/business/kemko-manufacturing/36885453",
+    "https://www.kemaro.ch/use-cases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/437033-35",
+    "https://www.cbinsights.com/company/kemaro/financials",
+    "https://fundediq.co/kemaro-ag-kemaro-ch-funding/",
+    "https://seedtable.com/companies/kemaro",
+    "https://compworth.com/company/kemaro-ag",
+    "https://www.thecompanycheck.com/company/b/kemaro/yhqtkvoiuvgl2ifbg",
+    "https://tracxn.com/d/companies/kemaro/__93cPpd1s3AIM_enUFZxhEJw3lhTpdOvtUOa0DZYw-Fo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KEMARO",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/天使の足跡",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KEMARO",
+   "results": [
+    "https://x.com/dkemaro",
+    "https://x.com/KemaroAG",
+    "https://x.com/Kemmyfolfy/status/2110643342040301837",
+    "https://x.com/",
+    "https://x.com/3kemaro",
+    "https://x.com/AGkorthos/status/2071667441545974042",
+    "https://x.com/uejf/status/2114389383629406675"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KEMARO",
+   "results": [
+    "https://www.linkedin.com/company/kemaro-ag/",
+    "https://www.linkedin.com/in/kemaromuir",
+    "https://ch.linkedin.com/in/jasmin-meier-42b7b8287",
+    "https://ch.linkedin.com/jobs/view/head-of-sales-emea-m-w-d-at-kemaro-ag-4480331900",
+    "https://se.linkedin.com/in/romeo-naaman-lr145783445",
+    "https://www.linkedin.com/jobs/kemaro-jobs",
+    "https://www.linkedin.com/in/kemaro-davis-6b7ab8346"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KEMARO",
+   "results": [
+    "https://www.facebook.com/kemaro.kemaro/",
+    "https://www.facebook.com/public/Kemaro-Kemaro/",
+    "https://www.facebook.com/kemaro.gordon/",
+    "https://www.facebook.com/profile.php/?id=61589074088578",
+    "https://www.facebook.com/p/Kemaro-Davis-100085888105898/",
+    "https://www.facebook.com/kemaro.muir/",
+    "https://www.facebook.com/profile.php/?id=100085888105898"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/koala_president",
+    "https://note.com/koala_president/all",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.kemaro.ch/company/team",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.kemaro.ch/company/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KEMARO X 投稿",
+   "results": [
+    "https://x.com/3kemaro/with_replies",
+    "https://x.com/dkemaro",
+    "https://www.kemaro.ch/",
+    "https://www.facebook.com/kemaro.kemaro/",
+    "https://x.com/3kemaro",
+    "https://x.com/kemari_3/status/2127036401107812814",
+    "https://x.com/honey_killer02/status/2127523588861579286"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

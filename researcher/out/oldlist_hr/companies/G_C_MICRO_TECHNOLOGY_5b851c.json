@@ -1,0 +1,408 @@
+{
+ "name": "G.C MICRO TECHNOLOGY",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T12:01:56.280542+00:00",
+ "official_url": "https://www.gcmicro.com.tw/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Cantilever and Vertical Probes",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "G.C Micro Technology Co., Ltd. was established in Taoyuan City, Taiwan in 2009. G.C Micro is a professional manufacturer of contact probes, rubber tips/bakelite collets and consuming parts such as ejecting needles, EFO, die shear and wire pull tools, metal crucibles for semiconductor IC assembly and LED chip manufacturing/package industries.",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "In the field of semiconductor industries, G.C Micro aims to serve as a key partner to cantilever probe card manufacturers, providing a stable supply of high-quality, cost-effective cantilever probes across various specifications.",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "G.C Micro Technology Co., Ltd. was established in Taoyuan City, Taiwan in 2009. G.C Micro is a professional manufacturer of contact probes, rubber tips/bakelite collets and consuming parts such as ejecting needles, EFO, die shear and wire pull tools, metal crucibles for semiconductor IC assembly and LED chip manufacturing/package industries.",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "In the field of semiconductor industries, G.C Micro aims to serve as a key partner to cantilever probe card manufacturers, providing a stable supply of high-quality, cost-effective cantilever probes across various specifications.",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Hole-array, grooving-type vacuum collets",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "G.C Micro Technology Co.,Ltd. — G.C Micro Technology Co.,Ltd. G.C Micro Technology Co.,Ltd. https://www.gcmicro.com.tw",
+    "url": "https://www.gcmicro.com.tw/",
+    "pass": 3
+   },
+   {
+    "quote": "Probes - G.C Micro alloy needle professional manufacturer. — Probes - G.C Micro alloy needle professional manufacturer. G.C Micro Technology Co.,Ltd. https://www.gcmicro.com.tw > ...",
+    "url": "https://www.gcmicro.com.tw/?action=product&id=6",
+    "pass": 3
+   },
+   {
+    "quote": "G.C Micro Technology Co.,Ltd.-About Us — G.C Micro Technology Co.,Ltd.-About Us G.C Micro Technology Co.,Ltd. https://www.gcmicro.com.tw > ...",
+    "url": "https://www.gcmicro.com.tw/index.php?action=about",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.gcmicro.com.tw/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.chem-agilent.com/contents.php?id=1006027",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gtijapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microchip.co.jp/buy/distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microtc.com/en/about-us-en/business-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilent.com/en/product/gas-chromatography/gc-systems/990-micro-gc-system?srsltid=AY6E9613b-sTqMZ6Sf1JMCkCCFN8PT3FX_m3BsZgJN7xZpA4RgnTDDJ0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gigaom.com/blog/case-study-ingram-micro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mic-tec.com/category/case-studies/?order=ASC&orderby=title",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gcmicro.com/who-we-are",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.usaspending.gov/recipient/ff113e3f-930e-5e7d-b95c-3fee1e948353-C/latest",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/2016/07/25/petalumas-gc-micro-corporation-wins-north-bay-maker-award/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/gc-micro",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usaspending.gov/recipient/ff113e3f-930e-5e7d-b95c-3fee1e948353-C/latest",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://govtribe.com/vendors/g-dot-c-dot-micro-corporation-78783",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "G.C MICRO TECHNOLOGY 日本 導入",
+   "results": [
+    "https://www.gcmicro.com.tw/",
+    "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "https://www.gcmicro.com.tw/?action=product&id=6",
+    "https://www.chem-agilent.com/contents.php?id=1006027",
+    "https://www.agilent.com/en/product/gas-chromatography/gc-systems/990-micro-gc-system?srsltid=AY6E960Gp8pDN_5k9t7G-x8RVFLIlfHlVLLuiXU1Fe7g70lreiNyD-bk",
+    "https://www.youtube.com/watch?v=JUJc9CG_ank",
+    "https://www.gc.dental/japan/",
+    "https://www.inficon.com/media/6781/download/Micro-GC-Fusion-Operating-Manual-JP.pdf?v=1&inline=true&language=ja",
+    "https://www.cmegroup.com/markets/metals/precious/e-micro-gold",
+    "https://www.gcmicro.com.tw/?action=about"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.gcmicro.com.tw/",
+    "https://www.gcmicro.com.tw/index.php?action=about",
+    "https://gtijapan.jp/",
+    "https://www.microchip.co.jp/buy/distributor.html",
+    "https://www.zaikostore.com/zaikostore/maker?srsltid=AY6E961g7s9LLm8CLxJI96dOYF4b_xMvh5H0Hz0O_loK63W01iJypm6w",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=476",
+    "https://info.gdep.co.jp/information/news/super-micro-computer-inc-%E3%81%A8%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90/",
+    "https://varitec.co.jp/maker/",
+    "https://www.microsummit.co.jp/products/manufacturer_ab.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY Japan",
+   "results": [
+    "https://www.gcmicro.com.tw/",
+    "https://www.gcmicro.com.tw/index.php?action=about",
+    "https://microtc.com/en/about-us-en/business-locations/",
+    "https://www.agilent.com/en/product/gas-chromatography/gc-systems/990-micro-gc-system?srsltid=AY6E9613b-sTqMZ6Sf1JMCkCCFN8PT3FX_m3BsZgJN7xZpA4RgnTDDJ0",
+    "https://www.inficon.com/en/products/gas-analysis/micro-gc-fusion-gas-analyzer",
+    "https://www.qmicro.com/products/tech-platform",
+    "https://www.microchip.com/",
+    "https://www.gcmicro.com.tw/?action=contact",
+    "https://www.mdpi.com/2076-3417/16/3/1183",
+    "https://gcmicro.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY manufacturing customer case study",
+   "results": [
+    "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "https://www.gcmicro.com.tw/index.php?action=about",
+    "https://gigaom.com/blog/case-study-ingram-micro/",
+    "https://mic-tec.com/category/case-studies/?order=ASC&orderby=title",
+    "https://fortemicro.com/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://roguevalleymicrodevices.com/case-studies/",
+    "https://tensoft.com/semiconductor-high-tech-case-studies/",
+    "https://www.epectec.com/case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY white label OR reseller OR partner program",
+   "results": [
+    "https://gcmicro.com/who-we-are",
+    "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "https://www.usaspending.gov/recipient/ff113e3f-930e-5e7d-b95c-3fee1e948353-C/latest",
+    "https://www.northbaybusinessjournal.com/article/industry-news/petalumas-gc-micro-corporation-wins-north-bay-maker-award/",
+    "https://govtribe.com/vendors/g-dot-c-dot-micro-corporation-78783",
+    "https://www.navair.navy.mil/osbp/node/3881",
+    "https://www.trendmicro.com/content/dam/trendmicro/global/en/partners/partner_program_reseller_brochure.pdf",
+    "https://www.devex.com/organizations/gc-micro-corporation-149479",
+    "https://developer.ingrammicro.com/reseller/become-a-partner",
+    "https://partners.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY founded funding employees revenue",
+   "results": [
+    "https://craft.co/gc-micro",
+    "https://www.usaspending.gov/recipient/ff113e3f-930e-5e7d-b95c-3fee1e948353-C/latest",
+    "https://search.certifications.sba.gov/profile/DF1HR8L5BDB4/78783",
+    "https://govtribe.com/vendors/g-dot-c-dot-micro-corporation-78783",
+    "https://www.devex.com/organizations/gc-micro-corporation-149479",
+    "https://www.gcmicro.com.tw/index.php?action=about",
+    "https://multiples.vc/private-comps/micro-connect",
+    "https://menlomicro.com/newsroom/next-gen-chipmakers",
+    "https://www.facebook.com/schwabnetwork/videos/jenny-horne-explains-that-super-micro-smci-is-plunging-after-the-us-government-c/1960910061178252/",
+    "https://compworth.com/company/gc-micro-corporation"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com G.C MICRO TECHNOLOGY",
+   "results": [
+    "https://note.com/mithril_mex/n/n4c60b5e8ce53?hl=en",
+    "https://note.com/ai_driven/n/ne3506ff4866f?hl=en",
+    "https://note.com/lucentravision/n/n6680f6908e0e",
+    "https://note.com/kazzima/n/n974a64586a40?hl=en",
+    "https://note.com/kabutabi2000/n/n839122806bcd?hl=en",
+    "https://note.com/kamu51/n/naceeb9c37ed3?hl=en",
+    "https://note.com/kitayochi/n/n2ba1d582ea80?hl=en",
+    "https://note.com/mechayutori/n/nfb94579fc929",
+    "https://note.com/tatsu_s123/n/n410ce768db58?hl=en",
+    "https://note.com/gc_consulting"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com G.C MICRO TECHNOLOGY",
+   "results": [
+    "https://x.com/IngramMicroInc",
+    "https://x.com/IngramMicroInc/status/2123420589436158061",
+    "https://x.com/PerkinElmer",
+    "https://x.com/dansax",
+    "https://x.com/EAGLaboratories",
+    "https://x.com/TECHNATIONca",
+    "https://x.com/mswilbv",
+    "https://x.com/YingBinbin",
+    "https://x.com/tAnaSci",
+    "https://x.com/SclMohali"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com G.C MICRO TECHNOLOGY",
+   "results": [
+    "https://www.linkedin.com/in/alyssa-taylor01",
+    "https://www.linkedin.com/in/tom-arend-03b3b18",
+    "https://www.linkedin.com/pulse/gas-chromatograph-home-part-2-system-assembly-alex-tarasov",
+    "https://www.linkedin.com/in/john-mcgregor-b3184b208",
+    "https://www.linkedin.com/in/bennet-rau",
+    "https://www.linkedin.com/in/chris-wilcox-4b9ab491",
+    "https://do.linkedin.com/company/qmicro-b-v-",
+    "https://nl.linkedin.com/company/qmicro-b-v-",
+    "https://ch.linkedin.com/in/oliverwyrsch",
+    "https://www.linkedin.com/company/gcmti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com G.C MICRO TECHNOLOGY",
+   "results": [
+    "https://www.facebook.com/ShimadzuAsiaPacific/videos/built-on-70-years-of-gc-innovation-designed-for-youmeet-our-flagship-gas-chromat/2510587422726851/",
+    "https://www.facebook.com/Expectech/videos/-introducing-the-expec-5231-gc-msms-redefining-precision-in-gas-chromatography-a/1162835902316580/",
+    "https://www.facebook.com/schwabnetwork/videos/thomas-hayes-shares-his-outlook-on-the-mag-7-and-the-state-of-the-ai-trade-hayes/2103582633929983/",
+    "https://www.facebook.com/EmersonAutomationSolutions/videos/after-nearly-50-years-of-excellence-the-last-rosemount-model-500-gc-has-shipped/1891656141578247/",
+    "https://www.facebook.com/SCIEXnews/posts/-meet-the-speaker-guillaume-morin-head-of-rd-at-girpawith-more-than-15-years-of-/1477799584373449/",
+    "https://www.facebook.com/gcaustralasia/posts/g-%C3%A6nial-universal-injectable-world-leading-technologies-have-enabled-gc-to-defin/1182203504101311/",
+    "https://www.facebook.com/nyspolice/posts/finding-the-evidence-after-the-fire-the-nysp-fire-debris-section-examines-eviden/1409453241378386/",
+    "https://www.facebook.com/GreenvilleTech/posts/gtcs-electronics-engineering-technology-associate-degree-can-help-you-enter-the/10161505822573508/",
+    "https://www.facebook.com/schwabnetwork/videos/jenny-horne-explains-that-super-micro-smci-is-plunging-after-the-us-government-c/1960910061178252/",
+    "https://www.facebook.com/microg.tech/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY note 社長",
+   "results": [
+    "https://www.inficon.com/ja/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1/%E3%82%AC%E3%82%B9%E5%88%86%E6%9E%90/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%ADgc-fusion%E3%82%AC%E3%82%B9%E5%88%86%E6%9E%90%E8%A3%85%E7%BD%AE",
+    "https://www.agilent.com/en/product/gas-chromatography/gc-systems/990-micro-gc-system?srsltid=AY6E963B5FSL7DYFprmDQEijErNAeB7pnqjw7QbMo5_filEtDJjK_gaW",
+    "https://gcmicro.com/sewp-v",
+    "https://www.lambda-at.com/inficon_fusion.html",
+    "https://labrulez.com/pdf/paper/TCH_SwaferInletSwitching.pdf",
+    "https://www.mdpi.com/2076-3417/16/3/1183",
+    "https://www.nature.com/articles/s41378-022-00452-5",
+    "https://diabloanalytical.com/inficon-micro-gc-fusion-reprocessing-error/",
+    "https://www.gcmicro.com.tw/",
+    "https://www.gcmicro.com/ceo.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "G.C MICRO TECHNOLOGY X 投稿",
+   "results": [
+    "https://www.gcmicro.com.tw/",
+    "https://www.gc.dental/japan/products/professional/large-equipment-it-products/ti-x-%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%EF%BC%8F%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88",
+    "https://x.com/g_minus_zero/media",
+    "https://www.ieee.org/",
+    "https://www.mdpi.com/journal/nanomaterials",
+    "https://www.reddit.com/r/Chempros/comments/1kstgjx/strange_repeating_peaks_in_gcms_chromatograph_of/",
+    "https://www.threads.com/@g_c088",
+    "http://www.twitter.com/intent/user?screen_name=GMECollab",
+    "https://www.instagram.com/reel/C94NI1iBQV1/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

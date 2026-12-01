@@ -1,0 +1,374 @@
+{
+ "name": "有限会社フジ・グラインド 横須賀試作場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:01:57.271812+00:00",
+ "official_url": "http://fuji-grind.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "竹内 章",
+    "url": "https://fuji-grind.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地　本社",
+    "value": "〒238-0022　神奈川県横須賀市公郷町2-7-13",
+    "url": "https://fuji-grind.com/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "3名",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "東ソー・クォーツ株式会社\nクアーズテック株式会社\nHOYA株式会社\nタク・マテリアル 株式会社\nグローバルウエハーズ・ジャパン株式会社\n信越半導体株式会社\n株式会社トプコン (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品・価格低減・品質向上・等のご要求に対し、機械屋ならではの",
+    "url": "https://fuji-grind.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・必要に応じて、専用ダイヤモンド工具の提案から試作-販売、及び工程レイアウトのコンサルティングも行います",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   },
+   {
+    "quote": "・難易度の高い部品の試作から中量生産まで、お受け致します",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   },
+   {
+    "quote": "・精密部品、試作部品の受託加工",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品、その他部品の組み立て機・自動機",
+    "url": "https://fuji-grind.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造工程用・光学機器用の精密研削部品",
+    "url": "https://fuji-grind.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工条件の最適化に『工具の切れ味 検出治具』 ※デモ機貸出OK",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『工具切れ味・検出治具』は、研削加工時に発生する荷重負荷を検出する",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、治具上に乗せる被削材は加工品本体ではなく、加工品と類似する",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小さなダミー素材を乗せることが本治具の特長です",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■治具上に乗せる被削材は、加工品と類似する小さなダミー素材を乗せる",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工程で使用される精密部品、分析機器用部品、等の硬脆材に対する部品加工を行って居ります",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・弊社の開発した加工機は、自動車部品、光学部品、半導体関連、光通信関連、の製造現場に於いて、高い評価を頂いております",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   },
+   {
+    "quote": "・現在、半導体製造装置、医療装置、分析器、などに使用される部品を生産しております",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   },
+   {
+    "quote": "加工条件の最適化に『工具の切れ味 検出治具』 ※デモ機貸出OK",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "フジ・グラインドの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ことにより、工具の切れ味を把握し、加工に関する問題を解決する製品です",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (6)",
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・電解ドレス採用のセラミックス加工機 ・内外径を同時に抜き取る事が出来るWコア加工機",
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限 会社フジ ・ グラインド横須賀試作場 ｜iタウンページ — 有限 会社フジ ・ グラインド横須賀試作場 ｜iタウンページ タウンページ https://itp.ne.jp > ... > 工作機械",
+    "url": "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 フジ ・ グラインド横須賀試作場 ｜iタウンページ — 有限会社 フジ ・ グラインド横須賀試作場 ｜iタウンページ タウンページ https://itp.ne.jp > ... > 工作機械",
+    "url": "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fuji-grind.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fuji-grind.com/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/44442/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/44442/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フジ・グラインド 横須賀試作場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/44442/category/",
+    "https://fuji-grind.com/company.html",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://kjcbiz.net/company/20241022fujigrind/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.zen.co.jp/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://shinko56.com/plastic.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://fuji-grind.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フジ・グラインド 横須賀試作場 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/44442/",
+    "https://fuji-grind.com/company.html",
+    "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "https://kjcbiz.net/company/20241022fujigrind/",
+    "https://mono.ipros.com/company/detail/44442/catalog/",
+    "https://eigyo-mfg.com/service/navi/company/2z0BTW6R6Em4",
+    "https://www.buffett-code.com/company/4es57r1j05/",
+    "https://www.hatalike.jp/viewjob/680e7d19e297fc91/",
+    "https://fuji-grind.com/",
+    "https://www.ipros.com/company/detail/44442/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "フジ・グラインド 横須賀試作場 お問い合わせ メール",
+   "results": [
+    "https://fuji-grind.com/contact.html",
+    "https://fuji-grind.com/company.html",
+    "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "https://kjcbiz.net/company/20241022fujigrind/",
+    "https://fuji-grind.com/",
+    "https://mono.ipros.com/company/detail/44442/",
+    "https://www.fuji.co.jp/product/mt/contact/form/",
+    "https://ivry.jp/telsearch/0468746147/",
+    "https://fuji-grind.com/buhin1.html",
+    "https://www.mapion.co.jp/phonebook/M26040/14201/21431333053/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com フジ・グラインド 横須賀試作場",
+   "results": [
+    "https://note.com/rfh/n/n77df18fdadfb",
+    "https://note.com/mate39han/n/nc1f5c18a8567",
+    "https://note.com/take_judge/n/n5c794bd4e0d6",
+    "https://note.com/bostoncareer/n/n29ce7bce4371",
+    "https://tales.note.com/write_takumifuji/wj5dfc65506s2/episodes/exit7hxrbxvcw",
+    "https://note.com/somu_fuji7243/n/ncdf29669cdc0",
+    "https://note.com/semiconnavi/n/n4049dc0e44c8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フジ・グラインド 横須賀試作場",
+   "results": [
+    "https://x.com/avifuji",
+    "https://x.com/fuji_0v0/status/2116359556523802640",
+    "https://x.com/tsudzura_fuji/status/2111755924549578846",
+    "https://x.com/fukainohito/status/2104819870110285878",
+    "https://x.com/avifuji/status/2075388291055300782",
+    "https://x.com/gyokusekikongou/status/2112498681291399676",
+    "https://x.com/allround_fuji"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フジ・グラインド 横須賀試作場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com フジ・グラインド 横須賀試作場",
+   "results": [
+    "https://www.facebook.com/fujiautomotive/",
+    "https://www.facebook.com/fuji.allround/",
+    "https://www.facebook.com/フジグラインド-1400429600217057/",
+    "https://www.facebook.com/kageyamabicycle/videos/tubagraのオリジナルハブを組み込んだ試乗車での店長グラインド/609917036119801/",
+    "https://www.facebook.com/kageyamabicycle/videos/tubagra-グラインドテストヤスダですこの度ツバグラが生産企画しているハブとリムのテスト中ですが先日の模様を少し動画に収めてみましたグラインドってという方も/1986141134729601/",
+    "https://www.facebook.com/people/ミリタリーショップfuji/100095161496228/",
+    "https://www.facebook.com/kanaustudio/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジ・グラインド 横須賀試作場 note 社長",
+   "results": [
+    "https://note.com/factory_lab_jp/archives",
+    "https://kei-do.com/interview2/04029/",
+    "https://note.com/gridpredict/n/nfb3f26ad842b",
+    "https://note.com/shacho_homon",
+    "https://note.com/fse_official/n/n401670ac6c61",
+    "https://note.com/fujimani",
+    "https://www.fujibow.co.jp/news/%E3%80%8C%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E7%B7%8F%E7%A0%94%E3%80%8D%E3%81%AB%E5%B8%B8%E5%8B%99%E3%83%BB%E5%B2%A1%E7%94%B0%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93/",
+    "https://business.nikkei.com/atcl/seminar/21nv/00065/092800002/",
+    "https://note.com/grahamsaiyo/m/m266232529ba7",
+    "https://fuji-grind.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フジ・グラインド 横須賀試作場 X 投稿",
+   "results": [
+    "https://mono.ipros.com/company/detail/44442/",
+    "https://itp.ne.jp/zenkoku/kanagawa/yokosukashi/kugochiyo/jidosha-kikai-kikimeka-oroshi-hambai/kosakukikai-kogukanremmeka/kosakukikai-kogukanrenseizo-oroshi-hambai/kousakukikai/510000000000027313",
+    "https://fuji-grind.com/",
+    "https://www.mapion.co.jp/phonebook/M26040/14201/21431333053/",
+    "https://x.com/FujifilmJP_PR",
+    "https://kjcbiz.net/company/20241022fujigrind/",
+    "https://fuji-grind.com/company.html",
+    "https://eigyo-mfg.com/service/navi/company/2z0BTW6R6Em4",
+    "https://shopusa.fujifilm-x.com/discover/video/?mode=discover&cat=Post-production&srsltid=AY6E963hOl5_sSn8PDxsLz4hDc-SleJo0DheWr8-qeDiQd_HloGueJrM",
+    "https://map.yahoo.co.jp/v3/place/ZjdyJj7Nzo6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

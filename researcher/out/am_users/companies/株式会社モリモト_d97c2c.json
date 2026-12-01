@@ -1,0 +1,868 @@
+{
+ "name": "株式会社モリモト",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T12:09:30.359495+00:00",
+ "official_url": "http://www.morimoto-corp.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒213-0026 神奈川県川崎市高津区久末2088-1 ［ アクセス ］",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒213-0026 神奈川県川崎市高津区久末2088-1",
+    "url": "http://morimoto-corp.jp/access/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "森本 和彦",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先（五十音順）",
+    "value": "イノテック株式会社 エレマテック株式会社 株式会社シバソク 株式会社ソシオネクスト 東京エレクトロン株式会社 ヤマトマテリアル株式会社",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "コンタクトプローブ設計開発・製造販売 半導体検査治具設計開発・製造販売 精密樹脂加工品・製造販売 精密金属加工品・製造販売 プリント基板 設計・製造販売",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・小ロット・難条件も、",
+    "url": "http://morimoto-corp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種や特注案件といった多様なニーズに、確かな技術と現場力でお応えします",
+    "url": "http://morimoto-corp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オープントップ／クラムシェルなど多様な構成に対応し、試作から量産までご相談いただけます",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求に応えるべく少数ロットからのオーダーメイドプローブのご注文を可能にし短納期で納品させて頂いております",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット～量産（例：10,000個まで）対応",
+    "url": "http://morimoto-corp.jp/products/resin_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型（歯車／プーリ／小物形状品）の設計製作やプラスチック金型製作も含め、試作〜量産まで小回りよく対応します",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "モリモトは、設計・試作・加工・組立の総合力で、顧客の要求を実現します",
+    "url": "http://morimoto-corp.jp/products/inspection_jig.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作1台から量産まで対応",
+    "url": "http://morimoto-corp.jp/products/pcb.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・小ロット・難条件も、",
+    "url": "https://morimoto-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "少量多品種や特注案件といった多様なニーズに、確かな技術と現場力でお応えします",
+    "url": "https://morimoto-corp.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "コンタクトプローブから検査治具、",
+    "url": "http://morimoto-corp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "以来コンタクトプローブを使ったICソケット、検査治具やポゴリングの設計や製作をし、数多くのお客様に提供しております",
+    "url": "http://morimoto-corp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査用コンタクトプローブを幅広くラインナップ",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品検査治具・デバイス検査治具などを設計・製作",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "作業性と検査の再現性を両立し、目的・工程・条件に合わせた最適な治具構成をご提案します",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装は小規模対応ですが、加工・治具製作と組み合わせた進め方もご相談可能です",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "以来コンタクトプローブを使ったICソケット、検査治具やポゴリングの設計や製作をし、数多くのお客様に提供してまいりました",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具やソケット部品では、材質や加工精度が性能に直結します",
+    "url": "http://morimoto-corp.jp/products/resin_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具・ソケット部品や精密部品では、寸法精度・面粗さ・剛性が性能に直結します",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型（歯車／プーリ／小物形状品）の設計製作やプラスチック金型製作も含め、試作〜量産まで小回りよく対応します",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型設計製作（歯車／プーリ／小物形状品）",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "①営業（半導体メーカー等の当社製品の営業）",
+    "url": "http://morimoto-corp.jp/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "検査用治具 ＜製品情報＞｜株式会社モリモト",
+    "url": "http://morimoto-corp.jp/products/inspection_jig.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具は“作って終わり”ではなく、検査の再現性や現場の使いやすさが成果を左右します",
+    "url": "http://morimoto-corp.jp/products/inspection_jig.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工・治具製作と組み合わせ、",
+    "url": "http://morimoto-corp.jp/products/pcb.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工・治具と組み合わせた提案（ワンストップでの相談）",
+    "url": "http://morimoto-corp.jp/products/pcb.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンタクトプローブから検査治具、",
+    "url": "https://morimoto-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "以来コンタクトプローブを使ったICソケット、検査治具やポゴリングの設計や製作をし、数多くのお客様に提供しております",
+    "url": "https://morimoto-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙の流れに乗ると、世界はいろいろ都合よくできている〜富士山リトリート報告",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "「エゴのぐるぐる思考（左脳の暴走）」を静めて、宇宙の流れにチューンインするブレスワーク」",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "各製品の詳細ページでは、",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体検査用コンタクトプローブを幅広くラインナップ",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品検査治具・デバイス検査治具などを設計・製作",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "現在も日々進化するデジタル製品に対応するべく長年培ってきたノウハウを基に高周波対応プローブや耐熱プローブの研究開発を進めており、コンタクトプローブを通じて皆様の研究開発、製品検査に貢献して参ります",
+    "url": "http://morimoto-corp.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "①営業（半導体メーカー等の当社製品の営業）",
+    "url": "http://morimoto-corp.jp/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "デバイス用ソケット ＜製品情報＞｜株式会社モリモト",
+    "url": "http://morimoto-corp.jp/products/socket.html",
+    "pass": 1
+   },
+   {
+    "quote": "特殊ソケット（鏡筒用、製品基板用など）",
+    "url": "http://morimoto-corp.jp/products/socket.html",
+    "pass": 1
+   },
+   {
+    "quote": "ポゴリング ＜製品情報＞｜株式会社モリモト",
+    "url": "http://morimoto-corp.jp/products/pogo_ring.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査用治具 ＜製品情報＞｜株式会社モリモト",
+    "url": "http://morimoto-corp.jp/products/inspection_jig.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種プリント基板 ＜製品情報＞｜株式会社モリモト",
+    "url": "http://morimoto-corp.jp/products/pcb.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "自社加工による短納期対応と、用途に合わせた材質・形状・工法の提案が可能です",
+    "url": "http://morimoto-corp.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具やソケット部品では、材質や加工精度が性能に直結します",
+    "url": "http://morimoto-corp.jp/products/resin_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "モリモトは“できるかな？”の段階から相談を受け、最適な形状・材質・工法を一緒に検討",
+    "url": "http://morimoto-corp.jp/products/resin_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "モリモトは「どの加工が最適か」の段階からご相談を受け、形状・材質・工程を整理しながら最適解をご提案します",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・鉄・ステンレス・銅・マグネシウムなど各種材質に対応",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、鉄、ステンレス、銅、マグネシウム、その他材質（別途ご相談）",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "履歴書・職務経歴書を下記メールアドレスへ送付してください",
+    "url": "http://morimoto-corp.jp/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの場合、または電話でのお問い合わせは下記までご連絡いただきますようお願いいたします",
+    "url": "https://morimoto-corp.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "電話番号 お名前 お問い合わせ・メッセージ",
+    "url": "https://morimoto.work/otoiawase/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社モリモト — About 株式会社モリモトは1958年の創業し、コンタクトプローブの取り扱いを始めてからは50年以上の歴史がございます。 以来コンタクトプローブを使ったICソケット、検査治具やポゴリングの設計や製作をし、数多くのお客様に提供しております。",
+    "url": "https://morimoto-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工 ＜製品情報＞｜株式会社モリモト — 金属加工 小ロット試作から量産まで 対応する金属加工。 マシニング・旋盤・精密板金まで、 用途に合わせて最適な加工方法を ご提案します。 治具・ソケット部品や精密部品では、寸法精度・面粗さ・剛性が性能に直結します。",
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社モリモト｜神奈川県・製品1点・仕様｜メーカー図鑑 — プローブを 扱って 50年以上 1958年に 創業し、 コンタクトプローブ の 取り扱いを 始めてから 50年以上 に なります。 試作・小ロット・ 特注に 少量 多品種や 特注案件 、 試作・小ロットを 受けます。",
+    "url": "https://makerzukan.jp/m/morimoto/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂加工 モリモト | イプロスものづくり — 小ロットから量産品まで、幅広く対応します 当社では、多種多様な材料加工の実績にもとづいた、好適な加工を 提案いたします。 超微細加工から、難削材の加工、さらにプローブピン用の多数穴加工 (10,000穴等)まで、幅広く対応可能。",
+    "url": "https://mono.ipros.com/product/detail/2000593267/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社モリモト — わたしたちモリモトが創造するのは個人、 そして社会の財産となる住まい。 柔らかなフォルム。 研ぎ澄まされた質感。 構造に宿る知性と、空間に息づく感性。 モリモトが手がけるのは、 細部へのこだわりに裏打ちされた独創のレジデンスです。",
+    "url": "https://morimoto-real.co.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社情報｜株式会社モリモト会社概要 - パーツの総合商社｜モリト株式会社会社案内 - 株式会社モリモトCompany 企業情報｜株式会社モリモトホーム事業概要｜パーツの総合商社｜モリト株式会社会社概要 | 株式会社 モリモト | 包装資材・食品容器の総合商社 — 株式会社モリモトの公式サイトです。会社概要をご紹介します。 会社概要 ご挨拶 モリトの理念 グループ会社一覧 モリトの強み モリトの歩み 数字で見るモリト 中期経営計画 ロゴ・タグラインについて BUSINESS事業概要 こんなところにモリト INVESTOR RELATIONSIR情報 経営方針 業績 / 財務情報 IRライブラリ IRカレンダー 株式情報 会社案内 社長メッセージ 弊社は1958年に創業し、コンタクトプローブの取り扱いを始めてからは50年以上の歴史がございます。 以来コンタクトプローブを使ったICソケ",
+    "url": "https://www.morimoto-real.co.jp/corporate/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - パーツの総合商社｜モリト株式会社会社案内 - 株式会社モリモトCompany 企業情報｜株式会社モリモトホーム事業概要｜パーツの総合商社｜モリト株式会社会社概要 | 株式会社 モリモト | 包装資材・食品容器の総合商社 — 会社概要 ご挨拶 モリトの理念 グループ会社一覧 モリトの強み モリトの歩み 数字で見るモリト 中期経営計画 ロゴ・タグラインについて BUSINESS事業概要 こんなところにモリト INVESTOR RELATIONSIR情報 経営方針 業績 / 財務情報 IRライブラリ IRカレンダー 株式情報 会社案内 社長メッセージ 弊社は1958年に創業し、コンタクトプローブの取り扱いを始めてからは50年以上の歴史がございます。 以来コンタクトプローブを使ったICソケット、検査治具やポゴリングの設計や製作をし、数多くのお客様に提供してまいりました。 私たちは高品",
+    "url": "https://www.morito.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Company 企業情報｜株式会社モリモトホーム — 私たちは高品質デザインマンションのご定評をいただいているモリモトグループの戸建デベロッパーです。 お客様にお喜びいただくことは勿論のこと、お客様に望んでいただける住まい創りを目指しております。 株式会社モリモトホームの企業情報",
+    "url": "https://www.morimoto-home.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 モリモト | 包装資材・食品容器の総合商社 — 株式会社モリモトの所在地、連絡先、基本情報を提供するページです。",
+    "url": "https://moripack.co.jp/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社モリモト — お問い合わせ お急ぎまたは電話でのお問い合わせ お急ぎの場合、または電話でのお問い合わせは下記までご連絡いただきますようお願いいたします。 TEL：044-766-6715 担当：営業部まで メールでのお問い合わせ",
+    "url": "https://morimoto-corp.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社モリモト — ホーム 業務内容 会社案内 採用情報 アクセス お問い合わせ instagram 株式会社モリモト 〒861-0331 熊本県山鹿市鹿本町来民1679 TEL 0968-46-5024 FAX 0968-46-5026",
+    "url": "https://morimoto.work/otoiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | モリモト — お問い合わせ 弊社についてのお問い合わせは、こちらで受付しております。 電話・FAX FAX 047-712-1525 TEL 047-712-1515（平日 9:00～18:00） email h-morimoto@khc.biglobe.ne.jp",
+    "url": "http://h-morimoto.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "モリモト｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用 ...",
+    "url": "https://note.com/mor_mot",
+    "pass": 3
+   },
+   {
+    "quote": "フランチェスカ・レオーネ・モリモト｜note フランチェスカ・レオーネ・モリモト エネルギーを読む占星術カウンセラー/ライター/講師。 宇宙のシステムやエネルギー（波動）のこと、ハイヤーセルフやスピリットガイドとつながって生きることについて綴ります。 古い魂のスターシード。",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト｜note モリモト コミティアで頒布した漫画を公開しています。 コミティア新刊情報は、サークルポータルサイトかTwitterを参照してください。 ポータル： https://neostudiohakuraku.org Twitter： https://twitter.com/m0r1m0t0 コミティアで頒布した漫画を公開しています。",
+    "url": "https://note.com/m0r1m0t0",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト七海｜note ロシア語翻訳家 訳書『タフティ・ザ・プリーステス 世界が変わる現実創造のメソッド』 仕事依頼→ morimotonanami@outlook.com",
+    "url": "https://note.com/morimotonanami",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "フランチェスカ・レオーネ・モリモト｜note",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙の流れに乗ると、世界はいろいろ都合よくできている〜富士山リトリート報告",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "12/6 アドバンスト練習会『永遠に豊かで愛で喜びの人生〜設定をかける』募集開始",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "11/24『ヒーリングメディテーションWS〜いまに生きる』募集開始です",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "11月下旬〜1月のスケジュール（順次更新）",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "「エゴのぐるぐる思考（左脳の暴走）」を静めて、宇宙の流れにチューンインするブレスワーク」",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "11/29 アドバンストクラス『富士山リトリート2026』募集開始しました",
+    "url": "https://note.com/francesca530",
+    "pass": 3
+   },
+   {
+    "quote": "ぽっちゃり女子高生がダイエットを始めたら人類滅亡!?",
+    "url": "https://note.com/m0r1m0t0",
+    "pass": 3
+   },
+   {
+    "quote": "小学生女子プロレスラー列伝 Round 1.7 ～はるかと筋トレ～",
+    "url": "https://note.com/m0r1m0t0",
+    "pass": 3
+   },
+   {
+    "quote": "NEOスタヂヲ白楽がコミティアへサークル参加した時のサークルカット一覧",
+    "url": "https://note.com/m0r1m0t0",
+    "pass": 3
+   },
+   {
+    "quote": "訳書『タフティ・ザ・プリーステス 世界が変わる現実創造のメソッド』",
+    "url": "https://note.com/morimotonanami",
+    "pass": 3
+   },
+   {
+    "quote": "仕事依頼→ morimotonanami@outlook.com",
+    "url": "https://note.com/morimotonanami",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "仕事依頼→ morimotonanami@outlook.com",
+    "url": "https://note.com/morimotonanami",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社モリモト【公式】 (@morimotosumau) / X 都心・城南エリアを中心としてデザイン性に優れたマンションを提供する、株式会社モリモトの公式Xアカウント🎖物件情報を中心にお届けします。 住まいと暮らしをデザインするWebメディア＜SUMAU＞のアカウントはこちら💁♀️ @ sumaumorimoto",
+    "url": "https://x.com/morimotosumau",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト (@mhoooooooon) / Posts / X モリモト (@mhoooooooon) - Posts - 作詞作曲とギター @kuroto_kon 個人制作物 youtube.com/@toyrecomoreux… | X (formerly Twitter)",
+    "url": "https://x.com/mhoooooooon",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト (@Morimotoaaaaa) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned モリモト @Morimotoaaaaa Apr 16, 2020",
+    "url": "https://x.com/Morimotoaaaaa",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト (@m0r1m0t0) / X 【5話】機動戦士Gundam GQuuuuuuXジークアクス【完全予想】【外していき恥をさらせ】 From youtube.com 496 モリモト @m0r1m0t0 May 2, 2025",
+    "url": "https://x.com/m0r1m0t0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "もりもと ～北海道千歳市のお菓子工房～ | Chitose-shi Hokkaidoモリモト ファミリーズ - FacebookFacebook - log in or sign upProsciutteria Morimoto - Facebook株式会社モリモト - Facebookモリモトレント【公式】モリモトクオリティShuji Morimoto - Facebook Aug 8, 2026 · もりもと ～北海道千歳市のお菓子工房～, Chitose-shi. 6,613 followers · 179 talking about this · 464 were here. 【morimotoの公式アカウント】 ―その美味しさは、北海道の恵みからー 春夏秋冬、旬の恵みにあふれる北海道に感謝し、 生産者様が見える”特別なおいしさ”をお客様へお届けします。 Nov 15, 2026 ",
+    "url": "https://www.facebook.com/sweets.morimoto/",
+    "pass": 3
+   },
+   {
+    "quote": "モリモト ファミリーズ - Facebook Nov 15, 2026 · モリモト ファミリーズ Digital creator · Shingu-shi, Wakayama · 株式会社シャルレモリモト All Shingu, Wakayama",
+    "url": "https://www.facebook.com/charlemorimoto/",
+    "pass": 3
+   },
+   {
+    "quote": "Prosciutteria Morimoto - Facebook株式会社モリモト - Facebookモリモトレント【公式】モリモトクオリティShuji Morimoto - Facebook 2025年度生ハム作りワークショップについて 日程公開は8月下旬 （HP・Instagram・Facebook） ご予約受付開始は9月初旬 （ご予約はお電話のみで受け付け） を予定しております 昨年までは8月初旬の日程公開だった為 ここ数日たくさんのお問い合わせをいただいて ... Mar 4, 2023 · This content isn't available right now When this happens, it's usually because the owner only shared it with a small group of people, changed who ",
+    "url": "https://www.facebook.com/morimoto1208/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://morimoto-corp.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/resin_processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/socket.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/pogo_ring.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/inspection_jig.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/pcb.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product1.png?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product2.png?v=3",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product3.png?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product4.png?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product5.png?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product7.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/img_index_product6.png?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/resin_processing/img_main.jpg?v=2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/metal_processing/img_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/socket/img_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/pogoring/img_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://morimoto-corp.jp/assets/img/products/inspection_jig/img_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://morimoto-corp.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://morimoto-corp.jp/products/metal_processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-moroto.com/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morimoto-real.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morimoto-real.co.jp/corporate/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morito.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morimoto-corp.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.haskapp.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morimoto.work/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mor_mot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/francesca530",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/m0r1m0t0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/morimotonanami",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/morimotosumau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mhoooooooon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Morimotoaaaaa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/m0r1m0t0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sweets.morimoto/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/charlemorimoto/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/morimoto1208/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "モリモト 取扱製品 試作 小ロット",
+   "results": [
+    "https://morimoto-corp.jp/",
+    "http://morimoto-corp.jp/products/metal_processing.html",
+    "https://3d-moroto.com/prototype/",
+    "https://makerzukan.jp/m/morimoto/",
+    "https://mono.ipros.com/product/detail/2000593267/",
+    "https://morpha.co.jp/work/precision/",
+    "http://www.i-model.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "モリモト 会社概要 事業内容",
+   "results": [
+    "https://morimoto-real.co.jp/corporate/",
+    "https://www.morimoto-real.co.jp/corporate/outline.html",
+    "https://www.morito.co.jp/company/",
+    "https://www.morimoto-home.co.jp/company/",
+    "https://moripack.co.jp/companyoutline/",
+    "https://morimoto-corp.jp/company/",
+    "https://www.morito.co.jp/business-outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "モリモト お問い合わせ メール",
+   "results": [
+    "https://morimoto-corp.jp/contact/",
+    "https://www.haskapp.co.jp/contact/",
+    "https://morimoto.work/otoiawase/",
+    "http://h-morimoto.com/contact.html",
+    "https://morimoto-shinya.jp/pages/contact",
+    "https://www.morimoto-home.co.jp/contact/",
+    "https://www.morimoto-real.co.jp/customer.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com モリモト",
+   "results": [
+    "https://note.com/mor_mot",
+    "https://note.com/francesca530",
+    "https://note.com/m0r1m0t0",
+    "https://note.com/morimotonanami",
+    "https://note.com/masahiro114",
+    "https://tales.note.com/",
+    "https://note.com/nin_jii/n/nf1cb6a825acc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com モリモト",
+   "results": [
+    "https://x.com/morimotosumau",
+    "https://x.com/mhoooooooon",
+    "https://x.com/Morimotoaaaaa",
+    "https://x.com/m0r1m0t0",
+    "https://x.com/i/trending/2047286636623343920",
+    "https://x.com/i/trending/2072830671085523263",
+    "https://x.com/morimotoshintan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com モリモト",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com モリモト",
+   "results": [
+    "https://www.facebook.com/sweets.morimoto/",
+    "https://www.facebook.com/charlemorimoto/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/morimoto1208/",
+    "https://www.facebook.com/morimoto.biz/",
+    "https://www.facebook.com/morimotorent.official/",
+    "https://www.facebook.com/shuji.morimoto.96/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "モリモト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://morimoto-real.co.jp/corporate/officer.html",
+    "https://www.morimoto-real.co.jp/corporate/news/20250625.pdf",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "モリモト X 投稿",
+   "results": [
+    "https://www.instagram.com/p/Degr7SRgbb_/",
+    "https://www.lemon8-app.com/morimotohono?region=jp",
+    "https://www.pixiv.net/user/12563/series",
+    "https://morimoto-riding-lab.com/はじめての投稿/",
+    "https://x.com/marumotto0628/status/2127392680305098853",
+    "https://x.com/reocopon",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部20頁・検索9回）"
+ }
+}

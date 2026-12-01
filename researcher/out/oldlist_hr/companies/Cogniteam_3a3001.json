@@ -1,0 +1,549 @@
+{
+ "name": "Cogniteam",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜返信あり",
+ "researched_at": "2026-12-01T12:32:21.669452+00:00",
+ "official_url": "https://www.cogniteam.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "entire fleets remotely from the Cloud or On-Prem. Live monitoring of your data streams, teleoperate and control your robots, sensors and edge devices.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next-gen perimeter security powered by 3D LiDAR + PTZ camera. Filter out false alarms and get precise, real-time alerts for critical infrastructure.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Security",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A mature, production-ready organization operating under internationally recognized standards for quality, security, and compliance.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform raw sensor and fleet data into actionable insights - optimize performance, improve utilization, and enable smarter operational decisions.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Scale. Ready for Production.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are retrofitting existing machinery or deploying a new robotic fleet, our platform bridges the gap between hardware and your private cloud. Accelerate your time-to-market with tools designed for real-world complexity.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniteam’s platform has transformed our robotics development at Arche Robotics. It streamlined collaboration, improved workflow efficiency, and provided invaluable data-driven insights. Their advanced monitoring capabilities and exceptional support have been game-changers for our team. Thanks to Cogniteam, we’re pushing the boundaries of robotics innovation faster than ever.",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Cogniteam delivers an integrated system that grants us comprehensive control over the operations of all our robots, significantly enhancing our customer support capabilities.”",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Cogniteam’s platform enables us to manage and monitor in real-time our AIoT devices connected to LiDAR sensors. We are pleased to partner with Cogniteam on multiple international projects spanning the realms of technology and AIoT”",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To propel the AIoT industry into its next evolution, leveraging deep expertise in Robotics",
+    "url": "https://www.cogniteam.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/category/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A major ODM asked Cogniteam to develop automated solutions for cleaning products such as industrial scrubber dryers and vacuum cleaners. The challenge was to quickly test a variety of scenarios and environments through Cogniteam’s platform, without disrupting the end users’ engineering teams and ensuring they could continue to work amongst the AMRs.",
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine products for a purpose-built result",
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "pass": 1
+   },
+   {
+    "quote": "It is especially suited to robotic applications demanding cost-effective deployment without compromising AI computing capability.",
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "pass": 1
+   },
+   {
+    "quote": "A major ODM asked Cogniteam to develop automated solutions for cleaning products such as industrial scrubber dryers and vacuum cleaners. The challenge was to quickly test a variety of scenarios and environments using Cogniteam’s platform—without disrupting the end users’ engineering teams and while ensuring they could continue working alongside the AMRs.",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "Developing autonomous robots is a complex journey, often filled with unexpected challenges. Success depends on combining the right hardware and software and ensuring a seamless lifecycle—from prototyping to production.",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "AAEON hardware platform powered by NVIDIA® Jetson™ Xavier NX, together with the leading AI and Robotics Software Toolkits provided by NVIDIA® and ROS, running Cogniteam’s Cloud Platform to facilitate the process of development from prototyping to production, including the control and management of robot fleets.",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "For more than 25 years, NVIDIA has been a world leader in vision computing solutions. NVIDIA GPUs are used in a variety of deep learning, artificial intelligence, and accelerated analytics applications that leverage artificial intelligence to approach the world’s most challenging problems.",
+    "url": "https://www.cogniteam.com/partners/nvidia/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/nvidia/",
+    "pass": 1
+   },
+   {
+    "quote": "Cogniteam is proud to partner with Innoviz Technologies, a global leader in LiDAR sensing and perception software. Together, we’re delivering next-generation autonomous solutions that enhance safety, efficiency, and real-time intelligence in domains ranging from smart cities and public safety to autonomous robots.",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "As cities become more connected and urban challenges grow, autonomous systems play a critical role in improving public life. Our collaboration with Innoviz is focused on real-world deployments of",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "With Innoviz’s high-resolution LiDAR, even small objects and fine details are detected at long range. All data is processed directly at the edge, ensuring instant detection, tracking, and alerts — with Cogniteam’s platform managing both the AI analytics and the entire AIoT device network.",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "A fully integrated solution for securing critical infrastructure, managing no-entry zones, and delivering real-time insights — scalable, efficient, and field-proven.",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Another step forward in delivering practical, scalable AIoT solutions.",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "AverMedia’s robust and scalable edge computing devices now come pre-integrated with Cogniteam’s cloud platform, creating a seamless out-of-the-box (OOB) experience for advanced device management and deployment.",
+    "url": "https://www.cogniteam.com/partners/avermeida-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/avermeida-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "By consolidating the latest and the best technology, Seeed aims at emerging all kinds of enterprise scenarios. Combining Seeed’s best-in-class hardware, the software platform from our partner ecosystem, and community knowledge, developers and system integrators will find the easiest ever way to consolidate the IoT solution to their existing or new systems",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "Seeed is glad to partner with Cogniteam, aiming to deliver the easiest robot development process, from prototyping to production, including configuration, testing, deployment, and operations management.",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "You can also seamlessly connect your existing ROS projects to Cogniteam’s platform.",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "Seeed has been serving the global developer community since 2008 by providing open technology and agile manufacturing services with the mission to make hardware more accessible and lower the threshold for hardware innovation.",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "AMR control, management, deployment, and operation processes with Cogniteam.",
+    "url": "https://www.cogniteam.com/partners/advantech/",
+    "pass": 1
+   },
+   {
+    "quote": "Advantech offers a wide range of computing platforms in different form factors. They come in with MIPI CSI support on both x86 and RISC computers, built-in IMU, ESD protection, Wi-Fi 6 fast roaming, and a one-click installation package of ROS2 and popular robotics development resources.",
+    "url": "https://www.cogniteam.com/partners/advantech/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/advantech/",
+    "pass": 1
+   },
+   {
+    "quote": "Rover Robotics is a robotic startup that creates robots ready for research and development and full project deployment, offering a wide range of payload capacity, speed, and accessories.",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "Rover Robotics aims to provide a tested and trusted mobile platform to quickly advance your research, testing, and deployment of any robotics project!",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "Rover Robotics products are proven to shine in the toughest environments, providing a reliable ground platform for any application. Compatible with ROS/ROS2, all robots are highly customizable and can be easily implemented into any project.",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "Combining Rover Robotics products with Cogniteam allows users to access and implement advanced capabilities quickly and easily without taking up valuable development time.",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "with any integration into any project. Cogniteam and Rover together",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "provide a fully capable, physically robust",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "pass": 1
+   },
+   {
+    "quote": "Vecow and Cogniteam have partnered to integrate Cogniteam’s cloud robotics platform with Vecow’s high-performance Edge AI Computing System. The goal of this collaboration is to streamline AMR operations across industries like logistics and manufacturing, providing real-time data, remote management, and AI-driven efficiency.",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "This setup facilitates the development process",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "from prototyping to production, including the control and management of AMR fleets. By implementing this",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "shortened, enabling developers to complete projects",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "vision, navigation, and real-time processing in",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "Vecow is a leading provider of embedded systems and AI computing solutions, catering to Autonomous Mobile Robot (AMR) and Vision AI applications. Vecow’s robust product lineup features the latest NVIDIA® Jetson Orin™ platforms, renowned for its advanced AI capabilities and performance to power efficiency.",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "’s edge AI computers with Cogniteam’s software, public transportation safety applications—like LiDAR-based monitoring, surveillance, and threat detection—can operate effectively in real-time, even in constrained or remote locations. Our hardware ensures reliable, on-the-ground processing that provides data privacy and security.",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "’s comprehensive engineering and manufacturing services ensure that IoT deployments are optimized for durability and functionality anywhere.",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Vision Controller with Intel® 14th Gen. Core™ Processor",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "The ARES-1983H series supports PoE ports and 2.5G Ethernet, providing fast and reliable network capabilities for information exchange. This high-speed transmission supports high-resolution cameras in manufacturing, enabling precise product inspection and enhancing machine vision accuracy.",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "With the latest Intel 14th Core processor,",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "ya-marketingservices.com",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM Business Development",
+    "url": "https://www.cogniteam.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Passion and Expertise Are Part of Our DNA",
+    "url": "https://www.cogniteam.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Cogniteam’s solution with Seeed’s Jetson Platform carrier boards and Jetson Sub kit. Attach sensors such as RPLidar and cameras to build your robotic application from scratch.",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "The AIE510 is part of Axiomtek’s NVIDIA® Jetson™ product line and features the NVIDIA® Jetson Orin™ NX (up to 100 TOPS), which delivers exceptional Edge AI inferencing power for AMR applications. The AIE510 is 5G/LTE-ready and supports 4 CH GMSL connections for advanced camera integration in AMR applications.",
+    "url": "https://www.cogniteam.com/partners/axiomtek/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A major ODM asked Cogniteam to develop automated solutions for cleaning products such as industrial scrubber dryers and vacuum cleaners. The challenge was to quickly test a variety of scenarios and environments through Cogniteam’s platform, without disrupting the end users’ engineering teams and ensuring they could continue to work amongst the AMRs.",
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "pass": 1
+   },
+   {
+    "quote": "A major ODM asked Cogniteam to develop automated solutions for cleaning products such as industrial scrubber dryers and vacuum cleaners. The challenge was to quickly test a variety of scenarios and environments using Cogniteam’s platform—without disrupting the end users’ engineering teams and while ensuring they could continue working alongside the AMRs.",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "Established in 1992, AAEON is one of the leading designers and manufacturers of advanced industrial and embedded computing platforms today. AAEON became a member of the ASUS group in 2011, it enables the company to further strengthen its leadership, access advanced technology from ASUS and grows the focus on AI and IoT.",
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "pass": 1
+   },
+   {
+    "quote": "Innoviz Technologies is redefining perception with their industry-leading LiDAR sensors and perception software. Their automotive-grade sensors offer unmatched reliability, resolution, and affordability—powering safe autonomy in everything from passenger vehicles to robotic systems and infrastructure.",
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Seeed has been serving the global developer community since 2008 by providing open technology and agile manufacturing services with the mission to make hardware more accessible and lower the threshold for hardware innovation.",
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial and embedded IoT leader",
+    "url": "https://www.cogniteam.com/partners/advantech/",
+    "pass": 1
+   },
+   {
+    "quote": "Vecow and Cogniteam have partnered to integrate Cogniteam’s cloud robotics platform with Vecow’s high-performance Edge AI Computing System. The goal of this collaboration is to streamline AMR operations across industries like logistics and manufacturing, providing real-time data, remote management, and AI-driven efficiency.",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial automation, ensuring optimal performance",
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "pass": 1
+   },
+   {
+    "quote": "’s comprehensive engineering and manufacturing services ensure that IoT deployments are optimized for durability and functionality anywhere.",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   },
+   {
+    "quote": "The ARES-1983H series supports PoE ports and 2.5G Ethernet, providing fast and reliable network capabilities for information exchange. This high-speed transmission supports high-resolution cameras in manufacturing, enabling precise product inspection and enhancing machine vision accuracy.",
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cogniteam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/category/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/adlink/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/aaeon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/nvidia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/innoviz-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/avermeida-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/seeed-studio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/advantech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/rover-robotics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/vecow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/arbor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogniteam.com/partners/axiomtek/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Cogniteam 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Cogniteam",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Cogniteam",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Cogniteam",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Cogniteam",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cogniteam X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

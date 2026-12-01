@@ -1,0 +1,632 @@
+{
+ "name": "マシンビジョン・検査装置.com",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:15:05.066479+00:00",
+ "official_url": "http://www.machine-vision-inspection.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒467-0853 名古屋市瑞穂区内浜町19-17 TEL：052-821-7777　　FAX：052-821-7779",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒467-0853 名古屋市瑞穂区内浜町19-17 TEL：052-821-7777　　FAX：052-821-7779",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "45名",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "45名",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種自動化装置（自動車，電池，半導体，薬品，部品）のシステム開発・設計・製作・施行及び技術サービス 高速画像処理システム開発・ロボットアプリケーション設計製作 生産ライン合理化提案(自動化ネック技術試作) 各種自動化機器及び自動化ラインの開発・設計・製造 （加工・組立・検査・画像処理・レーザーマーキング等の装置） 各種機器及びＦＡユニット商品の製作及び販売 （ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "各種自動化装置（自動車，電池，半導体，薬品，部品）のシステム開発・設計・製作・施行及び技術サービス 高速画像処理システム開発・ロボットアプリケーション設計製作 生産ライン合理化提案(自動化ネック技術試作) 各種自動化機器及び自動化ラインの開発・設計・製造 （加工・組立・検査・画像処理・レーザーマーキング等の装置） 各種機器及びＦＡユニット商品の製作及び販売 （ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "生産ライン合理化提案(自動化ネック技術試作)",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ 垂直多関節ロボットを使用することによる将来の多品種対応",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンベアを止めること無く、連続でピッキングが可能！ 多品種対応可能！",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "画像処理によるワーク判別により、多品種に対応できます",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、多品種形状にも対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "設置スペースに対応可能で、多品種形状に対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "生産ライン合理化提案(自動化ネック技術試作)",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "→生産ライン合理化提案(自動化ネック技術試作)",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "各種自動化装置（自動車，電池，半導体，薬品，部品）のシステム開発・設計・製作・施行及び技術サービス",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "高速画像処理システム開発・ロボットアプリケーション設計製作",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "（ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "治具パレット、もしくはマガジンによる、ワーク同士の分離機構の採用",
+    "url": "http://www.machine-vision-inspection.com/device/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "混載流動からロット流動、もしくは、治具パレット毎での品番の固定化",
+    "url": "http://www.machine-vision-inspection.com/device/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ ロボットによるPETボトル取出し機構（吸着方式）",
+    "url": "http://www.machine-vision-inspection.com/device/device03.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ ロボット安全対策、及び画像処理外乱防止の為のカバー",
+    "url": "http://www.machine-vision-inspection.com/device/device03.html",
+    "pass": 1
+   },
+   {
+    "quote": "通い箱等にランダムに投入されたワークの3次元認識を行い、ロボットによりピッキングを行う",
+    "url": "http://www.machine-vision-inspection.com/device/device04.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットハンドリング方式：吸着方式＋ワークガイド方式",
+    "url": "http://www.machine-vision-inspection.com/device/device04.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシュミレーション動作には、画像入力動作、及び回転動作は含まれていない",
+    "url": "http://www.machine-vision-inspection.com/device/device04.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ 前工程(成型機)より排出されたワークをロボットへ供給機構",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ ロボットによるワークの搬送、及び画像取込みPOSへの移載機構",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ ロボット安全対策、及び画像処理外乱防止の為のカバー",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ 垂直多関節ロボットを使用することによる将来の多品種対応",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "実測ロボットサイクルタイム：約21.5sec",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク回転動作(ロボット)：0.3secｘ3面ｘ16箇所=14.4sec",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットはHS-45332G/デンソーで、アーム長は350mm、可搬重量 5kgです",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "各種自動化装置（自動車，電池，半導体，薬品，部品）のシステム開発・設計・製作・施行及び技術サービス",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "高速画像処理システム開発・ロボットアプリケーション設計製作",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "（ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "○各種自動化装置（自動車・電池・半導体・薬品・部品）の",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   },
+   {
+    "quote": "→高速画像処理システム開発・ロボットアプリケーション設計製作",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   },
+   {
+    "quote": "（ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂成形品 外観検査装置（マシンビジョン）",
+    "url": "http://www.machine-vision-inspection.com/device/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品 外観検査装置（マシンビジョン）",
+    "url": "http://www.machine-vision-inspection.com/device/device03.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品 外観検査装置（マシンビジョン）",
+    "url": "http://www.machine-vision-inspection.com/device/device04.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品 外観検査装置（マシンビジョン）",
+    "url": "http://www.machine-vision-inspection.com/device/device02.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品 外観検査装置（マシンビジョン）",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "事例(1) 樹脂成形品 外観検査装置（寸法・キズ検査 装置）",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品を受取、両端面、及び外周を画像処理による外観検査する装置（マシンビジョン）を提案して欲しい",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   },
+   {
+    "quote": "成型機R/L各1Setの状態で排出された樹脂成形品を受取、両端面、及び外周(リブ面含め)各4面を検査する外観装置（マシンビジョン）を提案した",
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2033557/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.comの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.comの製品ラインアップ",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (5)",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "検査装置、テクニカルセンター等に関するお問い合わせは、下記のフォームにご記入の上、送信して下さい",
+    "url": "https://machine-vision-inspection-com.secure-web.jp/secure/cgi-bin/index.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "マシンビジョン・検査装置.com | 失敗しない検査装置メーカーの選び方 — 外観検査・画像処理（マシンビジョン）＋検査装置（エンジニアリング）に関する問題解決ののことなら「マシンビジョン ...",
+    "url": "http://www.machine-vision-inspection.com/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.comのカタログ一覧 | イプロスものづくり — Nov 26, 2014 · マシンビジョン・検査装置.comのカタログ一覧です。無料でダウンロードできます。マシンビジョン・検査装置.comは、外観検査(画像処理)＋エンジニアリングに関する問題を解決いたします。グローバル時代を勝ち抜く競争力が求められる産業界、生産の現場でも多様化、高度化、低コスト化へ ...",
+    "url": "https://mono.ipros.com/company/detail/2033557/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.comの製品・サービス一覧｜イプロスものづ... — Nov 26, 2014 · マシンビジョン・検査装置.com の製品・サービス一覧です。 外観検査(画像処理)＋エンジニアリングに関する問題を解決いたします。 グローバル時代を勝ち抜く競争力が求められる産業界、生産の現場でも多様化、高度化、低コスト化へのニーズがますます高まっています。 マシンビジョン ...",
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.com | 外観検査装置 — 排出装置と投入装置の分離、バッファ方式でのサイクル調整 4. 混載流動からロット流動、もしくは、治具パレット毎での品番の固定化",
+    "url": "http://machine-vision-inspection.com/device/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.com | 運営会社 — 外観検査 (画像処理)＋エンジニアリングに関する問題解決の総合サイト 「マシンビジョン／検査装置.com」",
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜東京マシンヴィジョンシステム株式会社マシンビジョン・検査装置.com | 企業情報 | イプロスものづくりcompany info - 株式会社マシンビジョンシステムマシンビジョン・検査装置.com | テクニカルセンター東京マシンヴィジョンシステム株式会社公式webサイト企業情報 | マシンビジョンの株式会社ANY（画像処理・検査・ディープ... — Nov 29, 2007 · 〒330-0835 埼玉県さいたま市大宮区北袋町1-82 産晃ビル4階 Nov 26, 2014 · 外観検査 (画像処理)＋エンジニアリングに関する問題を解決いたします。 グローバル時代を勝ち抜く競争力が求められる産業界、生産の現場でも多様化、高度化、低コスト化へのニーズがますます高まっています。 マシンビジョン・検査装置.com 株式会社丸由製作所では、こうした新しい時代 ... 企業理念 わたし",
+    "url": "https://tokyomvs.com/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.com | 企業情報 | イプロスものづくり — Nov 26, 2014 · 外観検査 (画像処理)＋エンジニアリングに関する問題を解決いたします。 グローバル時代を勝ち抜く競争力が求められる産業界、生産の現場でも多様化、高度化、低コスト化へのニーズがますます高まっています。 マシンビジョン・検査装置.com 株式会社丸由製作所では、こうした新しい時代 ...",
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "pass": 3
+   },
+   {
+    "quote": "company info - 株式会社マシンビジョンシステムマシンビジョン・検査装置.com | テクニカルセンター東京マシンヴィジョンシステム株式会社公式webサイト企業情報 | マシンビジョンの株式会社ANY（画像処理・検査・ディープ... — 企業理念 わたしくたちは常にチャレンジ精神を忘れず、新しい価値の創造を通じて社会に貢献いたします。 … \"company info\" の続きを読む 外観検査 (画像処理)＋エンジニアリングに関する問題解決の総合サイト 「マシンビジョン／検査装置.com」 Jan 27, 2026 · “人の目に近い検査”をトータルに構成できる画像処理外観検査システムです。 VTV-9000シリーズは、ヴィスコ・テクノロジーズが独自開発した ソフトウェア「VisionManager」とハードウェアを一体化した画像処理検査装置です。 Message 貴社の課題にフ",
+    "url": "https://mvs-co.jp/company-info/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.com | テクニカルセンター — 外観検査 (画像処理)＋エンジニアリングに関する問題解決の総合サイト 「マシンビジョン／検査装置.com」",
+    "url": "http://machine-vision-inspection.com/center/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンビジョン・検査装置.com | お問合せ東京マシンヴィジョンシステム-お問合せマシンビジョン・検査装置.com | 失敗しない検査装置メーカーの選び方Contact - 株式会社マシンビジョンシステムお問合せ | マシンビジョンの株式会社ANY（画像処理・検査・ディープ...お問い合わせ | AIC-VISION Corporationマシンビジョン・検査装置.com | テクニカルセンター — この度は、「マシンビジョン・検査装置.com」のホームページにご訪問いただき誠にありがとうございます。 検査装置、テクニカルセンター等に関するお問い合わせは、下記のフォームにご記入の上、送信して下さい。 操作方法や不具合など導入後のお問い合わせはこちら 至急の方はお電話から 受付時間：9:00〜17:30 土日祝・当社休業日を除く 外観検査・画像処理（マシンビジョン）＋検査装置（エンジニアリ",
+    "url": "https://machine-vision-inspection-com.secure-web.jp/secure/cgi-bin/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京マシンヴィジョンシステム-お問合せマシンビジョン・検査装置.com | 失敗しない検査装置メーカーの選び方Contact - 株式会社マシンビジョンシステムお問合せ | マシンビジョンの株式会社ANY（画像処理・検査・ディープ...お問い合わせ | AIC-VISION Corporationマシンビジョン・検査装置.com | テクニカルセンター — 操作方法や不具合など導入後のお問い合わせはこちら 至急の方はお電話から 受付時間：9:00〜17:30 土日祝・当社休業日を除く 外観検査・画像処理（マシンビジョン）＋検査装置（エンジニアリング）に関する問題解決ののことなら「マシンビジョン ... 下記に必要事項を入力の上、送信してください。 会社・団体名 氏名 電話番号 メールアドレス お … \"Contact\" の続きを読む 画像検査装置の 開発・製作 光学 + 照明 ソフトウェア",
+    "url": "https://tokyomvs.com/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.machine-vision-inspection.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/item/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/item/case5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/item/case6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/item/case7.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/device03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/device04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/device02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/device05.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.machine-vision-inspection.com/device/img/device01_layout1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/img/device03/device03_image.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/img/device02/device02_layout1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/img/device02/device02_layout2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.machine-vision-inspection.com/device/img/device05/device05_image.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2033557/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2033557/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://machine-vision-inspection.com/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyomvs.com/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2033557/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machine-vision-inspection-com.secure-web.jp/secure/cgi-bin/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyomvs.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マシンビジョン・検査装置.com 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.machine-vision-inspection.com/",
+    "https://mono.ipros.com/company/detail/2033557/catalog/",
+    "https://mono.ipros.com/company/detail/2033557/category/",
+    "https://mass.co.jp/products/azvision/",
+    "http://machine-vision-inspection.com/device/",
+    "https://deyivision.com/ja/products/",
+    "https://tokyomvs.com/visual-inspection-solution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マシンビジョン・検査装置.com 会社概要 事業内容",
+   "results": [
+    "http://machine-vision-inspection.com/company/index.html",
+    "https://tokyomvs.com/profile/",
+    "https://mono.ipros.com/company/detail/2033557/",
+    "https://mvs-co.jp/company-info/",
+    "http://machine-vision-inspection.com/center/",
+    "https://www.any-si.co.jp/company/",
+    "https://tokyomvs.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マシンビジョン・検査装置.com お問い合わせ メール",
+   "results": [
+    "https://machine-vision-inspection-com.secure-web.jp/secure/cgi-bin/index.html",
+    "https://tokyomvs.com/contact/",
+    "http://www.machine-vision-inspection.com/",
+    "https://mvs-co.jp/contact/",
+    "https://www.any-si.co.jp/inquiry/index.html",
+    "http://aic-vision.com/inquiry/",
+    "http://machine-vision-inspection.com/center/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com マシンビジョン・検査装置.com",
+   "results": [
+    "https://note.com/yhresearch_news/n/n20f931ae7e70",
+    "https://note.com/tatsuya_sabato/n/n1b29be7e43b5",
+    "https://note.com/qy_research/n/n02e6edad807e",
+    "https://note.com/asukuro/m/m9ff9d288f5ab",
+    "https://note.com/tatsuya_sabato/n/n5dc69729ba1c",
+    "https://note.com/neo_tech_world/n/n1848a626b8c5",
+    "https://note.com/qy_research/n/n2d993e6c7ec5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マシンビジョン・検査装置.com",
+   "results": [
+    "https://x.com/comoss_jp",
+    "https://x.com/cisofficial1978",
+    "https://x.com/sincevisionjp",
+    "https://x.com/minigentrade/status/2122540375080398910",
+    "https://x.com/cisofficial1978/status/2106927355516330338",
+    "https://x.com/tradetool1/status/2026787021465989120",
+    "https://x.com/TamronJP/status/2125903651898343889"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com マシンビジョン・検査装置.com",
+   "results": [
+    "https://jp.linkedin.com/pulse/step-by-step-guide-setting-up-machine-upobc?tl=ja",
+    "https://www.linkedin.com/company/tamron-co.-ltd.",
+    "https://admincenter.linkedin.com/",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://www.linkedin.com/company/linxcorp",
+    "https://jp.linkedin.com/pulse/ultimate-guide-machine-vision-inspection-da4lc?tl=ja",
+    "https://pe.linkedin.com/posts/maxell_ai画像処理製造現場での外観検査を自動化ixam-vision-series-activity-7206490078238449664-DOR9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com マシンビジョン・検査装置.com",
+   "results": [
+    "https://www.facebook.com/wvision0316/",
+    "https://www.facebook.com/wvision0316/posts/hpをリニューアルしました/739952346407588/",
+    "https://www.facebook.com/tslabs1/",
+    "https://www.facebook.com/NikonGroupjp/",
+    "https://www.facebook.com/マシンビジョンライティング株式会社-Machine-Vision-Lighting-Inc-633678666777883/",
+    "https://www.facebook.com/p/Forest-Vision-LED-Vision-100064550688118/",
+    "https://www.facebook.com/NikonGroupjp/photos/リリース-ニコンは1台で広角と拡大の同時撮影が可能なマシンビジョンカメラデュアルビジョンカメラを2027年1月に発売します広角視野内の任意位置を光学的に拡大し最/1450324617190316/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マシンビジョン・検査装置.com note 社長",
+   "results": [
+    "http://www.machine-vision-inspection.com/",
+    "http://www.machine-vision-inspection.com/device/index.html",
+    "https://tokyomvs.com/profile/",
+    "https://note.com/mystar_group/n/n4a5fee84afb4",
+    "https://www.ccs-inc.co.jp/ecsuites/uploads/news/1/20261130090025363.pdf",
+    "https://tdnet-pdf.kabutan.jp/20261130/140120261130588220.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000016.000158112.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マシンビジョン・検査装置.com X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マシンビジョン",
+    "http://www.machine-vision-inspection.com/",
+    "http://machine-vision-inspection.com/center/",
+    "https://u-fmnet.jp/food-factory-ai-visual-inspection-guide/",
+    "https://www.global-data.jp/agricultural-machine-vision-inspection-equipment-yhr26jne3636/",
+    "https://www.wvision.co.jp/",
+    "https://nulmil.net/machine-vision/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像5件／外部7頁・検索9回）"
+ }
+}

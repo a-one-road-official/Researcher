@@ -1,0 +1,697 @@
+{
+ "name": "有限会社早川製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:03:33.962772+00:00",
+ "official_url": "http://hayakawass.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は最新の設備を導入し、高い品質の製品を量産するための体制を整えています",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連、通信機器関連、航空宇宙関係、医療・医薬関連、食品関連、化粧品関連、大学研究関連など、様々な業界のお客様からご要望いただく精密部品の加工を得意としており、豊富な経験と高度な技術力を活かすことで、お客様に最適な製品を提供しています",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "​今後もお客様の期待に応えるため、より高いクオリティの製品を製造できるよう全力を尽くします",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ギガ帯域の光通信用筐体は時代の背景により小型化が進んでおり、製品化前段階では型をおこすのではなく、機械加工によるモックアップ製作に携わってきました",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "製品部品からサブユニット製作まで社内で取り込んでおります",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "普段より馴染みある製品の製造ライン部品を手がけられると楽しいものです",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット用部品、展示用製品等",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験と高い技術でお客様に最適な製品を提供しています",
+    "url": "https://www.hayakawass.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ時の社内状況や材料在庫、加工内容や処理内容によって異なりますが製品によってはその日のうちに納品できる場合もあります",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接加工や精密板金製品、ウレタンゴムの焼付～ゴム加工、1個だけのバネ製品などを一括してお願いしたいのですができますか？",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の製品の使用目的などによりどのような加工が適してるか判断し、コスト面はもちろん製品の強度や完成品の外見、使用目的に合わせご提案させていただけます",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に関する全てのことをお客様のお手元に届くまで、責任をもって対応させていただきます",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のご要望にあった仕上げ処理を製品使用上やコスト面を含めてご提案させていただくことが可能です",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "まずはお客様が作りたい製品の図面や構想をいただければ、すぐにご検討させていただきます",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "「当社の主力製品であるガスコックや自動車部品は私たちの生活に欠かせないもので、やりがいを感じられます！」と話す若手社員の加藤さん（写真右）と藤田さん",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、品質管理業務で仕事をするうえで必要な経験として、素材や製品などの知識を身につけるため、工場で加工作業を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私は開発技術課で、既存製品の設計変更やお客様のご要望を満たす新規製品の設計を担当しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "それでも、入社後の約３ヵ月間の手厚い研修で、ガスコックの製品や構成部品、構造などについて学びながら、CADの基本操作も覚えることができたため、研修後はスムーズに設計業務を進めることができました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後の目標としては、自分一人で新規製品の設計ができるようになりたいですね",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務用ガスコンロに使われるガスコックは当社の主力製品の1つ",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちはお客様の立場に立った製品の品質保証・供給・提案に徹します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様にとって満足して頂ける製品品質とは何か、を常に考え行動します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様の必要とされる製品をまごごろ込めてつくり、送り出します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様のニーズや困りごとに耳を傾け新たな製品や問題解決の提案をします",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体関連、通信機器関連、航空宇宙関係、医療・医薬関連、食品関連、化粧品関連、大学研究関連など、様々な業界のお客様からご要望いただく精密部品の加工を得意としており、豊富な経験と高度な技術力を活かすことで、お客様に最適な製品を提供しています",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の得意とする、半導体関連、通信機器関連、航空宇宙関係、医療・医薬関連、食品関連、化粧品関連、大学研究関連などの制作事例をご紹介しています",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化粧品製造装置、製造関連治具",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "医療装置部品、医薬品関連治具",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器筐体、プロセス評価治具等",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "製造装置部品、製造関連治具",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット用部品、展示用製品等",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置用ウエハーステージ／A6061",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "5軸マシニングセンター・NC旋盤などを導入し 半導体関連分野に本格参入",
+    "url": "https://www.hayakawass.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "お客様は、半導体、通信機器、航空宇宙、医療・医薬など幅広く",
+    "url": "https://www.hayakawass.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "特に先端産業と言われる半導体関連の仕事が多く、",
+    "url": "https://www.hayakawass.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "文理不問 文系 理系 Uターン Jターン 大学院 大学 短大 高専 専門学校 東海 静岡県 袋井市 袋井駅 愛野駅 遠州 静岡県西部 初期配属確約 技術職 生産技術 事務職 営業 生産管理 マイナビ 検討リスト 職場見学 会社説明会 採用選考会 スピード選考 夏採用 秋採用 内々定まで最短2週間 製造業 モノづくり 部品メーカー 業務用 厨房機器 飲食店 レストラン 食堂 居酒屋 ホテル 旅館 学校 病院 給食センター ガス 社会インフラ 建設重機 農業機械 小型船 自動車 トラック エンジン部品 排ガス部品 暖房機器 防災用品 住宅インテリア ニッチ 法人向け 安定 品質 技術 環境 健康 家庭 プライベート ワークライフバランス 両立 福利厚生 社員親睦会 企業型確定拠出年金 資格取得支援制度 夜間勤務なし 完全週休二日 …など",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "創業60年超の部品メーカーとして、業務用ガスコンロ向けのガスコックや建設重機などのエンジン向けの油圧配管部品、自動車エンジン向けの排ガス系部品などを手がけている",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「当社の主力製品であるガスコックや自動車部品は私たちの生活に欠かせないもので、やりがいを感じられます！」と話す若手社員の加藤さん（写真右）と藤田さん",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "前職が自動車関係の会社だったので、そのあたりが厳しくて…",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "他ガス機器メーカー様、自動車部品メーカー様",
+    "url": "https://hayakawaseisakusyo.co.jp/company/index02.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "DMG森精機様の主催する第15回切削加工ドリームコンテスト(2020年)の造形加工部門において、",
+    "url": "https://www.hayakawass.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "よくある質問 | (株)早川製作所｜単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D CAD/CAMなど",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "NC旋盤による円筒もの加工、マシニングやフライスによる角形状の加工、放電による複雑形状の加工、3D CAD/CAMを駆使した三次元形状の加工、研削を用いた精密加工…など、その他にも様々な技術・知識があります",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | (株)早川製作所｜単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D CAD/CAMなど",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "精密な加工技術を要されるこの分野では特に特殊技術を必要とされるケースが多く、ＳＵＳ、樹脂等の材質特性を熟知しているからこそ対応出来るものであります",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "主に各種・鉄、ステンレス、アルミ、樹脂、銅、その他様々な材質の加工ノウハウがございます",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "よくある質問 | (株)早川製作所｜単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D CAD/CAMなど",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "単品、小ロットを得意としておりますので１個からのご注文も御請けします",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | (株)早川製作所｜単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D CAD/CAMなど",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ時の社内状況や材料在庫、加工内容や処理内容によって異なりますが製品によってはその日のうちに納品できる場合もあります",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ガスコック・アルミダイキャスト切削加工は静岡県袋井市の早川製作所 | ガスコック・アルミダイキャスト切削加工は静岡県袋井市の株式会社早川製作所",
+    "url": "https://hayakawaseisakusyo.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | (株)早川製作所｜単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D CAD/CAMなど",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "早川製作所へのお問い合わせは、お電話または下記メールフォームよりお寄せください",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "内容を確認後、メールにてお返事させていただききます",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールの確認作業に時間を要する場合がございます",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お急ぎの方はお電話でのお問い合わせをおすすめいたします",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "よくある質問 | (株) 早川製作所 ｜単品･ 小ロット 加工 — よくある質問 | (株) 早川製作所 ｜単品･ 小ロット 加工 hayakawa-mfg.jp https://hayakawa-mfg.jp > faq",
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 早川製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 早川製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp233525 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ガスコック・アルミダイキャスト切削加工は静岡県袋井市の ... — ガスコック・アルミダイキャスト切削加工は静岡県袋井市の ... 株式会社早川製作所 https://hayakawaseisakusyo.co.jp > company > index02",
+    "url": "https://hayakawaseisakusyo.co.jp/company/index02.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 早川製作所 — 事業内容 - 早川製作所 早川製作所 https://www.hayakawass.jp > 製品紹介",
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社早川製作所 事業 紹介 - イプロス — 株式 会社早川製作所 事業 紹介 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 基板設計・製造",
+    "url": "https://mono.ipros.com/product/detail/2000303763/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機械部品・各種機械部品(株式 会社早川製作所 さん)の詳細 ... — 精密機械部品・各種機械部品(株式 会社早川製作所 さん)の詳細 ... しんきんコネクト https://shinkin-connect.jp > search2",
+    "url": "https://shinkin-connect.jp/search2/?mode=disp&key=7627",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 早川製作所 — お問い合わせ - 早川製作所 早川製作所 https://www.hayakawass.jp > お問い合わせ",
+    "url": "https://www.hayakawass.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ガスコック・アルミダイキャスト切削加工は ... — お問い合わせ | ガスコック・アルミダイキャスト切削加工は ... 株式会社早川製作所 https://hayakawaseisakusyo.co.jp > inquiry",
+    "url": "https://hayakawaseisakusyo.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | (株) 早川製作所 ｜単品・小ロット加工｜旋盤 ... — お問い合わせ | (株) 早川製作所 ｜単品・小ロット加工｜旋盤 ... hayakawa-mfg.jp https://hayakawa-mfg.jp > contact",
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "車両検修用設備機械メーカー 早川製作所 埼玉県川口市 — 車両検修用設備機械メーカー 早川製作所 埼玉県川口市 hayakawa-ss.jp http://www.hayakawa-ss.jp > ...",
+    "url": "http://www.hayakawa-ss.jp/06.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(有) 早川製作所 (@hayakawa_ss) / X (有) 早川製作所 (@hayakawa_ss) / X X https://x.com > hayakawa_ss",
+    "url": "https://x.com/hayakawa_ss",
+    "pass": 3
+   },
+   {
+    "quote": "# 早川製作所 - Search / X # 早川製作所 - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80?src=hashtag_click",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社 早川製作所 ガスコッ君 (@hayakawagas) / X 【公式】株式会社 早川製作所 ガスコッ君 (@hayakawagas) / X X https://x.com > hayakawagas",
+    "url": "https://x.com/hayakawagas",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社 早川製作所 ガスコッ君 on X - @hayakawagas 【公式】株式会社 早川製作所 ガスコッ君 on X - @hayakawagas X https://x.com > @hayakawagas",
+    "url": "https://x.com/hayakawagas/status/2046000896966902059",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "早川製作所 | Kawasaki-shi Kanagawa - Facebook 早川製作所 | Kawasaki-shi Kanagawa - Facebook Facebook https://www.facebook.com > hayakawass.hayakawa",
+    "url": "https://www.facebook.com/hayakawass.hayakawa/",
+    "pass": 3
+   },
+   {
+    "quote": "早川製作所 - Facebook 早川製作所 - Facebook Facebook https://www.facebook.com > hayakawass.hayakawa > posts",
+    "url": "https://www.facebook.com/hayakawass.hayakawa/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%BC%8A%E8%97%A4%E3%81%A7%E3%81%99%E9%AB%98%E6%B4%A5%E5%8C%BA%E3%81%AE%E5%A4%A9%E6%B0%97%E3%81%AF%E6%99%B4%E3%82%8C%EF%B8%8F%E3%82%81%E3%81%9F%E3%82%81%E3%81%9F%E3%81%AB%E6%9A%91%E3%81%84%E3%81%A7%E3%81%99%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E3%81%8C%E6%AF%8E%E6%9C%9D%E5%9C%B0%E5%85%83%E3%81%AE%E5%A4%A9%E6%B0%97%E3%82%92%E8%A8%80%E3%81%84%E3%81%82%E3%81%86-%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E5%A4%8F%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E7%A5%AD%E3%82%8A-%E5%B0%91%E3%81%97%E5%89%8D%E3%81%AE%E4%BA%8B%E3%81%A7%E3%81%99%E3%81%8C%E6%97%A9%E5%B7%9D%E8%A3%BD/240167707914457/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hayakawass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-mfg.jp/faq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawaseisakusyo.co.jp/company/index02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hayakawass.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawaseisakusyo.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hayakawa-mfg.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hayakawa_ss",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80?src=hashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hayakawagas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hayakawagas/status/2046000896966902059",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hayakawass.hayakawa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hayakawass.hayakawa/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%BC%8A%E8%97%A4%E3%81%A7%E3%81%99%E9%AB%98%E6%B4%A5%E5%8C%BA%E3%81%AE%E5%A4%A9%E6%B0%97%E3%81%AF%E6%99%B4%E3%82%8C%EF%B8%8F%E3%82%81%E3%81%9F%E3%82%81%E3%81%9F%E3%81%AB%E6%9A%91%E3%81%84%E3%81%A7%E3%81%99%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E3%81%8C%E6%AF%8E%E6%9C%9D%E5%9C%B0%E5%85%83%E3%81%AE%E5%A4%A9%E6%B0%97%E3%82%92%E8%A8%80%E3%81%84%E3%81%82%E3%81%86-%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E5%A4%8F%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E7%A5%AD%E3%82%8A-%E5%B0%91%E3%81%97%E5%89%8D%E3%81%AE%E4%BA%8B%E3%81%A7%E3%81%99%E3%81%8C%E6%97%A9%E5%B7%9D%E8%A3%BD/240167707914457/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hayakawa_ss",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "早川製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://hayakawa-mfg.jp/faq/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://shinko56.com/plastic.html",
+    "https://hayakawaseisakusyo.co.jp/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://hayakawa-mfg.jp/advantage/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "早川製作所 会社概要 事業内容",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp233525/outline.html",
+    "https://hayakawaseisakusyo.co.jp/company/index02.html",
+    "https://www.hayakawass.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B",
+    "https://mono.ipros.com/product/detail/2000303763/",
+    "https://shinkin-connect.jp/search2/?mode=disp&key=7627",
+    "https://kawasaki-sanshinkaikan.jp/sangyo/genki/2019-hayakawass/",
+    "https://job.mynavi.jp/28/pc/search/corp233525/outline.html",
+    "https://www.hayakawa-emfg.com/company",
+    "https://salesnow.jp/db/companies/jcbvnsjn16n3vchxd",
+    "https://www.hayakawass.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "早川製作所 お問い合わせ メール",
+   "results": [
+    "https://www.hayakawass.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "https://hayakawaseisakusyo.co.jp/inquiry/",
+    "https://hayakawa-mfg.jp/contact/",
+    "https://hayakawa-gishi.website/contact/",
+    "http://www.hayakawa-ss.jp/06.html",
+    "https://www.hayakawakigata1947.com/contact",
+    "https://www.hrc.co.jp/contactus/",
+    "https://www.machinemate.or.jp/machinemate/mm_office_detail.cgi?n_office=108",
+    "https://shinkin-connect.jp/search2/?mode=disp&key=7627",
+    "https://www.hayakawass.jp/お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 早川製作所",
+   "results": [
+    "https://note.com/yellowdali/n/n179c555181b8",
+    "https://note.com/yellowdali/n/n824e4dbaea8d",
+    "https://note.com/mhand_note/n/ned1309ea12b0",
+    "https://note.com/jdsc/n/naa1616839b81",
+    "https://note.com/hayakawashobo01/n/n512950b62035",
+    "https://note.com/yellowdali/n/nc814d651246b",
+    "https://note.com/prokitchen/n/n89526288c267",
+    "https://note.com/hacobell/n/n2556eb97569f",
+    "https://note.com/dear_yarrow8481/n/n4d77f5d878bf",
+    "https://biz.note.com/n/n1d04d56cd149"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 早川製作所",
+   "results": [
+    "https://x.com/hayakawa_ss",
+    "https://x.com/hashtag/%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80?src=hashtag_click",
+    "https://x.com/hayakawagas",
+    "https://x.com/hayakawagas/status/2046000896966902059",
+    "https://x.com/hayakawa_ss/status/2041791523818483813",
+    "https://x.com/hayakawa_ss/status/1972835383668031888",
+    "https://x.com/frontale_staff/status/1914578021568405897",
+    "https://x.com/hayakawa_ss/status/1944923942579528088",
+    "https://x.com/frontale_staff/status/1900105909940216329",
+    "https://x.com/hayakawa_ss/status/1920668368320750006"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 早川製作所",
+   "results": [
+    "https://jp.linkedin.com/in/hiroshi-hayakawa/ja",
+    "https://jp.linkedin.com/in/%E6%99%BA%E7%AB%A0-%E6%97%A9%E5%B7%9D-913524374",
+    "https://jp.linkedin.com/pub/dir/+/%E6%97%A9%E5%B7%9D/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Tomoaki/Hayakawa",
+    "https://jp.linkedin.com/in/%E5%BA%83%E4%B8%80-%E6%97%A9%E5%B7%9D-54286095",
+    "https://jp.linkedin.com/pub/dir/Seiji/Hayakawa/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/koheihy",
+    "https://www.linkedin.com/pub/dir/Tomomi/Hayakawa",
+    "https://jp.linkedin.com/pub/dir/%E3%81%B2%E3%82%8D/%E6%97%A9%E5%B7%9D/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/徳男-早川-006551a9"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 早川製作所",
+   "results": [
+    "https://www.facebook.com/hayakawass.hayakawa/",
+    "https://www.facebook.com/hayakawass.hayakawa/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%BC%8A%E8%97%A4%E3%81%A7%E3%81%99%E9%AB%98%E6%B4%A5%E5%8C%BA%E3%81%AE%E5%A4%A9%E6%B0%97%E3%81%AF%E6%99%B4%E3%82%8C%EF%B8%8F%E3%82%81%E3%81%9F%E3%82%81%E3%81%9F%E3%81%AB%E6%9A%91%E3%81%84%E3%81%A7%E3%81%99%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E3%81%8C%E6%AF%8E%E6%9C%9D%E5%9C%B0%E5%85%83%E3%81%AE%E5%A4%A9%E6%B0%97%E3%82%92%E8%A8%80%E3%81%84%E3%81%82%E3%81%86-%E4%BC%81%E6%A5%AD%E5%85%AC%E5%BC%8F%E5%A4%8F%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E7%A5%AD%E3%82%8A-%E5%B0%91%E3%81%97%E5%89%8D%E3%81%AE%E4%BA%8B%E3%81%A7%E3%81%99%E3%81%8C%E6%97%A9%E5%B7%9D%E8%A3%BD/240167707914457/",
+    "https://www.facebook.com/hayakawass.hayakawa/posts/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AF3k%E3%81%8D%E3%81%A4%E3%81%84%E6%B1%9A%E3%81%84%E5%8D%B1%E9%99%BA%E3%81%A8%E3%81%84%E3%81%86%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%92%E6%8C%81%E3%81%9F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%8C%E5%A4%9A%E3%81%84%E3%81%A8%E6%80%9D%E3%81%86%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E3%81%9D%E3%82%93%E3%81%AA%E3%81%93%E3%81%A8%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E6%97%A9%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AF%E8%87%AA%E5%88%86%E3%81%9F%E3%81%A1%E3%81%AE%E5%83%8D%E3%81%8F%E7%92%B0%E5%A2%83%E3%82%92%E5%B8%B8%E3%81%AB%E3%81%8D%E3%82%8C%E3%81%84%E3%81%AB%E3%81%97%E3%82%88%E3%81%86%E3%81%A8%E5%BF%83%E3%81%8C%E3%81%91%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/518179108613213/",
+    "https://www.facebook.com/hayakawakikou/?locale=ja_JP",
+    "https://www.facebook.com/kiyamaseisakusyo/posts/%E6%98%86%E8%99%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC-%E3%83%8A%E3%83%8A%E3%83%95%E3%82%B7-%E6%9C%A8%E5%B1%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E5%88%87%E5%89%8A-%E5%88%87%E5%89%8A%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7-%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5-%E6%98%86%E8%99%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC-%E5%8D%83%E8%91%89-%E6%9D%BE%E6%88%B8%E5%B8%82-%E6%9D%BE%E9%A3%9B%E5%8F%B0-%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-matsudo/1159003860952420/",
+    "https://www.facebook.com/kiyamaseisakusyo/videos/1978448302757134/",
+    "https://www.facebook.com/hayakawakikou/posts/%E4%B8%AD%E5%8F%A4%E6%A9%9F%E6%A2%B0%E3%81%AE%E6%AE%B5%E5%8F%96%E3%82%8A-%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%8C%E5%B8%B0%E3%81%A3%E3%81%A6%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%8C-%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E3%81%8C%E8%B6%B3%E3%82%8A%E3%81%9A%E8%A9%A6%E8%A1%8C%E9%8C%AF%E8%AA%A4-%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E5%88%83%E5%85%B7%E3%81%AE%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91%E3%81%AF%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%98%8E%E6%97%A5%E3%81%AF%E5%8A%A0%E5%B7%A5%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AE%E5%85%A5%E5%8A%9B%E3%81%A8%E5%88%83%E5%85%B7%E3%81%AE%E8%A3%9C/909097612591158/",
+    "https://www.facebook.com/yamadaseiki.co.jp/posts/%E3%83%A4%E3%83%9E%E3%83%80%E7%B2%BE%E6%A9%9F/749170423746430/",
+    "https://www.facebook.com/megumi.yamazaki.3762/",
+    "https://www.facebook.com/ishiiseikou/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%95%E3%82%A7%E3%82%A22026%E6%9C%AC%E6%97%A52%E6%97%A5%E7%9B%AE%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BC%9A%E6%9C%9F10%E6%9C%8814%E6%97%A516%E6%97%A510001700-%E6%9C%80%E7%B5%82%E6%97%A5%E3%81%AF1600%E3%81%BE%E3%81%A7%E4%BC%9A%E5%A0%B4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A1%E3%83%83%E3%82%BB%E7%A6%8F%E5%B2%A1-a%E9%A4%A8-/1616012903663179/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "早川製作所 note 社長",
+   "results": [
+    "https://note.com/peishin",
+    "https://note.com/hykwindustry/n/n1b32e1c9754f",
+    "https://www.nikkei.com/article/DGXZQOUD100MV0Q5A310C2000000/",
+    "https://kawasaki-sanshinkaikan.jp/sangyo/genki/2019-hayakawass/",
+    "https://note.com/reihaya",
+    "https://syukatsu-kaigi.jp/companies/137660/word_mouths",
+    "https://www.instagram.com/p/DEw-JBDTsb-/",
+    "https://note.com/peishin/n/n6cc4c1de6389",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hayakawass.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "早川製作所 X 投稿",
+   "results": [
+    "https://x.com/hayakawa_ss",
+    "https://www.hayakawass.jp/",
+    "https://www.instagram.com/reel/DLykQNJiCQV/",
+    "https://hayakawaseisakusyo.co.jp/",
+    "https://www.instagram.com/hayakawass2277/",
+    "https://hayakawa-mfg.jp/faq/",
+    "https://kawasaki-sanshinkaikan.jp/sangyo/genki/2019-hayakawass/",
+    "https://syukatsu-kaigi.jp/companies/137660/word_mouths",
+    "https://x.com/hashtag/早川製作所",
+    "https://x.twstalker.com/hayakawa_ss"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部16頁・検索9回）"
+ }
+}

@@ -1,0 +1,974 @@
+{
+ "name": "株式会社コイワイ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:07:28.186862+00:00",
+ "official_url": "http://www.tc-koiwai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "機械加工事業（青木製作所",
+    "value": "関係会社）",
+    "url": "https://www.tc-koiwai.co.jp/business-content/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "○本社 鋳物づくりに関わる以下の各種業務 技術職:モデリング 3D-CADデータの作成（鋳造知識を要します） 品質管理職:検査 試作工程、量産製品の検査、品質管理 ○宮城工場 金型鋳造による高品質鋳物製造に関わる品質管理及び設備保全 生産技術職:品質管理 量産工程の品質管理 生産技術職:設備保全 各生産設備の保全、効率化、生産性向上に資する設備改良",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "試作・量産鋳物製品の製造販売",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "試作鋳物、量産鋳物の製造販売",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　小岩井 豊己",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "小岩井　豊己",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "110名",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "150人",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社 所在地",
+    "value": "〒256-0804　神奈川県小田原市羽根尾 244番地6 TEL. 0465-44-2015　FAX. 0465-44-2025 敷地面積：14,000 平方メートル 建造面積：3,400 平方メートル",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "label": "宮城工場 所在地",
+    "value": "〒989-1224　宮城県柴田郡大河原町金ケ瀬宇川根69番地1 TEL. 0224-51-5370　FAX. 0224-51-5371 敷地面積：16,000 平方メートル 建造面積：3,600 平方メートル 宮城工場特設サイト https://koiwai-miyagi.jimdofree.com/ </td></tr></tbody></table></figure>",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "256-0804神奈川県小田原市羽根尾２４４番地６",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "label": "本社以外の事業所",
+    "value": "宮城工場　宮城県柴田郡大河原町",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社青木製作所　、　日本積層造形株式会社",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "Arcam A2X 電子ビーム積層装置*",
+    "url": "https://www.tc-koiwai.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "Arcam Q20 電子ビーム積層装置*",
+    "url": "https://www.tc-koiwai.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ砂型積層",
+    "url": "https://www.tc-koiwai.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dプリンタ金属粉末積層",
+    "url": "https://www.tc-koiwai.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを用いた世界最先端のものづくり",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタをフル活用した試作・量産鋳物製造、",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金属粉末積層3Dプリンタを用いて、金属部品の製造行っています",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "AM技術はまだ発展途上ですが、航空宇宙・医療分野を始めとした各分野で将来性を非常に期待されています",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.jampt.jp/",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "quote": "小田原工場は、2007年3D積層砂型工法、2012年3D金属粉末積層工法いずれも国内初のサービスビューローを開設いたしました",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "CAE鋳造解析＋3Dプリンタ砂型鋳造＋熱処理技術による",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "世界最速の砂型用大型3Dプリンタ技術を活用し、",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "1ヶ～よりご要望に応じて、木型・3Dプリンタ積層砂型工法にてお応えします",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社青木製作所 、 日本積層造形株式会社",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【小田原・製造】 車通勤可/3Dプリンタを用いた世界最先端の技術 その他生産技術(機械/電気/電子製品専門職)",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 【小田原・製造】★車通勤可/3Dプリンタを用いた世界最先端の技術 仕事の内容 製造職は3D砂型プリンターによる造型や鋳型組立、鋳込み、型ばらし、 切断・仕上げなど鋳物製造工程を担当します",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "募集職種 【小田原・製造】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物*車通勤 機械品質保証",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物＊車通勤 仕事の内容 ■顧客からご依頼いただいた試作用鋳物の検査 ■鋳物素材検査(機械加工前)と、機械加工品検査(出荷前の最終確認)がメインの業務となります",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "＊＊検査内容は以下の通り＊＊ 【鋳物素材】■試鋳品検査:外観検査、外観寸法検査、内部鋳巣検査、内部寸法検査■外観検査:ATOS三次元デジタイザー、外観寸法検査でノギス使用■内部検査:切断し、図面寸法確認、OHPを用いた実寸計測、輪郭計測、CT検査、カラーチェック（浸透探傷試験：PT） 【機械加工品】■検査データーのチェック、外観検査(目視キズ、打痕、鋳巣確認等)、CT検査■書類、報告資料の生成（素材寸法証明等） 募集職種 小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物＊車通勤",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【小田原・営業】 車通勤可/3Dプリンタを用いた世界最先端の技術 鉄鋼/非鉄金属/金属製品法人営業",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 【小田原・営業】★車通勤可/3Dプリンタを用いた世界最先端の技術 仕事の内容 当社の営業業務全般をご担当いただきます",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・鋳物製品の受注販売活動全般 ・外注メーカー管理、及び折衝 ・新規分野への参入および新規外注メーカーの発掘 【採用背景】 ・営業部組織体制強化 募集職種 【小田原・営業】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【小田原・生産技術】 車通勤可/3Dプリンタを用いた世界最先端の技術 その他生産技術(機械/電気/電子製品専門職)",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術 仕事の内容 鋳造解析を活用した方案設計・データ収集・製品製作の改善活動をご担当いただきます",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・鋳造解析を活用した試作鋳物、量産鋳物製品の品質管理 ・金属の材質成分や金属組織の特性試験 ・不良原因の把握や究明を行う他、実験、検査にて取得したデータを纏め品質向上の追求 ・鋳造に関する研究 募集職種 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・量産鋳物・金属粉末積層部品の製造販売を手掛ける",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタでの試作製造による工数削減に業界先駆けで取り組むなど、DXにつながる挑戦を積極的に行う",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ活用など先進的な取り組みへの積極的な投資を進める",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "職人の世界である鋳造業において、基本を忠実に堅持しながら新たな技術を柔軟に取り入れることで業容を拡大してきた、試作・量産鋳物・金属粉末積層部品の製造販売を手掛ける株式会社コイワイ",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "なかでも鋳物事業では、業界に先駆けて3Dプリンタによる試作の鋳物製造に取り組み、従来必要とされてきた木型（きがた）制作プロセスを一気に省略し、工程を大幅に削減するなど、今日のDXにつながる革新的な挑戦を積極的に行っている",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "そこに、試作品を造形する3Dプリンタをいち早く自社の事業に取り込むなど、デジタルデータを活用した先進的な取り組みを進めてきた同社が参画することになったという",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "試作工程、量産製品の検査、品質管理",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外、様々なメーカーのお客様よりご依頼いただいた難易度の高い製品をいかに短納期で安く納入出来るか？お客様の期待を超えた「ものづくり」を使命としています",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫生産により、製品の品質を一定に保つことができます",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の生産効率を改善することで、生産コストの削減が可能になります",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫生産により、製品の納期を短縮することができます",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には、解析の合わせ込みのためのパラメータ取得、ソフト開発している日立産業制御ソリューションズとの共同研究・社外発表・講演、解析結果を用いて製品の検証と製造とのコミュニケーションを重ねており、鋳造シミュレーションの特徴を把握し、最大限に活用できるノウハウを持っています",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期・高品質・高精度な加工完成製品を納入",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "【小田原・製造】 車通勤可/3Dプリンタを用いた世界最先端の技術 その他生産技術(機械/電気/電子製品専門職)",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【小田原・営業】 車通勤可/3Dプリンタを用いた世界最先端の技術 鉄鋼/非鉄金属/金属製品法人営業",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客のうち10社程度を現場研修を交えながら製品知識を習得しお任せする予定です",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・鋳物製品の受注販売活動全般 ・外注メーカー管理、及び折衝 ・新規分野への参入および新規外注メーカーの発掘 【採用背景】 ・営業部組織体制強化 募集職種 【小田原・営業】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【小田原・生産技術】 車通勤可/3Dプリンタを用いた世界最先端の技術 その他生産技術(機械/電気/電子製品専門職)",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術 仕事の内容 鋳造解析を活用した方案設計・データ収集・製品製作の改善活動をご担当いただきます",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "その他、製品不良発生時の原因究明と対策立案、製造現場への指導やアドバイスを通して製品の安定供給を図る業務です",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・鋳造解析を活用した試作鋳物、量産鋳物製品の品質管理 ・金属の材質成分や金属組織の特性試験 ・不良原因の把握や究明を行う他、実験、検査にて取得したデータを纏め品質向上の追求 ・鋳造に関する研究 募集職種 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3Dプリンタをフル活用した試作・量産鋳物製造、",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作工程、量産製品の検査、品質管理",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客ニーズを把握し、試作・量産部門の生産計画・日程管理・在庫管理を行っており、営業・製造・品証との連携を蜜に取り、ものづくりのコントロールセンターの役割をしております",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・研究用開発部品の製造、販売拠点の本社小田原工場",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "40年にわたり蓄積した鋳造技術と三次元（3D）プリンタ技術を融合させた試作・研究用開発部品の製造、販売拠点です",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "2004年開設、金型鋳造工法による鋳物製造、試作事業と連携し、短期間で量産鋳物の製造をいたします",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "試作鋳物事業・量産鋳物事業 | 株式会社コイワイ",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で量産品のQCD向上のためのご提案",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据えた試作検討・評価を行い、スムーズな量産立ち上げを実現",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型鋳造工法による鋳物製造、試作事業と連携し、",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "国内初の大型金属プリンタはじめ、連続溶解炉、多品種少量生産用金型機、仕上げロボット等、",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "試作鋳物、量産鋳物の製造販売",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物*車通勤 機械品質保証",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 株式会社コイワイ 求人名 小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物＊車通勤 仕事の内容 ■顧客からご依頼いただいた試作用鋳物の検査 ■鋳物素材検査(機械加工前)と、機械加工品検査(出荷前の最終確認)がメインの業務となります",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "＊＊検査内容は以下の通り＊＊ 【鋳物素材】■試鋳品検査:外観検査、外観寸法検査、内部鋳巣検査、内部寸法検査■外観検査:ATOS三次元デジタイザー、外観寸法検査でノギス使用■内部検査:切断し、図面寸法確認、OHPを用いた実寸計測、輪郭計測、CT検査、カラーチェック（浸透探傷試験：PT） 【機械加工品】■検査データーのチェック、外観検査(目視キズ、打痕、鋳巣確認等)、CT検査■書類、報告資料の生成（素材寸法証明等） 募集職種 小田原【検査/品質保証】3Dプリンタを用いた世界最先端の試作用鋳物＊車通勤",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務詳細】 ・鋳造解析を活用した試作鋳物、量産鋳物製品の品質管理 ・金属の材質成分や金属組織の特性試験 ・不良原因の把握や究明を行う他、実験、検査にて取得したデータを纏め品質向上の追求 ・鋳造に関する研究 募集職種 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・量産鋳物・金属粉末積層部品の製造販売を手掛ける",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "試作や研究開発用、量産の鋳物事業や機械加工事業を展開",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタでの試作製造による工数削減に業界先駆けで取り組むなど、DXにつながる挑戦を積極的に行う",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "累計1万点超えの試作時3Dデータから類似検索できるシステムを構築",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "職人の世界である鋳造業において、基本を忠実に堅持しながら新たな技術を柔軟に取り入れることで業容を拡大してきた、試作・量産鋳物・金属粉末積層部品の製造販売を手掛ける株式会社コイワイ",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "起業当初は試作品や研究開発用の一品ものの鋳物を中心に事業を展開し、今では量産の鋳物分野や資本出資による機械加工も含めた事業を展開している",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "なかでも鋳物事業では、業界に先駆けて3Dプリンタによる試作の鋳物製造に取り組み、従来必要とされてきた木型（きがた）制作プロセスを一気に省略し、工程を大幅に削減するなど、今日のDXにつながる革新的な挑戦を積極的に行っている",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "そんな同社が手掛ける試作事業においては、コロナ禍以前は毎月40～50点ほどのアイテムを試作品として作り上げてきた経緯があり、引き合いベースではその倍の規模を誇る相談が寄せられていたという",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "試作については、1個の場合もあれば100個の場合もあるなど、お客さまの案件によって大きく変動します",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "納期についても一週間という短納期もあれば、機械加工も含めて数か月規模でお納めするものなど、量産とは異なるアプローチで多くの試作品を手掛けてきました",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "そこに、試作品を造形する3Dプリンタをいち早く自社の事業に取り込むなど、デジタルデータを活用した先進的な取り組みを進めてきた同社が参画することになったという",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "そこでプロジェクトへの参加を決断した小岩井氏が最初に取り組んだのが、顧客接点の入り口となる試作事業における見積業務の効率化だった",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "特に量産に入る前の試作を手掛ける試作事業では、顧客からの要求が千差万別で、見積を作成する際にもこれまでの知見や過去の実績などを踏まえながら、見積金額を算出することが求められてくる",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "通常は、試作に必要な型の点数や鋳造するための方案、製作期間などを加味して見積を提出しますが、ベテランであれば過去の実績からおおよその金額をはじき出すことができます",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、過去の試作品実績のなかから一番形状が似ている類似品の3Dデータを探し出し、その見積を参考にしながら金額を想定する運用を行ってきました",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型鋳造による高品質鋳物製造に関わる品質管理及び設備保全",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータを基に砂型用、積層砂型用、量産金型用の各データを作成しています",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "AM技術はまだ発展途上ですが、航空宇宙・医療分野を始めとした各分野で将来性を非常に期待されています",
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 9001／エコステージ／医療機器製造業許可（医療機器一般）",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 1
+   },
+   {
+    "quote": "2004年開設、金型鋳造工法による鋳物製造、試作事業と連携し、短期間で量産鋳物の製造をいたします",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "特に金型と砂型を組み合わせた二重構造管など複雑な構造の鋳物部品を得意としております",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "船舶エンジン用、インテークマニホルド、エキゾーストマニホルド、マフラー他、車両用ターボチャージャー、スーパーチャージャー、医療機械用鋳物その他の製造",
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "pass": 1
+   },
+   {
+    "quote": "金型鋳造工法による鋳物製造、試作事業と連携し、",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "国内初の大型金属プリンタはじめ、連続溶解炉、多品種少量生産用金型機、仕上げロボット等、",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造方案解析／金型設計・製作／シェル中子焼成／試鋳造／品質確認／本生産鋳造／熱処理／含侵処理",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "同社と取引のある顧客は、先代の創業者が自動車業界に在籍していたこともあり、現在も自動車やその部品を取り扱うメーカーが中心だが、近年は建設機械やロボット、医療機械などさまざまな業界へ販路拡大を図っている",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ・鋳鉄・ダクタイル・鋳鋼・ステンレス等各種材質対応",
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "pass": 1
+   },
+   {
+    "quote": "【業務詳細】 ・鋳造解析を活用した試作鋳物、量産鋳物製品の品質管理 ・金属の材質成分や金属組織の特性試験 ・不良原因の把握や究明を行う他、実験、検査にて取得したデータを纏め品質向上の追求 ・鋳造に関する研究 募集職種 【小田原・生産技術】★車通勤可/3Dプリンタを用いた世界最先端の技術",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 株式会社 コイワイ — 会社概要 | 株式会社 コイワイ 株式会社コイワイ https://www.tc-koiwai.co.jp > corporate-information",
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社コイワイ の中途採用・転職・求人 情報 — 株式 会社コイワイ の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/d6487/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社コイワイ 様事例：高度な3Dデータ類似検索 ... - マクニカ — 株式 会社コイワイ 様事例：高度な3Dデータ類似検索 ... - マクニカ 株式会社マクニカ https://www.macnica.co.jp > ... > AI事業 > 導入事例",
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社コイワイ 会社 案内 | イプロスものづくり — 株式 会社コイワイ 会社 案内 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 加工機械 > 鋳造機械",
+    "url": "https://mono.ipros.com/product/detail/2000527567/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社コイワイ | みやぎ移住・交流ガイド - 宮城県 — 株式 会社コイワイ | みやぎ移住・交流ガイド - 宮城県 みやぎ移住・交流ガイド https://miyagi-ijuguide.pref.miyagi.jp > company",
+    "url": "https://miyagi-ijuguide.pref.miyagi.jp/company/36746",
+    "pass": 3
+   },
+   {
+    "quote": "エクスプレスお見積もりのご依頼 | 株式会社 コイワイ — エクスプレスお見積もりのご依頼 | 株式会社 コイワイ 株式会社コイワイ https://www.tc-koiwai.co.jp > quotation",
+    "url": "https://www.tc-koiwai.co.jp/quotation/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X 株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X X https://x.com > tc_koiwai",
+    "url": "https://x.com/tc_koiwai",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X 株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X X https://x.com > @tc_koiwai",
+    "url": "https://x.com/tc_koiwai/status/2118157489103593887",
+    "pass": 3
+   },
+   {
+    "quote": "コイワイ ✏️skeb募集中 (@siri_niku) / X コイワイ ✏️skeb募集中 (@siri_niku) / X X https://x.com > siri_niku",
+    "url": "https://x.com/siri_niku",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X 株式会社 コイワイ \"型にはまらない鋳物屋 (IMONOYA)\" - X X https://x.com > @tc_koiwai",
+    "url": "https://x.com/tc_koiwai/status/2059499844033466506",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Miki Koiwai - Director, Corporate Communications Office ...小岩井 悠太 - 医師 | LinkedInLinkedIn: Log In or Sign Upテスラ先行・トヨタも導入…「ギガキャスト」商機に、コイワイが砂型鋳...Charis Hickey - Experienced Marketing Specialist | Strategic ...Aristide Andrea D. - Real Estate Private Equity | LinkedInTaylor Alana - Medical Doctor | Lawyer | LinkedIn Director, Corporate Communications Office - Mitsubishi Chemical Group · 職歴: Mitsubis",
+    "url": "https://jp.linkedin.com/in/miki-koiwai-53255390",
+    "pass": 3
+   },
+   {
+    "quote": "テスラ先行・トヨタも導入…「ギガキャスト」商機に、コイワイが砂型鋳... テスラ先行・トヨタも導入…「ギガキャスト」商機に、コイワイが砂型鋳造試作事業 https://lnkd.in/gskRWz9x コイワイは、電気自動車（EV）の大型部品 ...",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7149595945922404352/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "オートショップ コイワイ (@autoshop.koiwai) - Facebook オートショップ コイワイ (@autoshop.koiwai) - Facebook Facebook https://www.facebook.com > ... > Motor vehicle company",
+    "url": "https://www.facebook.com/autoshop.koiwai/",
+    "pass": 3
+   },
+   {
+    "quote": "オートショップ コイワイ (@autoshop.koiwai) - About オートショップ コイワイ (@autoshop.koiwai) - About Facebook https://www.facebook.com > ... > オートショップ　コイワイ",
+    "url": "https://www.facebook.com/autoshop.koiwai/about/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tc-koiwai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/business-content/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/info/%E3%80%90%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%80%91%E5%A5%B3%E6%80%A7%E6%B4%BB%E8%BA%8D%E6%8E%A8%E9%80%B2%E6%B3%95%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%8F%E4%B8%80%E8%88%AC%E4%BA%8B%E6%A5%AD%E4%B8%BB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/business-content/productionsystemquality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/business-content/products/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tc-koiwai.co.jp/wp/wp-content/uploads/2026/09/3487821070345172c7246a59028e434a-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tc-koiwai.co.jp/wp/wp-content/uploads/2023/05/afe68fa70f87a9760e18686b20e1bd2c.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/d6487/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/ai/case/142097/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koiwaimilk.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koiwaifarm.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tc_koiwai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tc_koiwai/status/2118157489103593887",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siri_niku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tc_koiwai/status/2059499844033466506",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/miki-koiwai-53255390",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7149595945922404352/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/autoshop.koiwai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/autoshop.koiwai/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tc_koiwai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "コイワイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "コイワイ 会社概要 事業内容",
+   "results": [
+    "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "https://www.r-agent.com/company/d6487/",
+    "https://www.macnica.co.jp/business/ai/case/142097/",
+    "https://mono.ipros.com/product/detail/2000527567/",
+    "https://miyagi-ijuguide.pref.miyagi.jp/company/36746",
+    "https://koiwai-miyagi.jimdofree.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "https://mynavi-agent.jp/corpdetail/19998/",
+    "https://www.tc-koiwai.co.jp/facility/",
+    "https://syukatsu-kaigi.jp/companies/117221",
+    "https://www.tc-koiwai.co.jp/business-content/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "コイワイ お問い合わせ メール",
+   "results": [
+    "https://www.koiwaimilk.com/contact/",
+    "https://www.koiwaifarm.com/contact/",
+    "https://www.tc-koiwai.co.jp/quotation/",
+    "https://faq.kirin.co.jp/form/kiw_02.html",
+    "https://www.koiwai.co.jp/contact/thanks",
+    "https://www.koiwaifarmdining.co.jp/privacy/",
+    "https://www.koiwaifarm.com/contact/thanks/",
+    "https://satomilk.jp/pages/49/",
+    "https://www.tc-koiwai.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/84179/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com コイワイ",
+   "results": [
+    "https://note.com/howtokabaddi/n/nc79ad743ae30",
+    "https://note.com/howtokabaddi/n/n0d9c2a7bc941",
+    "https://note.com/techsta_miyagi/n/n2372fde2b66d",
+    "https://note.com/howtokabaddi/n/n4ca1f9cf2571",
+    "https://note.com/howtokabaddi/n/nfc3eaec9b1d8",
+    "https://note.com/howtokabaddi/n/nddb7216ab5ed",
+    "https://note.com/howtokabaddi/n/n2e643d6471e6",
+    "https://note.com/yukino_diary/n/n8007ea2178c8",
+    "https://note.com/howtokabaddi/n/nc695d1b443bd",
+    "https://note.com/hanakoiwai"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com コイワイ",
+   "results": [
+    "https://x.com/tc_koiwai",
+    "https://x.com/tc_koiwai/status/2118157489103593887",
+    "https://x.com/siri_niku",
+    "https://x.com/tc_koiwai/status/2059499844033466506",
+    "https://x.com/tc_koiwai/status/2059115789173813624",
+    "https://x.com/tc_koiwai/status/2108481759843356951",
+    "https://x.com/PRIMETIME847/status/1757722084808290645",
+    "https://x.com/tc_koiwai/status/2060250961940287646",
+    "https://x.com/MITSUBA_KOIWAI",
+    "https://x.com/tc_koiwai/status/2067039521057673542"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com コイワイ",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%BE%8E%E8%8A%B1-%E5%B1%B1%E5%92%B2-846b042b7",
+    "https://jp.linkedin.com/in/miki-koiwai-53255390",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7149595945922404352/",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://jp.linkedin.com/in/小岩井悠太-医師",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com コイワイ",
+   "results": [
+    "https://www.facebook.com/KOIWAIjapan/",
+    "https://www.facebook.com/mireisk8/videos/%E5%9E%8B%E3%81%AB%E3%81%AF%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%E9%8B%B3%E7%89%A9%E5%B1%8Bimonoya%E3%81%95%E3%82%93%E6%A0%AA%E3%82%B3%E3%82%A4%E3%83%AF%E3%82%A4%E6%A0%AA%E9%9D%92%E6%9C%A8%E8%A3%BD%E4%BD%9C%E6%89%80%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97gekko%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%A7%E6%97%A5%E6%9C%AC%E8%BB%8A%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E4%BD%9C%E3%81%99%E3%82%8B%E6%8A%80%E8%A1%93%E3%81%A7%E7%B4%94%E5%9B%BD%E7%94%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%82%92%E9%96%8B%E5%82%AC%E4%B8%AD%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88/1620979372994054/",
+    "https://www.facebook.com/autoshop.koiwai/",
+    "https://www.facebook.com/autoshop.koiwai/about/",
+    "https://www.facebook.com/autoshop.koiwai/mentions/",
+    "https://www.facebook.com/johomiyagi/posts/%E6%9C%AC%E6%97%A5-2%E6%9C%885%E6%97%A5-%E7%AC%AC7%E5%9B%9E%E5%AF%8C%E7%9C%8C%E5%AE%AE%E5%9F%8E%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%E8%A1%A8%E5%BD%B0%E5%BC%8F%E3%81%8C%E5%AE%AE%E5%9F%8E%E7%9C%8C%E5%BA%81%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E5%9F%B7%E3%82%8A%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%97%E3%81%9F-%E3%81%93%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%E3%81%AF%E5%AF%8C%E7%9C%8C%E5%AE%AE%E5%9F%8E%E3%81%AE%E5%AE%9F%E7%8F%BE%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E6%9C%AC%E7%9C%8C%E7%94%A3%E6%A5%AD%E3%81%AE%E7%99%BA%E5%B1%95%E5%9C%B0%E5%9F%9F%E7%B5%8C%E6%B8%88%E3%81%AE%E6%B4%BB%E6%80%A7%E5%8C%96%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%B2%A2%E7%8C%AE/2257183574556210/?locale=nn_NO",
+    "https://www.facebook.com/photo.php?fbid=1475146114614310&set=a.507243524737912&type=3",
+    "https://www.facebook.com/photo.php?fbid=2367557076878370&set=a.507243524737912&type=3",
+    "https://www.facebook.com/photo.php?fbid=2054908621476552&set=a.507243524737912&type=3",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "コイワイ note 社長",
+   "results": [
+    "https://www.tc-koiwai.co.jp/company/corporate-information/",
+    "https://www.facebook.com/KOIWAIjapan/",
+    "https://www.tvk-yokohama.com/business/1709.php",
+    "https://www.macnica.co.jp/business/ai/case/142097/",
+    "https://note.com/nycinc/m/mfd8302831691",
+    "https://x.com/tc_koiwai",
+    "https://newswitch.jp/p/42007",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no48/no48-koiwai.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.tc-koiwai.co.jp/company/president-message/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "コイワイ X 投稿",
+   "results": [
+    "https://x.com/koiwai_kotori/status/1541607806553403393",
+    "https://www.tc-koiwai.co.jp/",
+    "https://x.com/tc_koiwai",
+    "https://www.koiwaifarm.com/news/post-15248/",
+    "https://www.koiwaimilk.com/fun/recipeblog/",
+    "https://www.facebook.com/KOIWAIjapan/",
+    "https://syukatsu-kaigi.jp/companies/117221/word_mouths",
+    "https://miyagi-ijuguide.pref.miyagi.jp/company/36746",
+    "https://ja.wikipedia.org/wiki/KOIAI",
+    "https://x.com/MITSUBA_KOIWAI/status/2100607043086569728"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部16頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部16頁・検索9回）"
+ }
+}

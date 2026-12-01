@@ -1,0 +1,1410 @@
+{
+ "name": "株式会社SPワークス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:30:07.118173+00:00",
+ "official_url": "http://www.sp-w.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　朝倉義博",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　朝倉義博",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛知県豊橋市羽根井町13",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛知県豊橋市羽根井町13",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "15名",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "15名",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型設計・製作、試作・量産プレス加工、機械加工",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "金型設計・製作、試作・量産プレス加工、機械加工",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・コニカミノルタ株式会社　・ブラザー精密工業株式会社　・リコーエレメックス株式会社 ・興和株式会社　・株式会社ニデック　・本多電子株式会社　・株式会社トヨテック ・セキアオイテクノ株式会社　・株式会社松尾製作所　・旭光精工株式会社 ・株式会社三龍社・株式会社望月プレス工業所　・日本電産サンキョー株式会社 ・ポップリベットファスナー株式会社　・株式会社アイエイアイ 順不同　敬称略",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "・コニカミノルタ株式会社　・ブラザー精密工業株式会社　・リコーエレメックス株式会社 ・興和株式会社　・株式会社ニデック　・本多電子株式会社　・株式会社トヨテック ・セキアオイテクノ株式会社　・株式会社松尾製作所　・旭光精工株式会社 ・株式会社三龍社・株式会社望月プレス工業所　・日本電産サンキョー株式会社 ・ポップリベットファスナー株式会社　・株式会社アイエイアイ 順不同　敬称略",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "精密プレス部品の加工技術を核として、様々な技術を融合させることにより、幅広い産業分野で必要とされる多彩なプレス製品を創り出しています",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：C1020R-1/2H",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：C1100-1/4H ｔ2.0",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期7日",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期30日",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期15日",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：SUS304 ｔ＝0.1",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：Ｃ52101/2Ｈ ｔ＝0.3",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期7日",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期30日",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期15日",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計段階から参加させていただき１０個の試作製造から担当させて頂きました",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計段階から参加させていただき１０個の試作製造から担当させて頂きました",
+    "url": "http://sp-w.co.jp/performance/79",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期7日",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期30日",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品納期15日",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：SUS304 ｔ＝0.1",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：Ｃ52101/2Ｈ ｔ＝0.3",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：C1020R-1/2H",
+    "url": "https://sp-w.co.jp/sisaku",
+    "pass": 3
+   },
+   {
+    "quote": "製品材質：C1100-1/4H ｔ2.0",
+    "url": "https://sp-w.co.jp/sisaku",
+    "pass": 3
+   },
+   {
+    "quote": "■製品材質：C2600R-H t=0.8",
+    "url": "https://mono.ipros.com/product/detail/2000898760/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (13)",
+    "url": "https://mono.ipros.com/product/detail/2000898760/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型設計・製作を基軸に試作から量産までのワンストップサービスを提供します",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スピード感あふれる試作加工から安心・安定の量産へ",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "１個の（開発）試作から順送・単発による量産プレス加工まで対応が可能です",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また試作時の問題提起をお客様にフィードバックする事により量産時に立ち上げをスムーズに行う事ができ、お客様で計画された市場投入のタイミングを逃しません",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作時に立ち上げた簡易試作金型を量産時に流用するなどをご提案する事も可能で、イニシャルコスト削減を含めたトータルのコストメリットを提供出来ます",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、試作・量産プレス加工、機械加工",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（4型）",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（8型）",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "工程設計・金型製作・試作プレス加工の一環生産を行いました",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "> 【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "> 【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（4型）",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "> 【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（8型）",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "工程設計・金型製作・試作プレス加工の一環生産を行いました",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・製作、プレス試作・量産・機械加工",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "【オリジナルデザイン記念コイン Ｃ2801 小ロット】",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・製作、プレス試作・量産・機械加工",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "【オリジナルデザイン記念コイン Ｃ2801 小ロット】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "> 【オリジナルデザイン記念コイン Ｃ2801 小ロット】",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "【オリジナルデザイン記念コイン Ｃ2801 小ロット】",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "【オリジナルデザイン記念コイン Ｃ2801 小ロット】",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "量産前に10個の試作も弊社で作成しました",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計段階から参加させていただき１０個の試作製造から担当させて頂きました",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/136",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "> 【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "量産前に10個の試作も弊社で作成しました",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/127",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/79",
+    "pass": 1
+   },
+   {
+    "quote": "> 【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/performance/79",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/performance/79",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計段階から参加させていただき１０個の試作製造から担当させて頂きました",
+    "url": "http://sp-w.co.jp/performance/79",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・製作、プレス試作・量産・機械加工",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【オリジナルデザイン記念コイン Ｃ2801 小ロット】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【カメラ・光学 板バネ SUS304 試作から量産 小ロット 順送】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "量産前に10個の試作も弊社で作成しました",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（4型）",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "社内試作型製造（8型）",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、医療機器、カメラ・光学、電子機器・事務機・エネルギー産業、建築、厨房機器、農業用器具、娯楽分野など様々な分野でメーカー様の「ものづくり」のお手伝いをしてまいりました",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を基軸に試作から量産までのワンストップサービスを提供します",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大手自動車メーカーのお膝元であるこの愛知県は「ものづくり王国あいち」と呼ばれており「品質・価格・納期」への対応は常に厳しく要求されます",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "１９６０年の創業時より金型の設計・製作からプレス加工を行う事でスピーディーに精密プレス部品を適正価格でお客様に提供してまいりました",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作時に立ち上げた簡易試作金型を量産時に流用するなどをご提案する事も可能で、イニシャルコスト削減を含めたトータルのコストメリットを提供出来ます",
+    "url": "http://sp-w.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "1960年の創業以来、主に光学部品、自動車部品、医療機器部品の精密プレス部品の製造に邁進してまいりました",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作、試作・量産プレス加工、機械加工",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工は全て自社の保有金型で行っています",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "工程設計・金型製作・試作プレス加工の一環生産を行いました",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "> 【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【カール曲げ 自動車試作プレス SPCC 移管金型】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車 ハーネス用 連鎖端子 ターミナル 精密順送プレス リール巻き】",
+    "url": "http://sp-w.co.jp/performance/131",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "> 【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "曲げ加工は全て自社の保有金型で行っています",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/122",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "> 【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "工程設計・金型製作・試作プレス加工の一環生産を行いました",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車小ロット試作プレス部品 板厚減肉加工 板厚ツブシ加工 C2600】",
+    "url": "http://sp-w.co.jp/performance/118",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後に２カ所曲げを行いボルトのASSYも専用治具作成により可能にしました",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・製作、プレス試作・量産・機械加工",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後に２カ所曲げを行いボルトのASSYも専用治具作成により可能にしました",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・製作、プレス試作・量産・機械加工",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車 ハーネス用 連鎖端子 ターミナル 精密順送プレス リール巻き】",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "金型納期50日",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "【医療 精密体温計用 電池端子 試作から量産 SUS304CSP-H Ni先メッキ材】",
+    "url": "http://sp-w.co.jp/press2",
+    "pass": 1
+   },
+   {
+    "quote": "【自動車 ハーネス用 連鎖端子 ターミナル 精密順送プレス リール巻き】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/136",
+    "pass": 1
+   },
+   {
+    "quote": "> 【自動車 ハーネス用 連鎖端子 ターミナル 精密順送プレス リール巻き】",
+    "url": "http://sp-w.co.jp/performance/136",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：1000×250×",
+    "url": "http://sp-w.co.jp/performance/136",
+    "pass": 1
+   },
+   {
+    "quote": "金型サイズ：860×300",
+    "url": "http://sp-w.co.jp/performance/136",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMADA 80t",
+    "url": "http://sp-w.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA 80t",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "製品材質：C1020R-1/2H",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：C1100-1/4H ｔ2.0",
+    "url": "http://sp-w.co.jp/sisaku",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後にどうしても加工が必要な場合がございませんか？",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後に２カ所曲げを行いボルトのASSYも専用治具作成により可能にしました",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "「現在、樹脂切削でやってるけど・・・",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：SUS304 ｔ＝0.1",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の「外径・内径・板厚・材質」をお申し付けください",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：Ｃ52101/2Ｈ ｔ＝0.3",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後プレス加工（曲げ・アッシー） | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "> 樹脂成型後プレス加工（曲げ・アッシー）",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後にどうしても加工が必要な場合がございませんか？",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後に２カ所曲げを行いボルトのASSYも専用治具作成により可能にしました",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】 | 株式会社SPワークス",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "> 【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "「現在、樹脂切削でやってるけど・・・",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後にどうしても加工が必要な場合がございませんか？",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型後に２カ所曲げを行いボルトのASSYも専用治具作成により可能にしました",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂 プレス抜き ＰＦ(フェノール)材 ベークライト カメラ 鉄以外】",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "「現在、樹脂切削でやってるけど・・・",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：SUS304 ｔ＝0.1",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の「外径・内径・板厚・材質」をお申し付けください",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：Ｃ52101/2Ｈ ｔ＝0.3",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "製品材質：C1020R-1/2H",
+    "url": "https://sp-w.co.jp/sisaku",
+    "pass": 3
+   },
+   {
+    "quote": "製品材質：C1100-1/4H ｔ2.0",
+    "url": "https://sp-w.co.jp/sisaku",
+    "pass": 3
+   },
+   {
+    "quote": "■製品材質：C2600R-H t=0.8",
+    "url": "https://mono.ipros.com/product/detail/2000898760/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "気軽に電話・FAX・メールでお問合せ下さい！！",
+    "url": "http://sp-w.co.jp/press",
+    "pass": 1
+   },
+   {
+    "quote": "気軽に電話・FAX・メールでお問合せ下さい！！",
+    "url": "http://sp-w.co.jp/performance/293",
+    "pass": 1
+   },
+   {
+    "quote": "気軽に電話・FAX・メールでお問合せ下さい！！",
+    "url": "http://sp-w.co.jp/performance/171",
+    "pass": 1
+   },
+   {
+    "quote": "気軽に電話・FAX・メールでお問合せ下さい！！",
+    "url": "http://sp-w.co.jp/performance/164",
+    "pass": 1
+   },
+   {
+    "quote": "気軽に電話・FAX・メールでお問合せ下さい！！",
+    "url": "http://sp-w.co.jp/performance",
+    "pass": 1
+   },
+   {
+    "quote": "加工のご相談、納期の確認などは下記の弊社代表電話番号もしくは代表メールへまでお気軽にご相談ください",
+    "url": "https://sp-w.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレス info@sp-w.co.jp",
+    "url": "https://sp-w.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社SPワークス | 微細部品のプレス加工に強い — 複雑形状、超精密部品のプレス加工がSPワークスの強みです 金型設計・製作を基軸に試作から量産までのワンストップ ...",
+    "url": "http://sp-w.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工 | 株式会社SPワークス — Sep 13, 2016 · 曲げ加工は全て自社の保有金型で行っています。 小ロット生産はお任せ下さい。 「手のひらサイズプレス加工」は SPワークスへご相談下さい！ ！ 株式会社SPワークス 愛知県豊橋市羽根井町13 web営業担当：朝倉 義博 カテゴリー： 加工実績 , 試作加工",
+    "url": "https://sp-w.co.jp/sisaku",
+    "pass": 3
+   },
+   {
+    "quote": "【製作事例】自動車小ロット試作プレス部品 SPワークス | イプロスも... — SPワークスの【製作事例】自動車小ロット試作プレス部品の技術や価格情報などをご紹介。先端には板厚0.8→0.6への形状ツブシ！曲げ加工は全て自社の保有金型で行っていますイプロスものづくりでは 製造受託など製造業向けの情報を多数掲載。応相談応相談`",
+    "url": "https://mono.ipros.com/product/detail/2000898760/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車試作部品 工程設計～試作 小ロット SK85 炭素工具鋼】 - 株式... — 社内試作型製造（8型） 【納期】 90日 【使用機械】 フットプレス DOBBY10t AIDA30t 【こだわりポイント】 工程設計・金型製作・試作プレス加工の一環生産を行いました。 小ロット生産はお任せ下さい。 「手のひらサイズプレス加工」は SPワークスへご相談 ...",
+    "url": "https://ja.nc-net.or.jp/company/90390/product/detail/67277/",
+    "pass": 3
+   },
+   {
+    "quote": "【金型設計・製作 精密プレス 試作 小ロット対応 SPワークス 愛知県】... — 創業60年のプレス金型設計・製造、プレス試作・量産メーカー 【SPワークスが選ばれる3つの理由】 プチ量産プレス加工 ⇒小ロットプレス部品大歓迎！ ！ 手のひらサイズプレス加工 ⇒指先から手のひらまでの製品が得意です！ ！",
+    "url": "https://ja.nc-net.or.jp/company/90390/product/detail/67803/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社SPワークス株式会社SPワークス | 微細部品のプレス加工に強い会社概要 - spworks会社概要 | 株式会社スパークワークス株式会社 SPワークス（愛知県・製造業）の会社概要 | イノベーション...株式会社SPワークス - monodukuri-united.com会社概要 | 株式会社SP — 1960年の創業以来、主に光学部品、自動車部品、医療機器部品の精密プレス部品の製造に邁進してまいりました。 そして2013年に社名を有限会社鈴木プレス工業所から株式会社SPワークスに変更いたしました。 複雑形状、超精密部品のプレス加工がSPワークスの強みです 金型設計・製作を基軸に試作から量産までのワンストップ ... 会社名株式会社SP WORKS代表者中田 晃輔所在地神奈川県藤沢市大庭5309-4TEL070-5582-6551（担当者直通）/ 0466-62-1",
+    "url": "https://sp-w.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - spworks会社概要 | 株式会社スパークワークス株式会社 SPワークス（愛知県・製造業）の会社概要 | イノベーション...株式会社SPワークス - monodukuri-united.com会社概要 | 株式会社SP — 会社名株式会社SP WORKS代表者中田 晃輔所在地神奈川県藤沢市大庭5309-4TEL070-5582-6551（担当者直通）/ 0466-62-1031（代表）FAX0466-62-1032設立平成23年事業内容設備工事業（ガス配管・... Company 会社概要 Philosophy テクノロジーを駆使して未来の課題に立ち向かい、人々の生活を向上させることを目指します。 事業内容 インフラだけの会社でも、アプリだけの会社でもありません。 2017年の設立以来、50件以上の案件に携わってきました。 愛知県の製造業、株式会社 SPワークスの会社概要",
+    "url": "https://sp-works.net/corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 SPワークス（愛知県・製造業）の会社概要 | イノベーション... — 愛知県の製造業、株式会社 SPワークスの会社概要。「手のひらサイズのプレス加工ならお任せ下さい」プレス金型設計・製作、金属プレス加工（試作から量産）を請負います…。所在地・設立・資本金・公式サイト、商品・サービス1件を掲載。",
+    "url": "https://www.innovations-i.com/is/11657.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社SPワークス — お問い合わせ 加工のご相談、納期の確認などは下記の弊社代表電話番号もしくは代表メールへまでお気軽にご相談ください。 電話番号 0532-31-0946 メールアドレス info@sp-w.co.jp",
+    "url": "https://sp-w.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "弁護士 佐久間大地 詐欺 借金 不貞 遺言 不動産 on X: \" 捜しています... 🚨捜しています🚨 『合同会社アール』の『SPワークス』という商材で稼げた方おられましたら、教えてください！ 2025/2/7 #大地総合法律事務所 #弁護士 #副業 #合同会社アール #アール #SPワークス #FX自動売買 #放置でOK #最新AI #ワークスシステム #消費者金融",
+    "url": "https://x.com/daichilawyer/status/2098977588056400293",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "野田 泰久 - SPワークス - プロデューサー | LinkedIn3 \"野田泰久\" profiles | LinkedIn津奈木 秀王 - インターワークス - SP | LinkedIn0 Spワークス 豊橋 jobs in United States - LinkedInSP Software (P) Limited | LinkedInCharis Hickey - Experienced Marketing Specialist | Strategic ...SP Group - LinkedIn SPワークス - プロデューサー · 職歴: SPワークス · 場所: 兵庫県。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで野田 泰久さんのプロフィールを閲覧しましょう。 View the profiles of professionals nam",
+    "url": "https://jp.linkedin.com/in/泰久-野田-23533a79",
+    "pass": 3
+   },
+   {
+    "quote": "0 Spワークス 豊橋 jobs in United States - LinkedIn Today's top 0 Spワークス 豊橋 jobs in United States. Leverage your professional network, and get hired. New Spワークス 豊橋 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/spワークス　豊橋-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 SP ワークス - Facebook株式会社スパイスワークス - Facebook株式会社 SP ワークス added a new photo. - Facebook株式会社 SP ワークス - 4月よりSPワークス社員としてはじめてのベト...株式会社 SP ワークス updated their bio. - Facebookスピードワークス - Facebook株式会社 SP ワークス - 公式サイトでSPワークスの技術者紹介 「俺が... Nov 5, 2025 · 株式会社 SP ワークス is at ポートメッセなごや. 機械要素技術展SPワークスブースも盛況です！ 普段は 生産現場の技術スタッフも頑張ってます！ 社内にて豊橋技術科学大学と共同で塑性加工のメカニ ズムについて検証中です。 株式会社スパイスワークス. 9,430 followers. 東京都新宿区Web制",
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スパイスワークス - Facebook株式会社 SP ワークス added a new photo. - Facebook株式会社 SP ワークス - 4月よりSPワークス社員としてはじめてのベト...株式会社 SP ワークス updated their bio. - Facebookスピードワークス - Facebook株式会社 SP ワークス - 公式サイトでSPワークスの技術者紹介 「俺が... 株式会社スパイスワークス. 9,430 followers. 東京都新宿区Web制作・eラーニング開発 Mar 27, 2023 · SPワークス東京初出展『INTERMOLD東京 / 金型展 東京』に出展します 【2023年4月12日～15日】：東京ビックサイト 『INTERMOLD2023 東京 / 金型展2023 東京』にSPワークスも出展します。 皆様ご存知の通り、日本最大級",
+    "url": "https://www.facebook.com/SpiceworksLtd/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 SP ワークス added a new photo. - Facebook Mar 27, 2023 · SPワークス東京初出展『INTERMOLD東京 / 金型展 東京』に出展します 【2023年4月12日～15日】：東京ビックサイト 『INTERMOLD2023 東京 / 金型展2023 東京』にSPワークスも出展します。 皆様ご存知の通り、日本最大級の金型の展示会となり ます。",
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/photos/745810150576130/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 SP ワークス - 4月よりSPワークス社員としてはじめてのベト... Mar 27, 2023 · SPワークス東京初出展『INTERMOLD東京 / 金型展 東京』に出展します 【2023年4月12日～15日】：東京ビックサイト 『INTERMOLD2023 東京 / 金型展2023 東京』にSPワークスも出展します。 皆様ご存知の通り、日本最大級の金型の展示会となり ます。",
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/posts/4月よりspワークス社員としてはじめてのベトナム人の社員がきます少しでも早く会社に慣れて貰えるように準備しています全員で心待ちにしていますベトナム人雇用-ベトナ/745810183909460/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://sp-w.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/sisaku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/131",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/122",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/118",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/293",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/164",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/press2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/136",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/127",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance/79",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/performance",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://sp-w.co.jp/wp/wp-content/themes/html/images/navi02_rollover.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sp-w.co.jp/wp/wp-content/themes/html/images/title_bg06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sp-w.co.jp/wp/wp-content/themes/html/images/gaiyou_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://sp-w.co.jp/wp/wp-content/themes/html/images/navi02_rollout.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://sp-w.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-w.co.jp/sisaku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000898760/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-w.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sp-w.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-works.net/corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-w.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-works.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.spworks.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/daichilawyer/status/2098977588056400293",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/泰久-野田-23533a79",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/spワークス　豊橋-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SpiceworksLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/photos/745810150576130/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPWORKS.toyohashi/posts/4月よりspワークス社員としてはじめてのベトナム人の社員がきます少しでも早く会社に慣れて貰えるように準備しています全員で心待ちにしていますベトナム人雇用-ベトナ/745810183909460/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SPワークス 取扱製品 試作 小ロット",
+   "results": [
+    "http://sp-w.co.jp/",
+    "https://sp-w.co.jp/sisaku",
+    "https://mono.ipros.com/product/detail/2000898760/",
+    "https://ja.nc-net.or.jp/company/90390/product/detail/67277/",
+    "https://ja.nc-net.or.jp/company/90390/product/detail/67803/",
+    "https://mono.ipros.com/product/detail/2000509748/",
+    "https://www.bane-shisaku.com/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPワークス 会社概要 事業内容",
+   "results": [
+    "https://sp-w.co.jp/company",
+    "http://sp-w.co.jp/",
+    "https://sp-works.net/corporation/",
+    "https://sparkworks.co.jp/company",
+    "https://www.innovations-i.com/is/11657.html",
+    "https://monodukuri-united.com/company/株式会社spワークス/",
+    "https://s-p-net.com/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPワークス お問い合わせ メール",
+   "results": [
+    "https://sp-w.co.jp/contact",
+    "https://sp-works.net/contact/",
+    "http://www.spworks.jp/inquiry/",
+    "https://spinworks.co.jp/contact/",
+    "https://s-p-net.com/contact",
+    "https://www.spice-works.co.jp/contact/",
+    "https://www.spiceworks.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SPワークス",
+   "results": [
+    "https://note.com/spica_works",
+    "https://note.com/spica_works/all",
+    "https://note.com/spica_works/n/n1b79019cd1ef",
+    "https://tales.note.com/",
+    "https://note.com/spica_works/n/n7d3afc0cbd5e",
+    "https://note.com/tetsudo_navi/n/ne70eaf713b77",
+    "https://note.com/spica_works/n/ne5ed9e1c85cd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SPワークス",
+   "results": [
+    "https://x.com/daichilawyer/status/2098977588056400293",
+    "https://x.com/spa_works_co",
+    "https://x.com/spica_works",
+    "https://x.com/SWorks0303",
+    "https://x.com/NeroboothTokyo",
+    "https://x.com/SWorks0303/status/1745383850690433321",
+    "https://x.com/aunworks"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SPワークス",
+   "results": [
+    "https://jp.linkedin.com/in/泰久-野田-23533a79",
+    "https://www.linkedin.com/pub/dir/泰久/野田",
+    "https://jp.linkedin.com/in/秀王-津奈木-906351152",
+    "https://www.linkedin.com/jobs/spワークス　豊橋-jobs",
+    "https://in.linkedin.com/company/spsoftglobal",
+    "https://sg.linkedin.com/company/singapore-power-ltd",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SPワークス",
+   "results": [
+    "https://www.facebook.com/SPWORKS.toyohashi/",
+    "https://www.facebook.com/SpiceworksLtd/",
+    "https://www.facebook.com/SPWORKS.toyohashi/photos/745810150576130/",
+    "https://www.facebook.com/SPWORKS.toyohashi/posts/4月よりspワークス社員としてはじめてのベトナム人の社員がきます少しでも早く会社に慣れて貰えるように準備しています全員で心待ちにしていますベトナム人雇用-ベトナ/745810183909460/",
+    "https://www.facebook.com/SPWORKS.toyohashi/posts/100128411810977/",
+    "https://www.facebook.com/SPWORKS.toyohashi/posts/公式サイトでspワークスの技術者紹介俺がシリーズがスタートしましたhttpsp-wcojpother146/1810552149156176/",
+    "https://www.facebook.com/speedworx1717/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPワークス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://sp-w.co.jp/company",
+    "http://sp-w.co.jp/",
+    "https://note.com/spshacho",
+    "https://note.com/spica_works/all",
+    "https://sp-works.net/corporation/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPワークス X 投稿",
+   "results": [
+    "http://sp-w.co.jp/",
+    "https://x.com/spworks_asia",
+    "https://x.com/haseshout/status/2021776170195542312",
+    "https://help.x.com/ja/using-x/types-of-posts",
+    "https://www.witha.jp/sns・マーケティング/x-posting-guide-beginners/",
+    "https://www.modelwerks.net/",
+    "https://help.x.com/ja/using-x/how-to-post"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部16頁・検索9回）"
+ }
+}

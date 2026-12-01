@@ -1,0 +1,860 @@
+{
+ "name": "Biobot",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T12:35:51.581968+00:00",
+ "official_url": "http://biobot.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "privacy-first, predictive intelligence.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Before symptoms spread through hospitals or outbreaks appear in official reports, communities leave biological and chemical signals in wastewater. Using proprietary data and AI, Biobot transforms wastewater data into predictive, actionable intelligence, helping vaccine manufacturers and government agencies spot emerging trends earlier and respond with greater speed and clarity.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Isotonitazene (ISOT) / Protonitazene (PROT)",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "n-pyrrolidino protonitazene",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From pharmaceutical and life science innovators to healthcare systems and government agencies, Biobot provides population-level intelligence to power faster, more informed decisions.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Forecast disease activity, accelerate clinical trials, and optimize campaigns with predictive wastewater data.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "As the foundation of wastewater-based epidemiology, treatment plants are critical partners in monitoring and protecting community health. Biobot provides sampling kits, logistics, lab analysis, and data dashboards—turning your existing infrastructure into a powerful early warning tool for disease and substance use trends.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Participate in coordinated programs that monitor pathogens and substances of concern. Biobot connects treatment plants with health departments to translate wastewater data into actionable information.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Wastewater data captures true community disease burden—before claims or clinical data appear. Use Biobot intelligence to inform pipeline priorities, validate therapeutic impact, and support HEOR studies with earlier, more comprehensive evidence.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Pfizer used Biobot’s wastewater data to accelerate flu vaccine trial recruitment.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Anticipate where disease activity will rise next to align marketing spend, HCP engagement, and field strategy. Biobot provides a two-week commercial head start, allowing teams to shift outreach into emerging hot zones and measure impact in real time.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance digital campaigns with predictive health signals",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Feed Biobot’s regional disease trends directly into your DSP or data platform to reach audiences where incidence is about to rise. Optimize media performance, improve engagement, and boost ROI with health-based precision targeting.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Product / pathogens & Drugs",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Isotonitazene (ISOT) / Protonitazene (PROT)",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "n-pyrrolidino protonitazene",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Andrew Perlman is a Partner at Atreides Ventures, the venture arm of Atreides Management. Prior to joining Atreides, he spent time at Allen & Company advising technology companies on M&A and capital raising, and began his career at BlackRock in corporate strategy and development. He holds an AB in Public Policy Studies from Duke University and an MBA from the MIT Sloan School of Management​",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "President & Cofounder, Biobot",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Vivjan Myrto is the Founder and Managing Partner of Hyperplane Venture Capital, a firm focused on early-stage investments in machine intelligence, sensor technology, and hard tech. A serial entrepreneur, Vivjan was one of Biobot's earliest believers—Hyperplane was the company's first investor. He focuses on backing founders who leverage technology to solve the world's hardest problems.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to joining the Pentagon as Advisor for Threat Reduction Policy in December 1996, Mr. Weber was posted abroad as a U.S. Foreign Service Officer in Saudi Arabia, Germany, Kazakhstan, and Hong Kong. Mr. Weber is an independent consultant and a Strategic Advisor for Ginkgo BioWorks. He serves on the Board of",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "and the James Martin Center for Non-proliferation Studies",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting Privacy. Protecting Communities.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Biobot exists to protect communities, and our data is designed to do the same.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "That distinction matters. Community trust is the foundation of public health, and Biobot Analytics treats privacy as central to our mission, not an afterthought.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "It is this privacy-first approach to wastewater intelligence that sets Biobot apart.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "#1 Product of the Day",
+    "url": "https://moge.ai/ja/product/biobot-analytics",
+    "pass": 3
+   },
+   {
+    "quote": "Pharma marketing and vaccine teams use it to see where illness is rising. Hospitals and public health agencies use it to get ahead of outbreaks.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Start conversations with the right people inside 13 priority pharma companies",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The buyers sit in different teams, from vaccines and real-world evidence to clinical trials and marketing, and each team cares about the data for a different reason.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The co-founder and president wrote to senior leaders",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The head of sales development wrote to marketing and commercial teams",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "13 priority accounts, with four buyer types at each one.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Co-founder and president",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "of messaged leads replied",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "By November the totals had reached 4,246 requests, 1,003 accepted, 201 replies and 72 interested leads. The engagement is ongoing.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The email describes the map in words, and the prospect sees it on click",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Disease: COVID · Use case: Marketing",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Deal types per product line",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Separate deal types and sales stages for each product line, new and renewal",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Disease area, use case and product type on every deal, so reporting rolls up across companies",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Before symptoms spread through hospitals or outbreaks appear in official reports, communities leave biological and chemical signals in wastewater. Using proprietary data and AI, Biobot transforms wastewater data into predictive, actionable intelligence, helping vaccine manufacturers and government agencies spot emerging trends earlier and respond with greater speed and clarity.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Wastewater Treatment Plants",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Wastewater Treatment Plants | Biobot Analytics",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "As the foundation of wastewater-based epidemiology, treatment plants are critical partners in monitoring and protecting community health. Biobot provides sampling kits, logistics, lab analysis, and data dashboards—turning your existing infrastructure into a powerful early warning tool for disease and substance use trends.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Participate in coordinated programs that monitor pathogens and substances of concern. Biobot connects treatment plants with health departments to translate wastewater data into actionable information.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Join hundreds of treatment plants turning wastewater into community health intelligence.",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Biobot's work is trusted by agencies like the CDC and the NIH, as well as top vaccine manufacturers and hospital systems.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "named Biobot the third Most Influential Biotech Company, behind Covid-19 vaccine manufacturers Pfizer and Moderna.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Biobot Analytics case study · SeedLift Solutions",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Before symptoms spread through hospitals or outbreaks appear in official reports, communities leave biological and chemical signals in wastewater. Using proprietary data and AI, Biobot transforms wastewater data into predictive, actionable intelligence, helping vaccine manufacturers and government agencies spot emerging trends earlier and respond with greater speed and clarity.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From pharmaceutical and life science innovators to healthcare systems and government agencies, Biobot provides population-level intelligence to power faster, more informed decisions.",
+    "url": "https://biobot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with state and local agencies to track community health",
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "pass": 1
+   },
+   {
+    "quote": "Biobot's work is trusted by agencies like the CDC and the NIH, as well as top vaccine manufacturers and hospital systems.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharma marketing and vaccine teams use it to see where illness is rising. Hospitals and public health agencies use it to get ahead of outbreaks.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our wastewater intelligence reveals which pathogens and substances are circulating at the community level, never who is carrying them. No individual, household, or address is ever identifiable.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "専門皮膚科医とAIによるパーソナライズ治療プランを提供する日本のデジタル皮膚科プラットフォーム",
+    "url": "https://moge.ai/ja/product/biobot-analytics",
+    "pass": 3
+   },
+   {
+    "quote": "MIT出身の女性2人が起業のBiobot、新型コロナ対策を下水分析で支援 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "100年続くホテルが、100年先の森を育てる理由──「東京ステーションホテル」が未来へつなぐもの",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "アドビとSpark+が語る、AIとPDFによる日本の製造業の技術継承",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPAN1月号別冊『Trust by Design 信頼からの「新しい経済」がわかる37の論点』11月26日発売",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "上智大学×タキヒヨーの共創が生んだサステナブルTシャツ――「TOKYOエシカル」がつなぐ新たな可能性",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "東京摩天楼、新しい靴と鞄かばん─連載 Forbes JAPAN CIRCLE 30",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPANの最新のニュースをお届けします",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Biobot Analytics — Using proprietary data and AI, Biobot transforms wastewater data into predictive, actionable intelligence, helping vaccine manufacturers and government agencies spot emerging trends earlier and respond with greater speed and clarity.",
+    "url": "https://biobot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Analytics:病原体や化学物質をモニタリングすることにより、公... — MITの研究から始まったBiobotは、高度な分子および分析技術を使用して、タイムリーで代表的かつ正確なデータを提供し、政府、企業、研究者が発生を予測し、医療資源を効率的に配分し、的を絞った介入を開発できるようにします。",
+    "url": "https://moge.ai/ja/product/biobot-analytics",
+    "pass": 3
+   },
+   {
+    "quote": "MIT出身の女性2人が起業のBiobot、新型コロナ対策を下水分析で支援ヒトの細胞からつくられる「バイオボット」が未来の医療を切り開く | ...遠藤礼子：スタートアップから大企業へ、イノベーションの架け橋 — Apr 29, 2020 · メキシコの首都メキシコシティの経済的に恵まれない地域で育ったマリアナ・マトゥスは、医療サービスへのアクセスがないことの意味を、身をもって学んできたという。 それが、彼女が2017年にバイオボット・アナリティクス（Biobot Analytic... Jul 25, 2024 · 生物の細胞からロボットをつくる──。そんなSFのような研究が進んでいる。ヒトの細胞をからつくられた「アンスロボット」は、個人の体質や ... Dec 11, 2024 · 海外展開を目指す皆様へのメッセージをお願いします。 ボストンのスタートアップ文化で育った私が、日本企業に就",
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "pass": 3
+   },
+   {
+    "quote": "BIOBOT ANALYTICSの資金調達・投資家情報 | 海外スタートアップ | FIR... — 同社のデータは、米国の疾病対策予防センター（CDC）や国立衛生研究所（NIH）などの政府機関、ワクチンメーカーや製薬企業、病院システム等に導入されており、臨床試験の加速やマーケティングの最適化、公衆衛生対策の迅速化に活用されています。",
+    "url": "https://www.firstcvc.jp/global/biobot.io",
+    "pass": 3
+   },
+   {
+    "quote": "The world's first & most advanced wastewater intelligence ... — From pharmaceutical and life science innovators to healthcare systems and government agencies, Biobot provides population-level intelligence to power faster, more informed decisions.",
+    "url": "https://biobot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Analytics - Wikipedia — The company analyzes wastewater samples to measure the concentration of various substances, including pathogens, illicit drugs, and other public health indicators. Biobot was founded in 2017 at MIT by computational biologist Mariana Matus and architect Newsha Ghaeli. [1][2]",
+    "url": "https://en.wikipedia.org/wiki/Biobot_Analytics",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Biobot Analytics — Biobot exists to protect communities, and our data is designed to do the same. Our wastewater intelligence reveals which pathogens and substances are circulating at the community level, never who is carrying them.",
+    "url": "https://biobot.io/about-biobot/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Analytics | LinkedIn — Biobot is the pioneer and global leader in wastewater epidemiology, transforming sewage into a real-time public health observatory. Founded out of a research project at MIT, Biobot provided the...",
+    "url": "https://jp.linkedin.com/company/biobot-analytics",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot | LinkedIn — Biobot | LinkedInのフォロワー数253人。 Design and development of IoT solutions | We are a company dedicated to design and develop IoT (Internet of Things) solutions for agriculture, industry and smart...",
+    "url": "https://jp.linkedin.com/company/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Biobot Uses Software & Services — Explore case studies featuring Biobot as the customer — learn how vendors and partners helped Biobot solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Protecting Students From a Deadly Virus - Biobot — To establish the ongoing wastewater testing program with Biobot, Clemson University began collecting weekly wastewater samples from three wastewater treatment plants that handle sewage from the whole Clemson population. They then shipped those representative samples back to Biobot’s lab in Cambridge, Massachusetts.",
+    "url": "https://biobot.io/wp-content/uploads/2023/04/BIOBOT_CASE_STUDY_CLEMSON.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Story Archive | Biobot Analytics — Biobot Customer Success Story: Rollins College, Winter Park, Florida “With Biobot’s data, we can identify the embers of what could become a forest fire.” Susan Rundell Singer, Vice President for Academic Affairs and Provost, Rollins College.",
+    "url": "https://biobot.io/customer_success_story/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Analytics case study · SeedLift Solutions — Biobot Analytics tests wastewater to track respiratory illness, infectious disease and substance use in communities. The data often shows a trend weeks before it appears in clinical reporting.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Zendesk Case Study: Biobot – Biobot + Zendesk Rapid growth ... — Biobot (Hospital & Health Care) partnered with Zendesk (Computer Software) to solve key challenges. \"Biobot + Zendesk Rapid growth, quick implementation, strong results\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/zendesk/case-study/biobot-zendesk-rapid-growth-quick-implementation-strong-results",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "IDWeek email went out from three Biobot leaders, while hospital outreach ran at the same time.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "For IDWeek we built a list of 2,230 attendees from public sources and found 1,566 verified emails.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Three Biobot leaders who were going to the show emailed attendees in the two weeks before it. The email was two sentences with one ask: say hello in person.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "IDWeek 2026, email 1",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The email describes the map in words, and the prospect sees it on click",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "The page every email links to, with one button: get this weekly for your region.",
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Biobot Analytics (@BiobotAnalytics) / Posts / X Dr. Matus founded Biobot Analytics, @BiobotAnalytics, a #startup based on her doctoral research at MIT, which uses #AI to monitor sewage to provide early warning of population health threats. bit.ly/3V0ai6m",
+    "url": "https://x.com/BiobotAnalytics",
+    "pass": 3
+   },
+   {
+    "quote": "BioBot Productions (@TeamBioBot) / X 0 followers · 17 following. Joined Jun 2023. See the latest conversations with @TeamBioBot",
+    "url": "https://x.com/TeamBioBot",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot (@biobot_iot) / X Buscás sumar conectividad a tus productos? Diseñamos, desarrollamos e implementamos dispositivos iot para industrias. Lleva tus productos al siguiente nivel .🚀 . Conocé más en biobot.com.ar . #biobot #iot #iiot #realtime #agtech #internetofthings #internetdelascosas",
+    "url": "https://x.com/biobot_iot",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Surgical Pte Ltd (@BiobotL) / X 0 followers · 0 following. Joined Oct 2021. See the latest conversations with @BiobotL",
+    "url": "https://x.com/biobotl",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Analytics (@BiobotAnalytics) / Posts / X May 28, 2017 · Dr. Matus founded Biobot Analytics, @BiobotAnalytics, a #startup based on her doctoral research at MIT, which uses #AI to monitor sewage to provide early warning of population health threats. bit.ly/3V0ai6m",
+    "url": "https://x.com/BiobotAnalytics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Biobot Analytics - LinkedIn Biobot transforms wastewater into privacy-first, predictive health intelligence. | Biobot is the pioneer and global leader in wastewater epidemiology, transforming sewage into a real-time...",
+    "url": "https://www.linkedin.com/company/biobot-analytics",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot - LinkedIn Biobot | 253 followers on LinkedIn. Design and development of IoT solutions | We are a company dedicated to design and develop IoT (Internet of Things) solutions for agriculture, industry and...",
+    "url": "https://www.linkedin.com/company/biobot",
+    "pass": 3
+   },
+   {
+    "quote": "Yew Tong Tan - Biobot Surgical Pte Ltd | LinkedInClarence Chia - Biobot Surgical | LinkedInJonathan Cardenas - biobot.industries | LinkedInBiobot Surgical - LinkedInBiobot Analytics: Culture | LinkedIn · Experience: Biobot Surgical Pte Ltd · Education: Nanyang Technological University · Location: Singapore · 193 connections on LinkedIn. View Yew Tong Tan’s profile on LinkedIn, a... · Experience: B",
+    "url": "https://sg.linkedin.com/in/yew-tong-tan-5b649bb9",
+    "pass": 3
+   },
+   {
+    "quote": "Clarence Chia - Biobot Surgical | LinkedInJonathan Cardenas - biobot.industries | LinkedInBiobot Surgical - LinkedInBiobot Analytics: Culture | LinkedIn · Experience: Biobot Surgical · Location: Singapore · 500+ connections on LinkedIn. View Clarence Chia’s profile on LinkedIn, a professional community of 1 billion members. Experiencia: biobot.industries · Educación: Universidad La Salle, Chihuahu",
+    "url": "https://sg.linkedin.com/in/clarence-chia-58525b13",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Biobot Surgical - Facebook May 29, 2026 · As Biobot Surgical continues to grow and innovate, our updated brand is a testament to the progress we've achieved together with our partners and the global community.",
+    "url": "https://www.facebook.com/biobotsurgical/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot Lifesciences - Facebook Biobot Lifesciences. 3 likes · 11 talking about this. Dedicated to advancing healthcare through innovative pharmaceutical solutions and sustainable...",
+    "url": "https://www.facebook.com/Biobotlifesciences/",
+    "pass": 3
+   },
+   {
+    "quote": "Biobot - Facebook Dec 13, 2016 · Biobot. 146 likes. BioBot is an open source and open hardware robotic platform meant to automatize lab protocols in the biology and chemistry fields.",
+    "url": "https://www.facebook.com/Biobot-369863809871700/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://biobot.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biobot.io/wasterwater-treatment-plants/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biobot.io/about-biobot/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://moge.ai/ja/product/biobot-analytics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forbesjapan.com/articles/detail/34119",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/biobot.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hibot.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Biobot_Analytics",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/biobot-analytics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/customer/biobot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seedliftsolutions.com/case-studies/biobot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/BiobotAnalytics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TeamBioBot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/biobot_iot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/biobotl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/biobot-analytics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/biobot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/yew-tong-tan-5b649bb9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/clarence-chia-58525b13",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/biobotsurgical/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Biobotlifesciences/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Biobot-369863809871700/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BiobotAnalytics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TeamBioBot",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Biobot 日本 導入",
+   "results": [
+    "https://biobot.io/",
+    "https://moge.ai/ja/product/biobot-analytics",
+    "https://forbesjapan.com/articles/detail/34119",
+    "https://www.firstcvc.jp/global/biobot.io",
+    "https://36kr.jp/502923/",
+    "https://wired.jp/article/anthrobots/",
+    "https://maomiyamoto.com/jp/blog/2024-12-12-noriko-endo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biobot.io/",
+    "https://hibot.co.jp/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "https://www.agibot.com/jp/",
+    "https://www.ucbjapan.com/about-ucb/summary"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Biobot_Analytics",
+    "https://biobot.io/",
+    "https://biobot.io/about-biobot/",
+    "https://jp.linkedin.com/company/biobot-analytics",
+    "https://jp.linkedin.com/company/biobot",
+    "https://www.mdpi.com/2079-3197/10/10/179",
+    "https://biobotsurgical.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/biobot",
+    "https://biobot.io/wp-content/uploads/2023/04/BIOBOT_CASE_STUDY_CLEMSON.pdf",
+    "https://biobot.io/customer_success_story/",
+    "https://www.seedliftsolutions.com/case-studies/biobot",
+    "https://www.casestudies.com/company/zendesk/case-study/biobot-zendesk-rapid-growth-quick-implementation-strong-results",
+    "https://www.boston-engineering.com/case_study/biobot/",
+    "https://www.hbsp.harvard.edu/product/821045-PDF-ENG"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Biobot",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ri_risu",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/ischool_jsic/n/n9f938bf6bb45",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Biobot",
+   "results": [
+    "https://x.com/BiobotAnalytics",
+    "https://x.com/TeamBioBot",
+    "https://x.com/biobot_iot",
+    "https://x.com/biobotl",
+    "https://x.com/hashtag/biobot",
+    "https://x.com/BiobotAnalytics/status/1786126691577770050",
+    "https://x.com/Biobotcrypto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Biobot",
+   "results": [
+    "https://www.linkedin.com/company/biobot-analytics",
+    "https://www.linkedin.com/company/biobot",
+    "https://sg.linkedin.com/in/yew-tong-tan-5b649bb9",
+    "https://sg.linkedin.com/in/clarence-chia-58525b13",
+    "https://mx.linkedin.com/in/jonathan-cardenas-3b851754",
+    "https://www.linkedin.com/company/biobot-surgical-pte-ltd/",
+    "https://www.linkedin.com/company/biobot-analytics/life/life-at-biobot"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Biobot",
+   "results": [
+    "https://www.facebook.com/biobotsurgical/",
+    "https://www.facebook.com/Biobotlifesciences/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/Biobot-369863809871700/",
+    "https://www.facebook.com/biobot.io/",
+    "https://www.facebook.com/biologybot/",
+    "https://www.facebook.com/biobot.farm/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://biobot.io/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Biobot X 投稿",
+   "results": [
+    "https://x.com/BiobotAnalytics",
+    "https://x.com/TeamBioBot",
+    "https://biobot.io/",
+    "https://www.app.biobot.io/",
+    "https://www.app.biobot.io/sample",
+    "https://note.com/jack_nobu/n/nb6f79fbc52c4",
+    "https://note.com/konho/n/nb0e22d72397d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

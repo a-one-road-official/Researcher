@@ -1,0 +1,521 @@
+{
+ "name": "有限会社ケーテック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T12:38:32.974314+00:00",
+ "official_url": "https://www.k-tec-mold.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "北村 昭夫",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "工場所在地",
+    "value": "ケーテック ファクトリー",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "５名",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "有限会社ケーテック - プラスチック金型製作会社",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "​弊社は30年にわたりプラスチック金型に携わってきました",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "は1995年から開始し、海外のコストメリットを最大限に活かした金型製作に取り組んできました",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、高度な加工技術を伴う金型の製造を行うための",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "他社製作の金型の修理改造にも対応しております",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "技術的にも国内と同等で高度な加工技術を伴う金型を製造しております",
+    "url": "https://www.k-tec-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | 有限会社ケーテック - プラスチック金型製作会社",
+    "url": "https://www.k-tec-mold.com/moldproduct",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 有限会社ケーテック - プラスチック金型製作会社",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型の設計、製造、輸出入",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型（ZAS,アルミ）",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品情報 | 有限会社ケーテック - プラスチック金型製作会社",
+    "url": "https://www.k-tec-mold.com/moldproduct",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作金型（ZAS,アルミ）",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形品の加工、輸出入（試作品を含む）",
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "pass": 1
+   },
+   {
+    "quote": "1個～20,000個の小ロットから量産まで可能",
+    "url": "https://www.ktec-inc.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "受注生産型 量産装置・ユニット製作サービス",
+    "url": "https://k-ktec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "受注生産型 量産装置・ユニット製作サービス",
+    "url": "https://k-ktec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "プラスチック（ABS樹脂、PC、POM）",
+    "url": "https://www.ktec-inc.com/business",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 | 長野県,精密部品,加工｜株式会社ケーテック — 事業内容 試作から量産まで～各種精密部品NC加工 高い技術力と充実した設備で、貴社のアイデアとニーズに確実にお応えします。 1個～20,000個の小ロットから量産まで可能。 短納期にも対応します。",
+    "url": "https://www.ktec-inc.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報｜ケーテック株式会社 — 光技術（OCT）検査機／ 画像検査機 塗工機・フィルム・ロールソリューション eAxle（エンジン）、減速機テストベンチ 小型手動ベンディング機具 採用情報 ケーテックってどんな会社？ 技術系募集要項 生産系募集要項 社員の声 エントリーシート",
+    "url": "https://k-ktec.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜ケーテック株式会社 — HOME ケーテックについて 会社案内 会社概要 無錫凱徳科自動化設備 有限公司 事業内容 FA設計・部品加工・製作／ 保全・メンテナンスサービス 加工部品・治具製作サービス 受注生産型 量産装置・ ユニット製作サービス 鋳造・圧延部品／ 物流倉庫管理サービス アジアへの一貫した対応 製品 ...",
+    "url": "https://k-ktec.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ケーテック株式会社事業内容 - 株式会社ケーテック私たちについて - ケイテック株式会社 車載機器、医療機器、通信ネッ...株式会社ケーテック会社概要 - 株式会社ケーテーテック — お車でお越しのお客さま 三ケ日インター下車、浜名湖レークサイドウエイを通過し 湖西方面へ約20分 豊川インター下車、国道1号線へ合流し、登り方向へ約40分 電車でお越しのお客さま JR東海道線「新所原駅」より徒歩で15分・車で3分 【大阪方面よりお越しの方】 新幹線で「豊橋駅」下車、JR ... 事業内容 ... ホーム 事業内容 会社案内 会社概要 ごあいさつ 主要取引先 採用情報 ビジネスパートナー募集 施工実績 お知らせ お問い合わせ 公式Instagram Don’t Stop Trying! K-TECH 株式会社ケーテック 〒452-0809 愛知県名古屋市西区花原町40 ©K-TECH",
+    "url": "https://k-ktec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 株式会社ケーテック — 事業内容 ... ホーム 事業内容 会社案内 会社概要 ごあいさつ 主要取引先 採用情報 ビジネスパートナー募集 施工実績 お知らせ お問い合わせ 公式Instagram Don’t Stop Trying! K-TECH 株式会社ケーテック 〒452-0809 愛知県名古屋市西区花原町40 ©K-TECH All right reserved.",
+    "url": "https://k-tech-nagoya.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケーテック — 株式会社 ケーテック 〒485-0084 愛知県小牧市大字入鹿出新田1107 TEL：0568-73-3399 FAX：0568-73-3329 会社案内 ︎ メッセージ ︎ 会社概要 ︎ 沿革 事業内容 ︎ 金型2D・3D加工 ︎ ガンドリル（深穴）加工 ︎ 特注・標準モールドベース加工 ︎ 非鉄加工",
+    "url": "https://www.advance-ktec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ケーテック株式会社｜石油化学プラント・産業設備工事... — 受付時間 24時間 MAILFORM メールでのお問い合わせ お問い合わせありがとうございます。 内容を確認次第、ご連絡いたします。 ご連絡先情報の相違やシステムエラー等によってお返事ができない場合がございます。",
+    "url": "https://www.ke-tec.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ケーテック — お問い合わせはこちら TEL 06-6346-2445 MAIL info@ktech.jp 露出型柱脚・鉄骨・外壁・耐火断熱・杭・ラス型枠 株式会社ケーテック 〒530-0001 大阪市北区梅田1-1-3-1000号 大阪駅前第3ビル10F16号 Tel:06-6346-2445 / Fax:06-6346-0847",
+    "url": "https://www.ktech.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ケーテック株式会社 — ご質問やご相談をお電話でも承ります。 Tel: 053-577-2002 （9：00〜17：00 土日・祝日・年末年始を除く） HOME ケーテックについて 会社案内 会社概要 無錫凱徳科自動化設備 有限公司 事業内容 FA設計・部品加工・製作／ 保全・メンテナンスサービス",
+    "url": "https://k-ktec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社ケーテック — 有限会社ケーテックでは、メールやお電話での求人ご応募・お問い合わせを承っております。 メールでのご応募・お問い合わせはご返信までお時間がかかる場合もございますので、お急ぎの方はお電話にて直接ご応募・お問い合わせ下さい。 尚、ご応募・お問い合わせの際は、下記 ...",
+    "url": "https://www.k-tec2001.com/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜ケーテック株式会社｜石油化学プラント・産業設備工事・機械メンテナンス・配管設備工事｜千葉県千葉市中央区",
+    "url": "https://www.ke-tec.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "取得した閲覧・購買履歴等の情報を分析し、ユーザーに適した新商品・サービスをお知らせするためのユーザーが利用しているサービスの新機能や更新情報、キャンペーン情報などをメール送付によるご案内",
+    "url": "https://www.ke-tec.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "第8条（お問い合わせ窓口）",
+    "url": "https://www.ke-tec.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見、ご質問、苦情のお申出その他個人情報の取扱いに関するお問い合わせは、下記の窓口までお願いいたします",
+    "url": "https://www.ke-tec.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ケーテックの記事一覧｜note（ノート） ケーテックさんの記事一覧です。 56歳で勤続30年の会社を退社・起業 50歳代からのリスタートを提案自ら体験しながら50歳・60歳の応援していきたい 60歳を迎えてつくづく感じます。「人生いろいろ」だと・・・・",
+    "url": "https://note.com/kotec/all",
+    "pass": 3
+   },
+   {
+    "quote": "ケーテック｜note Feb 15, 2021 · ケーテック 56歳で勤続30年の会社を退社・起業 50歳代からのリスタートを提案自ら体験しながら50歳・60歳の応援していきたい 60歳を迎えてつくづく感じます。 「人生いろいろ」だと・・・・",
+    "url": "https://note.com/kotec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "K-teQ (ｹｰﾃｯｸ） (@kS221116) / Posts / X K-teQ (ｹｰﾃｯｸ） (@kS221116) - Posts - 主にオートバイの修理を行っております🛠・一般修理・車検代行・出張修理・車両引き上げ・配送👨🔧 バイクの修理依頼、ご相談はDMください💌 | X (formerly Twitter)",
+    "url": "https://x.com/kS221116",
+    "pass": 3
+   },
+   {
+    "quote": "K-teQ (ｹｰﾃｯｸ） (@kS221116) / Posts / X Nov 16, 2022 · K-teQ (ｹｰﾃｯｸ） (@kS221116) - Posts - 主にオートバイの修理を行っております🛠・一般修理・車検代行・出張修理・車両引き上げ・配送👨🔧 バイクの修理依頼、ご相談はDMください💌 | X (formerly Twitter)",
+    "url": "https://x.com/kS221116",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ケーテック株式会社 (KTEC Co., Ltd.) | LinkedIn ケーテック株式会社 (KTEC Co., Ltd.) | LinkedInのフォロワー数36人。ケーテックでは、『一歩先行く設備メーカー』として、『Factory Automation（FA）分野におけるトータルサービス』を提供し、『産業用設備のライフサイクル』をサポートしています。産業用の自動化設備（FA設備）の『設計・製作 ...",
+    "url": "https://jp.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "pass": 3
+   },
+   {
+    "quote": "ケーテック株式会社 (KTEC Co., Ltd.) - 领英 (中国) ケーテック株式会社 (KTEC Co., Ltd.) | 在领英上有 36 位关注者。ケーテックでは、『一歩先行く設備メーカー』として、『Factory Automation（FA）分野におけるトータルサービス』を提供し、『産業用設備のライフサイクル』をサポートしています。産業用の自動化設備（FA設備）の『設計・製作 ...",
+    "url": "https://cn.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "pass": 3
+   },
+   {
+    "quote": "Tadanori Omoto - 代表取締役社長 (CEO )- ケーテック株式会社 (KTEC ...ケーテックの記事一覧｜note（ノート）加藤貞顕 - Wikipedianote：役員一覧 | 社長・取締役の合計7名社長交代のお知らせ｜ケーテック株式会社 代表取締役社長 (CEO )- ケーテック株式会社 (KTEC Co., Ltd.) · 職歴: 無錫凱徳科自動化設備有限公司 · 学歴: Mt. Hood Community College · 場所: 日本 · LinkedInのつながり119人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTadanori Omotoさんのプロフィールを閲覧しましょう。 ケーテックさんの記事一覧です。 56歳で勤続30年の会社を退社・起業 50歳代からのリスタートを提案自ら体験しながら50歳・60歳の応援して",
+    "url": "https://jp.linkedin.com/in/tadanori-omoto-60a608105",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ケイテック株式会社 | Sakata-shi Yamagata - Facebook株式会社ケイテック - FacebookFacebook - log in or sign upLog Into Facebook株式会社ケーテック | Inagi-shi Tokyo - Facebook株式会社ケィテック | Nagoya-shi Aichi - Facebookケーテック株式会社 - Facebook Oct 5, 2026 · ケイテック株式会社では、高級車の車検や追加整備も 確かな技術力で対応しており、お客様のお車を最適な コンディションに保つお手伝いをいたします。 車検や整備をご検討の方は、ぜひ当店へご相談くださ い。 ＃BMW ＃輸入車 ＃車検 ＃修理 Oct 15, 2026 · 株式会社ケイテック. 3,175 followers · 879 talking about t",
+    "url": "https://www.facebook.com/ktechco.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイテック - FacebookFacebook - log in or sign upLog Into Facebook株式会社ケーテック | Inagi-shi Tokyo - Facebook株式会社ケィテック | Nagoya-shi Aichi - Facebookケーテック株式会社 - Facebook Oct 15, 2026 · 株式会社ケイテック. 3,175 followers · 879 talking about this · 3 were here. 株式会社ケイテックの公式Facebookページです。新製品の情報をはじめ、製品を活用していただくためのティップス、そしてときにはものづくりの背景などもお届けいたします。 Connect with friends and the world around you on Facebook. Log into Fa",
+    "url": "https://www.facebook.com/KEITECH.CustomLures/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.k-tec-mold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-tec-mold.com/moldproduct",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-tec-mold.com/hamamatu",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ktec-inc.com/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-ktec.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-ktec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-tech-nagoya.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ke-tec.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ktech.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-ktec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotec/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kS221116",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ktechco.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KEITECH.CustomLures/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tadanori-omoto-60a608105",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kS221116",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケーテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.ktec-inc.com/business",
+    "https://denken-ec.com/trial/",
+    "https://k-ktec.co.jp/product/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "http://k-tech-art.com/",
+    "https://www.k-technology.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケーテック 会社概要 事業内容",
+   "results": [
+    "https://k-ktec.co.jp/business/",
+    "https://k-ktec.co.jp/company/",
+    "https://k-tech-nagoya.com/service/",
+    "https://www.advance-ktec.com/",
+    "http://www.kt-tec.co.jp/company/",
+    "https://www.k-technology.co.jp/",
+    "https://www.k-technology.co.jp/profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケーテック お問い合わせ メール",
+   "results": [
+    "https://www.ke-tec.jp/contact.html",
+    "https://www.ktech.jp/contact/",
+    "https://k-ktec.co.jp/contact/",
+    "https://www.k-tec2001.com/contact",
+    "https://keitech.co.jp/pages/3/",
+    "http://www.ktech-inc.jp/contact.html",
+    "http://www.kaytec.co.jp/sp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ケーテック",
+   "results": [
+    "https://note.com/kotec/all",
+    "https://note.com/kotec",
+    "https://note.com/kotech",
+    "https://note.com/",
+    "https://note.com/login",
+    "https://note.com/akasakatec/n/nca47b00a9a40",
+    "https://note.com/kaisyakachitrend/n/nfe186b0e7136"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ケーテック",
+   "results": [
+    "https://x.com/keitech_inc",
+    "https://x.com/00k_tech00",
+    "https://x.com/ktt7771",
+    "https://x.com/kS221116",
+    "https://x.com/keitech_inc/status/2113489948674535663",
+    "https://x.com/KeiTecPlanning",
+    "https://x.com/fukushima_nk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ケーテック",
+   "results": [
+    "https://jp.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "https://cn.linkedin.com/company/ケーテック株式会社-ktec-co--ltd--",
+    "https://jp.linkedin.com/company/ケイテック（株）",
+    "https://jp.linkedin.com/company/kaltech-corporation",
+    "https://jp.linkedin.com/in/tadanori-omoto-60a608105",
+    "https://jp.linkedin.com/company/kelteq",
+    "https://jp.linkedin.com/company/インターテック・サーティフィケーション（株）"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ケーテック",
+   "results": [
+    "https://www.facebook.com/ktechco.jp/",
+    "https://www.facebook.com/KEITECH.CustomLures/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ktec.jp/",
+    "https://www.facebook.com/ktec.kosai/",
+    "https://www.facebook.com/00ktech00/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケーテック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://jp.linkedin.com/in/tadanori-omoto-60a608105",
+    "https://note.com/kotec/all",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://k-ktec.co.jp/news/180614/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケーテック X 投稿",
+   "results": [
+    "https://www.instagram.com/p/Da2nirCp-qf/",
+    "https://www.instagram.com/reel/DXOr_YATJhB/",
+    "https://x.com/Katekinn_2/status/2126286293101645955",
+    "https://x.com/kS221116",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索9回）"
+ }
+}

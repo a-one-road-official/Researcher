@@ -1,0 +1,893 @@
+{
+ "name": "ROLLERI",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T12:14:16.273684+00:00",
+ "official_url": "https://rollerigroup.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Rolleri S.p.A. Tools for press brakes, punching and laser machines",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tools, accessories and innovative solutions for press brakes and panel benders.",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reduced press brake setup times thanks to fast clamping systems for all standards on the market (Preomecam, Wila, American, etc.). Rolleri clamping systems for press brakes represent an innovative solution for quickly clamping and releasing tools.",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Countries where we are present",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Vario is a patented variable V-die installed directly on the press brake bench. With this solution we can install a unique equipment on the press brake bench and vary the die openings through the CNC or through a manual system.",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A. Press Brake Tools, Punching tools and Clamping systems",
+    "url": "https://www.rolleriusa.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri USA - Tools for press brakes, punching and laser machines",
+    "url": "https://www.rolleriusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Countries where we are present",
+    "url": "https://www.rolleriusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY PRESENTATION - Media - Rolleri S.p.A.",
+    "url": "https://www.rolleritools.com/media/company-presentation",
+    "pass": 3
+   },
+   {
+    "quote": "Dental Priority Service & Support",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended Downloads",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive 3D Printing Materials Guide",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Progressively driving innovation to continually expand product portfolios.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1985, Rolleri S.p.A is a leading Italian supplier for sheet metal fabrication, specializing in the design, development, and manufacture of tools and fixtures for press brakes and punching machines. The company serves a wide range of sectors, including aerospace, automotive, construction, home furniture, household appliances, and maritime, to name just a few.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to a dedicated R&D team and around 2% of annual revenue reinvested into this activity, Rolleri has progressively driven innovation to continually expand its product portfolio and ensure a solutions offering that meets the requirements of its global customer base.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "“Our primary goal is to maintain Rolleri’s prominent position at the forefront of the sheet metal fabrication industry, so it’s vital we deploy the most advanced technologies available to quickly and effectively fulfill the specific needs of the various market segments in which we operate,” says Daniele Marzaroli, Sales and Marketing Director at Rolleri.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Daniele Marzaroli, sales and marketing director at Rolleri",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Breaking the mold to improve customer service.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are no longer forced to decline orders due to capacity limitations as we now have the capability and bandwidth to accept each of them and deliver them within shorter lead times. Overall, it’s just much easier for us to create and test new tool designs for customers, which has enabled us to increase our product portfolio by 4-5%,” he adds.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Pressing ahead and changing mindsets.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "3d printing real elastomers and other thermoplastics",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn about different 3D printing materials and essential information regarding application fit, material characteristics and discover the best choice for you.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "What you need to know about production tooling with 3D printing.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Get reasons for using additive manufactured production tooling with our guide that focuses on the business considerations in the production of tooling.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the Future of 3D Printing",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore the future of 3D printing with our webinar. Discover innovations, enhance efficiency, and stay ahead in your industry with Stratasys",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "tools and fixtures for press brakes and punching",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri has progressively driven innovation to",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "continually expand its product portfolio and ensure",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Our primary goal is to maintain Rolleri’s prominent",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Daniele Marzaroli, Sales and Marketing Director at",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Sales and Marketing Director at Rolleri",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "its manufacturing processes to meet evolving",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "changes in production methods during the last 40",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Breaking the Mold to Improve Customer",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "requirements. In a bid to future-proof its technology",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing. With a need to produce robust",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Fortus 3D printer as the solution of choice,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production floor and the R&D department. One of",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "its main applications is production of mold insert",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "prototypes for tools designed to form complex",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3D printed mold inserts are highly durable, enabling",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A complete 3D printed mold comprising both punch and die,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "previously achievable with its traditional suppliers.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our mold tool production process has drastically",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "testing process and find the optimum tool for our",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "traditional methods, which has increased our profit",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The Fortus 3D printer also helps Rolleri overcome the",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "traditional constraints of producing mold tools with",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "press brake tooling or custom metal form tooling with",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "we have been able to offer 3D printed polycarbonate",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Tech's goal is to offer a consultancy service for the development of new products, prototyping management and optimization of ongoing production processes to all customers who work with sheet metal.",
+    "url": "https://www.rolleriusa.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "and practical solutions. Through highly complex 3D simulation models we are able to create bending examples of various profile",
+    "url": "https://www.rolleriusa.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri is a producer of tools for press brakes, punching machines, and laser consumables. It offers tool holders, clamping systems, punching and panel bending tools, shear blades, accessories, and other products.",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ROLLERI 台湾代理店｜新武股份有限公司",
+    "url": "https://www.shinbu.com.tw/jp/brands/rolleri-ja/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Rolleri S.p.A. Tools for press brakes, punching and laser ... — Rolleri Spa produces standard and special tools for press brakes and punching machines and, thanks to the collaboration of trusted partners, is able to guarantee a widespread presence in every single market and a fast and reliable service.",
+    "url": "https://www.rolleritools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ROLLERI 台湾代理店｜新武股份有限公司 — Rolleri S.p.A.は1987年創業のファミリー企業で、プレスブレーキ金型業界の重要なリファレンスへと成長しました。 革新的なソリューションへの情熱、経験、研究開発により、ブ 新武股份有限公司は台湾代理店です。",
+    "url": "https://www.shinbu.com.tw/jp/brands/rolleri-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Xaba Inc.とRolleriが認知自律型コボットワークセルの開発に携わる — Jun 12, 2023 · このコラボレーションにより、xCognitionと Rolleri Robotic のコボットの統合が可能になりました。 産業用ロボットの導入と展開は、手間がかかり時間のかかる作業です。",
+    "url": "https://jp.linkedin.com/pulse/xaba-inc-rolleri-partner-develop-cognitive-autonomous?tl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A. Press Brake Tools, Punching tools and Clamping ... — Rolleri S.p.a. | Tooling Lab Everything you need for sheet metal working: bending tooling and clamping systems for all pressbrakes, punching tools, ironworker and laser consumables.",
+    "url": "https://www.rolleriusa.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri USA - Tools for press brakes, punching and laser machines — Rolleri Spa produces standard and special tools for press brakes and punching machines and, thanks to the collaboration of trusted partners, is able to guarantee a widespread presence in every single market and a fast and reliable service.",
+    "url": "https://www.rolleriusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY PRESENTATION - Media - Rolleri S.p.A. — Established in 1987 as a family business, Rolleri Spa has become, within a few years, an important point of reference for all those involved in sheet metal deformation.",
+    "url": "https://www.rolleritools.com/media/company-presentation",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A Utensili per presse piegatrici, per ... — Rolleri Spa, produce utensili standard e speciali per presse piegatrici e punzonatrici e, grazie alla collaborazione di partners fidati, è in grado di garantire una presenza capillare in ogni singolo mercato e un servizio veloce e affidabile.",
+    "url": "http://www.rolleri.it/",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Re-Shapes Metal Sheet Fabrication - Stratasys — Nov 6, 2020 · Breaking the mold to improve customer service. Around three years ago, Rolleri evaluated its technological capabilities to identify ways to innovate and find solutions to shifting customer requirements. In a bid to future-proof its technology offering, the company focused on additive manufacturing.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Rolleri S.p.A Uses Software & Services — Explore case studies featuring Rolleri S.p.A as the customer — learn how vendors and partners helped Rolleri S.p.A solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/rolleri-sp",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Re-Shapes Stratasys FDM Additive Manufacturing — Thanks to a dedicated R&D team and around 2% of annual revenue reinvested into this activity, Rolleri has progressively driven innovation to continually expand its product portfolio and ensure a solutions offering that meets the requirements of its global customer base.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TECH - Rolleri S.p.A. — Rolleri Tech's goal is to offer a consultancy service for the development of new products, prototyping management and optimization of ongoing production processes to all customers who work with sheet metal.",
+    "url": "https://www.rolleriusa.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Usa - Overview, News & Similar companies | ZoomInfo.com — Compare insights from companies similar to Rolleri Usa, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/rolleri-usa-llc/358537468",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Company Profile - Office Locations, Competitors ...Rolleri - Crunchbase Company Profile & FundingRolleri S.p.A. Information - RocketReachRolleri Usa LLC Overview - Salary.comRolleri - Crunchbase Company Profile & FundingOur Staff - Rolleri & Sheppard CPAS, LLP — See insights on Rolleri including office locations, competitors, revenue, financials, executives, subsidiaries and more at Craft.",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri - Crunchbase Company Profile & Funding — Rolleri manufactures tools and accessories for sheet metal forming and cutting equipment. The company produces standard and special tools for press brakes, panel benders and punching machines, along with shear blades, laser consumables and ironworker tooling.",
+    "url": "https://www.crunchbase.com/organization/rolleri-b0f7",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A. Information - RocketReachRolleri Usa LLC Overview - Salary.comRolleri - Crunchbase Company Profile & FundingOur Staff - Rolleri & Sheppard CPAS, LLP — Rolleri S.p.A. is a Machinery Manufacturing company located in IT with $27.5 million in revenue and 28 employees. Find top employees, contact details and business statistics at RocketReach. Discover essential details about Rolleri Usa",
+    "url": "https://rocketreach.co/rolleri-spa-profile_b4458f47fa52390b",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Usa LLC Overview - Salary.com — Discover essential details about Rolleri Usa LLC, including address, contact, and journey of our company's evolution.",
+    "url": "https://www.salary.com/research/company/rolleri-usa-llc-overview",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "33720 Lear Industrial Pkwy, Avon, OH 44011",
+    "url": "https://www.rolleriusa.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive 3D Printing Materials Guide",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Additive Tooling Solution Guide",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing in the Automotive Industry",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1985, Rolleri S.p.A is a leading Italian supplier for sheet metal fabrication, specializing in the design, development, and manufacture of tools and fixtures for press brakes and punching machines. The company serves a wide range of sectors, including aerospace, automotive, construction, home furniture, household appliances, and maritime, to name just a few.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "“This is just one example of our team finding new opportunities to optimize the use of FDM additive manufacturing to further add value to our business. I strongly believe that it will continue to serve as an essential technology for our industry, impacting the way we work and changing the mindset of our teams when it comes to designing and developing future applications,” he concludes.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "Download the case study",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "of sectors, including aerospace, automotive,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "its manufacturing processes to meet evolving",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing. With a need to produce robust",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "number of additive manufacturing technologies,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Integrating FDM additive manufacturing into",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to produce a variety of manufacturing tools to",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production unviable with traditional manufacturing",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "methods, forcing operators to manage with what",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the way our operators work and given them the",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "it means combining additive manufacturing with",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing to further add value to our business.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Technicians and engineers develop for you convenient",
+    "url": "https://www.rolleriusa.com/tech",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Thanks to a dedicated R&D team and around 2% of annual revenue reinvested into this activity, Rolleri has progressively driven innovation to continually expand its product portfolio and ensure a solutions offering that meets the requirements of its global customer base.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "pass": 3
+   },
+   {
+    "quote": "2% of annual revenue reinvested into this activity,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/rolleri",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Roller｜輝義 - note（ノート） Dec 25, 2025 · I was possessedby the devil in my flowing bloodthe color of a stack of billsI found in a pile of trashRoller, rollerI'll roll you alongI was tiredto have relied on loveI had forgottenthat I'm the type who can't be satisfiedRoller, rollerwe're not friendsRoller, rollerI'll roll you alongI have to",
+    "url": "https://note.com/mild_pothos9747/n/n0cb01ecbc10d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Rolleri S.p.A. - LinkedIn Rolleri is a leader in planning, development and production of press brake tools for the OE market and after-sales.",
+    "url": "https://www.linkedin.com/company/rolleri-s-p-a-",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri USA - LinkedIn Rolleri USA is headquartered in Avon, Ohio a suburb of Cleveland, Ohio where it inventories a wide range of tooling for all machines, including American, European and Wila / Trump style machines.",
+    "url": "https://www.linkedin.com/company/rolleri-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A. - LinkedIn India Born in 1987 as family-owned company, Rolleri SPA has become, in a few years, an important reference point for all those who deal with metal sheet bending. The combination of passion, dynamism,...",
+    "url": "https://in.linkedin.com/company/rolleri-s-p-a-",
+    "pass": 3
+   },
+   {
+    "quote": "Rolleri S.p.A. - LinkedIn Brasil Born in 1987 as family-owned company, Rolleri SPA has become, in a few years, an important reference point for all those who deal with metal sheet bending. The combination of passion, dynamism,...",
+    "url": "https://br.linkedin.com/company/rolleri-s-p-a-",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Mia Rolleri (@RolleriMia) / X 54 followers · 48 following. Joined Aug 2021. See the latest conversations with @RolleriMia",
+    "url": "https://x.com/RolleriMia",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rollerigroup.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.rolleritools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinbu.com.tw/jp/brands/rolleri-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/xaba-inc-rolleri-partner-develop-cognitive-autonomous?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000257.000019201.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%87%E3%83%AA%E3%83%86%E3%82%A3%E6%8A%95%E4%BF%A1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rolleritools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rolleriusa.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rolleriusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rolleritools.com/media/company-presentation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/rolleri-sp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rolleriusa.com/tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/rolleri-usa-llc/358537468",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/rolleri",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/rolleri-b0f7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/rolleri-spa-profile_b4458f47fa52390b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mild_pothos9747/n/n0cb01ecbc10d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rolleri-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rolleri-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/rolleri-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/rolleri-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RolleriMia",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ROLLERI 日本 導入",
+   "results": [
+    "https://www.rolleritools.com/",
+    "https://www.shinbu.com.tw/jp/brands/rolleri-ja/",
+    "https://jp.linkedin.com/pulse/xaba-inc-rolleri-partner-develop-cognitive-autonomous?tl=ja",
+    "https://prtimes.jp/main/html/rd/p/000000257.000019201.html",
+    "https://prtimes.jp/main/html/rd/p/000000005.000177430.html",
+    "https://www.webcartop.jp/2025/06/1645804/",
+    "https://car.watch.impress.co.jp/docs/news/2157829.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/フィデリティ投信",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://rolly.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI Japan",
+   "results": [
+    "https://www.rolleritools.com/",
+    "https://www.rolleriusa.com/products",
+    "https://www.rolleriusa.com/",
+    "https://www.rolleritools.com/media/company-presentation",
+    "http://www.rolleri.it/",
+    "https://www.linkedin.com/company/rolleri-s-p-a-",
+    "https://rolleri.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI manufacturing customer case study",
+   "results": [
+    "https://www.stratasys.com/en/resources/case-studies/rolleri/",
+    "https://www.casestudies.com/customer/rolleri-sp",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/stratasys_rolleri-sp_648355.pdf",
+    "https://www.rolleriusa.com/tech",
+    "https://www.rolleritools.com/",
+    "https://www.rolleriusa.com/tech/the-service",
+    "https://www.rolleritools.com/information"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.teachable.com/partners",
+    "https://www.arista.com/en/partner/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/rolleri-usa-llc/358537468",
+    "https://craft.co/rolleri",
+    "https://www.crunchbase.com/organization/rolleri-b0f7",
+    "https://rocketreach.co/rolleri-spa-profile_b4458f47fa52390b",
+    "https://www.salary.com/research/company/rolleri-usa-llc-overview",
+    "https://www.crunchbase.com/organization/rolleri",
+    "https://rollerisheppardcpas.com/about-us/our-staff/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ROLLERI",
+   "results": [
+    "https://note.com/mild_pothos9747/n/n0cb01ecbc10d?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/hardp",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ROLLERI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ROLLERI",
+   "results": [
+    "https://www.linkedin.com/company/rolleri-s-p-a-",
+    "https://www.linkedin.com/company/rolleri-usa",
+    "https://in.linkedin.com/company/rolleri-s-p-a-",
+    "https://br.linkedin.com/company/rolleri-s-p-a-",
+    "https://ee.linkedin.com/company/rolleri-tech",
+    "https://it.linkedin.com/in/francesco-rolleri-2076aab",
+    "https://es.linkedin.com/company/rolleri-s-p-a-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ROLLERI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ROLLERI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ROLLERI X 投稿",
+   "results": [
+    "https://x.com/RolleriMia",
+    "https://www.rolleritools.com/",
+    "https://www.rolleri.it/",
+    "https://x.com/rossi_marinella/status/2127206438242222166",
+    "https://www.pixiv.net/artworks/152663909",
+    "https://myroll.net/main",
+    "https://xfolio.jp/portfolio/official/fan_community/49770"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

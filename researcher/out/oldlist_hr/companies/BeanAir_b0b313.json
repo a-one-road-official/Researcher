@@ -1,0 +1,818 @@
+{
+ "name": "BeanAir",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T12:03:48.670234+00:00",
+ "official_url": "https://www.beanair.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "SATEVIS® ALPHA-INC SK 10T: High-precision wireless tri-axis inclinometer engineered for bridge safety and massive infrastructure.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® 2.4GHz | AX-3D SR: Industrial IoT sensor for predictive maintenance and real-time monitoring.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SATEVIS® ALPHA-INC: High-precision Bi-axis wireless inclinometer for construction site safety and structural health monitoring.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Satevis® Easy Sense: Rugged and high-precision sensors for real-time crack growth and joint movement tracking in civil engineering.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download Product Catalog",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision SATEVIS® LoRaWAN® sensors with 15km range. Designed for Data Fusion and AI-powered Structural Health Monitoring in harsh environments",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Field-proven sensors with built-in data logging. Wide variety of measurements: vibration, tilt, shock, IR temperature, Humidity, and analog DAQ for custom sensors.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PRECISION MONITORING FOR EVERY INDUSTRY",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PREDICTIVE MAINTENANCE",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision temperature and humidity monitoring via 2.4GHz wireless connectivity.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor crack growth and joint displacement in real-time. Satevis® Easy Sense offers rugged, high-precision wireless sensing for civil engineering and structural safety..",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve years of maintenance-free operation with our proprietary power-saving protocols. Our \"Green IoT\" approach eliminates the need for frequent battery changes, even in high-sampling applications.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn raw measurements into actionable insights. With BeanScape® (on-Premise Software) and Satevis® Cloud Application Software, monitor your assets in real-time, set automated alerts, and export high-precision data for deep structural analysis.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our engineers are ready to help you design the perfect wireless sensing solution for your project",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 01",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 02",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 03",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 04",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® Recalibration Process",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "SATEVIS® ALPHA-INC SK 10T: High-precision wireless tri-axis inclinometer engineered for bridge safety and massive infrastructure.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® 2.4GHz | AX-3D SR: Industrial IoT sensor for predictive maintenance and real-time monitoring.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "SATEVIS® ALPHA-INC: High-precision Bi-axis wireless inclinometer for construction site safety and structural health monitoring.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Satevis® Easy Sense: Rugged and high-precision sensors for real-time crack growth and joint movement tracking in civil engineering.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "SHM of a Spread Prestressed Concrete Slab Beam Bridge",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 01",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 02",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 03",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT SYSTEMS / 04",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® Recalibration Process",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Recent developments in sensor technology, especially when wireless technology is considered, have opened up new gates in terms of health monitoring and preemptive fault detection.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Furthermore, the high level of versatility, performance, and reliability of its wireless IOT sensors, in addition to a worldwide presence thanks to effective system integrators partners, Beanair has acquired an international outreach and continues to maintain a strong reputation with major customers in numerous sectors.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "The Quality Management System of Beanair has been successfully audited by TÜV Nord on 26.05.2017 and we are proud to be certified ISO 9001:2008.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice - The BeanDevice® is a wireless sensor/DAQ coming with a low power operation (works with rechargeable battery or primary cell), real-time wireless transmission and a high capacity data logger.",
+    "url": "https://www.aoe.co.il/BeanAir",
+    "pass": 3
+   },
+   {
+    "quote": "- The BeanGateway® is used to build and manage Beanair® wireless sensor network. As a gateway, it controls the external access to the network through a highly secured authentication procedure.",
+    "url": "https://www.aoe.co.il/BeanAir",
+    "pass": 3
+   },
+   {
+    "quote": "Ethernet or Modbus communication Protocols that comes with Indoor or Outdoor version.",
+    "url": "https://www.aoe.co.il/BeanAir",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "BeanDevice® 2.4GHz | ONE-TH: High-accuracy wireless sensor for pharmaceutical, medical, and industrial environmental monitoring.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® 2.4GHz | AX-3D SR: Industrial IoT sensor for predictive maintenance and real-time monitoring.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CUTTING-EDGE WIRELESS INDUSTRIAL SENSORS",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for: Rotating machinery, cooling towers, and industrial fans.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for: Clean rooms, pharmaceutical warehouses, and data centers.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for the most challenging environments. Our radio technology ensures seamless data transmission through concrete, steel, and high-interference industrial zones where standard sensors fail.",
+    "url": "https://www.beanair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration Monitoring inside an Automotive Components Plant | Poland",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensors, data acquisition devices and gateways for industrial monitoring.",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensing, data acquisition and gateway solutions for industrial monitoring.",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Success Stories | Wireless Industrial IOT Sensors - BeanAir - BeanAir",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® 2.4GHz | ONE-TH: High-accuracy wireless sensor for pharmaceutical, medical, and industrial environmental monitoring.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanDevice® 2.4GHz | AX-3D SR: Industrial IoT sensor for predictive maintenance and real-time monitoring.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIAL WIRELESS IoT SUCCESS STORIES",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "BeanAir delivers rugged and reliable wireless sensing solutions for the most demanding environments. Discover our global track record in Structural Health Monitoring, Industrial Automation, and Landslide detection through these real-world deployments.",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration Monitoring & Analysis in Automotive Plant",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Weight Monitoring on Cooling Tower | Nuclear Plant",
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration Monitoring inside an Automotive Components Plant | Poland",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensors, data acquisition devices and gateways for industrial monitoring.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensing, data acquisition and gateway solutions for industrial monitoring.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Wireless IoT Data Acquisition Device",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensors, data acquisition devices and gateways for industrial monitoring.",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensing, data acquisition and gateway solutions for industrial monitoring.",
+    "url": "https://www.beanair.com/partners-support.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT Data Acquisition Device",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Furthermore, the high level of versatility, performance, and reliability of its wireless IOT sensors, in addition to a worldwide presence thanks to effective system integrators partners, Beanair has acquired an international outreach and continues to maintain a strong reputation with major customers in numerous sectors.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensors, data acquisition devices and gateways for industrial monitoring.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless IoT sensing, data acquisition and gateway solutions for industrial monitoring.",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless high-end sensors (acceleration and shock, tilt / Inclinometers, temperature, humidity…) and wireless data acquisition.",
+    "url": "https://www.aoe.co.il/BeanAir",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "BeanAir® | 企業名 | 新川電機株式会社｜計測・制御のスペシャリスト",
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "pass": 3
+   },
+   {
+    "quote": "東京本社：東京都千代田区麹町4丁目3-3 新麹町ビル3F",
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エムジー（旧：株式会社エム・システム技研）",
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "pass": 3
+   },
+   {
+    "quote": "日本ヴィジョン・エンジニアリング株式会社​​",
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BeanAir ® | 新川電機株式会社｜計測・制御のスペシャリスト — BeanAir ® | 新川電機株式会社｜計測・制御のスペシャリスト 新川電機株式会社 https://www.shinkawa.co.jp > times_company > beanair",
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir ® Wireless IoT Sensors & Systems | Berlin, Germany ... — BeanAir ® Wireless IoT Sensors & Systems | Berlin, Germany ... BeanAir https://www.beanair.com",
+    "url": "https://www.beanair.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir Company — BeanAir Company BeanAir https://www.beanair.com > beanair-co...",
+    "url": "https://www.beanair.com/beanair-company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Find your distributor | integrator - BeanAir — Find your distributor | integrator - BeanAir BeanAir https://www.beanair.com > find-your-...",
+    "url": "https://www.beanair.com/find-your-distributor-integrator.html",
+    "pass": 3
+   },
+   {
+    "quote": "BEANAIR SENSORS Distributor - DigiKey — BEANAIR SENSORS Distributor - DigiKey DigiKey https://www.digikey.com > beanair-se...",
+    "url": "https://www.digikey.com/en/supplier-centers/beanair-sensors",
+    "pass": 3
+   },
+   {
+    "quote": "2.4GHz WIRELESS IOT SENSOR WIFI WIRELESS ... - BeanAir — 2.4GHz WIRELESS IOT SENSOR WIFI WIRELESS ... - BeanAir BeanAir PDF https://www.beanair.com > files > CATALOG-BEA...",
+    "url": "https://www.beanair.com/files/CATALOG-BEANAIR-SENSORS-2025.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir Sensors - YouTube — BeanAir Sensors - YouTube YouTube https://www.youtube.com > videos",
+    "url": "https://www.youtube.com/user/BeanairSensors/videos",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir : Leading the Future of Wireless Industrial Monitoring — BeanAir : Leading the Future of Wireless Industrial Monitoring YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=KHaYqGBK5wA",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir Technical Support Center | BTSC — BeanAir Technical Support Center | BTSC BeanAir https://www.beanair.com > support-ce...",
+    "url": "https://www.beanair.com/support-center-wireless-industrial-iot-sensors.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wireless IOT Sensors on a freeway interchange - BeanAir — Wireless IOT Sensors on a freeway interchange - BeanAir BeanAir https://www.beanair.com > large-scale...",
+    "url": "https://www.beanair.com/large-scale-deployment-of-wireless-industrial-iot-sensors-on-a-freeway-interchange.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impressum - BeanAir — Impressum - BeanAir BeanAir https://www.beanair.com > impressum",
+    "url": "https://www.beanair.com/impressum.html",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir - 2026 Company Profile, Team & Competitors - Tracxn — BeanAir - 2026 Company Profile, Team & Competitors - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/beanair/__cpw6MH4By8zv-sFCOdqXi2_9ujF8BtX9ILtlTXRg4CM",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir | A.O. Ezra Electronics 2002 Ltd — BeanAir | A.O. Ezra Electronics 2002 Ltd AO Ezra Electronics https://www.aoe.co.il > BeanAir",
+    "url": "https://www.aoe.co.il/BeanAir",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BeanAir - LinkedIn BeanAir - LinkedIn LinkedIn https://www.linkedin.com > beanair",
+    "url": "https://www.linkedin.com/company/beanair/",
+    "pass": 3
+   },
+   {
+    "quote": "BeanAir Tunisie | LinkedIn BeanAir Tunisie | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/phonix-technology",
+    "pass": 3
+   },
+   {
+    "quote": "‏ BeanAir Tunisie‏ | LinkedIn ‏ BeanAir Tunisie‏ | LinkedIn LinkedIn https://tn.linkedin.com > company",
+    "url": "https://tn.linkedin.com/company/phonix-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Damon Parsy – Applications engineer, Beanair GmbH - LinkedIn Damon Parsy – Applications engineer, Beanair GmbH - LinkedIn LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/damon-parsy-86a8ab14",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BeanAir Sensors | Berlin - Facebook BeanAir Sensors | Berlin - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/BeanAir/",
+    "pass": 3
+   },
+   {
+    "quote": "Huxter Pink Pepper & Vanilla Bean Air Fresheners ... - Facebook Huxter Pink Pepper & Vanilla Bean Air Fresheners ... - Facebook Facebook https://www.facebook.com > Huxter > Videos",
+    "url": "https://www.facebook.com/huxterhome/videos/our-new-air-fresheners-arent-just-for-the-car-add-them-to-your-christmas-tree-an/2266942253876061/",
+    "pass": 3
+   },
+   {
+    "quote": "Jelly Bean Air Freshener Car Reviews - Facebook Jelly Bean Air Freshener Car Reviews - Facebook Facebook https://www.facebook.com > fb-answers > jelly-bean-air-f...",
+    "url": "https://www.facebook.com/fb-answers/jelly-bean-air-freshener-car-reviews/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.beanair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beanair.com/partners-support.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beanair.com/success-stories-wireless-industrial-iot-sensors.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beanair.com/beanair-company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.beanair.com/images/slidshow-BeanAir-Partners-Support.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.shinkawa.co.jp/times_company/beanair",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wavee-plus.access-company.com/casestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jasa.or.jp/etwest/2019/exhibitors_data/pages/Zh7ykpWW2Q0.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asia.beasensors.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bbguide.jp/shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digikey.com/en/supplier-centers/beanair-sensors",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/user/BeanairSensors/videos",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zAk9mO0WmDk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://beamian.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/beanair/__cpw6MH4By8zv-sFCOdqXi2_9ujF8BtX9ILtlTXRg4CM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KHaYqGBK5wA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aoe.co.il/BeanAir",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/beanair/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/phonix-technology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tn.linkedin.com/company/phonix-technology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/damon-parsy-86a8ab14",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BeanAir/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/huxterhome/videos/our-new-air-fresheners-arent-just-for-the-car-add-them-to-your-christmas-tree-an/2266942253876061/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/jelly-bean-air-freshener-car-reviews/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BeanAir 日本 導入",
+   "results": [
+    "https://www.shinkawa.co.jp/times_company/beanair",
+    "https://wavee-plus.access-company.com/casestudy/",
+    "https://www.jasa.or.jp/etwest/2019/exhibitors_data/pages/Zh7ykpWW2Q0.html",
+    "https://asia.beasensors.com/ja/",
+    "https://www.lbmajapan.com/iot-indoorsensing",
+    "https://nikka-net.or.jp/business/tenko/bss/",
+    "https://www.kaiterra.com/ja/integrations",
+    "https://www.iij.ad.jp/svcsol/case/buddynet.html",
+    "https://www.sinto.co.jp/news/2294"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.beanair.com/",
+    "https://www.beanair.com/beanair-company.html",
+    "https://bbguide.jp/shop/",
+    "https://www.beanair.com/find-your-distributor-integrator.html",
+    "https://ftsafe.co.jp/contactpartners/",
+    "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner",
+    "https://metoree.com/companies/248/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1928",
+    "https://www.kgkjp.com/makers/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir Japan",
+   "results": [
+    "https://www.beanair.com/",
+    "https://www.digikey.com/en/supplier-centers/beanair-sensors",
+    "https://www.beanair.com/files/CATALOG-BEANAIR-SENSORS-2025.pdf",
+    "https://www.youtube.com/user/BeanairSensors/videos",
+    "https://www.youtube.com/watch?v=KHaYqGBK5wA",
+    "https://automationstation.net/wireless-iot-sensors/",
+    "https://x.com/beanair",
+    "https://www.newswire.com/news/beanair-announces-the-launch-of-a-new-product-range-dedicated-to-148874",
+    "https://www.iottechexpo.com/global/partners/beanair-gmbh/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir manufacturing customer case study",
+   "results": [
+    "https://www.beanair.com/support-center-wireless-industrial-iot-sensors.html",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.beanair.com/large-scale-deployment-of-wireless-industrial-iot-sensors-on-a-freeway-interchange.html",
+    "https://www.youtube.com/watch?v=zAk9mO0WmDk",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960Ox-TkVGP-TcGOlb9qkzvye9ikjLOPWFjOB63tU7bs7gLMcVYj",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://safetychain.com/resources/case-studies",
+    "https://scigate.com.my/bean-air-internet-of-everything-sensors-for-bridge-monitoring/",
+    "https://www.youtube.com/watch?v=KHaYqGBK5wA"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir white label OR reseller OR partner program",
+   "results": [
+    "https://beamian.com/partner-program/",
+    "https://www.beanair.com/find-your-distributor-integrator.html",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "https://www.globalitvision.com/partner-program/",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://salesrep.com/resellers",
+    "https://www.endurancesoftwares.com/white-label/reseller-program"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir founded funding employees revenue",
+   "results": [
+    "https://www.beanair.com/impressum.html",
+    "https://tracxn.com/d/companies/beanair/__cpw6MH4By8zv-sFCOdqXi2_9ujF8BtX9ILtlTXRg4CM",
+    "https://www.youtube.com/watch?v=KHaYqGBK5wA",
+    "https://www.aoe.co.il/BeanAir",
+    "https://www.beanair.com/large-scale-deployment-of-wireless-industrial-iot-sensors-on-a-freeway-interchange.html",
+    "https://automationstation.net/wireless-iot-sensors/",
+    "https://www.startbase.com/organization/beanair/",
+    "https://bullfincher.io/",
+    "https://www.owler.com/company/beisensors"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BeanAir",
+   "results": [
+    "https://note.com/letter_of_finity/n/n28f5b275d1ea",
+    "https://note.com/eiji_cook/n/nad03e27cee19",
+    "https://note.com/yuu_vape/n/n9b52a85dcdf1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:x.com BeanAir",
+   "results": [
+    "https://x.com/RockinJello/status/2119458756136440250?lang=bn",
+    "https://x.com/LLBeanJapan/status/1889631836793381039",
+    "https://x.com/gomasesami921/status/2123345214500970761/photo/1",
+    "https://x.com/RockinJello/status/2118718873520538011",
+    "https://x.com/RockinJello/status/2094812074899849224",
+    "https://x.com/UCC_COFFEE/status/1950828891708219903",
+    "https://x.com/Sarietha/status/1792228690589335713",
+    "https://x.com/gomasesami921"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com BeanAir",
+   "results": [
+    "https://www.linkedin.com/company/beanair/",
+    "https://www.linkedin.com/company/phonix-technology",
+    "https://tn.linkedin.com/company/phonix-technology",
+    "https://de.linkedin.com/in/damon-parsy-86a8ab14",
+    "https://www.linkedin.com/posts/bestech-australia_bestech-anshm-26-activity-7531493594512232448-yMtL",
+    "https://de.linkedin.com/in/fahdessid",
+    "https://nz.linkedin.com/in/zac-bean-b37409b4",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%94%A3%E6%A5%AD%E7%94%A8%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E6%8C%AF%E5%8B%95%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E5%BC%B7%E3%81%BF-halterhubx-jwx4e",
+    "https://ae.linkedin.com/company/vibspectrum-international-llc"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com BeanAir",
+   "results": [
+    "https://www.facebook.com/BeanAir/",
+    "https://www.facebook.com/huxterhome/videos/our-new-air-fresheners-arent-just-for-the-car-add-them-to-your-christmas-tree-an/2266942253876061/",
+    "https://www.facebook.com/100060895133320/videos/homemade-tom-brown-cereal-that-your-baby-will-love-%EF%B8%8F-ingredients-millets-white-a/1483356980554963/",
+    "https://www.facebook.com/fb-answers/jelly-bean-air-freshener-car-reviews/",
+    "https://www.facebook.com/huxterhome/posts/our-new-air-fresheners-arent-just-for-the-car-add-them-to-your-christmas-tree-an/1790525012550044/",
+    "https://www.facebook.com/61578367747257/posts/cheesy-bbq-black-bean-air-fryer-sweet-potatoes-fluffy-roasted-sweet-potatoes-stu/122195272946945591/",
+    "https://www.facebook.com/jose.xiloj.7/videos/i-get-called-mexican-a-lot-so-lets-clear-the-bean-air-where-are-you-from-lets-ge/998304269674618/",
+    "https://www.facebook.com/IrenesWorld2025/posts/familymart-the-coffee-bean-air-itam-a-refreshing-new-sight-in-air-itam-%E4%BA%9A%E4%BE%9D%E6%B7%A1-famil/122186032232798407/",
+    "https://www.facebook.com/interiobygodrej/posts/a-scented-tea-light-in-a-bowl-of-fresh-coffee-beans-is-the-perfect-diy-air-fresh/1898085410223733/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BeanAir note 社長",
+   "results": [
+    "https://note.com/b_ear/n/n4faa29586d32",
+    "https://note.com/b_ear/n/nb46127f34696",
+    "https://www.rxelectronics.jp/linecard.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "BeanAir X 投稿",
+   "results": [
+    "https://www.beanair.com/workshop-wireless-industrial-iot-sensors.html",
+    "https://www.beanair.com/general-terms-and-conditions.html",
+    "https://www.beanair.com/partners-support.html",
+    "https://x.com/BexiBeans",
+    "https://www.dailymotion.com/user/BeanAir",
+    "https://twitter.com/WBEN/status/1658800962155290624",
+    "https://x.com/xBeanie",
+    "https://www.instagram.com/beanxx/",
+    "https://gadget.phileweb.com/post-21731/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

@@ -1,0 +1,1688 @@
+{
+ "name": "株式会社三栄プラテック",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T12:09:14.449448+00:00",
+ "official_url": "http://www.saneipla.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "三江　昭文",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所　在　地",
+    "value": "〒939-8063 富山県富山市小杉1105",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "16 名",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "18名",
+    "url": "https://mono.ipros.com/company/detail/2007111/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック板加工全般 ・真空成形、圧空成形、プレス成形 ・熱曲げ加工（Ｒ曲げ加工）、接着・溶接加工 ・アクリル・塩ビ・ディスプレイ加工",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "真空成形法や圧空成形法は、プラスチック成形の代表といえる射出成形と比較して製品単価は高くなります",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり金型のコストが課題となる小ロット生産、短納期、特に大型サイズの製品は金型費用の差が大きくなるため、よりメリットがある成形方法です",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「新製品開発用のサンプルを低コストで製作したい…」「急ぎの開発案件であるため、早急に試作品を作ってほしい…」「量産前に様々な形状で試作品を作り、機能をチェックしたい…」「射出成形も視野に入れているが、小ロットなので一度真空成形で試作したい…」",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、お客様へ製品用途などの詳細をお伺いした上で、最適な樹脂素材をご提案することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "製品長さ・幅を考慮し、R曲げ加工による反りを軽減",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pmma-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pmma-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pvc-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pvc-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "いわゆるアンダーカット形状など様々な形状の製品に対応することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で培ってきた各種樹脂素材の知見、熱プレス成形の技術を用いて、型当たり痕を発生させず、高度な外観品質を持った製品へと仕上げることが可能です",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で培ってきた材料ノウハウをフル活用し、割れを考慮した成形を行い、高品質な製品をご提供します",
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリルは、外観品質が求めれる製品（医療機器など）に選定されることが多く、成形時の型痕・しわを抑制した上で加工することが求められます",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "特に塩ビの溶接については高度な技術を保有しており、熱プレス成形と組み合わせることで、高品質な製品をご提供することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品長さ・幅を考慮し、R曲げ加工による反りを軽減",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "理由② 成形が難しいPC（ポリカボネート）ですが、妥協を許さず、高品質な製品をご提供します！",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、お客様の求める製品の品質に応じて、型費の安価である木型等を活用した上で、品質も担保したものづくりを行っています",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきました真空成形ノウハウ・技術を活用することで、より外観品質が高い製品を製作いたしますので、お気軽にご相談ください",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "理由① 加熱による艶・光沢を抑えた綺麗な外観の製品を製作します！",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品の多くは、「シート成形」という",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、創業から40年以上、アクリル（PMMA）製品の製作に携わってまいりました",
+    "url": "https://www.saneipla.co.jp/service/pmma-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "ホッパー形状の製品を真空成形により一体成形化",
+    "url": "https://www.saneipla.co.jp/service/pmma-vacuum-forming/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、樹脂シートは熱収縮が大きく剛性が低いため、歪みや寸法の狂い等の問題が生じます",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂曲げ加工 (1)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリカーボネート樹脂加工 (3)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "塩化ビニール樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリプロピレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリチレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "PET樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂加工 (9)",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "理由① 入念なヒアリングを重ね、お客様に寄り沿った最適な設計・材質・加工提案を行います！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "その上で、ご要望に最適である、真空成形をはじめとした加工方法を検討し、設計・材質の提案まで行います",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "このお客様に真摯に寄り添う、当社の体制が樹脂成形品の試作パートナーとして当社が選ばれ続けている1つの理由です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、これまで様々な樹脂成形品の試作を承ってまいりました",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、試作時に手作業で切り出しNC治具費用を削減する、条件に沿った材質変更により材料費の削減するなど、お客様により満足いただけるよう努めております",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、幅広い形状・材質・サイズの真空成形の試作を手掛けており、豊富なノウハウを培っています",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、お客様からのあらゆるご要望にお応えするために、形状・材質・加工方法変更などの各種VA・VE提案を行ってまいりました",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "シート（樹脂板）成形とは？シート成形の種類を徹底解説！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形や真空成形をはじめ、樹脂の成形方法は様々です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "当記事では、真空成形に使用される主な型形状、型材質とその特性についてご紹介します",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "各型形状、材質の特",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形に使用される主な樹脂素材とその特性",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "当記事では、真空成形に使用される主な樹脂素材とその特性についてご紹介します",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "塩化ビニール樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリプロピレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリチレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "PET樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂加工 (9)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂曲げ加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリカーボネート樹脂加工 (3)",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "PETとは、エンジニアリングプラスチックの1種であるポリエチレンテレフタレートと呼ばれる樹脂材料です",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "PETは、曲げ加工性・溶接性に優れた材質です",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "理由② PETのみならず、用途に最適な材質をご提案します！",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、PETのみならず、様々な材質の曲げ加工を承っています",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、お客様へ製品用途などの詳細をお伺いした上で、最適な樹脂素材をご提案することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、同様に透明性を持つ、PCや塩ビ・アクリルなどへの材質転換も積極的にご提案させていただきます",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、お客様からのあらゆるご要望にお応えするために、形状・材質・加工方法変更などの各種VA・VE提案を行ってまいりました",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "なぜ制電グレードの樹脂は曲げ加工で曇るのか？対策方法を解説！",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "シート（樹脂板）成形とは？シート成形の種類を徹底解説！",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りには、樹脂で作られた製品があふれています",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "狙い通りのR寸法を実現する三栄プラテックの樹脂曲げ加工",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の曲げ加工品における材質選定のポイント",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の曲げ加工品には、アクリル、塩ビ、PC、PET、PEをはじめとした、幅広い樹脂材料が用いられてい",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂材料の接合方法って何が最適なの？樹脂材料別に解説！",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂曲げ加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリカーボネート樹脂加工 (3)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "塩化ビニール樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリプロピレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリチレン樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "PET樹脂加工 (1)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂加工 (9)",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的にPCはその材質特性上、①加熱すると発泡の恐れがある、②加熱してもすぐに冷えてしまう、③型跡がつきやすい、④弾性が高いので形状を出しづらい、といった問題から曲げ加工が難しい材質として知られています",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の曲げ加工品は単に曲げ加工を行うのみだと、端面の形状に乱れ・寸法精度の低下が発生します",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、お客様からのあらゆるご要望にお応えするために、形状・材質・加工方法変更などの各種VA・VE提案を行ってまいりました",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "なぜ制電グレードの樹脂は曲げ加工で曇るのか？対策方法を解説！",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり金型のコストが課題となる小ロット生産、短納期、特に大型サイズの製品は金型費用の差が大きくなるため、よりメリットがある成形方法です",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形 試作サービス - R曲げ・真空成形の三栄プラテック",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな真空成形での試作を検討するにあたり、よくお客様より、",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "「新製品開発用のサンプルを低コストで製作したい…」「急ぎの開発案件であるため、早急に試作品を作ってほしい…」「量産前に様々な形状で試作品を作り、機能をチェックしたい…」「射出成形も視野に入れているが、小ロットなので一度真空成形で試作したい…」",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックの真空成形試作サービスでは、こういったお困りごとを解決することが可能です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作をご検討中の方は、是非一度当社にご相談ください",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックの真空成形 試作サービスが選ばれる理由",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、お客様の試作の狙いを入念にヒアリングさせていただいております",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "このお客様に真摯に寄り添う、当社の体制が樹脂成形品の試作パートナーとして当社が選ばれ続けている1つの理由です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "理由② 豊富な試作ノウハウを用いることで、コストダウンが可能です！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、これまで様々な樹脂成形品の試作を承ってまいりました",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、試作時に手作業で切り出しNC治具費用を削減する、条件に沿った材質変更により材料費の削減するなど、お客様により満足いただけるよう努めております",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "理由③ 1個の試作はもちろん、試作後の量産まで対応します！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、単品・試作はもちろん、試作後の量産まで幅広く対応しております",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "特に小ロットの場合、「どこに依頼すれば良いか分からない…」とお悩みの方も多いかと思いますが、当社では柔軟に対応することがかのうですので、お気軽にご相談ください",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "理由④ スピード対応で、試作品をご提供します！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、ご要望いただけましたら、スピード対応で試作に対応することが可能です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "理由⑤ 豊富な真空成形の試作実績があります！",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、幅広い形状・材質・サイズの真空成形の試作を手掛けており、豊富なノウハウを培っています",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "この経験・ノウハウを活かすことにより、高品質な試作品をスピーディーに提供します",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作のことなら、当社にお任せください",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pmma-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pvc-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/ci/",
+    "pass": 1
+   },
+   {
+    "quote": "多種多様な設備と長年培った豊富な経験とノウハウにより、単品から量産までお客様のあらゆるニーズにお応えします",
+    "url": "https://www.saneipla.co.jp/ci/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "特注 透明窓/カバー製作サービス（漁船・ボート・ヨット・レストア車・レーシングカー）",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "漁船・ボート・ヨット・レストア車・レーシングカーなどの特注窓/カバーについて、こんなお困りごとあり",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "特注 透明窓/カバー製作サービス（漁船・ボート・ヨット・レストア車・レーシングカー）",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "漁船・ボート・ヨット・レストア車・レーシングカーなどの特注窓/カバーについて、こんなお困りごとあり",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "特に小ロット生産～中ロット生産に適した工法といえます",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "特注 透明窓/カバー製作サービス（漁船・ボート・ヨット・レストア車・レーシングカー）",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "漁船・ボート・ヨット・レストア車・レーシングカーなどの特注窓/カバーについて、こんなお困りごとあり",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "飛沫対策アクリル板、その他透明樹脂板、サイズ自由のオーダーメイド＆規格品製作販売",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作にあたり、こんなお困りごとありませんか？",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形の試作を依頼するにあたって、下記の",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "つまり金型のコストが課題となる小ロット生産、短納期、特に大型サイズの製品は金型費用の差が大きくなるため、よりメリットがある成形方法です",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、試作時に手作業で切り出しNC治具費用を削減する、条件に沿った材質変更により材料費の削減するなど、お客様により満足いただけるよう努めております",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（ポリカABS 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "床下点検ロボット用カバー（塩ビ 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱で軟化させたシート状のプラスチックを金型に密着させて成形する、自由度の高い加工方法です",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（PC 厚み15 R曲げ加工品）",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pmma-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pvc-bending/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用ケース（PC-ABS 圧空成形品）",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱で軟化させたシート状のプラスチックを金型に密着させて成形する、自由度の高い加工方法です",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "④高価な金型は必要なく、安価な木型で成形できる点",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（PC 厚み15 R曲げ加工品）",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用アクリルバイザー（アクリル 熱プレス成形品）",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、射出成形では必ず凹凸の両方の金型が必要となります",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、真空成形では条件に応じて、成形型の材質（木型・樹脂型・金型）を選定することが可能であるため、成形型の費用を安価に抑えることができます",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（ポリカABS 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "床下点検ロボット用カバー（塩ビ 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱で軟化させたシート状のプラスチックを金型に密着させて成形する、自由度の高い加工方法です",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリルは、外観品質が求めれる製品（医療機器など）に選定されることが多く、成形時の型痕・しわを抑制した上で加工することが求められます",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、真空成形等とは異なり、多少数量がまとまっていても、金型製作の必要がありません",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用アクリルバイザー（アクリル 熱プレス成形品）",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、金型製作の必要がなく、型費の大幅なコストダウンを実現することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "pass": 1
+   },
+   {
+    "quote": "木型は、金型と比較すると、型費のコストが大幅に安価となります",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（PC 厚み15 R曲げ加工品）",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気対策が求められる装置カバーや検査治具などでは、「制電グレード（帯電防止グレード）」の樹脂シート",
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの理由から、自動車はもちろん、医療、家電、食品など幅広い業界で重宝されています",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、長年培ってきた真空成形ノウハウを活かし、加工条件・治具の最適化により、この発泡を防止し不良率の低減を実現することが可能です",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用カバー（ポリカABS 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器用ケース（PC-ABS 圧空成形品）",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "AESの真空成形加工品は、自動車、産業機器から家庭用品まであらゆる場面で使用されています",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、この艶・光沢を抑えるために、加工条件の最適化に加え、設備環境、治具への工夫を施すことで、最大限まで艶・光沢の発生を抑えています",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/pmma-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "床下点検ロボット用カバー（塩ビ 真空成形品）",
+    "url": "https://www.saneipla.co.jp/service/pvc1-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/pvc1-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、熱可塑性樹脂シートを金型に吸着させて成形する加工法ですが、この工程で発生する成形不良の一",
+    "url": "https://www.saneipla.co.jp/service/pvc1-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "三栄プラテックでは、専用の治具等を用いて、このような特性を持つPP（ポリプロピレン）の寸法変化を可能な限り防止し、高品質な真空成形加工品の製作に努めています",
+    "url": "https://www.saneipla.co.jp/service/pp-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "シボ付きシートを使用した真空成形により、金型費を削減",
+    "url": "https://www.saneipla.co.jp/service/pp-vacuum-forming/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形は、コスト効率の良さから、自動車部品、家電製品など、私たちの身の回りの様々な製品に利用されて",
+    "url": "https://www.saneipla.co.jp/service/pp-vacuum-forming/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "R曲げ・真空成形の 三栄プラテック : トップページ — R曲げ・真空成形の 三栄プラテック : トップページ 株式会社三栄プラテック https://www.saneipla.co.jp",
+    "url": "https://www.saneipla.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - R曲げ・真空成形の 三栄プラテック — 会社概要 - R曲げ・真空成形の 三栄プラテック 株式会社三栄プラテック https://www.saneipla.co.jp > 会社案内",
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "三栄プラテック | 企業情報 | イプロスものづくり — 三栄プラテック | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2007111/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三栄プラテック の 会社概要 ・製品情報 | Metoree — 株式会社 三栄プラテック の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46244/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三栄プラテック （富山県）の 会社概要 ・役員 — 株式会社 三栄プラテック （富山県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/7230001000969",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 三栄プラテック の求人・採用情報 - ジョブズゴー — 株式 会社 三栄プラテック の求人・採用情報 - ジョブズゴー ジョブズゴー https://www.jobs-go.jp > jobs > company",
+    "url": "https://www.jobs-go.jp/jobs/company/243944",
+    "pass": 3
+   },
+   {
+    "quote": "サイトポリシー - R曲げ・真空成形の 三栄プラテック — サイトポリシー - R曲げ・真空成形の 三栄プラテック 株式会社三栄プラテック https://www.saneipla.co.jp > siteporicy",
+    "url": "https://www.saneipla.co.jp/siteporicy/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三栄プラテック の会社概要・製品情報 | Metoree — 株式会社 三栄プラテック の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46244/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "樹脂のr炉曲げ加工・真空成形の 三栄プラテック - Facebook 樹脂のr炉曲げ加工・真空成形の 三栄プラテック - Facebook Facebook https://www.facebook.com > jyushimagekako",
+    "url": "https://www.facebook.com/jyushimagekako/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.saneipla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/trial-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pet-bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pc-mage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pmma-bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pvc-bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/ci/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/ci/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pressure-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/hot-press-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pet-hot-pressing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pmma-hotpressing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pvc-hotpressing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pc-hot-press-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pc-abs-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/ps-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/aes-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pmma-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pvc1-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pp-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/abs-%E7%9C%9F%E7%A9%BA%E6%88%90%E5%BD%A2%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/pvc2-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/transport-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/robot-vacuum-forming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/service/r-bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/technology/r_mage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/katahi_fuyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saneipla.co.jp/proposal/20/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2007111/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46244/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fs222.formasp.jp/b324/form2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46244/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/jyushimagekako/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三栄プラテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://shinko56.com/plastic.html",
+    "https://www.saneipla.co.jp/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://www.xeffect.com/small/",
+    "https://tsutsumi-seisaku.com/product-prastic",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://www.saneipla.co.jp/service/trial-production/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三栄プラテック 会社概要 事業内容",
+   "results": [
+    "https://www.saneipla.co.jp/ci/profile/",
+    "https://mono.ipros.com/company/detail/2007111/",
+    "https://metoree.com/companies/46244/",
+    "https://compalyze.co.jp/company/7230001000969",
+    "https://www.jobs-go.jp/jobs/company/243944",
+    "https://doda.jp/DodaFront/View/Company/j_id__10047470626/",
+    "https://sanei-plastics.jp/company/",
+    "https://www.saneipla.co.jp/ci/history/",
+    "https://ja.nc-net.or.jp/company/79426/",
+    "https://www.saneipla.co.jp/ci/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三栄プラテック お問い合わせ メール",
+   "results": [
+    "https://www.saneipla.co.jp/siteporicy/",
+    "https://fs222.formasp.jp/b324/form2/",
+    "https://metoree.com/companies/46244/",
+    "https://mono.ipros.com/company/detail/2007111/",
+    "https://sanei-sangyou.com/contact/",
+    "https://ja.nc-net.or.jp/company/79426/",
+    "https://sanei-shiga.co.jp/pages/5/",
+    "https://sanei-plastics.jp/contact/",
+    "https://www.kyopla.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/79426/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 三栄プラテック",
+   "results": [
+    "https://note.com/sakai_innovation/n/ndf91917c538b",
+    "https://note.com/behomal/n/nd0fb93bb57f9",
+    "https://note.com/sakai_innovation/n/n982f1433afff",
+    "https://note.com/sakai_innovation/n/n4b873ef2c015",
+    "https://note.com/sakai_innovation/n/n673e1740772c",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/clipcorporation/n/n14bf3106f8ce",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/fab_kanano",
+    "https://note.com/hirosetakao"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 三栄プラテック",
+   "results": [
+    "https://x.com/SANEI_HYTECHS",
+    "https://help.x.com/en",
+    "https://x.com/platech8",
+    "https://x.com/sankyoplatec",
+    "https://x.com/lifeplatech",
+    "https://x.com/meiwapt",
+    "https://x.com/sankyoplatec/status/2123733089478160426"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三栄プラテック",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Akira/Fujita",
+    "https://jp.linkedin.com/pub/dir/Akira/Fujita/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/company/saneielec",
+    "https://lk.linkedin.com/in/chamindry-saparamadu-1911a65b",
+    "https://nl.linkedin.com/in/lance39",
+    "https://jp.linkedin.com/company/saneihy",
+    "https://www.linkedin.com/",
+    "https://fr.linkedin.com/in/guillaume-piqueras",
+    "https://jp.linkedin.com/in/京都プラテック-株式会社-789671326"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 三栄プラテック",
+   "results": [
+    "https://www.facebook.com/jyushimagekako/",
+    "https://www.facebook.com/jyushimagekako/photos/%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%AB%E9%80%8F%E6%98%8E%E5%8E%9A%E3%81%BF30mm%E3%81%AEr%E6%9B%B2%E3%81%92%E3%81%A7%E3%81%99%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E6%9D%BF%E3%81%AEr%E6%9B%B2%E3%81%92%E5%8A%A0%E5%B7%A5%E3%81%AF%E6%AD%A3%E7%A2%BA%E3%81%AAr%E5%AF%B8%E6%B3%95%E3%81%A7%E6%9B%B2%E3%81%92%E3%82%8B%E3%81%AE%E3%81%AF%E9%9B%A3%E3%81%97%E3%81%8F%E5%BC%8A%E7%A4%BE%E3%81%A7%E6%9C%80%E3%82%82%E9%A0%BB%E7%B9%81%E3%81%AB%E6%9B%B2%E3%81%92%E3%82%8B5mm%E5%8E%9A%E3%81%90%E3%82%89%E3%81%84%E3%81%AE%E6%9D%BF%E3%81%AFr%E3%81%8C%E5%A4%A7%E3%81%8D%E3%81%8F%E3%81%AA%E3%82%8B%E5%82%BE%E5%90%91%E3%82%B9%E3%83%97%E3%83%AA/440140662702292/",
+    "https://www.facebook.com/jyushimagekako/photos/%E3%82%AB%E3%83%90%E3%83%BC%E5%86%99%E7%9C%9F%E3%81%AF%E5%B9%85%E7%B4%84400mm%E3%81%90%E3%82%89%E3%81%84%E3%81%AE%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%AB%E8%A3%BD%E3%81%AE%E5%95%86%E5%93%81%E5%B1%95%E7%A4%BA%E5%8F%B0%E3%81%A7%E3%81%99%E3%81%93%E3%81%AE%E3%81%A8%E3%81%8D%E3%81%AB%E5%90%8C%E3%81%98%E5%BD%A2%E3%81%A7%E8%89%B2%E9%81%95%E3%81%84%E3%81%A7%E8%89%B6%E6%B6%88%E3%81%97%E9%80%8F%E6%98%8E%E3%81%A7%E3%82%82%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%A9%E3%81%A1%E3%82%89%E3%82%82%E6%8E%A5%E7%9D%80%E9%9D%A2%E3%81%8C%E9%80%8F%E3%81%91%E3%81%A6%E8%A6%8B%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E7%B6%BA%E9%BA%97%E3%81%AB%E4%BB%95%E4%B8%8A%E3%81%92%E3%82%8B%E3%81%AB/334541123262247/",
+    "https://www.facebook.com/photo.php?fbid=641478064271314&set=a.558936435858811&type=3",
+    "https://www.facebook.com/jyushimagekako/posts/%E9%80%B1%E3%81%AF%E3%81%98%E3%82%81%E3%81%AF%E5%A4%A9%E6%B0%97%E3%82%82%E8%89%AF%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E5%86%AC%E3%82%89%E3%81%97%E3%81%84%E5%A4%A9%E6%B0%97%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%86%99%E7%9C%9F%E3%81%AF%E5%A4%A9%E6%B0%97%E3%81%8C%E8%89%AF%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AB%E6%92%AE%E3%81%A3%E3%81%9F%E5%A2%97%E8%A8%AD%E3%81%97%E3%81%9F%E6%96%B0%E7%A4%BE%E5%B1%8B%E3%81%A7%E3%81%99%EF%BC%91%EF%BC%92%E6%9C%88%E3%82%88%E3%82%8A%E9%81%8B%E7%94%A8%E3%81%97%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E4%B8%AD%E3%81%AF%E6%9C%AA%E3%81%A0%E3%81%AB%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6/613752132007810/",
+    "https://www.facebook.com/sakai.dainisougyou/",
+    "https://www.facebook.com/nanbahc/posts/%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E4%BD%BF%E3%81%A3%E3%81%A6%E7%9C%9F%E4%BE%A1%E3%82%92%E7%99%BA%E6%8F%AE-%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%81%8B%E3%82%89%E7%81%BD%E5%AE%B3%E6%99%82%E3%81%BE%E3%81%A7%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E5%BD%B9%E7%AB%8B%E3%81%A4-%E3%82%A8%E3%82%A2%E3%83%BC%E3%82%B3%E3%83%83%E3%82%AF%E4%BB%98%E6%B0%B4%E7%BC%B6-%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%88%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E3%81%93%E3%81%AE2%E3%81%A4%E5%AE%9F%E3%81%AF%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E4%BD%BF%E3%81%86%E3%81%93%E3%81%A8%E3%81%A7%E9%87%8D%E3%81%84%E6%B0%B4%E3%81%AE%E6%8C%81%E3%81%A1%E9%81%8B%E3%81%B3/1703896361741775/",
+    "https://www.facebook.com/KKIrisu/videos/markforged%E7%A4%BE%E8%A3%BD3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BCmark-two%E5%8B%95%E4%BD%9C%E9%A2%A8%E6%99%AF/964634887390943/",
+    "https://www.facebook.com/KKIrisu/videos/tpu%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%8F%AF%E5%8B%95%E9%83%A8%E5%93%81%E3%81%AE%E8%A9%A6%E4%BD%9C%E5%93%81%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F/453124832340204/",
+    "https://www.facebook.com/jyushimagekako/photos/先日の成形品をトリミングしてから接着しています接着には注射器を使うのですが中に入れるのは溶剤なのでガラス製でなくてはなりません最近は医療現場でもプラスチック製が/379748332074859/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三栄プラテック note 社長",
+   "results": [
+    "https://note.com/sakai_innovation/n/ndf91917c538b",
+    "https://www.saneipla.co.jp/ci/message/",
+    "https://metoree.com/companies/46244/",
+    "https://www.youtube.com/watch?v=VVbEa6l9hpU",
+    "https://ja.nc-net.or.jp/company/79426/",
+    "https://mono.ipros.com/company/detail/2007111/",
+    "https://www.facebook.com/jyushimagekako/",
+    "https://www.youtube.com/@%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%89%E6%A0%84%E3%83%97%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF/videos",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.saneipla.co.jp/ci/profile/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三栄プラテック X 投稿",
+   "results": [
+    "https://www.saneipla.co.jp/category/shinkuuseikei/",
+    "https://www.youtube.com/watch?v=6y7klPDudY4",
+    "https://xtox.co.jp/kakouba/company/878ca533b5/",
+    "https://www.saneipla.co.jp/category/kaizen/",
+    "https://metoree.com/companies/46244/",
+    "https://ja.nc-net.or.jp/company/79426/",
+    "https://www.youtube.com/@%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%89%E6%A0%84%E3%83%97%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF/videos",
+    "https://www.facebook.com/jyushimagekako/",
+    "https://mono.ipros.com/company/detail/2007111/",
+    "https://www.saneipla.co.jp/proposal/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

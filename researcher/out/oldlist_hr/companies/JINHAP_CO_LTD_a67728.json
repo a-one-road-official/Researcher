@@ -1,0 +1,405 @@
+{
+ "name": "JINHAP CO,.LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T12:48:27.472913+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "korea jinhap co,.ltd - Facebook korea jinhap co,.ltd",
+    "url": "https://www.facebook.com/pages/korea-jinhap-coltd/1569498949947075/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jinhap.com:/en/?c=abt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.importgenius.com/suppliers/jinhap-co-ltd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/jinhap/overview",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tradeindata.com/exporter/cn/jinhap-co.,ltd/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jinhap.com:/en/?c=abt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kor.bizdirlib.com/ja/node/73198",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jinhap.com:/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jinhap.com:/en/?c=abt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/jinhap/overview",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://panjiva.com/Jinhap-Co-Ltd/28321911",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/jinhap-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/jinhap-co/27607971",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/korea-jinhap-coltd/1569498949947075/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JINHAP CO,.LTD",
+   "results": [
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://cookiedeal.io/en/company-search/3068102017/JINHAP-CO.,-LTD.",
+    "http://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社JINHAP CO,.LTD",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://www.emis.cn/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.jinhap.com/en/",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://www.komachine.com/en/companies/jinhap"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD 株式会社",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://cookiedeal.io/en/company-search/3068102017/JINHAP-CO.,-LTD.",
+    "https://kor.bizdirlib.com/ja/node/73198",
+    "http://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＪＩＮＨＡＰ　ＣＯ，．ＬＴＤ",
+   "results": [
+    "http://www.jinhap.com/en/",
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://www.privco.com/company/jinhap-co-ltd",
+    "https://www.emis.cn/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAPCO,.LTD",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://cookiedeal.io/en/company-search/3068102017/JINHAP-CO.,-LTD.",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "http://www.jinhap.com/en/",
+    "http://www.jinhap.com/en/?c=abt"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD Japan",
+   "results": [
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://kor.bizdirlib.com/ja/node/73198",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.importgenius.com/suppliers/jinhap-co-ltd",
+    "https://kor.bizdirlib.com/ja/node/277025",
+    "https://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD 日本",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://kor.bizdirlib.com/ja/node/73198",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.importgenius.com/suppliers/jinhap-co-ltd",
+    "https://kor.bizdirlib.com/ja/node/277025",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD K.K.",
+   "results": [
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.komachine.com/en/companies/jinhap",
+    "https://jinhap1.en.ec21.com/company_info.html",
+    "https://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD 日本 導入",
+   "results": [
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.importgenius.com/suppliers/jinhap-co-ltd",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://www.tradeindata.com/exporter/cn/jinhap-co.,ltd/",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://kor.bizdirlib.com/ja/node/73198",
+    "https://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JINHAP CO,.LTD Japan",
+   "results": [
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://kor.bizdirlib.com/ja/node/73198",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.importgenius.com/suppliers/jinhap-co-ltd",
+    "https://kor.bizdirlib.com/ja/node/277025",
+    "https://www.jinhap.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD manufacturing customer case study",
+   "results": [
+    "http://www.jinhap.com/en/",
+    "http://www.jinhap.com/en/?c=abt",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://panjiva.com/Jinhap-Co-Ltd/28321911",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://panjiva.com/Jinhap-Co-Ltd/36648638",
+    "https://www.anandgroupindia.com/gabriel-jinhap/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JINHAP CO,.LTD founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.emis.cn/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.privco.com/company/jinhap-co-ltd",
+    "https://www.zoominfo.com/c/jinhap-co/27607971",
+    "https://www.crunchbase.com/organization/jinhap",
+    "https://tracxn.com/d/companies/jinhap/__zvXRnpirXyfnEI-If-FG0cJW3EtWdp3hQf4OtDLTtWM",
+    "https://cookiedeal.io/en/company-search/3068102017/JINHAP-CO.,-LTD."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com JINHAP CO,.LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com JINHAP CO,.LTD",
+   "results": [
+    "https://x.com/jinhap18997",
+    "https://x.com/_Investor_Feed_/status/2059635907846975761",
+    "https://x.com/iFyancheng",
+    "https://x.com/_Investor_Feed_/status/2059698236345249880",
+    "https://x.com/San208939224/status/2048988092842041502",
+    "https://x.com/MaciejBerek/status/2116319402345869360",
+    "https://x.com/MLB/status/2106599089538548133"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com JINHAP CO,.LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com JINHAP CO,.LTD",
+   "results": [
+    "https://www.facebook.com/pages/korea-jinhap-coltd/1569498949947075/",
+    "https://www.facebook.com/jinhap-183120925050417/",
+    "https://www.facebook.com/Jinhap-Bollhoff-LTD-1584683528484870/",
+    "https://www.facebook.com/jinhap.jong/",
+    "https://www.facebook.com/진합볼호프-Jinhap-Bollhoff-1494578027425944/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/jinhap.ghu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD note 社長",
+   "results": [
+    "https://www.jinhap.com/cn/",
+    "https://kr.linkedin.com/in/changhee-han-2a63b7158/en",
+    "https://www.bloomberg.com/profile/company/JINHAZ:KS",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://cookiedeal.io/en/company-search/3068102017/JINHAP-CO.,-LTD.",
+    "http://www.jinhap.com/en/",
+    "https://in.marketscreener.com/insider/LEE-WON-JOON-A3AXKT/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINHAP CO,.LTD X 投稿",
+   "results": [
+    "https://www.jinhap.com/cn/",
+    "https://www.komachine.com/en/companies/jinhap/overview",
+    "https://www.tendata.com/en/buyer/jinhap-co-ltd-KORIc0e9e46decf2dd2fcc9f390b5f19645b.html",
+    "https://www.emis.com/php/company-profile/KR/Jinhap_CoLtd_en_3520195.html",
+    "https://www.instagram.com/jinhap.official/",
+    "https://www.jinhap.com/en/",
+    "https://thejinhao.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}
