@@ -1,0 +1,266 @@
+{
+ "name": "東邦エンジニアリング株式会社 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:27:06.727213+00:00",
+ "official_url": "http://e-tohoeng.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://e-tohoeng.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059601/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyo-eng.com/jp/ja/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-tohoeng.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohohd.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059601/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東邦エンジニアリング 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://pr.mono.ipros.com/topia/product/detail/2001491749/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.techno-labo.com/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.tohodensen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "東邦エンジニアリング 本社工場 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2059601/",
+    "https://www.toyo-eng.com/jp/ja/company/outline/",
+    "https://t-taniguchi5.wixsite.com/mysite-1",
+    "https://www.tohogas-energyengineering.jp/company/outline/",
+    "https://www.toyobo-eng.co.jp/about/profile/",
+    "https://syukatsu-kaigi.jp/companies/21992",
+    "https://job.mynavi.jp/28/pc/search/corp1200/outline.html",
+    "http://www.toho.ne.jp/overview/profile/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10174307361/",
+    "https://www.ome-toho.co.jp/company/gaiyo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東邦エンジニアリング 本社工場 お問い合わせ メール",
+   "results": [
+    "https://www.tohohd.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2059601/",
+    "https://www.toho-zinc.co.jp/inquiry/",
+    "https://www.tohogas-energyengineering.jp/inquiry/",
+    "https://www.tohoweb.co.jp/contact",
+    "https://toho-tobo.co.jp/toiawase.htm",
+    "https://www.tis.jp/inq/cti/",
+    "https://toho-intl.co.jp/contact/",
+    "https://www.e-tohoeng.com/contact",
+    "https://www.tohoeng.co.jp/cgi-bin/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 東邦エンジニアリング 本社工場",
+   "results": [
+    "https://note.com/sankituushin/n/n76d0645a0c8c",
+    "https://note.com/cxo_engineering/n/n50417acc6e89",
+    "https://note.com/toho_iot/n/nbef19cad2748",
+    "https://note.com/chang_arai/n/nfcfbcfc11caf",
+    "https://note.com/fond_ferret685/n/n624e79e0c6bb",
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://note.com/fisco_jp/n/ne721dfe059b7",
+    "https://note.com/tohosvc/n/n5939758aa253",
+    "https://note.com/ees_recruit/n/nf4a885b943f5",
+    "https://note.com/sankituushin/n/n570e4839507d?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:x.com 東邦エンジニアリング 本社工場",
+   "results": [
+    "https://x.com/FIW_RXJapan/status/2118538868232167651",
+    "https://x.com/FIW_RXJapan",
+    "https://x.com/trucknakanohito/reposts",
+    "https://x.com/ohmura_jimusho_/status/2120468740076949668",
+    "https://x.com/oshigoto_mie",
+    "https://x.com/chikudenchi_oji/status/2112537951058190823?utm_source=yjrealtime&utm_medium=search",
+    "https://x.com/kabu_shukatsu",
+    "https://x.com/japancoalenerg1",
+    "https://x.com/eneco_2013",
+    "https://x.com/chikudenchi_oji/status/2124738654895816875"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 東邦エンジニアリング 本社工場",
+   "results": [
+    "https://jp.linkedin.com/directory/companies/d",
+    "https://www.linkedin.com/pub/dir/%E2%9C%A1/*%E5%A1%A9",
+    "https://www.linkedin.com/pub/dir/%E5%93%B2%E7%94%B7/+",
+    "https://mz.linkedin.com/jobs/view/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E6%8E%A1%E7%94%A8%E5%8B%9F%E9%9B%86-at-kokusai-cable-ship-co-ltd-4445627730",
+    "https://jp.linkedin.com/in/masaki-urushihara-52959b4",
+    "https://mz.linkedin.com/jobs/view/open-roles-at-eneglobal-co-ltd-4444855034",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E6%9D%B1%E4%BA%AC%E2%98%85%E6%9C%AA%E7%B5%8C%E9%A8%93%E6%AD%93%E8%BF%8E%E3%80%91%E6%A0%AA%E5%BC%8F%E9%81%8B%E7%94%A8%E3%82%A2%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%88%EF%BC%88%E5%AE%8C%E5%85%A8%E8%82%B2%E6%88%90%E6%9E%A0%EF%BC%89%E2%80%BB%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%EF%BC%8F%E6%AE%8B%E6%A5%AD20h%EF%BC%8F%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E4%BD%93%E5%88%B6%E2%97%8E-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4481227351",
+    "https://www.linkedin.com/pub/dir/Hiromasa/+/jp-7671-Chiba,-Japan",
+    "https://vn.linkedin.com/in/buianhthu2709",
+    "https://jp.linkedin.com/in/edson-villamor-54b24a168"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:facebook.com 東邦エンジニアリング 本社工場",
+   "results": [
+    "https://www.facebook.com/japan.kawasaki/posts/%E6%9D%B1%E9%82%A6%E3%82%AC%E3%82%B9%E5%90%91%E3%81%91%E7%99%BA%E9%9B%BB%E5%AE%B9%E9%87%8F10%E4%B8%87kw%E7%B4%9A%E3%81%AE%E3%82%AC%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%82%92-jfe%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%88%E3%82%8A%E5%8F%97%E6%B3%A8-%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5%E3%81%AFjfe%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%BB%A5%E4%B8%8Bjfe%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%88%E3%82%8A/1472692851310049/",
+    "https://www.facebook.com/kanden.jp/posts/%E4%BB%8A%E9%80%B1%E3%82%82%E3%81%94%E5%AE%89%E5%85%A8%E3%81%AB%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E7%A5%9E%E6%88%B8%E5%96%B6%E6%A5%AD%E9%83%A8%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E6%B7%BA%E7%94%B0%E3%81%A7%E3%81%99-%E7%A7%81%E3%81%AF%E9%A3%9F%E5%93%81%E5%8C%96%E5%AD%A6%E9%87%91%E5%B1%9E%E7%B9%8A%E7%B6%AD%E5%B7%A5%E5%A0%B4%E3%81%AA%E3%81%A9%E3%81%AE%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E3%81%8C%E9%9B%BB%E6%B0%97%E3%82%84%E3%82%AC%E3%82%B9%E7%AD%89%E3%81%AE%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%92%E5%8A%B9%E7%8E%87%E3%82%88%E3%81%8F/1806856749343650/?locale=sl_SI",
+    "https://www.facebook.com/tokyogas.jp/posts/2024%E5%B9%B4%E5%BA%A6-%E6%96%B0%E3%82%A8%E3%83%8D%E5%A4%A7%E8%B3%9E%E6%96%B0%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E8%B2%A1%E5%9B%A3%E4%BC%9A%E9%95%B7%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E5%9B%BD%E5%86%85%E5%B7%A5%E5%A0%B4%E5%90%91%E3%81%91%E3%81%A7%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%AE%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E8%93%84%E9%9B%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A8%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E5%B0%8E%E5%85%A5-%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%BD%E3%83%AA%E3%83%A5/679104197810363/",
+    "https://www.facebook.com/YANMAR.Official/videos/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-%E3%83%A4%E3%83%B3%E3%83%9E%E3%83%BC%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%82%E3%82%8B%E3%83%A4%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AF%E6%96%B0%E5%86%B7%E5%AA%92r32%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E3%81%9F%E3%82%AC%E3%82%B9%E7%A9%BA%E8%AA%BF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0ghp%E3%81%A8%E3%81%97%E3%81%A6%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9Fm%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%92ghp-xair/1283114810534762/",
+    "https://www.facebook.com/seikoelectric/?locale=ja_JP",
+    "https://www.facebook.com/takahagicity/posts/915%E3%82%AA%E3%83%9A%E3%83%A9%E5%90%8D%E6%9B%B2%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88-mika-kuniifriends%E6%9D%BE%E4%B9%85%E4%BF%9D%E5%8F%8A%E3%81%B3%E6%89%8B%E7%B6%B1%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E7%B5%8C%E5%96%B6%E5%8D%94%E4%BC%9A%E5%89%B5%E7%AB%8B50%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E9%AB%98%E8%90%A9%E5%B8%82%E5%87%BA%E8%BA%AB%E3%81%AE%E3%82%AA%E3%83%9A%E3%83%A9%E6%AD%8C%E6%89%8B%E5%9C%8B%E4%BA%95%E7%BE%8E%E9%A6%99%E3%81%95%E3%82%93%E3%81%8C%E5%87%BA%E6%BC%94%E3%81%99%E3%82%8B%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC/809308221446335/",
+    "https://www.facebook.com/kanden.jp/posts/%E4%BB%8A%E5%BE%8C%E3%81%AE%E9%9B%BB%E5%8A%9B%E9%9C%80%E8%A6%81%E3%81%AE%E5%A2%97%E5%8A%A0%E3%82%92%E8%A6%8B%E6%8D%AE%E3%81%88%E3%81%A6-%E5%A4%A7%E9%98%AA%E5%8C%97%E9%83%A8%E3%81%AE%E7%AE%95%E9%9D%A2%E6%A3%AE%E7%94%BA%E3%81%AB%E9%85%8D%E9%9B%BB%E5%A1%94%E3%82%92%E8%A8%AD%E7%BD%AE-%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E6%9C%AC%E6%97%A5%E3%81%AF%E9%96%A2%E8%A5%BF%E9%9B%BB%E5%8A%9B%E9%80%81%E9%85%8D%E9%9B%BB-%E5%A4%A7%E9%98%AA%E6%94%AF%E7%A4%BE-%E5%A4%A7%E9%98%AA%E5%8C%97%E9%85%8D%E9%9B%BB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%88%E3%82%8A%E5%A4%A7%E9%98%AA/3873389296023708/",
+    "https://www.facebook.com/energyagencyfukushima/posts/%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%86%8D%E3%82%A8%E3%83%8D%E7%A0%94%E7%A9%B6%E4%BC%9A%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6-%E7%AC%AC1%E5%9B%9E%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%86%E7%A7%91%E4%BC%9A%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E4%BD%B5%E5%82%AC%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A-%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E5%9B%9E%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%86%E7%A7%91%E4%BC%9A%E3%81%AF8%E6%9C%888%E6%97%A5%E7%81%AB/636273715281168/",
+    "https://www.facebook.com/smsbridgesmagazine/posts/kenichi-ayukawa-managing-director-and-ceo-of-maruti-suzuki-india-limited-talks-a/1654209491378030/",
+    "https://www.facebook.com/JPOWER.PR/posts/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5%E3%81%AE%E9%99%B8%E4%B8%8A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%81%AB%E4%BF%82%E3%82%8B%E4%BA%8B%E6%A5%AD%E8%AD%B2%E5%8F%97%E3%82%92%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E9%A2%A8%E5%8A%9B%E4%BA%8B%E6%A5%AD%E3%81%AE%E5%9F%BA%E7%9B%A4%E5%BC%B7%E5%8C%96%E3%81%A8%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E6%88%90%E9%95%B7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%BE%E3%81%99-%E9%9B%BB%E6%BA%90%E9%96%8B%E7%99%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF2025%E5%B9%B411%E6%9C%887%E6%97%A5%E4%BB%98%E4%B8%89/1426447632616704/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "東邦エンジニアリング 本社工場 note 社長",
+   "results": [
+    "https://note.com/toyo_engineering/n/ncdad1bf41684",
+    "https://note.com/toyo_engineering/n/ne0e3c5ea596f",
+    "https://note.com/toyo_engineering/n/n4e330ff337a1",
+    "https://www.toyo-eng.com/jp/ja/company/news/?n=5444",
+    "https://note.com/toyo_engineering/m/m6f7201ebc34d",
+    "https://note.com/toyo_engineering",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://note.com/toyo_engineering/m/m9794fc67ddd2",
+    "https://www.youtube.com/watch?v=MIXEQYI5gHA"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "東邦エンジニアリング 本社工場 X 投稿",
+   "results": [
+    "https://x.com/kgbukabu/status/2013530140102307947",
+    "https://x.com/kgbukabu/status/2098212482292863115",
+    "https://note.com/good_dill292/n/n584559b968f0",
+    "https://syukatsu-kaigi.jp/companies/116824/company_studies",
+    "https://www.nikkei.com/article/DGXZQOUC26CHY0W4A420C2000000/",
+    "https://metoree.com/categories/5698/",
+    "https://job.mynavi.jp/27/pc/search/ind35010.html",
+    "https://www.jipa.or.jp/about/association-overview/list-of-subcommittees-and-councils",
+    "https://www.onecareer.jp/companies/5853/experiences/2027/12935/1357405",
+    "https://www.e-tohoeng.com/blank-4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

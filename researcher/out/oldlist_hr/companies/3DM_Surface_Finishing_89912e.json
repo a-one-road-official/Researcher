@@ -1,0 +1,627 @@
+{
+ "name": "3DM Surface Finishing",
+ "aliases": [],
+ "context": "旧営業リスト｜Post-processing｜未接触",
+ "researched_at": "2026-12-01T20:51:30.573869+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Machines can be configured for specific parts, materials and volumes. GenCore, the e-Blate 50 control system, is designed to integrate into automated production lines, and custom robotic automation is available.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "e-Blate 50 handles the rapid smoothing stage between printing and final polishing, so the manual stage that follows is shorter, lighter and more consistent. Manufacturers can reduce manual finishing labour by up to 95%.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "It finishes removable partial denture frameworks, crown and bridge substructures and copings, and implant bars and bridges. The same control applies to patient-specific medical parts, such as maxillofacial reconstructions.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "In aerospace and space that means injector and manifold passages, thin-wall ducts and rocket engine components in Inconel and other high-temperature alloys.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Download the industrial sell sheet (PDF) →",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive and motorsport",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Dental and industrial applications",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Hub case study: 3DM Surface Finishing - 3DM Surface Finishing",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Hub case study: 3DM Surface Finishing",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing has developed a new polishing technology for metal 3D printed parts, with assistance from AMTIL’s Additive Manufacturing Hub (AM Hub).",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM needed to combine its extensive experience of electro polishing with the most recent knowledge in LPBF, so the expertise available at Amiga Engineering and CSIRO’s Lab 22 facility was co-ordinated through the Additive Manufacturing Hub.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "How the Additive Manufacturing Hub helped",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "The AM Hub is an initiative delivered by AMTIL in partnership with the Victorian State Government to promote the adoption of additive manufacturing technology. For more information, please contact John Croft, AM Hub Manager, on 03 9800 3666 or email",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "A comprehensive machine replacement warranty",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "A comprehensive machine replacement warranty",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Machines can be configured for specific parts, materials and volumes. GenCore, the e-Blate 50 control system, is designed to integrate into automated production lines, and custom robotic automation is available.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal parts can take minutes to print and hours to finish. Every installation starts with a process optimisation step, tuning the settings to reach your target finish in the shortest time.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Printed cobalt chrome frameworks still go through several rounds of manual polishing. It takes skilled hands, it varies from technician to technician, and clasps, mesh and undercuts are hard to reach.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "e-Blate 50 handles the rapid smoothing stage between printing and final polishing, so the manual stage that follows is shorter, lighter and more consistent. Manufacturers can reduce manual finishing labour by up to 95%.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "The same process serves energy and power (heat-exchanger channels, cooling passages, fine fins and vanes) and tooling (conformal cooling channels in mould inserts).",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Software-controlled Ra down to around 1.2µm in 180 seconds, repeatable from one-off qualification to production volume.",
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "e-Blate 50 | Automated Surface Finishing for Metal 3D Printed Parts",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3D printed parts",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our patented Electro-Ablation process takes metal 3D printed parts from as-built to polish-ready in minutes, including the surfaces other methods can’t reach.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "That matters for printed parts, where one complex shape often needs different finishes on different surfaces.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven on a wide range of metal parts:",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electro-Ablation processes printed parts at speeds significantly higher than traditional methods.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Baseline testing showed processing speeds more than 10 times faster.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing has developed a new polishing technology for metal 3D printed parts, with assistance from AMTIL’s Additive Manufacturing Hub (AM Hub).",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "Surface finishing technologies to date have largely been ‘adapted’ from traditional machining industries, and not readily transferrable to the complex geometries and selective surface requirements of metal 3D printing. Most frustratingly, parts spend up to four times longer in post-processing than the time it took to print them.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM needed to overcome the inherent challenges of electro-polishing in the context of metal 3D printing, while providing surface finish control and significant time savings.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM is now optimising its advanced electro-ablation technique for common metal 3D printing materials and surface contours.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "Lab 22 provided the valuable materials science insights relevant to metal 3D printing using the LPBF process. Amiga Engineering printed parts using the specified materials for 3DM to undertake iterative development and optimisation.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "The AM Hub’s Build it Better voucher program enabled deep knowledge domains to collaborate and share insights, ultimately ensuring the rapid acceleration of product development for commercial benefit. The metal 3D printing sector is growing rapidly and requires a diverse knowledge base to translate great science into commercial impacts.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "The AM Hub is an initiative delivered by AMTIL in partnership with the Victorian State Government to promote the adoption of additive manufacturing technology. For more information, please contact John Croft, AM Hub Manager, on 03 9800 3666 or email",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3DM Surface Finishing - LinkedIn — In this field the costs of finishing 3d metal products can be higher than the printing itself. Processes can be manual intensive, slow, variable and often lead to micro contamination of the...",
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM surface finishing for additive manufacturing - LinkedIn — 3DM surface finishing is post-processing technology designed specifically for additive manufacturing with customised process solutions ready for automation.",
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing — e-Blate 50, powered by Electro-Ablation, smooths metal 3D printed parts in minutes, including internal channels and delicate features. Request a sample finish on your part.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact 3DM Surface Finishing | Request a Sample Finish — Talk to 3DM about finishing your metal 3D printed parts. Request a sample finish or ask about leasing an e-Blate 50.",
+    "url": "https://3dmsurfacefinishing.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing - LinkedIn — 3DM Surface Finishing is a disruptive Australian technology company. Our Electro-Ablation technology delivers the fastest metal material removal performance in the industry and can polish the most ...",
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing - Crunchbase Company Profile & FundingMetal and Surface Finishing: Surface Engineering by REM君原电子科技（海宁）有限公司 - 企查查海外ネットワーク | グローバルネットワーク | 企業情報 | 信越化学工... — 3DM Surface Finishing is a provider of electro-ablation technology for fastest metal material removal performance Metal Surface Finishing Solutions: REM Surface Engineering is the world’s leader in isotropic superfinishing",
+    "url": "https://www.crunchbase.com/organization/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing — Our patented Electro-Ablation process takes metal 3D printed parts from as-built to polish-ready in minutes, including the surfaces other methods can’t reach. Electro-Ablation can target specific areas of a part and leave the rest untouched.",
+    "url": "https://3dmsurfacefinishing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing - LinkedIn — Our Electro-Ablation technology delivers the fastest metal material removal performance in the industry and can polish the most difficult to reach surfaces. Unlike other polishing techniques, it is...",
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing - GitHub — GitHub is where 3DM Surface Finishing builds software.",
+    "url": "https://github.com/3DM-Surface-Finishing",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Hub case study: 3DM Surface Finishing — Mar 3, 2022 · 3DM is now optimising its advanced electro-ablation technique for common metal 3D printing materials and surface contours. How the Additive Manufacturing Hub helped Lab 22 provided the valuable materials science insights relevant to metal 3D printing using the LPBF process.",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing on LinkedIn: #polishing #3dprinting # ... — 3DM surface finishing is post-processing technology designed specifically for additive manufacturing with customised process solutions ready for automation ...",
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_additive-manufacturing-hub-case-study-3dm-activity-6831036464453812224-qbPV",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@3dmsurfacefinishing.com",
+    "url": "https://3dmsurfacefinishing.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "The AM Hub is an initiative delivered by AMTIL in partnership with the Victorian State Government to promote the adoption of additive manufacturing technology. For more information, please contact John Croft, AM Hub Manager, on 03 9800 3666 or email",
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AMTIL - Based in Port Melbourne, 3DM Surface Finishing has ... Jun 9, 2021 · Based in Port Melbourne, 3DM Surface Finishing has developed a new polishing technology for metal 3D printed parts, with assistance from AMTIL’s Additive...",
+    "url": "https://www.facebook.com/AMTILAUS/posts/based-in-port-melbourne-3dm-surface-finishing-has-developed-a-new-polishing-tech/5908314002527021/",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Motorsport - FacebookFacebook - log in or sign upLog Into Facebook3dm Custom Designs & Dancewear - FacebookUnited Surface Finishing - FacebookWow one... - 3D-Mags Architectural and Engineering Services Nov 10, 2021 · What's your driving style? Here are 2 of several different options of the well proven Ohlins DFV damper system that we offer. 🔥 Our 3DM Road Sport package for spirited driving! 🔥 ",
+    "url": "https://www.facebook.com/3DMmotorsport/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "3DM Surface Finishing - LinkedIn 3DM Surface Finishing is a disruptive Australian technology company. Our Electro-Ablation technology delivers the fastest metal material removal performance in the industry and can polish the...",
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM Surface Finishing - LinkedIn We have done what the industry thought was impossible - made metal surface finishing fast, affordable and repeatable. | 3DM Surface Finishing is a disruptive Australian technology company.",
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "pass": 3
+   },
+   {
+    "quote": "3DM surface finishing for additive manufacturing - LinkedIn 3DM surface finishing is post-processing technology designed specifically for additive manufacturing with customised process solutions ready for automation.",
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/3dm-surface-finishing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dmsurfacefinishing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_additive-manufacturing-hub-case-study-3dm-activity-6831036464453812224-qbPV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.faro.com/en/Resource-Library/Case-Study/3DM-Helander-Arm-Improves-Manufacturing-Skills",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/AMTILAUS/posts/based-in-port-melbourne-3dm-surface-finishing-has-developed-a-new-polishing-tech/5908314002527021/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DMmotorsport/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/3dm-surface-finishing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3DM Surface Finishing 日本 導入",
+   "results": [
+    "https://3dmsurfacefinishing.com/technology/",
+    "https://www.linkedin.com/company/3dm-surface-finishing",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "https://3dmsurfacefinishing.com/",
+    "https://www.nipponpaint-surf.com/products/groundwork/",
+    "https://www.3dpc.co.jp/articles/smooth-finishing-methods-3d-printed-parts",
+    "https://3dm-partners.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://3dmsurfacefinishing.com/contact/",
+    "https://www.linkedin.com/company/3dm-surface-finishing",
+    "https://www.crunchbase.com/organization/3dm-surface-finishing",
+    "https://www.remchem.com/",
+    "https://3dmsurfacefinishing.com/",
+    "https://www.qcc.com/firm/ddd74c0eae1b66e5005d3d3fc42ac723.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing Japan",
+   "results": [
+    "https://3dmsurfacefinishing.com/",
+    "https://3dmsurfacefinishing.com/technology/",
+    "https://www.linkedin.com/company/3dm-surface-finishing",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "https://github.com/3DM-Surface-Finishing",
+    "https://www.crunchbase.com/organization/3dm-surface-finishing",
+    "https://www.3dpc.co.jp/articles/smooth-finishing-methods-3d-printed-parts"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing manufacturing customer case study",
+   "results": [
+    "https://3dmsurfacefinishing.com/additive-manufacturing-hub-case-study-3dm-surface-finishing/",
+    "https://3dmsurfacefinishing.com/",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_additive-manufacturing-hub-case-study-3dm-activity-6831036464453812224-qbPV",
+    "https://www.faro.com/en/Resource-Library/Case-Study/3DM-Helander-Arm-Improves-Manufacturing-Skills",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "https://www.postprocess.com/wp-content/uploads/2017/10/Case-Study-3D-Metals-Surface-Finishing-Voxeljet.pdf",
+    "http://3dm.global/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing white label OR reseller OR partner program",
+   "results": [
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.servicenow.com/partners.html",
+    "https://www.progress.com/partners",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 3DM Surface Finishing",
+   "results": [
+    "https://note.com/ofton_nknk/n/n8ec10f249a39",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/kentabright",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3DM Surface Finishing",
+   "results": [
+    "https://x.com/NSBNsports/status/1909746928533094430",
+    "https://x.com/",
+    "https://x.com/hashtag/UTTBuilt",
+    "https://x.com/Metropoles/status/2123392774016045260",
+    "https://x.com/LegavreJerome/status/2124844243780870241",
+    "https://x.com/KyroGeorge",
+    "https://x.com/ByRobertMurray/status/2126423613406691718"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3DM Surface Finishing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 3DM Surface Finishing",
+   "results": [
+    "https://www.facebook.com/AMTILAUS/posts/based-in-port-melbourne-3dm-surface-finishing-has-developed-a-new-polishing-tech/5908314002527021/",
+    "https://www.facebook.com/3DMmotorsport/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/groups/935872633418647/",
+    "https://www.facebook.com/unitedsurfacefinishing/",
+    "https://www.facebook.com/3Dmagsarchitecture/posts/wow-one-of-the-best-and-hardworking-finishing-carpenter-of-3d-mags-congratulatio/1173851619641702/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing note 社長",
+   "results": [
+    "https://3dmsurfacefinishing.com/about-us/",
+    "https://www.linkedin.com/company/3dm-surface-finishing",
+    "https://rocketreach.co/3dm-surface-finishing-management_b7784ab0c524ee49",
+    "https://www.zoominfo.com/pic/3dm-surface-finishing/562239768",
+    "https://pe.linkedin.com/posts/nickwilliams99_3d-metal-surface-finishing-patented-ablation-activity-6915414496878493696-Vp81",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "https://3dmsurfacefinishing.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3DM Surface Finishing X 投稿",
+   "results": [
+    "https://3dmsurfacefinishing.com/technology/",
+    "https://github.com/3DM-Surface-Finishing",
+    "https://www.linkedin.com/company/3dm-surface-finishing",
+    "https://www.linkedin.com/posts/3dm-surface-finishing_3dm-surface-finishing-is-post-processing-activity-7213725918484127744-srai",
+    "https://www.youtube.com/watch?v=qYck-lLih0U",
+    "https://3dmsurfacefinishing.com/",
+    "https://www.3dmgame.com/contribute/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

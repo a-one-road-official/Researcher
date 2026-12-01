@@ -1,0 +1,726 @@
+{
+ "name": "株式会社千曲ライト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:30:11.770023+00:00",
+ "official_url": "http://www.chikumalite.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "長野県上田市中央東２番９号 TEL　0268-22-1456 FAX　0268-25-1484 E-mail　chikumal＠nifty.com",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "宮原 宏一",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "20名",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場・事務所",
+    "value": "971.81㎡／鉄骨造鉄板葺三階建 171.90 ㎡／鉄骨造鉄板葺平屋建",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主なる取引先",
+    "value": "富士通株式会社 日本発条株式会社 株式会社東芝 新光電気工業株式会社 三菱電機株式会社 東京特殊電線株式会社 シナノケンシ株式会社 山洋電気株式会社 ミネベア株式会社 サクラ精機株式会社 丸子警報器株式会社 株式会社サンコー 株式会社カワベ 他　（順不同、敬称略）",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は昭和24年9月に創業以来60有余年、「地域に密着した会社づくり」をコンセプトに、プラスチック製品の製造一筋に運営してまいりました",
+    "url": "http://www.chikumalite.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/csr",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/csr",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/news/update-20260521",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/news/update-20260521",
+    "pass": 1
+   },
+   {
+    "quote": "これからも地域の力を次代の製品技術に生かしお客様の要望に応える事に邁進いたします",
+    "url": "http://www.chikumalite.jp/news/update-20260521",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "社名は千曲川の近くでベークライト製品を製造開始したことに由来する",
+    "url": "http://www.chikumalite.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "インサート成形｜製品情報 | 株式会社千曲ライト｜長野県上田市プラスチック成形",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "）を装填して樹脂を装鎮する事で一体型として複合製品を作ります",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "異なる材料を組合せる事自体で、従来の複数工程を削減し短納期はもちろん製品精度の向上、コスト削減を目指します",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/facilities",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/facilities",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社は昭和24年9月に創業以来60有余年、「地域に密着した会社づくり」をコンセプトに、プラスチック製品の製造一筋に運営してまいりました",
+    "url": "http://www.chikumalite.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "良い人、良い製品、良い会社",
+    "url": "http://www.chikumalite.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "次代の製品を、世界へ",
+    "url": "http://www.chikumalite.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "これからも地域の力を次代の製品技術に生かしお客様の要望に応える事に邁進いたします",
+    "url": "http://www.chikumalite.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック製品の製造一筋に運営してまいりました",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "各種プラスチック製品・組立品の製造および販売、材料選択から",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "製品設計・金型設計製作・試作・量産まで行っております",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "■材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/csr",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/news/update-20260521",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/facilities",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "DREAM FACT♥RY CHIKUMA",
+    "url": "http://www.chikumalite.jp/about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail chikumal＠nifty.com",
+    "url": "http://www.chikumalite.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "）を装填して樹脂を装鎮する事で一体型として複合製品を作ります",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の優れた絶縁性と、金属の導電性の長所を巧みに取り入れる事により精密な電子機器などの部品として用いられます",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "インサートする対象は金属だけに限らず、プラスチック・セラミック・ネット・ガラス・木材など、多種多様な材料を組み合せる事が可能です",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット・低コスト・スピーディーなワークフロー",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "試作から、量産･組立てまで一貫生産",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計・金型設計製作・試作・量産まで行っております",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "■材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "インサート成形は、金型内にインサート品（",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品、組立用治具の成型品",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "自動車／電子産業／航空化学／食品加工／医療／一般工業",
+    "url": "http://www.chikumalite.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度調節機・ホッパードライヤー・ゲートカットロボ・コントローラ・除湿乾燥機・熱風乾燥機・粉砕機・集塵機 付属機械一式",
+    "url": "http://www.chikumalite.jp/facilities",
+    "pass": 1
+   },
+   {
+    "quote": "材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計・金型設計製作・試作・量産まで行っております",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "■材料選択から製品設計・金型設計製作・試作・量産",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "カセット金型 | 株式会社 千曲ライト ｜長野県上田市 ... — カセット金型 | 株式会社 千曲ライト ｜長野県上田市 ... 株式会社千曲ライト http://www.chikumalite.jp > lineup > mold",
+    "url": "http://www.chikumalite.jp/lineup/mold",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社千曲ライト - 樹脂・プラスチック - イプロス — 株式 会社千曲ライト - 樹脂・プラスチック - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社千曲ライト — 株式 会社千曲ライト 株式会社千曲ライト http://www.chikumalite.jp",
+    "url": "http://www.chikumalite.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社千曲ライト の企業 情報 | バフェット・コード — 株式 会社千曲ライト の企業 情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/799uf1c9q2/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社千曲ライト | AREC・Fiiプラザ会員紹介 — 株式 会社千曲ライト | AREC・Fiiプラザ会員紹介 東信州次世代イノベーションセンター https://higashishinshu-ngic.com > plaza > detail",
+    "url": "https://higashishinshu-ngic.com/plaza/detail.php?b=b10040&id=180",
+    "pass": 3
+   },
+   {
+    "quote": "沿革 | 株式 会社千曲ライト ｜長野県上田市プラスチック成形 — 沿革 | 株式 会社千曲ライト ｜長野県上田市プラスチック成形 株式会社千曲ライト http://www.chikumalite.jp > company > history",
+    "url": "http://www.chikumalite.jp/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 千曲ライト ｜長野県上田市 ... — お問い合わせ | 株式会社 千曲ライト ｜長野県上田市 ... 株式会社千曲ライト http://www.chikumalite.jp > contact",
+    "url": "http://www.chikumalite.jp/contact",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.chikumalite.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/csr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/news/update-20260521",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/lineup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/facilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/philosophy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/company/guidance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chikumalite.jp/facilities",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.chikumalite.jp/cms/wp-content/themes/chikuma-lite-theme/imgs/lower/lineup_nav_title.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2082394/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/799uf1c9q2/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.chikumakasei.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chikuma.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "千曲ライト 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "http://www.chikumalite.jp/lineup/mold",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.xeffect.com/small/",
+    "https://www.aiwalite.jp/plastic/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://www.ctflo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "千曲ライト 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2082394/",
+    "http://www.chikumalite.jp/",
+    "https://www.buffett-code.com/company/799uf1c9q2/",
+    "https://higashishinshu-ngic.com/plaza/detail.php?b=b10040&id=180",
+    "http://www.chikumalite.jp/company/history",
+    "https://www.openwork.jp/company.php?m_id=a0C2x00000WFN88",
+    "https://ja.nc-net.or.jp/company/71882/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1100001009954",
+    "https://chikuma-pla.co.jp/company",
+    "http://www.chikumalite.jp/company/outline"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "千曲ライト お問い合わせ メール",
+   "results": [
+    "http://www.chikumalite.jp/contact",
+    "http://www.chikumakasei.jp/contact/index.html",
+    "https://chikuma.com/contact/",
+    "https://www.chikuma-gr.co.jp/contact",
+    "https://chikuma-pla.co.jp/contact",
+    "http://www.chikuma-kozai.co.jp/form.html",
+    "https://chikuma-tr.jp/contact/",
+    "https://chikuma-s.com/privacypolicy.html",
+    "https://www.r-agent.com/company/g7222/",
+    "https://fa-right.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 千曲ライト",
+   "results": [
+    "https://note.com/486/n/n0724e59130c1",
+    "https://note.com/ltshinza_712/n/n479ac394cf36",
+    "https://note.com/yoro_official/n/n6e911537da29?hl=en",
+    "https://note.com/workation_lab/n/nbde9314ddab0",
+    "https://note.com/tender_hare667/n/n9f578c30ad60",
+    "https://note.com/webchikuma",
+    "https://note.com/moral_oriole3868/n/n2b6a01831008",
+    "https://note.com/tagoline/n/n88229305e829",
+    "https://note.com/486/n/n99c54e42d7b1",
+    "https://note.com/sabisabi_days/n/n7a31f95da7f9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 千曲ライト",
+   "results": [
+    "https://x.com/citychikuma/status/2123327352931569906",
+    "https://x.com/boaluznagano/status/2122612963177869428",
+    "https://x.com/citychikuma/status/2106899771101467079",
+    "https://x.com/boaluznagano/status/2064875494571655349",
+    "https://x.com/citychikuma/status/2114995277438521427",
+    "https://x.com/citychikuma/status/2029014185494167875",
+    "https://x.com/boaluznagano/status/2062913817525567751",
+    "https://x.com/boaluznagano/status/1932257338586780041",
+    "https://x.com/police_nagano/status/1970019576625967409"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 千曲ライト",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Masashi/+/jp-7657-Nagano,-Japan",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E5%8D%83%E6%9B%B2%E5%B8%82%EF%BC%9E%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E3%81%AE%E6%9D%90%E6%96%99%E8%A3%9C%E7%B5%A6%E3%83%BB%E9%81%8B%E6%90%AC-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E3%82%AB%E3%83%B3%E3%82%B2%E3%82%A4%E2%99%AA%E3%80%91%E3%82%A6%E3%83%AC%E3%82%B7%E3%82%A4%E6%AE%8B%E6%A5%AD%E3%81%BB%E3%81%BC%E3%83%8A%E3%82%B7%E2%99%AA-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4491281368",
+    "https://jp.linkedin.com/in/%E8%8E%89%E6%9E%9C%E5%AD%90-%E4%B8%AD%E5%B6%8B-9242b633b",
+    "https://jp.linkedin.com/in/%E6%B5%A9-%E7%AB%B9%E5%86%85-63493441",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E9%82%91%E6%A5%BD%E9%83%A1%E5%A4%A7%E6%B3%89%E7%94%BA%EF%BC%9E%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E7%94%A8%E3%82%B3%E3%82%A4%E3%83%AB%E3%81%AE%E6%BA%B6%E6%8E%A5-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E7%B5%8C%E9%A8%93%E6%B4%BB%E3%81%8B%E3%81%9B%E3%82%8B%E2%98%86%E3%80%91%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%82%E5%85%85%E5%AE%9F%E2%99%AA%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%EF%BC%81%E6%AE%8B%E6%A5%AD%E3%81%A7%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A%E7%A8%BC%E3%81%90%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4495896749",
+    "https://jp.linkedin.com/in/shinobu-takafuji-669367129",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E7%A6%8F%E5%B3%B6%E5%B8%82%EF%BC%9E%E3%82%AA%E3%82%A4%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%AB%E9%83%A8%E5%93%81%E3%81%AE%E9%81%8B%E6%90%AC-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E7%B5%8C%E9%A8%93%E3%81%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%A4%A7%E4%B8%88%E5%A4%AB%E2%98%86%E3%80%91%E3%82%A6%E3%83%AC%E3%82%B7%E3%82%A4%E6%AE%8B%E6%A5%AD%E3%81%BB%E3%81%BC%E3%83%8A%E3%82%B7%E2%99%AA%E7%A4%BE%E4%BC%9A%E4%BA%BA%E7%B5%8C%E9%A8%93%E3%82%92%E3%81%A4%E3%82%82%E3%81%86%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4493316807",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E4%B8%AD%E5%B7%A8%E6%91%A9%E9%83%A1%E6%98%AD%E5%92%8C%E7%94%BA%EF%BC%9E%E5%AE%9F%E8%A3%85%E6%A9%9F%E3%81%AE%E7%B5%84%E7%AB%8B%E3%83%BB%E9%85%8D%E7%B7%9A-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%AE%E6%96%B9%E5%A4%A7%E6%AD%93%E8%BF%8E%E2%99%AA%E3%80%91%E5%85%88%E3%81%AE%E4%BA%88%E5%AE%9A%E3%82%82%E7%AB%8B%E3%81%A6%E3%82%84%E3%81%99%E3%81%84%E2%99%AA%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%EF%BC%81%E9%AB%98%E5%8F%8E%E5%85%A5%E3%81%A7%E3%81%97%E3%81%A3%E3%81%8B%E3%82%8A%E7%A8%BC%E3%81%90%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4496576262",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E6%9D%BE%E9%98%AA%E5%B8%82%EF%BC%9E%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E9%83%A8%E5%93%81%E3%81%AE%E5%BA%A7%E3%82%8A%E5%A4%96%E8%A6%B3%E6%A4%9C%E6%9F%BB-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%8B%E3%82%89%E5%AE%89%E5%BF%83%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E2%99%AA%E3%80%91%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%82%E5%85%85%E5%AE%9F%E2%99%AA%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%EF%BC%81%E5%B0%91%E4%BA%BA%E6%95%B0%E3%81%AE%E8%81%B7%E5%A0%B4%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4491204782"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 千曲ライト",
+   "results": [
+    "https://www.facebook.com/chikuma.city/posts/%E6%89%8B%E8%A9%B1%E3%81%AE%E6%97%A5%E5%8D%83%E6%9B%B2%E6%A9%8B%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E7%82%B9%E7%81%AF%E5%BC%8F%E5%B8%82%E8%81%B4%E8%A6%9A%E9%9A%9C%E5%AE%B3%E8%80%85%E5%8D%94%E4%BC%9A%E3%81%A8%E5%B8%82%E3%81%AF9%E6%9C%8823%E6%97%A5%E3%81%AE%E6%89%8B%E8%A9%B1%E3%81%AE%E6%97%A5%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E6%89%8B%E8%A9%B1%E8%A8%80%E8%AA%9E%E3%81%AE%E6%99%AE%E5%8F%8A%E5%95%93%E7%99%BA%E3%81%AE%E3%81%9F%E3%82%81%E5%8D%83%E6%9B%B2%E6%A9%8B%E3%81%AE%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E7%82%B9%E7%81%AF%E5%BC%8F%E3%82%92%E5%B8%82%E5%BD%B9%E6%89%80%E3%81%A7%E9%96%8B%E5%82%AC/1502720205235930/",
+    "https://www.facebook.com/shinshu.chikuma/posts/%E7%AC%AC8%E5%9B%9E%E4%BF%A1%E5%B7%9E%E3%81%95%E3%82%89%E3%81%97%E3%81%AA%E7%94%B0%E6%AF%8E%E3%81%AE%E6%9C%88%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BB%8A%E5%B9%B4%E3%82%82%E5%8D%83%E6%9B%B2%E5%B8%82%E3%81%AE%E5%B0%8F%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%AE%E6%89%8B%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%A7%A8%E6%8D%A8%E3%81%AE%E6%A3%9A%E7%94%B0%E3%81%8C%E7%BE%8E%E3%81%97%E3%81%8F%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%EF%B8%8F%EF%B8%8F2026%E5%B9%B411%E6%9C%8822%E6%97%A5%E6%97%A52027%E5%B9%B43%E6%9C%8812%E6%97%A5%E9%87%91/1569133935243484/",
+    "https://www.facebook.com/shinshu.chikuma/posts/%EF%B8%8F%E6%88%B8%E5%80%89%E4%B8%8A%E5%B1%B1%E7%94%B0%E6%B8%A9%E6%B3%89%EF%B8%8F202609%E5%88%9D%E7%A7%8B%E9%87%91%E6%9C%A8%E7%8A%80%E3%81%AE%E9%A6%99%E3%82%8B%E4%BB%8A%E6%97%A5%E3%81%93%E3%81%AE%E9%A0%83%E5%8D%83%E6%9B%B2%E5%B8%82%E3%81%AB%E3%82%82%E7%A7%8B%E3%81%AE%E8%8A%B1%E3%80%85%E3%81%8C%E5%92%B2%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%A7%A8%E6%8D%A8%E3%81%AE%E6%A3%9A%E7%94%B0%E9%95%B7%E6%A5%BD%E5%AF%BA%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%82%82%E7%BE%8E%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E7%A7%8B%E3%81%AE%E8%8A%B1-%E5%8D%83%E6%9B%B2%E5%B8%82-%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91-%E3%83%A9%E3%82%A4%E3%83%88/1515195100637368/",
+    "https://www.facebook.com/boaluznagano/posts/match-highlight-%E3%83%90%E3%83%AB%E3%83%89%E3%83%A9%E3%83%BC%E3%83%AB%E6%B5%A6%E5%AE%89%E6%88%A6-%E3%83%8F%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%88%E5%85%AC%E9%96%8B-11%E6%9C%8815%E6%97%A5%E6%97%A5%E3%81%93%E3%81%A8%E3%81%B6%E3%81%8D%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A%E5%8D%83%E6%9B%B2%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E3%83%90%E3%83%AB%E3%83%89%E3%83%A9%E3%83%BC%E3%83%AB%E6%B5%A6%E5%AE%89%E6%88%A6%E3%81%AE%E3%83%8F%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%88%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%97%E3%81%BE%E3%81%99/1461571145955530/",
+    "https://www.facebook.com/chikuma.city/posts/%E5%A7%A8%E6%8D%A8%E3%81%AE%E6%A3%9A%E7%94%B0%E3%81%A7%E3%83%9A%E3%83%83%E3%83%88%E3%83%9C%E3%82%BF%E3%83%ABr%E3%81%AE-%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%8C%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99-%E5%B8%82%E5%86%85%E3%81%AE%E5%B0%8F%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%9F%E7%B4%845000%E5%80%8B%E3%81%AE%E3%83%9A%E3%83%83%E3%83%88%E3%83%9C%E3%82%BF%E3%83%ABr%E3%81%8C%E5%A7%A8%E6%8D%A8%E3%81%AE%E6%A3%9A%E7%94%B0%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E5%B9%BB%E6%83%B3%E7%9A%84%E3%81%AA%E5%85%89%E3%81%A7%E5%86%8D%E7%8F%BE%E3%81%95%E3%82%8C%E3%81%9F/1548993817275235/",
+    "https://www.facebook.com/shinshu.chikuma/posts/%E4%BF%A1%E5%B7%9E-%E9%95%B7%E9%87%8E-%E5%8D%83%E6%9B%B2%E5%B8%82-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1-by%E4%BF%A1%E5%B7%9E%E5%8D%83%E6%9B%B2%E8%A6%B3%E5%85%89%E5%B1%80-2026%E5%B9%B4%E3%82%82%E6%AE%8B%E3%81%99%E3%81%A8%E3%81%93%E3%82%8D%E3%81%82%E3%81%A81%E3%81%8B%E6%9C%88%E5%8D%83%E6%9B%B2%E5%B8%82%E3%81%AE%E5%86%AC%E3%81%AF%E9%9B%AA%E3%81%AF%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9%E9%99%8D%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8C%E6%9C%9D%E6%99%A9%E3%81%AE%E5%86%B7%E3%81%88%E8%BE%BC%E3%81%BF%E3%81%8C%E5%8E%B3%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8A%E8%BB%8A%E3%81%AF%E3%82%B9/1583847257105485/",
+    "https://www.facebook.com/shinshu.chikuma/posts/1561019829388228/",
+    "https://www.facebook.com/shinshu.chikuma/posts/%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E6%88%A6%E7%95%A5%E5%8F%8A%E3%81%B3%E7%99%BA%E4%BF%A1%E5%AF%BE%E5%BF%9C%E7%A0%94%E4%BF%AE%E4%BC%9A-%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BF%A1%E5%B7%9E%E5%8D%83%E6%9B%B2%E8%A6%B3%E5%85%89%E5%B1%80%E3%81%A7%E3%81%AF%E5%B8%82%E5%86%85%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%AB%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E6%88%A6%E7%95%A5%E3%81%AE%E5%85%B1%E6%9C%89%E3%81%A8%E8%A8%AA%E6%97%A5%E5%A4%96%E5%9B%BD%E4%BA%BA%E6%97%85%E8%A1%8C%E8%80%85%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%8A%B9%E6%9E%9C%E7%9A%84%E3%81%AA%E6%83%85%E5%A0%B1%E7%99%BA%E4%BF%A1/1543642267792651/",
+    "https://www.facebook.com/shinshu.chikuma/posts/1548387027318175/",
+    "https://www.facebook.com/chikumajoho/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "千曲ライト note 社長",
+   "results": [
+    "https://note.com/famous_guppy7580/n/nf5b3a5d16880",
+    "https://note.com/chikuma_machi/n/n48b4452397d5",
+    "https://doda.jp/DodaFront/View/Company/j_id__10000273358/",
+    "https://note.com/jtekt_kondou",
+    "https://u-car.nissan.co.jp/ucar/search/mNI/cS008/a45/d293_345_02946/",
+    "https://www.instagram.com/p/DWnZ0lkiUW9/",
+    "https://note.com/ici_center/n/n9b2122409b54",
+    "http://www.chikumakasei.co.jp/aisatu.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.chikumalite.jp/company/outline"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "千曲ライト X 投稿",
+   "results": [
+    "https://x.com/citychikuma",
+    "https://www.city.chikuma.lg.jp/soshiki/toshi_keikaku/kaihatsu_toshikeikaku/11/1608.html",
+    "https://x.com/citychikuma/with_replies",
+    "https://www.carsensor.net/usedcar/bDA/s073/nagano/c4519/index.html",
+    "https://www.goo-net.com/usedcar/brand-DAIHATSU/car-MOVE/pref-20/city-202185/",
+    "https://newspaper.ckm-mirai.org/%E4%BB%8A%E6%9C%88%E3%81%AE%E3%81%A1%E3%81%8F%E3%81%BE%E7%99%BE%E6%99%AF%E3%80%80%E5%8D%83%E6%9B%B2%E6%A9%8B%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97/",
+    "https://www.rftools.cl/?y=s8e0m7i2w8o6o6d2y9s6",
+    "http://www.chikumalite.jp/",
+    "http://www.chikumalite.jp/company",
+    "https://prtimes.jp/main/action.php?page=searchkey&search_word=株式会社千曲ライト"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部6頁・検索9回）"
+ }
+}

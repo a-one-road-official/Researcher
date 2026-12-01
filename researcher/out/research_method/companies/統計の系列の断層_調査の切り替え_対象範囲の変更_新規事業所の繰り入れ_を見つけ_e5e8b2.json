@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-10T23:01:50.391951+00:00",
+ "researched_at": "2026-12-01T20:32:30.216499+00:00",
  "evidence": {
   "一次情報の探し方": [
    {
@@ -98,158 +98,6 @@
    {
     "quote": "• これらの課題は、令和７年度調査研究事業において検討しており（課題２ 調査票回収率の向上／課題３ 統計精度",
     "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "４．母集団労働者数の推計方法の見直し（規模変更時の抽出率逆数の考え方等残された課題について） WG",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "３．達成精度計算等の推計式の検討・公表 有識者",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "➢ これまで、ベンチマーク（ウェイト）として用いる母集団労働者数の推計方法の改善等、断層縮小に向けた検討を",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "いつつ、第４回以降のWGにおいて、実装に向けた更なる検証を進める予定",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• ベンチマーク更新に向けた事業所母集団DBの推計",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• 産業分類間の接続検討のための事業所母集団DBを用いた推計",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "○ その後、新旧データ接続検討ワーキンググループにおいては、標本交替による新旧断層への対応、母集団情報の変更に伴う更新（比推定におけ",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4.48 Theory suggests that the APR formula will produce the largest estimate of price change, the GM the least and the RAP a little larger but close to the GM.¹⁰ Empirical examples generally support this proposition,¹¹ although with a small sample as in the example above, substantially different rankings for the RAP formula are possible depending on the prices.",
-    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Current thinking as presented in Koskimaki and Vartia (2001) for example is that hedonic equations should have log price as the dependent variable and should be estimated for each period. The use of weighted regressions is also supported by researchers such as Diewert. <back",
-    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "This is often referred to as the Boskin Report, see Boskin (1996). Boskin estimated that the United States CPI was biased upwards by about 1.1 percentage points a year. There were many submissions and views expressed about bias in the US CPI. For a semi–official perspective on the issue see Moulton (1996).",
-    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "fact p is better considered and estimated, not by itself, but in conjunction with q (see",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "year adopted by international agreement can be estimated by extrapolation from data",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "be equally important. Efforts should be made, therefore, to obtain correct estimated",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(contributions to national product) should be estimated as closely as possible for the",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "census data the most careful estimates of weights are hazardous but it may be possible",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "stage of the weighting process. Various devic es may then be used to estimate values of",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "numbers employed in different i ndustries multiplied by estimates of net output per head",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and ready; it can only be accept ed in default of census data. Estimates of weights so",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for valuation of net output in this sense, estimates of the correct weights should be",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and on the choice of series to represent wo rk done. First, accurate estimates of net",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "by rough estimates of value of net output, by value of gross outpu t, by employment or",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "is continuous, and to estimate the average proportion of the total work which is performed",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "completed units on a work-done basis. A variant of this method starts from an estimate of",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "months and it may be estimated that 5 per c ent of the total work is done in the first",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for combining these series can be more r oughly estimated than in the main weighting",
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -787,6 +635,158 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "４．母集団労働者数の推計方法の見直し（規模変更時の抽出率逆数の考え方等残された課題について） WG",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "３．達成精度計算等の推計式の検討・公表 有識者",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "➢ これまで、ベンチマーク（ウェイト）として用いる母集団労働者数の推計方法の改善等、断層縮小に向けた検討を",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "いつつ、第４回以降のWGにおいて、実装に向けた更なる検証を進める予定",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• ベンチマーク更新に向けた事業所母集団DBの推計",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• 産業分類間の接続検討のための事業所母集団DBを用いた推計",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "○ その後、新旧データ接続検討ワーキンググループにおいては、標本交替による新旧断層への対応、母集団情報の変更に伴う更新（比推定におけ",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "4.48 Theory suggests that the APR formula will produce the largest estimate of price change, the GM the least and the RAP a little larger but close to the GM.¹⁰ Empirical examples generally support this proposition,¹¹ although with a small sample as in the example above, substantially different rankings for the RAP formula are possible depending on the prices.",
+    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Current thinking as presented in Koskimaki and Vartia (2001) for example is that hedonic equations should have log price as the dependent variable and should be estimated for each period. The use of weighted regressions is also supported by researchers such as Diewert. <back",
+    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "This is often referred to as the Boskin Report, see Boskin (1996). Boskin estimated that the United States CPI was biased upwards by about 1.1 percentage points a year. There were many submissions and views expressed about bias in the US CPI. For a semi–official perspective on the issue see Moulton (1996).",
+    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "fact p is better considered and estimated, not by itself, but in conjunction with q (see",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "year adopted by international agreement can be estimated by extrapolation from data",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "be equally important. Efforts should be made, therefore, to obtain correct estimated",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(contributions to national product) should be estimated as closely as possible for the",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "census data the most careful estimates of weights are hazardous but it may be possible",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "stage of the weighting process. Various devic es may then be used to estimate values of",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "numbers employed in different i ndustries multiplied by estimates of net output per head",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and ready; it can only be accept ed in default of census data. Estimates of weights so",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for valuation of net output in this sense, estimates of the correct weights should be",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and on the choice of series to represent wo rk done. First, accurate estimates of net",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "by rough estimates of value of net output, by value of gross outpu t, by employment or",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is continuous, and to estimate the average proportion of the total work which is performed",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "completed units on a work-done basis. A variant of this method starts from an estimate of",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "months and it may be estimated that 5 per c ent of the total work is done in the first",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for combining these series can be more r oughly estimated than in the main weighting",
+    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
@@ -794,6 +794,31 @@
   "pass3": [
    {
     "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000516334.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -813,19 +838,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/kojinke/index2.html",
+    "url": "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "url": "https://www.stat.go.jp/info/today/033.html",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.dlri.co.jp/report/macro/442079.html",
@@ -833,9 +853,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "url": "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pari.go.jp/bsh/jbn-kzo/jbn-bsi/taisin/paper/jpn_pdf/172_j.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
@@ -853,6 +883,11 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
     "status": "ok",
     "method": "pdf"
@@ -863,12 +898,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "url": "https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.pref.tottori.lg.jp/secure/1353747/R6.1dansousetsumei.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000483366.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -878,28 +913,28 @@
     "method": "http"
    },
    {
-    "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/onsmethodologyworkingpaperseriesnumber12acomparisonofindexnumbermethodologyusedonukwebscrapedpricedata",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ecb.europa.eu/pub/pdf/scpsps/ecb.sps40~fb2e530fe6.en.pdf",
+    "url": "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imf.org/-/media/files/data/cpi/companion-publication/chapter-6-chain-drift-problem-and-multilateral-indices.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://huwdixon.org/onewebmedia/Index_Numbers_in_Theory_and_Practice.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/pii/S0828282X24013199",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.imf.org/-/media/files/data/cpi/chapter-9-updating-the-weights-and-linking-series.pdf",
-    "status": "http_403",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpsps/ecb.sps40~fb2e530fe6.en.pdf",
+    "status": "ok",
     "method": "pdf"
    }
   ]
@@ -909,14 +944,14 @@
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） site:note.com",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "https://www.soumu.go.jp/main_content/000516334.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
+    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "https://doi.org/10.15017/7183617",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
     "https://note.com/hiroshi_gomi/n/n244c6a44f6b4"
    ],
    "engines": [
@@ -932,15 +967,15 @@
     "https://www.soumu.go.jp/main_content/001021457.pdf",
     "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
     "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
+    "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
+    "https://www.stat.go.jp/info/today/033.html",
     "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/old_keisu/contents/gizisokuho_041118.html",
+    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -949,14 +984,14 @@
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） やり方",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "https://www.soumu.go.jp/main_content/000516334.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
+    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "https://doi.org/10.15017/7183617",
+    "https://www.pari.go.jp/bsh/jbn-kzo/jbn-bsi/taisin/paper/jpn_pdf/172_j.pdf",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
    ],
    "engines": [
@@ -969,14 +1004,14 @@
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） 事例",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "https://www.soumu.go.jp/main_content/000516334.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
+    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "https://doi.org/10.15017/7183617",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
    ],
    "engines": [
@@ -989,80 +1024,58 @@
    "query": "statistical series break linking coverage change fixed base index bias practice",
    "results": [
     "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
-    "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
     "https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/onsmethodologyworkingpaperseriesnumber12acomparisonofindexnumbermethodologyusedonukwebscrapedpricedata",
+    "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
+    "https://www.imf.org/-/media/files/data/cpi/companion-publication/chapter-6-chain-drift-problem-and-multilateral-indices.pdf",
+    "https://huwdixon.org/onewebmedia/Index_Numbers_in_Theory_and_Practice.pdf",
     "https://www.ecb.europa.eu/pub/pdf/scpsps/ecb.sps40~fb2e530fe6.en.pdf",
     "https://www.sciencedirect.com/science/article/pii/S0828282X24013199",
-    "https://www.imf.org/-/media/files/data/cpi/chapter-9-updating-the-weights-and-linking-series.pdf",
-    "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
     "https://link.springer.com/article/10.1007/s00362-021-01233-4",
-    "https://www.facebook.com/Premiumtimes/posts/under-the-revised-approach-the-nbs-linked-the-old-cpi-series-to-a-rebased-and-re/1329923932501261/",
-    "https://nrstatlab.github.io/planning-for-future/statistics/applied-statistics-ii/unit2.html"
+    "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@stat/documents/publication/wcms_761444.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
    "results": [
-    "https://note.com/takayukimatsuura/n/ncaabf2f7d7ab",
     "https://note.com/macromill/n/nbf9e14608d06",
     "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
-    "https://note.com/nanto_econ/n/n480d956bf5a9",
+    "https://note.com/dmaruyama/n/n772058a8a05a",
     "https://note.com/shijochosa_labo/n/n668acbaf00dc",
     "https://note.com/shijochosa_labo/n/ne78033b3e7e3",
-    "https://note.com/dmaruyama/n/n772058a8a05a"
+    "https://note.com/regal_robin4536/n/n2147d1df9dae",
+    "https://note.com/nanto_econ/n/n480d956bf5a9"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
-   "results": [
-    "https://jf.x.com/images/media-preview/2109235605674848689",
-    "https://x.com/smo_yutohisano/status/2075165578747342927",
-    "https://x.com/tweet_taiki/status/2107065764557824203",
-    "https://x.com/i/status/2078135756472901749",
-    "https://x.com/toukei_kentei/status/2073937196181295453",
-    "https://x.com/shindanchu/status/2114484172475793652",
-    "https://x.com/AISTATSCH/status/2074109719967683039"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
-   "results": [
-    "https://www.linkedin.com/pulse/作業ログ20240526-koji-hirai-h8pnf",
-    "https://jp.linkedin.com/pulse/statistical-characteristics-time-series-comprehensive-fatma-al-ajmi-beigf?tl=ja",
-    "https://jp.linkedin.com/learning/mos-cert-prep-excel-2019-associate/3863053",
-    "https://www.linkedin.com/help/learning/answer/a522782?lang=ja-JP",
-    "https://jp.linkedin.com/pulse/hidden-challenge-tracking-documenting-scope-changes-avoid-irfan-ahmad-gstxc?tl=ja",
-    "https://jp.linkedin.com/learning/excel-essential-training-microsoft-365-26102908/4035317",
-    "https://jp.linkedin.com/pulse/concise-basic-stats-series-part-xi-introduction-time-fonseca-aefse?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
    "results": [
-    "https://www.facebook.com/PRI.MOF.Japan/posts/9月1日-法人企業統計調査-令和7年46月期令和6年度年次別調査の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧ください/1192735222894708/",
-    "https://www.facebook.com/groups/764293973963585/posts/2819668035092825/",
-    "https://www.facebook.com/nliresearch/posts/1056325512955525/",
+    "https://www.facebook.com/nliresearch/posts/求められる毎月勤労統計の再見直し-賃金に対する注目度はこれまでにないほど高まっているが厚生労働省の毎月勤労統計は様々な問題を抱えており賃金動向-を正確に把握する/1056325512955525/",
+    "https://www.facebook.com/kanagawa.tokei.ch/",
     "https://www.facebook.com/SankeiShimbun/posts/28日に政府の地震調査委員会が公表した近畿地域における活断層の長期評価は20の主要活断層帯での見直しに加え24の活断層も新たに対象とした近畿地域は国内でも特に活/1539282641570408/",
-    "https://www.facebook.com/seikatsusoken/posts/ニュースリリース生活者への長期時系列調査-生活定点19922024の最新結果を発表本リリースではコロナ禍前後の意識や行動の変化に注目しましたhttpsseika/988707399727818/",
     "https://www.facebook.com/seikatsusoken/posts/サイト更新長期時系列調査生活定点の最新2024年データを公開中膨大なデータをグラフィカルに分かりやすく表示するとともに意外な発見やヒントを得たい方のために様々な/988155229783035/",
-    "https://www.facebook.com/ABeamConsultingJapan/posts/アビームコンサルティングは直近５年間で企業において新規事業開発に関与した経験者620名を対象に新規事業の取り組みに関する実態調査を実施しましたことをお知らせしま/1182836766434129/"
+    "https://www.facebook.com/seikatsusoken/posts/ニュースリリース生活者への長期時系列調査-生活定点19922024の最新結果を発表本リリースではコロナ禍前後の意識や行動の変化に注目しましたhttpsseika/988707399727818/",
+    "https://www.facebook.com/nliresearch/photos/ｉｍｆ-世界経済見通しワクチン普及などで回復格差が拡大ｉｍｆは今回の見通しを世界経済回復の断層線-亀裂の広がりfault-lines-widen-in-the-/3681231441978994/",
+    "https://www.facebook.com/seikatsusoken/posts/ニュースリリース生活者への長期時系列調査生活定点の最新2022年結果を発表2022年に過去最高を更新した主な項目は自分へのごほうびとして自分にプレゼントを買った/5504860272923283/"
    ],
    "engines": [
     "ddgs:google"
@@ -1076,11 +1089,32 @@
     "https://www.soumu.go.jp/main_content/001021457.pdf",
     "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
     "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
+    "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
     "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html",
+    "https://www.stat.go.jp/info/kenkyu/si/pdf/si29-1.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/old_keisu/contents/gizisokuho_041118.html",
+    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） X 投稿",
+   "results": [
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
+    "https://www.soumu.go.jp/main_content/000516334.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
+    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
+    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "https://doi.org/10.15017/7183617",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
    ],
    "engines": [
@@ -1090,36 +1124,18 @@
    "n_hits": 16
   },
   {
-   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） X 投稿",
-   "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.stat.go.jp/data/kojinke/index2.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.dir.co.jp/report/research/introduction/economics/indicator/20130214_006797.pdf",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.meti.go.jp/statistics/tyo/zenkatu/qa.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
    "query": "statistical series break linking coverage change fixed base index bias practice site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/meri-nova",
-    "https://www.linkedin.com/in/linlin-li",
+    "https://www.linkedin.com/in/statmike",
+    "https://www.linkedin.com/posts/ggospodinov_the-internal-information-loss-metric-printed-activity-7506268627084525568-dj7x",
     "https://www.linkedin.com/in/bilal-yurdakul-phd",
-    "https://www.linkedin.com/posts/tebogo-july_quantfinance-statisticalarbitrage-commodities-activity-7516490397158711296-kVb3",
-    "https://www.linkedin.com/in/fengyuz",
-    "https://www.linkedin.com/posts/wallstreetmojo_financialmodeling-valuation-equityresearch-activity-7503686589735383041-h0ff",
     "https://uk.linkedin.com/in/dr-shixuan-wang",
-    "https://uk.linkedin.com/in/hogan-tong",
-    "https://www.linkedin.com/in/sebastianraschka",
-    "https://www.linkedin.com/posts/danleedata_what-is-multicollinearity-vif-lets-learn-activity-7511440120315715586-BREx"
+    "https://www.linkedin.com/in/abhishekudanshiv",
+    "https://www.linkedin.com/in/jenny-yiyuanli",
+    "https://www.linkedin.com/pulse/why-probability-weighted-revenue-forecasting-critical-pfeffer-cma-eetdf",
+    "https://www.linkedin.com/in/devinincerti",
+    "https://www.linkedin.com/in/ru-sheng-396a53a4",
+    "https://www.linkedin.com/in/fengyuz"
    ],
    "engines": [
     "ddgs:bing",
@@ -1130,6 +1146,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T06:58:03.882303+00:00"
 }

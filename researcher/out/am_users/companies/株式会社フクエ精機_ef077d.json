@@ -1,0 +1,529 @@
+{
+ "name": "株式会社フクエ精機",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T20:34:11.354555+00:00",
+ "official_url": "http://www.fukueseiki.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "新潟県柏崎市畔屋954-1 (〒945-0112)",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社 員 数",
+    "value": "20名",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　福山知則",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "省力化・自動化機械設計 ・製作・複雑形状・微細形状の加工 及び、三次元加工",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "無理難題な製品を製作する際に意外とそこから生まれる発想も必要です",
+    "url": "http://fukueseiki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では産業用機械をはじめ半導体・医療・食品等、様々な分野の高精度・信頼性のある製品がこの工場から生まれ、活躍しています",
+    "url": "http://fukueseiki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (7)",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   },
+   {
+    "quote": "さまざまな分野で活躍する高精度な製品がこの工場で生まれています",
+    "url": "https://fukue-seiki.com/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "現在では産業用機械をはじめ半導体・医療・食品等、様々な分野の高精度・信頼性のある製品がこの工場から生まれ、活躍しています",
+    "url": "http://fukueseiki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットをはじめとした高精度の、そして信頼性ある機器がこの工場から生まれ、幅広い分野で活躍しています",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   },
+   {
+    "quote": "北陸自動車道 高速柏崎IC下車 、国道252号線を柏崎署へ向かって直進し、日吉交差点を右折 田塚交差点を右折し、県道11号線を北鯖石小学校を目指し、そこから1ｋｍ先右手に見えます",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   },
+   {
+    "quote": "北陸自動車道高速柏崎IC下車し、国道252号線を柏崎署へ向かって直進",
+    "url": "https://fukue-seiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "北陸自動車道 高速柏崎IC下車 、国道252号線を柏崎署へ向かって直進し、日吉交差点を右折 田塚交差点を右折し、県道11号線を北鯖石小学校を目指し、そこから1ｋｍ先右手に見えます",
+    "url": "http://fukueseiki.com/publics/index/2/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社長岡金型 | 新潟県長岡市西陵町２６７４番地３１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社齋藤金型製作所 | 新潟県燕市灰方５４１番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社清水金型製作所 | 新潟県燕市杣木３５３番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吉井金型製作所 | 新潟県燕市小池３４４２番地１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社北辰金型工業所 | 新潟県新潟市南区和泉６５１番地１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社小日向金型 | 新潟県燕市蔵関４７２番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タナカ金型 | 新潟県燕市吉田下中野２９４５番地３",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社本間金型製作所 | 新潟県燕市大関３３９番地１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社田辺金型 | 新潟県上越市木田２丁目１２番２１号",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社本宮金型 | 新潟県燕市八王寺２５８４番地２",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古澤金型 | 新潟県燕市東太田１１８２番地１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社滝石金型 | 新潟県上越市頸城区下千原７２８番地１",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社増田金型製作所 | 新潟県燕市日之出町７６番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社藤田金型製作所 | 新潟県燕市燕７６番地２",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社中林金型 | 新潟県燕市杉名９４８番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "微細三次元・微細部品・精密機械・ワイヤーカット加工・三次元CAD・CAMの【株式会社フクエ精機】",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   },
+   {
+    "quote": "t-fukuyama@fukueseiki.jp",
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "真鍮、銅、樹脂等",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社皆川合成樹脂 | 新潟県燕市小池字八人切５３０８番地２",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小物単品加工～同時5軸加工まで柔軟に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   },
+   {
+    "quote": "フクエ精機は様々な業界のお客様より小物単品加工～同時5軸加工まで、幅広く、柔軟に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式 会社フクエ精機 - イプロス — 株式 会社フクエ精機 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フクエ精機 （新潟県）の 会社概要 ・役員 - Compalyze — 株式会社 フクエ精機 （新潟県）の 会社概要 ・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/9110001017560",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社フクエ精機 | 加工 会社 ナビ - 営業製作所 — 株式 会社フクエ精機 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 新潟県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/G45QOJvvBUUj",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 フクエ精機 - 柏崎ものづくり企業ガイド — 株式会社 フクエ精機 - 柏崎ものづくり企業ガイド 柏崎技術開発振興協会 https://www.mvc-kashiwazaki.jp > Home > 旋盤",
+    "url": "https://www.mvc-kashiwazaki.jp/mono-guide/598",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "http://fukueseiki.com/publics/index/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 精密部品加工｜新潟県柏崎市｜製造業未経験OK・高定着率｜フクエ精機採用サイト",
+    "url": "https://fukue-seiki.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "新潟県の主要な生産用機械器具製造業関連企業一覧 Jul 31, 2025 · 株式会社フクエ精機 | 新潟県柏崎市大字畔屋954番地1 株式会社加藤精工 | 新潟県魚沼市中原172番地2 セキ技研株式会社 | 新潟県南魚沼市早川354番地32 泰和興産株式会社 | 新潟県魚沼市根小屋1251番地6",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "新潟県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "大島農機株式会社 | 新潟県上越市寺町３丁目１０番１７号",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社近栄鉄工所 | 新潟県柏崎市西本町１丁目１番１１号",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "守門機工株式会社 | 新潟県魚沼市細野１４４番地３",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユーアンドエム | 新潟県長岡市北荷頃４７５６番地",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社太陽工機 | 新潟県長岡市西陵町２２１番３５",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンテック | 新潟県新潟市北区島見町３３９９番地１８",
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://fukueseiki.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://fukueseiki.com/files/content_type/type018/2/m/201602031757196124.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fukueseiki.com/publics/index/14/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2032148/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukue-seiki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fukueseiki.com/publics/index/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukue-seiki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fukueseiki.com/publics/index/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/nf501b9e05321",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フクエ精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://fukuiseikikogyo.co.jp/product/prototyping.php",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://www.ftcj.co.jp/products/film-prototype/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フクエ精機 会社概要 事業内容",
+   "results": [
+    "http://fukueseiki.com/smarts/index/14/",
+    "https://mono.ipros.com/company/detail/2032148/",
+    "https://fukue-seiki.com/company/",
+    "https://compalyze.co.jp/company/9110001017560",
+    "https://eigyo-mfg.com/service/navi/company/G45QOJvvBUUj",
+    "https://www.mvc-kashiwazaki.jp/mono-guide/598",
+    "https://www.buffett-code.com/company/678csbjrlm/",
+    "https://clients.itszai.jp/4d6a41304f513d3d/recruitments/14343",
+    "http://fukueseiki.com/smarts/index/2/",
+    "http://fukueseiki.com/publics/index/14/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フクエ精機 お問い合わせ メール",
+   "results": [
+    "http://fukueseiki.com/publics/index/3/",
+    "https://fukue-seiki.com/contact/",
+    "http://fukueseiki.com/smarts/index/2/",
+    "https://fukuiseikikogyo.co.jp/en/contact/",
+    "https://www.mvc-kashiwazaki.jp/mono-guide/598",
+    "https://shop.fuzkue.com/policies/legal-notice",
+    "http://fukueseiki.com/",
+    "https://www.fkw.com/mail.html",
+    "https://metoree.com/categories/7266/",
+    "https://fs-fujiseiki.jp/pages/5/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com フクエ精機",
+   "results": [
+    "https://note.com/kajuco/all",
+    "https://note.com/kajuco",
+    "https://note.com/clipcorporation/n/nf501b9e05321",
+    "https://note.com/sangyo_web/n/n9eb4d0de15e0",
+    "https://note.com/kajuco/n/n58dba9d1c359",
+    "https://note.com/matchamorekyoto/n/n475249f360bb",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フクエ精機",
+   "results": [
+    "https://x.com/fukuesinfo",
+    "https://x.com/tokaiseiki",
+    "https://x.com/tokai_parts/",
+    "https://x.com/Tokuyosi_Seiki",
+    "https://x.com/kaifukues",
+    "https://x.com/z0hwus55emkmcyh",
+    "https://x.com/fukue_17228"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フクエ精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com フクエ精機",
+   "results": [
+    "https://www.facebook.com/kashiwazakiyellmeshi/videos/%E6%9F%8F%E5%B4%8E%E3%81%AE%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E4%BC%9A%E7%A4%BE%E3%81%8C%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%9F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%82%B3%E3%83%9E2025-2026%E3%82%92%E4%BB%8A%E5%B9%B4%E3%82%82%E7%A7%8B%E3%81%AE%E5%8F%8E%E7%A9%AB%E7%A5%AD%E3%81%A7%E8%B2%A9%E5%A3%B2%E3%81%99%E3%82%8B%E3%82%88%E6%AF%8E%E5%B9%B4%E5%A4%A7%E4%BA%BA%E6%B0%97%E5%A3%B2%E3%82%8A%E5%88%87%E3%82%8C%E5%BE%A1%E5%85%8D%E5%8F%8E%E7%A9%AB%E7%A5%AD%E5%BE%8C%E3%81%AF%E9%A7%85%E5%89%8Dstay-t/1551518689598873/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/hibikiseiki/",
+    "https://www.facebook.com/FECOfukunaga/",
+    "https://www.facebook.com/mugenseikijapan/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/mickeystopsirloin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "フクエ精機 note 社長",
+   "results": [
+    "https://www.mvc-kashiwazaki.jp/mono-guide/598",
+    "http://fukueseiki.com/smarts/index/14/",
+    "https://fukue-seiki.com/company/",
+    "https://monodukuri-review.com/categories/plan-trial/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%95%E3%82%AF%E3%82%A8%E7%B2%BE%E6%A9%9F/",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://note.com/aucnet",
+    "https://note.com/fusion_ltd/m/m72ded779aa56",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://note.com/hutzper_ir/n/n84e2f7941c2d",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "フクエ精機 X 投稿",
+   "results": [
+    "http://fukueseiki.com/",
+    "https://fukue-seiki.com/",
+    "https://clients.itszai.jp/4d6a41304f513d3d/recruitments/14343",
+    "https://www.mvc-kashiwazaki.jp/mono-guide/598",
+    "https://monodukuri-review.com/categories/plan-trial/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%95%E3%82%AF%E3%82%A8%E7%B2%BE%E6%A9%9F/",
+    "http://fukueseiki.com/smarts/index/2/",
+    "https://baseconnect.in/companies/00177c89-e700-4d7e-8b8d-0de0fc3b7cdc",
+    "https://www.youtube.com/@フクエ精機",
+    "https://fukue-seiki.jp/",
+    "https://www.youtube.com/channel/UC_T4dIyAwQ5ysWTGiBIXbpw"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部10頁・検索9回）"
+ }
+}

@@ -1,0 +1,1398 @@
+{
+ "name": "Botsync",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T20:31:05.112727+00:00",
+ "official_url": "https://www.botsync.co/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Singapore — sales, marketing and project management",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "One intelligent operation, from dock to line. Material arrives exactly when production needs it — your lines never wait.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "production tasks completed",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted to keep production moving at",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Finished goods leave the end of line as fast as they're made, WIP moves straight to the next process, and sorting feeds palletisation without backing up.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Trailers are unloaded and staged as they arrive, goods cross-dock without touching storage, and outbound loads reach the trailer on schedule and in sequence.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "We measure ourselves by the problems that disappear, not by installations.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "View data from every machine together in one place, and get AI insights on improvement opportunities and bottlenecks.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents draft your design from proven deployments, build integrations from your WMS, ERP and PLC documentation, and check the site before go-live.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Update processes while production keeps running — no downtime set aside for a workflow change.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Data from every machine in one place. AI finds bottlenecks, predicts problems and writes your shift handover. Ask it anything in plain language.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep people and processes safe",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Get more loads moved every shift without endlessly adding robots. AMRs, conveyors and lines work in sync, so material reaches production exactly when it’s needed, with no waiting, no idle trips and no overflow.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Anticipates demand from production, buffers and WMS orders, and sends the right robot before a line starves.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Move material safely and precisely through every step, from receiving to production, storage and dispatch.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise moves and accurate docking at every stop, from receiving to dispatch.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Safety-rated sensing, protective stops and fleet-wide traffic control.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "production tasks completed across 70+ projects in 9 countries, at 99% uptime, for enterprises including Caterpillar, Ford, Nestlé and Honda.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Material Transfer to and from Production lines",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Safety and Status Lights: A purple light warns workers of the AMR's approach, while status lights change as the robot moves through different tasks, keeping operators informed.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Zone Assignments: Operators can assign and adjust work zones, allowing the AMRs to adapt to changing layouts or new production lines.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "SyncOS™ is an interoperable platform that simplifies automation by enabling seamless integration and data transfer between different robotic systems from multiple vendors. It has a no-code interface, making it user-friendly for operators without advanced technical skills, while maximizing productivity and scalability with drag-and-drop workflow management.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "I don't want to change existing processes and systems in my factory. How can I work with Botsync?",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": ", our automation control platform, connects every robot, machine and system on the floor, from any vendor, and our MAG robots move material between them. That means no lines starved of parts and no stoppages while systems catch up. Plant teams can also change workflows themselves, without waiting on specialists or pausing production.",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Industry leaders like Ford, Coca-Cola, Nestlé and Kimberly-Clark rely on Botsync to keep production running. They get more throughput, less downtime and a floor that adapts as fast as demand changes.",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "A 125+ strong team spread across India, Singapore, Thailand, Indonesia, Malaysia, US and Australia — dedicated to pushing what automation can do.",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Singapore — sales, marketing and project management",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are trusted by 30+ global enterprises",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Material Transfer to and from Production lines",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From pilot to production: Where robotics actually breaks",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The FMCG and F&B industries are subject to frequent demand fluctuations as a result of external market forces, seasonality, and changing consumer preferences.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Frequent demand fluctuations disrupt production schedules, leading to stockouts and overproduction.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Regulatory and Compliance Pressure",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Product recalls cost the FMCG sector an average of $10 million",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "The FMCG sector faces a 20-25% average turnover rate, leading to inefficiencies in training and production quality.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging and Preparation",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic arms can bring precision to repetitive jobs on the production line and conveyor systems can be linked with machine vision and sensors to guarantee efficient product flow and instantly identify flaws.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic arms improve output and consistency, with automation increasing production by 30-40% and reducing fault rates by 20%.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Higher operational productivity",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Invest in energy-efficient solutions to reduce your carbon footprint.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure automation seamlessly fits into existing processes for smoother transitions and faster ROI",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive and heavy machinery sectors are vital to global industrialisation, but they face challenges like customisation demands, complex production processes, and rising operational costs. Automation offers solutions by enhancing efficiency, reducing errors, and increasing flexibility.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Complex Manufacturing Processes and Customization demands",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing vehicles and machinery involve complex processes with multiple stages, including assembly, welding, painting, and final testing. Moreover, companies are increasingly under pressure to offer highly customizable products.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "70% of automotive manufacturers report increased demand for customized vehicles, complicating production and increasing lead times by 50%.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Labor Shortages and Workforce Transformation",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "The high physical demands of manual labour combined with the complexity of modern production lines make it difficult to attract or retain workers and ensure consistent output.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Disruptions in global supply chains whether due to natural disasters, geopolitical tensions, unexpected demand spikes, or rising material costs can lead to production delays.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Lead times for key components have increased by over 40%, affecting production schedules.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Higher material, energy, and labour costs strain profitability.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Energy costs for manufacturing have surged by 20%, and labour costs have risen by 10% annually due to workforce shortages and competitive hiring",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Automation streamlines repetitive tasks like welding and assembly, reducing human error and boosting production.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Automated lines can improve productivity by 40%.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Invest in energy-efficient solutions to reduce your carbon footprint.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Botsync's AMRs consume 30% less energy compared to traditional material handling equipment, helping manufacturers reduce their carbon footprint.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure automation seamlessly fits into existing processes for smoother transitions and faster ROI",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution Centers (DCs) are vital for global supply chains, acting as intermediaries between manufacturers and consumers. They ensure that products move seamlessly from the manufacturers to the final destination. However, they face significant challenges, including fluctuating demand, complex inventory management, and high operational costs.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "70% of consumers demand same-day or next-day shipping, which puts pressure on DCs to process orders quickly.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Only 40% of distribution centres use data analytics to optimize operations, even though it can improve efficiency by up to 25%.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "The physically demanding and repetitive nature of the work leads to labour shortages at Distribution Centres.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "30% of the workforce is expected to retire in the next decade, creating skill gaps.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Autonomous Mobile Robots for Warehouses | Botsync",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "runs AMRs, AGVs and automation from any manufacturer, not just ours — so you choose the best machine for every job.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "See what Physical AI can do for your factory floor.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Material Transfer to and from Production lines",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Safety and Status Lights: A purple light warns workers of the AMR's approach, while status lights change as the robot moves through different tasks, keeping operators informed.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Zone Assignments: Operators can assign and adjust work zones, allowing the AMRs to adapt to changing layouts or new production lines.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "SyncOS™ is an interoperable platform that simplifies automation by enabling seamless integration and data transfer between different robotic systems from multiple vendors. It has a no-code interface, making it user-friendly for operators without advanced technical skills, while maximizing productivity and scalability with drag-and-drop workflow management.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "I don't want to change existing processes and systems in my factory. How can I work with Botsync?",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions are designed for seamless integration with your current operations, operating alongside your existing workflows without disrupting them. SyncOS, our vendor-agnostic platform, ensures that any AMR or AGV (not just Botsync's) can integrate smoothly with existing systems, regardless of the manufacturer.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Botsync serves multiple industries, including but not limited to automotive, FMCG, manufacturing, and distribution centers. Reach out to us to discover solutions relevant to your industry.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "There are different ways to partner with us. If you are a robotics systems manufacturer, you can join our SyncOS™ ecosystem. If you are a systems integrator looking to leverage the capabilities of the SyncOS™ Platform, you can explore our various commercial engagement modes.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "SyncOS™ is designed with scalability in mind. Through interoperability between automation systems from multiple manufacturers and a no-code interface, we allow businesses to expand automation solutions with minimal effort.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Botsync keeps factories and warehouses moving",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ", our automation control platform, connects every robot, machine and system on the floor, from any vendor, and our MAG robots move material between them. That means no lines starved of parts and no stoppages while systems catch up. Plant teams can also change workflows themselves, without waiting on specialists or pausing production.",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are trusted by 30+ global enterprises",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Material Transfer to and from Production lines",
+    "url": "https://www.botsync.co/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "FMCG Warehouse Automation Solutions | Botsync",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic arms can bring precision to repetitive jobs on the production line and conveyor systems can be linked with machine vision and sensors to guarantee efficient product flow and instantly identify flaws.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Warehouse Automation Solutions | Botsync",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive and Heavy Machinery",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Optimizing Manufacturing Lines with Intelligent Automation",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive and heavy machinery sectors are vital to global industrialisation, but they face challenges like customisation demands, complex production processes, and rising operational costs. Automation offers solutions by enhancing efficiency, reducing errors, and increasing flexibility.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "What challenges do manufacturers face?",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Complex Manufacturing Processes and Customization demands",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing vehicles and machinery involve complex processes with multiple stages, including assembly, welding, painting, and final testing. Moreover, companies are increasingly under pressure to offer highly customizable products.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "70% of automotive manufacturers report increased demand for customized vehicles, complicating production and increasing lead times by 50%.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "The average automotive assembly line now handles over 1,500 unique parts per vehicle, with an extremely low error margin.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "The high physical demands of manual labour combined with the complexity of modern production lines make it difficult to attract or retain workers and ensure consistent output.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "The average age of automotive workers is over 45. This in addition to turnover rates being as high as 30%, implies an impending labour shortage in the near future.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "50% of employers report difficulties report difficulties in finding skilled workers for their open manufacturing or logistics related roles",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Nearly 70% of automotive companies reported significant supply chain disruptions in 2023.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Energy costs for manufacturing have surged by 20%, and labour costs have risen by 10% annually due to workforce shortages and competitive hiring",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers are expected to invest $200B in new technologies over the next 5 years to stay competitive",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "Botsync's AMRs consume 30% less energy compared to traditional material handling equipment, helping manufacturers reduce their carbon footprint.",
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution Centers (DCs) are vital for global supply chains, acting as intermediaries between manufacturers and consumers. They ensure that products move seamlessly from the manufacturers to the final destination. However, they face significant challenges, including fluctuating demand, complex inventory management, and high operational costs.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution Centers that rely on human operators frequently experience lengthy processing times, increased error rates, and resource loss.",
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Automation Case Studies | Botsync",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Material Transfer to and from Production lines",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Material Transfer to and from the Production Line",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "PT Tri Centrum Fortuna, a subsidiary of the Adyawinsa group, is a leading automotive components manufacturer operating",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Inbound and Outbound Warehouse Operations",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "MAG1000 Pallet Lifter for Warehouse Inbound Put-Away Automation",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Global automotive safety suppliers uses MAG300 Lifter to automated transfer of laser cut materials",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sell best-in-class industrial automation.",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent AMRs and AGVs that move loads of up to 1.5 tonnes across production lines and storage — configured to each factory and warehouse use case.",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Systems deployed across 50+ factories and warehouses",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Global clients in F&B, FMCG, automotive and distribution",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Relationships in F&B, FMCG, automotive or logistics? Our Authorised Partner tier is built for qualified referrals — deal registration, referral fees and enablement support, without needing a deep technical bench.",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Tap into a live pipeline of enterprise accounts across F&B, FMCG, automotive and logistics. Most of our regional expansion is partner-led — together we open doors neither of us could alone.",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve raised US $11 million to help factories run as one",
+    "url": "https://www.botsync.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are Botsync and we're building a future where industrial automation is simpler, smarter, and more accessible. By bringing together autonomous robots and vendor-agnostic orchestration software, we're transforming the way factories and warehouses operate.",
+    "url": "https://www.botsync.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We're working with leading manufacturers and warehouses across global markets to transform their supply chains. As a fast-growing startup, we're expanding our team of builders, innovators, and problem-solvers who are passionate about shaping the future of industrial automation. Join us today!",
+    "url": "https://www.botsync.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "See your solutions run in factories and warehouses worldwide",
+    "url": "https://www.botsync.co/careers",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "One intelligent operation, from dock to line. Material arrives exactly when production needs it — your lines never wait.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Trailers are unloaded and staged as they arrive, goods cross-dock without touching storage, and outbound loads reach the trailer on schedule and in sequence.",
+    "url": "https://www.botsync.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Poor forecasting can lead to lost sales of 10-20% of potential revenue and loss in customer satisfaction of up to 30%.",
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "pass": 1
+   },
+   {
+    "quote": "PT Tri Centrum Fortuna, a subsidiary of the Adyawinsa group, is a leading automotive components manufacturer operating",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "If you help enterprise clients shape automation strategy, operations transformation or supply chain modernisation, we partner with you early, so Botsync is part of the recommendation rather than one vendor among many evaluated later.",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, for some technical and specialized roles. This will be communicated clearly as part of your process.",
+    "url": "https://www.botsync.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The customer is the South African subsidiary of one of the world's oldest and most recognised automotive manufacturers. In South Africa, the company operates a major vehicle assembly and manufacturing plant, producing vehicles for both the domestic market and export to over 100 countries globally.",
+    "url": "https://www.botsync.co/case-study/automotive-panel-transfer-south-africa",
+    "pass": 1
+   },
+   {
+    "quote": "The customer is the South African subsidiary of one of the world's oldest and most recognised automotive manufacturers. In South Africa, the company operates a major vehicle assembly and manufacturing plant, producing vehicles for both the domestic market and export to over 100 countries globally.",
+    "url": "https://www.botsync.co/case-study/automotive-engine-transfer-south-africa",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible payload handling: MAG 1000 AMR carries any combination of 1-4 engines (180-220 kg each) atop the trolley with full stability.",
+    "url": "https://www.botsync.co/case-study/automotive-engine-transfer-south-africa",
+    "pass": 1
+   },
+   {
+    "quote": "Vision detection for seamless auto-task triggering at POF arrival.",
+    "url": "https://www.botsync.co/case-study/automotive-engine-transfer-south-africa",
+    "pass": 1
+   },
+   {
+    "quote": "MAG AMR is Botsync’s flagship product which is a key part of their automation solution. It will be deployed more actively across Asia over the next two years with a focus on Singapore, Malaysia and India.",
+    "url": "https://www.automate.org/robotics/news/botsync-successfully-raises-pre-series-a-funding-bringing-total-funding-to-usd-3-2-million-to-accelerate-regional-team-growth-and-enhance-product-features",
+    "pass": 3
+   },
+   {
+    "quote": "The firm’s sales have been growing roughly 100% year on year for the past few years. It is projecting a 100% to 150% year-on-year revenue growth in 2025. If",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   },
+   {
+    "quote": "hits its 2025 revenue projections, it will be close to being EBITDA positive, said Nambiar.",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   },
+   {
+    "quote": "has a total of 20 enterprise clients, mainly from the automative and fast-moving consumer goods industries. These include groups like carmaker Ford [NYSE:F], Indian logistics services provider Mahindra Logistics [NSE:MAHLOG], and crane and tractor maker Caterpillar [NYSE:CAT], as well as food and drinks giant Nestlé [SWX:NESN] and Coca-Cola [NYSE:KO], said Nambiar.",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   },
+   {
+    "quote": "Singapore-based Botsync is a provider of mobile robots and orchestration software. This week, it obtained additional funding from SGInnovate as part of its extended Series A round.",
+    "url": "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "pass": 3
+   },
+   {
+    "quote": "230% growth in revenue, driven by strong expansion among existing customers",
+    "url": "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "pass": 3
+   },
+   {
+    "quote": "Over the past year, the company has expanded into Australia and South Africa through strategic partnerships to support existing customers. Botsync has also partnered with SK International as part of its expansion into the U.S.",
+    "url": "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partners / Sales & channel partners",
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "works with partners or resellers who handle automation implementation for the customer, said Nambiar.",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   },
+   {
+    "quote": "“We are actively looking at opportunities to collaborate with potential resellers and partners who want to bring our solutions to markets we may not be there in yet,” said the CEO. “We would be happy to partner with firms that see opportunities to automate automation solutions in new markets.”",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本の物流現場において、AGV（無人搬送車）やAMR（自律走行搬送ロボット）の導入はもはや珍しいことではなくなりました",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業がベンダーロックインを回避し、真の物流DXを実現するためのヒントを探ります",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業が目指すべき方向性を知る上で、これらの違いを理解することは重要です",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本同様に人手不足が深刻なため、省人化への切実さと解決策が参考になる",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業への示唆：ベンダーロックインからの脱却",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の物流現場において、Botsyncのようなアプローチから学べることは何でしょうか",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "多くの日本企業は、大手SIerやマテハンメーカーに依存した「一括丸投げ」の導入スタイルをとってきました",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の現場は「カイゼン」の文化があり、現場担当者が日々レイアウトや運用フローを見直しています",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "現場の人間が直感的にルート変更やタスク割り当てを行えるUI/UXを持つシステムを選ぶことが、日本流の運用には不可欠です",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "FordやNestleといったグローバル企業がこの方向性を選択している事実は、日本の物流企業にとっても無視できないシグナルです",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "NXタイロジスティクスと日本貨物鉄道の650km試験で脱炭素化の標準化が加速",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=Yxk4gADD_vs",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fordも採用。異種ロボットを「OS」で束ねる Botsync 流DXの ... — Fordも採用。異種ロボットを「OS」で束ねる Botsync 流DXの ... logishift.net https://logishift.net > ニュース・海外",
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync : Autonomous Mobile Robots for Warehouses — Botsync : Autonomous Mobile Robots for Warehouses Botsync https://www.botsync.co",
+    "url": "https://www.botsync.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync | Factory And Warehouse Automation Powered By ... — Botsync | Factory And Warehouse Automation Powered By ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=Yxk4gADD_vs",
+    "pass": 3
+   },
+   {
+    "quote": "SyncOS Integrator | Automation Orchestration Software - Botsync — SyncOS Integrator | Automation Orchestration Software - Botsync Botsync https://www.botsync.co > products > s...",
+    "url": "https://www.botsync.co/products/syncos-integrator",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Automation Case Studies - Botsync — Warehouse Automation Case Studies - Botsync Botsync https://www.botsync.co > case-studies",
+    "url": "https://www.botsync.co/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "News: Botsync Successfully Raises Pre-Series A Funding ... — News: Botsync Successfully Raises Pre-Series A Funding ... A3 Association for Advancing Automation https://www.automate.org > news > b...",
+    "url": "https://www.automate.org/robotics/news/botsync-successfully-raises-pre-series-a-funding-bringing-total-funding-to-usd-3-2-million-to-accelerate-regional-team-growth-and-enhance-product-features",
+    "pass": 3
+   },
+   {
+    "quote": "News: Botsync to raise up to USD 15m, plots US entry—CEO — News: Botsync to raise up to USD 15m, plots US entry—CEO A3 Association for Advancing Automation https://www.automate.org > news > b...",
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync's Competitors, Revenue , Number of Employees ... — Botsync's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > botsync1",
+    "url": "https://www.owler.com/company/botsync1",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync - 2026 Company Profile & Team - Tracxn — Botsync - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/botsync/__VA3wATejzwtcmjxrFLsxd2hekQ00F6GAvIMkfEqKkZw",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync raises more funding for mobile robot orchestration — Botsync raises more funding for mobile robot orchestration Automated Warehouse https://www.automatedwarehouseonline.com > ...",
+    "url": "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync 2026 Company Profile: Valuation, Funding & Investors — Botsync 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/268201-99",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "# botsync - Search / X # botsync - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/botsync?src=hashtag_click",
+    "pass": 3
+   },
+   {
+    "quote": "Inc42 on X: \"@ BotSync @cosinerobots @humynlabs 2/6\" Inc42 on X: \"@ BotSync @cosinerobots @humynlabs 2/6\" X https://x.com > @Inc42",
+    "url": "https://x.com/Inc42/status/2126322746380484957",
+    "pass": 3
+   },
+   {
+    "quote": "Inc42 على X: \"@ BotSync @cosinerobots @humynlabs 2/6\" / X Inc42 على X: \"@ BotSync @cosinerobots @humynlabs 2/6\" / X X https://x.com > @Inc42",
+    "url": "https://x.com/Inc42/status/2126322746380484957?lang=ar-x-fm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Botsync - LinkedIn Singapore Botsync - LinkedIn Singapore LinkedIn Singapore https://sg.linkedin.com > botsync",
+    "url": "https://sg.linkedin.com/company/botsync",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync | LinkedIn Botsync | LinkedIn LinkedIn https://fr.linkedin.com > botsync",
+    "url": "https://fr.linkedin.com/company/botsync",
+    "pass": 3
+   },
+   {
+    "quote": "Rahul Nambiar - Botsync - LinkedIn Singapore Rahul Nambiar - Botsync - LinkedIn Singapore LinkedIn Singapore https://sg.linkedin.com > nambiarrahul",
+    "url": "https://sg.linkedin.com/in/nambiarrahul",
+    "pass": 3
+   },
+   {
+    "quote": "Nikhil Venkatesh - Co-Founder & CTO at Botsync ... - LinkedIn Nikhil Venkatesh - Co-Founder & CTO at Botsync ... - LinkedIn LinkedIn India https://in.linkedin.com > venkateshni...",
+    "url": "https://in.linkedin.com/in/venkateshnikhil",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Botsync raises $11 million in Series B funding for industrial ... Botsync raises $11 million in Series B funding for industrial ... Facebook https://www.facebook.com > vcatsindia > posts > portfolio...",
+    "url": "https://www.facebook.com/vcatsindia/posts/portfolio-update-botsync-raises-11-million-in-series-b-fundingindustrial-robotic/1177760614584120/",
+    "pass": 3
+   },
+   {
+    "quote": "Singapore-Based Robotics Startup Botsync Raises $11 Mn To ... Singapore-Based Robotics Startup Botsync Raises $11 Mn To ... Facebook https://www.facebook.com > Inc42 > posts > singapore-ba...",
+    "url": "https://www.facebook.com/Inc42/posts/singapore-based-robotics-startup-botsync-raises-11-mn-to-scale-factory-automatio/1719019423155506/",
+    "pass": 3
+   },
+   {
+    "quote": "Singapore-headquartered Botsync has raised $11 million in a ... Singapore-headquartered Botsync has raised $11 million in a ... Facebook https://www.facebook.com > yourstorycom > posts > sing...",
+    "url": "https://www.facebook.com/yourstorycom/posts/singapore-headquartered-botsync-has-raised-11-million-in-a-funding-round-led-by-/1650059430489358/",
+    "pass": 3
+   },
+   {
+    "quote": "Botsync has raised USD 11 million in a funding round led by ... Botsync has raised USD 11 million in a funding round led by ... Facebook https://www.facebook.com > EntrepreneurInd > posts > b...",
+    "url": "https://www.facebook.com/EntrepreneurInd/posts/botsync-has-raised-usd-11-million-in-a-funding-round-led-by-ivycap-ventures-taki/1456038509995852/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.botsync.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/industries/fmcg-and-fb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/industries/automotive-and-heavy-machinery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/industries/distribution-centers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/sell-our-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/case-study/automotive-panel-transfer-south-africa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/case-study/automotive-engine-transfer-south-africa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/case-study/beverage-palletization-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.botsync.co/case-study/ashok-leyland",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.botsync.co/_next/image?url=%2Fimages%2Fv2%2Fabout%2Faward-sbr.webp&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.botsync.co/images/v2/logos/logo-01.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.botsync.co/images/v2/logos/logo-02.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.botsync.co/images/v2/logos/logo-03.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saas.connect.panasonic.com/jp-ja/robosync/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://36kr.jp/502580/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i2tmKy96SsM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xelarobotics.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://servo-robot.com/distributors/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tesollo.com/jp/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Yxk4gADD_vs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://logishift.net/2026/01/18/post-1132/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motioncontrolsrobotics.com/about/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/robotics/news/botsync-successfully-raises-pre-series-a-funding-bringing-total-funding-to-usd-3-2-million-to-accelerate-regional-team-growth-and-enhance-product-features",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialrobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wolfbot.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/botsync1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/botsync/__VA3wATejzwtcmjxrFLsxd2hekQ00F6GAvIMkfEqKkZw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/botsync?src=hashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Inc42/status/2126322746380484957",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Inc42/status/2126322746380484957?lang=ar-x-fm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/botsync",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/botsync",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/nambiarrahul",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/venkateshnikhil",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vcatsindia/posts/portfolio-update-botsync-raises-11-million-in-series-b-fundingindustrial-robotic/1177760614584120/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Inc42/posts/singapore-based-robotics-startup-botsync-raises-11-mn-to-scale-factory-automatio/1719019423155506/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yourstorycom/posts/singapore-headquartered-botsync-has-raised-11-million-in-a-funding-round-led-by-/1650059430489358/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EntrepreneurInd/posts/botsync-has-raised-usd-11-million-in-a-funding-round-led-by-ivycap-ventures-taki/1456038509995852/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Botsync 日本 導入",
+   "results": [
+    "https://logishift.net/2026/01/18/post-1132/",
+    "https://saas.connect.panasonic.com/jp-ja/robosync/",
+    "https://36kr.jp/502580/",
+    "https://www.youtube.com/watch?v=i2tmKy96SsM",
+    "https://www.global.toshiba/jp/products-solutions/security-automation/robotics-logistics/case.html",
+    "https://www.hairobotics.com/jp/hai-robotics-japan",
+    "https://biz.nikkan.co.jp/eve/s-robot/visitors.html",
+    "https://note.com/bestofzoo/n/n85e3dafd9c50",
+    "https://www.botsync.co/",
+    "https://www.youtube.com/watch?v=UFOynAqBpc4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Botsync 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.botsync.co/",
+    "https://xelarobotics.jp/distributors/",
+    "https://servo-robot.com/distributors/?lang=ja",
+    "https://www.tesollo.com/jp/partners",
+    "https://nextage.kawadarobot.co.jp/distributor",
+    "https://e-shop.robotis.co.jp/news_87.php",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8774",
+    "https://bbtalkin.jp/shop/",
+    "https://smd.co.jp/dealers/",
+    "https://www.botsync.co/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botsync Japan",
+   "results": [
+    "https://www.botsync.co/",
+    "https://www.youtube.com/watch?v=Yxk4gADD_vs",
+    "https://logishift.net/2026/01/18/post-1132/",
+    "https://www.botsync.co/products/syncos-integrator",
+    "https://www.youtube.com/watch?v=H3kzZg9RJK8",
+    "https://www.softbankrobotics.com/",
+    "https://www.dexterity-sc.ai/",
+    "https://revenuebase.ai/companies/autonomous-robots-companies/japan",
+    "https://en.wikipedia.org/wiki/Japanese_robotics",
+    "https://www.botsync.co/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Botsync manufacturing customer case study",
+   "results": [
+    "https://www.botsync.co/case-studies",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.automate.org/robotics/news/botsync-successfully-raises-pre-series-a-funding-bringing-total-funding-to-usd-3-2-million-to-accelerate-regional-team-growth-and-enhance-product-features",
+    "https://industrialrobotics.com/case-studies/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10191138/",
+    "https://apply.workable.com/botsync-1/j/4DF8B7A6D6/",
+    "https://www.coe-iot.com/blog/botsync-building-accessible-automation-solutions-to-automate-intralogistics-operations/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.botsync.co/customer-success",
+    "https://www.automate.org/robotics/case-studies/global-automaker-improves-productivity-by-12-5-with-mag-lifter-solution"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Botsync white label OR reseller OR partner program",
+   "results": [
+    "https://wolfbot.ai/partners",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://www.agentz.ai/partners",
+    "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://botsailor.com/reseller",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botsync founded funding employees revenue",
+   "results": [
+    "https://www.automate.org/robotics/news/botsync-to-raise-up-to-usd-15m-plots-us-entryceo",
+    "https://www.owler.com/company/botsync1",
+    "https://tracxn.com/d/companies/botsync/__VA3wATejzwtcmjxrFLsxd2hekQ00F6GAvIMkfEqKkZw",
+    "https://www.automatedwarehouseonline.com/botsync-raises-more-funding-for-mobile-robot-orchestration/",
+    "https://pitchbook.com/profiles/company/268201-99",
+    "https://www.cbinsights.com/company/botsync/financials",
+    "https://www.crunchbase.com/organization/botsync",
+    "https://markets.businessinsider.com/news/currencies/botsync-raises-us-11-million-in-latest-funding-round-led-by-ivycap-ventures-1036795864",
+    "https://growjo.com/company/Botsync",
+    "https://compworth.com/company/botsync"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Botsync",
+   "results": [
+    "https://note.com/yasuhitoo/n/n7019d7976ee0",
+    "https://note.com/fedex_express/n/n680b3f1cd3b0",
+    "https://note.com/bestofzoo/n/n85e3dafd9c50",
+    "https://note.com/__satoshissss__/n/n6283ed341b9b",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/nobhori/n/na5470d891196",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Botsync",
+   "results": [
+    "https://x.com/hashtag/botsync?src=hashtag_click",
+    "https://x.com/Inc42/status/2126322746380484957",
+    "https://x.com/Inc42/status/2123326546588938339",
+    "https://x.com/Inc42/status/2126322746380484957?lang=ar-x-fm",
+    "https://x.com/Inc42/status/2126322612586287503",
+    "https://x.com/search?q=IvyCap%20Ventures",
+    "https://x.com/Inc42/status/2123351384125067761",
+    "https://x.com/NTUsg/status/2117074943511019674",
+    "https://x.com/Inc42/status/2126322746380484957/video/1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Botsync",
+   "results": [
+    "https://sg.linkedin.com/company/botsync",
+    "https://fr.linkedin.com/company/botsync",
+    "https://sg.linkedin.com/in/nambiarrahul",
+    "https://in.linkedin.com/in/venkateshnikhil",
+    "https://jp.linkedin.com/company/botsync",
+    "https://in.linkedin.com/in/utkarsh1912",
+    "https://www.linkedin.com/posts/nambiarrahul_robotics-startups-automation-activity-7404407036308021248-zXwd",
+    "https://sg.linkedin.com/in/dhivindavis",
+    "https://www.linkedin.com/posts/inc42_botsync-robotics-factoryautomation-activity-7529092341064884224-vVrS",
+    "https://in.linkedin.com/in/hassan-umar"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Botsync",
+   "results": [
+    "https://www.facebook.com/vcatsindia/posts/portfolio-update-botsync-raises-11-million-in-series-b-fundingindustrial-robotic/1177760614584120/",
+    "https://www.facebook.com/Inc42/posts/singapore-based-robotics-startup-botsync-raises-11-mn-to-scale-factory-automatio/1719019423155506/",
+    "https://www.facebook.com/yourstorycom/posts/singapore-headquartered-botsync-has-raised-11-million-in-a-funding-round-led-by-/1650059430489358/",
+    "https://www.facebook.com/EntrepreneurInd/posts/botsync-has-raised-usd-11-million-in-a-funding-round-led-by-ivycap-ventures-taki/1456038509995852/",
+    "https://www.facebook.com/groups/thai.ros/posts/25555182644146571/",
+    "https://www.facebook.com/NTUsg/posts/celebrating-eight-outstanding-young-ntusg-alumni-the-2026-nanyang-outstanding-yo/1554092116758479/",
+    "https://www.facebook.com/groups/5290147907744555/posts/27853324967666861/",
+    "https://www.facebook.com/groups/5290147907744555/posts/27172517632414268/",
+    "https://www.facebook.com/groups/5290147907744555/posts/26671788122487224/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Botsync note 社長",
+   "results": [
+    "https://note.com/bestofzoo/n/n85e3dafd9c50",
+    "https://note.com/yasuhitoo/n/n7019d7976ee0",
+    "https://x.com/IMAGICAGROUP/status/1972847616615452950",
+    "https://www.automate.org/robotics/news/robotics-startup-botsync-secures-additional-series-a-funding-from-sginnovate",
+    "https://www.fedex.com/en-sg/business-insights/sme/botsync-building-asia-biggest-autonomous-robot-fleet.html",
+    "https://botscrew.com/about-us",
+    "https://answers.irobot.com/ja/news/kevin-lanouette-MCJ7LU4COZQVCIVE3N4D5KM4TSBU",
+    "https://www.botsandcompany.com/",
+    "https://www.botsync.co/blog/how-robotics-in-manufacturing-is-transforming-production-lines",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botsync X 投稿",
+   "results": [
+    "https://www.youtube.com/@botsync_co",
+    "https://www.youtube.com/watch?v=5sMOEev9vzg",
+    "https://bot-sync.com/about",
+    "https://help.x.com/ja/rules-and-policies/x-automation",
+    "https://botsync.in/login",
+    "https://botsyncai.com/",
+    "https://www.reddit.com/r/webdev/comments/1mwckii/is_it_still_possible_to_automate_posting_to_x/?tl=ja",
+    "https://info.bitfan.id/contents/1492",
+    "https://logishift.net/2026/01/18/post-1132/",
+    "https://www.botsync.co/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部31頁・検索12回）"
+ }
+}

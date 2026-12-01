@@ -1,0 +1,565 @@
+{
+ "name": "株式会社ワークヤマト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:50:21.075775+00:00",
+ "official_url": "http://work-yamato.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒399-8204 長野県安曇野市豊科高家6565-1",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "鳥羽 忠",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "13人（パート・アルバイトを含む）",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "プラスチック部品の精密切削加工 プラスチック成形品の追加工 プラスチック試作品の製作 各種治具制作",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "長野県全般各企業 中部・関東・東海地方各企業",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "また、成形する前の樹脂試作品の加工やプラスチック成形品の追加工も行っております",
+    "url": "https://work-yamato.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が工場で使われる部品等は短納期であるため、弊社では様々な樹脂素材を在庫に持ち、素早く対応できるようにしております",
+    "url": "https://work-yamato.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1.樹脂部品の精密切削加工",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "2.樹脂成形品の追加工",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ・スーパーエンプラ等の加工もたくさんの実績があります",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "1.樹脂部品の精密切削加工",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "2.樹脂成形品の追加工",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "1.樹脂部品の精密切削加工",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "2.樹脂成形品の追加工",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "1.樹脂部品の精密切削加工",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "2.樹脂成形品の追加工",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "1.樹脂部品の精密切削加工",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   },
+   {
+    "quote": "2.樹脂成形品の追加工",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたち≪株式会社 ワークヤマト≫は、長野県松本市においてプラスチック部品の精密切削加工、樹脂試作品の加工、プラスチック成形品の追加工、各種治具の制作、をスピーディかつ高品質で行っております",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な樹脂素材を在庫にもち、各種設備を取り揃え、これまでに培ってきた技術力を生かし、お客様のご要望に沿った仕事をいたします",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、成形する前の樹脂試作品の加工やプラスチック成形品の追加工も行っております",
+    "url": "https://work-yamato.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "3.樹脂試作品製作",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたち≪株式会社 ワークヤマト≫は、長野県松本市においてプラスチック部品の精密切削加工、樹脂試作品の加工、プラスチック成形品の追加工、各種治具の制作、をスピーディかつ高品質で行っております",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3.プラスチック試作品の製作",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はプラスチックに特化した切削（せっさく）加工を行っており、その中でも半導体や自動車、光学部品などの精密切削加工を得意としています",
+    "url": "https://work-yamato.com/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "また、これまでに培ってきた技術力を生かし、大学研究室向けや医療機器など幅広い分野でも実績があります",
+    "url": "https://work-yamato.com/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたち≪株式会社 ワークヤマト≫は、長野県松本市においてプラスチック部品の精密切削加工、樹脂試作品の加工、プラスチック成形品の追加工、各種治具の制作、をスピーディかつ高品質で行っております",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "4.各種治具制作",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ プラスチック切削加工なら【ワークヤマト】",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "加工品について、詳しくお知りになりたい方は、お電話もしくはお問い合わせフォームよりお願いいたします",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせにつきましては、確認次第ご連絡させていただきますが、回答にお時間がかかる場合がございますのでご了承ください",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ プラスチック切削加工なら【ワークヤマト】",
+    "url": "https://work-yamato.com/pages/3",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "以下の各製品の一覧画面をクリックしていただきますと、拡大した製品写真をご覧いただけます",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からのご依頼を受け、加工プログラムを作成し最新の工作機械を用いて製品を完成させていくので、常に新しいものを作る楽しさが感じられます",
+    "url": "https://work-yamato.com/pages/55/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター製作品（協力会社依頼）",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターで製作した弊社ロゴ",
+    "url": "https://work-yamato.com/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "AM-103",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "FeatureCAM2016",
+    "url": "https://work-yamato.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "AM8：30からPM5：30",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "http://work-yamato.com/",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ワークヤマト - プラスチック切削加工（長野県安曇野市） — Nov 6, 2026 · ワークヤマトでは、主にお客様が工場で使われるプラスチック部品や検査装置等の内部に使われる寸法公差のうるさい精密部品の切削加工をしております。 また、成形する前の樹脂試作品の加工やプラスチック成形品の追加工も行っております。",
+    "url": "https://work-yamato.com/",
+    "pass": 3
+   },
+   {
+    "quote": "bsj.jp - 株式会社ワークヤマト — わたしたち≪株式会社 ワークヤマト≫は、長野県松本市においてプラスチック部品の精密切削加工、樹脂試作品の加工、プラスチック成形品の追加工、各種治具の制作、をスピーディかつ高品質で行っております。",
+    "url": "https://work-yamato.bsj.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - ヤマトオートワークス会社案内 プラスチック切削加工の【ワークヤマト】会社概要 | ヤマトワークス株式会社bsj.jp - 株式会社ワークヤマト会社案内｜株式会社ヤマト企業概要 - ワークマン公式サイト — 会社概要のページです。 ヤマトオートワークスの企業サイトでは、当社の強みや企業概要、サステナビリティに関する取り組み、お取引先のみなさまへ向けたガイドラインなどをご案内いたします。 トップページ なにを作る会社？ 未来づくり どんな設備があるの？ 採用情報 お問い合わせ 関連リンク 〒399-8204 長野県安曇野市豊科高家6565-1 TEL：0263-87-6801 FAX：0263-87-6802 代表挨拶 この度は、ヤマトワークス株式会社のホームページをご覧いただきまして誠にありがとうございます。 弊社は、令和元年に設立し、常に好奇心を持って、日々、色々なことに挑戦",
+    "url": "https://www.yaw.co.jp/company/about/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 プラスチック切削加工の【ワークヤマト】会社概要 | ヤマトワークス株式会社bsj.jp - 株式会社ワークヤマト会社案内｜株式会社ヤマト企業概要 - ワークマン公式サイト — トップページ なにを作る会社？ 未来づくり どんな設備があるの？ 採用情報 お問い合わせ 関連リンク 〒399-8204 長野県安曇野市豊科高家6565-1 TEL：0263-87-6801 FAX：0263-87-6802 代表挨拶 この度は、ヤマトワークス株式会社のホームページをご覧いただきまして誠にありがとうございます。 弊社は、令和元年に設立し、常に好奇心を持って、日々、色々なことに挑戦し続けることで、事業の拡大に努めて参りました。 わたしたち≪株式会社 ワークヤマト≫は、長野県松本市においてプラスチック部品の精密切削加工、樹脂試作品の加工、プラスチック成形品の追加工、各種治具の制作、をスピーディか",
+    "url": "https://work-yamato.com/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ プラスチック切削加工なら【ワークヤマト】お問い合わせ | 株式会社ヤマトお問い合わせ｜株式会社ヤマトお問い合わせフォーム | ヤマト運輸お問い合わせフォーム - ヤマト運輸お問い合わせ | ヤマト株式会社お問い合わせフォーム | ヤマト運輸 — お問い合わせいただくにあたり お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください。 電話番号欄には、必ず連絡の取れる電話番号（自宅もしくは携帯電話）をご入力ください。 お名前 (必須) 電話番号 (必須) メールアドレス (必須) 題名 メッセージ本文 採用情報 ・ ヤマトの取り組み ・ 求める人材像 ・ 社員インタビュー ・ 募集案内 会社案内 ・ 会社概要 ・ トップメッセージ ・ 沿革 ・ 事業所 ・ グループ企業 ・ 文化活動 お問い合わせ 資料請求 ヤマトコンタクト センター ・ サイトマップ .",
+    "url": "https://work-yamato.com/pages/3/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://work-yamato.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/55/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-yamato.com/pages/3",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://work-yamato.bsj.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yaw.co.jp/company/about/outline.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://k-yamato.co.jp/contact/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamato-se.co.jp/inquiry/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワークヤマト 取扱製品 試作 小ロット",
+   "results": [
+    "https://work-yamato.com/",
+    "https://work-yamato.bsj.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://soluna-work.co.jp/prototyping/",
+    "https://www.yamato-material.co.jp/electronics/column/detail/40",
+    "https://www.workcam.co.jp/",
+    "https://www.yamato-material.co.jp/lineup/detail-electronics/53"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークヤマト 会社概要 事業内容",
+   "results": [
+    "https://work-yamato.com/",
+    "https://www.yaw.co.jp/company/about/outline.html",
+    "https://work-yamato.com/pages/2/",
+    "https://work-yamato.bsj.jp/",
+    "https://www.yamatoworks2019.com/company",
+    "https://www.yamato-se.co.jp/company/",
+    "https://www.workman.co.jp/ビジネス情報/企業概要"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークヤマト お問い合わせ メール",
+   "results": [
+    "https://work-yamato.com/pages/3/",
+    "https://www.k-yamato.co.jp/contact/",
+    "https://www.yamato-se.co.jp/inquiry/",
+    "https://customer.kuronekoyamato.co.jp/",
+    "https://business.kuronekoyamato.co.jp/contact/form_rakuuru/index.html",
+    "https://www.yamato.co.jp/contact/",
+    "https://customer.kuronekoyamato.co.jp/confirmpage"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ワークヤマト",
+   "results": [
+    "https://note.com/yamatotransport",
+    "https://note.com/lofty_eider1397/n/na211fb397555",
+    "https://tales.note.com/",
+    "https://note.com/hanagejanai/n/n453805993c64",
+    "https://note.com/yamatotransport/n/nfc2e1979f7f3",
+    "https://note.com/yamatotransport/n/nb8989cd2cdce",
+    "https://note.com/kemushi_san/n/n4bf664a75a79"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワークヤマト",
+   "results": [
+    "https://x.com/yubinJP/status/2040256284344324244",
+    "https://x.com/YAMATOGIKEN/status/1179715798870286336",
+    "https://x.com/yamatojuken/status/1967512463118676233",
+    "https://x.com/yamato_19191129",
+    "https://x.com/yamato_19191129/status/2114612928167166143",
+    "https://x.com/jobworkjobworks",
+    "https://x.com/Masa0517"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワークヤマト",
+   "results": [
+    "https://www.linkedin.com/company/workday/",
+    "https://jp.linkedin.com/in/滋樹-木村-ab1029230",
+    "https://jp.linkedin.com/in/泰規-阪口-7a326629b",
+    "https://sg.linkedin.com/company/yamato-transport-s-pte-ltd",
+    "https://www.linkedin.com/",
+    "https://au.linkedin.com/company/login-nl",
+    "https://ca.linkedin.com/in/kyle-chick-zy"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワークヤマト",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/p/ヤマトオートワークス-61573799261967/",
+    "https://www.facebook.com/profile.php/?id=100032094770711",
+    "https://www.facebook.com/iconyZhuShiHuiShe/",
+    "https://www.facebook.com/yamato.yamazaki.5/",
+    "https://www.facebook.com/YamatoOffice/",
+    "https://www.facebook.com/YamatoTransportCoLtd/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークヤマト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/長尾裕",
+    "https://note.com/yamaceo",
+    "https://note.com/nx_yamamoto",
+    "https://the-shashi.com/tse/1967/ceo/",
+    "https://kigyo-scope.jp/company/1967/ceo/",
+    "https://open-keieisha-db.com/executives/nagao-yutaka",
+    "https://www.yamato.co.jp/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークヤマト X 投稿",
+   "results": [
+    "https://work-yamato.com/",
+    "https://x.com/yamato1240/status/2113582235022737773",
+    "https://x.com/i/trending/2127471677349265614",
+    "https://search.yahoo.co.jp/realtime/search/ヤマト運輸/",
+    "https://drivertalk.jp/posts/topic/yamato",
+    "https://play.google.com/store/apps/details?id=jp.co.kuronekoyamato.arbeitapp&hl=ja",
+    "https://note.com/bold_liger5252/n/n907d4d10b222"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

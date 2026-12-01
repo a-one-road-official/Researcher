@@ -179,8 +179,8 @@
   - www.businessinsider.jp と mix-matsue.jp：品目の重なり 2/2（100%）
   - 調査会社 と note.com：品目の重なり 1/3（33%）
   - 調査会社 と finchi.co.jp：品目の重なり 1/3（33%）
-  - www.businessinsider.jp と note.com：品目の重なり 1/3（33%）
-  - mix-matsue.jp と note.com：品目の重なり 1/3（33%）
+  - note.com と www.businessinsider.jp：品目の重なり 1/3（33%）
+  - note.com と mix-matsue.jp：品目の重なり 1/3（33%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - ASTEEDA Executive Salon 登壇者｜項目7_払う額［不明］

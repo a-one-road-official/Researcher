@@ -1,0 +1,330 @@
+{
+ "name": "株式会社五味工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:31:11.200213+00:00",
+ "official_url": "https://kk-gomi.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   },
+   {
+    "quote": "また高精度な製品がお届け出来るよう、三次元測定機、真円度測定機、",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "製作や試作・実験・研究・開発品の製作を行なっております",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "■精密機械部品、金型部品、自動省力化FA機器、各種治工具製造",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 五味工業 の 会社概要 - マイナビ転職 — 株式会社 五味工業 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/299924/",
+    "pass": 3
+   },
+   {
+    "quote": "五味工業 | 企業 情報 - イプロス ものづくり — 五味工業 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 五味工業 （長野県諏訪郡下諏訪町）｜ 会社概要 ... — 株式会社 五味工業 （長野県諏訪郡下諏訪町）｜ 会社概要 ... 株式会社五味工業 https://kk-gomi.co.jp > kaisha",
+    "url": "https://kk-gomi.co.jp/kaisha.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社五味工業 の中途採用・転職・求人 情報 — 株式 会社五味工業 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/e1051/",
+    "pass": 3
+   },
+   {
+    "quote": "五味工業 | 企業情報 - イプロス ものづくり — 五味工業 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 五味工業 ｜超精密・高難度の治工具・装置の製作、難 ... — 株式会社 五味工業 ｜超精密・高難度の治工具・装置の製作、難 ... 株式会社五味工業 https://kk-gomi.co.jp",
+    "url": "https://kk-gomi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 五味工業 の求人・中途採用情報 - doda — 株式会社 五味工業 の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10000737194",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000737194/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 五味工業 のインターン・新卒採用・会社 ... - リクナビ — 株式会社 五味工業 のインターン・新卒採用・会社 ... - リクナビ 就活ならリクナビ https://job.rikunabi.com > company_jobs",
+    "url": "https://job.rikunabi.com/company_jobs/1476152046/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 五味工業 | 加工会社ナビ - 営業製作所 — 株式会社 五味工業 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/mhv1RvtJb7LU",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kk-gomi.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://vn.emidas.com/ja/process/prototype/22/345",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/299924/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113098/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000737194/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "五味工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://vn.emidas.com/ja/process/prototype/22/345",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://kishimotokogyo.co.jp/archives/prototype/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "五味工業 会社概要 事業内容",
+   "results": [
+    "https://tenshoku.mynavi.jp/company/299924/",
+    "https://mono.ipros.com/company/detail/2113098/",
+    "https://kk-gomi.co.jp/kaisha.html",
+    "https://www.workport.co.jp/details/711273089/404937175/",
+    "https://www.r-agent.com/company/e1051/",
+    "https://www.jobs-go.jp/jobs/detail/4040",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000737194/",
+    "https://job.rikunabi.com/company_jobs/1476152046/",
+    "https://eigyo-mfg.com/service/navi/company/mhv1RvtJb7LU",
+    "https://kk-gomi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "五味工業 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2113098/",
+    "https://kk-gomi.co.jp/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000737194/",
+    "https://job.rikunabi.com/company_jobs/1476152046/",
+    "https://eigyo-mfg.com/service/navi/company/mhv1RvtJb7LU",
+    "https://guide.kabu-shimosuwa.jp/company/%E4%BA%94%E5%91%B3%E5%B7%A5%E6%A5%AD/",
+    "https://www.jobs-go.jp/jobs/detail/4040",
+    "https://suwa.monozukuri.or.jp/detail/00139/",
+    "https://www.r-agent.com/viewjob/jkb569d5a529c0f7e8/",
+    "https://www.gomihara.com/contact.html?1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 五味工業",
+   "results": [
+    "https://note.com/hiroshi_gomi/n/nc93b04b0218d",
+    "https://note.com/hiroshi_gomi/n/n555a60c910dc",
+    "https://note.com/hiroshi_gomi/n/nebb1fc53fa9c",
+    "https://note.com/hiroshi_gomi/n/n5e20fb5f6483",
+    "https://note.com/hiroshi_gomi/n/n3411815b9c33",
+    "https://note.com/hiroshi_gomi/n/nd50c61d35fbf",
+    "https://note.com/hiroshi_gomi/n/n22c1163ed0b2",
+    "https://note.com/hiroshi_gomi/n/n632e53f0669e",
+    "https://note.com/gomitaro_annex/n/n534b40eed7a5",
+    "https://note.com/hayakawagomi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 五味工業",
+   "results": [
+    "https://x.com/MMCjpn/status/1861319183264305187",
+    "https://x.com/JAMA_jpn/status/1716288584469053626",
+    "https://x.com/miko_web",
+    "https://x.com/kura5845",
+    "https://x.com/anshin_do/status/2064932710406390103",
+    "https://x.com/okayaths/status/1850521882124325049",
+    "https://x.com/fHTD4v4DE65dFGR/status/2060863191153103017",
+    "https://x.com/planetsurf15/status/2015069894006689984",
+    "https://x.com/hayakawagomi/status/2118512291457257767",
+    "https://x.com/GomiHgy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 五味工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E3%80%81/%E4%BA%94%E5%91%B3",
+    "https://jp.linkedin.com/pub/dir/%E3%80%81/%E4%BA%94%E5%91%B3/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Hiroshi/Gomi",
+    "https://jp.linkedin.com/in/%E5%BC%98-%E4%BA%94%E5%91%B3-38248250",
+    "https://www.linkedin.com/pub/dir/%E7%BE%A9%E5%A4%AB/+",
+    "https://jp.linkedin.com/in/%E8%B2%B4%E5%84%AA-%E4%BA%94%E5%91%B3-ba770921a",
+    "https://www.linkedin.com/pub/dir/%E5%BC%98%E5%96%9C/+",
+    "https://www.linkedin.com/pub/dir/%E5%AD%9D%E5%BE%B3/+",
+    "https://jp.linkedin.com/in/%E5%84%AA%E5%AD%90-%E4%BA%94%E5%91%B3-a3b662343",
+    "https://jp.linkedin.com/in/泰-五味-9559058a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 五味工業",
+   "results": [
+    "https://www.facebook.com/gcm53mold/?locale=ja_JP",
+    "https://www.facebook.com/adachibrand/posts/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E4%BA%94%E5%91%B3%E5%BD%AB%E5%88%BB%E5%B7%A5%E6%A5%AD%E6%89%80-%E5%8B%95%E7%94%BB%E9%85%8D%E4%BF%A1%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BB%8A%E5%9B%9E%E3%81%AF%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%81%AB%E3%81%A6%E8%B6%B3%E7%AB%8B%E5%8C%BA%E9%9D%92%E4%BA%95%E3%81%AE-%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E4%BA%94%E5%91%B3%E5%BD%AB%E5%88%BB%E5%B7%A5%E6%A5%AD%E6%89%80%E3%81%95%E3%82%93%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%81%AE%E9%87%91%E5%9E%8B%E6%88%90%E5%BD%A2%E3%82%92%E8%BB%B8%E3%81%AB-%E5%B9%85%E5%BA%83%E3%81%84%E6%A5%AD%E7%95%8C%E3%81%AE%E3%83%8B/956288920127914/",
+    "https://www.facebook.com/gcm53mold/photos/1058140497662090/",
+    "https://www.facebook.com/gcm53mold/photos/633507385136603/",
+    "https://www.facebook.com/hanshin53/",
+    "https://www.facebook.com/p/%E4%BA%94%E5%91%B3%E5%AD%94%E6%98%8E-100003723465068/",
+    "https://www.facebook.com/p/%E4%BA%94%E5%91%B3-%E8%A3%95%E5%8F%B8-100003143482897/?locale=ja_JP",
+    "https://www.facebook.com/nittaidaiunicorns/posts/2026%E5%B9%B4%E5%BA%A6-%E6%96%B0%E4%BD%93%E5%88%B6%E7%99%BA%E8%A1%A8-%E5%B9%B3%E7%B4%A0%E3%82%88%E3%82%8A%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-2026%E5%B9%B4%E5%BA%A6%E3%81%AE%E5%AD%A6%E7%94%9F%E5%B9%B9%E9%83%A8%E3%81%8C%E6%B1%BA%E5%AE%9A%E8%87%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%94%E5%A0%B1%E5%91%8A%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E4%B8%BB%E5%B0%86%E5%B2%A1%E9%83%A8%E7%BE%A9%E5%A4%A74%E5%B9%B4%E5%9C%8B%E5%AD%B8%E9%99%A2%E6%A0%83%E6%9C%A8-%E5%89%AF%E4%B8%BB%E5%B0%86%E4%BA%94%E5%91%B3%E4%BE%91%E4%B9%9F4/1545887166861225/",
+    "https://www.facebook.com/yuko.lotas/posts/%E4%BA%94%E5%91%B3%E5%8E%9F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%81%95%E3%82%93%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E6%B2%A2%E5%B1%B1%E3%81%AE%E3%83%AC%E3%83%83%E3%82%AB%E3%83%BC%E8%BB%8A%E3%82%92%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E3%82%8A-%E8%B2%B4%E9%87%8D%E3%81%AA%E3%81%8A%E8%A9%B1%E8%81%9E%E3%81%8B%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%8D-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E4%BA%94%E5%91%B3%E5%8E%9F%E8%87%AA%E5%8B%95%E8%BB%8A-%E5%8B%87%E6%99%83%E5%86%85%E7%87%83%E6%A9%9F%E5%B7%A5%E6%A5%AD-%E3%83%AD%E3%83%BC/3562036903807543/",
+    "https://www.facebook.com/gcm53mold/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "五味工業 note 社長",
+   "results": [
+    "https://note.com/hayakawagomi/n/n6b6c9736d4be",
+    "https://note.com/hiroshi_gomi",
+    "https://note.com/hayakawagomi/all",
+    "https://note.com/hayakawagomi/n/n73ec21c94322",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10000737194/",
+    "https://note.minne.com/n/n3777752a6a01",
+    "https://note.vs-group.jp/n/n5a70762a18e3",
+    "https://diamond.jp/articles/-/187639",
+    "https://ja.wikipedia.org/wiki/五味敏雄",
+    "https://kk-gomi.co.jp/kaisha.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "五味工業 X 投稿",
+   "results": [
+    "https://x.com/GomiHgy",
+    "https://kk-gomi.co.jp/renewal/staff/",
+    "https://www.facebook.com/gcm53mold/?locale=ja_JP",
+    "https://takumi-senpai.com/blog/cutting-industry-x-usage/",
+    "https://twitter.com/hayakawagomi/status/1049541324163018753?s=19",
+    "https://x.com/miko_web",
+    "https://www.youtube.com/watch?v=RJHJPHopK0Q",
+    "https://note.com/hayakawagomi",
+    "https://x.com/gomiaru/status/2042591711806025815",
+    "https://search.yahoo.co.jp/realtime/search/五味/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

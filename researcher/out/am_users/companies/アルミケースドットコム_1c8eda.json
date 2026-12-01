@@ -1,0 +1,681 @@
+{
+ "name": "アルミケースドットコム",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T20:29:55.488477+00:00",
+ "official_url": "https://alumicase.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒400-0123　山梨県甲斐市島上条1466-8-101",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "label": "事業所在地",
+    "value": "〒400-0123 甲斐市島上条1466-8-101",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒400-0123 山梨県甲斐市島上条1466-8-101",
+    "url": "https://suwa.monozukuri.or.jp/detail/01867/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "1名",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "三菱化学メディエンス株式会社　郵便局株式会社　株式会社デンソーセールス九州　大日本印刷株式会社　日本生活協同組合　東京電力株式会社　株式会社三越伊勢丹　名古屋大学　愛媛大学防災情報研究センター　神戸大学　九州大学　日本電産サンキョー株式会社　株式会社セディナ　倉敷紡績株式会社　株式会社ビューカード　株式会社ビデオリサーチコムハウス　イオン健康保険組合　全国信用協同組合連合会　他 (順不同・敬称略) ※医療、ＩＴ、製造ほか多様な業種から引き合いがあります。",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所名",
+    "value": "アルミケースドットコム",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "ジュラルミンケースの設計、販売",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "山口 隆典",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "山口　隆典",
+    "url": "https://suwa.monozukuri.or.jp/detail/01867/",
+    "pass": 3
+   },
+   {
+    "label": "代表メールアドレス",
+    "value": "info@alumicase.com",
+    "url": "https://suwa.monozukuri.or.jp/detail/01867/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の製品は、耐久性と強度を重視して作られています",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの使命は、使いやすく壊れにくい製品を作ること、誠実でプロフェッショナルなカスタマーサービスを提供することです",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "送料 ：ご購入製品をお届けする際に運賃としてお支払いただくものです",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "初期不良、出荷運搬中の破損、依頼した製品と違う場合は、返送料弊社 負担で早急に対処、お取り代えいたします",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 カタログ 2024/7 1 ジュラルミンケース アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/duralumin_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品 カタログ 2024/7 2 ジュラルミンケース アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/duralumin_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品 カタログ 2024/7 3 ジュラルミンケース アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/duralumin_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ ペリカン アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/pelican_catalog2024-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ パナロ アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/panaro_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ 板⾦ケース アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/bankin_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品カタログ 記憶メディア収納 アルミケースドットコム",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/data-media_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "定番品は400種類をラインナップおり内装の加工もできます",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "米国ペリカンプロダクト社製で、ケース素材はポリプロピレン樹脂です",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製(PP)としては比較的軽く価格を抑えて作られており環境規格(RoHS)にも対応",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂」は、-128Cー84'Cま",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/04/Thermodyne_Leaflet.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂ケース(米国)を除いては全て日本国内で生産していますので修理もでき安心です",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "ジュラルミンケース、板金ケース、樹脂ケース",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密機器、医療機器、検査機器、光学機器等の運搬保管ケースをオーダーメイドいたします",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ドクターカー、ドクターヘリ、航空機搭載用救急箱、検査機器、通信機器、映像機器、PC・サーバーの運搬収納ケースなどオーダーメイドで製作します",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "データメディア収納・運搬に適したケースをオーダーメイドで製作します",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "オプションを取り付けることができ内装加工も可能でオーダーメイドに適します",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "特注品は、約３～４週間 (数量で伸びる場合もあります",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "特注:3～4週間で納品",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/05/acdc_purchase_flow.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「想像から創造へ」シンプルで丈夫、使い勝手の良さ、独創的なアイデアで、１台から量産までオーダーメイドできます",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "・アルミケース、アルミトランク、ジュラルミンケースなどの小型のものから大型コンテナ特別注文(オーダーメイド)の製造、販売、１台からお作りいたします",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密機器、医療機器、検査機器、光学機器等の運搬保管ケースをオーダーメイドいたします",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療、医薬品、精密機器、光学機器、模型などの保存や持ち運び、通い箱、小型から大型のコンテナまで製作可能です",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ドクターカー、ドクターヘリ、航空機搭載用救急箱、検査機器、通信機器、映像機器、PC・サーバーの運搬収納ケースなどオーダーメイドで製作します",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "軍規格も取得、軍事機材航空部品の運搬用として使用されています",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "※医療、ＩＴ、製造ほか多様な業種から引き合いがあります",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "公官庁、金融、機械、医療、防災、航空、ＩＴ、電気など多方面からの需要を承っております",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "（電話受付18：00まで、FAX,Email 24時間受付）",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "(FAX、メールは24時間受付け)",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "納期は、メール、ＦＡＸ又は電話でお知らせいたします",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文をお受けできない場合は、メール又は電話にてご連絡いたします",
+    "url": "https://alumicase.com/law/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/duralumin/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/bankin/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/pelican/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/plastica/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/thermodyne/",
+    "pass": 1
+   },
+   {
+    "quote": "よくお問い合わせいただく内容をまとめました",
+    "url": "https://alumicase.com/product-category/datamedia/",
+    "pass": 1
+   },
+   {
+    "quote": "Email info@alumicase.com",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/duralumin_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email info@alumicase.com",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/panaro_catalog2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お電話、メール、FAXでお受",
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/05/acdc_purchase_flow.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アルミケースドットコム | 企業 情報 - イプロス ものづくり — アルミケースドットコム | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミケースドットコム | わが社の得意技 - 甲斐市商工会 — アルミケースドットコム | わが社の得意技 - 甲斐市商工会 甲斐市商工会 http://www.kai-shokokai.jp > ... > 金属加工 企業一覧",
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "pass": 3
+   },
+   {
+    "quote": "アルミケースドットコム - NAGANOものづくり諏訪圏ガイド — アルミケースドットコム - NAGANOものづくり諏訪圏ガイド NAGANOものづくり諏訪圏ガイド https://suwa.monozukuri.or.jp > detail",
+    "url": "https://suwa.monozukuri.or.jp/detail/01867/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミケースドットコム – 最高品質のケースをお手頃価格で！ — アルミケースドットコム – 最高品質のケースをお手頃価格で！ アルミケースドットコム https://alumicase.com",
+    "url": "https://alumicase.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - アルミケースドットコム — お問い合わせ - アルミケースドットコム アルミケースドットコム https://alumicase.com > contact",
+    "url": "https://alumicase.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミケースドットコム | 企業情報 - イプロス ものづくり — アルミケースドットコム | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミケースドットコム - グーペ — アルミケースドットコム - グーペ グーペ https://r.goope.jp > ...",
+    "url": "https://r.goope.jp/sr-19-192101s0177/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alumicase.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/law/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/duralumin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/bankin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/pelican/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/plastica/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/thermodyne/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alumicase.com/product-category/datamedia/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/duralumin_catalog2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/pelican_catalog2024-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/panaro_catalog2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/bankin_catalog2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2024/07/data-media_catalog2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/04/Thermodyne_Leaflet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/05/acdc_purchase_flow.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alumicase.com/wp/wp-content/uploads/2022/05/acdc_case_style.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E3%82%A2%E3%83%AB%E3%83%9F%E9%8B%B3%E7%89%A9%E8%A9%A6%E4%BD%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hidaka-alumi.com/masspro.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suwa.monozukuri.or.jp/detail/01867/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2048349/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルミケースドットコム 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/cg2/%E3%82%A2%E3%83%AB%E3%83%9F%E9%8B%B3%E7%89%A9%E8%A9%A6%E4%BD%9C/",
+    "https://www.hidaka-alumi.com/masspro.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.ai-suzuki.co.jp/prototype.html",
+    "https://www.tac-casting.com/casestudy/casestudy-2212-2-2/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "https://www.machicoco.co.jp/manufacturing",
+    "https://arumiimono.com/blog/2401/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルミケースドットコム 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2048349/",
+    "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "https://suwa.monozukuri.or.jp/detail/01867/",
+    "https://alumicase.com/",
+    "https://case-araki.com/",
+    "https://r.goope.jp/sr-19-192101s0177/",
+    "https://www.netde.net/",
+    "https://alumicase.com/law/",
+    "http://alumitrunk.com/",
+    "https://mono.ipros.com/en/company/detail/2048349/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "アルミケースドットコム お問い合わせ メール",
+   "results": [
+    "https://alumicase.com/contact/",
+    "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "https://mono.ipros.com/company/detail/2048349/",
+    "https://r.goope.jp/sr-19-192101s0177/",
+    "https://suwa.monozukuri.or.jp/detail/01867/",
+    "http://www.takabecase.co.jp/order.html",
+    "https://case-araki.com/",
+    "https://alumicase.com/",
+    "https://arumi-masumi.com/",
+    "https://alumicase.com/html/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com アルミケースドットコム",
+   "results": [
+    "https://note.com/copkbd/n/n7063aaa7e778",
+    "https://note.com/mocchan/n/n325c75ce9094",
+    "https://note.com/qikta/n/nbbc83ce97be8",
+    "https://note.com/gadget_news/n/nb8276c91a433",
+    "https://note.com/namakura_zanki/n/n63f5d856313d",
+    "https://note.com/counterpoint/n/n6dbcfb86f782",
+    "https://note.com/ones_story/n/n92ff61dcd722",
+    "https://note.com/rita_log/n/n970ddd07efd0",
+    "https://note.com/grazio2004/n/nef3de31a169b",
+    "https://note.com/alesgx"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com アルミケースドットコム",
+   "results": [
+    "https://x.com/ryugagotoku/status/2125885019432620277",
+    "https://x.com/hypeshop_jp/status/2121203925109952681",
+    "https://x.com/STH_JP/status/2063041141071860178",
+    "https://x.com/STH_JP/status/2125884767564415406",
+    "https://x.com/biccamera_com/status/2102684396700487770",
+    "https://x.com/hypeshop_jp",
+    "https://x.com/phonsul_com/status/2127660033370693917",
+    "https://x.com/Urakatayacom",
+    "https://x.com/katokeikato"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com アルミケースドットコム",
+   "results": [
+    "https://jp.linkedin.com/in/koichiro-kawanabe-3aa1b88b",
+    "https://jp.linkedin.com/in/reikonarita",
+    "https://jp.linkedin.com/in/%E8%8B%B1%E6%A8%B9-%E5%B1%B1%E6%9C%AC-9896a0354",
+    "https://jp.linkedin.com/pulse/computer-vision-automotive-safer-faster-more-intelligent-mobility-ojlrf?tl=ja",
+    "https://jp.linkedin.com/in/%E8%AA%A0-%E6%AB%BB%E4%BA%95-5100b7166",
+    "https://jp.linkedin.com/pulse/revenue-projections-growth-forecast-%E3%82%A8%E3%82%A2%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A7%E3%83%B3-market-112-cagr-mbate",
+    "https://jp.linkedin.com/pulse/%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E5%8C%96%E3%81%95%E3%82%8C%E3%81%9F%E3%82%B5%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E5%9F%BA%E6%9D%BF-7503000646443433984-1or3e",
+    "https://jp.linkedin.com/in/masataka-fujita-350021184",
+    "https://jp.linkedin.com/pulse/global-%E7%A9%BA%E8%AA%BF%E3%83%80%E3%82%AF%E3%83%88-market-insights-%E6%88%90%E9%95%B7%E4%BE%A1%E6%A0%BC%E5%8B%95%E5%90%91%E3%81%8A%E3%82%88%E3%81%B32026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%88%90%E9%95%B7%E7%8E%87cagr73-czore",
+    "https://jp.linkedin.com/in/nanami-kado-058496160"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com アルミケースドットコム",
+   "results": [
+    "https://www.facebook.com/p/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%89%E3%83%83%E3%83%88%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%94%E3%83%BC-100063539787194/",
+    "https://www.facebook.com/sortiante/videos/%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E5%BC%B7%E3%81%95-%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%B4%97%E7%B7%B4%E3%81%95%E3%82%8C%E3%81%9Fiphone17%E3%82%B1%E3%83%BC%E3%82%B9-%E5%AF%BE%E5%BF%9C%E3%83%A2%E3%83%87%E3%83%ABiphone17-pro-pro-max-air-magsafe%E5%AF%BE%E5%BF%9C-%E5%85%A83%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%95%E9%96%8B%E6%B0%97/1311991917121513/",
+    "https://www.facebook.com/captainstag.outdoor/posts/%E3%82%AE%E3%82%A2%E3%82%82%E5%AE%B6%E3%81%AE%E4%B8%AD%E3%82%82%E3%81%99%E3%81%A3%E3%81%8D%E3%82%8A%E5%8F%8E%E7%B4%8D%E8%BB%BD%E9%87%8F%E3%81%A7%E4%B8%88%E5%A4%AB%E3%81%AA%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%82%AE%E3%82%A2%E3%81%AE%E5%8F%8E%E7%B4%8D%E6%8C%81%E3%81%A1%E9%81%8B%E3%81%B3%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E5%B7%A5%E5%85%B7%E3%82%84%E6%97%A5%E7%94%A8%E5%93%81%E3%81%AA%E3%81%A9%E3%81%AE%E5%8F%8E%E7%B4%8D%E3%81%AB%E3%82%82%E6%B4%BB%E8%BA%8D%E3%81%97%E3%81%BE%E3%81%99%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%89%E4%BB%98%E3%81%8D%E3%81%A7%E3%82%B9%E3%82%BF%E3%83%83/1770959228367443/",
+    "https://www.facebook.com/bousousheet/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E9%98%B2%E8%8D%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0%E3%81%AE%E5%9D%82%E5%8F%A3%E3%81%A7%E3%81%99%E9%9B%91%E8%8D%89%E3%81%AE%E4%B8%AD%E3%81%AB%E8%B5%A4%E8%89%B2%E3%81%8C%E8%A6%8B%E3%81%88%E3%81%9F%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E3%82%89%E5%BD%BC%E5%B2%B8%E8%8A%B1%E3%81%8C%E5%92%B2%E3%81%84%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E3%81%AE%E6%99%82%E6%9C%9F%E3%81%AF%E8%91%89%E3%81%8C%E5%85%A8%E3%81%8F%E5%87%BA%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89%E7%AA%81%E7%84%B6%E8%8A%B1%E3%81%8C%E5%87%BA%E7%8F%BE%E3%81%97%E3%81%A6%E9%A9%9A%E3%81%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%81%86%E6%84%9F%E3%81%98%E3%81%AE%E8%8A%B1/1363212495815319/",
+    "https://www.facebook.com/FACTORY.GEAR/posts/new-castem-micro-tool-%E5%90%8D%E5%88%BA%E5%85%A5%E3%82%8C-%E6%9C%AC%E7%89%A9%E3%81%A8%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%86%E3%81%93%E3%81%A8%E3%81%AE%E3%81%A7%E3%81%8D%E3%82%8B12%E7%A8%AE%E9%A1%9E%E3%81%AE%E3%83%9F%E3%83%8B%E5%B7%A5%E5%85%B7%E3%81%8C-%E3%82%A2%E3%83%AB%E3%83%9F%E8%A3%BD%E3%81%AE%E3%82%A2%E3%82%BF%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%9F-%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%84%E3%83%BC%E3%83%AB%E3%82%BB/944707514343708/",
+    "https://www.facebook.com/okawakagu/?locale=ja_JP",
+    "https://www.facebook.com/docodemodome/",
+    "https://www.facebook.com/sanmeito/posts/%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8C%E3%81%82%E3%81%A3%E3%81%A6%E3%82%82%E3%82%B5%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%AF%E8%A8%AD%E7%BD%AE%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99-%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8C%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%82%B5%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%AF%E7%84%A1%E7%90%86%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD%E3%81%9D%E3%82%93%E3%81%AA%E3%81%94%E7%9B%B8%E8%AB%87%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AF%E4%B8%89%E5%8D%94%E3%82%A2%E3%83%AB%E3%83%9F/1056970980218869/",
+    "https://www.facebook.com/photo.php?fbid=2900442893668983&set=a.119753055071328&type=3",
+    "https://www.facebook.com/pages/アルミケースドットコム/126120341071989/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルミケースドットコム note 社長",
+   "results": [
+    "http://www.kai-shokokai.jp/wagasha/info.php?c=1&no=2",
+    "https://alumicase.com/",
+    "https://mono.ipros.com/company/detail/2048349/",
+    "https://suwa.monozukuri.or.jp/detail/01867/",
+    "https://r.goope.jp/sr-19-192101s0177/",
+    "https://note.com/nifty_daisy3638/n/nc37f5df2c289",
+    "https://www.netde.net/staff/alumi-case/post_17.html",
+    "https://note.com/copkbd/n/n7063aaa7e778",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アルミケースドットコム X 投稿",
+   "results": [
+    "https://alumicase.com/",
+    "https://r.goope.jp/sr-19-192101s0177/",
+    "https://alumicase.com/faq/",
+    "https://alumicase.easy-myshop.jp/c-item-list?category_id=1",
+    "https://alumicase.com/blog/",
+    "https://www.komeri.com/shop/default.aspx",
+    "https://www.sofmap.com/product_detail.aspx?sku=10772839",
+    "https://alumicase.com/contact/",
+    "https://alumicase.easy-myshop.jp/c-member",
+    "https://alumicase.easy-myshop.jp/c-item-list"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部8頁・検索9回）"
+ }
+}

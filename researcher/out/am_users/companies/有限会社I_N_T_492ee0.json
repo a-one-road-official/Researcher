@@ -1,0 +1,657 @@
+{
+ "name": "有限会社I･N･T",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:27:59.767449+00:00",
+ "official_url": "http://www.int-taping.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "小泉龍一",
+    "url": "https://www.int-taping.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "小泉龍一",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒384-0808 長野県小諸市大字御影新田 2247-10",
+    "url": "https://www.int-taping.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒384-0808 長野県小諸市大字御影新田 2247-10",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "テーピングサービス及び部品の二次加工",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型起工から品質保証のテーピングサービスまで",
+    "url": "https://www.int-taping.com/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできるらしい",
+    "url": "https://www.int-taping.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス内容 - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型起工からテーピングまでのトータルサポート",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "部品独自のテーピングが必要な場合は、部品の図面を頂くことで金型起工からテーピングサービス、機械による画像検査と人による目視検査で二重の品質検査まで行う事が可能です",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体：SOP、SOJ、QFP、チップ（D .C .R.TR）",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品（IC）、スマホ・タブレットなどの通信端末部品、半導体部品、端子部品",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒューマンエラーを防ぐ金型起工を自社で行っています",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "キャリアテープの金型起工から自社で行う事でテーピングの前後工程、ヒューマンエラーの防止を考慮したテーピングサービスを提供いたします",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "バンキン部品を主体とするカスタム部品のキャリアテープ金型起工からテーピングまで行い、スマホ、タブレットはもとより車載関係部品へも大きな実績を重ね現在に至っております",
+    "url": "https://www.int-taping.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "私たち（有限会社I・N・T）の採用について - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/recruit/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "実績 - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/works/",
+    "pass": 1
+   },
+   {
+    "quote": "車載部品、スマホ・タブレット・パソコン（PC）部品、インフラ関係、電子部品（IC）、半導体部品、コピー機部品、リモコン部品、シャッター部品、ドローン部品、給湯機部品、通信端末部品、パチンコ関連部品の実績あり",
+    "url": "https://www.int-taping.com/works/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/category/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "テーピングサービス - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/category/taping/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできるらしい",
+    "url": "https://www.int-taping.com/category/taping/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品のテーピングサービスをオンラインでお願いできるらしい - テーピングサービスの(有)I・N・T｜半導体,電子部品,車載部品,金型起工のテーピングサービス",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "4.有限会社I・N・T）キャリアテープの金型起工",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "※電子部品のテーピングサービスのみ、金型起工からテーピングサービスまでのご依頼、もしくは見積もりの場合も部品の図面を送っていただけますと、その後のやりとりがとてもスムーズになります",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "中でも電子部品、半導体、車載部品、スマホ・タブレット部品などの比率が非常に高いため、それらの分野のテーピングサービスを行う上で最低限必要な知識も備えています",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "1つ目のテーピングサービス事業では、テーピングサービス工程を行うだけではなく部品の図面をいただくことで金型起工を行う事も可能です",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "（もちろん半導体部品についても図面があれば金型起工が可能です）",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体部品のテーピングサービスをしてくれる事業者を探している（それもオンラインで！",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできるらしい",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできるらしい ｜有限会社I・N・T",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできるらしい",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いできる！？",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "どうやって半導体のテーピングサービスを依頼すればいいの？",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスの問い合わせ、依頼後の流れ",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "4.有限会社I・N・T）キャリアテープの金型起工",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスで課題はありませんか？",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "で半導体のテーピングサービスをお願いしたい",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体のテーピングサービスを受けてくれる",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体のテーピングサービスをキャリアテープの",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをオンラインでお願いするメリット",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "：キャリアテープの金型起工から自社で行う事でヒューマンエラーの防止、お客様の要望に合わせた半導体のテーピングサービスを提供します",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "：熟練した技術者が半導体のテーピング作業を行います",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービスをトータルサポート",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "キャリアテープの金型起工から自社で行うことでテーピングの前後工程、ヒューマンエラーの防止を考慮した半導体のテーピングサービスを提供します",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "小さい半導体、異形状の半導体のテーピングサービスも対応可能",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "他社に断られた＆できない異形状の半導体のテーピングサービスも",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "で半導体のテーピングサービスの対応も可能です",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体のテーピングサービス時に、サイズの合うキャリアテープが見つからず困っていたところ、金型起工から対応可能というI・N・Tさんにお願いしました",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ、サイズの合う金型起工を行うだけでなく、その前後工程を丁寧にヒヤリングしていただき非常に満足です",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "1つ目のテーピングサービス事業では、テーピングサービス工程を行うだけではなく部品の図面をいただくことで金型起工を行う事も可能です",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "（もちろん半導体部品についても図面があれば金型起工が可能です）",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "・半導体部品のテーピングサービスをしてくれる事業者を探している（それもオンラインで！",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量多品種（バラ部品）のテーピングサービス",
+    "url": "https://www.int-taping.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "またスタンダード用のキャリアテープを常時保有し1個からの少量多品種に対し対応させていただいております",
+    "url": "https://www.int-taping.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "最低1個のバラ部品から量産品まで、少量多品種",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "平均して毎月2~3件のテーピングサービスについてのご相談やお問い合わせをいただいております",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "1.お客様）お問い合わせ、ご依頼",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちI・N・Tでは、ご要望によっては土日祝日にテーピングサービスを行うことも可能ですので、お問い合わせの際にご相談ください",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "（メールの場合は3営業日以内に弊社担当よりご連絡を差し上げます",
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "pass": 1
+   },
+   {
+    "quote": "（メールの場合は3営業日以内に弊社担当よりご連絡を差し上げます",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   },
+   {
+    "quote": "1.お客様）お問い合わせ、ご依頼",
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "I・N ・ T | 企業 情報 | イプロスものづくり — I・N ・ T | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2075712/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 有限会社 I ・ N ・ T テーピングサービス 有限会社 I.N.T — 会社案内 | 有限会社 I ・ N ・ T テーピングサービス 有限会社 I.N.T big-advance.site https://www.big-advance.site > profile",
+    "url": "https://www.big-advance.site/c/129/1507/profile",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.int-taping.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/recruit/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/category/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/category/taping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/taping/blog_2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-taping.com/taping/blog_1/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.int-japan.co.jp/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thc-int.co.jp/gaiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://int-g.net/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.int-corporation.net/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fint-shop.com/f/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://int-design.jp/content/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "I・N・T 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.zen.co.jp/",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.techno-labo.com/",
+    "https://shinko56.com/plastic.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://eht.co.jp/small-lot/",
+    "http://www.zen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "I・N・T 会社概要 事業内容",
+   "results": [
+    "http://www.int-japan.co.jp/aboutus.html",
+    "https://www.thc-int.co.jp/gaiyou/",
+    "https://int-g.net/about.php",
+    "https://mono.ipros.com/company/detail/2075712/",
+    "https://initial.inc/companies/A-02680",
+    "https://baseconnect.in/companies/706bbf57-cf61-430d-8c62-e2c070c04395",
+    "https://www.int-taping.com/company/",
+    "https://intweb.co.jp/index.php/aboutus/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011101060463",
+    "https://www.inet.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "I・N・T お問い合わせ メール",
+   "results": [
+    "https://www.int-corporation.net/contact",
+    "https://www.fint-shop.com/f/contact",
+    "https://int-design.jp/content/contact/",
+    "https://www.big-advance.site/c/129/1507/profile",
+    "https://www.int-taping.com/taping/blog_1/",
+    "https://www.intloop.com/ir/inquiry/",
+    "https://www.thc-int.co.jp/company/intservice/",
+    "https://english-club.jp/blog/business-email-inquiry/",
+    "https://www.int-inc.co.jp/contact.html",
+    "https://www.ntn.co.jp/japan/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com I・N・T",
+   "results": [
+    "https://note.com/kawamura_/n/n9d410c592a77?hl=en",
+    "https://note.com/gaab3065/n/n5461ceefe374?hl=en",
+    "https://note.com/bright_lynx5833/n/n7b879ee737df?hl=en",
+    "https://note.com/j1n1/n/n1d47395602d2",
+    "https://note.com/dan_1029/n/n85d77b26bc87",
+    "https://note.com/semi_python/n/ne5ab9f6934d4",
+    "https://note.com/tag/Int",
+    "https://note.com/toal_o/n/n57a5f7e94773",
+    "https://note.com/oyakusho/n/n4b02f0e1a683?hl=en",
+    "https://note.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com I・N・T",
+   "results": [
+    "https://x.com/hashtag/INT",
+    "https://help.x.com/en/managing-your-account/how-to-reactivate-x-account",
+    "https://help.x.com/en/managing-your-account/cant-confirm-my-email-address",
+    "https://help.x.com/en/safety-and-security/fake-x-emails",
+    "https://help.x.com/en/forms/account-access/appeals",
+    "https://x.com/int0x80",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://help.x.com/en/managing-your-account/how-to-update-your-email-address",
+    "https://x.com/INTCHAIN",
+    "https://help.x.com/en/managing-your-account/accessing-your-x-data"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com I・N・T",
+   "results": [
+    "https://www.linkedin.com/company/int",
+    "https://www.linkedin.com/company/int-intelligence-and-telecom-technologies",
+    "https://in.linkedin.com/company/indus-net-technologies",
+    "https://www.linkedin.com/company/intinc",
+    "https://www.linkedin.com/company/int-technologies",
+    "https://www.linkedin.com/company/int-tech",
+    "https://ba.linkedin.com/company/int-global",
+    "https://uk.linkedin.com/company/int-elligence-tech",
+    "https://mm.linkedin.com/company/int-golobal-solutions"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com I・N・T",
+   "results": [
+    "https://www.facebook.com/inthasapen/",
+    "https://www.facebook.com/100050530747390/posts/i-used-the-term-i-n-t-when-referencing-an-interception-alyssa-deitsch-never-hear/1667099058317770/",
+    "https://www.facebook.com/groups/1574670256165157/posts/3166779586954208/",
+    "https://www.facebook.com/groups/379005345629496/",
+    "https://www.facebook.com/ITU/",
+    "https://www.facebook.com/BTN/videos/robert-fitzgerald-int-bs-penn-state/1569709821576888/",
+    "https://www.facebook.com/philadelphiaeagles/posts/q-gets-his-first-regular-season-int/1653582576125839/",
+    "https://www.facebook.com/groups/1725972127657416/posts/4362955473959055/",
+    "https://www.facebook.com/istc.int/",
+    "https://l.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "I・N・T note 社長",
+   "results": [
+    "https://note.com/im_nakayama",
+    "https://note.com/im_nakayama/all",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://jp.linkedin.com/in/yoshihito-kita-625852100",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "I・N・T X 投稿",
+   "results": [
+    "https://x.com/?lang=ja",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://www.spacex.com/updates",
+    "https://neurips.cc/",
+    "https://www.youtube.com/watch?v=QacsjWJNdik&vl=ja",
+    "https://buffer.com/x",
+    "https://about.fb.com/news/2025/10/metas-new-ai-optimized-data-center-el-paso/",
+    "https://www.instagram.com/?hl=ja",
+    "https://ifttt.ai/applets/tfbyB2xe-x",
+    "https://en.wikipedia.org/wiki/Instagram"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

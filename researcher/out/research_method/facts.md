@@ -2761,6 +2761,13 @@
 ## 非上場の売上を複数の信号で挟む（Inven・CUFinder）（private company revenue estimate multiple signals top-down bottom-up conservative）
 - 文脈：推定
 - 手順・やり方：
+  - 「If you’re not using them, you’re missing out! Here's how to use them and how they work:」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「1. How to Find Businesses for Sale by Retiring Owners」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「Step 1: Choose Your Signal」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「Step 2:」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「Step 3:」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「Here's a short video on how to find businesses ready to sell:」（https://help.inven.ai/using-the-intent-to-sell）
+  - 「This Intent Signal makes it effortless to identify high-potential companies ready to take the next step. Here's how it works:」（https://help.inven.ai/using-the-intent-to-sell）
   - 「How to Find Revenue Estimates for Private Companies | Inven」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「How to Find Revenue Estimates for Private Companies」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「Publicly traded companies disclose financial data, but private companies are not obligated to do so. So, how do you get the revenue estimates and the value for private companies? Here's the combination of methods, data sources, and best practices.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
@@ -2769,14 +2776,8 @@
   - 「Key Revenue Estimation Methods」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「Private company revenue estimates can be derived using several methods. These methods generally fall into two categories: top-down and bottom-up approaches.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「Top-down methods start with broad market data and allocate a portion to the target company, while bottom-up methods build estimates from company-specific factors. Understanding these methods will help you to make more reliable revenue estimates.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「This method provides a clear view of revenue generation and helps identify opportunities for pricing optimization.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「Public disclosures offer supplementary data points that can enhance revenue estimation when combined with other methods.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「Industry specificity further complicates revenue estimation, which creates a need to adapt the methods. For instance, revenue estimation in the tech sector might heavily rely on user growth metrics and subscription models, while traditional manufacturing might focus more on production capacity and supply chain factors.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「, which involves using multiple estimation methods to create a more comprehensive picture. The combination of market research, competitor analysis, and financial ratio analysis, can cross-verify results and reduce the risk of error. For instance, market research reports can provide an overarching view of industry trends, while competitor analysis offers a benchmark.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「methodology and assumptions」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「The challenge in estimating the revenue of private companies comes from the absence of mandatory public disclosures for private companies. Various estimation methods range from top-down approaches to bottom-up methods.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「Additionally, using alternative data sources, such as social media activity, customer reviews, and online traffic, can offer supplementary information for traditional estimation methods. We encourage you to leverage a combination of approaches to achieve most accurate estimates.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
 - 突き合わせ・推定：
+  - 「After identifying potential companies, gain insights into businesses likely gearing up for their next move, including financial data and revenue estimates.」（https://help.inven.ai/using-the-intent-to-sell）
   - 「How to Find Revenue Estimates for Private Companies | Inven」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「How to Find Revenue Estimates for Private Companies」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「Publicly traded companies disclose financial data, but private companies are not obligated to do so. So, how do you get the revenue estimates and the value for private companies? Here's the combination of methods, data sources, and best practices.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
@@ -2791,7 +2792,6 @@
   - 「Private company revenue estimates can be derived using several methods. These methods generally fall into two categories: top-down and bottom-up approaches.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「Top-down methods start with broad market data and allocate a portion to the target company, while bottom-up methods build estimates from company-specific factors. Understanding these methods will help you to make more reliable revenue estimates.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「: Reports may provide broad estimates that need to be tailored to specific companies.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
-  - 「: Published data might not be the most current, potentially leading to outdated estimates.」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
 - 一次情報の探し方：
   - 「SEC EDGAR (sec.gov/edgar) for public company filings」（https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies）
   - 「A long-standing controversy is whether accounting should follow an “income-statement” or a」（https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf）
@@ -2956,6 +2956,8 @@
 - 突き合わせ・推定：
   - 「peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.」（https://peppereffect.com/blog/revenue-per-employee-benchmarks）
 - 実例：
+  - 「Schedule a 1:1 conversation today to support multi-user enterprise, academic, and non-profit use cases.」（https://bizminer.com/）
+  - 「Solutions for your use case」（https://bizminer.com/）
   - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Top Analyze Use Cases」（https://bizminer.com/analyze-with-custom-report/）
   - 「For example, a software company pulling in $1.76 million per employee and a hospital averaging $8,700 are both running normal operations for their industry. One runs on code and licensing. The other runs on a large network of staff and overnight shifts. We may be looking at the same metric, but each has a completely different story.」（https://www.venasolutions.com/blog/average-revenue-per-employee）
@@ -2967,8 +2969,8 @@
   - 「TAM, SAM, and SOM: Definitions, Formulas, and Examples」（https://bizminer.com/revenue-per-employee-benchmarks/）
 - 検索結果の抜粋：
   - 「Revenue Per Employee Benchmarks : 2026 Ranges by Industry — Revenue Per Employee Benchmarks : 2026 Ranges by Industry Bizminer https://bizminer.com > revenue-per-e...」（https://bizminer.com/revenue-per-employee-benchmarks/）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
 
 ## 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）（OSINT evidence provenance origin vs collection method ICD 203 likelihood language）
 - 文脈：突き合わせ
@@ -3203,11 +3205,11 @@
 
 ## 統計を読むときの偏りの型（選択・確証・生存・測定）と相関・因果（statistical literacy bias types survivorship selection measurement correlation causation）
 - 文脈：失敗・落とし穴
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ16頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ16頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ16頁・検索12回）
+- 実例：記載なし（読んだ16頁・検索12回）
 
 ## 生産性の分解（内部効果・構成効果・参入退出効果）（productivity decomposition within between entry exit effect）
 - 文脈：突き合わせ・推定
@@ -4470,7 +4472,7 @@
 - 実例：
   - 「Worked example: a commercial HVAC company」（https://nodior.com/private-company-revenue-estimation）
   - 「The example is a commercial HVAC contractor serving two counties in one metro area, with service contracts, repairs and equipment replacement.」（https://nodior.com/private-company-revenue-estimation）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方（real-time data revision end-point problem trend estimate statistics）
 - 文脈：点検
@@ -15516,6 +15518,9 @@
 ## 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）（using regulatory enforcement and filing records to investigate private companies Japan）
 - 文脈：探し先
 - 手順・やり方：
+  - 「事業者名、処分の内容、取引の類型、違反行為、処分をした行政庁、処分日などで絞り込めます」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「業種ごとの許認可と行政処分の確認先を、5つのステップで確かめる手順にまとめた解説です」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/nfbbe7faf72a4）
   - 「会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません｜しょくばログ」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「派遣会社・人材紹介会社の許可番号を確認する方法」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
@@ -15528,10 +15533,8 @@
   - 「Although Japan does not have a comprehensive legislative framework governing sanctions comparable to those in the United States and certain other jurisdictions, the Foreign Exchange and Foreign Trade Act primarily regulates foreign exchange, foreign trade and other international transactions, and provides the rules for economic, financial and trade sanctions.」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
   - 「30 Describe the whistleblowing framework in your country. What financial incentive schemes, if any, exist for whistleblowers? What legal protections are in place for whistleblowers?」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
   - 「32 Do employees’ rights under local employment law differ if a person is deemed to have engaged in misconduct? Are there disciplinary or other steps that a company must or should take when an employee is implicated in or suspected of misconduct, such as suspension or in relation to compensation?」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
-  - 「the extent to which the company has taken appropriate steps (due process), including giving the employee an opportunity to explain their conduct and, where relevant, a proper warning in respect of similar but less serious misconduct in the past.」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
-  - 「35 If an issue comes to light prior to the authorities in your country becoming aware or engaged, what internal steps should a company take? Are there internal steps that a company is legally required to take or should consider taking?」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
-  - 「36 What internal steps should a company in your country take if it receives a notice or subpoena from a law enforcement authority seeking the production or preservation of documents or data?」（https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations）
 - 突き合わせ・推定：
+  - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/nfbbe7faf72a4）
   - 「商号変更した会社は旧社名で引く必要があり、金融庁の事例集のように法人番号が併記されていれば番号で照合できます」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「自社データベース（金融庁「行政処分事例集」令和8年6月30日時点の2,816行を集計し、併記された法人番号711件を、国税庁法人番号公表サイトの全件データを取り込んだ5,791,529件に対して2026年9月12日に照合」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
 - 一次情報の探し方：
@@ -15551,8 +15554,14 @@
   - 「これが「行政処分は登記簿にも法人番号にも載らない」の実態です」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「登記簿は会社の骨格（商号・本店・目的・資本金・役員）を公示する書類で、」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
 - 失敗・落とし穴：
+  - 「宅地建物取引業者のページでは、都道府県知事の処分も対象としつつ、このサイトで情報を公開していない自治体もあり、多くの府県は自前のサイトで公開していると注意書きがあります」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「ただし同じページで、警告書を出した時点の状況であって現在の状況を示すものではないこと、名称や所在地が現在のものとは限らないことが注意書きされています」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「国土交通省の自動車運送事業者のページや、金融庁の無登録業者のページにも注意書きがあるとおり、公表されている情報は処分や警告をした時点のものです」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「消費者庁の執行状況のページでも、似た名前の別会社と間違えないよう、所在地なども確かめるよう注意書きがあります」（https://note.com/joshima_s/n/nfbbe7faf72a4）
   - 「注意点が2つあります」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
 - 実例：
+  - 「消費者庁｜特定商取引法ガイド 執行事例の検索」（https://note.com/joshima_s/n/nfbbe7faf72a4）
+  - 「公表先と掲載期間を知っておくと、「検索して出てこなかった」という結果を、正しい重さで受け止められるようになります」（https://note.com/joshima_s/n/nfbbe7faf72a4）
   - 「建設業・宅建業・運送業の処分は国土交通省の「ネガティブ情報等検索サイト」、派遣会社・人材紹介会社の処分は厚生労働省の報道発表と各都道府県労働局のページ、訪問販売や通信販売の処分は消費者庁の「執行事例の検索」、金融機関の処分は金融庁の「行政処分事例集」——と、」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「この記事の後半で、金融庁が公表している処分事例2,816行を全部数え、法人番号が付いている712社をうちのデータベースに当てた結果を出しますが、」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「①行政処分とは何か、②業種別の公表先と掲載期間、③金融庁の事例集を数えて分かったこと、④調べるときの勘違い、⑤うちのデータベースでできること・できないこと、の順に書きます」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
@@ -15566,8 +15575,6 @@
   - 「商号変更した会社は旧社名で引く必要があり、金融庁の事例集のように法人番号が併記されていれば番号で照合できます」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「処分を出した役所がそれぞれ公表しているので、建設・不動産・運送は国土交通省のネガティブ情報等検索サイト、派遣・職業紹介は厚生労働省と都道府県労働局、訪問販売・通信販売は消費者庁の執行事例の検索、金融は金融庁の行政処分事例集、独占禁止法は公正取引委員会、という具合に業種で振り分けて探します」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
   - 「国土交通省のネガティブ情報等検索サイトは最近5年分、消費者庁の執行事例の検索は処分日が属する年度の翌年度の開始から5年間です」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
-  - 「金融庁の行政処分事例集は平成14年度以降を1つのファイルに載せているので、金融分野は比較的さかのぼれます」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
-  - 「金融庁の事例集では直近5年度の処分の6割が業務改善命令で、会社は営業を続けたまま態勢を直しています」（https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata）
 
 ## 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）（apparent consumption production plus imports minus exports market sizing method trade statistics）
 - 文脈：推定

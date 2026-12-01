@@ -1,0 +1,365 @@
+{
+ "name": "株式会社高和製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T20:27:29.506092+00:00",
+ "official_url": "http://www.kowa-foundry.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   },
+   {
+    "quote": "産業向けの多品種少量製品に特化したFC,FCD鋳造専門会社です",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また鋳造型に関しては木型・アルミ型・樹脂型に対応しており",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   },
+   {
+    "quote": "※対応する材質や寸法など、詳しい情報に関しては",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "産業向けの多品種少量製品に特化したFC,FCD鋳造専門会社です",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、量産工場では難しい多品種少量生産分野に的を絞り、",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "■バルブ・ポンプ部品 ■工作機械部品 ■医療機器部品",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "KDM・AMFの２つの生産ラインを駆使し",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "高和製作所 | 企業 情報 - イプロス ものづくり — 高和製作所 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属",
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社高和製作所 の企業 情報 - バフェット・コード — 株式 会社高和製作所 の企業 情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/667tz8v7mh/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社高和製作所 -企業 情報 - テクノリーチ ナガノ — 株式 会社高和製作所 -企業 情報 - テクノリーチ ナガノ テクノリーチ ナガノ https://t-reach.nice-o.or.jp > company",
+    "url": "https://t-reach.nice-o.or.jp/company/92",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 高和製作所 - 会社概要 - engineer — 株式会社 高和製作所 - 会社概要 - engineer atengineer.com https://www.atengineer.com > kowa-foundry > company",
+    "url": "https://www.atengineer.com/pr/kowa-foundry/company",
+    "pass": 3
+   },
+   {
+    "quote": "contact お問い合わせ - KOWA MFG.,INC.【(株)高和製作所】 — contact お問い合わせ - KOWA MFG.,INC.【(株)高和製作所】 kowa-foundry.jp http://www.kowa-foundry.jp > contact",
+    "url": "http://www.kowa-foundry.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "（株） 高和製作所 (@kowa_foundry) / X （株） 高和製作所 (@kowa_foundry) / X X https://x.com > kowa_foundry",
+    "url": "https://x.com/kowa_foundry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 高和製作所 | Nagano-shi Nagano - Facebook 株式会社 高和製作所 | Nagano-shi Nagano - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/kowafoundry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kowa-foundry.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/kowa-dk/product/detail/2000596075/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takahashi-tss.com/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2079043/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kowa-seisakusho.co.jp/profile/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/667tz8v7mh/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kiwaseisakujo.jp/pages/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kowa-seisakusho.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiwaseisakujo.jp/pages/contact-headoffice",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kowa_foundry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kowafoundry/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "高和製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://pr.mono.ipros.com/kowa-dk/product/detail/2000596075/",
+    "https://takahashi-tss.com/prototype",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://www.shibashin.jp/business_support/list/categ_01.html",
+    "https://metoree.com/categories/2284/",
+    "https://www.fuji-pvc.jp/project/pdf/2026_04_%E4%BC%81%E6%A5%AD%E7%B4%B9%E4%BB%8BC_%E9%87%91%E5%B1%9E%E7%AD%89%E6%9D%90%E6%96%99%E5%8A%A0%E5%B7%A5.pdf",
+    "https://ct.nishipla.or.jp/site/pdf/985.t_bunsho/20251001-bunsho-985.pdf",
+    "https://doda.jp/DodaFront/View/JobSearchList/j_pr__22/-oc__0531M/-ha__55%2C0/-preBtn__1/-page__3/",
+    "https://jgoodtech.smrj.go.jp/system/corporations/search",
+    "http://www.kowa-foundry.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "高和製作所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2079043/",
+    "https://kowa-seisakusho.co.jp/profile/information/",
+    "https://www.buffett-code.com/company/667tz8v7mh/",
+    "https://t-reach.nice-o.or.jp/company/92",
+    "https://www.atengineer.com/pr/kowa-foundry/company",
+    "https://doda.jp/DodaFront/View/Company/j_id__10000056222/",
+    "https://compalyze.co.jp/company/7100001000981",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=7100001000981",
+    "https://job.mynavi.jp/27/pc/search/corp225277/outline.html",
+    "http://www.kowa-foundry.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "高和製作所 お問い合わせ メール",
+   "results": [
+    "https://kiwaseisakujo.jp/pages/contact",
+    "https://kowa-seisakusho.co.jp/contact/",
+    "https://kiwaseisakujo.jp/pages/contact-headoffice",
+    "https://www.instagram.com/kiwaseisakujo/",
+    "http://www.kowa-foundry.jp/contact/",
+    "https://x.com/kiwa__online",
+    "https://kiwaseisakujo.jp/pages/mailmagazine",
+    "https://www.nagasawa-mfg.co.jp/inquiry/",
+    "https://www.facebook.com/kiwaseisakujo/?locale=ja_JP",
+    "https://takazawa-ss.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 高和製作所",
+   "results": [
+    "https://note.com/tag/%E8%B2%B4%E5%92%8C%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://note.com/anri_hoshino/n/n374327feac88",
+    "https://note.com/totsuki_note/n/ne3428a4beefc",
+    "https://note.com/hurawa_00/n/n3862bff34a40",
+    "https://note.com/loyal_lily7281/n/n657f99476dec",
+    "https://note.com/bandahir0/n/nf8a67fe5d831",
+    "https://note.com/shiki_haraguchi/n/nce7d75da14bc",
+    "https://note.com/zai_community/n/n956ec46a96bb",
+    "https://note.com/pasta_doll45/n/nbf79eb76e11e",
+    "https://note.com/koji629/n/neff6e8bbe3b2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 高和製作所",
+   "results": [
+    "https://x.com/kiwa__online",
+    "https://x.com/kowa_foundry",
+    "https://x.com/kiwa__online/status/2021147138043072560",
+    "https://x.com/kiwa__online/status/2075777106047586597",
+    "https://x.com/kiwa__online/status/2056929353121075421",
+    "https://x.com/kiwa__online/status/2089638435577294963",
+    "https://x.com/kiwa__online/status/2087101718437728276",
+    "https://x.com/kiwa__online/status/984000930776481792",
+    "https://x.com/kiwa__online/status/1979108389612597349",
+    "https://x.com/kowa_foundry/status/650829935439773696"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 高和製作所",
+   "results": [
+    "https://jp.linkedin.com/posts/masachatani_kpmg%E6%99%82%E4%BB%A3%E3%81%AE%E5%85%83%E5%90%8C%E5%83%9A%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%8A%E6%8B%9B%E3%81%8D%E3%81%A7%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA-%E5%8C%A0%E5%92%8C%E4%BC%9A%E3%81%AE%E8%A8%AD%E7%AB%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E5%8F%82%E5%8A%A0-activity-7439267296688369664-HY0L",
+    "https://www.linkedin.com/pulse/importance-diversity-equity-inclusion-hitachi-hitachi-ol5gc",
+    "https://www.linkedin.com/pub/dir/%E6%9D%BE%E4%BA%95/Matsui",
+    "https://jp.linkedin.com/in/makoto1118",
+    "https://uk.linkedin.com/in/mamoru-tsujimura-858a60175",
+    "https://jp.linkedin.com/in/zhicheng-liu-a53871256",
+    "https://jp.linkedin.com/in/masahiro-fujita-14ab634",
+    "https://www.linkedin.com/in/ikoutsar/ja",
+    "https://jp.linkedin.com/pub/dir/+/Takanobu/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/eren-tomikawa"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 高和製作所",
+   "results": [
+    "https://www.facebook.com/kiwaseisakujo/?locale=ja_JP",
+    "https://www.facebook.com/kiwaseisakujo/reels/",
+    "https://www.facebook.com/kowafoundry/",
+    "https://www.facebook.com/kiwaseisakujo/videos/?locale=es_LA",
+    "https://www.facebook.com/104547191052831",
+    "https://www.facebook.com/kiwaseisakujo/mentions/",
+    "https://www.facebook.com/kiwaseisakujo/videos/%E3%81%A9%E3%81%93%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E3%81%AE%E8%B2%B4%E5%92%8C%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AF%E5%85%A8%E5%9B%BD%E3%81%AB15%E5%BA%97%E8%88%97%E3%83%96%E3%83%AC%E3%82%B9%E3%83%AC%E3%83%83%E3%83%88%E3%81%8C%E4%BD%9C%E3%82%8C%E3%82%8B%E3%83%93%E3%83%BC%E3%82%BA%E3%83%A9%E3%83%9C%E5%BA%97%E8%88%97%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B-%E3%83%8F%E3%83%B3%E3%83%89%E3%83%A1%E3%82%A4%E3%83%89%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%84%E3%81%91%E3%81%A9%E5%B7%A5%E5%85%B7%E3%82%92%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E4%BA%BA%E3%82%82%E3%81%9C%E3%81%B2%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC%E4%BD%9C%E3%82%8A%E3%82%92/1532734337943785/",
+    "https://www.facebook.com/kiwaseisakujo/photos/?locale=es_LA",
+    "https://www.facebook.com/kiwaseisakujo/posts/%E5%B9%B3%E7%B4%A0%E3%82%88%E3%82%8A%E8%B2%B4%E5%92%8C%E8%A3%BD%E4%BD%9C%E6%89%80%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E9%A0%82%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E3%81%93%E3%81%AE%E5%BA%A6%E8%B2%B4%E5%92%8C%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%81%AF2026%E5%B9%B45%E6%9C%8831%E6%97%A5%E3%82%92%E3%82%82%E3%81%A1%E3%81%BE%E3%81%97%E3%81%A6-%E7%A3%81%E6%B0%97%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%82%92%E7%B5%82%E4%BA%86%E3%81%976%E6%9C%882%E6%97%A5%E3%82%88%E3%82%8A%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B9/1464743539031318/",
+    "https://www.facebook.com/public/高和-製作所-facebook/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "高和製作所 note 社長",
+   "results": [
+    "https://note.com/tag/%E8%B2%B4%E5%92%8C%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://kiwaseisakujo.com/category/note/interview/",
+    "https://note.com/anri_hoshino/n/n374327feac88",
+    "https://www.instagram.com/kiwaseisakujo/",
+    "https://shigoto100.com/2016/02/kiwaseisakujo.html",
+    "https://note.com/shiki_haraguchi/n/nce7d75da14bc",
+    "https://www.instagram.com/reel/DDdsO4NT5Dq/",
+    "https://note.com/zai_community/n/n956ec46a96bb",
+    "http://www.kowa-foundry.jp/company/",
+    "https://compalyze.co.jp/company/7100001000981"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "高和製作所 X 投稿",
+   "results": [
+    "https://x.com/kiwa__online",
+    "https://kiwaseisakujo.com/sns/",
+    "https://www.instagram.com/kiwaseisakujo/",
+    "https://www.instagram.com/p/DeLV8SWE2N7/",
+    "https://www.facebook.com/kiwaseisakujo/?locale=ja_JP",
+    "https://x.com/kiwa__online/status/1861239858490155284",
+    "https://www.threads.com/@kiwaseisakujo?hl=ja",
+    "https://x.com/kowa_foundry",
+    "http://www.kowa-foundry.jp/company/",
+    "https://www.facebook.com/kowafoundry/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

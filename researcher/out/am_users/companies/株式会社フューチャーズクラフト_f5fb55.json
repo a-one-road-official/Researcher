@@ -1,0 +1,782 @@
+{
+ "name": "株式会社フューチャーズクラフト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:54:07.341489+00:00",
+ "official_url": "http://www.fc-carbon.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　赤沼直人",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒408-0003 山梨県北杜市高根町東井出1333-1",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "3名",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "CFRP/ドライカーボン/FRP製品の製造加工",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "甲府信用金庫　長坂支店 山梨県民信用組合　長坂支店 山梨中央銀行　長坂支店",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "CFRP/カーボン製品成形加工を山梨県北杜市で営んでおります",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/カーボン製品の事でしたら、量産品から、試作品等の1品物（ワンオフ品）まで",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/ドライカーボン/FRP製品の製造加工",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、CFRP製品製造に必要設備一式",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP製品 | ドライカーボン,CFRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRP製品 | FRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRP製品はプラスチック材料と比べて強度が高く、金属材料よりも軽いという特徴があります",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、FRP製品は損傷しても補修が容易であることも長所です",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "メス型、FRP製品制作、FRP補修などを行っております",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボン製品成形加工 | CFRP・カーボン製品製造のフューチャーズクラフト 株式会社フューチャーズクラフト",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP、カーボン製品成形加工",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "様々な形状で制作する技術がありますので、アート作品、ロボット、ドローン等の外装、工業製品のフレーム、医療関連製品、スポーツ用品、自動車、二輪車、宇宙関連等の制作実績があります",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "ワンオフでの制作も行っておりますので、カーボン製品の制作でしたらお気軽にお問合せください",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP/カーボン製品成形加工のフューチャーズクラフト",
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ドライカーボン,CFRP製造,販売｜株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライカーボン,CFRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/カーボン製品成形加工を山梨県北杜市で営んでおります",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/カーボン製品の事でしたら、量産品から、試作品等の1品物（ワンオフ品）まで",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/carbon fiber reinforced plastics",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/carbon fiber reinforced plastics have excellent characteristics and a wide variety of usages in aviation, space development, automobile, wind force, hydropower,and medical instruments.",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/carbon fiber reinforced plastics are future composite material as they are light,strong and highly rigid.",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP=carbon fiber reinforced plastic",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/カーボン（ドライカーボン）は比重1.5～1.8と、鉄、アルミと比べても軽い材料です",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "このような優れた特性から従来の金属材料を置き換える軽量化材料としてCFRP/カーボン材料が期待されております",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | CFRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP/ドライカーボン/FRP製品の製造加工",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、CFRP製品製造に必要設備一式",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス | CFRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP製品 | ドライカーボン,CFRPの製造,販売 株式会社フューチャーズクラフト",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（ドライカーボン・炭素繊維強化熱硬化性プラスチック）は、その優れた特性からゴルフクラブ、テニスラケット、釣竿、自転車、スポーツ・レジャー用品、建築用材料、航空・宇宙用材料、自動車・オートバイ用材料、風力発電用風車ブレード、ロボットアーム、レントゲン機器等の産業用材料まであらゆる用途で活躍しています",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "主だった特性では、軽い、強い、剛性が高い、疲労強度が高い、電気・熱の伝導性にすぐれている、耐熱性にすぐれている、Ｘ線浸透性にすぐれているなど、これからの世界をリードする複合材料です",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "プリプレグ（炭素繊維に樹脂を含浸させたシート状のもの）をオートクレーブで熱硬化させて出来上がるのがCFRP（ドライカーボン）です",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、疲労しない、錆びない、高温下でも安定しているという特徴を持つことから、今やCFRPは、幅広い分野で欠かすことのできない素材となっています",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "この場合、指定がなければ耐熱樹脂を使用した、FRP型となります",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "＊マスター（現物）からの反転型（メス型）この場合、指定がなければ耐熱樹脂を使用",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "FRPとは、繊維強化プラスチック(FiberReinforcedPlastics)の略称で、繊維（ガラスマット）を樹脂で固めた複合材です",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維を樹脂で固めた物で、表面はゲルコート仕様となります",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボン製品成形加工 | CFRP・カーボン製品製造のフューチャーズクラフト 株式会社フューチャーズクラフト",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP、カーボン製品成形加工",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP/カーボン製品成形加工のフューチャーズクラフト",
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "CFRP/カーボン製品の事でしたら、量産品から、試作品等の1品物（ワンオフ品）まで",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、お客さまの様々なニーズに",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・量産品・ワンオフ品・企業・大学・個人のお客様",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・量産品・ワンオフ品・企業・大学・個人のお客様",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、ワンオフ製品、量産品等、お気軽にお問合せください",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車、オートバイ、ロボット、ドローン、航空宇宙、医療、スポーツ用品等幅広い分野での納入実績があり、",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（ドライカーボン・炭素繊維強化熱硬化性プラスチック）は、その優れた特性からゴルフクラブ、テニスラケット、釣竿、自転車、スポーツ・レジャー用品、建築用材料、航空・宇宙用材料、自動車・オートバイ用材料、風力発電用風車ブレード、ロボットアーム、レントゲン機器等の産業用材料まであらゆる用途で活躍しています",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "レジャー用品、スポーツ用品、航空機や自動車などの乗り物から、ユニットバスなどの住宅設備機器まで幅広く使用されています",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP、カーボンコンボジット製品、ドライカーボン製品、ロボット、自動車、オートバイ、航空宇宙、医療、ドローン、自転車などに多く使用されているカーボン製品の成形加工を行っております",
+    "url": "https://www.fc-carbon.com/frp/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な形状で制作する技術がありますので、アート作品、ロボット、ドローン等の外装、工業製品のフレーム、医療関連製品、スポーツ用品、自動車、二輪車、宇宙関連等の制作実績があります",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ドライカーボン,CFRP製造,販売｜株式会社フューチャーズクラフト — 大学などの研究機関とも共同開発を行っております。 CFRP/カーボン製品の事でしたら、量産品から、試作品等の1品物（ワンオフ品）まで 対応いたしますので、お気軽にお問合せください。",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP、カーボン製品成形加工 | CFRP・カーボン製品製造のフューチャー... — CFRP、カーボン製品（ドライカーボン）の成型加工を行っております、 (株)フューチャーズクラフトです。 自社で、オートクレーブを完備しておりますので、メス型制作からCFRP製品制作まで一貫して行えます。",
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | CFRPの製造,販売 株式会社フューチャーズクラフト — CFRPの製造,販売を行う株式会社フューチャーズクラフトの会社概要のページ。 CFRP、カーボンコンボジット製品、ドライカーボン製品の試作品、ワンオフ製品、量産品等、お気軽にお問合せください。",
+    "url": "https://www.fc-carbon.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ドライカーボン,CFRP製造,販売｜株式会社フューチャーズクラフト — STRENGTH 強 み CFRP CFRP製品 FRP FRP製品 NEWS お知らせ COMPANY 会社概要 LINK リンク ONLINE SHOP オンラインショップ CONTACTお問い合わせ",
+    "url": "https://www.fc-carbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | フューチャークラフトフューチャークラフト株式会社フューチャーズクラフト | ものづくり技術百科会社案内 | CFRP・カーボン製品製造のフューチャーズクラフト 株式会...企業案内_フューチャークラフト — フューチャークラフト株式会社 東京都足立区綾瀬4-7-6 プラザ綾瀬ビル1階 © Future Craft Inc. 2016 ALL RIGHTS RESERVED. 「住まいを通じて、家族の暮らしに“ちょうどいい”心地よさを提供する」、フューチャークラフト株式会社の公式企業サイトです。 会社概要や最新ニュースはもちろん、施工事例やショールームについての情報などもご確認いただけます。 山梨県北杜市で、カーボン製品の設計から成形までを社内で行う会社。 株式会社フューチャーズクラフトの技術・実績・設備を公式サイトの公開情報からまとめた企業紹介ページです。 CFRP、カーボン",
+    "url": "http://future-craft.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フューチャーズクラフト | ものづくり技術百科 — 山梨県北杜市で、カーボン製品の設計から成形までを社内で行う会社。 株式会社フューチャーズクラフトの技術・実績・設備を公式サイトの公開情報からまとめた企業紹介ページです。",
+    "url": "https://gijutsu-hyakka.com/companies/fc-carbon/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | CFRP・カーボン製品製造のフューチャーズクラフト 株式会... — CFRP、カーボン製品（ドライカーボン）の成型加工を行っております、 (株)フューチャーズクラフトです。 自社で、オートクレーブを完備しておりますので、メス型制作からCFRP製品制作まで一貫して行えます。",
+    "url": "https://www.big-advance.site/c/158/1250/profile",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | CFRPの製造,販売の株式会社フューチャーズクラフト — CONTACT お問い合わせ Inquiries/Quotation お問い合わせ・お見積り フューチャーズクラフトへのお問い合わせ・お見積相談は、以下のフォームに必要事項をご記入のうえ送信してください。 折り返し担当者からご連絡いたします。",
+    "url": "https://www.fc-carbon.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ㈱フューチャーズクラフト — 個人情報の保護について インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、お客様の個人情報を、お客様の同意なしに第三者に開示することはありません。",
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - ㈱フューチャーズクラフト",
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "pass": 3
+   },
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、お客様の個人情報を、お客様の同意なしに第三者に開示することはありません",
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "フューチャーズクラフト | Hokuto-shi Yamanashi フューチャーズクラフト, Hokuto. 65 likes. 株式会社フューチャーズクラフト",
+    "url": "https://www.facebook.com/fc.carbon/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フューチャーズクラフト - Facebook 株式会社フューチャーズクラフト",
+    "url": "https://www.facebook.com/pages/株式会社フューチャーズクラフト/199073923456786/",
+    "pass": 3
+   },
+   {
+    "quote": "フューチャーズクラフト - オートバイ用サイドカバー（ダクト入り） ... Jan 31, 2012 · ワンオフでもCFRP・ドライカーボン製品を製作します。 I produce a carbon product！ | Facebook フューチャーズクラフト Jan 31, 2012 · Timeline photos オートバイ用サイドカバー（ダクト入り）",
+    "url": "https://www.facebook.com/fc.carbon/photos/オートバイ用サイドカバーダクト入りもちろんドライカーボン製ワンオフでもcfrpドライカーボン製品を製作しますi-produce-a-carbon-product/245958925482591/",
+    "pass": 3
+   },
+   {
+    "quote": "フューチャーズクラフト - 来週1月25日、26日と「さいたまスーパーア... Jan 21, 2012 · フューチャーズクラフト - 来週1月25日、26日と「さいたまスーパーアリーナ」で開催される「彩の国ビジネスアリーナ2012」へ出展するカーボン製品を選んでいます♪ お時間がある方は見に来てください。 | Facebook フューチャーズクラフト",
+    "url": "https://www.facebook.com/fc.carbon/photos/来週１月２５日２６日とさいたまスーパーアリーナで開催される彩の国ビジネスアリーナ2012へ出展するカーボン製品を選んでいますお時間がある方は見に来てください/239779966100487/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "フューチャーズクラフト様 (https://t.co/g8dHLyDt0z)にオートクレー... Mar 18, 2026 · フューチャーズクラフト様 ( fc-carbon.com)にオートクレーブをお貸しいただきました！ CFRPやドライカーボンなどのコンポジット製品の成形加工を手掛け、自動車や航空宇宙など幅広い分野のものづくりを支えています。 この度はご支援ありがとうございます！",
+    "url": "https://x.com/FormulaTeamFEM/status/2034087223092777468",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fc-carbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fc-carbon.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fc-carbon.com/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fc-carbon.com/cfrp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fc-carbon.com/frp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fc-carbon.com/img2020/flow5-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/img2020/flow5-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/img2020/flow5-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/img2020/flow6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fc-carbon.com/home/wp-content/uploads/2020/07/cfrp_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.big-advance.site/c/158/1250/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://future-craft.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://future-craft.jp/inquiry/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://r.goope.jp/sr-19-192071s0006/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fc.carbon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社フューチャーズクラフト/199073923456786/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fc.carbon/photos/オートバイ用サイドカバーダクト入りもちろんドライカーボン製ワンオフでもcfrpドライカーボン製品を製作しますi-produce-a-carbon-product/245958925482591/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fc.carbon/photos/来週１月２５日２６日とさいたまスーパーアリーナで開催される彩の国ビジネスアリーナ2012へ出展するカーボン製品を選んでいますお時間がある方は見に来てください/239779966100487/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FormulaTeamFEM/status/2034087223092777468",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フューチャーズクラフト 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.fc-carbon.com/",
+    "https://www.big-advance.site/c/158/1250/service",
+    "https://www.fc-carbon.com/cfrp/",
+    "https://mono.ipros.com/product/detail/2000191179/",
+    "https://r.goope.jp/sr-19-192071s0006/",
+    "https://future-craft.jp/",
+    "https://www.nc-craft.jp/production-flow"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フューチャーズクラフト 会社概要 事業内容",
+   "results": [
+    "https://www.fc-carbon.com/company/",
+    "https://www.fc-carbon.com/",
+    "http://future-craft.jp/company/",
+    "https://gijutsu-hyakka.com/companies/fc-carbon/",
+    "https://www.big-advance.site/c/158/1250/profile",
+    "https://future-craft.jp/",
+    "https://www.e-shokokai.jp/hokuto/members/215_future/215_future.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フューチャーズクラフト お問い合わせ メール",
+   "results": [
+    "https://www.fc-carbon.com/contact/",
+    "https://future-craft.jp/inquiry/",
+    "https://r.goope.jp/sr-19-192071s0006/contact",
+    "https://www.futurez.jp/contact/",
+    "http://www.fukuicraft.co.jp/contact.html",
+    "https://www.future.co.jp/contact_us/",
+    "https://www.fc-carbon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フューチャーズクラフト",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com フューチャーズクラフト",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com フューチャーズクラフト",
+   "results": [
+    "https://www.linkedin.com/company/futurescraft",
+    "https://www.linkedin.com/company/craftfutures",
+    "https://uk.linkedin.com/in/ed-hanson-364bb811",
+    "https://in.linkedin.com/company/landraft-center",
+    "https://ca.linkedin.com/in/heather-evans-35aa5411",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://jp.linkedin.com/jobs/view/expert-opportunity-japanese-translator-$100-hr-up-to-$2-000-week-at-begun-4455135528"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フューチャーズクラフト",
+   "results": [
+    "https://www.facebook.com/fc.carbon/",
+    "https://www.facebook.com/pages/株式会社フューチャーズクラフト/199073923456786/",
+    "https://www.facebook.com/fc.carbon/photos/オートバイ用サイドカバーダクト入りもちろんドライカーボン製ワンオフでもcfrpドライカーボン製品を製作しますi-produce-a-carbon-product/245958925482591/",
+    "https://www.facebook.com/fc.carbon/photos/来週１月２５日２６日とさいたまスーパーアリーナで開催される彩の国ビジネスアリーナ2012へ出展するカーボン製品を選んでいますお時間がある方は見に来てください/239779966100487/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/naoto.akanuma/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フューチャーズクラフト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.fc-carbon.com/company/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://plus-note.jp/message.html",
+    "https://www.fc-carbon.com/",
+    "https://note.com/daftcraft/n/nc561607e47de",
+    "https://note.com/daftcraft/n/n04e04d304b87"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フューチャーズクラフト X 投稿",
+   "results": [
+    "https://x.com/FormulaTeamFEM/status/2034087223092777468",
+    "https://www.fc-carbon.com/company/",
+    "https://www.fc-carbon.com/",
+    "https://x.com/craftx_x",
+    "https://x.com/_craftboss",
+    "https://future-craft.jp/",
+    "https://x.com/KUN_50craft/status/2106681595646410784"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

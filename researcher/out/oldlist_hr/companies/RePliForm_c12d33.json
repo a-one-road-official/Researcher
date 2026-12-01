@@ -1,0 +1,868 @@
+{
+ "name": "RePliForm",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T20:44:01.357515+00:00",
+ "official_url": "https://repliforminc.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$4,208,000",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1583 Sulphur Spring Rd., Suite 104, Baltimore, MD 21227, US",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2000",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "National Leader in Electroplating of 3D Printed Plastics » RePliForm, Inc.",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Making 3D Printing Work For You",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To partner with customers to enhance the value of their custom tailored designs through the development of innovative processes to create metal plastic composites with attributes that are superior to the sum of their parts.",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "we strive to keep up with the needs of the 3D Printing community in providing post processing solutions to enhance the strength, visualization and overall value of your project.",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They are plugged into many resources and can also recommend processes outside of their scope that can enhance your project. I highly recommend working with them.”",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“For over 20 years RePliForm, Inc has been providing services crucial to my business. More than just a supplier, they have been a partner in",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“For over 20 years RePliForm, Inc has been providing services crucial to my business. More than just a supplier, they have been a partner in finding solutions for my needs. And, on the rare occasion when things didn’t go as expected, they were quick to make it right, no questions asked. My sincere thanks go out to everyone there who helped make my business possible for the last two decades.”",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1583 Sulphur Spring Road, Suite 104",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign Up for News & Special Promotions",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President / Co-owner",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Sales & Marketing",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Golf, 3D printing, and smoking meat",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Music Production / Record Collecting",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Car enthusiast, exercising, spreadsheets",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2008",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprinting / Doggie Yoga",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2011",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "1583 Sulphur Spring Road, Suite 104",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign Up for News & Special Promotions",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Through a carefully orchestrated process of removing cellular components from donated human tissue and freeze-",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "drying to provide long-term, off-the-shelf storage, Repliform matrix becomes the soft tissue it replaces. That is the",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Refer to package insert provided with the product for complete instructions for use including Indications for Use, Contraindica tions,",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Repliform matrix and AlloDerm are processed by LifeCell Corporation, an accredited member of the American Association of Tissue Banks.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Results from case studies are not predictive of results in other cases. Results in other cases may vary.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "As strong as synthetics3, yet far more pliable; proprietary process results in",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "EXCELLENT HANDLING PROPERTIES",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manipulation, sizing, shaping and suturing; requires no change in procedures.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of infection and rejection; safe for use in compromised surgical sites.4",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "organizing the same tissue regeneration process that the body continually",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "grafts and implants, from skin grafting to reconstructive surgical procedures, to",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "challenging abdominal wall repair (AlloDerm®), to pelvic organ prolapse for pelvic",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "floor reconstruction and sling procedures (Repliform matrix).",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Proven safety, versatility and efficacy with more than",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "prolapse repairs recur within 5 years. 2 Traditional Kelly",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plication is a short-term compromise with contemporary",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tissue may not provide adequate long-term support.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prolapse repair augmented with the Repliform matrix",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "may help to restore proper vaginal form and function",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "without scarification while providing a healthy new",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "proteins including networks of collagen and",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "hyaluronan, elastin and proteoglycans.1",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ice crystals that propagate throughout the",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "amorphous freeze-drying process to",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a scarring response, the healing process would restore tissue to its original",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "● Specialize in application of electroplated Cu & Ni plus EN coatings on 3D printed resin",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Focus is on engineering properties rather than cosmetics – but you can have both",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Customer base is split equally between prototypes and low volume production",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Mechanical stiffness & strength improves predictably",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "● A combination valuable properties is obtained in a single process step. It’s simple to",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Improve finish o EMI Shielding",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Heat Conduction o Improve Strength & Stiffness (predictably)",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "● Electroplating AM resin (and ceramic) parts creates durable, high performance products",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Create improved mechanical properties predictably",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Estimate coated part properties from",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "resin & metal coating properties and",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Populate the material space between printed metals",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1583 Sulphur Spring Rd., Suite 104, Baltimore, MD 21227, US",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Electroforming, Electroless Plating, Electrolytic Copper & Nickel Plating, Plating On Plastic 3D Printed Parts",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to get a quote and more information on a personalized partnership.",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "info@RePliFormInc.com",
+    "url": "https://repliforminc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to get a quote and more information on a personalized partnership.",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "info@RePliFormInc.com",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In January of 2021, we obtained our ISO 9001 / AS9100D certification to even further serve our customers. We view this not just as for Aerospace manufacturing though, but all manufacturing for those partners who need it.",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Repliform matrix complies with U.S. regulations in 21 CFR part 1270 and 1271 – Human Tissue Intended for Transplantation.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "grafts and implants, from skin grafting to reconstructive surgical procedures, to",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "More than 550,000 Implants",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "550,000 grafts and implants to date. First used as a",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Antenna Designed for Additive Manufacturing",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The RePliForm — “For over 20 years RePliForm, Inc has been providing services crucial to my business. More than just a supplier, they have been a partner in finding solutions for my needs. And, on the rare occasion when things didn’t go as expected, they were quick to make it right, no questions asked.",
+    "url": "https://repliforminc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm, Inc. - LinkedIn 日本 — RePliForm is a custom electroplating house specializing in plating on plastic 3D printed parts and electroforming. The plating adds extra strength to the parts allowing a prototype to become...",
+    "url": "https://jp.linkedin.com/company/repliform",
+    "pass": 3
+   },
+   {
+    "quote": "About Us » RePliForm, Inc. — For over 20 years, RePliForm has been a pioneer in electroplating 3D Printed plastics as well as other non-conductive materials. We pride ourselves in learning how to adapt electroplating processes to a variety of materials and complex geometries.",
+    "url": "https://repliforminc.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm, Inc. | LinkedIn — RePliForm is a custom electroplating house specializing in plating on plastic 3D printed parts and electroforming. The plating adds extra strength to the parts allowing a prototype to become...",
+    "url": "https://jp.linkedin.com/company/repliform",
+    "pass": 3
+   },
+   {
+    "quote": "Repliform - Boston Scientific — Repliform matrix is exclusively distributed in the U.S. by Boston Scientific and is intended for use for the repair or replacement of damaged or inadequate integumental tissue.",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm Inc. (@repliform) • Instagram photos and videos — 292 Followers, 164 Following, 57 Posts - RePliForm Inc. (@repliform) on Instagram: \"An electroplating shop that specializes in electroplating 3D printed plastic parts!\"",
+    "url": "https://www.instagram.com/repliform/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm - manufacturing-today.com — Jan 13, 2017 · From there, RePliForm shifted its focus to concentrate on providing plating for the 3-D printing market, and Wise says the company’s customer base is very eclectic. Today, the company serves customers ranging from aerospace manufacturers and the automotive sector to companies that make fine art.",
+    "url": "https://manufacturing-today.com/news/repliform/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Testimonials » RePliForm, Inc. — Take a look at the customer praise that RePliForm has received over several successful electroplating projects.",
+    "url": "https://repliforminc.com/testimonials/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm Inc. - Prototyping to Production - rampmd.org — Oct 3, 2024 · RePliForm Inc. - Who We Are. A combination valuable properties is obtained in a single process step. It’s simple to.",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm Revenue, Funding & Valuation - prospeo.io — RePliForm is a custom electroplating house specializing in plating on plastic 3D printed parts and electroforming. The plating adds extra strength to the parts allowing a prototype to become functional as well as give a more metallic feel and look before sending it to production.",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Repliform, Inc. Company Profile: Financials, Valuation, and ... — Repliform, Inc. is a privately-held company that operates in the commercial products & office supplies industry. Repliform, Inc. was founded in 2000. Repliform, Inc. headquarters are located in Baltimore, Maryland.",
+    "url": "https://www.privco.com/company/repliform_private_stock_annual_report_financials",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm - Overview, News & Similar companies | ZoomInfo.com — RePliForm consistently strives to improve our entire process to build an enhanced partnership with our customers. The focus on 3d printed industry has led us to develop our procedures for different materials and build processes.",
+    "url": "https://www.zoominfo.com/c/repliform-inc/48532130",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm, Inc. Information - RocketReachAnnual Revenue, Growth & Competitor Analysis Report for ...Repliform - Crunchbase Company Profile & FundingThe RePliForm — RePliForm, Inc. is a Mining, Metals & Mining General, and Metals & Mining company located in Baltimore, Maryland with $442000 in revenue and 12 employees. Find top employees, contact details and business statistics at RocketReach. Nov 2",
+    "url": "https://rocketreach.co/repliform-inc-profile_b5f3e50af42d349c",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ... — Nov 2, 2026 · A competitive analysis shows these companies are in the same general field as Repliform, even though they may not compete head-to-head. These are the largest companies by revenue.",
+    "url": "https://incfact.com/company/repliform-halethorpe-md/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "a scarring response, the healing process would restore tissue to its original",
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ Environmental Barrier o Flammability resistance",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Environmental Barrier 50-100 µm 0.002-0.004 in",
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At RePliForm",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of RePliForm?",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does RePliForm have?",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RePliForm - FacebookRePliForm | FacebookRePliForm - RAPID DAY 1! Booth 5436 ! | FacebookRePliForm - The team at RePliForm would like to wish ...RePliForm - Check out this article about our process in ...RePliForm - We had a great time at the 46th Ed Block ...RePliForm / Shake N Bake | Facebook Oct 6, 2026 · The very next day, they were shipped to our partners at @repliform Inc., where specialized ",
+    "url": "https://www.facebook.com/repliforminc/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm | Facebook May 13, 2025 · overnight on our @formlabs Form 4L. The very next day, they were shipped to our partners at @repliform Inc., where specialized nickel plating transformed our highly detailed resin prints into premium, metallic display",
+    "url": "https://www.facebook.com/repliforminc/posts/1184002993524881/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm - RAPID DAY 1! Booth 5436 ! | Facebook May 2, 2023 · May 13 Join Sean Wise of RePliForm at SUR/FIN 2025 as he shares insights from a career at the forefront of electroforming and additive manufacturing. With decades of experience in plating 3D-printed parts for enhanced durability and engineering performance, Sean brings a unique perspective on where advanced manufacturing is headed.",
+    "url": "https://www.facebook.com/repliforminc/posts/718236153434903/",
+    "pass": 3
+   },
+   {
+    "quote": "RePliForm - The team at RePliForm would like to wish ... Dec 22, 2023 · overnight on our @formlabs Form 4L. The very next day, they were shipped to our partners at @repliform Inc., where specialized nickel plating transformed our highly detailed resin prints into premium, metallic display",
+    "url": "https://www.facebook.com/repliforminc/posts/the-team-at-repliform-would-like-to-wish-everyone-a-safe-and-merry-christmas/848169527108231/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://repliforminc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://repliforminc.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://repliforminc.com/wp-content/uploads/2021/09/goodphoto.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/repliform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.watch.impress.co.jp/docs/news/2153684.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itcenex.com/ja/news/2025/20250620.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/repliform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://manufacturing-today.com/news/repliform/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/repliform-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/repliform_private_stock_annual_report_financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/repliform-inc/48532130",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/repliform-inc-profile_b5f3e50af42d349c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/repliforminc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/repliforminc/posts/1184002993524881/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/repliforminc/posts/718236153434903/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/repliforminc/posts/the-team-at-repliform-would-like-to-wish-everyone-a-safe-and-merry-christmas/848169527108231/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RePliForm 日本 導入",
+   "results": [
+    "https://repliforminc.com/",
+    "https://jp.linkedin.com/company/repliform",
+    "https://www.watch.impress.co.jp/docs/news/2153684.html",
+    "https://www.itcenex.com/ja/news/2025/20250620.html",
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "https://ja.repligen.com/",
+    "https://president.jp/articles/-/122945"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "RePliForm Japan",
+   "results": [
+    "https://repliforminc.com/",
+    "https://repliforminc.com/about-us/",
+    "https://jp.linkedin.com/company/repliform",
+    "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "https://www.instagram.com/repliform/",
+    "https://www.facebook.com/repliforminc/",
+    "https://ja.repligen.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm manufacturing customer case study",
+   "results": [
+    "https://repliforminc.com/",
+    "https://manufacturing-today.com/news/repliform/",
+    "https://repliforminc.com/testimonials/",
+    "https://rampmd.org/symposium/wp-content/uploads/2024/10/3_RePliForm-Inc.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.sourceready.com/supplier/detail/repliform-inc",
+    "https://3dprint.com/61164/repliform-3d-model-plating/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/repliform-revenue",
+    "https://www.privco.com/company/repliform_private_stock_annual_report_financials",
+    "https://www.zoominfo.com/c/repliform-inc/48532130",
+    "https://rocketreach.co/repliform-inc-profile_b5f3e50af42d349c",
+    "https://incfact.com/company/repliform-halethorpe-md/",
+    "https://www.crunchbase.com/organization/repliform",
+    "https://repliforminc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RePliForm",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/cotoshino/n/n5273b55c2c79",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hip_stoat1858/n/nc5d161c4d820",
+    "https://note.com/su_ec/n/ne4051db5361a",
+    "https://note.com/taka_ando/n/n50de76e36acb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com RePliForm",
+   "results": [
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2126602297509920994",
+    "https://jf.x.com/images/media-preview/2113280316450455674",
+    "https://x.com/formlabs/status/1156961472435707905",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RePliForm",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com RePliForm",
+   "results": [
+    "https://www.facebook.com/repliforminc/",
+    "https://www.facebook.com/repliforminc/posts/1184002993524881/",
+    "https://www.facebook.com/repliforminc/posts/718236153434903/",
+    "https://www.facebook.com/repliforminc/posts/the-team-at-repliform-would-like-to-wish-everyone-a-safe-and-merry-christmas/848169527108231/",
+    "https://www.facebook.com/repliforminc/posts/10164005383500223/",
+    "https://www.facebook.com/repliforminc/posts/we-had-a-great-time-at-the-46th-ed-block-courage-award-foundation-cocktail-recep/909791300946053/",
+    "https://www.facebook.com/groups/repliformsoftball/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://repliforminc.com/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RePliForm X 投稿",
+   "results": [
+    "https://repliforminc.com/",
+    "https://www.bostonscientific.com/content/dam/bostonscientific/uro-wh/portfolio-group/pelvic-floor-reconstruction/grafts/repliform/Repliform-Brochure.pdf",
+    "https://x.com/x_auto_post",
+    "https://note.com/shiodome_098/n/n1affb597aeb4",
+    "https://x.com/sushi0100/status/2125964678392418515",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

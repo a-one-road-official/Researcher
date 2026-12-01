@@ -1,0 +1,998 @@
+{
+ "name": "有限会社アドバンテック",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T21:02:30.430803+00:00",
+ "official_url": "http://www.kezuru-advantec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒940-2115 新潟県長岡市下山2-1983",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "畠山　仁",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "2名",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "アドバンテックでは独自の技術により、旋盤のみの１工程＝ワンチャッキングで２工程分の加工を可能にし、ワーク脱着時に生じる微妙なズレを減らし製品の精度を上げることで、精密機械部品などの高精度な製品加工を実現しています",
+    "url": "https://www.kezuru-advantec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜有限会社アドバンテック｜機械部品・ワンオフ自動車部品の精密切削加工",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他1",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他2",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他3",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他4",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他5",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他6",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他7",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他8",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 その他9",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "検査に合格した製品は、納期に間に合うよう指定場所へ納品",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | JFEアドバンテック株式会社",
+    "url": "https://www.jfe-advantech.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらのページから、製品カテゴリーへとお進みいただき、貴社の産業分野に最適な製品をお選びください",
+    "url": "https://www.jfe-advantech.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "乱流計測用プロファイラー（ROCKLAND SCIENTIFIC社製品）",
+    "url": "https://www.jfe-advantech.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ADVANTECグループ製品以外にも、弊社では信頼性の高い優良メーカーの科学機器商品を取り扱っています",
+    "url": "https://www.advantec.co.jp/manufacturer/",
+    "pass": 3
+   },
+   {
+    "quote": "ガラス・ゴム・プラスチック製品などの実験器具類",
+    "url": "https://www.advantec.co.jp/manufacturer/",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーに登録されたお客様には新製品、オンラインセミナー、eStoreでのディスカウントなどの情報を配信いたします",
+    "url": "https://www.advantech.com/ja-jp/about/businessoperations",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーに登録されたお客様には新製品、オンラインセミナー、eStoreでのディスカウントなどの情報を配信いたします",
+    "url": "https://www.advantech.com/ja-jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "横見さんが話していたのが、アドバンテックが持つ幅広い製品やテクノロジー、そしてさまざまなパートナーとのつながりです",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "産業用コンピュータをはじめとした製品群に加え、さまざまな半導体メーカーやOSメーカーなどとのパートナーシップがあります",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "AI時代に応える幅広い製品やソフトウェアに、カスタマイズ対応のDMS/EMSを組み合わせる",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "目指しているのは、単に製品を販売する会社ではありません",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまの多様なニーズに応える豊富なラインナップ",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "「AJP Next」を実現するためには、製品やテクノロジだけでは足りません",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "なぜなら、お客さまにとって大切なのは、どの事業部の製品かではなく、自分たちの課題が解決されることだからです",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "個人の方、自動車店・バイク店様の方からのワンオフ部品の単品製作も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、個人の方・自動車店・バイク店からのワンオフ部品などの単品部品製作の受注も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では個人の方、自動車店・バイク店様からのワンオフ部品の単品製作も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤・マシニングセンターなどによる工作機械部品・産業機械部品の加工・一部組み立て、自動車・バイク部品のワンオフ部品の単品製作",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・アルミ・ステンレス・チタンなどの材質を問わず、小ロット、短納期等相談に応じます",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社アドバンテックは、多品種・少量の精密部品加工で産業を支えています",
+    "url": "https://www.kezuru-advantec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "個人の方、自動車店・バイク店様の方からのワンオフ部品の単品製作も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜有限会社アドバンテック｜機械部品・ワンオフ自動車部品の精密切削加工",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "また、個人の方・自動車店・バイク店からのワンオフ部品などの単品部品製作の受注も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では個人の方、自動車店・バイク店様からのワンオフ部品の単品製作も承っております",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "加工用治具工具はすべて社内で設計・製作可能です",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤・マシニングセンターなどによる工作機械部品・産業機械部品の加工・一部組み立て、自動車・バイク部品のワンオフ部品の単品製作",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "交通のご案内：関越自動車道 長岡I.Cより車で10分 国道404号線沿いです",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "一般貨物自動車運送業許可 関自貨 第1075号",
+    "url": "http://advantech-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "大型自動車運転手 20名",
+    "url": "http://advantech-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットは、すでに身近な存在だった",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットは、すでに身近な存在だった",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "産業用コンピュータをはじめとした製品群に加え、さまざまな半導体メーカーやOSメーカーなどとのパートナーシップがあります",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "取扱材料は、鉄・ステンレス・アルミニウム・銅・チタン・銀・その他金属です",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "オーバーハングの重量の増加を防ぐため、材質はチタンで製作",
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・アルミ・ステンレス・チタンなどの材質を問わず、小ロット、短納期等相談に応じます",
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品一覧 | JFEアドバンテック株式会社 — 計量器・計測器のJFEアドバンテックでは、先進のテクノロジーと幅広い品揃えで、様々な現場のニーズに対応しています。 こちらのページから、製品カテゴリーへとお進みいただき、貴社の産業分野に最適な製品をお選びください。",
+    "url": "https://www.jfe-advantech.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱いメーカー商品 - アドバンテックグループ | 科学機器と濾紙・濾... — 取扱いメーカー商品｜ADVANTECグループは、一世紀近い歴史を有する、濾紙と科学機器の「総合科学機器メーカー＆ディーラー」。常に「お客様第一」の精神で行動し、お客様のニーズにかなう商品・サービスを最適の納期に提供いたします。",
+    "url": "https://www.advantec.co.jp/manufacturer/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アドバンテック — 業界・分野、材質や法規問わず幅広い製品に対応でき製作可能です。 各種産業分野の加工部品を金属・レアメタル・樹脂など幅広く、様々な材質の製品をご提供しております。 着圧流量計からプレハブ配管まで制作対応しております。",
+    "url": "https://www.advantec-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報｜株式会社アドバンテック — 全国で合計100MWの太陽光発電所を開発、運営しております。自家消費型など、ニーズにお応えする最適なシステムをご提供 ...",
+    "url": "https://www.advantec-japan.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社アドバンテック事業内容 | 株式会社アドバンテック事業内容 - アドバンテック - Advantech会社概要 | 株式会社アドバンテック会社概要 | アバンテック株式会社 -AVANTEC-会社概要 | AVANTEC（アバンテック） — アドバンテックが目指すのは、世界に認められる”モノづくり”。 業界トップシェアを目指して。 磨き続けた確かな技術力と、強固なネットワークを武器に、世界へと挑みます。 一般貨物自動車運送業 バラセメント輸送を中心に産業廃棄物収集運搬事業、 残土処分事業に従事し、県内外のお客様に安心・安全 な輸送と環境に優しい輸送を目指しております。 アドバンテックの製品は、製造業のみならず、環境などの監視、メディカル、ネットワーク通信、暮らしを豊かにする各種サービス、デジタルサイネージなど様々な分野で使用されています。 沿革 平成19年4月 神奈川県横",
+    "url": "https://www.advantec-japan.co.jp/company/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - アドバンテック - Advantech — アドバンテックの製品は、製造業のみならず、環境などの監視、メディカル、ネットワーク通信、暮らしを豊かにする各種サービス、デジタルサイネージなど様々な分野で使用されています。",
+    "url": "https://www.advantech.com/ja-jp/about/businessoperations",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社アドバンテック会社概要 | アバンテック株式会社 -AVANTEC-会社概要 | AVANTEC（アバンテック） — 沿革 平成19年4月 神奈川県横浜市金沢区並木2丁目7-7にアドバンテックを設立 平成19年5月 資本金900万円で同所に株式会社アドバンテックを設立 平成19年9月 建設業許可を取得 平成25年8月 一般貨物運送業許可を取得 アバンテック株式会社（大阪・東京）は、Webからインフラ・汎用までの幅広いシステム開発を軸に、アプリ開発、グラフィック制作、さらにはAIやVR、AR、MR、ロボティクスなどの最先端技術まで、デジタル領域の様々なサービスをワンストップで提供します。 アバンテックは、USB、マイクロUSB、電源ブラグ、HDMI、AC/DCジャック、などのプラグ、ケーブルの抜け防止システムを開発、製造、販売する専門メーカーです。",
+    "url": "http://advantech-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業概要｜株式会社アドバンテック — 事業概要 弊社は、国内9拠点、海外9拠点で事業を展開しており、主に半導体及び液晶業界において、世界中で700社を超えるお客様からご愛顧をいただいております。 半導体装置等に使用される真空部品の製造販売やテスト用ウェーハ販売事業。",
+    "url": "https://www.advantec-japan.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社アドバンテック — 一般貨物自動車運送業 バラセメント輸送を中心に産業廃棄物収集運搬事業、 残土処分事業に従事し、県内外のお客様に安心・安全 な輸送と環境に優しい輸送を目指しております。",
+    "url": "http://advantech-co.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - アドバンテック - Advantech — アドバンテックの製品は、製造業のみならず、環境などの監視、メディカル、ネットワーク通信、暮らしを豊かにする各種サービス、デジタルサイネージなど様々な分野で使用されています。",
+    "url": "https://www.advantech.com/ja-jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社アドバンテック — お問い合わせ ご質問、お見積り依頼など、どんなことでもお気軽にお問い合わせください。 折り返し、担当者よりご連絡を差し上げます。 必須の表示がある項目につきましては、必ず入力くださいますようお願いいたします。",
+    "url": "https://www.advantec-japan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームでのお問い合わせについて | JFEアドバンテック株式会... — 製品に関するお問い合わせの際は、お客様がお使いの製品、またはお問い合わせの製品を下記にてご確認いただき、該当する事業部へのお問い合わせボタンをクリックして問い合わせフォームにお進みください。",
+    "url": "https://www.jfe-advantech.co.jp/contact/select.html",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテックへのお問い合わせ — お見積もり、サンプル、技術サポートは、アドバンテックのグローバルチームにお問い合わせください。 各地域の連絡先を検索し、部品実装ソリューションに関する専門的なガイダンスを得ることができます。",
+    "url": "https://advantek.co.jp/連絡先/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "The eAutomation Group is a pioneer in eAutomation technology; combine connectivity, flexibility and ruggedness with today's most reliable PC-based automation, including: Programmable Automation Controllers (PAC), M2M (Machine to Machine), and Fieldbus Communications.",
+    "url": "https://www.advantech.com/ja-jp/about/businessoperations",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - ADVANTEC｜特殊品工具販売",
+    "url": "https://advantec-jp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、お客様からの個人情報に関するお問い合わせ、開示等のご請求に誠実かつ迅速に対応します",
+    "url": "https://advantec-jp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、上記（1）に関わらず、お客様へのサービス提供、お問い合わせ等への対応に関して、当社の関係会社や代理店より対応させて頂くことが適切と判断される場合に、お客様の住所、氏名、電話番号等を当該関係会社等へ提供することがあります",
+    "url": "https://advantec-jp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "5. 個人情報に関するお問い合わせ",
+    "url": "https://advantec-jp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の個人情報の開示・訂正・削除等に関するお問い合わせは、お問い合わせフォームよりご連絡ください",
+    "url": "https://advantec-jp.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アドバンテック株式会社 (公式)｜note アドバンテック株式会社 (公式) 私達は、エッジコンピューティング・プラットフォーム (産業用PC /エッジAIやIoTソリューション)のB2Bグローバルブランド企業です。 日本国内では東京・名古屋・大阪・福岡を拠点としてサービスを展開しています。",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテック株式会社 (公式)の記事一覧｜note Edge AIを「できる」から「使える」へ。 Advantech Edge AI Day 2026で見えた共創のかたち アドバンテック株式会社 (公式) 1か月前 1か月前",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして。アドバンテックのnoteをはじめます。 Feb 2, 2026 · このnoteでは、当社の事業や技術だけでなく、働く人や文化、社会・環境への取り組みなど、普段はなかなかお伝えしきれない“アドバンテックの中身”を発信していきます。 具体的には、 社員インタビュー イベントレポート ESG活動・地域貢献",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の製造業を、もう一度世界へ」新社長・横見光が描くアドバンテ... Sep 28, 2026 · 横見さんが描く未来は、アドバンテックだけの成長を目指したものではありません。 日本のものづくりが再び世界で存在感を発揮するための挑戦です。 そして、その挑戦を実現するのは、一人の経営者ではなく、アドバンテックで働く一人ひとり。",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "大人の文化祭で見つけた、未来のつくり方｜ifLinkEXPO 2026",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "中高生とAIの未来を育てる。アドバンテックとGLEAPが続けるプログラミング教室",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "九州⼤学のサークルからAI開発パートナーへ。GLEAPとアドバンテックの共創",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "JC-STARとは？ IoT機器のセキュリティ認証制度をわかりやすく解説",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "工場ネットワークとは？製造業DXを支える「つなぐ」技術と産業用Wi-Fi 7｜産業オープンネット展2026",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "「社長は山登りの最後尾にいる」横見光が考える、機嫌よく働ける会社とは",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の製造業を、もう一度世界へ」新社長・横見光が描くアドバンテックの挑戦",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "Edge AIを「できる」から「使える」へ。Advantech Edge AI Day 2026で見えた共創のかたち",
+    "url": "https://note.com/advantech_id",
+    "pass": 3
+   },
+   {
+    "quote": "大人の文化祭で見つけた、未来のつくり方｜ifLinkEXPO 2026",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "中高生とAIの未来を育てる。アドバンテックとGLEAPが続けるプログラミング教室",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "九州⼤学のサークルからAI開発パートナーへ。GLEAPとアドバンテックの共創",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "JC-STARとは？ IoT機器のセキュリティ認証制度をわかりやすく解説",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "工場ネットワークとは？製造業DXを支える「つなぐ」技術と産業用Wi-Fi 7｜産業オープンネット展2026",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "「社長は山登りの最後尾にいる」横見光が考える、機嫌よく働ける会社とは",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の製造業を、もう一度世界へ」新社長・横見光が描くアドバンテックの挑戦",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "Edge AIを「できる」から「使える」へ。Advantech Edge AI Day 2026で見えた共創のかたち",
+    "url": "https://note.com/advantech_id/all",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして。アドバンテックのnoteをはじめます。｜アドバンテック株式会社(公式)",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして。アドバンテックのnoteをはじめます。",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "本日 2026年2月から、noteを始めます！",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは「Enabling an Intelligent Planet」をミッションに、IoT機器、産業用コンピュータ、スマートシティやスマートファクトリー向けのソリューションを世界中へ提供しています。",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteでは、当社の事業や技術だけでなく、働く人や文化、社会・環境への取り組みなど、普段はなかなかお伝えしきれない“アドバンテックの中身”を発信していきます。",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "など、アドバンテックをより身近に感じていただける内容を予定しています。",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteを通じて、私たちの姿勢や価値観に触れていただき、未来の仲間やパートナーとの新しい出会いが生まれたら嬉しいです。",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "どうぞ気軽にフォローしていただければ幸いです！",
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の製造業を、もう一度世界へ」新社長・横見光が描くアドバンテックの挑戦｜アドバンテック株式会社(公式)",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の製造業を、もう一度世界へ」新社長・横見光が描くアドバンテックの挑戦",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "わたし アドバンテックのこともっと知りたい人・さわし",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、アドバンテック株式会社の社長、横見 光さんにお話を聞きました。",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月、横見さんは新しい社長に就任しました。",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "インタビューの中で何度も語られたこの言葉には、アドバンテックの未来だけでなく、日本のものづくりへの強い思いが込められていました。",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "日本の機器メーカーが、もう一度世界で活躍するために",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテックジャパンでは、2026年から2029年に向けた新たなビジョン",
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アドバンテック (@ADVANTEC_jp) / X ご迷惑をお掛け致しました。 当社 #アドバンテック ウェブサイトで地図が表示されない現象につきまして、 現在は #復旧 し正常に表示しております。 閲覧の皆様にはご不便をお掛けいたしました。",
+    "url": "https://x.com/ADVANTEC_jp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アドバンテック (@eakon_kouzi) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社アドバンテック @eakon_kouzi Apr 3, 2023",
+    "url": "https://x.com/eakon_kouzi",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アドバンテックマルダイ (@advan_marudai) / X 株式会社アドバンテックマルダイ 公式Xです @advan_marudai hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/advan_marudai",
+    "pass": 3
+   },
+   {
+    "quote": "清水勇介｜Yusuke Shimizu on X: \"4Kカメラ8台を同時に処理して、しか... アドバンテックがNVIDIAの新しい開発基盤 (JetPack 7.2)で、複数のカメラメーカーと動作検証を終えた。 地味だが、ここが効く。 現場のAIカメラが広がらない理由は、精度より保守にある。 カメラを替えると動かない、更新で映像が乱れる。",
+    "url": "https://x.com/ShimizuYusuke/status/2115566696480243716",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテック (@ADVANTEC_jp) / X Jan 19, 2017 · ご迷惑をお掛け致しました。 当社 #アドバンテック ウェブサイトで地図が表示されない現象につきまして、 現在は #復旧 し正常に表示しております。 閲覧の皆様にはご不便をお掛けいたしました。",
+    "url": "https://x.com/ADVANTEC_jp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アドバンテック - Facebookアドバンテック - アドバンテック公式noteにて、横見社長のインタビュ...アバンテック - Facebookアドバンテック・パートナーズ株式会社 | Shinjuku-ku Tokyo株式会社アドヴァングループ - Facebook有限会社アドバンテック - FacebookFacebook 6 days ago · アドバンテックはORBBEC社と共同で、物流・搬送分野 における最新のPhysical AIソリューションをご紹介しています。 GMSLカメラによるリアルタイム映像伝送のデモ展示を していますので、ぜひご体感ください。 皆さまのご来場をお待ちしております。 Sep 28, 2026 · 「EdgeTech＋ 2026」に出展中！ \\ アドバンテックは台湾AIパビリオンブースやその他共創パー トナー様ブースに多数製品を展示しています！ 台",
+    "url": "https://www.facebook.com/advantech.atj/",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテック - アドバンテック公式noteにて、横見社長のインタビュ... Sep 28, 2026 · 「EdgeTech＋ 2026」に出展中！ \\ アドバンテックは台湾AIパビリオンブースやその他共創パー トナー様ブースに多数製品を展示しています！ 台湾AIパビリオン（BX- 15）では、産業分野におけるセキュリティと信頼性を支える 最新ソリューションを展示",
+    "url": "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "pass": 3
+   },
+   {
+    "quote": "アバンテック - Facebookアドバンテック・パートナーズ株式会社 | Shinjuku-ku Tokyo株式会社アドヴァングループ - Facebook有限会社アドバンテック - FacebookFacebook Jun 25, 2025 · 【アバンテック売れ筋商品のご紹介】 I/Oロック・2は、Type- Cなど小型プラグの抜け止めロックシステムです。 「誰にでも簡単にシッカリと固定できる」 をコンセプトに設計されました。 Mar 1, 2021 · アドバンテック・パートナーズ株式会社, Shinjuku-ku. 2 followers. 電界技術を利用した【TOKYOハッピーフライヤー】【鮮度維持庫（常温・冷 素敵な施⼯例は紹介させていただきます。 @advan_official フォローしてみてください ―――――――――――――――――――――――― ― #シンプルモダン",
+    "url": "https://www.facebook.com/avantecjpn/",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテック・パートナーズ株式会社 | Shinjuku-ku Tokyo株式会社アドヴァングループ - Facebook有限会社アドバンテック - FacebookFacebook Mar 1, 2021 · アドバンテック・パートナーズ株式会社, Shinjuku-ku. 2 followers. 電界技術を利用した【TOKYOハッピーフライヤー】【鮮度維持庫（常温・冷 素敵な施⼯例は紹介させていただきます。 @advan_official フォローしてみてください ―――――――――――――――――――――――― ― #シンプルモダン #アドヴァン #テラコッタ #イタリアタイル #タイル 飾るのではなく、澄ませる。 Mar 4, 2024 · 有限会社アドバンテック is at 有限会社 アドバンテック. おはようございます。 土曜日の朝ですが、バリバリ削っております。 本日の加",
+    "url": "https://www.facebook.com/advantech.partners/",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンテック - アドバンテック公式noteにて、横見社長のインタビュ... Sep 28, 2026 · アドバンテックは今後も、Preferred Networks様をはじめとするパートナー企業の皆様との共創 を通じて、AIの社会実装を支えるプラットフォームの提供に 取り組んでまいります。 Preferred Networks様、貴重な展示機会をありがとうございました！",
+    "url": "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kezuru-advantec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_19_1.jpg?v=1505782154",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_18_1.jpg?v=1505782098",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_17_1.jpg?v=1505782080",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_13_1.jpg?v=1505781995",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_12_1.jpg?v=1505781975",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/upload/2/file_2_11_1.jpg?v=1505781956",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kezuru-advantec.co.jp/img/product/image.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_8_1.jpg&width=440&v=1505781836",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_7_1.jpg&width=440&v=1505781809",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_6_1.jpg&width=440&v=1505781790",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_5_1.jpg&width=440&v=1505781756",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_4_1.jpg&width=440&v=1505781733",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_3_1.jpg&width=440&v=1505781718",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_2_1.jpg&width=440&v=1505781700",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_1_1.jpg&width=440&v=1505781675",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/common/resize_image.php?file=/home/rental/e13133/www/upload/2/file_2_0_1.jpg&width=440&v=1505781654",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kezuru-advantec.co.jp/img/top/product.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.jfe-advantech.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec.co.jp/manufacturer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec-japan.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec-japan.co.jp/company/detail.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantech.com/ja-jp/about/businessoperations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://advantech-co.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantech.com/ja-jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://advantec-jp.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec-japan.co.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/advantech_id",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/advantech_id/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/advantech_id/n/n665b95ebec4d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ADVANTEC_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eakon_kouzi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/advan_marudai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ShimizuYusuke/status/2115566696480243716",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/advantech.atj/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/avantecjpn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/advantech.partners/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/advantech_id",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ADVANTEC_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アドバンテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.jfe-advantech.co.jp/products/",
+    "https://www.advantec.co.jp/manufacturer/",
+    "https://www.advantec-japan.co.jp/",
+    "https://www.advantec-japan.co.jp/product/",
+    "https://www.advantec.co.jp/service_support/download/catalog",
+    "https://www.advantest.com/ja/products/",
+    "https://ab-advance.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アドバンテック 会社概要 事業内容",
+   "results": [
+    "https://www.advantec-japan.co.jp/company/detail.html",
+    "https://www.advantech.com/ja-jp/about/businessoperations",
+    "http://advantech-co.com/company/",
+    "https://www.advantec-japan.co.jp/business/",
+    "http://advantech-co.com/business/",
+    "https://www.avan-tec.co.jp/company/",
+    "https://www.avantec.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アドバンテック お問い合わせ メール",
+   "results": [
+    "https://www.advantech.com/ja-jp/contact/",
+    "https://advantec-jp.com/contact/",
+    "https://www.advantec-japan.co.jp/contact/",
+    "https://www.jfe-advantech.co.jp/contact/select.html",
+    "https://advantek.co.jp/連絡先/",
+    "http://advantech-co.com/contact/",
+    "https://www.advantec.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アドバンテック",
+   "results": [
+    "https://note.com/advantech_id",
+    "https://note.com/advantech_id/all",
+    "https://note.com/advantech_id/n/n665b95ebec4d",
+    "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "https://note.com/advantech_id/n/n509e412386ed",
+    "https://note.com/advantech_id/n/n1fa92e396806",
+    "https://note.com/advantech_id/n/nab0452bfd099"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アドバンテック",
+   "results": [
+    "https://x.com/ADVANTEC_jp",
+    "https://x.com/eakon_kouzi",
+    "https://x.com/advan_marudai",
+    "https://x.com/ShimizuYusuke/status/2115566696480243716",
+    "https://x.com/MonodzukuriJP/status/1884233494769144158",
+    "https://x.com/Bobbin1224/status/2085152110526771327",
+    "https://x.com/Advtech_JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アドバンテック",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com アドバンテック",
+   "results": [
+    "https://www.facebook.com/advantech.atj/",
+    "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "https://www.facebook.com/avantecjpn/",
+    "https://www.facebook.com/advantech.partners/",
+    "https://www.facebook.com/advanofficial.fb/",
+    "https://www.facebook.com/kezuru.advantec/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アドバンテック note 社長",
+   "results": [
+    "https://note.com/advantech_id",
+    "https://www.advantech.com/ja-jp/resources/news/hr20260528-0",
+    "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "https://prtimes.jp/main/html/rd/p/000000225.000073476.html",
+    "https://www.facebook.com/advantech.atj/",
+    "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "https://www.advantech.com/emt/resources/news/hr20260528-0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アドバンテック X 投稿",
+   "results": [
+    "https://x.com/ADVANTEC_jp",
+    "https://www.instagram.com/p/DgUWcsjDu4L/",
+    "https://www.advantec-japan.co.jp/",
+    "https://www.instagram.com/advantec.recruit/",
+    "https://x.com/advnjpn_recruit/status/1696694436754047093",
+    "https://www.advantech.com/ja-jp",
+    "https://finance.yahoo.co.jp/quote/6857.T/forum"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像11件／外部24頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像11件／外部24頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像11件／外部24頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像11件／外部24頁・検索9回）"
+ }
+}

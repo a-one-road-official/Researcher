@@ -1,0 +1,479 @@
+{
+ "name": "株式会社オクワキ精密",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:44:11.663503+00:00",
+ "official_url": "http://www.okuwakiseimitsu.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　奥脇　伸自",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "奥脇伸自",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "山梨県都留市金井１１１ー１",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒402-0041　山梨県都留市金井111-1",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒402-0041 山梨県都留市金井１１１−１",
+    "url": "https://www.atengineer.com/pr/kos/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "１５名",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "9人",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "５００平方メートル",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "生産拠点",
+    "value": "上記所在地",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "label": "工場の面積(㎡)",
+    "value": "500㎡",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "一般試作品 （ＯＡ機器・カメラ・医療機器・モデリング） 省力化装置設計製作 （ネジ締め・半田・接着・挿入等）ＯＡ機器・コンピューター機器の部分品 及びユニット品の製作加工",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "特に近年の目ざましい技術革新産業構造変化に先駆け対応するため、新鋭設備を積極的に導入し、「スピーディーな対応」「高品質製品」「低コストの確立」に努力しております",
+    "url": "http://www.okuwakiseimitsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/kos/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オクワキ精密の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/kos/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   },
+   {
+    "quote": "「スピーディーな対応」「高品質製品」「低コストの確立」に努力しております",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また医療機器の開発、最新鋭のロボットなどの研究開発にに欠かせない試作品などに多く関わらせていただいております",
+    "url": "http://www.okuwakiseimitsu.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験から【共に考え・共に限界に挑戦する試作屋】 ㈱オクワキ精密は、お客様の「何とかしたい」を形にする、小回りの利く提案型の試作プロ集団です",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "医療関連の研究用試作品加工における精密微細加工",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "試作開発現場のお客様へのご提案を介しての技術協力",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "■一般試作品(OA機器・カメラ・医療機器・モデリング)",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "また医療機器の開発、最新鋭のロボットなどの研究開発にに欠かせない試作品などに多く関わらせていただいております",
+    "url": "http://www.okuwakiseimitsu.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "（ＯＡ機器・カメラ・医療機器・モデリング）",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連の研究用試作品加工における精密微細加工",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "■一般試作品(OA機器・カメラ・医療機器・モデリング)",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、ステンレス、真鍮、アルミ、インバー、インコネル、チタン、プラチナ、金 （等）",
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "(株)オクワキ精密 – 都留機械金属工業協同組合精密部品 加工サービス オクワキ精密 | イプロスものづくり岐阜の金属部品加工・溶接｜1個から試作・小ロット対応｜株式会社OKIT...精密部品 | 微細| 試作| 押出成形機 | 金属部品| 多品種小ロット | MO...株式会社オクワキ精密｜出展展示会・製品情報（高精度・難加工技術展2... — 我々は精密加工のオールラウンダーです。 お客様の思いを形に。 難削材への加工や超微細加工。 豊富な経験から【共に考え・共に限界に挑戦する試作屋】 ㈱オクワキ精密は、お客様の「何とかしたい」を形にする、小回りの利く提案型の試作プロ集団です。 当社では、精密部品の加工を取り扱っております。 長年積み上げた技術を元に多くの難加工品、超微細加工品を加工。 医療機器の開発、ロボットなどの研究開発にに欠かせない試作品などに 多く関わらせていただいております。",
+    "url": "https://tsu-kumiai.com/kaiin/株オクワキ精密/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 — 特に近年の目ざましい技術革新産業構造変化に先駆け対応するため、新鋭設備を積極的に導入し、「スピーディーな対応」「高品質製品」「低コストの確立」に努力しております。",
+    "url": "http://www.okuwakiseimitsu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 - okuwakiseimitsu.com — 加工製品ギャラリー 我が社では長年積み上げた技術を元に多くの難加工品、超微細加工品を加工させていただいております。 また医療機器の開発、最新鋭のロボットなどの研究開発にに欠かせない試作品などに多く関わらせていただいております。",
+    "url": "http://www.okuwakiseimitsu.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品 加工サービス オクワキ精密 | イプロスものづくり — 当社では、精密部品の加工を取り扱っております。 長年積み上げた技術を元に多くの難加工品、超微細加工品を加工。 医療機器の開発、ロボットなどの研究開発にに欠かせない試作品などに 多く関わらせていただいております。",
+    "url": "https://mono.ipros.com/product/detail/2001065438/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 - okuwakiseimitsu.com株式会社オクワキ精密 - 会社概要オクワキ精密 | 企業情報 | イプロスものづくりオーク精密株式会社 -埼玉の精密板金・製造・設計-株式会社オクワキ精密 - 山梨県・工作機械製造業界の企業情報 | Basec...オークワ/企業情報/会社概要 — 会社概要 COMPANY © 2019 OKUWAKI MICROTECH LIMITED All rights Reserved. 企業プロフィール 企業名 株式会社オクワキ精密 企業名かな おくわきせいみつ 住所 〒402-0041 山梨県都留市金井111−1 ホームページ 株式会社オクワキ精密のホームページ Dec 14, 2023 · オクワキ精密の企業情報や製品・サービス、関連カタログをご紹介。 精密加工のオールラウンダーです イプロスものづくりでは、機械要素・部品など製造業向け",
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オクワキ精密 - 会社概要 — 企業プロフィール 企業名 株式会社オクワキ精密 企業名かな おくわきせいみつ 住所 〒402-0041 山梨県都留市金井111−1 ホームページ 株式会社オクワキ精密のホームページ",
+    "url": "https://www.atengineer.com/pr/kos/company",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 | 企業情報 | イプロスものづくり — Dec 14, 2023 · オクワキ精密の企業情報や製品・サービス、関連カタログをご紹介。 精密加工のオールラウンダーです イプロスものづくりでは、機械要素・部品など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 — 昭和37年の創立以来、当社は精密部品の加工を中心に産業界の要請にお応えして参りました。 特に近年の目ざましい技術革新産業構造変化に先駆け対応するため、新鋭設備を積極的に導入し、「スピーディーな対応」「高品質製品」「低コストの確立」に努力しております。",
+    "url": "http://www.okuwakiseimitsu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 - okuwakiseimitsu.com — 必須 氏名 必須 メールアドレス 必須 題名 必須 メッセージ本文",
+    "url": "http://www.okuwakiseimitsu.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オクワキ精密 - お問い合わせ — ＠engineerへのメンバー登録はお済みですか？ ＠engineerは、\"ものづくり\"に特化したポータル＆メンバー交流サイトです。 メンバー同士の意見交換や情報共有を可能にし、未来を担うソリューションサービスを提供しております。",
+    "url": "https://www.atengineer.com/pr/kos/inquiry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "オクワキ精密 | Tsuru-shi Yamanashi - Facebook(株)オクワキ精密 - FacebookFacebookオクワキ精密 - 新着記事 こんにちわ！ だんだん暖かくなっていい季節...オクワキ精密 - 新着記事 我が社の超微細加工を駆使して加工した製品...オクワキ精密 - boysbe〜!顕微鏡カメラで撮影 | Facebookオクワキ精密 - LOVE！顕微鏡カメラで撮影 | Facebook Apr 8, 2013 · 2012年都留工業交流展に展示させていただいた品です 。 谷村工業高校での開催でした。 オクワキ精密fbページ開始します。 弊社の仕事を多くの方に知っていただければと思いま す。 よろしくお願いします！ (株)オクワキ精密 オクワキ精密 Apr 8, 2013 新着記事 こんにちわ！ だんだん暖かくなっていい季節になってきましたね！ さて今回",
+    "url": "https://www.facebook.com/okuwakiyamanasi/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)オクワキ精密 - Facebook (株)オクワキ精密",
+    "url": "https://www.facebook.com/株オクワキ精密-243154499164882/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook オクワキ精密 Apr 8, 2013 新着記事 こんにちわ！ だんだん暖かくなっていい季節になってきましたね！ さて今回は弊社のマシニングについている切削油のタ ンクをご紹介！ 全体像です、横幅 高さともにバッチリ 切削油が滑らかに落ちてくるように ...",
+    "url": "https://www.facebook.com/okuwakiyamanasi/photos/827796343936391/",
+    "pass": 3
+   },
+   {
+    "quote": "オクワキ精密 - 新着記事 こんにちわ！ だんだん暖かくなっていい季節... Apr 8, 2013 · オクワキ精密 Mar 22, 2013 新着記事 こんにちわ！ 我が社の作業着も長いこと変えていなかったのですが そろそろ更新の時期なので 新しいユニフォームをと考えております。 今のところの案ですとこんな感じになるかなぁ またできたら報告載せます ...",
+    "url": "https://www.facebook.com/okuwakiyamanasi/posts/新着記事こんにちわ-だんだん暖かくなっていい季節になってきましたね-さて今回は弊社のマシニングについている切削油のタンクをご紹介-全体像です横幅-高さともにバッ/6741321672583799/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.okuwakiseimitsu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.okuwakiseimitsu.com/product/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.okuwakiseimitsu.com/product/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.okuwakiseimitsu.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tsu-kumiai.com/kaiin/%E6%A0%AA%E3%82%AA%E3%82%AF%E3%83%AF%E3%82%AD%E7%B2%BE%E5%AF%86/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kos/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2111933/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oak-sb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://okuwa.net/mail/form_okuwa.php",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/okuwakiyamanasi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株オクワキ精密-243154499164882/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okuwakiyamanasi/photos/827796343936391/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okuwakiyamanasi/posts/新着記事こんにちわ-だんだん暖かくなっていい季節になってきましたね-さて今回は弊社のマシニングについている切削油のタンクをご紹介-全体像です横幅-高さともにバッ/6741321672583799/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オクワキ精密 取扱製品 試作 小ロット",
+   "results": [
+    "https://tsu-kumiai.com/kaiin/株オクワキ精密/",
+    "http://www.okuwakiseimitsu.com/",
+    "http://www.okuwakiseimitsu.com/product/",
+    "https://mono.ipros.com/product/detail/2001065438/",
+    "https://okita-ironcompany.com/",
+    "https://morpha.co.jp/work/precision/",
+    "https://bizexpo.jp/companies/okuwakiseimitsu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクワキ精密 会社概要 事業内容",
+   "results": [
+    "http://www.okuwakiseimitsu.com/company/",
+    "https://www.atengineer.com/pr/kos/company",
+    "https://mono.ipros.com/company/detail/2111933/",
+    "https://okuwa.net/corpo/016.html",
+    "http://www.okuwakiseimitsu.com/",
+    "https://baseconnect.in/companies/cfb72f34-a9b0-4116-a513-8edfbd0e6e79",
+    "https://oak-sb.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクワキ精密 お問い合わせ メール",
+   "results": [
+    "http://www.okuwakiseimitsu.com/contact/",
+    "https://oak-sb.co.jp/contact/",
+    "https://okuwa.net/mail/form_okuwa.php",
+    "https://www.atengineer.com/pr/kos/inquiry",
+    "https://www.wacoh-precision.co.jp/support/contact/",
+    "http://www.okuwakiseimitsu.com/",
+    "https://www.e-aoki.co.jp/mailform.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com オクワキ精密",
+   "results": [
+    "https://note.com/okudaseiko",
+    "https://note.com/d11znh/n/nfdcf0fe6d1ef",
+    "https://tales.note.com/1mentor/whazw10laiit0",
+    "https://tales.note.com/kengokaji/wcmnbbinbe096/episodes/eiro6wwq90f2j",
+    "https://note.com/takemarulight/n/nfffc40cd3530",
+    "https://note.com/runtolive/n/na714fa481221",
+    "https://note.com/takotako1862/n/ne44dc4f34c67"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com オクワキ精密",
+   "results": [
+    "https://x.com/nan_hobby/status/2120058298959532493",
+    "https://x.com/tougenotamaja/status/2107459728788136051",
+    "https://x.com/kabukiti1000/status/2127596699766124663",
+    "https://x.com/ShinobuWatanabe/status/2071993082300740060",
+    "https://x.com/toushikuma/status/2120814261966692598",
+    "https://x.com/Killertwere92/status/2056535964470902961",
+    "https://x.com/aquakmc0/status/2069641385805062144"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com オクワキ精密",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/Okuwaki",
+    "https://jp.linkedin.com/in/オクワキ-奥脇真-2a9a1ab6",
+    "https://www.linkedin.com/pub/dir/裕/奥脇",
+    "https://jp.linkedin.com/in/奥脇-裕-23a50345",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://gb.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com オクワキ精密",
+   "results": [
+    "https://www.facebook.com/okuwakiyamanasi/",
+    "https://www.facebook.com/株オクワキ精密-243154499164882/",
+    "https://www.facebook.com/okuwakiyamanasi/photos/827796343936391/",
+    "https://www.facebook.com/okuwakiyamanasi/posts/新着記事こんにちわ-だんだん暖かくなっていい季節になってきましたね-さて今回は弊社のマシニングについている切削油のタンクをご紹介-全体像です横幅-高さともにバッ/6741321672583799/",
+    "https://www.facebook.com/okuwakiyamanasi/posts/新着記事我が社の超微細加工を駆使して加工した製品たちです-すべて顕微鏡カメラで撮影した写真になります-nbsp-/6733340416715258/",
+    "https://www.facebook.com/okuwakiyamanasi/photos/boysbe顕微鏡カメラで撮影/464830816899614/",
+    "https://www.facebook.com/okuwakiyamanasi/photos/love顕微鏡カメラで撮影/464830376899658/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクワキ精密 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.okuwakiseimitsu.com/company/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "http://www.okuwakiseimitsu.com/",
+    "https://note.com/hajime_sugiura",
+    "https://jp.linkedin.com/in/奥脇-裕-23a50345"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オクワキ精密 X 投稿",
+   "results": [
+    "http://www.okuwakiseimitsu.com/",
+    "http://www.okuwakiseimitsu.com/product/",
+    "https://x.com/okky0813/status/2125841543772922083",
+    "https://x.com/i/status/2116572926904516613",
+    "https://x.com/ShinobuWatanabe/status/2068333803127595458",
+    "https://x.com/toushikuma/status/2120814261966692598",
+    "https://x.com/ShinobuWatanabe/status/2071993082300740060"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

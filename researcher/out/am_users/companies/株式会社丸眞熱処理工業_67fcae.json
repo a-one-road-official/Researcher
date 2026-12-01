@@ -1,0 +1,614 @@
+{
+ "name": "株式会社丸眞熱処理工業",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T20:36:44.762072+00:00",
+ "official_url": "https://www.marushin-heat.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒400-0116 山梨県甲斐市玉川1578",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒400-0116 山梨県甲斐市玉川1578",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社住所",
+    "value": "山梨県甲斐市玉川１５７８番地 アクセス方法をGoogleMapで見る",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "髙木克彦",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "髙木克彦",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "社長/代表取締役",
+    "value": "非表示中",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "男性：25名　　女性： 7名",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "男性：25名　　女性： 7名",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "●焼入焼戻　●真空焼入　●焼鈍　●浸炭焼入　●浸炭窒化　●μ（マイクロ）高周波 他　熱処理全般",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "●焼入焼戻　●真空焼入　●焼鈍　●浸炭焼入　●浸炭窒化　●μ（マイクロ）高周波 他　熱処理全般",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "金属熱処理加工品のセッティング、搬送、炉のボタン操作、荷造り等 ＊未経験の方には、丁寧に指導させていただきます。",
+    "url": "https://marushin-heat.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "金属熱処理。１９７２年創業。 工作機械部品・自動車部品・半導体関連部品など多種多様な金属部 品の熱処理加工を行っている会社です。",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T7090002003911",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   },
+   {
+    "label": "適格請求書発行事業者登録日",
+    "value": "2023年10月01日",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   },
+   {
+    "label": "適格請求書発行事業者情報更新日",
+    "value": "2022年12月20日",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社まるしんホールディングス 株式会社 丸眞製作所 (岡谷市) 株式会社丸眞テック (塩尻市)",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "関連会社",
+    "value": "株式会社まるしんホールディングス 株式会社 丸眞製作所 (岡谷市) 株式会社丸眞テック (塩尻市)",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "従来は製品全面に焼き入れをするか、焼入れをせずにそのまま使用していたと思われますが、本技術により必要な部分に必要な厚みだけ硬化層を形成させることが可能になりました",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を生み出す為に日々研究、試験、試作をされている研究所、開発者の皆様に、少しでも熱処理に於けるご提案、ご協力ができればと考え、この試作コンビ二工房を立ち上げることとしました",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その鉄鋼材料にそれぞれの使用目的にあった性能、性質を生み出してく事が熱処理の使命であり、個々の製品に付加価値をあたえる重要な役割をはたしております",
+    "url": "https://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもの身の回りには、熱処理を必要とし、熱処理を施された製品や部品が多種多様にわたり存在しており、自動車部品、OA機器、建設設備、半導体関連など使用目的にあった、さまざまな用途、性能を熱処理によって引き出され使用されております",
+    "url": "https://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもはお客様からお預かりした製品に熱処理で付加価値を与える事が最も重要な役割のひとつと考え、個々の鉄鋼材料の特性を引出すことで、ものづくりの発展に貢献できればと考えております",
+    "url": "https://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、たえずお客様の声に耳を傾けて”安定製品”と”最短納期”に力を注ぎ、ご要望の製品に的確に対応できうる会社づくりを目指して参ります",
+    "url": "https://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもの身の回りには、熱処理を必要とし、熱処理を施された製品や部品が多種多様にわたり存在しており、自動車部品、OA機器、建設設備、半導体関連など使用目的にあった、さまざまな用途、性能を熱処理によって引き出され使用されております",
+    "url": "http://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもはお客様からお預かりした製品に熱処理で付加価値を与える事が最も重要な役割のひとつと考え、個々の鉄鋼材料の特性を引出すことで、ものづくりの発展に貢献できればと考えております",
+    "url": "http://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、たえずお客様の声に耳を傾けて”安定製品”と”最短納期”に力を注ぎ、ご要望の製品に的確に対応できうる会社づくりを目指して参ります",
+    "url": "http://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "その鉄鋼材料にそれぞれの使用目的にあった性能、性質を生み出してく事が熱処理の使命であり、個々の製品に付加価値をあたえる重要な役割をはたしております",
+    "url": "http://marushin-heat.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "動車関連部品を含めた様々な製品へお客様のｵｰﾀﾞｰに応えて熱処理を",
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/2f4d59845888907cfc28e34f10dbee88.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "現在では半導体関連部品等の様々な製品へお客様のｵｰﾀﾞｰに応えて熱処理",
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/2f4d59845888907cfc28e34f10dbee88.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "丸眞熱処理工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品特性（※製品受入時の振れ 0.02-0.04mm程度）",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、量産品（製品）を生み出す為に日々研究、試験、試作をされている研究所、開発者の皆様に、少しでも熱処理に於けるご提案、ご協力ができればと考え、『試作コンビ二工房』を立ち上げることとしました",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "真空炉による金型の単品の熱処理等、",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を生み出す為に日々研究、試験、試作をされている研究所、開発者の皆様に、少しでも熱処理に於けるご提案、ご協力ができればと考え、この試作コンビ二工房を立ち上げることとしました",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社丸眞熱処理工業は、浸炭焼き入れ焼き戻しのバッチ処理では、最大級の熱処理設備での量産品や、真空炉による金型の熱処理等の単品の熱処理まで、あらゆる熱処理ニーズに対応できる金属熱処理の総合メーカーです",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、量産品（製品）を生み出す為に日々研究、試験、試作をされている研究所、開発者の皆様に、少しでも熱処理に於けるご提案、ご協力ができればと考え、『試作コンビ二工房』を立ち上げることとしました",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少量すぎて、多条件すぎて熱処理が受けられないといった悩みを持っている開発担当の皆様、ぜひともご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "真空炉による金型の単品の熱処理等、",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもの身の回りには、熱処理を必要とし、熱処理を施された製品や部品が多種多様にわたり存在しており、自動車部品、OA機器、建設設備、半導体関連など使用目的にあった、さまざまな用途、性能を熱処理によって引き出され使用されております",
+    "url": "https://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもの身の回りには、熱処理を必要とし、熱処理を施された製品や部品が多種多様にわたり存在しており、自動車部品、OA機器、建設設備、半導体関連など使用目的にあった、さまざまな用途、性能を熱処理によって引き出され使用されております",
+    "url": "http://marushin-heat.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では半導体関連部品等の様々な製品へお客様のｵｰﾀﾞｰに応えて熱処理",
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/2f4d59845888907cfc28e34f10dbee88.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "有限会社丸眞熱処理工業は、浸炭焼き入れ焼き戻しのバッチ処理では、最大級の熱処理設備での量産品や、真空炉による金型の熱処理等の単品の熱処理まで、あらゆる熱処理ニーズに対応できる金属熱処理の総合メーカーです",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械部品・自動車部品・半導体関連部品など多種多様な金属部 品の熱処理加工を行っている会社です",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "直接のお問い合わせの際は、お問合せフォームよりお願いいたします",
+    "url": "https://marushin-heat.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作コンビ二工房 – 丸眞熱処理工業 — 用途・特徴 試験、試作用の製品は少量、小ロットで多種多様な熱処理条件が求められます。 日頃より多品種小量の熱処理を手がけている当社では、1個からの処理が可能であり、お客様のニーズにお答えすることができます。",
+    "url": "https://www.marushin-heat.co.jp/jigyo/experiment/",
+    "pass": 3
+   },
+   {
+    "quote": "試作コンビニ工房 (株式会社丸眞熱処理工業) のカタログ無料ダウンロ... — 試作コンビニ工房 (株式会社丸眞熱処理工業) のカタログを無料でダウンロードできます。 カタログ内容: 当社では多種多様な熱処理設備を所有しております。 製品開発、試作、実験といった場面で活用頂けるように1釜単独での処理にも対応いたします。",
+    "url": "https://metoree.com/catalogs/zRaINukKyI/",
+    "pass": 3
+   },
+   {
+    "quote": "丸眞熱処理工業の製品・サービス一覧｜イプロスものづくり — Oct 17, 2024 · 丸眞熱処理工業 の製品・サービス一覧です。 山梨の金属熱処理加工の総合メーカー、丸眞熱処理工業 株式会社丸眞熱処理工業は、浸炭焼き入れ焼き戻しのバッチ処理では、最大級の熱処理設備を保有しております。",
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "pass": 3
+   },
+   {
+    "quote": "丸眞熱処理工業 — 当社の技術をもっと広く “ものづくり”の現場に反映 製品を生み出す為に日々研究、試験、試作をされている研究所、開発者の皆様に、少しでも熱処理に於けるご提案、ご協力ができればと考え、この試作コンビ二工房を立ち上げることとしました。",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸眞熱処理工業の熱処理 受託 小ロットの特徴と対象・取引先... — Oct 1, 2026 · 向いている人研究・開発部門で、試験片や試作品を1個から、条件を変えて何度か熱処理したい人に向きます。 小型の真空炉と、浸炭の実施日が公式に出ています。 確認したい点ISOの認証は公式に記載がありません（エコアクション21は認定）。",
+    "url": "https://hikaku-hub.com/heat-treatment-service/list/marushin-netsushori/",
+    "pass": 3
+   },
+   {
+    "quote": "丸眞熱処理工業 — Business content 事業内容 浸炭焼き入れ焼き戻しのバッチ処理では、県内最大級の熱処理設備での量産品や、 真空炉による金型の単品の熱処理等、 あらゆる熱処理ニーズに対応できる金属熱処理の総合メーカーです。 詳しくはこちら＞＞＞ 金属などを加熱 ...",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸眞熱処理工業 | 加工会社ナビ — 株式会社丸眞熱処理工業の 概要 同社は、鉄鋼材料の特性を引き出す金属熱処理を手がける総合メーカーです。 焼入焼戻、真空焼入、浸炭焼入、μ高周波など、幅広い熱処理サービスを提供しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/5zf2c7t1Ritc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸眞熱処理工業 (山梨県甲斐市/未上場)の評判・口コミ・イン... — 株式会社丸眞熱処理工業はどんな会社 金属熱処理。 1972年創業。 工作機械部品・自動車部品・半導体関連部品など多種多様な金属部 品の熱処理加工を行っている会社です。 業種は、金属熱処理。 株式会社丸眞熱処理工業の資本金は、1000万円 です。",
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 – 丸眞熱処理工業 — 〒400-0116 山梨県甲斐市玉川1578 TEL:055-276-4952 ／ FAX:055-276-5041",
+    "url": "https://www.marushin-heat.co.jp/jigyo/",
+    "pass": 3
+   },
+   {
+    "quote": "丸眞熱処理工業 — Group 丸眞グループ 年間営業カレンダー (2026)はコチラから>>> メールでのお問い合わせはコチラ お電話でのお問合せ先：株式会社丸眞熱処理工業 〒400-0116 山梨県甲斐市玉川1578 TEL:055-276-4952 ／ FAX:055-276-5041",
+    "url": "https://marushin-heat.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 丸眞熱処理工業 — ※メールアドレス ※電話番号またはメールアドレスのどちらかを入力してください ご住所 ※お問合わせ内容 ※必須 プライバシーポリシーに同意する （プライバシーポリシーはこちら）",
+    "url": "https://www.marushin-heat.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://marushin-heat.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.marushin-heat.co.jp/wp-content/uploads/2025/12/c08c8640c6fdc2918ff01862d2d90da2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/c08c8640c6fdc2918ff01862d2d90da2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/0ef36765556236814017fa87b1a17796.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://marushin-heat.co.jp/wp-content/uploads/2025/12/2f4d59845888907cfc28e34f10dbee88.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://metoree.com/catalogs/zRaINukKyI/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047066/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/5zf2c7t1Ritc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://houjin.goo.to/corporations/7090002003911",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushin-heat.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushinkk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸眞熱処理工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.marushin-heat.co.jp/jigyo/experiment/",
+    "https://metoree.com/catalogs/zRaINukKyI/",
+    "https://mono.ipros.com/company/detail/2047066/category/",
+    "https://marushin-heat.co.jp/",
+    "https://hikaku-hub.com/heat-treatment-service/list/marushin-netsushori/",
+    "https://mono.ipros.com/company/detail/2047066/catalog/",
+    "https://www.ipros.jp/company/detail/2047066/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸眞熱処理工業 会社概要 事業内容",
+   "results": [
+    "https://marushin-heat.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/5zf2c7t1Ritc",
+    "https://houjin.goo.to/corporations/7090002003911",
+    "https://marushinkk.co.jp/company/",
+    "https://www.marushin-heat.co.jp/jigyo/",
+    "http://www.marushinss.co.jp/",
+    "http://www.marushinss.co.jp/enterprise/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸眞熱処理工業 お問い合わせ メール",
+   "results": [
+    "https://marushin-heat.co.jp/",
+    "https://www.marushin-heat.co.jp/contact/",
+    "https://marushinkk.co.jp/contact/",
+    "http://www.marushinss.co.jp/contact/",
+    "https://marushin-gyoumu.com/pages/contact-us",
+    "http://www.marushinss.co.jp/",
+    "https://marushinhd.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 丸眞熱処理工業",
+   "results": [
+    "https://note.com/asahi_nets",
+    "https://note.com/clipcorporation/n/neb2b3bbb7dd1",
+    "https://note.com/asahi_nets/n/n38cba3b6d291",
+    "https://note.com/3n7no_tech_pr/n/n15f422e38172",
+    "https://note.com/team_asahieco/n/n5cef2ba1cfe8",
+    "https://note.com/tn391226/n/nc46c18e3cbde",
+    "https://note.com/asahi_nets/n/nd03e70121d13"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 丸眞熱処理工業",
+   "results": [
+    "https://x.com/MarushinKK",
+    "https://x.com/marushin_online/status/1942762542071488706",
+    "https://x.com/marushin_shop",
+    "https://x.com/marushin_online",
+    "https://x.com/marushin_online/status/2118267086451388693",
+    "https://x.com/mal_mnst/status/2072590693311369250",
+    "https://x.com/mal_mnst/status/2032808166334017674"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 丸眞熱処理工業",
+   "results": [
+    "https://jp.linkedin.com/in/眞邉光英-眞邉光英-75b3585a",
+    "https://jp.linkedin.com/in/俊浩-比嘉-23579711a",
+    "https://www.linkedin.com/in/maria-angelidou-smith",
+    "https://www.linkedin.com/in/charmi-fehr-9114a0189",
+    "https://tw.linkedin.com/in/琇眞-陳-05442633b",
+    "https://my.linkedin.com/in/vikneshvrarau",
+    "https://in.linkedin.com/in/prathosh-a-p-50ab9511"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 丸眞熱処理工業",
+   "results": [
+    "https://www.facebook.com/marushin.onlineshop/",
+    "https://www.facebook.com/maruyoshi.kogyo/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=61554497712988",
+    "https://www.facebook.com/p/丸和熱処理株式会社-61554497712988/",
+    "https://www.facebook.com/profile.php/?id=100090199610892",
+    "https://www.facebook.com/kai.shokokai/posts/甲斐市商工会テクニカルショウヨコハマ出展中有限会社faiさま有限会社丸眞熱処理工業さまマオン株式会社さまニッチ創造株式会社さまたくさんの出会いが叶いますように/1055270068157615/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸眞熱処理工業 note 社長",
+   "results": [
+    "http://www.marushinss.co.jp/company/",
+    "https://suwa.monozukuri.or.jp/detail/01898/www.marushin-heat.co.jp",
+    "https://catr.jp/companies/f86ec/264363",
+    "https://www.marushin-heat.co.jp/company/",
+    "https://marushin-heat.co.jp/",
+    "http://www.marushinss.co.jp/",
+    "https://marushinhd.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸眞熱処理工業 X 投稿",
+   "results": [
+    "https://marushin-heat.co.jp/",
+    "https://marushin-heat.co.jp/news/",
+    "https://go.marushinss.co.jp/",
+    "https://marushinhd.co.jp/",
+    "https://x.com/dryit_ryonetsu/status/2127556397139415253",
+    "http://www.marushinss.co.jp/enterprise/quenching/",
+    "http://www.marushinss.co.jp/enterprise/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部7頁・検索9回）"
+ }
+}

@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・79社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・80社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -5776,6 +5776,91 @@ NTTエレクトロニクステクノ株式会社
 - 事業内容：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
 - 客は誰か：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
+
+## 東京洗染機械製作所
+- 公式URL：https://www.tosen.com/（given）
+- 事業内容：リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務（https://www.tosen.com/company/profile/・1回目）
+- 事業内容：リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング等業界向け機械の研究開発、 製造、販売、並びに付帯する工事、修理等一切の業務（https://recruit-tosen.com/company・3回目）
+- 事業内容：リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発、製造、販売を行っています。 【リネンサプライとは…】 使用済みのリネン類を回収し、洗濯・仕上げをして再納品するサイクルを繰り返す仕組みで、補修や補充も含めたサービスです。全国のホテルや観光業、病院、介護施設など、多様な業界の需要を支えています。 この事業の社会貢献度は非常に高く、国内のインフラとして重要なものになります。 リネンサプライ機器として連続洗濯機や連続乾燥機、ロール仕上機などがあり、また、ドライ機や全自動洗濯脱水機といったホームクリーニング機器も開発・製造。さらに、製品の導入提案から運用サポート、メンテナンスまで一貫して対応し、使用する現場をしっかり支えています。 製品開発では、自動化・省人化をはじめ、省エネやカーボンニュートラルを見据えた技術、AI、IoT、画像処理といった最新技術を取り入れ、新しい価値を提供することに注力しています。また、リネンサプライ工場の新設にあたっては、先進的な技術を活用した効率的な工場の提案も行っています。 品質・生産性・環境問題すべてを解決できる理想（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 資本金：1億円（払込資本）（https://www.tosen.com/company/profile/・1回目）
+- 資本金：1億円（払込資本）（https://recruit-tosen.com/company・3回目）
+- 資本金：1億円（払込資本）（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 創業年度：創立：大正13年4月26日（https://www.tosen.com/company/profile/・1回目）
+- 創業年度：設立：昭和24年4月26日（https://www.tosen.com/company/profile/・1回目）
+- 創業年度：創立：大正13年4月26日（https://recruit-tosen.com/company・3回目）
+- 従業員数：189名（2024年8月現在）（https://www.tosen.com/company/profile/・1回目）
+- 従業員数：240名 正社員、契約社員、派遣、パートタイマー含む（2025年12月現在）（https://recruit-tosen.com/company・3回目）
+- 従業員数：240名 ※正社員、契約社員、派遣、パートタイマー含む（2024年4月現在）（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 売上高：67億円（2023年3月実績）（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 売上高：67.4億円（https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf・3回目）
+- 売上高：74.8億円（2025年3月実績）（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+- 所在地：〒153-0044 東京都目黒区大橋1丁目6番2号（https://www.tosen.com/company/profile/・1回目）
+- 所在地：〒153-0044　東京都目黒区大橋1丁目6番2号（https://recruit-tosen.com/company・3回目）
+- 所在地：153-0044（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 代表者：三科　道利（https://www.tosen.com/company/profile/・1回目）
+- 代表者：三科　道利（https://recruit-tosen.com/company・3回目）
+- 代表者：代表取締役社長 三科道利（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「東京洗染機械製作所のこれまでの歩みと、これからの歩みについてご紹介いたします」（https://www.tosen.com/・1回目）
+  - 「それが可能にする、東京洗染機械製作所のソリューション＆サービスをご紹介いたします」（https://www.tosen.com/・1回目）
+  - 「プランニングや独自の制御システム、ラボセンターなど、製品ご導入までにおける東京洗染機械製作所ならではのソリューションをご紹介いたします」（https://www.tosen.com/・1回目）
+  - 「リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務」（https://www.tosen.com/company/profile/・1回目）
+  - 「今日まで業務用洗濯機械の開発・製造・販売を行ってまいりました」（https://www.tosen.com/company/message/・1回目）
+  - 「ドライスチーム発生の卓上ボイラーから手回しカラーロール、ドライタンブラーなど、つぎつぎと新しい洗濯機械を発明し、業界に紹介していった」（https://www.tosen.com/company/history/・1回目）
+  - 「「世界の優秀な機械を、何とか安く日本に紹介できないものか」」（https://www.tosen.com/company/history/・1回目）
+  - 「さらに、翌1969（昭和44）年には“世界のドライクリーナーの双璧”と呼ばれるイギリスのネイル・アンド・スペンサー社との技術提携を実現し、1970（昭和45）年にはイギリスのマンラブ・タリス社との技術提携により「東洗マンラブシーツロール」を製造」（https://www.tosen.com/company/history/・1回目）
+  - 「当社のプランニングの最大の強みは、業務用洗濯機械の開発・製造を“すべて自分たちで行っている”メーカーという立場で、お客さまのニーズに向き合うことができること」（https://www.tosen.com/solservice/solution/・1回目）
+  - 「正社員、契約社員、派遣、パートタイマー含む（2025年12月現在）」（https://recruit-tosen.com/company・3回目）
+  - 「製造、販売、並びに付帯する工事、修理等一切の業務」（https://recruit-tosen.com/company・3回目）
+  - 「※正社員、契約社員、派遣、パートタイマー含む（2024年4月現在）」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 客は誰か：
+  - 「リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務」（https://www.tosen.com/company/profile/・1回目）
+  - 「リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング等業界向け機械の研究開発、」（https://recruit-tosen.com/company・3回目）
+  - 「グ等業界向け機械の研究開発、製造、販」（https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf・3回目）
+  - 「■リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング業界向け機械の研究開発、製造、販売」（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「東京洗染機械製作所は、業務用洗濯機械メーカーの先駆者として、」（https://www.tosen.com/・1回目）
+  - 「従来の業務用洗濯機械メーカーの枠組みを超えたソリューション＆サービスで、お客さまに、昨日までなかった選択肢を」（https://www.tosen.com/solservice/・1回目）
+  - 「機械を効率よく稼働させるためのレイアウトはもちろん、省エネルギー・省人化など、お客さまの作業環境に配慮した各種システムのご提案、さらに、机上の計算だけでなく実機によるテストで事前に製品の性能をご体感いただける研究施設「ラボセンター」・・・」（https://www.tosen.com/solservice/・1回目）
+  - 「みずほ銀行、商工組合中央金庫、りそな銀行、日本政策金融公庫」（https://www.tosen.com/company/profile/・1回目）
+  - 「山梨工場落成、操業開始」（https://www.tosen.com/company/profile/・1回目）
+  - 「山梨工場、ISO9001認証取得」（https://www.tosen.com/company/profile/・1回目）
+  - 「排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞」（https://www.tosen.com/company/profile/・1回目）
+  - 「ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞」（https://www.tosen.com/company/profile/・1回目）
+  - 「製品のことを誰よりも知り尽くしたメーカーとしての強みを生かして、機械のわずかな不具合も見逃すことなく早期に発見」（https://www.tosen.com/solservice/service/・1回目）
+  - 「当社では、お客さまの工場に当社サービスマンがお伺いし、機械の不具合の早期発見や部品の消耗・経年劣化などをカバーする「巡回サービス」（不定期）を無償で実施しています」（https://www.tosen.com/solservice/service/・1回目）
+  - 「“機械を納品して終わり”ではなく、ご導入いただいたあとも、メーカーとして責任を持ってお客さまの安心・安全に貢献いたします」（https://www.tosen.com/solservice/service/・1回目）
+  - 「業務用洗濯機械メーカーとしての歩みを進めております」（https://www.tosen.com/company/message/・1回目）
+- 資本金・株主：
+  - 「資本金を3億円に増資」（https://www.tosen.com/company/profile/・1回目）
+  - 「資本金を3億円に増資」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+- 表彰・認定の記録：
+  - 「排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞」（https://www.tosen.com/company/profile/・1回目）
+  - 「ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞」（https://www.tosen.com/company/profile/・1回目）
+  - 「さらに、東京洗染機械製作所２代目社長として環境とユーザーに配慮した製品づくりに注力し、1993（平成５）年に科学技術庁長官賞、1998（平成10）年には通商産業大臣表彰を受賞」（https://www.tosen.com/company/history/・1回目）
+  - 「東京洗染機械製作所の製品が第27回優秀省エネルギー機器表彰制度にて、」（https://www.tosen.com/company/history/・1回目）
+  - 「自社製品の排熱回収乾燥機（POT-100W）と高通気性カレンダーロール仕上げ機（DAX-R）が、優れた省エネルギー機器として表彰」（https://www.tosen.com/company/history/・1回目）
+  - 「東京洗染機械製作所は、2007年と2012年に自社製品がとくに優れた省エネルギー機器に贈られる社団法人日本機械工業連合会会長賞を受賞したほか、環境に配慮した特許技術を開発して製品に導入するなど、メーカーとして技術力で環境問題に貢献すべく、さまざまな取り組みを進めています」（https://www.tosen.com/company/csr/・1回目）
+  - 「排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+  - 「ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+  - 「メンテナンス職、生産職のスキル認定試験」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+  - 「2007年 排熱回収乾燥機（POT-100W）第2７回優秀省エネルギー機器日本機械工業連合会会長賞を受賞」（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+  - 「2012年 ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器日本機械連合会会長賞を受賞」（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+- 検索結果の抜粋：
+  - 「会社概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN — 会社概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN tosen.com https://www.tosen.com > company > profile」（https://www.tosen.com/company/profile/・3回目）
+  - 「会社概要 - 株式会社 東京洗染機械製作所 採用サイト — 会社概要 - 株式会社 東京洗染機械製作所 採用サイト recruit-tosen.com https://recruit-tosen.com > company」（https://recruit-tosen.com/company・3回目）
+  - 「(株) 東京洗染機械製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 東京洗染機械製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp286174 > outline」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+  - 「株式会社 東京洗染機械製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 東京洗染機械製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧」（https://metoree.com/companies/81584/・3回目）
+  - 「株式 会社東京洗染機械製作所 - Compalyze — 株式 会社東京洗染機械製作所 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備」（https://compalyze.co.jp/company/5013201006652・3回目）
+  - 「(株) 東京洗染機械製作所 の新卒採用・会社 概要 | マイナビ2027 — (株) 東京洗染機械製作所 の新卒採用・会社 概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp286174 > outline」（https://job.mynavi.jp/27/pc/search/corp286174/outline.html・3回目）
+  - 「株式会社 東京洗染機械製作所 （製造業） — 株式会社 東京洗染機械製作所 （製造業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf・3回目）
+  - 「株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス — 株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス Ｒｅ就活キャンパス https://www.gakujo.ne.jp > campus > company > baseinfo」（https://www.gakujo.ne.jp/campus/company/baseinfo/78097/・3回目）
+  - 「会社 概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN — 会社 概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN tosen.com https://www.tosen.com > company > profile」（https://www.tosen.com/company/profile/・3回目）
+  - 「株式会社 東京洗染機械製作所 の求人・中途採用情報 - doda — 株式会社 東京洗染機械製作所 の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10005410402」（https://doda.jp/DodaFront/View/CompanyJobs/j_id__10005410402/・3回目）
+  - 「株式 会社 東京洗染機械製作所 役員人事(2023年6月29日付)の ... — 株式 会社 東京洗染機械製作所 役員人事(2023年6月29日付)の ... tosen.com https://www.tosen.com > newslist > 株式会社東京洗染機...」（https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B2023%E5%B9%B46%E6%9C%8829%E6%97%A5/・3回目）
+  - 「株式 会社 東京洗染機械製作所 役員人事（2026年6月29日付 ... — 株式 会社 東京洗染機械製作所 役員人事（2026年6月29日付 ... tosen.com https://www.tosen.com > newslist > 株式会社東京洗染機...」（https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B%EF%BC%882026%E5%B9%B46%E6%9C%8829/・3回目）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像1件／外部13頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式11頁／PDF・画像1件／外部13頁・検索11回）
 
 ## 東洋電装
 - 公式URL：https://www.toyo-denso.co.jp/（given）

@@ -1,0 +1,644 @@
+{
+ "name": "松井精密工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T20:47:26.510877+00:00",
+ "official_url": "https://www.matsui-seimitsu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　松井 重晴",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒955-0842 新潟県三条市島田1丁目10-17",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ケガキゲージ、パスゲージを中心としながら、ノギス、スコヤ等各種製品の生産 食品加工用の刃物や特注測定器なども受注生産対応",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "国産初となる総焼⼊ノギスを開発・⽣産し、その後ケガキゲージなど独⾃のアイデアによる新製品を次々と世に送り出しています",
+    "url": "https://www.matsui-seimitsu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2025年3月1日より取扱製品の価格が改定となります",
+    "url": "https://www.matsui-seimitsu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "国産初となる総焼入ノギス を開発・生産し、その後ケガキゲージなど独自のアイデアによる新製品を次々と世に送り出し、現在に至っています",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "一本ずつ手で仕上げた後にミツトヨ製ブロックゲージで精度検査するなど、 製品管理には絶対の自信を持っています",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ていねいなものづくりとお客様の声から生み出されたMATSUI製品は、「高い精度と耐久性、美しい仕上がり、そして何より使い心地が素晴らしい！」と、国内外の有名工房を始め、木エ・板金・金型・各種検査など、さまざまな現場の最前線でご愛用いただいています",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ケガキゲージ、パスゲージを中心としながら、ノギス、スコヤ等各種製品の生産",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "MATSUI製品の目盛が見やすい理由は、一本ずつていねいに「エッチング仕上げ」で印字しているから",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "MATSUIの豊富な製品ラインナップは、お客様からの声を生かし、さまざまな特注品に取り組んできた結果です",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ケガキゲージ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/scriber_gauge.html",
+    "pass": 1
+   },
+   {
+    "quote": "コラムゲージ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/column_gauge.html",
+    "pass": 1
+   },
+   {
+    "quote": "カマケビキ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/kamakebiki.html",
+    "pass": 1
+   },
+   {
+    "quote": "パスゲージ・ケガキ針・ポンチ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/pass_gauge.html",
+    "pass": 1
+   },
+   {
+    "quote": "ノギス｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/vernier_caliper.html",
+    "pass": 1
+   },
+   {
+    "quote": "デップスゲージ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/depth_gauge.html",
+    "pass": 1
+   },
+   {
+    "quote": "スコヤ・角度基準定規｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/square.html",
+    "pass": 1
+   },
+   {
+    "quote": "ストレートエッジ｜製品情報｜高精度計測工具 MATUI｜松井精密工業",
+    "url": "https://www.matsui-seimitsu.co.jp/products/straight_edge.html",
+    "pass": 1
+   },
+   {
+    "quote": "和の道具の方が使い勝手はいいけど、工業製品として精密に作られた金属部分の良さは取り入れたいと思う",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "食品加工用の刃物や特注測定器なども受注生産対応",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "MATSUIの秘密４「特注工具」",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "MATSUIの豊富な製品ラインナップは、お客様からの声を生かし、さまざまな特注品に取り組んできた結果です",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "タイヤの溝の深さを測る専用デップスゲー ジなど、極めて限定された作業に、そして精度や効率が要求される現場に、特注工具は最適です",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ていねいなものづくりとお客様の声から生み出されたMATSUI製品は、「高い精度と耐久性、美しい仕上がり、そして何より使い心地が素晴らしい！」と、国内外の有名工房を始め、木エ・板金・金型・各種検査など、さまざまな現場の最前線でご愛用いただいています",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内外の有名工房を始め、木エ・板金・金型・各種検査など、さまざまな現場の最前線で愛用されています",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "高精度計測工具 MATUI｜松井精密工業 — 松井精密工業は、100年以上前から計測工具を作り続けている新潟県三条市の製造メーカーです。 MATUIブランドのケガキゲージやノギス・スコヤなどの高精度計測工具を製造しています。",
+    "url": "https://www.matsui-seimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱店⼀覧｜高精度計測工具 MATUI｜松井精密工業 — 松井精密工業は、100年以上前から計測工具を作り続けている新潟県三条市の製造メーカーです。 MATUIブランドのケガキゲージやノギス・スコヤなどの高精度計測工具を製造しています。",
+    "url": "https://www.matsui-seimitsu.co.jp/shop/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "松井精密 【通販モノタロウ】 最短即日出荷高精度計測工具のMATSUI-直販ショップ【松井精密工業】測定工具一覧 【AXEL】 アズワン — 片手で幅を計りながら、もう片方の手で墨付けができる、画期的な工具です。 軽く持ち運び自由。 固定が必要なハイトゲージとは異なり、製品を機械に取り付けたまま計測できます。 基本機能を充実させた定番商品です。 2025年3月に価格改正しました。 左の商品カテゴリーやおすすめ商品、または検索窓に製品名を入力してお買いものをどうぞ！ 松井精密工業（MATSUI）は、「工具と金物のまち」新潟県三条市にて、100年以上前から計測工具を作り続けてきました。 アズワンのAXEL（アクセル）【松井精密工業】測定工具のコーナーです。 AXELは研究開発、医療介護、生産現場、食品衛生など幅広い分野に1000万点以上の品揃えでお応えする商品サイト。 3000円以上ご注文で送",
+    "url": "https://www.monotaro.com/s/b-1234/",
+    "pass": 3
+   },
+   {
+    "quote": "【松井精密工業】測定工具一覧 【AXEL】 アズワン — アズワンのAXEL（アクセル）【松井精密工業】測定工具のコーナーです。 AXELは研究開発、医療介護、生産現場、食品衛生など幅広い分野に1000万点以上の品揃えでお応えする商品サイト。 3000円以上ご注文で送料無料。",
+    "url": "https://axel.as-1.co.jp/asone/maker/MH00521/F0100600/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜高精度計測工具 MATUI｜松井精密工業高精度計測工具 MATUI｜松井精密工業会社概要｜株式会社松井製作所松井精密工業株式会社（新潟県三条市） 概要 - 企業情報松井精密工業株式会社 | 企業詳細情報 | 燕三条ものづくり企業ナビ松井工業株式会社会社概要 – 三井精機工業株式会社 — 松井精密工業 (MATUI) は、「工具と金物のまち」新潟県三条市にて、100年以上前から計測工具を作り続けています。 松井精密工業の会社概要・アクセス・MATSUIの秘密を紹介します。 松井精密工業は、100年以上前から計測工具を作り続けている新潟県三条市の製造メーカーです。 MATUIブランドのケガキゲージやノギス・スコヤなどの高精度計測工具を製造しています。 松井製作所の会社概要です。所在地、設立、資本金、従業員数、事業内容などの基本情報を掲載しています。 Oct 5, 2015 · 概要 ",
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社松井製作所松井精密工業株式会社（新潟県三条市） 概要 - 企業情報松井精密工業株式会社 | 企業詳細情報 | 燕三条ものづくり企業ナビ松井工業株式会社会社概要 – 三井精機工業株式会社 — 松井製作所の会社概要です。所在地、設立、資本金、従業員数、事業内容などの基本情報を掲載しています。 Oct 5, 2015 · 概要 松井精密工業株式会社 （マツイセイミツコウギョウ）は新潟県三条市にある企業です。 法人番号は8110001015045、住所は新潟県三条市島田1丁目10番17号です。 業種（大分類）は「製造業」に分類されます。 会社概要 設備一覧 企業名 松井精密工業株式会社 （マツイセイミツコウギョウ） 企業概要・PR 当社独自のケガキゲージ、パスゲージ（PATENT済）を中心としながら、ノギス、スコヤ等各種従来製品を一貫生産しています。 人と技術を精度でつなぐ MA",
+    "url": "https://matsui.net/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "松井精密工業株式会社（新潟県三条市） 概要 - 企業情報 — Oct 5, 2015 · 概要 松井精密工業株式会社 （マツイセイミツコウギョウ）は新潟県三条市にある企業です。 法人番号は8110001015045、住所は新潟県三条市島田1丁目10番17号です。 業種（大分類）は「製造業」に分類されます。",
+    "url": "https://data-link-plus.com/jp/corporation/8110001015045",
+    "pass": 3
+   },
+   {
+    "quote": "松井精密工業株式会社 | 企業詳細情報 | 燕三条ものづくり企業ナビ — 会社概要 設備一覧 企業名 松井精密工業株式会社 （マツイセイミツコウギョウ） 企業概要・PR 当社独自のケガキゲージ、パスゲージ（PATENT済）を中心としながら、ノギス、スコヤ等各種従来製品を一貫生産しています。",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00000558/show",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜高精度計測工具 MATUI｜松井精密工業 — （特注事例：タイヤ溝計測専用デップスゲージ、溶接用ゲージ、特大ロングジョウノギスなど） ご注文の際には下記フォーマットをダウンロードし、形状・サイズ・使用目的・個数など必要事項をご記入の上、メールまたはFAXにてお問い合わせください。",
+    "url": "https://www.matsui-seimitsu.co.jp/inquiry/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "高級鎌毛引を買った！松井精密工業｜藤田建具店 door-fujita Sep 21, 2026 · 日本の木工機械の進化が遅いなんて言われたりする。 けど、こうやって部品、一つ一つの直角も、平面も、でて、なおかつ精密さも維持されている商品を作ってくれるのは大変ありがたいです。 松井精密工業さんありがとうございます。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "燕三条 工場の祭典2022 現地レポート（後編）｜Team想 Nov 27, 2022 · 松井精密工業さん ピンクのストライブのマスキングテープが工場の祭典の目印 松井精密工業さんは、ノギスやケガキゲージなど高精度計測工具を100年以上前から製造販売する老舗の会社です。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "高級鎌毛引を買った！松井精密工業｜藤田建具店 door-fujita",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "鎌毛引の歯の間の距離は変わらないで良いことも多いので、こういうのがとっても便利です。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "購入するときに、ここの寸法を先に知ってたら、もっと買う意欲が上がったなと思っていたので書いておきます。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "日本の木工機械の進化が遅いなんて言われたりする。けど、こうやって部品、一つ一つの直角も、平面も、でて、なおかつ精密さも維持されている商品を作ってくれるのは大変ありがたいです。松井精密工業さんありがとうございます。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "そうでないものの味わいも好きだけど、やはり正確に素早くを求めるとこう言うのがいいなとおもう。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "かつて洋風の鉋を購入して使ってみた時にも感じた。和の道具の方が使い勝手はいいけど、工業製品として精密に作られた金属部分の良さは取り入れたいと思う。",
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "pass": 3
+   },
+   {
+    "quote": "燕三条 工場の祭典2022 現地レポート（後編）｜Team想",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "燕三条 工場の祭典2022 現地レポート（後編）",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "前回レポートでは、今年の10月に訪れた燕三条の工場の祭典について、工場の祭典の変遷とともに、一部の訪問先を紹介させていただきました。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、前回レポートだけでは紹介しきれないKOUBAもありましたので、この後編で残りの訪問先をできる限り紹介できればと思います。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "梅心子さんは、1750年頃創業。江戸時代から小刀を製造し、その技術を活かし昭和50年代後半から彫刻刀を手掛ける工房です。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "門構えは、かろうじて工場の祭典のポスターが貼っているだけで、他のKOUBAとは異なり、受付などは全くありませんでした。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "とても一般開放している雰囲気じゃなく、建物の中に入るのにかなり勇気が要りましたｗ。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   },
+   {
+    "quote": "勇気を振り絞って引き戸を開け、「ごめんくださーい」と言っても誰も応答なし。研磨機の音がするのでそちらに行くと、工場の祭典のピンクストライブのシャツを着た職人さんが、こちらには目もくれず、黙々と小刀の研磨をされていました。こちらからお声がけするのは遠慮し、こっそり動画を撮らせていただきました。",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "燕三条 工場の祭典2022 現地レポート（後編）｜Team想",
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Straight edge single edge recessed by MATSUI 松井精密工業 ストレ... ¥8,220 View on Website This will take you to shop.kurashige-tools.com Straight edge single edge recessed by MATSUI 松井精密工業 ストレートエッジ片刃 凹付 下端定規 400㎜¥8,220 View on Website Details Shipping & Returns",
+    "url": "https://www.facebook.com/commerce/products/straight-edge-single-edge-recessed-by-matsui-松井精密工業-ストレートエッジ片刃-凹付-下端定規-400㎜/6649473008443202/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/scriber_gauge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/column_gauge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/kamakebiki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pass_gauge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/vernier_caliper.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/depth_gauge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/square.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/straight_edge.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/shop/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/scriber_gauge001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/scriber_gauge002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/pass_gauge001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/vernier_caliper001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/vernier_caliper002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/vernier_caliper005.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/straight_edge001.pdf?2025",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/pdf/straight_edge002.pdf?2025",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/sg/visual.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/sg/pro1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/sg/pro2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/sg/pro3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/sg/fig1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/cg/pro1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/cg/pro2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/cg/pro3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/cg/fig1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/ka/pro1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/ka/pro2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.matsui-seimitsu.co.jp/products/img/ka/pro3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mytc.co.jp/products/precision-metal-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://matsui.net/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://matsui.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://matsui-inc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/door_fujita/n/n82879ddd177a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/team_sou/n/ne34d88d02ab4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/commerce/products/straight-edge-single-edge-recessed-by-matsui-松井精密工業-ストレートエッジ片刃-凹付-下端定規-400㎜/6649473008443202/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "松井精密工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.matsui-seimitsu.co.jp/",
+    "https://www.matsui-seimitsu.co.jp/shop/index.html",
+    "https://mytc.co.jp/products/precision-metal-processing/",
+    "https://www.monotaro.com/s/b-1234/",
+    "https://axel.as-1.co.jp/asone/maker/MH00521/F0100600/",
+    "https://pr.mono.ipros.com/matsui-ss/product/detail/2000575945/",
+    "http://matui.shop-pro.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "松井精密工業 会社概要 事業内容",
+   "results": [
+    "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "https://www.matsui-seimitsu.co.jp/",
+    "https://matsui.net/company/outline/",
+    "https://data-link-plus.com/jp/corporation/8110001015045",
+    "https://webdb.tsjiba.or.jp/main/company/00000558/show",
+    "https://www.mitsuiseiki.co.jp/company/mitsuiseiki/",
+    "http://www.matsui-kogyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "松井精密工業 お問い合わせ メール",
+   "results": [
+    "https://www.matsui-seimitsu.co.jp/inquiry/index.html",
+    "https://matsui.net/contact/",
+    "https://matsui-inc.co.jp/contact/",
+    "https://r.goope.jp/matsuiseisakusyo/contact",
+    "https://www.matsui-seimitsu.co.jp/",
+    "https://www.matsuikougyou.co.jp/contact.html",
+    "https://matui-kougyo.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 松井精密工業",
+   "results": [
+    "https://note.com/door_fujita/n/n82879ddd177a",
+    "https://note.com/msfactory_21/n/nb9da8d776488",
+    "https://note.com/matsuinoriko/n/ncc74c6a3a765",
+    "https://note.com/team_sou/n/ne34d88d02ab4",
+    "https://note.com/kunikunisada/n/n152af6230881",
+    "https://note.com/takumigiken/n/n25b7d499caa2",
+    "https://note.com/maroot/n/n6bfa672e54e4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 松井精密工業",
+   "results": [
+    "https://x.com/matsuimfg/status/2127280749779071044",
+    "https://x.com/matsuimfg",
+    "https://x.com/CX_Matsuimfg",
+    "https://x.com/matsuitekkin",
+    "https://x.com/matsui_kk_ogaki",
+    "https://x.com/musashiseimitsu",
+    "https://x.com/Tadashi__Matsui"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 松井精密工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 松井精密工業",
+   "results": [
+    "https://www.facebook.com/commerce/products/straight-edge-single-edge-recessed-by-matsui-松井精密工業-ストレートエッジ片刃-凹付-下端定規-400㎜/6649473008443202/",
+    "https://www.facebook.com/matsuimfg/",
+    "https://www.facebook.com/松井工業株式会社-857263247700217/",
+    "https://www.facebook.com/matsui.pallet/",
+    "https://www.facebook.com/matsuikk0222/",
+    "https://www.facebook.com/musashiseimitsuindustry/",
+    "https://www.facebook.com/kobayashiseimitu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "松井精密工業 note 社長",
+   "results": [
+    "https://www.matsui-seimitsu.co.jp/",
+    "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "https://compalyze.co.jp/company/8110001015045",
+    "https://webdb.tsjiba.or.jp/main/company/00000558/show",
+    "https://the-shashi.com/tse/6869/executives/ceo/matsui-iwane/",
+    "https://www.musashi.co.jp/company/director.html",
+    "https://matsui.net/company/outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "松井精密工業 X 投稿",
+   "results": [
+    "https://www.matsui-seimitsu.co.jp/",
+    "https://www.matsui-seimitsu.co.jp/company/index.html",
+    "https://x.com/iyanarobot/status/2127372194913431714",
+    "https://x.com/musashiseimitsu",
+    "https://www.youtube.com/@松井製作所チャンネル",
+    "https://matsui.net/",
+    "https://wolf-fun.secret.jp/?cmd=stock_detail&code=7220"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部7頁・検索9回）"
+ }
+}

@@ -1,0 +1,1313 @@
+{
+ "name": "Inther Group",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T20:33:16.612189+00:00",
+ "official_url": "https://inthergroup.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Valeton 4R, 5301 LW Zaltbommel",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "De Boomgaard 2, 1243 HV 's Graveland",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "25 Eleutheriou Venizelou Str., Thessaloniki 56 123",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "29, Smoleńsk St., Kraków (HQ)",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "53 Lunns Road, Middleton, Christchurch 8024 (HQ)",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "info@logitrade.nl",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@eurosort.com",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@erg.gr",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@astor.com.pl",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@mhmautomation.com",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "worldwide. We distinguish ourself through our holistic approach and our",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With the growth of e-commerce comes the unavoidable challenge of efficiently organizing the return process. This year, Inther Group and Coolblue together are taking up the challenge to even further improve this process.",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Products are returned for various reasons and as a result are processed in different ways in the Coolblue returns process. At the end of 2021, all returned products will each be transported separately in a tote over",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "is unique because three different tote sizes can be stored in one aisle. This allows Coolblue to process a wide range of returns. With this solution, Inther will provide Coolblue with an integrated system for transport, routing and storage of returns at the beginning of 2022.",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Martijn Herder, CEO Inther Group: “Thanks to the holistic approach to the return process, we have developed a unique return concept together with Coolblue. This creates structure, balance and efficiency in a naturally chaotic process.”",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is an internationally operating system integrator, specializing in hybrid automation solutions for warehouses. Inther Group stands out thanks to a total approach: From analysis und consultation, construction and delivery to",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "modern intralogistics concepts with the best price-quality ratio. In our concepts we",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "state of the art technologies that have already proven themselves in many warehouses. Inther Group is 100% involved and ultimately responsible for the end result. A short implementation time, flexibility, reliability and a proven fast payback time are typical of the solutions of Inther Group.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Total project management",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "for your logistics project. Widely praised for our",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Finding this solution starts with weighing several factors: the order profile, the customer base, the product range, etc. Based on this quantitative analysis and our in-depth logistics knowledge, we make an extensive logistics design. This design includes process descriptions, the IT landscape, alternative layouts and cost indications.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group automates internal logistics processes by providing manual solutions, mechanized systems or a combination of both. Manual or mechanized, in both cases Inther’s own",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "plays a key role in controlling the processes. Inther provides",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Proven short payback time",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Reliability and flexibility are typical features of Inther solutions, with our systems being implemented quickly and with a proven short payback time.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "THE BASIC PRINCIPLES FOR THE DESIGN OF INTRALOGISTIC CONCEPTS",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Creative and multidisciplinary approach",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Use of proven technology",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "phase, we immediately start with the realization of the project and the total system implementation.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Extensive system integration requires consistent choices at every control level. From reliable mechanics to a stable connection to host systems. By fully integrating our solutions on different system layers, we offer you real-time insight into your warehouse processes. Inther Group supplies the following parts for the",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Machine control (Programmable Logic Controller – PLC)",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Total project management",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated and experienced project management",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group takes care of the total project management. When implementing automation solutions, we use modules from the Inther LC library. This library contains modules in the fields of Material Flow Control,",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": ", to name a few. A team of experienced project managers is ready to handle your project from start to finish. This includes on-site testing of the integrated systems, training of your employees and go-live support. We will not leave until you are satisfied.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Reliability and flexibility are characteristic features of Inther Group as a system integrator. Our systems are quickly implemented, integrated and have a proven short payback period.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther collects and analyzes large amounts of data from your order process and",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "for this. Both the concept and the data (the more, the better/more precise) are then loaded into our",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "simulation program, entire working days including breaks and everything included. The devised system solution is then fine-tuned and improved in an iterative process until it works (with a safe buffer margin) in the simulation. That is very reassuring and provides a lot of certainty in advance: this solution will work for you!",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "Better workforce planning",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous improvements",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": ". For example, if the ordering processes change over time or subsystems are adjusted. Where do differences arise in the process and how do we resolve them effectively? What do we see in the PowerBI visualization?",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "should I occupy during peak times? What suffices during an off-peak period? How do I set up the system so that my staff is not too busy or out of work? Convenient! In addition, we validate the simulation process itself by iteratively comparing reality with the simulations made, so that the simulations themselves predict even better and more precisely next time and become smarter!",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "and implementing successful warehouse automation systems, we know better than anyone that each customer has a unique combination of host systems, IT architecture, business processes and intralogistics systems. As a result, there is an undisputed need for flexible",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "scenario with exactly the right functionality. This gives you a robust foundation for all warehouse processes, both now and in the future.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "(WMS) from Manhattan Associates, Redprairie or JD Edwards:",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "When designing a new interface, we first prepare a document with the specifications of the interface. It describes exactly which information is sent back and forth, what happens in exceptional cases, when data or files have to be exchanged and which protocol is used for this.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient products and solutions for your intralogistics",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to warehouse automation, almost anything is possible today, but the benefits are often outweighed by the impending loss of flexibility. Therefore, to optimize the flow of goods through different processes in the warehouse, there must always be a balance between flexibility and automation.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Choose your product range",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses are under pressure. More SKUs, smaller orders, and unpredictable peaks demand maximum flexibility and storage...",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Products to improve your storage efficiency",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "We perform quantitative analysis of factors such as product type,",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Insight into your warehouse processes",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "After the design phase, we integrate the different storage techniques using the Inther LC software suite. By actually connecting the different systems and order picking areas in your warehouse, we give you real-time insight into your warehouse processes.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Products to improve your order picking efficiency",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "Order picking is one of the most labor-intensive processes in a warehouse. It is also a crucial process, as any error will result in potential product returns or customer dissatisfaction. Therefore, optimization of the order picking process potentially yields the greatest return on investment.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group has years of practical experience and helps customers select the best suiting order picking technologies. Whether it be manual, semi-automatic, or fully automatic, the goal is always to find the right balance between the daily workload, the type of product, the business objectives and budgetary constraints.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "Insight into your warehouse processes",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "suite is the heart of our solutions. This software supports a wide range of concepts for the collection, packaging, storage and sorting of goods. By actually integrating the different systems and order picking areas in your warehouse, you gain real-time insight into your warehouse processes.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "Products to improve your sorting efficiency",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/sorting",
+    "pass": 1
+   },
+   {
+    "quote": "With our many years of practical experience, we can support our customers in choosing the right sorting techniques. The goal is to find the right balance between the daily workload, system dimensions, business objectives and budgetary constraints. Solutions range from semi-automatic distribution systems based on",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/sorting",
+    "pass": 1
+   },
+   {
+    "quote": ", you gain real-time insight into your warehouse processes.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/sorting",
+    "pass": 1
+   },
+   {
+    "quote": "Products to improve your packing efficiency",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/packing",
+    "pass": 1
+   },
+   {
+    "quote": "All of these factors result in a more labor-intensive process and higher packaging costs. However, by automating different aspects of the packaging process, you can minimize the amount of manual labor needed, significantly reduce the risk of human error and increase overall productivity.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/packing",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group provides various automated packaging solutions that increase efficiency, save time and reduce warehouse costs.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/packing",
+    "pass": 1
+   },
+   {
+    "quote": "The modular platform of Inther Conveyor Equipment (ICE) is unique due to the short on-site installation and commissioning time. Our conveyors have been specially developed through the eyes of an integrator, which brings lots of benefits! All components (both mechanical and electrical) come pre-installed in our modules, including cabling and the correct E-plan codes.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/conveyor-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "The smart and flexible modules are available in various widths and are suitable for transporting all common goods in intralogistics. Inther Group provides you with a functional conveyor system with professional and thought through advice, rather than being a simple 'module seller'. And please be aware, that all our conveyor systems are made in the Netherlands!",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/conveyor-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "All conveyor products",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/conveyor-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "The CT01 Roller Conveyor Curve 24V transports materials automatically using a programmed controller. Each zone is driven by a motor roller that drives the non-driven rollers by means of belting. The bend can be up to 15 degrees each time it’s expanded. This is the only modular conveyor bend in the world!",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/conveyor-equipment",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "goods in warehouses worldwide for",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Joint Venture Molen – Factory in Hangzhou, China",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Molen (officially Molen Intelligent Manufacturing (Hangzhou) Co. Ltd.) was established in 2024 as a joint venture betwee...",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "into your own information systems, we create the optimal solution for your warehouse with better ROIs and modular designs, that",
+    "url": "https://inthergroup.com/integrated-system-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Complete hybrid warehouse systems",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is an internationally operating system integrator, specializing in hybrid automation solutions for warehouses. Inther Group stands out thanks to a total approach: From analysis und consultation, construction and delivery to",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "state of the art technologies that have already proven themselves in many warehouses. Inther Group is 100% involved and ultimately responsible for the end result. A short implementation time, flexibility, reliability and a proven fast payback time are typical of the solutions of Inther Group.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "in your warehouse operations.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "From the very first conversation with our customers, there is only one question that concerns us: what is the most efficient, capacity-enhancing and reliable solution for the warehouse?",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Systems (WMS)",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control Systems (WCS)",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Extensive system integration requires consistent choices at every control level. From reliable mechanics to a stable connection to host systems. By fully integrating our solutions on different system layers, we offer you real-time insight into your warehouse processes. Inther Group supplies the following parts for the",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse control system",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse management system",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "and implementing successful warehouse automation systems, we know better than anyone that each customer has a unique combination of host systems, IT architecture, business processes and intralogistics systems. As a result, there is an undisputed need for flexible",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "scenario with exactly the right functionality. This gives you a robust foundation for all warehouse processes, both now and in the future.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "scenario, always keeping the ultimate goal in mind: the operation in the warehouse. The",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "In the current digital age, information exchange and interaction between system is more important than ever before. Software systems for controlling the warehouse are no exception. Interfaces with host systems are necessary to receive the correct information about orders, items and much more.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "warehouse management systems",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to warehouse automation, almost anything is possible today, but the benefits are often outweighed by the impending loss of flexibility. Therefore, to optimize the flow of goods through different processes in the warehouse, there must always be a balance between flexibility and automation.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Don't wait until your warehouse reaches its limits, scale up in time",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Many companies only start thinking about expanding their warehouse when the first bottlenecks become visible. Orders are...",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouses are under pressure. More SKUs, smaller orders, and unpredictable peaks demand maximum flexibility and storage...",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Insight into your warehouse processes",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "After the design phase, we integrate the different storage techniques using the Inther LC software suite. By actually connecting the different systems and order picking areas in your warehouse, we give you real-time insight into your warehouse processes.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Management Module",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse Control System",
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@mhmautomation.com",
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "pass": 1
+   },
+   {
+    "quote": "info@de.inthergroup.com",
+    "url": "https://inthergroup.com/corporate/about-inther-group/sites",
+    "pass": 1
+   },
+   {
+    "quote": "info@be.inthergroup.com",
+    "url": "https://inthergroup.com/corporate/about-inther-group/sites",
+    "pass": 1
+   },
+   {
+    "quote": "info@cn.inthergroup.com",
+    "url": "https://inthergroup.com/corporate/about-inther-group/sites",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", to name a few. A team of experienced project managers is ready to handle your project from start to finish. This includes on-site testing of the integrated systems, training of your employees and go-live support. We will not leave until you are satisfied.",
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "pass": 1
+   },
+   {
+    "quote": "Inther Group: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Inther Group — Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate information - Inther Group — Inther Group is a hybrid system integrator for picking, packing, storage and sorting goods in warehouses. From analysis, design, construction and delivery (software & hardware) to 24/7 service and support worldwide.",
+    "url": "https://inthergroup.com/corporate",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - LinkedIn 日本 — Inther Group is an international system integrator. The company automates internal logistic processes by providing manual solutions, mechanized systems, or a combination of both.",
+    "url": "https://jp.linkedin.com/company/inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage [inthergroup.com] — Inther Group is a worldwide system integrator for hybrid warehouse solutions: Picking, packing, storage and sorting systems from analysis, design, construction and delivery to 24/7 service and support.",
+    "url": "https://inthergroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Inther Group — Inther Group is an international system integrator. We are a “one stop shop” for all logistics issues. This means that as a customer of Inther Group you have one point of contact. Inther Group listens, designs, delivers, integrates and is 100 percent committed to its projects. The core of our solutions consists of our own modern software that is rich in functionality. With Int",
+    "url": "https://inthergroup.com/corporate/about-inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - LinkedIn — Inther Group | 8,412 followers on LinkedIn. Improving intralogistics | Inther Group is an international system integrator. The company automates internal logistic processes by providing manual ...",
+    "url": "https://www.linkedin.com/company/inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "About Inther Group — Inther Group is an international system integrator. We are a “one stop shop” for all logistics issues. This means that as a customer of Inther Group you have one point of contact. Inther Group listens, designs, delivers, integrates and is 100 percent committed to its projects.",
+    "url": "https://inthergroup.com/corporate/about-inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group — Inther Group is een hybride systeemintegrator voor het picken, verpakken, opslaan en sorteren van goederen in magazijnen. Van analyse, ontwerp, bouw en levering (software & hardware) tot 24/7 service en ondersteuning wereldwijd.",
+    "url": "https://inthergroup.nl/",
+    "pass": 3
+   },
+   {
+    "quote": "ZEEMAN – INTHER GROUP — A Total Logistics Transformation in a Running Operation CASE STUDY: ZEEMAN – INTHER GROUP",
+    "url": "https://inthergroup.com/_asset/_public/Case_studies/Inther-Zeeman-Case-Study-EN-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Zeeman – Inther Group Logistics Transformation — A comprehensive case study detailing how Inther Group transformed Zeeman's distribution center into a fully automated, scalable logistics operation while maintaining continuous da…",
+    "url": "https://manuals.plus/m/09602771767969133a857f1da874786407a63a887716158bd54f3806fb38b5d1",
+    "pass": 3
+   },
+   {
+    "quote": "Case study Inther Conveyor Equipment - vostermans.com — Inther Group provides fully automated distribution systems for warehouses all over the world. The systems they implement for their customers are impressive in scale and stand out because of the well thought-out, modular components.",
+    "url": "https://www.vostermans.com/alufoundries/resources/case-studies/inther-conveyor-equipment",
+    "pass": 3
+   },
+   {
+    "quote": "Applications at the BMW Group CASE STUDY — Through modern conveyor systems, automated small parts warehousing with agile shuttles, and ergonomically tailored order-picking stations, Inther Group has unlocked new throughput potential, ensuring timely delivery of spare parts with enhanced quality and dependability for BMW Group.",
+    "url": "https://inthergroup.com/_asset/_public/Case_studies/Inther-BMW-Case-Study-EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group Case Study: BMW Group Intralogistics Automation — Through modern conveyor systems, automated small parts warehousing with agile shuttles, and ergonomically tailored order-picking stations, Inther Group has unlocked new throughput potential, ensuring timely delivery of spare parts with enhanced quality and dependability for BMW Group.",
+    "url": "https://manuals.plus/m/329ceadd8493ee8cbd82f813288ad7d0809abbf944b496c4e42f367643f85b28",
+    "pass": 3
+   },
+   {
+    "quote": "Financial information - Inther Group — Financial data of all Inther Group companies (Chamber of Commerce & VAT numbers, bank details, etc.)",
+    "url": "https://inthergroup.com/corporate/financial-legal-information/financial-information",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group – Market Position & Workforce Comparison – 2026 — Discover Inther Group's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - Overview, News & Similar companies - ZoomInfo — System integrator Inther Group has opened a new location in San Francisco to further expand its products and solutions for internal logistics automation in the US market.",
+    "url": "https://www.zoominfo.com/c/inther-group/355668805",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group: Revenue, Competitors, Alternatives - Growjo — Inther Group top competitors are Manhattan Associates, güdTECH and HighJump and they have annual revenue of $89.2M and 266 employees.",
+    "url": "https://growjo.com/company/Inther_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - Crunchbase Company Profile & FundingInther Group International Information - RocketReachInther Group — Inther Group automates internal logistic processes by providing manual solutions, mechanized systems, or a combination of both. Inther Group International is a Transportation, Logistics, Supply Chain and Storage, Freight & Logistics Services, and Transportation company located in V",
+    "url": "https://www.crunchbase.com/organization/inther-group",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Inther Group (@IntherGroup) / Posts / X Inther Group. IntherGroup. Joined: Mar 10, 2011. 0 Posts. 0 Following. 0 Followers. Posts. Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/IntherGroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Inther Group - LinkedIn Inther Group is an international system integrator. The company automates internal logistic processes by providing manual solutions, mechanized systems, or a combination of both.",
+    "url": "https://www.linkedin.com/company/inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group | LinkedIn Inther Group is an international system integrator. The company automates internal logistic processes by providing manual solutions, mechanized systems, or a combination of both.",
+    "url": "https://na.linkedin.com/company/inther-group",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - 领英 Inther Group is an international system integrator. The company automates internal logistic processes by providing manual solutions, mechanized systems, or a combination of both.",
+    "url": "https://cn.linkedin.com/company/inther-group",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Inther Group | Venray - FacebookInther Group - FacebookInther Systems | Málaga - Facebook𝐓𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐟 𝐈𝐧𝐭𝐡𝐞𝐫 Who can tell you about the ...Inther Group - Inther Conveyor Equipment (part of Inther...We are proud to announce that Inther Group... - FacebookInther Group - Uniphar, supplier of medical supplies and a... Als Marketing & Communicatie Specialist bij Inther Group is je werk allesbehalve ee",
+    "url": "https://www.facebook.com/inthergroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - Facebook Inther Group - Facebook ... Inther Group",
+    "url": "https://www.facebook.com/pages/Inther-Group/217976441698033/",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Systems | Málaga - Facebook𝐓𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐟 𝐈𝐧𝐭𝐡𝐞𝐫 Who can tell you about the ...Inther Group - Inther Conveyor Equipment (part of Inther...We are proud to announce that Inther Group... - FacebookInther Group - Uniphar, supplier of medical supplies and a... Sep 4, 2026 · Inther Systems, Málaga. 769 likes · 3 talking about this. Inther Systems S.A. es el proveedor global de herrajes para edific",
+    "url": "https://www.facebook.com/inther.sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Inther Group - Inther Conveyor Equipment (part of Inther... Oct 5, 2020 · Inther Conveyor Equipment (part of Inther Group) has developed a unique plug & play method for their modular platform of integrated conveyor systems. Now, integrators can save a lot of time on installation and commissioning.",
+    "url": "https://www.facebook.com/inthergroup/posts/inther-conveyor-equipment-part-of-inther-group-has-developed-a-unique-plug-play-/2754502251454950/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://inthergroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrator-products/references/integrator-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/corporate/news-events/news/inther-group-enters-into-partnership-with-coolblue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/system-simulation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/integration/integration-scenarios",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/storage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/order-picking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/sorting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/packing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/conveyor-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/integrated-system-solutions/technologies/cubiscan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/corporate/about-inther-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/corporate/about-inther-group/our-drive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/corporate/about-inther-group/your-inther-team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inthergroup.com/corporate/about-inther-group/sites",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://inthergroup.com/_asset/_private/download/1048/download/A5_Inther-Company-Exhibition-Handout-EN-spread.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://inthergroup.com/_asset/_public/ICE/Club_ICE/Partner_Logos/MHM-Logo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://inductothermgroup.com/ja/companies/inductotherm-group-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/ja/our-companies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/inther-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.integralife.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan_(band)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intergroup.co.jp/index/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuals.plus/m/09602771767969133a857f1da874786407a63a887716158bd54f3806fb38b5d1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vostermans.com/alufoundries/resources/case-studies/inther-conveyor-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/inther-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/inther-group/355668805",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Inther_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IntherGroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/inther-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://na.linkedin.com/company/inther-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/inther-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/inthergroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Inther-Group/217976441698033/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/inther.sa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/inthergroup/posts/inther-conveyor-equipment-part-of-inther-group-has-developed-a-unique-plug-play-/2754502251454950/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/inther-group",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Inther Group 日本 導入",
+   "results": [
+    "https://inthergroup.com/",
+    "https://inthergroup.com/corporate",
+    "https://inductothermgroup.com/ja/companies/inductotherm-group-japan/",
+    "https://inductothermgroup.com/ja/our-companies/",
+    "https://jp.linkedin.com/company/inther-group",
+    "https://inthergroup.nl/",
+    "https://inther.es/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://inthergroup.com/",
+    "https://inthergroup.com/corporate/about-inther-group",
+    "https://www.linkedin.com/company/inther-group",
+    "https://www.integralife.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://intertekjp.com/",
+    "https://www.integralkk.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japan_(band)",
+    "https://inthergroup.com/",
+    "https://www.intergroup.co.jp/index/en",
+    "https://inthergroup.com/corporate/about-inther-group",
+    "https://inthergroup.nl/",
+    "https://jp.linkedin.com/company/inther-group",
+    "https://www.intergroup.co.jp/about/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group manufacturing customer case study",
+   "results": [
+    "https://inthergroup.com/_asset/_public/Case_studies/Inther-Zeeman-Case-Study-EN-2026.pdf",
+    "https://manuals.plus/m/09602771767969133a857f1da874786407a63a887716158bd54f3806fb38b5d1",
+    "https://www.vostermans.com/alufoundries/resources/case-studies/inther-conveyor-equipment",
+    "https://inthergroup.com/_asset/_public/Case_studies/Inther-BMW-Case-Study-EN.pdf",
+    "https://manuals.plus/m/329ceadd8493ee8cbd82f813288ad7d0809abbf944b496c4e42f367643f85b28",
+    "https://sterkinsales.nl/en/case-studies/inther-group/",
+    "https://inthergroup.nl/_asset/_public/Case_studies/Inther-Zeeman-Case-Study-NL-2026.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://www.meter.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group founded funding employees revenue",
+   "results": [
+    "https://inthergroup.com/corporate/financial-legal-information/financial-information",
+    "https://compworth.com/company/inther-group",
+    "https://www.zoominfo.com/c/inther-group/355668805",
+    "https://growjo.com/company/Inther_Group",
+    "https://www.crunchbase.com/organization/inther-group",
+    "https://rocketreach.co/inther-group-international-profile_b5c1ea39f42e0903",
+    "https://inthergroup.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Inther Group",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Inther Group",
+   "results": [
+    "https://x.com/IntherGroup",
+    "https://x.com/stolesomelimes",
+    "https://x.com/Inther_Systems",
+    "https://x.com/",
+    "https://x.com/Diamonds_InTheR",
+    "https://x.com/elephant_inTheR",
+    "https://x.com/NizNellie3/status/2119189032433299713"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Inther Group",
+   "results": [
+    "https://www.linkedin.com/company/inther-group",
+    "https://na.linkedin.com/company/inther-group",
+    "https://www.linkedin.com/company/inner-group",
+    "https://cn.linkedin.com/company/inther-group",
+    "https://nl.linkedin.com/in/martijnherder",
+    "https://nl.linkedin.com/in/inther-group",
+    "https://es.linkedin.com/company/inther"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Inther Group",
+   "results": [
+    "https://www.facebook.com/inthergroup/",
+    "https://www.facebook.com/pages/Inther-Group/217976441698033/",
+    "https://www.facebook.com/inther.sa/",
+    "https://www.facebook.com/inthergroup/posts/inther-conveyor-equipment-part-of-inther-group-has-developed-a-unique-plug-play-/2754502251454950/",
+    "https://www.facebook.com/inthergroup/posts/we-are-proud-to-announce-that-inther-group-has-opened-a-brand-new-location-in-sa/2577143182524192/",
+    "https://www.facebook.com/inthergroup/posts/uniphar-supplier-of-medical-supplies-and-a-global-partner-of-pharmaceutical-and-/2664908397081003/",
+    "https://www.facebook.com/inthergroup/videos/253827359948265/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group note 社長",
+   "results": [
+    "https://inthergroup.com/",
+    "https://inthergroup.com/corporate/about-inther-group/your-inther-team",
+    "https://www.crunchbase.com/person/martijn-herder",
+    "https://www.linkedin.com/company/inther-group",
+    "https://www.qimarox.com/inther-group/",
+    "https://note.com/im_nakayama",
+    "https://inthergroup.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inther Group X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部24頁・検索12回）"
+ }
+}

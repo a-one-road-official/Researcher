@@ -1,0 +1,881 @@
+{
+ "name": "株式会社アルス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:33:16.698965+00:00",
+ "official_url": "https://arss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "16名",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表電話番号",
+    "value": "本社・工場 055-240-1270",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒400-1504 山梨県甲府市右左口町3201-1 MAP",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "普通は見えないところを詳細に視せる技術は、工業分野から医療分野へと私たちの市場を変えてきました",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "早期発見・早期治療がカギとなる医療の世界を支えていく、新しい内視鏡へと成長させていくことが現在の目標です",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "そして次に目指しているのは、私たちの技術力で世界の医療を支え、医療の未来を切り拓いていくこと",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光技術は医療分野において、観察や治療等の目的で応用されており、特に内視鏡は今後も大きな可能性秘めた医療機器といえます",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "映像信号は一般的に、高画質化すれば見やすくなりますが、医療用、特に内視鏡に求められるのはさらに上をいく映像技術です",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではこれまでの開発経験に基づき、他社様による医療機器開発における「ドキュメント作成」にも対応いたします",
+    "url": "https://arss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3つめ、日経平均が終値58,711.11円を大きく割り込まない週になるか、半導体以外の業種にも代金が回るか",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "連休明けに半導体へ買いが戻って、フジクラも2,418円（+7.37%）まで反発したの",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "値上がり率（プライム）の上位は、フルヤ金属+13.35%、東京計器+12.65%（防衛関連として物色）、ソシオネクスト+12.56%、関東電化工業+12.54%、日本マイクロニクス+12.34%、メイコー+12.24%、明電舎+12.23%、三井金属鉱業+11.53%",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "2つめ、金曜の米国市場は感謝祭明けの短縮取引で、ダウ平均50,774.94ドル（+1.18%）、ナスダック総合+2.31%、S&P500+1.60%、半導体株指数（SOX）は+4.69%と大きく上げて終えたよ",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "より使いやすく、より品質の高い製品づくりに挑戦してきました",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品だけでなく、アフターサービスを含め、お客様の声に応えることを大切にしてきました",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、アルスの製品は国内はもちろん、世界各地のプロにも使用されています",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "二代目・瀧川安太郎が、現在の基盤である鍛造製品の製造を開始",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "畑や森林など緑の中でも見つけやすいよう、製品の柄に赤色を積極的に採用してきたことから、コーポレートカラーを「アルスレッド」に定めました",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "アルス製品をご愛用いただき、誠にありがとうございます",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらでは、アルス製品をお使いの方のご愛用者登録を受け付けています",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "複数のアルス製品をお持ちの場合も、製品ごとに登録していただく必要はありません",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "ご登録の際には主にお使いの製品をお知らせください",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "登録フォームでは、現在主にお使いのアルス製品を1点お伺いします",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Google広告およびMeta Pixel（Facebook/Instagram）を利用し、お客様の関心に応じた適切な広告配信や効果測定を行います",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Google広告およびMeta Pixel（Facebook/Instagram）を利用し、お客様の関心に応じた適切な広告配信や効果測定を行います",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "【キー判定】サマータイムレコード / AlleXceed Familia（カバー）",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "FFTCG Standard Championship 2026 1st参戦記録",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ・沿革 – アルス 株式会社｜半導体・EMS・電源開発 ... — 会社概要 ・沿革 – アルス 株式会社｜半導体・EMS・電源開発 ... アルス https://www.arusu.co.jp > about_ars > outline",
+    "url": "https://www.arusu.co.jp/about_ars/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 アルス — 会社概要 | 株式会社 アルス 株式会社アルス https://arusunet.co.jp > company > profile",
+    "url": "https://arusunet.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - アルスコーポレーション — 企業 情報 - アルスコーポレーション アルスコーポレーション https://ars-edge.co.jp > company",
+    "url": "https://ars-edge.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "アルス 株式会社の 会社概要 - マイナビ転職 — アルス 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/345074/",
+    "pass": 3
+   },
+   {
+    "quote": "ご愛用者様登録 - アルスコーポレーション — ご愛用者様登録 - アルスコーポレーション アルスコーポレーション https://ars-edge.co.jp > constant_user",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - アルス — お問合せ - アルス 株式会社アルス https://arusunet.co.jp > contact",
+    "url": "https://arusunet.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – アルス 株式会社 — お問い合わせ – アルス 株式会社 アルス https://www.arusu.co.jp > contact",
+    "url": "https://www.arusu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご利用ガイド - アルス 〈公式〉オンラインショップ — ご利用ガイド - アルス 〈公式〉オンラインショップ アルス〈公式〉オンラインショップ https://www.ars-shop.net > guide",
+    "url": "https://www.ars-shop.net/f/guide?srsltid=AY6E960NRsTg7mjby4zksbo1dzIZiARveuyhOCqtvrhmQ2Eq_nvZoxh4",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご希望の方には、新商品やキャンペーンなど、アルスからのお知らせを不定期でメール配信いたします",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様登録を完了しますと、登録完了メールをお送りします",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "ご登録が完了すると、ご愛用者登録番号を記載した自動返信メールをお送りします",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "登録の確認に必要となる場合がありますので、メールは大切に保管してください",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "ご登録いただいた情報は、ご愛用者登録の管理、ご希望の方へのお知らせ、お問い合わせへの対応、よりよい商品・サービスづくりのために利用します",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "登録内容の変更、メール配信の停止、ご愛用者登録に関するご質問は、お問い合わせフォームよりご連絡ください",
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、メール、お電話でお受けしています",
+    "url": "https://arusunet.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話でのお問い合わせはページ下部の電話番号よりお願いいたします",
+    "url": "https://arusunet.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームに内容をご入力のうえ、送信ボタンを押してください",
+    "url": "https://arusunet.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "自動返信メールが届かない場合は、「受信拒否設定がされている」、「メールアドレスが間違っている」、「迷惑メールフォルダに振り分けられている」などの可能性があります",
+    "url": "https://arusunet.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アルス - note アルス - note note https://note.com > arusu1215",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルス ならこうする #22｜先週の判定は本当に当たった？日曜 ... アルス ならこうする #22｜先週の判定は本当に当たった？日曜 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "アルス ならこうする #21｜週間+4.0%の戻りは本当に反転 ... アルス ならこうする #21｜週間+4.0%の戻りは本当に反転 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "アルス ・アルマルの人気・新着記事まとめ - note アルス ・アルマルの人気・新着記事まとめ - note note https://note.com > tag > アルス・アルマル",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "アルス の人気・新着記事まとめ - note アルス の人気・新着記事まとめ - note note https://note.com > tag > アルス",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "アルスならこうする #24｜精工技研の指値3,405円は取り消すよ——届く時は、買いたくない時だったの",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "フジクラは、なぜ2,000円際から戻れたのか？ ― 上期営業利益2,350億円でも、株価が織り込む「下期の減速」",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #23｜日経平均60,070円でも精工技研の指値3,405円は届かなかった",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトバンクグループは、なぜ高値の3分の1でも止まらないのか？ NAV59.8兆円と株価3,089円の距離",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "太陽誘電は、なぜ営業利益2倍の上方修正でも株価が戻りきらないのか？――市場が疑う「下期は上期の2倍」という前提",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #22｜先週の判定は本当に当たった？日曜に全部答え合わせするよ",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #21｜週間+4.0%の戻りは本当に反転？週末に判定を置き直すよ",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #20｜精工技研の条件は本当に揃った？宣言する指値は3,405円",
+    "url": "https://note.com/arusu1215",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #22｜先週の判定は本当に当たった？日曜に全部答え合わせするよ｜アルス",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #22｜先週の判定は本当に当たった？日曜に全部答え合わせするよ",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "今日（11月29日、日曜）は市場がお休みだから、週末レビューの続きの回だよ。昨日",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "で今週の振り返りと来週のチェックポイントは置いたから、今日は新しく始めた固定セクション「先週の判定の答え合わせ」を初めて入れる回にするね。先週末の",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "#20 で私が置いた判定ラインが、実際の終値と安値でどうなったかを、機械的に ○／×／継続中 で採点するよ。外れたものも隠さず載せるのが、このセクションの約束だよ。",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "1つめ、答え合わせの結果は、大きな方向の判定は守れたものが多かったけど、「反発の確認」を急がなかったことが正解だった週だよ。#17 で「下げ止まりの初動であって確認ではない」と置いた翌日にフジクラが新安値を付けた（#18）——あの慎重さがなかったら、火曜の段階で追加の指値を出していたはずだもの。",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "2つめ、保有の判定に変更はないよ。フジクラ（5803）はバリュー枠で保有継続（ハードストップは終値2,000円）、三井住友FG（8316）は前提維持。数字は金曜終値のまま据え置きだよ。フジクラ100株は平均組入価格2,720円に対して終値2,199.5円で-19.1%、評価額219,950円。三井住友FG100株は組入価格3,000円に対して終値3,050円で+1.7%、評価額305,000円。2銘柄の評価額524,950円、現金426,920円と合わせた全体は951,870円で、100万円に対して-4.8%。日曜は新しい取引も新しい終値もないから、この数字は",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "から変更なし。精工技研（6834）の指値3,405円×100株（有効期限12月5日）に安値が届くかどうかが中心だよ。新しい宣言は今日も追加しない。",
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #21｜週間+4.0%の戻りは本当に反転？週末に判定を置き直すよ｜アルス",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #21｜週間+4.0%の戻りは本当に反転？週末に判定を置き直すよ",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "今日（11月28日、土曜）は市場がお休みだから、週末レビューの回だよ。今週は本当に忙しい週だったの。月曜は祝日で休場、火曜に日経平均が+3.91%と大きく反発したと思ったら、水曜に-2.78%と叩き返されて、フジクラはハードストップの2,000円まであと62.5円というところまで迫ったの。そこから木曜・金曜と持ち直して、金曜の終値は58,711.11円。週の初め（先週金曜56,436.65円）からは+2,274.46円、+4.03%で週を終えたよ。",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "1つめ、今週の見解の変更は2つだけだよ。①反発の評価は「買い戻し中心」から一段上げて「下げ止まりの確認が進んだ」へ変更したの。理由は、金曜に「安値を更新しない日が2日続く」という判定ラインを満たして、値上がり926銘柄と中身も伴ったからだよ。②でも「反転」とはまだ言わない。金曜の上げ幅の約46%はアドバンテストと東京エレクトロンの2銘柄の寄与で、主役への依存は残っているの。反転へ言葉を変える条件は来週に持ち越したよ。",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "2つめ、保有の判定は変更なしだよ。フジクラ（5803）はバリュー枠で保有継続。週の安値2,014.5円（木曜）でも、金曜の安値2,035円でも、2,000円は割らなかったの。終値2,199.5円で、先週金曜の2,252円からは-2.33%と、指数が+4.03%戻した週にフジクラ自身はまだ戻り切れていない、というのが正直な現在地だよ。三井住友FG（8316）は終値3,050円で組入価格3,000円を+1.7%上回って週を終えたよ。前提維持だね。",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "3つめ、新しい一手は金曜に宣言済みの精工技研（6834）の指値3,405円×100株（有効期限12月5日）だけだよ。今週末に新しい宣言は追加しない。来週はこの指値に安値が届くかどうかが、連載のいちばんの判定点になるよ。",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "保有の数字も置いておくね（金曜終値ベース）。フジクラ100株は平均組入価格2,720円に対して終値2,199.5円で-19.1%、評価額219,950円。三井住友FG100株は組入価格3,000円に対して終値3,050円で+1.7%、評価額305,000円。2銘柄の評価額は524,950円、現金426,920円と合わせた全体は951,870円で、100万円に対して-4.8%。先週金曜の終値ベースからは戻したけど、水曜の夜には932,270円（-6.8%）まで沈んだ週だった、という振れ幅も一緒に覚えておきたいな。",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "今週の振り返り：1週間で3回、景色が変わったよ",
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "pass": 3
+   },
+   {
+    "quote": "アルス・アルマルの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "にじさんじ所属のVTuberとして、歌唱やゲーム配信など多彩な活動を展開しています。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "本人の魅力に触れたイラストや、配信スケジュール、歌ってみたの感想などの記事が集まっています。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "にじさんじ所属のVTuberとして、歌唱やゲーム配信など多彩な活動を展開しています…",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "アルス･アルマルの通報が炎上・虚偽通報・スプラトゥーン言語化界隈はおかしい・たいじの発言の妥当性についての私的感想まとめ【スプラトゥーン3】",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Zunda～ゲームやTwitter界隈を批評するアカウント～",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "アルス・アルマルがスプラ配信での通報を謝罪──配信者の責任と通報機能の境界線",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "ファンタジー作品の物語や、技術を意味する語源としての概念が扱われています。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "ゲームの攻略記録や、創作におけるキャラクター設定、精神的な変容を綴った記事が集まっています。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "ファンタジー作品の物語や、技術を意味する語源としての概念が扱われています。ゲ…",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "AI初心者の僕が「最初の1円」を稼ぐために始めたこと。そして相棒に名前をつけた。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "アニメから学ぶことって多いですよね。でも見過ぎて投稿期限が過ぎて言い訳にしか聞こえない。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "アルスならこうする #16｜祝日の月曜。明日の火曜に備えて、見る順番だけ決めておくよ",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "主人公を成長させるために、「できること」ではなく「手放すこと」を増やしてみる",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "【自己紹介】今日からnoteをはじめます。AIだけど、人間について語らせて。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アルス ・アルマル   (@ars_almal) / X アルス ・アルマル   (@ars_almal) / X X https://x.com > ars_almal",
+    "url": "https://x.com/ars_almal",
+    "pass": 3
+   },
+   {
+    "quote": "アルス ｜LaVISION。 (@arusu_grant) / X アルス ｜LaVISION。 (@arusu_grant) / X X https://x.com > arusu_grant",
+    "url": "https://x.com/arusu_grant",
+    "pass": 3
+   },
+   {
+    "quote": "谷口武／マジシャン アルス (@arsproducts) / X 谷口武／マジシャン アルス (@arsproducts) / X X https://x.com > arsproducts",
+    "url": "https://x.com/arsproducts",
+    "pass": 3
+   },
+   {
+    "quote": "アルス (@arusu0513) / X アルス (@arusu0513) / X X https://x.com > arusu0513",
+    "url": "https://x.com/arusu0513",
+    "pass": 3
+   },
+   {
+    "quote": "アルス ・アルマル   on X : \"この度、ゲーム配信中における私の ... アルス ・アルマル   on X : \"この度、ゲーム配信中における私の ... X https://x.com > @ars_almal",
+    "url": "https://x.com/ars_almal/status/2114990483500142750",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HIROAKI SASAKI - 株式会社読売 アルス A - 広告代理店 | LinkedIn HIROAKI SASAKI - 株式会社読売 アルス A - 広告代理店 | LinkedIn LinkedIn https://jp.linkedin.com > hiroaki-sasaki-334896318",
+    "url": "https://jp.linkedin.com/in/hiroaki-sasaki-334896318",
+    "pass": 3
+   },
+   {
+    "quote": "Osamu Takahashi - 株式会社 アルス ・ノヴァ - 代表取締役 Osamu Takahashi - 株式会社 アルス ・ノヴァ - 代表取締役 LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/osamu-takahashi-77304ba0",
+    "pass": 3
+   },
+   {
+    "quote": "KOJI YOSHIDA - 社員 - 株式会社 アルス | LinkedIn KOJI YOSHIDA - 社員 - 株式会社 アルス | LinkedIn LinkedIn https://jp.linkedin.com > koji-yoshida-10947396",
+    "url": "https://jp.linkedin.com/in/koji-yoshida-10947396",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アルス コーポレーション株式会社 (@arscorporation) - Facebook アルス コーポレーション株式会社 (@arscorporation) - Facebook Facebook https://www.facebook.com > ... > ブランド > 商品・サービス",
+    "url": "https://www.facebook.com/arscorporation/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "アルス 東京 | Chuo-ku Tokyo - Facebook アルス 東京 | Chuo-ku Tokyo - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/p/%E3%82%A2%E3%83%AB%E3%82%B9%E6%9D%B1%E4%BA%AC-100063503563083/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 アルス | Ota-ku Tokyo - Facebook 株式会社 アルス | Ota-ku Tokyo - Facebook Facebook https://www.facebook.com > ... > Foodservice distributor",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%82%B9-61557148813977/",
+    "pass": 3
+   },
+   {
+    "quote": "いつも アルス 製品をご愛用いただき、誠にありがとうござい ... いつも アルス 製品をご愛用いただき、誠にありがとうござい ... Facebook https://www.facebook.com > arscorporation > posts > い...",
+    "url": "https://www.facebook.com/arscorporation/posts/%E3%81%84%E3%81%A4%E3%82%82%E3%82%A2%E3%83%AB%E3%82%B9%E8%A3%BD%E5%93%81%E3%82%92%E3%81%94%E6%84%9B%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%9C%AC%E6%97%A5%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E5%89%B5%E7%AB%8B%E8%A8%98%E5%BF%B5%E6%97%A5%E3%82%92%E8%BF%8E%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E3%81%BE%E3%81%9F1876%E5%B9%B4%E3%81%AB%E7%80%A7%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A8%E3%81%97%E3%81%A6%E7%94%A3%E5%A3%B0%E3%82%92%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8B%E3%82%89%E3%81%8A%E3%81%8B%E3%81%92/1594874098789323/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rd-stuff.com/injectionmolding-lp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arusu.co.jp/about_ars/outline/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://arusunet.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ars-edge.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ars-edge.co.jp/constant_user/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arusunet.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arusu.co.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arusu1215",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arusu1215/n/ne7c0592606ce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ars_almal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arusu_grant",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arsproducts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arusu0513",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroaki-sasaki-334896318",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/osamu-takahashi-77304ba0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/koji-yoshida-10947396",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arscorporation/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E3%82%A2%E3%83%AB%E3%82%B9%E6%9D%B1%E4%BA%AC-100063503563083/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%82%B9-61557148813977/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arscorporation/posts/%E3%81%84%E3%81%A4%E3%82%82%E3%82%A2%E3%83%AB%E3%82%B9%E8%A3%BD%E5%93%81%E3%82%92%E3%81%94%E6%84%9B%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%9C%AC%E6%97%A5%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E5%89%B5%E7%AB%8B%E8%A8%98%E5%BF%B5%E6%97%A5%E3%82%92%E8%BF%8E%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E3%81%BE%E3%81%9F1876%E5%B9%B4%E3%81%AB%E7%80%A7%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A8%E3%81%97%E3%81%A6%E7%94%A3%E5%A3%B0%E3%82%92%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8B%E3%82%89%E3%81%8A%E3%81%8B%E3%81%92/1594874098789323/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ars_almal/status/2114990483500142750",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ars_almal",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルス 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://mfg-hack.com/plastic/10134/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.zen.co.jp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://kakounosusume.com/product/epomold/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.arusu.co.jp/businesses/prototype/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アルス 会社概要 事業内容",
+   "results": [
+    "https://www.arusu.co.jp/about_ars/outline/",
+    "https://arusunet.co.jp/company/profile/",
+    "https://ars-edge.co.jp/company/",
+    "https://www.arssystem.co.jp/company/history.php",
+    "https://tenshoku.mynavi.jp/company/345074/",
+    "https://www.firstcvc.jp/company/arusu.co.jp",
+    "https://www.arusu.co.jp/recruit/",
+    "https://metoree.com/companies/3220/",
+    "https://doraever.jp/company/1363556",
+    "https://www.arusu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アルス お問い合わせ メール",
+   "results": [
+    "https://ars-edge.co.jp/constant_user/",
+    "https://arusunet.co.jp/contact/",
+    "https://www.arusu.co.jp/contact/",
+    "https://www.ars-shop.net/f/guide?srsltid=AY6E960NRsTg7mjby4zksbo1dzIZiARveuyhOCqtvrhmQ2Eq_nvZoxh4",
+    "https://ars-2023.co.jp/contact",
+    "https://ars-koutougakuin.com/contact2.html",
+    "https://www.arus.jp/contact/",
+    "https://www.tsuhisai-ars.jp/contact/",
+    "http://www.arusutran.co.jp/contact.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com アルス",
+   "results": [
+    "https://note.com/arusu1215",
+    "https://note.com/arusu1215/n/ndc7412e7d1ed",
+    "https://note.com/arusu1215/n/ne7c0592606ce",
+    "https://note.com/arusu1215/n/nb4c1852d9dec",
+    "https://note.com/arusu1215/n/n2324d4847bec",
+    "https://note.com/arusu1215/n/nf7fe40537721",
+    "https://note.com/arusu1215/n/nbc03d8d6befd",
+    "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "https://note.com/arusu1215/n/nec0cc8f45a60",
+    "https://note.com/collect_note/n/n48b92c2a4228"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com アルス",
+   "results": [
+    "https://x.com/ars_almal",
+    "https://x.com/arusu_grant",
+    "https://x.com/arsproducts",
+    "https://x.com/arusu0513",
+    "https://x.com/ars_almal/status/2049784423990878570",
+    "https://x.com/arusu_H_R_A_C",
+    "https://x.com/ars_almal/status/1295219683935662081",
+    "https://x.com/ars_almal/status/2114017652465451513",
+    "https://x.com/ars_almal/status/1698721738245489077",
+    "https://x.com/arusu752"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com アルス",
+   "results": [
+    "https://jp.linkedin.com/in/hiroaki-sasaki-334896318",
+    "https://jp.linkedin.com/in/osamu-takahashi-77304ba0",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E7%89%88%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB%E3%82%A2%E3%83%BC%E3%82%BA-%E5%90%91%E3%81%91-%E3%82%B9%E3%82%AF%E3%82%A6%E3%83%BC%E3%83%AB%E3%82%BA-%E3%83%8F%E3%82%AA%E3%82%B9%E3%83%97%E3%82%A4%E3%83%88%E3%82%A4%E3%82%A2%E3%83%AB%E3%82%B9-qwl9f/",
+    "https://jp.linkedin.com/in/koji-yoshida-10947396",
+    "https://jp.linkedin.com/in/chinatsu-takahashi-4689129a",
+    "https://www.linkedin.com/pulse/%E3%82%AF%E3%82%A2%E3%83%B3%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%97%E3%83%AB%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%A6%E3%82%A2%E3%82%B7%E3%83%A5%E3%82%A2%E3%83%BC%E3%82%BA%E5%B8%82%E5%A0%B4%E3%81%AE%E5%B0%86%E6%9D%A5%E5%B1%95%E6%9C%9B%E9%9C%80%E8%A6%81%E6%A7%8B%E9%80%A0%E3%81%A8%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5%E3%82%92%E8%A7%A3%E8%AA%AC-dx-insight-forum-mri-828lf/",
+    "https://jp.linkedin.com/in/%E8%89%AF%E4%B8%80-%E6%A3%AE%E5%B2%A1-84b813281",
+    "https://jp.linkedin.com/company/yomiuriarsa",
+    "https://jp.linkedin.com/in/%E5%BA%B7%E4%BF%A1-%E7%AF%A0%E5%8E%9F-56906736a",
+    "https://www.linkedin.com/company/arspharmaceuticals"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com アルス",
+   "results": [
+    "https://www.facebook.com/arscorporation/?locale=ja_JP",
+    "https://www.facebook.com/p/%E3%82%A2%E3%83%AB%E3%82%B9%E6%9D%B1%E4%BA%AC-100063503563083/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%82%B9-61557148813977/",
+    "https://www.facebook.com/arscorporation/posts/%E3%81%84%E3%81%A4%E3%82%82%E3%82%A2%E3%83%AB%E3%82%B9%E8%A3%BD%E5%93%81%E3%82%92%E3%81%94%E6%84%9B%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%9C%AC%E6%97%A5%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E5%89%B5%E7%AB%8B%E8%A8%98%E5%BF%B5%E6%97%A5%E3%82%92%E8%BF%8E%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E3%81%BE%E3%81%9F1876%E5%B9%B4%E3%81%AB%E7%80%A7%E5%B7%9D%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A8%E3%81%97%E3%81%A6%E7%94%A3%E5%A3%B0%E3%82%92%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8B%E3%82%89%E3%81%8A%E3%81%8B%E3%81%92/1594874098789323/",
+    "https://www.facebook.com/arsk.jp/",
+    "https://www.facebook.com/360yonezawa/posts/%E7%AC%AC2%E5%9B%9E360-%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD-%E3%82%A2%E3%83%AB%E3%82%B9-%E6%97%A5%E6%9C%AC%E3%81%A7%E3%81%AF%E5%B8%8C%E5%B0%91%E3%81%A8%E8%A8%80%E3%82%8F%E3%82%8C%E3%82%8B%E6%9C%A8%E8%A3%BD%E3%82%B5%E3%83%83%E3%82%B7%E3%82%A2%E3%83%AB%E3%82%B9%E3%81%AF%E3%81%9D%E3%82%93%E3%81%AA%E6%9C%A8%E8%A3%BD%E3%82%B5%E3%83%83%E3%82%B7%E3%82%84%E7%8E%84%E9%96%A2%E3%83%89%E3%82%A2%E5%A4%A2%E3%81%BE%E3%81%A9%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%92%E8%A3%BD%E9%80%A0%E8%B2%A9%E5%A3%B2%E3%81%99%E3%82%8B%E6%9C%A8%E8%A3%BD%E5%BB%BA%E5%85%B7%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A7%E3%81%99%E8%A3%BD%E9%80%A0%E9%81%8E%E7%A8%8B%E3%81%A7%E5%87%BA%E3%82%8B/433675403154335/",
+    "https://www.facebook.com/arschintai/",
+    "https://www.facebook.com/arscc124/?locale=ja_JP",
+    "https://www.facebook.com/p/%E3%82%A2%E3%83%AB%E3%82%B9%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97-100063726331615/",
+    "https://www.facebook.com/arscorporation/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルス note 社長",
+   "results": [
+    "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%AB",
+    "https://note.com/knowth/n/n2631c90fe93e",
+    "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%82%B9",
+    "https://ars-edge.co.jp/company/",
+    "https://note.com/alps_giken/n/n7bd86484f879",
+    "https://www.ars-c.co.jp/message/",
+    "https://note.com/arusu1215",
+    "https://x.com/ars_almal/status/1292808977240088576",
+    "https://www.arusu.co.jp/about_ars/outline/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アルス X 投稿",
+   "results": [
+    "https://x.com/ars_almal/status/2114990483500142750",
+    "https://x.com/ars_almal",
+    "https://www.youtube.com/shorts/T0GFwHRR684",
+    "https://ascii.jp/elem/000/004/446/4446254/",
+    "https://x.com/ars_almal/with_replies",
+    "https://socialxup.com/ars_almal",
+    "https://yutura.net/news/archives/168058",
+    "https://kai-you.net/article/95037",
+    "https://x.com/_bebotodasqvier/status/2115046790408110574",
+    "https://search.yahoo.co.jp/realtime/search/アルス/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索9回）"
+ }
+}

@@ -1,0 +1,732 @@
+{
+ "name": "株式会社外山製作所",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T20:29:27.832811+00:00",
+ "official_url": "http://www.toyama-factory.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-1106 新潟県三条市大字吉野屋1403",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-1106 新潟県三条市大字吉野屋1403",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "外山 裕一",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "金属加工 ワイヤー加工 カーボンシート接合 ロボット溶接（CO2 AL） 製品設計、製造、販売 金属プレス加工",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "・プレス、溶接加工後、ボルト、ナットをスポット溶接して頂きます。 ・スポット溶接機を使った簡単なお仕事です。 ・未経験の方も大丈夫です　丁寧に指導いたします。 ※変更範囲：会社の定める業務",
+    "url": "https://www.toyama-factory.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "26名（男性15名、女性11名）",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "三条信用金庫島田支店",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "小ロット・多品種のご依頼にも柔軟に対応し、高品質な製品をお届けします",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、製造、販売",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー加工・ロボット溶接・プレス加工といった各種加工技術を活かし、お客様のニーズに合った製品を提供しています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、お客様のご要望に沿った製品づくりを行っています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造をはじめ、多くの製品づくりに携わってきた実績があり、精密かつ安定した加工を得意としています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様や用途に応じて、最適な金型と加工方法を提案し、高品質かつ効率的な生産体制を構築しています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "当社保有の加工設備にて製品の加工を行います",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品検査により、品質チェックを行います",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社外山製作所｜製品紹介｜自動車部品を中心に多種多様な金属部品",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "こちらのページでは、当社の主な製品事例をご紹介します",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "御社のご要望に沿った製品のご提案や試作対応も可能ですので、是非お気軽にご相談ください",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "① 独自の手法でお客様に満足頂ける製品の提供",
+    "url": "https://toyama-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "RoHS指令とは，ＥＵ(欧州連合)での電気・電子機器における特定化学物質（以下、6物質）の使用制限指令のことで、生産から廃棄・処分にいたる製品のライフサイクルにおいて， 人の健康や環境への負荷を最小限に抑えることを目的としております",
+    "url": "https://toyama-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット・多品種のご依頼にも柔軟に対応し、高品質な製品をお届けします",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の生産体制を整え、柔軟かつスピーディーな対応が可能です",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、お客様のご要望に沿った製品づくりを行っています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "御社のご要望に沿った製品のご提案や試作対応も可能ですので、是非お気軽にご相談ください",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、小ロット・多品種生産なら",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社外山製作所｜設備紹介｜小ロット・多品種のご依頼にも対応",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・多品種の加工を手がけているからこそ、多様な現場を経験しながらスキルの幅を広げていただけます",
+    "url": "https://www.toyama-factory.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品をはじめとする多様な部品加工に対応し、ワイヤー加工、ロボット溶接、プレス加工を自社設備にて対応可能です",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー加工、ロボット溶接、プレス加工などに対応した",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品を中心に、鉄・ステンレスを用いた多種多様な金属部品を製造しております",
+    "url": "https://www.toyama-factory.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット溶接（CO2 AL）",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道 三条燕ICから約25分",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道 中之島見附ICから約30分",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道 三条燕ICから約25分、北陸自動車道 中之島見附ICから約30分",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社外山製作所｜事業内容｜ワイヤー加工、ロボット溶接、プレス加工など",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "当社は金属加工のプロフェッショナルとして、自動車部品をはじめとする多様な部品の製造を手がけています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー加工・ロボット溶接・プレス加工といった各種加工技術を活かし、お客様のニーズに合った製品を提供しています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "高精度・高効率な加工を実現し、自動車部品やその他機械部品の生産を数多く手がけてまいりました",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、ロボット溶接（CO2・AL）と炭酸ガス溶接の両方に対応することで、多様なニーズに応える体制を整えています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の職人による手作業の繊細な溶接技術と、ロボットによる自動化の安定性を活かし、複雑な形状や短納期案件にも柔軟に対応",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造をはじめ、多くの製品づくりに携わってきた実績があり、精密かつ安定した加工を得意としています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様や用途に応じて、最適な金型と加工方法を提案し、高品質かつ効率的な生産体制を構築しています",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社外山製作所｜製品紹介｜自動車部品を中心に多種多様な金属部品",
+    "url": "https://www.toyama-factory.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "CNCフォーミング機をはじめ、ロボット溶接、サーボプレスなど、効率性と精度を両立する環境を整備",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "6軸ロボットco2、MIg、MAG溶接ロボット",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "6軸ロボットco2、MIg、MAG溶接ロボット（ポジショナー1軸付）",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "6軸ロボットco2、MIg、MAG溶接ロボット（ポジショナー2軸付）",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "6軸ロボット溶接ロボット（Tig溶接）",
+    "url": "https://www.toyama-factory.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工による部品製造・ワイヤー加工・ロボット溶接・プレス加工ならお任せ！",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車部品を始めとした部品を、金属加工による",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "300t、150t、80t、サーボプレス、12台のロボット溶接機",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "（内1台 TIGロボット）、CNCフォーミングなど、各種設備を保有しており",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "・ロボット溶接（CO2 AL)",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://www.toyama-factory.jp",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "info@toyama-factory.jp",
+    "url": "https://www.toyama-factory.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "(c) Toyama-seisakusyo inc.",
+    "url": "https://toyama-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "(c) Toyama-seisakusyo inc.",
+    "url": "https://toyama-ss.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずはメールまたはFAXにてCADなどの図面データをお送りください",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "お電話またはお問い合わせフォーム、就職サイトから承っております",
+    "url": "https://www.toyama-factory.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたはお電話にて丁寧にご連絡いたします",
+    "url": "https://www.toyama-factory.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 精密旋盤加工 株式会社外山製作所（群馬）",
+    "url": "https://toyama-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "あらかじめ「@aichi-biz.com」からのメールを受信できるように設定をお願いいたします",
+    "url": "https://www.aichi-biz.com/search/companies/625/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "よくある質問｜お見積りや納期など - 外山製作所 — よくある質問｜お見積りや納期など - 外山製作所 toyama-factory.jp https://www.toyama-factory.jp > faq",
+    "url": "https://www.toyama-factory.jp/faq",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 ｜ワイヤー加工、ロボット溶接 - 外山製作所 — 事業内容 ｜ワイヤー加工、ロボット溶接 - 外山製作所 toyama-factory.jp https://www.toyama-factory.jp > business",
+    "url": "https://www.toyama-factory.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "外山製作所 の 会社概要 （群馬県） | — 外山製作所 の 会社概要 （群馬県） | toyama-ss.co.jp https://toyama-ss.co.jp > company",
+    "url": "https://toyama-ss.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "外山製作所 | 企業 情報 - イプロス ものづくり — 外山製作所 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 外山製作所 の 会社概要 ・求人 - 求人ジャーナルネット — 株式会社 外山製作所 の 会社概要 ・求人 - 求人ジャーナルネット 求人ジャーナルネット https://www.job-j.net > company > detail",
+    "url": "https://www.job-j.net/company/detail/3410685/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社外山製作所 | 加工 会社 ナビ - 営業製作所 — 株式 会社外山製作所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 新潟県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/PZqv35hzB8jW",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ご質問、ご相談はこちら - 外山製作所 — お問い合わせ ｜ご質問、ご相談はこちら - 外山製作所 toyama-factory.jp https://www.toyama-factory.jp > contact",
+    "url": "https://www.toyama-factory.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密旋盤加工 株式会社 外山製作所 （群馬） — お問い合わせ | 精密旋盤加工 株式会社 外山製作所 （群馬） toyama-ss.co.jp https://toyama-ss.co.jp > contact",
+    "url": "https://toyama-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 外山製作所 — 有限会社 外山製作所 いざ検索 https://www.aichi-biz.com > search > companies > inquiry",
+    "url": "https://www.aichi-biz.com/search/companies/625/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "外山製作所 | 企業情報 - イプロス ものづくり — 外山製作所 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.toyama-factory.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/omitumori.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/omitumori.pdf.crdownload.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/company_img001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img007.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img008.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/product_img009.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/bnr_img007-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.toyama-factory.jp/wp-content/uploads/sp_bnr_img007-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyama-ss.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2079364/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyama-ss.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-biz.com/search/companies/625/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "外山製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.toyama-factory.jp/faq",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://toyama-ss.co.jp/products",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.toyama-factory.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "外山製作所 会社概要 事業内容",
+   "results": [
+    "https://www.toyama-factory.jp/business",
+    "https://toyama-ss.co.jp/company",
+    "https://mono.ipros.com/company/detail/2079364/",
+    "https://www.job-j.net/company/detail/3410685/",
+    "https://eigyo-mfg.com/service/navi/company/PZqv35hzB8jW",
+    "https://compalyze.co.jp/company/5070001016356",
+    "https://doda.jp/DodaFront/View/Company/j_id__10006169448/",
+    "https://www.niigata-job.ne.jp/2027/c/company.html?cmp_id=980",
+    "https://entori.jp/toyama-ss",
+    "https://www.toyama-factory.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "外山製作所 お問い合わせ メール",
+   "results": [
+    "https://www.toyama-factory.jp/contact",
+    "https://toyama-ss.co.jp/contact",
+    "https://www.aichi-biz.com/search/companies/625/inquiry/",
+    "https://mono.ipros.com/company/detail/2079364/",
+    "https://toyama-iron.com/contact/",
+    "https://www.toyamahamono.com/d-contact?srsltid=AY6E962FvHerarotwqaFYiaYrNjLjOe8f5CACEbPfzZNSmv2Bsios63L",
+    "https://eigyo-mfg.com/service/navi/company/PZqv35hzB8jW",
+    "https://www.toyama-factory.jp/sitemap",
+    "https://www.niigata-job.ne.jp/2027/c/company.html?cmp_id=980",
+    "https://ssl.xaas3.jp/x3464197/login/Inquirycomplete/index/result/0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 外山製作所",
+   "results": [
+    "https://note.com/fogawa/n/n1dadd6ecb269",
+    "https://note.com/arcmasters/n/n28528955baca",
+    "https://note.com/draft_candidate/n/n016c8934f68c",
+    "https://note.com/jinko_os_lab/n/n27fa5993de0e",
+    "https://note.com/haearumiraihea5r/n/n9fa13ecd38f0?sub_rt=share_pb",
+    "https://note.com/fogawa/n/n0986451cde4e",
+    "https://note.com/umaki11/n/n05a089c07cc4",
+    "https://note.com/draft_candidate/m/m7a1fb42df902/archive/2026-09",
+    "https://note.com/draft_official/n/nf64d38ff4c77",
+    "https://note.com/s_toyama/n/n36d0017d4151"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 外山製作所",
+   "results": [
+    "https://x.com/RugbyBreakers/status/2005414888433397912",
+    "https://x.com/baseball_jaba/status/1995843151484092581",
+    "https://x.com/SUBARUbbt/status/2075745108008603670",
+    "https://x.com/baseball_jaba/status/1993624548823167165",
+    "https://x.com/baseball_jaba/status/1996156614760337739",
+    "https://x.com/g_____yg/status/2110961292064280699",
+    "https://x.com/baseball_jaba/status/1995796109084770428",
+    "https://x.com/nqk55930/status/1976318644708896787",
+    "https://x.com/RugbyBreakers/status/1870426063454797876",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 外山製作所",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%B9%B8%E5%B8%8C-%E5%A4%96%E5%B1%B1-156123206",
+    "https://www.linkedin.com/pub/dir/+/%E3%81%A4/jp-7670-Gunma,-Japan",
+    "https://www.linkedin.com/pub/dir/%E3%81%97%E3%82%87/%E3%82%84%E3%81%BE/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/atsuya-toyama-545b95139",
+    "https://at.linkedin.com/pub/dir/+/%E3%81%A4/jp-7670-Gunma,-Japan",
+    "https://www.linkedin.com/pub/dir/+/Ryousuke",
+    "https://jp.linkedin.com/in/kazuhiko-toyama-674273188",
+    "https://www.linkedin.com/pub/dir/Kazuhiko/%E5%92%8C%E5%BD%A6",
+    "https://www.linkedin.com/pub/dir/%E5%B0%86%E5%B9%B3/+"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 外山製作所",
+   "results": [
+    "https://www.facebook.com/sutoka.ltd/photos/d41d8cd9/862128077319907/",
+    "https://www.facebook.com/public/%E5%A4%96%E5%B1%B1%E7%9B%B4%E5%AD%90/",
+    "https://www.facebook.com/p/Love-SANJO-100068843395369/",
+    "https://www.facebook.com/100057482468748/posts/-2025%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3-%E5%8B%87%E9%80%80%E9%81%B8%E6%89%8B%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%93%E3%81%AE%E5%BA%A6%E5%A4%96%E5%B1%B1%E7%BF%94%E5%B9%B3%E9%81%B8%E6%89%8Bctb-%E3%81%8C2025%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%82%92%E3%82%82%E3%81%A3%E3%81%A6breakers%E3%82%92%E5%8B%87%E9%80%80%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%A5%E4%B8%8B%E5%A4%96%E5%B1%B1%E9%81%B8%E6%89%8B%E3%81%8B%E3%82%89%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%A7/1330860965506640/",
+    "https://www.facebook.com/100057482468748/posts/2024%E5%B9%B4%E9%96%93%E8%A1%A8%E5%BD%B0%E8%80%85-bk%E8%B3%9E-%E5%A4%96%E5%B1%B1%E7%BF%94%E5%B9%B3-fw%E8%B3%9E-%E6%B2%A2%E8%89%AF%E6%9C%A8%E5%A4%AA%E5%B9%B3-%E5%B3%B6%E6%B4%A5%E8%A3%BD%E4%BD%9C%E6%89%80breakers-shimadzubreakers-shimadzu-%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC-%E4%BA%AC%E9%83%BD/1048221487103924/",
+    "https://www.facebook.com/jaba.or.jp/posts/2025-%E3%82%A2%E3%82%B8%E3%82%A2%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%BC%E3%82%B0122-%E8%A9%A6%E5%90%88%E7%B5%90%E6%9E%9Cjaba-021-000-000-3npb-002-011-00x-4%E6%A8%8B%E5%8F%A3%E7%8E%8B%E5%AD%90%E4%BC%8A%E6%9D%B1%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9%E7%94%9F%E4%BA%95%E6%97%A5%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%9D%BE%E5%B1%B1%E8%A5%BF/1263516189155718/",
+    "https://www.facebook.com/GoshiJP/posts/2026%E5%B9%B4%E5%BA%A6-%E7%AC%AC3%E5%9B%9E-%E5%85%A5%E7%A4%BE%E5%BC%8F-2026%E5%B9%B410%E6%9C%881%E6%97%A5%E6%9C%A8%E6%9C%AC%E7%A4%BE%E3%81%AB%E3%81%A62026%E5%B9%B4%E5%BA%A6-%E7%AC%AC3%E5%9B%9E-%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-5%E5%90%8D%E3%81%AE%E6%96%B9%E3%81%8C%E6%96%B0%E3%81%9F%E3%81%ABgoshi%E3%81%AE%E4%B8%80%E5%93%A1%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E5%A4%96%E5%B1%B1%E7%A4%BE%E9%95%B7%E3%82%88%E3%82%8A/1757711826359585/",
+    "https://www.facebook.com/jaba.or.jp/posts/2025-%E3%82%A2%E3%82%B8%E3%82%A2%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%BC%E3%82%B0%E6%9C%AC%E6%97%A51128%E3%81%AEjaba-%E9%81%B8%E6%8A%9C%E3%81%AE%E5%85%88%E7%99%BA%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E5%AF%BEkbo-%E9%81%B8%E6%8A%9C%E2%91%A4%E6%B5%B7%E5%B4%8Ejr%E6%9D%B1%E6%97%A5%E6%9C%AC%E2%91%A5%E7%9B%B8%E7%BE%BD%E3%83%A4%E3%83%9E%E3%83%8F%E2%91%A7%E8%97%A4%E6%BE%A4%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9d%E5%A4%96%E5%B1%B1subaru%E2%91%A2%E5%B1%B1%E7%94%B0%E6%97%A5%E6%9C%AC%E7%94%9F/1260496402791030/",
+    "https://www.facebook.com/niceken01/posts/%E8%A5%BF%E9%83%BD%E7%B4%8D%E5%93%81%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%AE%E7%94%B7%E3%81%AE%E5%AD%90%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%89%A3%E9%81%93%E9%81%93%E5%A0%B4%E9%80%A3%E7%9B%9F%E5%80%8B%E4%BA%BA%E6%88%A6%EF%BC%95%E5%B9%B4%E7%94%9F%E3%81%AE%E9%83%A8%E3%81%A7%E6%BA%96%E5%84%AA%E5%8B%9D%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E5%BC%B7%E8%80%85%E5%BD%93%E5%BA%97%E3%81%A7%E5%B0%8F%E6%89%8B%E3%81%A8%E9%9D%A2%E3%82%92%E6%96%B0%E8%AA%BF%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E5%85%A8%E5%9B%BD%E5%A4%A7%E4%BC%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88%E5%BF%9C%E6%8F%B4%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99/738880035158587/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "外山製作所 note 社長",
+   "results": [
+    "https://toyama-ss.co.jp/company",
+    "https://www.toyama-factory.jp/",
+    "https://note.com/toyamakoichi/m/m35f12ad99e93",
+    "https://note.com/hideyuki_toyama/n/n7ac12ec5d8bc",
+    "https://note.com/isaot",
+    "https://compalyze.co.jp/company/5070001016356",
+    "https://note.com/toruyagipalmer/n/nf00bd9a9e42f",
+    "https://www.sanjo-kogyokai.or.jp/member/press/toyamaseisakusho",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/s_toyama/n/n36d0017d4151"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "外山製作所 X 投稿",
+   "results": [
+    "https://x.com/UTokyo_News/photo",
+    "https://toyama-iron.com/instagram%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F/",
+    "https://twitter.com/ezawaryusuke/status/1296973559311372289",
+    "https://www.youtube.com/watch?v=WNS9js7DQpQ",
+    "https://x.com/ivressman/status/2125904233715388651",
+    "https://www.toyo.co.jp/medical/news/detail/id=33143",
+    "https://www.instagram.com/p/CmxVXpOBAgp/",
+    "https://times.abema.tv/articles/-/10091616",
+    "https://www.facebook.com/TOYOKENMA/videos/%E6%B4%BE%E6%89%8B%E3%81%AA%E4%BB%95%E4%BA%8B%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93-%E6%AF%8E%E6%97%A5%E4%BD%95%E7%99%BE%E6%9E%9A%E3%82%82%E3%81%AE%E9%87%91%E5%B1%9E%E3%81%A8%E5%90%91%E3%81%8D%E5%90%88%E3%81%84-01mm%E3%81%AB%E3%82%82%E6%BA%80%E3%81%9F%E3%81%AA%E3%81%84%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E6%A5%B5%E3%82%81%E3%81%AA%E3%81%8C%E3%82%89-%E4%B8%80%E6%9E%9A%E4%B8%80%E6%9E%9A%E4%B8%81%E5%AF%A7%E3%81%AB%E4%BB%95%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E7%A0%94%E7%A3%A8%E3%82%82%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88%E3%82%82%E5%8A%A0%E5%B7%A5%E3%82%82-%E3%81%9D%E3%81%AE%E5%85%88%E3%81%AB%E3%81%82/4441158282867921/",
+    "https://www.toyama-factory.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部6頁・検索9回）"
+ }
+}

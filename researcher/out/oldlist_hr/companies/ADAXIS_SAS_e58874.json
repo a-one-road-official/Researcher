@@ -1,0 +1,631 @@
+{
+ "name": "ADAXIS SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotic AM software｜未接触",
+ "researched_at": "2026-12-01T20:56:18.140091+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Software for robotic hybrid manufacturing | ADAXIS",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Design, program, simulate, monitor and control your robotic manufacturing and repair.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUSTED BY WORLD LEADING INNOVATORS",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "The all-in-one software for multi-axis manufacturing.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Compatible with a wide range of industrial machines, with no restrictions in control and configuration.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay in full control over your manufacturing data, in total security and with complete data ownership.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Expert guidance 24/5, remote or onsite, from a team of specialists in robotics and hybrid manufacturing.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "AdaOne is used in countless applications around the world. Composite tooling, titanium aerospace components, stainless steel offshore structure, flexible part repair, and many more.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Frictionless Multi-Axis Manufacturing",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by industry leaders, startups, researchers and solution providers",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing a kayak using 3D printing and machining",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "We’re a team of creative and passionate roboticists. Together with our partners, we want to make robotic manufacturing accessible to every company.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you are exploring robotic software for manufacturing, partnership opportunities, or technical support, our team will respond as quickly as possible.",
+    "url": "https://adaxis.eu/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Concrete 3D printing with industrial robots enables controlled deposition of cement-based materials to create complex geometries without the need for formwork. This method reduces material usage, shortens lead times, and facilitates the production of geometrically...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Exploring New Frontiers in Additive Manufacturing: ADAXIS Partners with the University of Maine",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "We are excited to announce a groundbreaking collaboration with the University of Maine, showcasing the latest advancements in additive manufacturing through our AdaOne software. Our recent on-site intervention at the University’s Advanced Structures & Composites...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Exploring the Advancements in Polymer Additive Manufacturing with AdaOne",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Dive into the latest developments in Polymer Additive Manufacturing through our new video, showcasing the application of AdaOne. This technology has been seamlessly integrated into a Large-Scale Polymer Prototype developed by MSA Manufacturing. This achievement was...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturing of large scale parts involves tackling several critical challenges, including robotic interpolation, optimized trajectory generation, managing thermal issues, and selecting the correct parameters for flawless first-time printing. Our...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing a kayak using 3D printing and machining",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "The world of manufacturing is undergoing a transformation, driven by innovation and sustainability. In an exciting project led by RISE Research Institutes of Sweden, ADAXIS helped push the boundaries of traditional manufacturing further than ever before. The project...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Design, program, simulate, monitor and control your robotic manufacturing and repair.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Intuitive programming for everyone, with easy access to advanced path editing and user customizations.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimize for your process",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Built-in process intelligence for Wire Arc AM, Wire Laser AM, Pellet Extrusion, Concrete Extrusion, Machining, Milling, Scanning, and more.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Generate multi-axis tool paths using advanced infill strategies, precise trajectory control, and full flexibility in the tool path editor.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Simulate and detect reachability, singularity, collision, and process issues with instant feedback and seamless validation.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Harness AI-enhanced path planning, simulation, and collision detection for optimized, precise, and fully automated multi-axis operations.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Accelerate workflows with purpose-built tools, including our specialized mould and tooling designer for faster and more efficient production.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Monitor your production",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Seamlessly connect AdaOne to your equipment, processes, and sensors for real-time monitoring, control, and data-driven decision-making.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by industry leaders, startups, researchers and solution providers",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how AdaOne is being used in the wild to reduce programming time, optimize process behaviour, and validate parts with monitoring.",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Concrete printing of the Trumöga storm water system",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionizing design with full 3D-printed Model.C3",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing a kayak using 3D printing and machining",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "Concrete Printing of the Trumöga Storm Water System",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Concrete 3D printing with industrial robots enables controlled deposition of cement-based materials to create complex geometries without the need for formwork. This method reduces material usage, shortens lead times, and facilitates the production of geometrically...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionizing Design with Full 3D-Printed Model.C3",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "In a groundbreaking collaboration between MTL | More Than Layers and 3DMZ | 3D Makers Zone, two pioneering entities in Haarlem, The Netherlands, the Model.C3 project has emerged as a testament to the fusion of art and technology in the realm of 3D printing. Model.C3,...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Dive into the latest developments in Polymer Additive Manufacturing through our new video, showcasing the application of AdaOne. This technology has been seamlessly integrated into a Large-Scale Polymer Prototype developed by MSA Manufacturing. This achievement was...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturing of large scale parts involves tackling several critical challenges, including robotic interpolation, optimized trajectory generation, managing thermal issues, and selecting the correct parameters for flawless first-time printing. Our...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing a kayak using 3D printing and machining",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "The world of manufacturing is undergoing a transformation, driven by innovation and sustainability. In an exciting project led by RISE Research Institutes of Sweden, ADAXIS helped push the boundaries of traditional manufacturing further than ever before. The project...",
+    "url": "https://adaxis.eu/category/user-stories/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Software for robotic hybrid manufacturing | ADAXIS — Press Careers Contact us Privacy and cookies policy ADAXIS SAS 9 rue Pierre Georges Latecoere 64100 Bayonne, France",
+    "url": "https://adaxis.eu/",
+    "pass": 3
+   },
+   {
+    "quote": "ADAXIS SAS | Exhibitor Formnext 2026 — AdaOne — The power of robots, made simple. Born from French and Swedish innovation, ADAXIS transforms industrial robots into advanced, flexible manufacturing systems. From our home in the Basque Country, between mountains and ocean, we unite a global team of experts — across Europe, the USA, and Japan — specialized in digital workflows, design and programming",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/adaxis-sas.html",
+    "pass": 3
+   },
+   {
+    "quote": "Adaxis SAS - Company Profile and News - Bloomberg Markets — Jan 5, 2021 · Company profile page for Adaxis SAS including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "pass": 3
+   },
+   {
+    "quote": "ADAXIS SAS - VentureRadar — \"ADAXIS is an industrial robotics company. Its goal is to revolutionize the manufacturing industry by providing innovative software tools for industrial robotics. ADAXIS develops the software platform AdaOne that can be used to program and control a variety of robotic arms, turning them into large-scale 3D printers that work with metals, plastics, composites and concret",
+    "url": "https://www.ventureradar.com/organisation/ADAXISSAS/8893c0bd-21ef-4d46-aa8e-6b5499bf876e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shuntaroh Uemura - Application Engineer - ADAXIS SAS, MEng ... Application Engineer - ADAXIS SAS, MEng - University of Tsukuba, Vulcanus in Europe Programme France · I work across software engineering, AI, robotics, and product management, with a focus on...",
+    "url": "https://fr.linkedin.com/in/shuntaroh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "adaxis - FacebookAdAxis - FacebookFacebook - log in or sign upLog Into FacebookAdaxis - FacebookAxis Sas - FacebookAdaxis Loe - Facebook Jul 10, 2018 · Join us tomorrow to learn more about Adaxis Inc! Ever thought of using a system that allows you to manage as many customers, campaigns or advertising media as you like? Join us tomorrow to learn more about Adaxis Inc! We are Hiring! We are Hiring! ",
+    "url": "https://www.facebook.com/adaxismedia/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hdc3d.com/ja/adaxis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adaxis.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/ja_jp/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hdc3d.com/ja/usecase-adaxis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adaxis.eu/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ventureradar.com/organisation/ADAXISSAS/8893c0bd-21ef-4d46-aa8e-6b5499bf876e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/1120001286410/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdc3d.com/ja/adaxis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/ja_jp/home.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zivid.com/application-stories/adaxis-hybride-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adaxis.eu/category/user-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/en_us/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/adaxis/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/adaxis-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/463263-40",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/adaxis/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/relive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/in/shuntaroh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/adaxismedia/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADAXIS SAS 日本 導入",
+   "results": [
+    "https://hdc3d.com/ja/adaxis/",
+    "https://adaxis.eu/",
+    "https://www.sas.com/ja_jp/customers.html",
+    "https://hdc3d.com/ja/usecase-adaxis/",
+    "https://www.niandc.co.jp/examples_cat/sas/",
+    "https://www.unipos.net/products/adaone/",
+    "https://japan.zdnet.com/article/35246876/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://adaxis.eu/contact/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/adaxis-sas.html",
+    "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "https://www.ventureradar.com/organisation/ADAXISSAS/8893c0bd-21ef-4d46-aa8e-6b5499bf876e",
+    "https://adaxis.eu/",
+    "https://adaone.adaxis.eu/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS Japan",
+   "results": [
+    "https://companydata.tsujigawa.com/company2/1120001286410/",
+    "https://hdc3d.com/ja/adaxis/",
+    "https://www.sas.com/ja_jp/home.html",
+    "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "https://adaxis.eu/company/",
+    "https://adaxis.eu/",
+    "https://adaxis.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS manufacturing customer case study",
+   "results": [
+    "https://www.zivid.com/application-stories/adaxis-hybride-manufacturing",
+    "https://adaxis.eu/category/user-stories/",
+    "https://www.sas.com/en_us/customers.html",
+    "https://www.cbinsights.com/company/adaxis/customers",
+    "https://hdc3d.com/usecase-adaxis/",
+    "https://adaxis.eu/",
+    "https://hdc3d.com/portfolio-item/adaxis-use-case-by-rise/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.atlassian.com/partners/join"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/adaxis-revenue",
+    "https://pitchbook.com/profiles/company/463263-40",
+    "https://www.cbinsights.com/company/adaxis/financials",
+    "https://getlatka.com/companies/relive",
+    "https://tracxn.com/d/companies/adaxis/__jZskUDOz8apTwn0b_jwF6HKHaTmDNFxSojkNjW9g3og",
+    "https://www.crunchbase.com/organization/adaxis",
+    "https://www.cbinsights.com/company/adaxis"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ADAXIS SAS",
+   "results": [
+    "https://note.com/hironam/n/n9ef5f16686f1",
+    "https://note.com/",
+    "https://note.com/hirokimiyano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/maru444/n/ndf43994599e2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADAXIS SAS",
+   "results": [
+    "https://x.com/adaxismedia",
+    "https://x.com/adaxis_media",
+    "https://x.com/adaxis_diaz",
+    "https://x.com/hashtag/ADAXIS?f=list",
+    "https://x.com/AdaxisLP",
+    "https://x.com/adaxis_media/with_replies",
+    "https://x.com/hashtag/ADAXIS?f=user"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADAXIS SAS",
+   "results": [
+    "https://www.linkedin.com/company/adaxis-official",
+    "https://se.linkedin.com/company/adaxis-official",
+    "https://www.linkedin.com/company/adaxis",
+    "https://fr.linkedin.com/in/shuntaroh",
+    "https://ng.linkedin.com/company/adaxis-medialtd",
+    "https://fr.linkedin.com/in/henribernard",
+    "https://co.linkedin.com/company/axis-it"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ADAXIS SAS",
+   "results": [
+    "https://www.facebook.com/adaxismedia/",
+    "https://www.facebook.com/adaxisbd/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/adaxislp/",
+    "https://www.facebook.com/axis.sas.2025/",
+    "https://www.facebook.com/p/Adaxis-Loe-100063735938980/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://adaxis.eu/company/",
+    "https://adaxis.eu/",
+    "https://www.bloomberg.com/profile/company/1977149D:FP",
+    "https://rocketreach.co/adaxis-management_b709df70c4c2ae8a",
+    "https://fr.linkedin.com/in/henribernard",
+    "https://www.cbinsights.com/company/adaxis/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADAXIS SAS X 投稿",
+   "results": [
+    "https://x.com/adaxismedia",
+    "https://x.com/adaxis_media",
+    "https://adaxis.eu/",
+    "https://adaxis.eu/company/",
+    "https://adaone.adaxis.eu/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/adaxis-sas.html",
+    "https://www.adaxes.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

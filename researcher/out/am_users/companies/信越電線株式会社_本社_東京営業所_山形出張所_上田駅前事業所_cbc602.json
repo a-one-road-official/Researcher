@@ -1,0 +1,763 @@
+{
+ "name": "信越電線株式会社 本社　東京営業所　山形出張所　上田駅前事業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:28:50.458742+00:00",
+ "official_url": "https://www.shinetsudensen.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "マグネットワイヤーの製造販売",
+    "url": "https://www.shinetsudensen.com/about",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "138名",
+    "url": "https://www.shinetsudensen.com/about",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場概要",
+    "value": "工場敷地35,500㎡",
+    "url": "https://www.shinetsudensen.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "​―お客様に常にご満足いただける製品を提供します―",
+    "url": "https://www.shinetsudensen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 ｜信越電線 shinetsu-electric wire",
+    "url": "https://www.shinetsudensen.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "​荷姿及び巻量・製品ラベル （P8）",
+    "url": "https://www.shinetsudensen.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "※​当社は製品特性上、SDSを発行していません",
+    "url": "https://www.shinetsudensen.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "製品 サービス 等の問合せは①～⑥をご入力の上、下記宛先までご連絡ください",
+    "url": "https://www.shinetsudensen.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "・幅広く製品が使われているため社会貢献していることを実感したとき",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "・製品を使われている所を実際に拝見して喜んでもらえているとき",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "・製品づくりを通して自分の成長を実感したことです",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "仕事内容について詳しく知るにつれて、普段何気なく目にしている製品の一部が、さまざまなものづくりにつながっていることを知り、「自分も実際にものづくりに携わってみたい」という気持ちが次第に強くなっていきました",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "主に、製品をつくり始めるまでの機械の準備や調整を担当しています",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "機械を動かすための準備を整え、設定を確認・調整したうえで、製品の製造をスタートします",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "製造中は、担当している機械が正常に稼働しているかを確認しながら、出来上がった製品に異常や不具合がないかをチェックします",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "機械の状態と製品の仕上がりを確認しながら、安定して品質の高い製品をつくることを心掛けています",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "見すると機械を操作する仕事に見えますが、機械の状態を見ながら細かな調整を行い、製品の品質を守ることも重要な仕事です",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "営業職として、お客様先への訪問を通じて、当社製品に関するお悩みやご要望を伺い、課題解決に向けた提案を行っています",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "定期的な訪問による情報収集や、お客様との信頼関係の構築に加え、急ぎの製品の持ち込み対応や新規製品の引き合い・ご相談にも対応しています",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "受注の際には、工程課と連携して社内の製造状況を確認し、お客様のご希望と当社の製造規格に相違がないよう、製品の仕様を丁寧に確認します",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品のご相談については、技術部門や製造部門と協力し、製造方法や実現可能性を検討したうえ",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "以下に、 当社製品の概要について述べ、 最",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "荷姿及び巻量.・.製品ラベル.. .....................................................................08",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "UEWN 130 UEW3に滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SPEW 155 軟化温度、 はんだ付け温度のバランスが良く 、 耐リ フロー性に適 した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SPEWに滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SEIW 180 温度指数180℃を有 し、 かつはんだ付けが可能な製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PCFUEW 130 アウ トガス発生量の少ない製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PEW1に滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "EIW1にポ リ アミ ドイミ ド （AIW） 樹脂を塗布 した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AIW 200 当社製品中で最も温度指数の高い(200℃ )製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AIW1 200 当社製品中で最も温度指数の高い(200℃ )製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品ラベルには品名、 サイズ、 製造年月日、 製造番号が記載されており、 各項目については以下記載の通りとなります",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "例） 7号機の1回目に完成した5コースの製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社製品は、ＲｏＨＳ指令対応品です",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品ラベルには品名、 サイズ、製千年月日、 製造番号が記載されており、名項目については以下記載の通りとなります",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_d93153d38c7846f899873556d96a4b02.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "a2106075010500 例) 7号機の1 回目に完成した5コースの製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_d93153d38c7846f899873556d96a4b02.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社製品は、R oHS指令対応品です",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_b283b090e3834c3888194e988887e196.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品名 =| 温度指数 | 特 at | ULE",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "UEW3に滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品名 | 温度指数 | 特 ‘at | ULE",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SPEWに滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SEIW 180 温度指数180Cを有し、 かつはんだ付けが可能な製品 -",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品 | 温度指数 | 特 微 | UL認定",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品名 | Beem | 特 微 | ULEBE",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PEW 1 に滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "EIW 1 にポリアミドイミド(AIW) 樹脂を塗布した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社製品中で最も温度指数の高い(G00C )製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "マグネットワイヤー,試作コイルの国内（長野県上田市）メーカー",
+    "url": "https://www.shinetsudensen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "コイル・ハーネス・リッツ線 他試作はコチラ",
+    "url": "https://www.shinetsudensen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネットワイヤー,試作コイルの国内（長野県上田市）メーカー",
+    "url": "https://www.shinetsudensen.com/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "コイル・ハーネス・リッツ線 他試作はコチラ",
+    "url": "https://www.shinetsudensen.com/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "①～⑥を入力の上、メールにて受け付けております",
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "pass": 1
+   },
+   {
+    "quote": "​メール・電話・ハローワークにて手続きのいずれかの方法にてご連絡ください",
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E3%81%BE%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C",
+    "pass": 1
+   },
+   {
+    "quote": "①氏名②現住所③生年月日④メールアドレス⑤電話番号⑥所属⑦問い合わせ内容",
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E3%81%BE%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C",
+    "pass": 1
+   },
+   {
+    "quote": "上記①～⑦を入力の上お問い合わせお願いします",
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E3%81%BE%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C",
+    "pass": 1
+   },
+   {
+    "quote": "一日の業務は、メール確認や朝礼での情報共有から始まり、お客様先への訪問、帰社後の資料作成など多岐にわたります",
+    "url": "https://www.shinetsudensen.com/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：shinetsuw@shinetsudensen.co.jp",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：sew-tokuhin@shinetsudensen.co.jp",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：shinetsu-t@shinetsudensen.co.jp",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：shinetsu-y@shinetsudensen.co.jp",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Please feel free to contact us with your requests.",
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社が製造している電線は、モーターメーカー・コイルメーカーを経て、家電メーカー、自動車メーカー、産業機器メーカー、医療機メーカー等を経て人々の生活と関わります",
+    "url": "https://www.shinetsudensen.com/%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E7%A4%BE%E4%BC%9A",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "UEWN 130 UEW3に滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SPEWに滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PEW1に滑性ナイロン樹脂をオーバーコー ト した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "EIW1にポ リ アミ ドイミ ド （AIW） 樹脂を塗布 した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂の種類 ポリウレタン 耐 熱 ポリウレタン 変 性ポリエステル 変 性ポリエステルイ ミド ポリウレタン 耐 熱 ポリウレタン ポリエステル ポリエステルイ ミド ポリエステルイ ミド − ポ リア ミド イ ミド ポ リ ア ミド イ ミド",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "UEW3に滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SPEWに滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PEW 1 に滑性ナイロン樹脂をオーバーコートした製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "EIW 1 にポリアミドイミド(AIW) 樹脂を塗布した製品",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂の種類 ポリウレタン | 耐ポリウレタン | 変性ポリエステル | BBMTATY | ポリウレタン | 面落ポリウレタン | ポリエステル リモテル イミドーポリ | ポリアミドイミド",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_5f21becb937c43ed9fecd81ebbc94610.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Low Gas Polyurethane Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Polyurethane Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Heat Resistant Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Heat Resistant Solderable Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Self-Bonding Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Polyurethane Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Heat Resistant Solderable Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Heat Resistant Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Self-Bonding Enamelled Round Copper Winding Wires",
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Our company has been specializing in magnet wire since its establishment in 1945, focusing on fine wire with thorough quality control, state-of-the-art equipment, and refined technology, manufacturing various types of magnet wire (enameled copper wire).",
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "pass": 3
+   },
+   {
+    "quote": "■Manufacturing and sales of magnet wire (wire diameter 0.020 to 0.700)",
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shinetsudensen.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E6%B2%BF%E9%9D%A9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E4%BA%8B%E6%A5%AD%E6%8B%A0%E7%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E6%8E%A1%E7%94%A8%E3%81%BE%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/about-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E7%A4%BE%E4%BC%9A",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ba14c8a50a764ba5a92d81f302863e2c.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_d93153d38c7846f899873556d96a4b02.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_b283b090e3834c3888194e988887e196.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_ff9226c7735a403d90bba643c836cd95.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_fd37dde9f9434b15b49c085bbaf9ed40.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_12fbd20e11d84579924be6caac5588d2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_5f21becb937c43ed9fecd81ebbc94610.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.shinetsudensen.com/_files/ugd/f6266b_fc8ad6ebe1b147bcb60690f41c8bcc10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/f6266b_a6226bb11ad745108f057ee0cb25d9b2~mv2.jpg/v1/fill/w_147,h_115,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f6266b_a6226bb11ad745108f057ee0cb25d9b2~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8778/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2001158655/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8778/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113333/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2113333/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8778/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2001158655/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "信越電線 本社 東京営業所 山形出張所 上田駅前事業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.com/en/company/detail/2113333/",
+    "https://metoree.com/companies/8778/",
+    "https://mono.ipros.com/product/detail/2001158655/",
+    "https://arwrk.net/recruit/gaojnsd99tk31do/",
+    "https://www.shinetsudensen.com/%E4%BA%8B%E6%A5%AD%E6%8B%A0%E7%82%B9",
+    "https://www.swcc.co.jp/jpn/news/detail/2022/news_4120.html",
+    "https://www.noda-denki.jp/pages/62/",
+    "https://www.shinfine.co.jp/company/network.html",
+    "https://suwamesse.com/toyota/1-006.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "信越電線 本社 東京営業所 山形出張所 上田駅前事業所 会社概要 事業内容",
+   "results": [
+    "https://www.ipros.com/en/company/detail/2113333/",
+    "https://metoree.com/companies/8778/",
+    "https://mono.ipros.com/company/detail/2113333/",
+    "https://www.shinetsudensen.com/%E4%BA%8B%E6%A5%AD%E6%8B%A0%E7%82%B9",
+    "https://arwrk.net/recruit/gaojnsd99tk31do/",
+    "https://fa.senden.co.jp/company/",
+    "https://www.aktio.co.jp/network/prefectures/all.html",
+    "https://www.tatsuta.co.jp/company/information/",
+    "https://bank.82group.jp/hojin/management/sdgs_sustainable/action-c/pif_20231201.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "信越電線 本社 東京営業所 山形出張所 上田駅前事業所 お問い合わせ メール",
+   "results": [
+    "https://www.ipros.com/en/company/detail/2113333/",
+    "https://metoree.com/companies/8778/",
+    "https://mono.ipros.com/product/detail/2001158655/",
+    "https://www.shinetsudensen.com/%E4%BA%8B%E6%A5%AD%E6%8B%A0%E7%82%B9",
+    "https://www.silicone.jp/contact/cont_prod.shtml",
+    "https://www.shinfine.co.jp/company/network.html",
+    "https://baseconnect.in/branch_offices/9b6b637e-7a14-4d91-b337-aa361a75babb",
+    "https://arwrk.net/recruit/gaojnsd99tk31do/",
+    "https://www.aktio.co.jp/network/prefectures/all.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 信越電線 本社 東京営業所 山形出張所 上田駅前事業所",
+   "results": [
+    "https://note.com/izuku_idea/n/nf5a7c7f0c1fe",
+    "https://note.com/kichiemon333/n/n441d1fb0ef33",
+    "https://note.com/trang_1985/n/nd69b7abb9c61",
+    "https://note.com/izuku_idea/n/nfdfed9ff32be",
+    "https://note.com/joyous_sayyou/n/n4f38b93e0f0b",
+    "https://note.com/kabuya66/n/n6738cd77127b",
+    "https://note.com/metatrander/n/n07ea848d5283"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 信越電線 本社 東京営業所 山形出張所 上田駅前事業所",
+   "results": [
+    "https://x.com/hashtag/信越電線",
+    "https://jf.x.com/images/media-preview/2098938061283578146",
+    "https://x.com/iRis_Tetsuaki/status/1494282662265356290",
+    "https://x.com/oshimyja/status/2109980045561450765",
+    "https://x.com/ShionRiyama/status/2042881233223585918",
+    "https://x.com/Eddieug10Ug/status/2114380123864469742",
+    "https://x.com/eekacre/status/2093684208246161594"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 信越電線 本社 東京営業所 山形出張所 上田駅前事業所",
+   "results": [
+    "https://www.linkedin.com/games/wend/?skipRedirect=true",
+    "https://www.linkedin.com/in/allan-christopherson-94b568125",
+    "https://za.linkedin.com/in/elton-makovere-47548922",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/company/信越化学工業（株）",
+    "https://jp.linkedin.com/company/信越電装（株）",
+    "https://sk.linkedin.com/in/lucia-kramarcikova-425446138"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 信越電線 本社 東京営業所 山形出張所 上田駅前事業所",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/信越電線/videos/810779614122268/",
+    "https://www.facebook.com/信越電線/videos/873555934293535/",
+    "https://www.facebook.com/株式会社山形信越石英-1855391598046521/",
+    "https://www.facebook.com/信越電線/videos/970522264173667/",
+    "https://www.facebook.com/naisyokunagano/posts/上田市内の企業様電線ケーブル製造内職市場はアウトソーシングの内職化をお手伝いしている会社ですhttpwwwshinetsudensencojpcompanyin/123700819044413/",
+    "https://www.facebook.com/saito.haruki/posts/社名変更ならびに本社移転のお知らせ平素より格別のご高配を賜り誠にありがとうございますこのたび弊社はさらなる事業の発展とブランド価値の向上を目指し2026年7月3/37994166326896418/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "信越電線 本社 東京営業所 山形出張所 上田駅前事業所 note 社長",
+   "results": [
+    "https://www.ipros.com/en/company/detail/2113333/",
+    "https://job.career-tasu.jp/corp/00021806/detail-uc/",
+    "https://metoree.com/companies/8778/",
+    "https://www.shinetsudensen.com/%E4%BA%8B%E6%A5%AD%E6%8B%A0%E7%82%B9",
+    "https://www.ipros.com/company/detail/2113333/",
+    "https://arwrk.net/recruit/gaojnsd99tk31do/",
+    "https://www.jcma2.jp/photo/seikaiin20231101.pdf",
+    "https://www.shukatsu-nagano.jp/company_info/2626.html",
+    "https://note.com/denkikogyo/n/na9836c9260f4"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "信越電線 本社 東京営業所 山形出張所 上田駅前事業所 X 投稿",
+   "results": [
+    "https://x.com/c_nexco_tokyo/status/1823999346494636212",
+    "https://www.youtube.com/watch?v=oq_JbCWV-oA",
+    "https://doda.jp/DodaFront/View/JobSearchList/j_ci__072036/-op__48%2C76/-preBtn__1/-page__13/",
+    "https://www.sudo1515.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/sns%E3%83%AA%E3%83%B3%E3%82%AF/",
+    "https://www.instagram.com/p/DRGzWKkAQ7X/",
+    "https://x.com/JRE_Shinetsu_A/status/2126391576285089978",
+    "https://www.instagram.com/reel/DUgyy-eE6P4/",
+    "http://www.denkijoho.jp/pdf/denki/denki_total.pdf",
+    "https://www.sankei.com/article/20180113-X54WVX2HIFIFFDSWTS4TV7HZ4Y/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像9件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像9件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像9件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像9件／外部9頁・検索9回）"
+ }
+}

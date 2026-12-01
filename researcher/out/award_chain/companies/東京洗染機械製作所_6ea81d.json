@@ -1,0 +1,1425 @@
+{
+ "name": "東京洗染機械製作所",
+ "aliases": [],
+ "context": "東京都・資本金10000万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T20:27:29.124925+00:00",
+ "official_url": "https://www.tosen.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創立",
+    "value": "創立：大正13年4月26日",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：昭和24年4月26日",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "創立",
+    "value": "創立：大正13年4月26日",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：昭和24年4月26日",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "創業",
+    "value": "創業：大正13年4月26日",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：昭和24年4月26日",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1949年4月26日（創業1924年）",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "三科　道利",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "三科　道利",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 三科道利",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "1億円（払込資本）",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "資本金",
+    "value": "1億円（払込資本）",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "1億円（払込資本）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "1億円",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "189名（2024年8月現在）",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "240名 正社員、契約社員、派遣、パートタイマー含む（2025年12月現在）",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "従業員",
+    "value": "240名 ※正社員、契約社員、派遣、パートタイマー含む（2024年4月現在）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員",
+    "value": "240名\n※正社員、契約社員、派遣、パートタイマー含む（2024年4月現在）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "〇常時使用する従業員",
+    "value": "235名",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "239名（2026年3月現在） ※正社員、契約社員、派遣、パートタイマー含む",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング等業界向け機械の研究開発、 製造、販売、並びに付帯する工事、修理等一切の業務",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発、製造、販売を行っています。 【リネンサプライとは…】 使用済みのリネン類を回収し、洗濯・仕上げをして再納品するサイクルを繰り返す仕組みで、補修や補充も含めたサービスです。全国のホテルや観光業、病院、介護施設など、多様な業界の需要を支えています。 この事業の社会貢献度は非常に高く、国内のインフラとして重要なものになります。 リネンサプライ機器として連続洗濯機や連続乾燥機、ロール仕上機などがあり、また、ドライ機や全自動洗濯脱水機といったホームクリーニング機器も開発・製造。さらに、製品の導入提案から運用サポート、メンテナンスまで一貫して対応し、使用する現場をしっかり支えています。 製品開発では、自動化・省人化をはじめ、省エネやカーボンニュートラルを見据えた技術、AI、IoT、画像処理といった最新技術を取り入れ、新しい価値を提供することに注力しています。また、リネンサプライ工場の新設にあたっては、先進的な技術を活用した効率的な工場の提案も行っています。 品質・生産性・環境問題すべてを解決できる理想",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "〇事業概要",
+    "value": "リネンサプライ･基準寝具･ダ",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発・製造・販売・輸出入を行っています。国内生産にこだわり、連続洗濯機や乾燥機、ドライ機など幅広いラインナップを提供。導入時の提案から運用サポート、メンテナンスまで一貫して対応しています。 ■リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング業界向け機械の研究開発、製造、販売 ■官公庁や各種施設向け産業用クリーニング機器の開発・製造・販売・輸出入 ■ホテル、観光業、介護、病院などへの大型業務用洗濯機（連続洗濯機、乾燥機、トンネル仕上機など）やホームクリーニング機器（ドライ機、全自動洗濯脱水機等）の提案・導入・メンテナンス",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒153-0044 東京都目黒区大橋1丁目6番2号",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒153-0044　東京都目黒区大橋1丁目6番2号",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "label": "本社郵便番号",
+    "value": "153-0044",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都目黒区大橋1－6－2   池尻大橋ビルディング5F",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社電話番号",
+    "value": "03-3780-8768",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "工場所在地",
+    "value": "山梨県山梨市東後屋敷707ー1",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "宮城県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "長野県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "神奈川県、石川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "兵庫県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "岡山県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "神奈川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "愛媛県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "愛知県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "群馬県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "石川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "山口県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "大阪府",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "〇本社所在地",
+    "value": "東京都目黒区大橋1丁目6-2",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒153-0044 東京都目黒区大橋1-6-2 池尻大橋ビルディング5F",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "山形県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "千葉県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "北海道",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都、神奈川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "静岡県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "茨城県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "新潟県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "67億円（2023年3月実績）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "〇現在の売上高",
+    "value": "67.4億円",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "74.8億円（2025年3月実績）",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "東京洗染機械製作所のこれまでの歩みと、これからの歩みについてご紹介いたします",
+    "url": "https://www.tosen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "それが可能にする、東京洗染機械製作所のソリューション＆サービスをご紹介いたします",
+    "url": "https://www.tosen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プランニングや独自の制御システム、ラボセンターなど、製品ご導入までにおける東京洗染機械製作所ならではのソリューションをご紹介いたします",
+    "url": "https://www.tosen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "今日まで業務用洗濯機械の開発・製造・販売を行ってまいりました",
+    "url": "https://www.tosen.com/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライスチーム発生の卓上ボイラーから手回しカラーロール、ドライタンブラーなど、つぎつぎと新しい洗濯機械を発明し、業界に紹介していった",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「世界の優秀な機械を、何とか安く日本に紹介できないものか」",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、翌1969（昭和44）年には“世界のドライクリーナーの双璧”と呼ばれるイギリスのネイル・アンド・スペンサー社との技術提携を実現し、1970（昭和45）年にはイギリスのマンラブ・タリス社との技術提携により「東洗マンラブシーツロール」を製造",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のプランニングの最大の強みは、業務用洗濯機械の開発・製造を“すべて自分たちで行っている”メーカーという立場で、お客さまのニーズに向き合うことができること",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "正社員、契約社員、派遣、パートタイマー含む（2025年12月現在）",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "製造、販売、並びに付帯する工事、修理等一切の業務",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "※正社員、契約社員、派遣、パートタイマー含む（2024年4月現在）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内製造にこだわり、ジャパンクオリティを追求しながら、開発から製造、販売、メンテナンスまで全てを自社で一貫して行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "時代に合わせた柔軟な事業運営を行い、",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "リネンサプライ事業に無くてはならない産業用クリーニング機器の開発、製造、販売、メンテナンスまで、一気通貫で行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発、製造、販売を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "リネンサプライ機器として連続洗濯機や連続乾燥機、ロール仕上機などがあり、また、ドライ機や全自動洗濯脱水機といったホームクリーニング機器も開発・製造",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "グ等業界向け機械の研究開発、製造、販",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〇現在の売上高：67.4億円",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "そして、2031年に売上100億円を達成し、業界トップシェア企業の実現を目指し",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2031年の１００億円売上高達成に向け、経営戦略の構築、",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これらの施策により、売上の主要４分類である、自社開発品、",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・製造本部：生産システム刷新、製造原価削減、品質改善",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題）",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社が10年後に目指す姿は、業界トップシェア企業になり、2031年に売上100億円規模に相応しい企業となることである",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、サプライチェーン全体での収益構造改革、新たな事業領域の拡大、経営基盤の強化を推進する",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "製造スタッフ(電気、電子、機械)",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "1924年（大正13年）の創業以来、業務用洗濯機器の開発・製造・販売を手掛けてきたTOSENこと東京洗染機械製作所",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はジャパンクオリティを追求するため、開発～製造～販売～メンテナンスまでを一貫して自社で行い、すべての製品を国内で製造しています",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は業務用洗濯機械の開発・製造・販売・アフターサービスまで一貫して手がけています",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "機械・電気・制御の専門技術に加え、製造や商流まで理解し実践的なスキルを身につけられます",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "売上実績だけでなく、提案力や取り組み姿勢も含めて評価し、努力や成果がしっかりと評価に反映されます",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "※正社員、契約社員、派遣、パートタイマー含む",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発・製造・販売・輸出入を行っています",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "■リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング業界向け機械の研究開発、製造、販売",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "■官公庁や各種施設向け産業用クリーニング機器の開発・製造・販売・輸出入",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "東京洗染機械製作所は、業務用洗濯機械メーカーの先駆者として、",
+    "url": "https://www.tosen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の業務用洗濯機械メーカーの枠組みを超えたソリューション＆サービスで、お客さまに、昨日までなかった選択肢を",
+    "url": "https://www.tosen.com/solservice/",
+    "pass": 1
+   },
+   {
+    "quote": "機械を効率よく稼働させるためのレイアウトはもちろん、省エネルギー・省人化など、お客さまの作業環境に配慮した各種システムのご提案、さらに、机上の計算だけでなく実機によるテストで事前に製品の性能をご体感いただける研究施設「ラボセンター」・・・",
+    "url": "https://www.tosen.com/solservice/",
+    "pass": 1
+   },
+   {
+    "quote": "みずほ銀行、商工組合中央金庫、りそな銀行、日本政策金融公庫",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "山梨工場落成、操業開始",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "山梨工場、ISO9001認証取得",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のことを誰よりも知り尽くしたメーカーとしての強みを生かして、機械のわずかな不具合も見逃すことなく早期に発見",
+    "url": "https://www.tosen.com/solservice/service/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客さまの工場に当社サービスマンがお伺いし、機械の不具合の早期発見や部品の消耗・経年劣化などをカバーする「巡回サービス」（不定期）を無償で実施しています",
+    "url": "https://www.tosen.com/solservice/service/",
+    "pass": 1
+   },
+   {
+    "quote": "“機械を納品して終わり”ではなく、ご導入いただいたあとも、メーカーとして責任を持ってお客さまの安心・安全に貢献いたします",
+    "url": "https://www.tosen.com/solservice/service/",
+    "pass": 1
+   },
+   {
+    "quote": "業務用洗濯機械メーカーとしての歩みを進めております",
+    "url": "https://www.tosen.com/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も私どもは、歴史ある業務用洗濯機械メーカーとしての誇りと、",
+    "url": "https://www.tosen.com/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の業務用洗濯機メーカーの概念にとらわれることなく",
+    "url": "https://www.tosen.com/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所の創業者・三科政治は、三科製作所を設立する前は台湾にある製糖会社の工場に勤務",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "三科製作所を設立して以降、政治は工場長としてその手腕を存分に発揮",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "軍備拡張時代の1932（昭和７）年〜1933（昭和８）年頃には海軍の仕事を一手に引き受け、『陸奥』『最上』『大鳳』『金剛』をはじめとする帝国海軍の軍艦に三科製作所の洗濯設備が設置されるなど、わずか10年足らずで大手洗濯機械メーカーへと成長した",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "工場はわずか18坪",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "三科製作所時代の借金の返済にも追われ、工場内の破れた障子を張り替えることさえままならないような状態からの再スタートであったが、洗濯機械づくりに賭ける情熱の炎は、決して色あせることなく、政治の心のなかで赤々と燃え続けていた",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "社名を東京洗染機械製作所に変更し、目黒区上目黒に新工場を建設",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "事実、その後の政治は約4年で借金をすべて返済、1939年には社名を東京洗染機械製作所に変更し、当初（渋谷区中通り）の約10倍にも及ぶ160坪の新工場を上目黒に建設",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "大手洗濯機メーカーの1社に再び返り咲いた",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "新工場が完成したとき、政治は45歳",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "政治たちが洗濯機械づくりに精を出す真新しい工場の上空には、彼らにさらなる“試練”を与える不穏な影が迫りつつあった",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "上目黒に新工場が完成した1939年、ドイツ軍がポーランドに進攻",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "政治は工場建設に必要な木材を集めると、1946（昭和21）年に上京",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "上目黒の焼け野原に、当時では東京市（現在の東京23区に相当）で最大となる100坪の工場を建設した",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "洗濯機械においてもそれは同様で、政治の上京と時を同じく、東京・築地に目を見張るほどの設備を備えた米駐留軍のQM（クォーターマスター：補給部隊）の巨大ランドリー工場が開業",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "アメリカ製の最新鋭洗濯機機が稼働するQMランドリー工場に響く音は、東京洗染機械製作所の快進撃の始まりを告げる号砲のようでもあった",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所を名実ともに業界のトップメーカーへと成長させた",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえ工場が閉鎖に追い込まれようと、焼き尽くされようと、会社が大きくなろうと、肩書きが変わろうと・・・",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、政治は社長の職を息子に譲って第一線から退いたあとも、息子たちとたまに旅行に出かけると、行った先々の土地でクリーニング工場に顔を出した",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "部品が必要であれば工場から送らせるなど、技術者としてのあるべき姿を自らの“生き様”をもって後輩たちに示し続けた",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "（中略）東京洗染機械製作所は業界の発展に多大な影響を与え、今日も機械メーカーのトップとして活躍を続けている」――",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所は、ホームクリーニング関連機器の生産を主としていた多摩川工場（1961年操業開始）とリネンサプライ関連の大型ランドリー機器の生産を主としていた相模原工場（1975年操業開始）の２工場を結合し、新たな工場を建設",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "政治がこの工場をその目で見ることは叶わなかったが、政治のモノづくり精神をその目に宿した次代の技術者たちによって、この場所から、東京洗染機械製作所のあらたな歴史が築かれていく",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "三科健次郎は、海外との技術提携によって日本のクリーニング業界を欧米並みに引きあげただけでなく、一般社団法人日本産業機械工業会（各種産業機械のメーカーによる団体）の業務用洗濯機部門の初代部会長を20年以上にわたって務め、業界のさらなる発展の土台を築き上げた",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "親子２代にわたっての叙勲は、クリーニング機械メーカーとしては初の栄誉だった",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所の製品が第27回優秀省エネルギー機器表彰制度にて、",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所では、工場がある山梨市内での奉仕活動や災害時における被災地支援活動を積極的に行っています",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "災害時には、病院や避難所などでリネンが不足するだけでなく、それらを洗濯できないことによる衛生面での悪影響も生じます",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "東日本大震災の際、当社の社員たちは発生翌日に自発的に被災地に出向き、当社の製品を使っていただいている、いないを問わず、現地のリネンサプライ工場をまわって壊れた機械の修理・メンテナンスを実施しました",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所は、2007年と2012年に自社製品がとくに優れた省エネルギー機器に贈られる社団法人日本機械工業連合会会長賞を受賞したほか、環境に配慮した特許技術を開発して製品に導入するなど、メーカーとして技術力で環境問題に貢献すべく、さまざまな取り組みを進めています",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所のラグビーチーム『クリーンファイターズ』は、当社の多摩川工場と相模原工場を結合し山梨に移転することが決定した1991年に、「スポーツを通じて社員の心をひとつにする」ことを目的に発足しました",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "また、工場に併設されたラグビー場では、地元の学生たちが練習場として汗を流したり、定期的にスポーツ振興イベントを開催するなど、“未来のラガーマン”の育成にも役立てています",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所では、既存工場・新規（これから建設予定の）工場を問わず、お客さまごとのご要望や課題に合わせた工場全体のプランニング業務を承っております",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のプランニングの最大の強みは、業務用洗濯機械の開発・製造を“すべて自分たちで行っている”メーカーという立場で、お客さまのニーズに向き合うことができること",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "空調、電気、給排水など、工場全体をより効率よく稼働させるうえでの建築設計業者や設備設計業者との打合せ（調整）も、当社が責任を持って行います",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、機械をお客さまの工場に導入する際の搬入・据付工事にも、レイアウト設計を担当したスタッフが立ち会わせていただきます",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "それがメーカーとしてのプライドであると同時に、メーカーとしての責任でもあると私どもは考えています",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、電力や水、ガスの消費量およびその消費量が目的値の何％に相当するのかなどを表示・警告する「一元監視モニター」をはじめ、お客さまの工場で実際に機械が稼働し始めたあとも、その生産能力の“見える化”をサポートするシステムをご用意",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "みずほ銀行、商工組合中央金庫、りそな銀行、日本政策金融公庫",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "創業100年の機械メーカーの安定企業",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は業務用洗濯機器メーカーとして、創業100年を迎える業界の先駆者です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "リネンサプライ市場やクリーニング市場を中心に、官公庁や各種施設向けの産業用クリーニング機器の開発、製造、販売を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "全国のホテルや観光業、病院、介護施設など、多様な業界の需要を支えています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、リネンサプライ工場の新設にあたっては、先進的な技術を活用した効率的な工場の提案も行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "山梨工場落成、操業開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "山梨工場、ISO9001認証取得",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "リネンサプライ･基準寝具･ダストコントロール･縫製･一般クリーニング等業界向け機械の研究開発、製造、販売、並びに付帯する工事、修理等一切の業務",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング等業界向け機械の研究開発、",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "グ等業界向け機械の研究開発、製造、販",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "■リネンサプライ・基準寝具・ダストコントロール・縫製・一般クリーニング業界向け機械の研究開発、製造、販売",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "資本金を3億円に増資",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金を3億円に増資",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、東京洗染機械製作所２代目社長として環境とユーザーに配慮した製品づくりに注力し、1993（平成５）年に科学技術庁長官賞、1998（平成10）年には通商産業大臣表彰を受賞",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所の製品が第27回優秀省エネルギー機器表彰制度にて、",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品の排熱回収乾燥機（POT-100W）と高通気性カレンダーロール仕上げ機（DAX-R）が、優れた省エネルギー機器として表彰",
+    "url": "https://www.tosen.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京洗染機械製作所は、2007年と2012年に自社製品がとくに優れた省エネルギー機器に贈られる社団法人日本機械工業連合会会長賞を受賞したほか、環境に配慮した特許技術を開発して製品に導入するなど、メーカーとして技術力で環境問題に貢献すべく、さまざまな取り組みを進めています",
+    "url": "https://www.tosen.com/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "排熱回収乾燥機（POT-100W）が第2７回優秀省エネルギー機器として日本機械工業連合会会長賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器として日本機械連合会会長賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "メンテナンス職、生産職のスキル認定試験",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2007年 排熱回収乾燥機（POT-100W）第2７回優秀省エネルギー機器日本機械工業連合会会長賞を受賞",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "2012年 ハイブリットリボンレスカレンダロールDAX-Rが第３７回優秀省エネルギー機器日本機械連合会会長賞を受賞",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN — 会社概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN tosen.com https://www.tosen.com > company > profile",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社 東京洗染機械製作所 採用サイト — 会社概要 - 株式会社 東京洗染機械製作所 採用サイト recruit-tosen.com https://recruit-tosen.com > company",
+    "url": "https://recruit-tosen.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 東京洗染機械製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 東京洗染機械製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp286174 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 東京洗染機械製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/81584/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社東京洗染機械製作所 - Compalyze — 株式 会社東京洗染機械製作所 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/5013201006652",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 東京洗染機械製作所 の新卒採用・会社 概要 | マイナビ2027 — (株) 東京洗染機械製作所 の新卒採用・会社 概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp286174 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 （製造業） — 株式会社 東京洗染機械製作所 （製造業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス — 株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス Ｒｅ就活キャンパス https://www.gakujo.ne.jp > campus > company > baseinfo",
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN — 会社 概要 | 企業情報 | 株式会社 東京洗染機械製作所 / TOSEN tosen.com https://www.tosen.com > company > profile",
+    "url": "https://www.tosen.com/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 の求人・中途採用情報 - doda — 株式会社 東京洗染機械製作所 の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10005410402",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10005410402/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 東京洗染機械製作所 役員人事(2023年6月29日付)の ... — 株式 会社 東京洗染機械製作所 役員人事(2023年6月29日付)の ... tosen.com https://www.tosen.com > newslist > 株式会社東京洗染機...",
+    "url": "https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B2023%E5%B9%B46%E6%9C%8829%E6%97%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 東京洗染機械製作所 役員人事（2026年6月29日付 ... — 株式 会社 東京洗染機械製作所 役員人事（2026年6月29日付 ... tosen.com https://www.tosen.com > newslist > 株式会社東京洗染機...",
+    "url": "https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B%EF%BC%882026%E5%B9%B46%E6%9C%8829/",
+    "pass": 3
+   },
+   {
+    "quote": "ソリューション＆サービス | 株式会社 東京洗染機械製作所 ... — ソリューション＆サービス | 株式会社 東京洗染機械製作所 ... tosen.com https://www.tosen.com > solservice > solution",
+    "url": "https://www.tosen.com/solservice/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 東京洗染機械製作所 の新卒採用・会社概要 | マイナビ2027 — (株) 東京洗染機械製作所 の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp286174 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【株式会社 東京洗染機械製作所 】の採用サイト — 【株式会社 東京洗染機械製作所 】の採用サイト arwrk.net https://arwrk.net > recruit > tosen",
+    "url": "https://arwrk.net/recruit/tosen/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 / TOSEN — 株式会社 東京洗染機械製作所 / TOSEN tosen.com https://www.tosen.com",
+    "url": "https://www.tosen.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス — 株式会社 東京洗染機械製作所 UPDATE - Re就活キャンパス Ｒｅ就活キャンパス https://www.gakujo.ne.jp > campus > company > employ",
+    "url": "https://www.gakujo.ne.jp/campus/company/employ/78097/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東京洗染機械製作所 の中途採用・転職・求人情報 — 株式会社 東京洗染機械製作所 の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/a0431/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CLEAN FIGHTERS (@CLEANFIGHTERS) / Posts / X CLEAN FIGHTERS (@CLEANFIGHTERS) - Posts - 山梨県山梨市にある「株式会社東京洗染機械製作所」のラグビーチーム。 仕事とラグビーの両立・地域密着型を目指す山梨県内唯一の社会人クラブチームです。 | X (formerly Twitter)",
+    "url": "https://x.com/CLEANFIGHTERS",
+    "pass": 3
+   },
+   {
+    "quote": "小川雅人｜フジコホールディングス on X: \"本日は、業務用洗濯機械メ... 本日は、業務用洗濯機械メーカー「東京洗染機械製作所 山梨工場」の見学に伺っております。",
+    "url": "https://x.com/fujikogp_ogawa/status/2107730685100458463",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "米田 達也 - 東京洗染機械製作所 - LinkedIn 米田 達也 - 東京洗染機械製作所 - LinkedIn LinkedIn https://jp.linkedin.com > 達也-米田-b97286119",
+    "url": "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E7%B1%B3%E7%94%B0-b97286119",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tosen.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/solservice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/solservice/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/company/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/solservice/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosen.com/solservice/service/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tosen.com/images/company/index_sum4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://recruit-tosen.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portal.shojihomu.jp/archives/33353",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arwrk.net/recruit/tosen/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/CLEANFIGHTERS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fujikogp_ogawa/status/2107730685100458463",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E7%B1%B3%E7%94%B0-b97286119",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東京洗染機械製作所 会社概要 資本金 設立",
+   "results": [
+    "https://www.tosen.com/company/profile/",
+    "https://recruit-tosen.com/company",
+    "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "https://metoree.com/companies/81584/",
+    "https://compalyze.co.jp/company/5013201006652",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5013201006652",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-636.html",
+    "https://www.openwork.jp/a0C1000000qdOi9/analysis/",
+    "https://www.r-agent.com/company/a0431/",
+    "https://www.tosen.com/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "東京洗染機械製作所 事業内容 売上",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "https://www.gakujo.ne.jp/campus/company/baseinfo/78097/",
+    "https://www.tosen.com/company/profile/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10005410402/",
+    "https://prtimes.com/finance/5013201006652/settlement",
+    "https://www.r-agent.com/company/a0431/",
+    "https://syukatsu-kaigi.jp/companies/87569/word_mouths",
+    "https://catr.jp/companies/ad195/28049",
+    "https://www.tosen.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "東京洗染機械製作所 資金調達 株主",
+   "results": [
+    "https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B2023%E5%B9%B46%E6%9C%8829%E6%97%A5/",
+    "https://portal.shojihomu.jp/archives/33353",
+    "https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B%EF%BC%882026%E5%B9%B46%E6%9C%8829/",
+    "https://www.r-agent.com/viewjob/jkbb1731b9f300d485/",
+    "https://www.youtube.com/watch?v=vzzZuksLWkc",
+    "https://www.nikkei.com/article/DGXZQOUC06A980W3A201C2000000/",
+    "https://www.tks-net.co.jp/corporate/wp-content/uploads/2021/08/e25fbdcb8ccaacd3254e75bc317866d4.pdf",
+    "https://diamond.jp/articles/-/284307",
+    "https://www.zaiten.co.jp/article/2021/11/post-320.html",
+    "https://catr.jp/companies/ad195/28049"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東京洗染機械製作所 導入事例",
+   "results": [
+    "https://www.tosen.com/solservice/solution/",
+    "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "https://arwrk.net/recruit/tosen/",
+    "https://sii.or.jp/setsubi06r/uploads/R6Hsen-202.pdf",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "https://www.gakujo.ne.jp/campus/company/cmp_seminar_apptlist?p1=78097&sitemode=recruit",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000qdOi9",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-636.html",
+    "https://www.tosen.com/",
+    "https://www.tosen.com/solservice/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東京洗染機械製作所 主要取引先",
+   "results": [
+    "https://www.tosen.com/",
+    "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "https://www.gakujo.ne.jp/campus/company/employ/78097/",
+    "https://www.r-agent.com/company/a0431/",
+    "https://metoree.com/companies/81584/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000qdOi9",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10005410402/",
+    "https://job.rikunabi.com/selection/company_jobs/325966740/",
+    "http://www.tosen.com/company/profile/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 東京洗染機械製作所",
+   "results": [
+    "https://note.com/hiharasns/n/nc9ec6fb939b2",
+    "https://note.com/hiharasns/n/n0b5c5012e918",
+    "https://note.com/hiharasns/n/n3f95a96ec55c",
+    "https://note.com/hiharasns/n/nb9e8dc34e62b",
+    "https://note.com/market_analysis/n/n3e9b3946b360",
+    "https://note.com/regalo_ogura/n/nb5d4e8be3f5a",
+    "https://note.com/_____noma/n/n26dd9fc9fb4a",
+    "https://note.com/happy_hebe580/n/n5353e3bbb7e1",
+    "https://note.com/happy_hebe580/n/n8b8943f5ffe5",
+    "https://note.com/clipcorporation/n/n07d5b7147ff6"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com 東京洗染機械製作所",
+   "results": [
+    "https://x.com/yutaronakanishi",
+    "https://jf.x.com/images/media-preview/2112816164716085386",
+    "https://x.com/CLEANFIGHTERS",
+    "https://x.com/fujikogp_ogawa/status/2107730685100458463",
+    "https://x.com/yutaronakanishi/status/1973695967317955013",
+    "https://x.com/meijiairO",
+    "https://x.com/Taito_Kinshicho",
+    "https://x.com/K_S_Factory"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 東京洗染機械製作所",
+   "results": [
+    "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E7%B1%B3%E7%94%B0-b97286119",
+    "https://www.linkedin.com/pub/dir/%E9%81%94%E4%B9%9F/%E7%B1%B3%E7%94%B0",
+    "https://jp.linkedin.com/in/yosuke-sanagawa-9648ba123",
+    "https://jp.linkedin.com/in/yoshihisa-shinada-a1a23898",
+    "https://jp.linkedin.com/in/daisuke-m-0973401a1",
+    "https://jp.linkedin.com/in/hisashi-kimoto-ab48a346",
+    "https://jp.linkedin.com/in/yutaka-saito-12605a104",
+    "https://jp.linkedin.com/in/%E8%A3%95%E8%A8%98-%E5%90%89%E5%B2%A1-83a39627",
+    "https://jp.linkedin.com/in/%E6%98%8E%E5%A4%AB-%E4%BB%8A%E6%9D%91-a0b37815b",
+    "https://jp.linkedin.com/in/jo-matsuo-149216191"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 東京洗染機械製作所",
+   "results": [
+    "https://www.facebook.com/100063884920531/posts/%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%81%AF%E6%9C%AC%E6%97%A511%E6%9C%8823%E6%97%A5%E3%81%AFwtb%E5%B0%8F%E6%9E%97-%E7%9B%B4%E5%93%89%E9%81%B8%E6%89%8B29%E6%AD%B3%E3%81%AE%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%A7%E3%81%99%E6%A8%AA%E6%B5%9C%E3%81%AE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%9E%E3%83%B3%E3%81%A8%E3%81%97%E3%81%A6%E5%83%8D%E3%81%8D%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%92%E6%8C%81%E3%81%A6%E3%81%B0%E7%BE%A4%E3%82%92%E6%8A%9C%E3%81%84%E3%81%9F%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%81%A8%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%8D%E3%82%B9/1643084499125825/?locale=ar_AR",
+    "https://www.facebook.com/100063884920531/posts/%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%81%AF-%E6%9C%AC%E6%97%A511%E6%9C%8823%E6%97%A5%E3%81%AFwtb%E5%B0%8F%E6%9E%97-%E7%9B%B4%E5%93%89%E9%81%B8%E6%89%8B29%E6%AD%B3%E3%81%AE%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%A7%E3%81%99-%E6%A8%AA%E6%B5%9C%E3%81%AE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%9E%E3%83%B3%E3%81%A8%E3%81%97%E3%81%A6%E5%83%8D%E3%81%8D-%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%92%E6%8C%81%E3%81%A6%E3%81%B0%E7%BE%A4%E3%82%92%E6%8A%9C%E3%81%84%E3%81%9F%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%81%A8%E3%82%AF%E3%82%A4/1643084499125825/?locale=zh_CN",
+    "https://www.facebook.com/enesoljpn0115/posts/%E7%B5%8C%E7%94%A3%E7%9C%81%E7%9C%81%E3%82%A8%E3%83%8D%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AE%E6%8E%A1%E6%8A%9E%E7%8E%8790%E4%BB%A5%E4%B8%8A%E3%81%AE%E5%AE%9F%E7%B8%BE%E3%82%92%E8%AA%87%E3%82%8Besj%E3%81%8C%E8%A3%9C%E5%8A%A9%E9%87%91%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%E7%9C%81%E3%82%A8%E3%83%8D%E8%A8%AD%E5%82%99%E3%81%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E3%82%92%E5%BF%9C%E6%8F%B4%E3%81%97%E3%81%BE%E3%81%99-%E8%B3%87%E6%9D%90%E4%BA%BA%E4%BB%B6%E8%B2%BB%E5%85%89%E7%86%B1%E8%B2%BB%E6%A7%98%E3%80%85%E3%81%AA%E4%BE%A1%E6%A0%BC%E3%81%8C%E9%AB%98%E9%A8%B0%E3%81%99%E3%82%8B%E4%B8%AD%E3%81%A7%E7%9C%81%E3%82%A8%E3%83%8D%E8%A8%AD%E5%82%99%E3%81%B8%E3%81%AE%E6%9B%B4%E6%96%B0/1342913394295552/",
+    "https://www.facebook.com/enesoljpn0115/",
+    "https://www.facebook.com/TSURUMIPUMP1924/videos/%E6%95%B7%E9%89%84%E6%9D%BF%E3%81%AE%E6%B4%97%E6%B5%84%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E3%83%84%E3%83%AB%E3%83%9F%E3%81%AE%E6%95%B7%E9%89%84%E6%9D%BF%E6%B4%97%E6%B5%84%E8%A3%85%E7%BD%AE-cpw%E5%9E%8B%E3%81%AA%E3%82%89%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%95%E3%83%88%E3%81%A7%E6%95%B7%E9%89%84%E6%9D%BF%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E5%BE%8C%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%95%E3%83%88%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%9F%E3%81%BE%E3%81%BE%E9%81%A0%E9%9A%94%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%A7%E6%95%B7%E9%89%84%E6%9D%BF%E3%82%92%E8%A3%8F%E8%A1%A8%E5%90%8C%E6%99%82%E3%81%AB%E5%BC%B7%E5%8A%9B/2104253917000216/",
+    "https://www.facebook.com/enesoljpn0115/posts/%E7%A0%95%E7%9F%B3%E6%A5%AD%E6%8E%A1%E7%9F%B3%E6%A5%AD%E9%99%90%E5%AE%9A%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%A9%E3%83%AB%E3%82%92%E9%80%B2%E3%82%81%E3%81%A6%E3%81%84%E3%82%8B%E5%90%8C%E6%A5%AD%E3%81%AE%E5%8F%96%E7%B5%84%E4%BA%8B%E4%BE%8B%E7%B4%B9%E4%BB%8B%E3%82%82823%E9%87%91-esjube%E3%83%9E%E3%82%B7%E3%83%8A%E3%83%AA%E3%83%BC%E5%85%B1%E5%82%AC%E3%81%AE%E8%A3%9C%E5%8A%A9%E9%87%91%E6%B4%BB%E7%94%A8%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BCzoom%E3%81%AB%E3%82%88%E3%82%8B%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E9%96%8B%E5%82%AC%E3%81%8C%E6%B1%BA%E5%AE%9A%E3%81%97/978395030747392/",
+    "https://www.facebook.com/cosmotechjp/videos/%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%90%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BCcv-2-%E5%AE%9F%E6%BC%94%E5%8B%95%E7%94%BB/1009593806108494/",
+    "https://www.facebook.com/kaiminasako/videos/1754377708919631/",
+    "https://www.facebook.com/株東京洗染機械製作所-1541296622849943/",
+    "https://www.facebook.com/東京洗染機械製作所-363082170718557/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東京洗染機械製作所 note 社長",
+   "results": [
+    "https://www.tosen.com/newslist/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E6%B4%97%E6%9F%93%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%80%E5%BD%B9%E5%93%A1%E4%BA%BA%E4%BA%8B2023%E5%B9%B46%E6%9C%8829%E6%97%A5/",
+    "https://note.com/hiharasns/n/nc9ec6fb939b2",
+    "https://job.mynavi.jp/27/pc/search/corp286174/outline.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01376-00.pdf",
+    "https://www.gakujo.ne.jp/campus/company/employ/78097/",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-636.html",
+    "https://syukatsu-kaigi.jp/companies/87569/word_mouths",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000qdOi9",
+    "https://www.tosen.com/recruit/message/",
+    "https://www.tosen.com/company/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東京洗染機械製作所 X 投稿",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/87569/word_mouths",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C1000000qdOi9&q_no=2",
+    "https://x.com/UTokyo_News/photo",
+    "https://syukatsu-kaigi.jp/companies/87569/post_items/11/word_mouths",
+    "https://twitter.com/user/status/1615072017656545300",
+    "https://www.telnavi.jp/phone/0455949882",
+    "https://www.ekiten.jp/shop_1624117/",
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://ja.wikipedia.org/wiki/クリーンファイターズ山梨",
+    "https://www.tosen.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部13頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部13頁・検索11回）"
+ }
+}

@@ -1,0 +1,768 @@
+{
+ "name": "有限会社フィロソフィー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:56:42.998751+00:00",
+ "official_url": "http://www.philo.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役 CEO",
+    "value": "中村　優仁 Masahito Nakamura",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地 Location",
+    "value": "新潟県柏崎市茨目2040番地1 2040-1,Ibarame,Kashiwazaki-shi,Niigata,Japan",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員 Employee",
+    "value": "23名 23 people",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は、プラスチック製品の金型設計、金型製作、金型試作、",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発メーカー様の良きパートナーとして、高い技術力を発揮することが、当社の存在価値と考え、高精度且つ高品質なプラスチック金型製作を行っております",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度且つ高品質なプラスチック製品製作を行っております",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、プラスチック製品の成形、及び、プラスチック金型の設計・製作を業務としています",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "コンピュータや通信機器をはじめ、自動車、ホビー商品、日用品などの、プラスチックボディやパーツなど複雑多岐にわたる製品を手がけています",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発のサイクルが早くなり、精度品質に厳しさを増す業界にあって、製品開発メーカー各位様の、よきパートナーとして好評をいただいています",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は、プラスチック製品の金型設計、金型製作、金型試作、",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は、プラスチック製品の金型設計、金型製作、金型試作、",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発メーカー様の良きパートナーとして、高い技術力を発揮することが、当社の存在価値と考え、高精度且つ高品質なプラスチック金型製作を行っております",
+    "url": "https://www.philo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、プラスチック製品の成形、及び、プラスチック金型の設計・製作を業務としています",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "コンピュータや通信機器をはじめ、自動車、ホビー商品、日用品などの、プラスチックボディやパーツなど複雑多岐にわたる製品を手がけています",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは常に考え一歩ずつ技術の進化を目指し、プラスチック金型と成形のスペシャリストでありたい！",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型の設計・製作・流動解析・プラスチック成形",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "エンジニアリング用プラスチック、自動車用部品、家電・OA機器ハウジング関係",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自然、宇宙、数学、政治、倫理、知識、生命についての探究が、現代とは異なる仕方で結びついていた時代がある",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "道路設計、勤務時間、交通法規、救急医療まで含めることもできる",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "交通工学、医療、福祉、行政財政、地域社会の知識を突き合わせる",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "名称の参照先は、A・E・ヴァン・ヴォークトの1950年刊行のSF小説『宇宙船ビーグル号の冒険』に登場する、架空の学問ネクシャリズム（Nexialism）である",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "ソクラテス、プラトン、アリストテレスの時代には、自然の成り立ちや宇宙の構造、人間の倫理、政治のあり方、芸術の原理など、人間や世界に関するあらゆる探究がこの広範な概念に含まれていた [Q1]",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "| 古代ギリシア | あらゆる知の探究 | 自然、宇宙、倫理、政治、芸術 | 物理学、生物学、倫理学、政治学など |",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "• ソクラテス、プラトン、アリストテレスの時代には、自然・宇宙・倫理・政治・芸術など、人間や世界に関するあらゆる探究が「哲学」の一部でした",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "ソクラテス、プラトン、アリストテレスの時代には、自然の成り立ちや宇宙の構造、人間の倫理、政治のあり方、芸術の原理など、人間や世界に関するあらゆる探究がこの広範な概念に含まれていた [Q1]",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "| 古代ギリシア | あらゆる知の探究 | 自然、宇宙、倫理、政治、芸術 | 物理学、生物学、倫理学、政治学など |",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2040-1,Ibarame,Kashiwazaki-shi,Niigata,Japan",
+    "url": "https://www.philo.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail:y.yamagishi@careerphilosophy.co.jp",
+    "url": "https://careerphilosophy.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年公刊のDynamic Cheatsheetは、その具体的な実装例である",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "［10］Espeland, W. N. & Sauder, M.（2007）, “Rankings and Reactivity: How Public Measures Recreate Social Worlds.” American Journal of Sociology, 113(1), 1–40.",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "［26］Suzgun, M. et al.（2026）, “Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory.” EACL 2026, 7080–7106.",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは下記のメールフォームよりご連絡ください",
+    "url": "https://careerphilosophy.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "e-mail:y.yamagishi@careerphilosophy.co.jp",
+    "url": "https://careerphilosophy.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ - 有限会社フィロソフィー — 自動返信メールがセキュリティソフトによって、迷惑メールとして処理されている場合があります。 メールソフトの「迷惑メールフォルダ」や「削除フォルダ」等をご確認ください。",
+    "url": "https://www.philo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | キャリアフィロソフィー — 転職までの流れ よくある質問 お問い合わせ 〒180-0006 東京都武蔵野市中町1-11-16 e-mail:y.yamagishi@careerphilosophy.co.jp",
+    "url": "https://careerphilosophy.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 フィロソフィー 新潟県 柏崎市 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/78727/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "フィロソフィーとは何をすることか——部分・全体・比較・過程・身体・... Jul 20, 2026 · はじめに——なぜ「哲学」ではなくフィロソフィーなのか 日本語の「哲学」は、明治期に西周が西洋の philosophy を翻訳する過程で成立した語である。 西周は「理学」「窮理学」「希哲学」「希賢学」などを試した後、最終的に「哲学」を採用した。",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "哲学とは?:現代までのフィロソフィー史概略｜石部統久@mototchen Nov 22, 2025 · AIがもたらす新しい社会、新しい知のあり方に対して、「責任」「人間性」「公正性」といった根本的な問いを再構築していくことこそが、専門科学時代のフィロソフィーの真の使命である。",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "西洋の学問 フィロソフィー（西洋哲学）とは何か と その行き詰まりに... 特に、本レポートは以下の視点から、提供資料の叙述を批判的に分析し、拡張する。 第一に、フィロソフィーが知の母体から専門知の基礎へと変容していった歴史的過程を、より詳細な学術的文脈で再構築する。",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "何を大切にする？ - 自分自身のフィロソフィー（哲学）【第一部-④】｜... Oct 23, 2025 · なぜ「フィロソフィー」が大切なのか？ 「価値観なんて、就職活動でそんなに重要？ 」 と思うかもしれません。 でも、これが驚くほど、そして決定的に重要なのです。 フィロソフィーが明確になることには、3つの大きなメリットがあります。",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィーの人気・新着記事まとめ｜note 【フィロソフィー】個人の生き方や企業の経営指針となる、根源的な思想や価値観を扱っています。 組織の理念浸透やスポーツの育成方針、日々の暮らしを支える人生哲学など、様々な視点の記事が集まっています。",
+    "url": "https://note.com/tag/フィロソフィー",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "フィロソフィーとは何をすることか——部分・全体・比較・過程・身体・言語・AIをつなぎ直す 改訂版｜石部統久@mototchen",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィーとは何をすることか——部分・全体・比較・過程・身体・言語・AIをつなぎ直す 改訂版",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "わからない３類型は改定前稿による。現時点の稿は別途記載。",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "——部分・全体・比較・過程・身体・言語・AIをつなぎ直す",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "シン・ネクシャリズムによるフィロソフィーセミナー",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "対話・既稿・資料調査に基づく再構成・文章化：ChatGPT6.2超高",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "隣の研究室の人が何を研究しているか、説明できるだろうか。",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "その研究は、自分の研究とどこでつながっているのか。相手の研究成果を使えば、自分の問題を解決できるのか。逆に、自分の研究が相手の研究の前提を変えることはないのか。",
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "pass": 3
+   },
+   {
+    "quote": "哲学とは?:現代までのフィロソフィー史概略｜石部統久@mototchen",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "哲学とは?:現代までのフィロソフィー史概略",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "結論を言えばフィロソフィーという西洋哲学は全個別科学総体としての西洋学問であったのです。",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "現代日本において残り物学問である哲学は認識論、倫理学、存在論ともいうということだそうです。",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "https://g.co/gemini/share/fb395d8b3950",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "https://gemini.google.com/share/3cb6c903ad13",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "哲学の「行き詰まり」を再定義する：知の分化と専門科学時代の新たな使命",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "提供された資料は、哲学（フィロソフィー）が歴史的にその意味を「あらゆる知の探究」から、現代の「西洋哲学史」へと狭めていった過程を整理している [Q1]。そして、この歴史的変遷の帰結として、現代の哲学が倫理学、認識論、存在論、論理学といった各部門で「行き詰まり」に直面しているという見解を示している [Q3]。この「行き詰まり」の根拠は、普遍的な真理や絶対的な根拠を提示できなくなったこと、そして各部門が専門科学に役割を奪われたことに求められている。",
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "pass": 3
+   },
+   {
+    "quote": "西洋の学問 フィロソフィー（西洋哲学）とは何か と その行き詰まりについての問答｜石部統久@mototchen",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "西洋の学問 フィロソフィー（西洋哲学）とは何か と その行き詰まりについての問答",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "https://g.co/gemini/share/fb395d8b3950",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "「フィロソフィーとは自由七科のことだったのに現在西洋哲学とか西洋哲学史とかいわれているものはなんなのでしょうか?分かりやすく説明してください」というプロンプト案を書いてください",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "なるほど！ではご要望のテーマに合わせた プロンプト案 をまとめてみました。",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "「フィロソフィー（哲学）はもともと自由七科（文法・修辞・論理・算術・幾何・天文・音楽）を含む広い知の学問体系を指していました。しかし、現代では“西洋哲学”や“西洋哲学史”といった狭い意味で扱われることが多いです。なぜこのように意味が変化したのか、歴史的背景（古代ギリシア、中世スコラ学、近代の学問分化など）を踏まえて、一般の人にも分かりやすく説明してください。」",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "この形でどうでしょう？ もし「学術的に詳しく」か「高校生・一般人向けにやさしく」など調整したい方向性があれば、それに合わせて修正できますよ。",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "https://chatgpt.com/s/t_68bec183dbb88191921acdafb072254b",
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "pass": 3
+   },
+   {
+    "quote": "何を大切にする？ - 自分自身のフィロソフィー（哲学）【第一部-④】｜髙平 聡＠株式会社プロジェクトタネ代表",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "何を大切にする？ - 自分自身のフィロソフィー（哲学）【第一部-④】",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "さて、ここまでで、 あなたの「エンジン」となる",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "力強いエンジンを積み、目指す場所が定まったら、次はその目的地まで、どうやって迷わずに、そしてあなたらしく進んでいくか、ですよね。",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "航海の途中で予期せぬ嵐に遭遇したり、濃い霧に包まれて進路を見失いそうになったりすることもあるでしょう。",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "そんな時、あなたの進むべき方向を指し示し、",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "どんな状況でもブレない判断を助けてくれる「羅針盤」。",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "この「心のコンパス」こそが、MVPの３つ目の要素である 「",
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィーの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "個人の生き方や企業の経営指針となる、根源的な思想や価値観を扱っています。",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "組織の理念浸透やスポーツの育成方針、日々の暮らしを支える人生哲学など、様々な視点の記事が集まっています。",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "個人の生き方や企業の経営指針となる、根源的な思想や価値観を扱っています。組織…",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "逆張り王決定戦2026「常識を疑う者は批評家になれる。常識がなぜ生まれたかを理解する者は研究者になれる。そして、常識がなくても社会が成立する仕組みをつくる者だけが、時代を変えられる。」",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "「目的はお読みください」で失われるもの――公立学校にいまこそ必要な「フィロソフィー」と子どもの自立",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "監督に頼らないチームづくり──ラオスで僕たちが選んだ「選手が決める」サッカー",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "創業10年 ビビッドガーデンの新Mission / Vision / Philosophy",
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "フィロソフィーのダンス (@DFP_2015) / X 「フィロソフィーのダンス The Last Dance ～DFP Forever！ ～」 本日をもちましてフィロソフィーのダンスは約11年間の活動に幕をおろし、活動を終了いたします。 これまでの皆様の愛とご支援、メンバー・スタッフ一同心から感謝いたします。",
+    "url": "https://x.com/DFP_2015",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィーのダンス、11年ぶりの感動ラストライブで大団円 2015年に結成された5人組アイドルグループ、フィロソフィーのダンスが6月13日、東京・LINE CUBE SHIBUYAでラストライブ「The Last Dance ～DFP Forever！ ～」を完売の大盛況で開催。",
+    "url": "https://x.com/i/trending/2066816580386783482",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィーのダンス、11年活動に幕 ラストライブ見逃し配信が最終... 2015年デビュー以来、FUNK・SOUL・DISCOのグルーヴと哲学的な歌詞、コミカルなダンスでアイドルシーンを刺激したフィロソフィーのダンスが、6月13日の最終公演で11年の活動を終了。",
+    "url": "https://x.com/i/trending/2070497393292837045",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィー67 (@Philosophy1967) / X おはようございます😃 2026年11月30日 5:25 3℃ 今日 この一日を無事に迎えられ 感謝です🙇🙇♀️ 朝の起床がとても辛くなりました。 今日もゆっくり一歩 前進しましょう🚶🏻♂️ ️🚶🏻♀️ ️ 善き一週間をお過ごしください🍀😊🍀",
+    "url": "https://x.com/Philosophy1967",
+    "pass": 3
+   },
+   {
+    "quote": "フィロソフィー67 (@Philosophy1967) / X Aug 7, 2019 · おはようございます😃 2026年12月1日 火曜日 5:35 7℃ 今日 この一日を無事に迎えられ 感謝です🙇♀️🙇 今日も 絶望せず 卑屈にならず ゆっくり一歩ずつ 歩んでいきましょう🚶🏻♀️ ️🚶🏻♂️ ️ 小さな一歩 大きな前進 善き一日をお過ごしください🍀😊🍀",
+    "url": "https://x.com/Philosophy1967",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "キャリアフィロソフィー株式会社 | LinkedIn キャリアフィロソフィー株式会社 | LinkedInのフォロワー数5人。 IPO準備会社、IPO後間もない成長企業へ、管理系人材、スペシャリスト、社外役員等を紹介しています。",
+    "url": "https://jp.linkedin.com/company/careerphilosophy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "philosophy - Facebook有限会社 フィロソフィー | Kashiwazaki-shi NiigataMACKINTOSH PHILOSOPHY - Facebookクロス・フィロソフィーズ株式会社 | Shinjuku-ku Tokyophilosophy - Facebookアルビオン フィロソフィ | Yokohama Kanagawa - Facebookphilosophy - Facebook 2 days ago · some things are too good not to pass down. 🤍 from one generation to the next, share the philosophy essentials that bring you comfort and joy. #worldkindnessday Aug 2, 2017 · ",
+    "url": "https://www.facebook.com/philosophyus/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 フィロソフィー | Kashiwazaki-shi NiigataMACKINTOSH PHILOSOPHY - Facebookクロス・フィロソフィーズ株式会社 | Shinjuku-ku Tokyophilosophy - Facebookアルビオン フィロソフィ | Yokohama Kanagawa - Facebookphilosophy - Facebook Aug 2, 2017 · こんにちは、フィロソフィーの五十嵐です。 今年も新潟工科大学より職業実習生が来ています。 機械制御システム工学科3年生の岡本君 (画像右側) 2週間の短い期間ですが、ものづくりに携わっている 弊社で沢山のことを学んでいってください。 これからの時季は、コートが着こなしの主役になりま す。 マッキントッシュ フィロソフィーでは、圧倒的ベストセラー「ウェリン トン」をはじめ、ビジネスからカ",
+    "url": "https://www.facebook.com/philo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "MACKINTOSH PHILOSOPHY - Facebookクロス・フィロソフィーズ株式会社 | Shinjuku-ku Tokyophilosophy - Facebookアルビオン フィロソフィ | Yokohama Kanagawa - Facebookphilosophy - Facebook これからの時季は、コートが着こなしの主役になりま す。 マッキントッシュ フィロソフィーでは、圧倒的ベストセラー「ウェリン トン」をはじめ、ビジネスからカジュアルまで幅広く 網羅できるコートを豊富にラインナップしています。 Aug 11, 2026 · クロス・フィロソフィーズ株式会社, Shinjuku-ku. 487 followers. 日本初、哲学の専門知と方法論を社会実装する「哲学コンサル会社」。 2017年設立。 #哲学で起業 #哲学シンキング #哲学コンサルティング #フィ",
+    "url": "https://www.facebook.com/MACKINTOSHPHILOSOPHY/",
+    "pass": 3
+   },
+   {
+    "quote": "クロス・フィロソフィーズ株式会社 | Shinjuku-ku Tokyophilosophy - Facebookアルビオン フィロソフィ | Yokohama Kanagawa - Facebookphilosophy - Facebook Aug 11, 2026 · クロス・フィロソフィーズ株式会社, Shinjuku-ku. 487 followers. 日本初、哲学の専門知と方法論を社会実装する「哲学コンサル会社」。 2017年設立。 #哲学で起業 #哲学シンキング #哲学コンサルティング #フィロソフィーディレクション #社会課題 #ビジネス Aug 6, 2026 · 【給予肌膚煥然一新的感覺 】 日常定時的護膚才能確保肌膚穩定的健康，疏於護膚只 會讓肌膚變得暗啞鬆弛😟想要讓肌膚煥然一新，更加要 選用合適的護膚和潔面產品💓爲您推薦philosophy皇牌 產品purity m",
+    "url": "https://www.facebook.com/c.philos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.philo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.philo.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.philo.jp/technology/ultra-precision-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.philo.jp/technology/microfabrication/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerphilosophy.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fjs.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mototchen/n/n56cfae4c839a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mototchen/n/nf07aa63546f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mototchen/n/n2ffce90126f9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DFP_2015",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/trending/2066816580386783482",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/trending/2070497393292837045",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Philosophy1967",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/careerphilosophy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/philosophyus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/philo.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MACKINTOSHPHILOSOPHY/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/c.philos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Philosophy1967",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フィロソフィー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://mono.ipros.com/cg1/試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィロソフィー 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "フィロソフィー お問い合わせ メール",
+   "results": [
+    "https://www.philo.jp/contact/",
+    "https://careerphilosophy.co.jp/contact/",
+    "https://fjs.jp/お問い合わせ/",
+    "https://ac-philosophy.com/contact",
+    "https://ja.nc-net.or.jp/company/78727/inquiry/input/",
+    "https://myphilosophy.global/contact/",
+    "https://conflict.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フィロソフィー",
+   "results": [
+    "https://note.com/mototchen/n/n56cfae4c839a",
+    "https://note.com/mototchen/n/nf07aa63546f2",
+    "https://note.com/mototchen/n/n2ffce90126f9",
+    "https://note.com/satoshi_takahira/n/nd814387e1a5a",
+    "https://note.com/cyberphilosophy/n/n26522d0ac225",
+    "https://note.com/joyful_stilt2129/n/n75eab495a11a",
+    "https://note.com/q2t/n/nae3675f67176"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フィロソフィー",
+   "results": [
+    "https://x.com/DFP_2015",
+    "https://x.com/i/trending/2066816580386783482",
+    "https://x.com/i/trending/2070497393292837045",
+    "https://x.com/Philosophy1967",
+    "https://x.com/halu_philosophy",
+    "https://x.com/philosophy092",
+    "https://x.com/philosophy_775"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フィロソフィー",
+   "results": [
+    "https://jp.linkedin.com/company/careerphilosophy",
+    "https://www.linkedin.com/company/philosophy",
+    "https://www.linkedin.com/company/philosophy-communication",
+    "https://ca.linkedin.com/in/tasneemalsayyed",
+    "https://au.linkedin.com/jobs/view/philosophy-phd-benchmark-specialist-at-mercor-4475158131",
+    "https://jp.linkedin.com/posts/泰幸-岡野-570655282_経営者シリーズ-稲盛和夫-京セラフィロソフィー-activity-7380272103150985216-GZvy",
+    "https://ee.linkedin.com/in/casper-sadaf-ghaffari-zaki-b874662a2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フィロソフィー",
+   "results": [
+    "https://www.facebook.com/philosophyus/",
+    "https://www.facebook.com/philo.jp/",
+    "https://www.facebook.com/MACKINTOSHPHILOSOPHY/",
+    "https://www.facebook.com/c.philos/",
+    "https://www.facebook.com/philosophyhk/",
+    "https://www.facebook.com/albionphilosophy/",
+    "https://www.facebook.com/philosophyThailand/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィロソフィー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.com/tag/フィロソフィー",
+    "https://note.toyota-battery.com/n/ncc4a7527c9b7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/hashtag/社長"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィロソフィー X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/フィロソフィーのダンス/?ei=UTF-8&rkf=1&ifr=tl_cbz",
+    "https://x.com/Philosophy1967",
+    "https://danceforphilosophy.com/news/2026/03/23/6632",
+    "https://www.youtube.com/channel/UC29nPPYXVGIhE3ZDMzLSbPQ",
+    "https://x.com/hisakkyan/status/2110895568663032148",
+    "https://socialxup.com/halu_philosophy",
+    "https://xfolio.jp/portfolio/official/fan_community/49770"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部20頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部20頁・検索9回）"
+ }
+}

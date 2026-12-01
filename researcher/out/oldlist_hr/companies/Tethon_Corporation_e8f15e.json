@@ -1,0 +1,953 @@
+{
+ "name": "Tethon Corporation",
+ "aliases": [],
+ "context": "旧営業リスト｜Ceramic materials｜未接触",
+ "researched_at": "2026-12-01T20:54:13.335152+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Tethon Corporation and Showa Denko America develop their first UV resin for ceramic additive manufacturing",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "– and outside of the additive manufacturing (AM) industry. The latest is Japanese chemical giant",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Ceramics Additive Manufacturing Production Markets: 2019-2030",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "” from SmarTech Analysis. However, the ceramic 3D printing space remains a small one. Only a handful of 3D printer manufacturers, such as",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Chair manufacturer Thonet pioneered bending wood, mass production, and composites. Then a strange wooden airplane takes to the skies and, against all expectations, does well. It takes on many roles and...",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Applications on Display at RAPID 2026: CERATIZIT & 3D Systems",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Applications are where it’s at in the additive manufacturing (AM) industry. At the recent RAPID+TCT in Boston, I met with a few companies to learn about some of their very...",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D’s reach extends far beyond its headquarters in Omaha Nebraska and facility in Millersville Maryland. With over 1,700 customers worldwide, our materials and solutions have left an indelible mark on the global additive manufacturing landscape. From North America to Europe, Asia, and beyond, our commitment to quality and innovation has resonated with creators and industry leaders alike.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D understands that each project is unique, and that’s why we offer customized solutions tailored to the specific needs of our clients. Whether it’s developing specialty ceramic materials for government projects or providing materials for various additive manufacturing platforms, we take pride in being a reliable partner in innovation.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you for your interest in working for Tethon 3D. We’re looking for great people to join our team and help us revolutionize ceramic additive manufacturing.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by manufacturers",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Establishing a global standard for optimizing and controlling chocolate production lines. Saved millions of chocolate truffles through data-driven setpoint recommendations.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Powering visual inspection workflows across 20 factories. Delivered $10M+ in savings by replacing legacy quality systems and supporting a zero customer-complaint target.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Enabling cross-factory root cause analysis. Awarded with the 2024 Open Bosch Award for significant reductions in CO₂ emissions, scrap, and rework.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Improving process understanding across complex metal manufacturing operations. Identified significant savings potential through increased first-pass yield.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Stabilizing formulated product manufacturing with data-driven centerlining. Reduced manual batch rework by 72%, improving first-pass yield across lines.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Accelerating troubleshooting in electric motor manufacturing. Enabled 4× faster identification of failure drivers, reducing field returns.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Identified critical quality drivers across 3,000+ transistor manufacturing process parameters, resulting in a 51% scrap reduction. Delivered $1M+ in increased sales.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Leading manufacturers use Ethon",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "The world’s top manufacturers use Ethon to understand, improve, and control their production processes.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Why do the world’s top manufacturers trust Ethon?",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Ethon is the technology leader in Industrial AI. The platform is backed by 100+ scientific publications and used by many Fortune 500 manufacturers worldwide. Ethon is consistently recognized by independent institutions such as the World Economic Forum, Gartner, and Forbes for its leadership in applied AI.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond recognition, Ethon is proven in large-scale, multi-factory deployments, with a forward-deployed team that helps customers move from first use cases to global rollouts with multi-million–dollar impact.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Ethon operates globally, with offices in Zurich and New York City. We serve manufacturing customers across Europe, North America, Asia, and Africa, supporting both regional deployments and large, multi-factory rollouts worldwide.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Ethon is used across discrete, continuous, batch, and hybrid manufacturing. Customers include leaders in automotive, industrial equipment, food & beverage, chemicals, pharmaceuticals, and consumer goods.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Customers see measurable operational impact: up to 5%+ throughput increases, up to 80% scrap reduction, and $20M+ in factory cost savings across deployments.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the numbers, teams gain faster problem resolution, more stable processes, and improvements that can be reused across lines and factories instead of being rediscovered over and over again.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Ethon is the technology leader in Industrial AI. The platform is backed by 100+ scientific publications and used by many Fortune 500 manufacturers worldwide. Ethon is consistently recognized by independent institutions such as the World Economic Forum, Gartner, and Forbes for its leadership in applied AI.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Bison 1000 DLP Printer",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Price range: $850.00 through $3,000.00",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "This product has multiple variants. The options may be chosen on the product page",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Original price was: $850.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Current price is: $495.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Original price was: $695.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Current price is: $450.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Price range: $995.00 through $2,250.00",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Original price was: $595.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Current price is: $325.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bison Bio DLP Printer",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Original price was: $995.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Current price is: $795.00.",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Wash – 2 Gallon",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading the Future of Ceramic 3D Printing",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "April 1, 2022",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Materials",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "has established itself as a leading developer of ceramic materials for 3D printing. Its work has not gone unnoticed by increasingly important businesses",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "has partnered with Tethon to develop a high purity alumina resin for 3D printing.",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "April 3 – 4.",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Parts 3D printed using new alumina resin from Showa Denko and Tethon. Image courtesy of Tethon Corporation.",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "The ceramics 3D printing segment is projected to be worth $4.8B by 2030, according to the “",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Ceramics Additive Manufacturing Production Markets: 2019-2030",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "” from SmarTech Analysis. However, the ceramic 3D printing space remains a small one. Only a handful of 3D printer manufacturers, such as",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Stay up-to-date on all the latest news from the 3D printing industry and receive information and offers from third party vendors.",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Upload your 3D Models and get them printed quickly and efficiently.",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrinting Business Directory",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Research",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction 3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "WASP Mixes Earth and Plastic to Make Recyclable 3D Printed Composites",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Military 3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Chair manufacturer Thonet pioneered bending wood, mass production, and composites. Then a strange wooden airplane takes to the skies and, against all expectations, does well. It takes on many roles and...",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Events",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Register to view and download proprietary industry data from AM Research and 3DPrint.com",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading the Future of Ceramic 3D Printing",
+    "url": "https://tethon3d.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionizing ceramic 3d printing to make the impossible, possible.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "At the core of Tethon 3D is a team of material scientists, engineers, and professionals who bring unmatched expertise to every project. With a dedication to staying at the forefront of technological advancements, our team collaborates seamlessly to develop materials that meet the evolving needs of our diverse clientele.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D understands that each project is unique, and that’s why we offer customized solutions tailored to the specific needs of our clients. Whether it’s developing specialty ceramic materials for government projects or providing materials for various additive manufacturing platforms, we take pride in being a reliable partner in innovation.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Quality is not just a standard at Tethon 3D; it’s a commitment that runs through every aspect of our operations. Our materials undergo rigorous testing and refinement, ensuring that each product meets and exceeds the highest industry standards.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D materials and 3D printing processes are covered by US Patents and other intellectual property.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D was founded in Omaha, Nebraska in 2014 and is privately held. The company is a member of the American Ceramic Society and America Makes.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D’s Innovations in the press.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "via 3DPrint.com",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Right now, we’re hiring:",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales and Marketing (2)",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Establishing a global standard for optimizing and controlling chocolate production lines. Saved millions of chocolate truffles through data-driven setpoint recommendations.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizing spray drying processes to stabilize critical quality attributes. Enabling consistent moisture control and process optimization.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Applying advanced process control to cacao winnowing to optimize nib–shell separation while improving process stability.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Supporting advanced root cause analysis across complex production processes. Augmenting process experts and data scientists with a unified analytics process.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Supporting complex assembly operations amid labor shortages. Enabling (junior) engineers to deliver reliable root cause analysis across hundreds of process parameters.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Improving process understanding across complex metal manufacturing operations. Identified significant savings potential through increased first-pass yield.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Improving quality in footware through a unified digital backbone and AI-powered visual quality inspection.",
+    "url": "https://www.ethon.com/customers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tethon 3D — SiCast (385-405 nm) 1 Liter $850.00 Add to cart Bison 1000 DLP Printer $17,995.00 Add to cart Zirconia Resin (5Y) 385-405 nm (New formula)- 1 Liter $850.00 – $3,000.00Price range: $850.00 through $3,000.00 Select options This product has multiple variants. The options may be chosen on the product page Lithium Disilicate UV Resin (385-405 nm)",
+    "url": "https://tethon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D ... — Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin New AM Machines, Materials Fill Niches Tethon Corporation and Showa Denko America develop their first UV resin for ceramic additive manufacturing",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D ... — Apr 1, 2022 · Nebraska-based Tethon Corporation has established itself as a leading developer of ceramic materials for 3D printing. Its work has not gone unnoticed by increasingly important businesses in– and ...",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "www.tethon.com — www.tethon.com",
+    "url": "https://www.tethon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Tethon 3D — Tethon 3D collaborates with the most exciting people in the world",
+    "url": "https://tethon3d.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "About | Tethon 3D — Mar 25, 2026 · A Global Impact Tethon 3D’s reach extends far beyond its headquarters in Omaha Nebraska and facility in Millersville Maryland. With over 1,700 customers worldwide, our materials and solutions have left an indelible mark on the global additive manufacturing landscape.",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Trilogy-Net Inc. Solves PCB Manufacturing ... — Case Study: Trilogy-Net Inc. Solves PCB Manufacturing Challenge with C-Lite from Tethon 3D and Mechnano1034 DownloadsDownload Now",
+    "url": "https://mechnano.com/sdm_downloads/case-study-trilogy-net-inc-solves-pcb-manufacturing-challenge-with-c-lite-from-tethon-3d-and-mechnano/",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon 3D 2026 Company Profile: Valuation, Funding ...Teton Revenue, Funding & ValuationTethon3D — Company Profile | The Company CheckTeton — Funding, Investors & Team | SeedtableTethon3D - 2026 Company Profile, Team, Funding & Competitors ...Tethon 3D Stock Price, Funding, Valuation, Revenue ...Teton: Funding, Team & Investors | Startup Intros — Tethon 3D is a Private company. What is Tethon 3D’s",
+    "url": "https://pitchbook.com/profiles/company/94116-52",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon3D — Company Profile | The Company Check — Oct 15, 2026 · About Tethon3D Tethon3D is a company based in Omaha (United States) founded in 2011. Tethon3D has raised $750 thousand across 3 funding rounds. Tethon3D has completed 1 acquisition, including Technology Assessment & Transfer.",
+    "url": "https://www.thecompanycheck.com/company/b/tethon3d/8grrp8zhop0ej3lyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tethon3D - 2026 Company Profile, Team, Funding & Competitors ... — Mar 31, 2026 · Tethon3D is a seed company based in Omaha (United States), founded in 2011 by Karen Linder and James Linder. It operates as a Manufacturer of Ceramic 3D Printing materials. Tethon3D has raised $750K in funding. The company has 32 active competitors, including 4 funded and 1 that has exited. Its top competitor s inclu",
+    "url": "https://tracxn.com/d/companies/tethon3d/___IwoNKZ-Y8-fQqmhnjHTL0v-Mi1tcA9oqJlxpoSeZZA",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin - 3DPrint.com | Additive Manufacturing Business",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "– and outside of the additive manufacturing (AM) industry. The latest is Japanese chemical giant",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "japan chemical company",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@tethon3d.com",
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to Our Email Newsletter",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "info@3dprint.com",
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "pass": 3
+   },
+   {
+    "quote": "info@tethon3d.com",
+    "url": "https://tethon3d.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "If you’d like to work with us, please let us know which position interests you and contact us at",
+    "url": "https://tethon3d.com/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#tethon\" - Results on X | Live Posts & Updates Results for \"#tethon\" on X (Twitter). Find the latest posts, discussions, and updates about #tethon. 4 results found.",
+    "url": "https://x.com/hashtag/tethon",
+    "pass": 3
+   },
+   {
+    "quote": "@tethon | X The latest posts from @tethon",
+    "url": "https://x.com/tethon",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://tethon3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.honda/jp/news/2026/4260305b.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tethon3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zett.jp/brand/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zettshop.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tetongravity.com/japan-by-van/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tethon.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://tethon3d.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tethon3d.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teton.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ethon.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/94116-52",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/teton-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/tethon3d/8grrp8zhop0ej3lyo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/teton",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/tethon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tethon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/tethon",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tethon 日本 導入",
+   "results": [
+    "https://tethon3d.com/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://global.honda/jp/news/2026/4260305b.html",
+    "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "https://lung-dr.com/ipf_trepro/",
+    "https://carview.yahoo.co.jp/article/detail/7e3f62b33a60f7548d41ed74b5fa03105f7457d3/",
+    "https://bestcarweb.jp/feature/column/1425009"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tethon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toshin-dental.com/",
+    "https://tethon3d.com/",
+    "https://zett.jp/brand/",
+    "https://zettshop.net/",
+    "https://aton-tokyo.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tethon Japan",
+   "results": [
+    "https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/",
+    "https://www.tetongravity.com/japan-by-van/",
+    "https://www.tethon.com/",
+    "https://tethon3d.com/",
+    "https://www.teton-bros.com/",
+    "https://www.teton-bros.com/en",
+    "https://ja.wikipedia.org/wiki/Teyon_Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Tethon manufacturing customer case study",
+   "results": [
+    "https://tethon3d.com/case-studies/",
+    "https://tethon3d.com/about/",
+    "https://www.teton.ai/case-studies",
+    "https://www.ethon.com/customers",
+    "https://mechnano.com/sdm_downloads/case-study-trilogy-net-inc-solves-pcb-manufacturing-challenge-with-c-lite-from-tethon-3d-and-mechnano/",
+    "https://www.casestudies.com/company/superbase/case-study/teton-gravity-research-customer-case-study",
+    "https://mechnano.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tethon white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tethon founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/94116-52",
+    "https://prospeo.io/c/teton-revenue",
+    "https://www.thecompanycheck.com/company/b/tethon3d/8grrp8zhop0ej3lyo",
+    "https://seedtable.com/companies/teton",
+    "https://tracxn.com/d/companies/tethon3d/___IwoNKZ-Y8-fQqmhnjHTL0v-Mi1tcA9oqJlxpoSeZZA",
+    "https://www.cbinsights.com/company/tethon-3d/financials",
+    "https://startupintros.com/orgs/teton"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Tethon",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/iPad+mini+8",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/ochyai/n/n7a1dbd68c8fa",
+    "https://note.com/daikidomon/n/nda4c7c33c74f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Tethon",
+   "results": [
+    "https://x.com/hashtag/tethon",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/tetoncryptocap",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/tethon/status/2116432421998752188"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Tethon",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Tethon",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Tethon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tethon X 投稿",
+   "results": [
+    "https://x.com/tethon",
+    "https://x.com/hashtag/tethon",
+    "https://www.tethon.com/",
+    "https://tethon3d.com/about/",
+    "https://tethon3d.com/",
+    "https://atlasoutdoorsusa.com/tetonx/",
+    "https://www.careerkoumei.jp/articles/x-toukou-kakikata-complete-guide"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

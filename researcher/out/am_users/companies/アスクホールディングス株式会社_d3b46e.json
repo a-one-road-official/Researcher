@@ -1,0 +1,1153 @@
+{
+ "name": "アスクホールディングス株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:51:06.771220+00:00",
+ "official_url": "https://www.ask.gr.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒381-0023　長野県長野市風間2034-25",
+    "url": "https://ask.gr.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "本店所在地",
+    "value": "〒381-0023 長野県長野市風間2034-25",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "Japan 〒",
+    "url": "https://ask.gr.jp/contact",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "60名",
+    "url": "https://ask.gr.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "60名",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工業資材製造販売事業 プロモーション支援事業 飲食FC運営事業 美容・健康食品販売事業 外国語講座事業 太陽光発電事業",
+    "url": "https://ask.gr.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "多 角 化 事 業",
+    "value": "会社の中で「起業」するようなイメージで、幾つもの事業を立ち上げています。",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "工業資材4事業 ゴム、スポンジ、プラスチック、金属製品製造、販売および輸出入 スポーツ資材事業 スキー、スノーボード材料の製造販売および輸出入 小型レーザー加工機ULS事業 輸入・販売・レンタル事業 美容健康事業 ノニジュース・プラセンタ等の健康食品企画・輸入・販売 M&A事業 中小企業の事業継続サポート FC事業 コメダ珈琲、幼児教育コペル 外国語教育事業 太陽光発電事業 スタートアップ支援事業 動画制作・PRサポート支援事業 外国人人材派遣事業 ベンチャーキャピタル事業",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種小ロットから量産品までお客様のご要望にお応えします",
+    "url": "https://ask.gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アスクホールディングスではお客様のニーズに合わせ、多品種小ロットから量産品まで様々な機械設備を駆使しコストパフォーマンスの高い製品をお届けしております",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形とは、単板状の樹脂シートを加熱軟化させ、シートと型との空間を真空状態にすることによりシートを型に密着させ、目的の形状を得る成形方法で、多品種少量生産も可能です",
+    "url": "https://ask.gr.jp/industry/product/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工のような専用の金型を必要としませんので、試作1個から製作が可能です",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から、部品加工、組み立てまでのユニット化、アフターフォローまで対応をいたします",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 1
+   },
+   {
+    "quote": "1個試作から量産までの対応ができます",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、特殊な治具を使用したスポンジの圧入、発泡、ゴムライニング等、小ロットから量産の対応まで豊富な納入実績がございます",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "試作品作成は、お気軽にお申し付けください",
+    "url": "https://ask.gr.jp/industry/product/leadframe",
+    "pass": 1
+   },
+   {
+    "quote": "試作の作成により製品改善の可能性を検討します",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "私どもは、今後も国内はもとより海外の技術情報も収集し、お客様の設計支援から、試作、量産、アフターフォローまでトータルでサポートできる体制を整えてまいります",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産、出荷、アフターフォローまできめ細かく対応し、お客様のご要望の実現にスタッフが誠意と責任を持って担当させていただきます",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "1個試作から対応！短納期対応、高品質（精度）お任せください！",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から、部品加工、組み立てまでのユニット化、アフターフォローまで対応",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "1個試作から量産まで、また、現在ある製品への追加工にも対応いたします",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作：お打合せ後、最適条件をご提案いたします",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "■少量・小ロット：1個より対応します",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "また、ISO9001の基準に基づいた管理体制を導入し、試作から量産、出荷、アフターフォローまで、",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "スムーズに水分を吸収するため、半導体・電子・精密機器・医薬品などの広く利用されています",
+    "url": "https://ask.gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体パッケージに使用されるリードフレームにメッキ処理を行うためのマスクを製造しています",
+    "url": "https://ask.gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では、半導体精密部品、ゴム・プラスチックなどの化成品以外にも様々な分野の製品を扱い、すべての事業の母体として工業資材の製造販売を行っています",
+    "url": "https://ask.gr.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状も金型無しで正確に出来上がります",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "主として耐油性を必要とする工業用部品に用いられ、特に自動車部品関連分野が多いです",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用部品・コンベヤベルト・スチームホース・電線被覆・窓枠ゴムなどに使用されています",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "テレビ・ラジオなどの家電部品・自動車関連部品・医療関連機器・食品関連機器部品・電卓等絶縁部品・注射液容器・哺乳瓶の乳首・その他工業用耐熱耐寒・パッキン・Ｏリング・ガスケットなど使用されています",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のトランスミッション・クランクシャフト関係のパッキンやシール・バルブシステムなどに利用されています",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "自動車タイヤ・運動用品・床タイル・ゴムカバーロール・ベルトなどに使用されます",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形は、加熱溶融させた材料を金型内に射出注入し、冷却・固化させ成形品を作る方法です",
+    "url": "https://ask.gr.jp/industry/product/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工のような専用の金型を必要としませんので、試作1個から製作が可能です",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作する必要がありませんので加工データ（紙図面、ｄｘｆ）、材料があれば即日加工、即日出荷も可能です",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "また、焦点距離の短い3.75インチレンズを併用することにより、特に精度の高い微細な薄板の加工を得意としており、電子部品、各種接点、絶縁材料、ラッピングキャリアなど半導体業界、電子光学業界など幅広くご支持いただいております",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "ローラーは、紙や繊維を支給する為の送りローラー、オフセット印刷機用インキングローラー、食品加工や半導体などの精密製品の洗浄工程前後の給水・吸水ローラーなど、使用される目的や業界は多岐に渡ります",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、特殊な治具を使用したスポンジの圧入、発泡、ゴムライニング等、小ロットから量産の対応まで豊富な納入実績がございます",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "食品、半導体、精密工業",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "複合材料の進歩発展により自動車、建築、スポーツ用品からエレクトロニクスあるいは機械加工分野までその用途は年々拡大しています",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "リードフレーム（ICやLSIなどの半導体パッケージに使用される金属薄板）のメッキ不要部分をマスクし、スポットメッキ処理を行うために用いるマスクの製造を行っています",
+    "url": "https://ask.gr.jp/industry/product/leadframe",
+    "pass": 1
+   },
+   {
+    "quote": "当社は吸⽔スポンジ（PVAスポンジおよびウレタンスポンジ、ポリオレフィンスポンジ）を半導体業界と各種洗浄機械メーカーをメインにご提案しております",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "ハードディスク・シリコンウエハー・プリント基板・リードフレーム、フォトマスクなどの半導体精密部品、ガラス製品、合成樹脂フィルム・プレート、タイヤ、マット、コイン、⾷品容器など",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "スキー、スノーボード、建材または産業用ロボットへ採用れています",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体精密部品、ゴム・プラスチックなどの化成品以外にも様々な製品を扱っています",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "現在では、半導体精密部品、ゴム・プラスチックなどの化成品以外にも様々な分野の製品を扱い、すべての事業の母体として工業資材の製造販売を行っています",
+    "url": "https://ask.gr.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 – アスクホールディングス株式会社",
+    "url": "https://ask.gr.jp/industry/product",
+    "pass": 1
+   },
+   {
+    "quote": "工業用からフィットネス製品まで幅広い採用実績",
+    "url": "https://ask.gr.jp/industry/product",
+    "pass": 1
+   },
+   {
+    "quote": "アスクホールディングスではお客様のニーズに合わせ、多品種小ロットから量産品まで様々な機械設備を駆使しコストパフォーマンスの高い製品をお届けしております",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "製品を多く、安くしたい場合トムソン型を製作して加工いたします",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤、フライス、マシニング機で立体的な製品も1個から加工いたします",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "発泡倍率の低い製品が多く、建築や車両の傷防止プレートや、通函の仕切り板などに使用されます",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "一般工業用製品のほか、耐摩耗性、耐寒性に優れており、高い強度を必要とする製品に使用されています",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "シリコーンゴムはシロキサン結合を骨格とし、耐熱性能が非常に高く、耐寒性もあり、ゴムの中では耐薬品性が高い製品です",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状の製品を大量に生産するのに適しています",
+    "url": "https://ask.gr.jp/industry/product/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "ローラー製品 – アスクホールディングス株式会社",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "ローラーは、紙や繊維を支給する為の送りローラー、オフセット印刷機用インキングローラー、食品加工や半導体などの精密製品の洗浄工程前後の給水・吸水ローラーなど、使用される目的や業界は多岐に渡ります",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "研磨機械・研磨材製品 – アスクホールディングス株式会社",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "バリ取りから鏡面研磨まで、あらゆるニーズに応える研磨材製品をご提案いたします",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "当社は研磨材製造販売会社からスタートし、50年以上のノウハウに基づいた研磨作業の 軽減・効率アップ・コストダウンを可能にする製品をお届けいたします",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "回転、振動、遠心、過流、重圧等のバレル研磨機によりプレス加工や切削加工時に出る端面のバリから表面仕上げまで自動で短時間に製品を大量に仕上げます",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "また製品とメディアを自動選別でき、作業効率がアップします",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "製品投入、研磨石投入、研磨、排出、選別、水洗まで全自動で行うことも出来ます",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "当社がその問題を解決すべく開発したアスナーシート製品は、40年以上、日本のみでなく世界のスキー、スノーボードメーカーの約50％に採用されております",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "界面での接着のニーズにお応えすべくアスナーシートの接着性を活かした製品開発に取り組んでいます",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "工業用からフィットネス製品まで幅広い採用実績",
+    "url": "https://ask.gr.jp/industry/product/rubber_sheet",
+    "pass": 1
+   },
+   {
+    "quote": "工業用の製品からフィットネスやスポーツ製品まで幅広い採用実績があり、お客様のご要望に合わせて企画・製造いたします",
+    "url": "https://ask.gr.jp/industry/product/rubber_sheet",
+    "pass": 1
+   },
+   {
+    "quote": "ハードディスク・シリコンウエハー・プリント基板・リードフレーム、フォトマスクなどの半導体精密部品、ガラス製品、合成樹脂フィルム・プレート、タイヤ、マット、コイン、⾷品容器など",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご発注いただいてから製品を開発し、納入するまでの大まかな流れをご紹介いたします",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを把握し、ご要望にお答えした製品を提案いたします",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "試作の作成により製品改善の可能性を検討します",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の評価を経た製品を綿密な工程管理で量産いたします",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "製品納入のち、アフターフォローまで丁寧に対応いたします",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "昭和46年の創業時よりお客様の製品開発を技術やコストダウンの面からお手伝いしてまいりました",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "ISO基準に則った品質保証を常に心がけ、お客様の品質要求、使用条件を十分理解し、常に満足していただける製品の供給を心がけています",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 1
+   },
+   {
+    "quote": "『金属・プラスチック加工製品』 アスクホールディングス | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "1個試作から量産まで、また、現在ある製品への追加工にも対応いたします",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体精密部品、ゴム・プラスチックなどの化成品以外にも様々な製品を扱っています",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (6)",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "製品事例 無垢材から同時5軸加工品",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "スキー・スノーボードに使用される製品「アスナーシート」は世界シェア50％を誇る",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ゴム、スポンジ、プラスチック、金属製品製造、販売および輸出入",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：工業資材製造販売事業、健康食品販売事業、美容製品販売事業、飲食FC運営事業、外国語講座事業、太陽光発電事業、動画制作事業",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ノンアスベストジョイントシート・フェルト・不織布・シリコーンゴム＋樹脂・複合材・スタイルフォームなど",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "メラミン樹脂を素材とした軟質フォームで緻密なセル構造により優れた難燃性を備え、",
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形とは、単板状の樹脂シートを加熱軟化させ、シートと型との空間を真空状態にすることによりシートを型に密着させ、目的の形状を得る成形方法で、多品種少量生産も可能です",
+    "url": "https://ask.gr.jp/industry/product/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "材質によっては1/100ミリ単位の精度を実現することも可能です",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "弊社のレーザー加工機は、シングルモード発振器を備え、金属部品、スチールキャビネット、パッキン、シール材など一般工業部品加工の他、非鉄材料の加工に適しておりゴム、セラミック、木材、アクリル、ガラスなどの加工にも対応しております",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "他の材質よりかやわらかく、熱処理により平坦が出やすい特徴があります",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "チタン t1.0mm",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック t2.0mm",
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "pass": 1
+   },
+   {
+    "quote": "材質、形状、寸法、品質は勿論、納期等におきましても万全の体制にて対応させていただきます",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 1
+   },
+   {
+    "quote": "使用目的により、推奨されるシャフト及びローラー部形状、材質、硬度、表面形状などは大きく変化いたします",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "使用目的により、推奨されるシャフト及びローラー部形状、材質、硬度、表面形状など大きく変化いたします",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、クロム、ニッケルの含有比により耐蝕性、耐酸性など用途別に材質があります",
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "pass": 1
+   },
+   {
+    "quote": "研磨石はビトリファイド系メディア、アルミナ系メディア、プラスチックメディア、ソフトメディア、スチールメディア、乾式メディアなどあらゆる材質に対応出来る1,500種類のメディアを製造しています",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "用途：金属、樹脂の鏡面研磨、つや消し、ヘアーライン",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "複合材料の進歩発展により自動車、建築、スポーツ用品からエレクトロニクスあるいは機械加工分野までその用途は年々拡大しています",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "アルミサッシの接着、墓石の接着、CFRP+鋼材の接合",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "木材、ペーパーハニカム材、アクリル発泡体、アルミニウム、ステンレス、マグネシウム等の金属材料、GFRP、CFRP",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "複合材料とは強度，剛性，軽量化などの特性向上のために，2種類以上の性質が異なる素材を，それぞれの機能を保ったまま界面で強固に結合し，合体・複合した材料のこと",
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "pass": 1
+   },
+   {
+    "quote": "ハードディスク・シリコンウエハー・プリント基板・リードフレーム、フォトマスクなどの半導体精密部品、ガラス製品、合成樹脂フィルム・プレート、タイヤ、マット、コイン、⾷品容器など",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "※芯材の形状、材質についてはご相談を承ります",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "フローアシストは発泡体を基材としたCFRP又はGFHPなどの |厚み(mm) |質量 g/ m) 備 =",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂成形複合材の成形時に樹脂の流動性を向上し、発泡体への 0.06 215 | PAUIDREILM ERE",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "表面材にCFRP ・中間材にアスナーハニカムを用いたRTM we",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "成形品と、 表面材にCFRP ・中間材にペーパーハニカム材を 人4点曲げ試験 比較表",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "エポキシ樹脂が塗布されている為、別途接着面に樹脂を",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "@樹脂の種類 : エポキシ樹脂 @法着材の種類 : 木村ペーパーハニカム材、アクリル発泡体、",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "@i AE 量:60g/m アルミニウム、ステンレス、マグネシウム等の",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "人@接着条件: 90Cx]h 金属材料 GFRP、CFRP",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質、形状、寸法、品質は勿論、納期等においても",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "■真鍮、ステンレス、鉄、アルミニウム、その他樹脂の加工",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "コンパウンドは粉末と液体があり、脱脂剤、粗仕上用、中仕上用、光沢仕上用、防錆剤等500種類のコンパウンドを製造しています",
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "pass": 1
+   },
+   {
+    "quote": "厚み(mm) | 重さ(g/m) | 帆(mm) | am 材 質|SBR(スチレン-ブタジエン.ラルー)",
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "BRAM -MEAY-LACMAT, CREAM OULD, BROSRMMTHRA /<—Y ay",
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/outline/img_tranbi.png",
+    "pass": 2
+   },
+   {
+    "quote": "丸山直幸 -naoyuki maruyama-｜長野同友会しなの支部",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "丸山直幸 -naoyuki maruyama-",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "吸⽔スポンジについてのご質問などお気軽にお問い合わせフォームかお電話にてご相談下さい",
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ – アスクホールディングス株式会社",
+    "url": "https://ask.gr.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "工業資材部に関するお問い合わせ、お見積り等は下記フォームから承っております",
+    "url": "https://ask.gr.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "インダストリー事業部 – アスクホールディングス株式会社 — アスクホールディングス インダストリー事業部。 工業資材の開発・製造から加工販売まで、試作1個から量産まで対応します。 アスナーシート、吸水スポンジ、ゴム・スポンジ・プラスチック・金属加工品を取り扱っています。",
+    "url": "https://ask.gr.jp/industry",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工品 – アスクホールディングス株式会社 — サービス 図面が無い場合でも、製作のご相談に応じます。 個人のお客様からの部品製作（1個よりでも）承っております。 お気軽にお申し付けください。 1個試作から量産までの対応ができます。 現在ある製品への追加工にも対応いたします。",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 3
+   },
+   {
+    "quote": "『金属・プラスチック加工製品』 アスクホールディングス | イプロス... — 図面が無い場合や、正規図面の作成、個人のお客様からの部品製作も承ります。 1個試作から量産まで、また、現在ある製品への追加工にも対応いたします。 お気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 – アスクホールディングス株式会社アスクホールディングス株式会社 – 長野県長野市｜工業資材の開発・製...企業情報｜株式会社ASKホールディングス会社概要 | アスクホールディングス株式会社 リクルートサイト株式会社ASKホールディングス｜社会のお困りごとを解決に導く会社概要 - 株式会社アスク企業情報｜ASKグループ｜さまざまな問題を解決する「整理」の総合企業 — アスクホールディングス株式会社の企業情報。 1971年に長野市で創業し、2023年にアスク工業株式会社から社名を変更しました。 代表挨拶、経営理念、会社概要、沿革を掲載しています。 長野市のアスクホールディングス（旧アスク工業）は、1971年創業の工業資材メーカー。 世界のスキー・スノーボードメーカーの約50%が使う異種材料接着用シート「アスナーシート」を開発し、ゴム・スポンジ・プラスチック・金属の加工も手がけてい",
+    "url": "https://ask.gr.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "アスクホールディングス株式会社 – 長野県長野市｜工業資材の開発・製... — 長野市のアスクホールディングス（旧アスク工業）は、1971年創業の工業資材メーカー。 世界のスキー・スノーボードメーカーの約50%が使う異種材料接着用シート「アスナーシート」を開発し、ゴム・スポンジ・プラスチック・金属の加工も手がけています。",
+    "url": "https://ask.gr.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | アスクホールディングス株式会社 リクルートサイト — 会社概要 Company アスクホールディングスの概要のご紹介です。 より詳細をご覧になりたい方は、コーポレートサイトの方をご覧くださいませ。 アスクの今 多 角 化 事 業 会社の中で「起業」するようなイメージで、幾つもの事業を立ち上げています。 黒 字 ...",
+    "url": "https://ask-recruit.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – アスクホールディングス株式会社 — お問い合わせ 工業資材部に関するお問い合わせ、お見積り等は下記フォームから承っております。 お名前 必須 企業名 電話番号 必須 E-mail 必須 住所 〒 お問い合わせ内容 必須 webでのお打合せを 希望する 希望する",
+    "url": "https://ask.gr.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "丸山直幸 -naoyuki maruyama-｜長野同友会しなの支部 May 2, 2025 · 基本情報 企業名：アスクホールディングス株式会社 会員名：丸山直幸 社内役職：執行役員 所在地：長野県長野市 事業内容：工業資材製造販売事業、健康食品販売事業、美容製品販売事業、飲食FC運営事業、外国語講座事業、太陽光発電事業、動画制作事業",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "丸山直幸 -naoyuki maruyama-｜長野同友会しなの支部",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "丸山直幸 -naoyuki maruyama-",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：工業資材製造販売事業、健康食品販売事業、美容製品販売事業、飲食FC運営事業、外国語講座事業、太陽光発電事業、動画制作事業",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.ask.gr.jp/",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、MVVすべてを包括して経営理念と定めています",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "代表は自社の経営スタイルを「竹林経営」という言葉で表現している",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "100事業を目指している会社ですから、その名の通り多角経営をしている会社です。100人いれば100通りの考え方や価値観がありアイデアがある。それを事業として確立していくことを目指していますが、そのユニークな在り方が長野という地域においては非常に珍しい存在だと思います。",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   },
+   {
+    "quote": "現在15事業ほど展開していますが、工業資材製造販売事業という基幹事業があるからこそ多角化できています。",
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "2,000+アスクホールディングス株式会社 企業概要 Jobs in United Stat... Today's top 2,000+ アスクホールディングス株式会社 企業概要 jobs in United States. Leverage your professional network, and get hired.",
+    "url": "https://www.linkedin.com/jobs/アスクホールディングス株式会社-企業概要-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アスク - Facebookアスクホールディングス株式会社 - FacebookFacebook株式会社アスクホールディングス - Facebookアスクホールディングス - Facebook株式会社アスク - FacebookAsk Holdings - Facebook 株式会社アスク. 1,184 followers · 8 talking about this. PCパーツやパソコン周辺機器をはじめ、Apple関連製品、アウトドア関連製品、ビジネス用途向け機器まで、さまざまな製品を輸入・販売している株式会社アスクのFacebookページです。 アスクホールディングス株式会社 Log into Facebook to connect with friends, family, and people you know. 株式会社アスクホールディングス アスクホールディングス -",
+    "url": "https://www.facebook.com/askcorp/",
+    "pass": 3
+   },
+   {
+    "quote": "アスクホールディングス株式会社 - Facebook アスクホールディングス株式会社",
+    "url": "https://www.facebook.com/アスクホールディングス株式会社-105321485860756/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスクホールディングス - Facebook 株式会社アスクホールディングス",
+    "url": "https://www.facebook.com/株式会社アスクホールディングス-124816210875698/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ask.gr.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/rubber",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/plastic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/laser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/roller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/grind",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/asner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/rubber_sheet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/leadframe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/sponge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/general",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/recruit/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/news/news1237",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/rubber_sheet",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ask.gr.jp/wp-content/uploads/2023/11/asner24.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/outline/img_tranbi.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product_rubber_sheet.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ask.gr.jp/wp-content/themes/ask-corp/img/industry/img_product09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ask.gr.jp/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000315466/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask-recruit.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask-holdings.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ask.gr.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askask1.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/アスクホールディングス株式会社-企業概要-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/askcorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/アスクホールディングス株式会社-105321485860756/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社アスクホールディングス-124816210875698/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アスクホールディングス 取扱製品 試作 小ロット",
+   "results": [
+    "https://ask.gr.jp/industry",
+    "https://ask.gr.jp/industry/product/metal",
+    "https://mono.ipros.com/product/detail/2000315466/",
+    "https://www.askk.co.jp/",
+    "https://hikaku-hub.com/sheet-metal-prototype/list/askk/",
+    "https://www.anxa.co.jp/service/production",
+    "https://www.askk.co.jp/processing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスクホールディングス 会社概要 事業内容",
+   "results": [
+    "https://ask.gr.jp/company",
+    "https://ask.gr.jp/",
+    "https://ask-recruit.jp/company/",
+    "https://www.ask-corp.jp/company/outline.html",
+    "https://ask-holdings.co.jp/company/index.html",
+    "https://ask-holdings.co.jp/",
+    "https://ask-grp.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスクホールディングス お問い合わせ メール",
+   "results": [
+    "https://ask-holdings.co.jp/contact/index.html",
+    "https://ask.gr.jp/contact",
+    "https://www.askask1.com/contact",
+    "https://www.askul.co.jp/f/contact/index.html",
+    "https://ask-inc.net/contact/",
+    "https://www.ask-corp.jp/inquiry/",
+    "https://www.aska-pharma-hd.co.jp/contact/entry.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アスクホールディングス",
+   "results": [
+    "https://note.com/askpub",
+    "https://note.com/right_tulip5722/n/n8285362252b9",
+    "https://note.com/honmotoei/n/nbf6046b87c4f",
+    "https://note.com/ndoyu_shinano/n/ne8a56dc1fb95",
+    "https://note.com/fukugyou_comm/n/nd4d7d0f125db",
+    "https://note.com/white_whale2025/n/ne6b60ea36c4c",
+    "https://note.com/sguion/n/n02676bb27f47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アスクホールディングス",
+   "results": [
+    "https://x.com/Ask45559937",
+    "https://x.com/askcorp_info",
+    "https://x.com/ask_corporation",
+    "https://x.com/askk_shisaku",
+    "https://x.com/kabu_ask",
+    "https://x.com/askcorp_info/status/2100403686342263028",
+    "https://x.com/askcorp_info/status/2100164723719499997"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アスクホールディングス",
+   "results": [
+    "https://jp.linkedin.com/company/kk-ask",
+    "https://mv.linkedin.com/company/askholdings",
+    "https://www.linkedin.com/jobs/アスクホールディングス株式会社-企業概要-jobs",
+    "https://www.linkedin.com/company/ask-financial-holdings",
+    "https://in.linkedin.com/company/ask-group",
+    "https://in.linkedin.com/company/ask-investment-managers",
+    "https://jp.linkedin.com/in/kazuaki-fujikawa-379a54428"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アスクホールディングス",
+   "results": [
+    "https://www.facebook.com/askcorp/",
+    "https://www.facebook.com/アスクホールディングス株式会社-105321485860756/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/株式会社アスクホールディングス-124816210875698/",
+    "https://www.facebook.com/アスクホールディングス-379355002117751/",
+    "https://www.facebook.com/p/Ask-Holdings-61592530365587/",
+    "https://www.facebook.com/askk.tannouki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスクホールディングス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/高橋聡_(経営者)",
+    "https://ask.gr.jp/company",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://gugen.biz/archives/interview/takahashisou",
+    "https://ask.gr.jp/rebrand",
+    "https://hotel-bfu.com/president/interview-5/",
+    "https://note.com/honmotoei/n/nbf6046b87c4f"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスクホールディングス X 投稿",
+   "results": [
+    "https://x.com/askcorp_info/status/2121166548018848023",
+    "https://x.com/askcorp_info",
+    "https://x.com/ask0oxo0/status/2127326844953546983",
+    "https://x.com/hashtag/アスク",
+    "https://x.com/ultimatezone/reposts",
+    "https://reaitimenews.com/entry/asashoryu-sbi-x-post-denial",
+    "https://search.yahoo.co.jp/realtime/search/アスク/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式19頁／PDF・画像13件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像13件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式19頁／PDF・画像13件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像13件／外部14頁・検索9回）"
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "name": "有限会社稲田製作所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T20:53:09.354019+00:00",
+ "official_url": "http://www.tec-inada.biz",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "長野県長野市若穂綿内1355（東山工業団地内）",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "長野県長野市若穂綿内1355（東山工業団地内）",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "label": "ご住所（所在地）",
+    "value": "〒 − 都道府県を選択してください 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県",
+    "url": "http://www.tec-inada.biz/recruit/form/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "23名",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "23名",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "省力機器部品加工、金型部品加工、量産部品加工",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "省力機器部品加工、金型部品加工、量産部品加工",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様のご要望に応じて、単品から量産まで精密部品の切削加工を承っております",
+    "url": "http://www.tec-inada.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタによる精密、単品加工の自動化を導入",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種設備が揃っていますので、単品から量産まで精密部品の切削加工が可能です",
+    "url": "https://www.tec-inada.biz/story/",
+    "pass": 1
+   },
+   {
+    "quote": "Φ300以下 700mm（長さ） 単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "800mm（X）×510mm（Y）×510（Z）、単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "省スペース高速加工 複合加工付き（Φ12以下の試作～量産対応）",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "Φ300以下 700mm（長さ）、単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "560mm（X）×410mm（Y）×410（Z）、単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "700mm（X）×300mm（Y）×400（Z）、ロータリーインデックス付、単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "550mm（X）×250mm（Y）×300（Z）、単品仕様",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "自動旋盤はプログラムを入力して100個、1000個という単位の大量生産を自動で行うものですが、汎用旋盤は1個から数個の多品種少量です",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタによる精密、単品加工の自動化を導入",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動旋盤はプログラムを入力して100個、1000個という単位の大量生産を自動で行うものですが、汎用旋盤は1個から数個の多品種少量です",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "http://www.tec-inada.biz/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "稲田製作所のお問い合わせから納品までの流れ | 精密部品切削加工の稲田製作所 | 長野県長野市",
+    "url": "https://www.tec-inada.biz/story/",
+    "pass": 1
+   },
+   {
+    "quote": "稲田製作所のお問い合わせから納品までの流れ",
+    "url": "https://www.tec-inada.biz/story/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/story/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様と電話やメールでやりとりをしたり、ときには納品の手伝いなどもしています",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "http://www.tec-inada.biz/company/philosophy.php",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様と電話やメールでやりとりをしたり、ときには納品の手伝いなどもしています",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL 026-282-3392／FAX 026-282-5991／E-mail",
+    "url": "http://www.tec-inada.biz/recruit/form/",
+    "pass": 1
+   },
+   {
+    "quote": "当社へのお問い合わせは、下記のフォームをご利用ください",
+    "url": "https://sites.google.com/view/inadafactory/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "※人材派遣会社や営業代行会社等からのお問い合わせは、全てお断りしてますのでご遠慮下さい",
+    "url": "https://sites.google.com/view/inadafactory/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、",
+    "url": "https://r.goope.jp/inadaseisakujo/contact",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介 | 精密部品切削加工の稲田製作所 | 長野県長野市",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "稲田製作所で製作した製品の一部をご紹介いたします",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製けん玉、サイコロ型はんこ立て、携帯みみかき、社名板などなどオリジナル製品も多数ございます",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "複合加工付き（Φ20以下の量産対応）、きず打痕防止製品回収装置、中圧クーラント装置、低周波振動切削機能",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "複合加工付き（Φ20以下の量産対応）、きず打痕防止製品回収装置",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "難しい図面から狙ったとおりの製品ができたときはやはりうれしいですが、今では自分の業務に対するテーマよりも、会社全体を見ることに興味がありますね",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動旋盤といってもただプログラムを入力するだけでなく、洗浄や検査などさまざまな工程がありますし、精密な部品ですので気温や作業油の温度のちょっとした変化が製品の出来に影響するんです",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 精密部品切削加工の稲田製作所 | 長野県長野市",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "稲田製作所で製作した製品の一部をご紹介いたします",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製けん玉、サイコロ型はんこ立て、携帯みみかき、社名板などなどオリジナル製品も多数ございます",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "難しい図面から狙ったとおりの製品ができたときはやはりうれしいですが、今では自分の業務に対するテーマよりも、会社全体を見ることに興味がありますね",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動旋盤といってもただプログラムを入力するだけでなく、洗浄や検査などさまざまな工程がありますし、精密な部品ですので気温や作業油の温度のちょっとした変化が製品の出来に影響するんです",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、工作機械は益々高性能化され、いわゆる職人仕事が少なくなっていますが、弊社ではお客様のご要望に幅広くお応えするため、敢えて職人の技が光る汎用旋盤や汎用フライス盤と、ＮＣ旋盤やマシニングセンタを使い分け、ご満足いただける確かな製品をお届けしています",
+    "url": "https://sites.google.com/view/inadafactory",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、ステンレス、アルミ合金、純チタン、真鍮など",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、アルミ合金、純チタン、真鍮など",
+    "url": "https://www.tec-inada.biz/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、アルミ合金、純チタン、真鍮など",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "：治具製造・マシニングセンタ・旋盤・ボール盤・ワイヤーカット 同軸度0.02",
+    "url": "https://www.tec-inada.biz/product/",
+    "pass": 1
+   },
+   {
+    "quote": "省力機器部品加工、金型部品加工、量産部品加工",
+    "url": "https://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "数字は苦手ではなかったんですが、製造業も金型業界もまったく未知の世界でした",
+    "url": "https://www.tec-inada.biz/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "：治具製造・マシニングセンタ・旋盤・ボール盤・ワイヤーカット 同軸度0.02",
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "省力機器部品加工、金型部品加工、量産部品加工",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 1
+   },
+   {
+    "quote": "数字は苦手ではなかったんですが、製造業も金型業界もまったく未知の世界でした",
+    "url": "http://www.tec-inada.biz/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密部品切削加工の稲田製作所 | 長野県長野市 — 稲田製作所は、創業から培ってきた技能と人間力で、高品質・短納期・低コストを考慮した柔軟な対応をし、お客様のご要望にお応えして参りました。 旋盤、自動旋盤、マシニングセンタ、ワイヤーカットによる精密部品切削加工のことならお任せください。",
+    "url": "http://www.tec-inada.biz/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 精密部品切削加工の稲田製作所 | 長野県長野市 — 稲田製作所は、創業から培ってきた技能と人間力で、高品質・短納期・低コストを考慮した柔軟な対応をし、お客様のご要望にお応えして参りました。 旋盤、自動旋盤、マシニングセンタ、ワイヤーカットによる精密部品切削加工のことならお任せください。",
+    "url": "http://www.tec-inada.biz/product/",
+    "pass": 3
+   },
+   {
+    "quote": "稲田製作所の製品・サービス一覧｜イプロスものづくり — Jan 19, 2021 · 稲田製作所 の製品・サービス一覧です。 精密部品切削加工のことなら当社にお任せください 有限会社稲田製作所は、主に省力機器部品加工、金型部品加工、量産部品加工を行っている会社です。",
+    "url": "https://mono.ipros.com/company/detail/2055052/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲田製作所 — 株式会社稲田製作所 稲田製作所は、創業70年の経験と実績による高い技術力を誇るモノつくりの会社です。 モノづくりの町、東大阪で70年以上金属機械加工を行っています。",
+    "url": "https://sites.google.com/view/inadafactory",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 精密部品切削加工の稲田製作所 | 長野県長野市精密部品切削加工の稲田製作所 | 長野県長野市株式会社稲田製作所 - 事業内容 - Google Sites会社情報 | 株式会社イナダ基本情報 | 株式会社稲葉製作所INABATA - 稲畑産業株式会社 — 稲田製作所は、創業から培ってきた技能と人間力で、高品質・短納期・低コストを考慮した柔軟な対応をし、お客様のご要望にお応えして参りました。 旋盤、自動旋盤、マシニングセンタ、ワイヤーカットによる精密部品切削加工のことならお任せください。 稲田製作所は、創業から培ってきた技能と人間力で、高品質・短納期・低コストを考慮した柔軟な対応をし、お客様のご要望にお応えして参りました。 旋盤、自動旋盤、マシニングセンタ、ワイヤーカットによる精密部品切削加工のことならお任せください。 事業内容 当社は、東大阪市に拠点を構える旋盤・フライス加工",
+    "url": "http://www.tec-inada.biz/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲田製作所 - 事業内容 - Google Sites — 事業内容 当社は、東大阪市に拠点を構える旋盤・フライス加工が主力の金属部品加工業者です。 創業以来、旋盤加工をメインに数多くの実績を積み重ねてきました。 長年の経験で得たノウハウを活かして、高品質な製品をお客様にお届けします。",
+    "url": "https://sites.google.com/view/inadafactory/事業内容",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密部品切削加工の稲田製作所 | 長野県長野市 — メールフォームからのお問い合わせ メールフォームからのお問い合わせ・技術相談をご希望の方は、下記項目をご入力の上、「確認画面へ」ボタンを押してください。 ※「[必須]」は必須項目です。 必ずご記入ください。",
+    "url": "https://www.tec-inada.biz/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社稲田製作所 - お問合せ - Google Sites — 当社へのお問い合わせは、下記のフォームをご利用ください ※人材派遣会社や営業代行会社等からのお問い合わせは、全てお断りしてますのでご遠慮下さい お問合せフォーム 株式会社稲田製作所へのお問合せ",
+    "url": "https://sites.google.com/view/inadafactory/お問合せ",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社稲田製作所 — 個人情報の保護について インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、 お客様の個人情報を、お客様の同意なしに第三者に開示することはありません。",
+    "url": "https://r.goope.jp/inadaseisakujo/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "パートナー契約締結のお知らせ 有限会社稲田製作所と、オフィシャルパ... 📣パートナー契約締結のお知らせ🎊 有限会社稲田製作所と、オフィシャルパートナー契約 (シルバーパートナー)を新たに締結することとなりましたのでお知らせいたします。 mito-hollyhock.net/news/p=50086/ #有限会社稲田製作所 #水戸ホーリーホック",
+    "url": "https://x.com/hollyhock_staff/status/2043479279468785706",
+    "pass": 3
+   },
+   {
+    "quote": "稲田製作所様には日頃より水戸ホーリーホック障がい者サッカーチーム... 稲田製作所様には日頃より水戸ホーリーホック障がい者サッカーチーム「水戸ホーリーホック クノスフェアビデ」の活動に多大なるサポートをいただいております。 どうか引き続きのお支えを宜しくお願いいたします。 #水戸ホーリーホック",
+    "url": "https://x.com/KojimaKoh/status/2043482614540145116",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "稲田製作所 稲田製作所 is on Facebook. Join Facebook to connect with 稲田製作所 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/profile.php/?id=100006451383659",
+    "pass": 3
+   },
+   {
+    "quote": "稲田製作所 稲田製作所 ... 稲田製作所",
+    "url": "https://www.facebook.com/稲田製作所-369440859794954/",
+    "pass": 3
+   },
+   {
+    "quote": "#有限会社稲田製作所 - Explore | Facebook explore #有限会社稲田製作所 at Facebook",
+    "url": "https://www.facebook.com/hashtag/有限会社稲田製作所/",
+    "pass": 3
+   },
+   {
+    "quote": "稲田製作所 on Reels - Facebook 稲田製作所 5d· Last viewed on: Sep 28, 2026",
+    "url": "https://www.facebook.com/100006451383659/videos/2056690458300453/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tec-inada.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tec-inada.biz/company/philosophy.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tec-inada.biz/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tec-inada.biz/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tec-inada.biz/recruit/form/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055310",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055311",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055312",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055313",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055314",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055315",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055316",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/pdf/calendar.pdf?20261202055317",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/mainimg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph14.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph15.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tec-inada.biz/product/img/cat01_ph16.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://inaba-wh.jp/business-information/business-b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sites.google.com/view/inadafactory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sites.google.com/view/inadafactory/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://r.goope.jp/inadaseisakujo/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hollyhock_staff/status/2043479279468785706",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KojimaKoh/status/2043482614540145116",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100006451383659",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/稲田製作所-369440859794954/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hashtag/有限会社稲田製作所/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100006451383659/videos/2056690458300453/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "稲田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.tec-inada.biz/",
+    "http://www.tec-inada.biz/product/",
+    "https://inaba-wh.jp/business-information/business-b",
+    "https://ishida-seisakusho.co.jp/",
+    "https://mono.ipros.com/company/detail/2055052/category/",
+    "https://www.inatec-corp.com/tech/trial/",
+    "https://inaoka.co/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲田製作所 会社概要 事業内容",
+   "results": [
+    "https://sites.google.com/view/inadafactory",
+    "http://www.tec-inada.biz/company/",
+    "http://www.tec-inada.biz/",
+    "https://sites.google.com/view/inadafactory/事業内容",
+    "https://inadainc.co.jp/company",
+    "https://www.inaba-ss.co.jp/company/kihon/",
+    "https://www.inabata.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲田製作所 お問い合わせ メール",
+   "results": [
+    "https://www.tec-inada.biz/contact/",
+    "https://sites.google.com/view/inadafactory/お問合せ",
+    "https://r.goope.jp/inadaseisakujo/contact",
+    "https://www.iwata-seisakusyo.co.jp/contact",
+    "https://corporate.iwata-fa.jp/inquiry/",
+    "https://www.inaba-ss.co.jp/form/inquiry/",
+    "https://www.pitac.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 稲田製作所",
+   "results": [
+    "https://note.com/u17da/all",
+    "https://note.com/inada123",
+    "https://note.com/takayukiinada",
+    "https://note.com/takayukiinada/all",
+    "https://note.com/jbn_director/n/nca5deccad73e",
+    "https://note.com/calm_tucan2717/n/n20ae8836c2f1",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 稲田製作所",
+   "results": [
+    "https://x.com/hollyhock_staff/status/2043479279468785706",
+    "https://x.com/KojimaKoh/status/2043482614540145116",
+    "https://x.com/inadashunsuke",
+    "https://x.com/netatank",
+    "https://x.com/tosakomainada",
+    "https://x.com/le_riz_brun",
+    "https://x.com/wataru_inata"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 稲田製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 稲田製作所",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100006451383659",
+    "https://www.facebook.com/稲田製作所-369440859794954/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/hashtag/有限会社稲田製作所/",
+    "https://www.facebook.com/100006451383659/videos/2056690458300453/",
+    "https://www.facebook.com/u17da/",
+    "https://www.facebook.com/kimatafarm/posts/11月26日見附市役所で焼き栗販売13時から販売開始です皆様お待ちしてます焼き栗-新潟県見附市-kimataファーム-稲田製作所/813123734157026/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲田製作所 note 社長",
+   "results": [
+    "http://www.tec-inada.biz/blog/",
+    "https://www.nikkan.co.jp/articles/view/408301",
+    "https://note.com/u17da",
+    "https://sites.google.com/view/inadafactory/会社概要",
+    "https://www.nikkan.co.jp/articles/view/00408301?gnr_footer=0005487",
+    "https://www.hitachi.com/ja-jp/about/officers/",
+    "https://www.inabata.co.jp/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "稲田製作所 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DgUi2JgTBm0/",
+    "https://www.instagram.com/p/DLMngjKSEH-/",
+    "https://www.tiktok.com/@inadaseisakujo",
+    "https://www.facebook.com/100006451383659/videos/2056690458300453/",
+    "https://x.com/wataru_inata/status/2090689477488542150",
+    "https://x.com/netatank",
+    "https://search.yahoo.co.jp/realtime/search/稲田/?md=h&ei=UTF-8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像20件／外部10頁・検索9回）"
+ }
+}

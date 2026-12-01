@@ -1,0 +1,637 @@
+{
+ "name": "株式会社ファースター",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:40:00.469441+00:00",
+ "official_url": "http://www.farstar.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　海老原　千尋",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "国内：男子7名　女子5名（パートタイマー含む）",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "セイコーエプソン株式会社／エプソン販売株式会社／ブラザー工業株式会社／ブラザー販売株式会社／株式会社コーム技研／富士電機株式会社／株式会社MUK／高山理科精機株式会社／シナノカメラ工業株式会社／トヨセット株式会社／株式会社アイエムアイ　他",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-0033　長野県松本市笹賀6531-26",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "電子機器評価／部品寿命評価／環境試験／各試験規格対応評価／治工具開発、設計／機器設計／機器製造、販売／翻訳／完成品再検査、梱包、再パレタイズ　等",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の使用場所や環境変化まで考慮した評価テストを行えます",
+    "url": "https://www.farstar.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "映写用の機器の製品検査を行う際、様々な角度と高さで検査を行う必要があり、台や箱などを使い対応していたが、水平を取ることが難しいため、専用の台を製作してほしい",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "大型製品の組立を補助するための治具がほしい",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも軽快なフットワークと柔軟な行動力で、お客様に最適な製品とサービスを提供できる会社でありつづけたいと思っています",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品や治具製作などお困りごとご相談ください",
+    "url": "https://www.farstar.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・治具製作から図面化まで、ものづくりをサポート",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ファースター - 長野県松本市・環境試験室レンタル・受託試験・治具製作",
+    "url": "https://www.farstar.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や治具製作などお困りごとご相談ください",
+    "url": "https://www.farstar.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・治具製作から図面化まで、ものづくりをサポート",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "使用数が多く整列作業に時間を費やすため、専用プレートに並べる治具がほしい",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "正しい電力で動作しているか検査・確認するための治具がほしい",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "大型製品の組立を補助するための治具がほしい",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "穴あけ・受け治具・押さえ治具・クランプ治具・位置決め治具 など",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "圧入治具・カシメ治具・ネジ締め治具・組付け治具 など",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法測定治具・角度検査治具・外観検査治具 など",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "加工、組立、検査、測定治具など、お客様のあらゆる要望を形にします",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ご紹介した事例以外にも様々な治具の製作実績があります",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "スタートは各有志がそれまで培ってきた技術をベースにした組み立て加工と機械治具工具の設計でした",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、1993年、第二の創業を目指して中国市場調査をスタートし、国内では同年に歯科医向医療電子機器の製造を開始しました",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1995年には、中国でソフトウェア開発事業を、国内ではインクジェットプリントサンプル事業とFDコピー事業を立ち上げ、さらに金型監視用赤外線カメラの開発等、いくつかの事業を加えながら今日に至っています",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金を2050万に増額、中国市場調査開始歯科医向け医療電子機器の製造開始",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型監視装置（低解像度モデル）、ジェットバスコントローラを発売開始",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型監視装置（高解像度モデル）を開発、発売開始",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型監視装置（高解像度モデル）改良型（カメラ小型化）を販売開始",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のレッカー・ロードサービス 埼玉県・群馬県全域対応 | ジャパンアシストファースター",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "群馬県 前橋市 関越自動車道 下り VOLVO ガス欠 給油対応",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様より、関越自動車道下りでガス欠になってしまい車が動かなくなってしまった...",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "使用目的（固定、位置決め、検査など）、ワーク（対象物）の形状・材質、使用環境（耐熱・耐薬品性など）、要求精度などをご相談",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "要件に基づき、CADを使用して構造や材質、機構を具体化します",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "図面に従い、金属（アルミ・鉄・ステンレスなど）や樹脂の切削加工、板金加工、または3Dプリンター等で部品を製造・調達します",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "図面に従い、金属（アルミ・鉄・ステンレスなど）や樹脂の切削加工、板金加工、または3Dプリンター等で部品を製造・調達します",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "『ファースター』――それぞれの“目的”に突き動かされた3人の男たち｜Sam",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品事業 - 株式会社ファースター — お気軽にご相談ください 「こんなものが作れたら・・・」そのアイデアをファースターが形にします 加工、組立、検査、測定治具など、お客様のあらゆる要望を形にします。 ご紹介した事例以外にも様々な治具の製作実績があります。",
+    "url": "https://www.farstar.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファースター - 長野県松本市・環境試験室レンタル・受託試験... — 株式会社ファースターのホームページです。 環境試験、信頼性試験等の受託試験部門では、24時間365日対応できる体制を整えております。 冶具の設計・製作部門では、試作品の段階からオリジナルでの設計、外注加工にも対応。",
+    "url": "https://www.farstar.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT FAシステム、電気計装、再生化エネルギーの計測のことはFirstar（...会社案内 - 株式会社ファースター会社概要｜企業情報・沿革・取引実績のご紹介 | フォースター株式会社株式会社ファースター - 長野県松本市・環境試験室レンタル・受託試験...事業内容のご案内｜ファースト・スター株式会社会社概要｜株式会社ファースト - first-co.com株式会社ファースターの会社概要・製品情報 | Metoree — お客様のソリューションを解決し、安心できる技術をサポートします。 環境事業、エコ事業を中心に制御システムの製品開発・ソフトウエアの事業を展開します。 国内国外の法規制要求事項に関し順守します。 電気計装のエンジニアの人材を提供します。 1995年には、中国でソフトウェア開発事業を、国内ではインクジェットプリントサンプル事業とFDコピー事業を立ち上げ、さらに金型監視用赤外",
+    "url": "http://firstar-eng.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜企業情報・沿革・取引実績のご紹介 | フォースター株式会社株式会社ファースター - 長野県松本市・環境試験室レンタル・受託試験...事業内容のご案内｜ファースト・スター株式会社会社概要｜株式会社ファースト - first-co.com株式会社ファースターの会社概要・製品情報 | Metoree — フォースターの会社概要ページです。 社名の由来、企業情報、事業内容、これまでのお取引実績を掲載しています。 当社の理念や歩み、信頼いただいているパートナー企業についてご覧いただけます。 株式会社ファースターのホームページです。 環境試験、信頼性試験等の受託試験部門では、24時間365日対応できる体制を整えております。 冶具の設計・製作部門では、試作品の段階からオリジナルでの設計、外注加工にも対応。 ファースト・スター株式会社は、1963年の代理店登録以来、多くのお客様に支えられ、202",
+    "url": "https://forcetar.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファースターの会社概要・製品情報 | Metoree — 会社概要 株式会社ファースターは1989年に設立された電子機器メーカーです。 事業内容は電子機器評価、ソフトウェア開発、電子機器の製造。 販売、治具の設計・販売です。",
+    "url": "https://metoree.com/companies/8382/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社ファースター — 1995年には、中国でソフトウェア開発事業を、国内ではインクジェットプリントサンプル事業とFDコピー事業を立ち上げ、さらに金型監視用赤外線カメラの開発等、いくつかの事業を加えながら今日に至っています。",
+    "url": "https://www.farstar.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ファースター — Mail メールでお問い合わせ メールからのお問い合わせの際は、以下のフォームに記入し、「送信する」から内容を確認後、送信してください。 自動返信メール到着後、担当から連絡させていただきます。",
+    "url": "https://www.farstar.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ジャパンアシストファースターお問い合わせ | フォースター株式会社お問い合わせ セルスター工業株式会社 - CELLSTARお問い合わせ | ワインセラーのフォルスタージャパン送信完了 - 株式会社ファースター — お客さまからお預かりした個人情報は、当店からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料の ご送付に利用いたします。 個人情報の第三者への開示・提供の禁止 当店は、お客さまよりお預かりした個人情報を適切に管理し、 お問い合わせ 現在、非常に混み合っておりまして、お電話での受付をお断りしています。 フォースターへ相談をご希望の方はメールフォームよりお問い合わせください。 FAQ（よくあるご質問） も合わせてご利用ください。 メールでお問い合わせ 宛先：customer@cellstar.co.jp ※お問い合わせメールが正しく受信されると、",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | フォースター株式会社お問い合わせ セルスター工業株式会社 - CELLSTARお問い合わせ | ワインセラーのフォルスタージャパン送信完了 - 株式会社ファースター — お問い合わせ 現在、非常に混み合っておりまして、お電話での受付をお断りしています。 フォースターへ相談をご希望の方はメールフォームよりお問い合わせください。 FAQ（よくあるご質問） も合わせてご利用ください。 メールでお問い合わせ 宛先：customer@cellstar.co.jp ※お問い合わせメールが正しく受信されると、システムより自動返信メールが送信されます。 ※自動返信メールが届かない場合は、以下の点をご確認ください。 ① 迷惑メールフォルダの確認 仮に情報が不明な場合は、調べるのにお時間を頂くことになりますので予めご了承いただきたくお願い申し上げます。 修理に関するお問い合わせ 047-42",
+    "url": "https://forcetar.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | ジャパンアシストファースター",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当店からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料の",
+    "url": "https://ja-faster.com/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ファースター 怒りの銃弾｜ぬん@読書、映画生活 Nov 18, 2024 · 『ファースター』は、ドウェイン・ジョンソンの存在感とアクションシーンが際立つ作品で、特にシンプルでスピーディな復讐劇を求める人には評価が高い。 ただし、ストーリーの深みや意外性を求める観客には平均的な印象を与える場合もある。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "『ファースター』――それぞれの“目的”に突き動かされた3人の男たち Oct 25, 2025 · 『ファースター 怒りの銃弾』（原題：Faster）は、2010年公開のアメリカのアクション映画。 主演はドウェイン・ジョンソン（演：ドライバー／運転手）だが、物語の鍵を握るのは、",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "雑文 (2026/10/17)｜Voris - note（ノート） 10月15日。 ファー☆スターが新しくなりました。 「こっこれが新ファースター」「あたらしいわね」「なんと写真を押すと飛べるのねすごい」 リニューアル前、10月14日には、旧ファースターもこれで見納めかと思い、スクリーンショットを撮るなどしました。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ファースター 怒りの銃弾｜ぬん@読書、映画生活",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "『ファースター 怒りの銃弾』を観たので紹介します！",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "ドライバーと呼ばれる男はその日、強盗罪で１０年の刑期を終え、ただひとつの目的を持って出所した。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "彼の目的とは「自分を陥れた男たち全員を抹殺する」こと。この事だけが、彼の１０年を支え、その復讐心を鍛えていたのだ。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "塀の外に出た彼はまっすぐに手配させていた車に乗り込み、怒りを加速させて車を走らせる。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "１人目-あるオフィスビルへ向かい、監視カメラも気にせず、迷うことなく一人の男の眉間に銃弾を放つ。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "２人目-アパートの一室で静かに老後を送っているように見える老人を同じように容赦なく射殺。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "監視カメラに写った顔と照合されすぐに彼の身元は割れ、ベテラン刑事が捜査に乗り出すことに。やがて被害者の共通点と、そこに隠された10年前のある事件が浮き彫りになってくる―――。",
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "pass": 3
+   },
+   {
+    "quote": "『ファースター』――それぞれの“目的”に突き動かされた3人の男たち｜Sam",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "『ファースター』――それぞれの“目的”に突き動かされた3人の男たち",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "『ファースター 怒りの銃弾』（原題：Faster）は、2010年公開のアメリカのアクション映画。",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "主演はドウェイン・ジョンソン（演：ドライバー／運転手）だが、物語の鍵を握るのは、",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "ビリー・ボブ・ソーントン演じるコップ（刑事）、そしてオリヴァー・ジャクソン＝コーエン演じるキラー（殺し屋）の二人でもある。",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "この3人は、いずれも主役と言ってよいほど物語の中心を担っている。",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "互いに面識はないが、彼らにはひとつだけ共通点がある。",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "――それは、「確固たる目的を掲げ、それを遂行しようとする強い意志」だ。",
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "pass": 3
+   },
+   {
+    "quote": "新☆ファー☆スター(雑文 2026/10/17)｜Voris",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "新☆ファー☆スター(雑文 2026/10/17)",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "山の方では紅葉も見られるようですが、平野では未だ木の葉の色は染まらず。それでもキンモクセイの香気を感じ、花を見るなどして、確かにある秋を見つけるのでした。とはいえ、緑色の秋には慣れないものです。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "10月15日。ファー☆スターが新しくなりました。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "「こっこれが新ファースター」「あたらしいわね」「なんと写真を押すと飛べるのねすごい」",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "リニューアル前、10月14日には、旧ファースターもこれで見納めかと思い、スクリーンショットを撮るなどしました。何をやってるんでしょうね私。一先ずショーケース、アーカイブ等を一通り見て機能を確かめるなどしました。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "リニューアルで増えた新しい機能。以前はアーティスト別でしか絞り込めなかったキャラクターが、アーティストでの絞り込みに加えて、価格帯でも絞り込めるようになったり、ショールームへの登録時期等で並び替えができるようになりました。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   },
+   {
+    "quote": "そこでひとつ。価格帯でのキャラクター絞り込みを使ってみたいと思います。",
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.farstar.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.farstar.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.farstar.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.farstar.co.jp/wp/wp-content/uploads/2026/07/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E7%B5%84%E7%AB%8B%E8%A3%9C%E5%8A%A9%E6%B2%BB%E5%85%B7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://firstar-eng.co.jp/company.php",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://forcetar.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja-faster.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forcetar.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/voris_0393/n/n640a5dddd828",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ファースター 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.farstar.co.jp/product/",
+    "https://www.farstar.co.jp/",
+    "https://www.few.co.jp/small-lot/",
+    "https://mixercoltd.com/production-system/",
+    "http://f-model.co.jp/check.html",
+    "http://f-model.co.jp/products.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ファースター 会社概要 事業内容",
+   "results": [
+    "http://firstar-eng.co.jp/company.php",
+    "https://forcetar.jp/company/about/",
+    "https://www.farstar.co.jp/",
+    "https://metoree.com/companies/8382/",
+    "https://www.farstar.co.jp/company/",
+    "https://firststar1.co.jp/servis",
+    "https://www.first-co.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ファースター お問い合わせ メール",
+   "results": [
+    "https://www.farstar.co.jp/contact/",
+    "https://ja-faster.com/inquiry/",
+    "https://forcetar.jp/contact/",
+    "https://www.cellstar.co.jp/inquiry/",
+    "https://www.forster.jp/support/contact/",
+    "https://www.farstar.co.jp/contact/complete/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:note.com ファースター",
+   "results": [
+    "https://note.com/nun_book_movie28/n/n77e8ac5b81a4",
+    "https://note.com/sam_md_phd/n/nbafbf5e7df4d",
+    "https://note.com/voris_0393/n/n640a5dddd828",
+    "https://note.com/voris_0393/n/n94071f8cc36b",
+    "https://note.com/farostar",
+    "https://note.com/momforstar",
+    "https://note.com/kazuya2511/n/nb10a3e549c7c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ファースター",
+   "results": [
+    "https://x.com/amanojaku_j",
+    "https://x.com/fairouzzzzzz",
+    "https://x.com/itihi3/status/1688780194746859520",
+    "https://x.com/amanojaku_j/status/2105960995130683785",
+    "https://x.com/shop_fourstar",
+    "https://x.com/BEFIRSTofficial",
+    "https://x.com/Jetstar_Japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ファースター",
+   "results": [
+    "https://jp.linkedin.com/company/farostar",
+    "https://uk.linkedin.com/in/simon-4ster",
+    "https://jp.linkedin.com/company/astellaspharmainc",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/in/博之-水野-3217471aa",
+    "https://gb.linkedin.com/company/linkedin",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ファースター",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/forcetar/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/FaroStar.jp/",
+    "https://www.facebook.com/smrjfastar/",
+    "https://www.facebook.com/p/フォースタープラザ-100059365000031/",
+    "https://www.facebook.com/fourstar092/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ファースター note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ファースター X 投稿",
+   "results": [
+    "https://x.com/i/trending/2120565956866908282",
+    "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00643/",
+    "https://x.com/amanojaku_j/status/2111034420270645354",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://www.canva.com/ja_jp/features/twitter-yoyaku-toukou/",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部8頁・検索9回）"
+ }
+}

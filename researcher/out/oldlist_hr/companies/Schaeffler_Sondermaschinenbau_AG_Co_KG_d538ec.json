@@ -1,0 +1,373 @@
+{
+ "name": "Schaeffler Sondermaschinenbau AG & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Production machinery｜未接触",
+ "researched_at": "2026-12-01T20:39:53.528647+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Schaeffler Sondermaschinenbau AG & Co. KG – Erlangen — The Schaeffler Group has more than 250 locations in 55 countries.",
+    "url": "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=74936456",
+    "pass": 3
+   },
+   {
+    "quote": "Schaeffler Sondermaschinenbau AG & Co. KG – Schweinfurt — The Schaeffler Group has more than 250 locations in 55 countries.",
+    "url": "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "pass": 3
+   },
+   {
+    "quote": "Contact - Schaeffler Special Machinery — What can we do for you? Our team is at your disposal. Schaeffler Special Machinery Schaeffler Sondermaschinenbau AG & Co. KG Frauenauracher Straße 98 - 100 91056 Erlangen Deutschland Headquarters +49 9132 82-70000 special-machinery@schaeffler.com After Sales & Service +49 9132 82-70002 special-machinery-service@schaeffler.com",
+    "url": "https://www.schaeffler-special-machinery.de/en/meta/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaeffler Sondermaschinenbau AG & Co. KG – Bad Vilbel — Worldwide Locations Worldwide Schaeffler Sondermaschinenbau AG & Co. KG – Bad Vilbel Schaeffler Sondermaschinenbau AG & Co. KG – Bad Vilbel Export contact Standard address Zeppelinstraße 33 61118 Bad Vilbel Germany Germany",
+    "url": "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=87552748",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Schaeffler Sondermaschinenbau AG & Co. KG - Facebook Schaeffler Sondermaschinenbau AG & Co. KG",
+    "url": "https://www.facebook.com/Schaeffler-Sondermaschinenbau-AG-Co-KG-107004662505846/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.schaeffler.co.jp/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/ja/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler-special-machinery.de/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.de/en/products-and-solutions/special-machinery/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/ja/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler-special-machinery.de/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.de/en/?en",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=87552748",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler-special-machinery.de/en/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/investor-relations/events-publications/earnings-releases/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/schaeffler-profile_b5c2b155f42e0edd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaeffler.com/en/group/history/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Schaeffler-Sondermaschinenbau-AG-Co-KG-107004662505846/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG 日本 導入",
+   "results": [
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler-special-machinery.de/en/",
+    "https://www.schaeffler.de/en/products-and-solutions/special-machinery/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=74936456",
+    "https://www.schaeffler.com/en/",
+    "https://www.schaeffler-special-machinery.de/en/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.schaeffler.co.jp/ja/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "https://www.schaeffler-special-machinery.de/en/",
+    "https://www.schaeffler.de/en/?en",
+    "https://www.schaeffler-special-machinery.de/en/meta/contact/",
+    "https://medias.schaeffler.de/en",
+    "https://www.dnb.com/business-directory/company-profiles.schaeffler_sondermaschinenbau_ag__co_kg.0d708568d6521227ff692253f3b542ed.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG Japan",
+   "results": [
+    "https://www.schaeffler.co.jp/en/",
+    "https://www.schaeffler.co.jp/en/meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=87552748",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "https://www.schaeffler-special-machinery.de/en/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=74936456",
+    "https://www.schaeffler.de/de/meta/weltweit/standorte_weltweit/standorte_weltweit_detail/?companyids=74936456",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/schaeffler-sondermaschinenbau-ag--co-kg.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.teachable.com/partners",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "https://www.schaeffler.com/en/investor-relations/events-publications/earnings-releases/",
+    "https://rocketreach.co/schaeffler-profile_b5c2b155f42e0edd",
+    "https://www.schaeffler.com/en/group/history/",
+    "https://tracxn.com/d/companies/schaeffler/__IUflQzdkUE-xxM9q1bkRXsI_KdL7hTi4xGq8VPD1L8k",
+    "https://www.forbes.com/companies/schaeffler/",
+    "https://www.schaeffler-special-machinery.de/en/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schaeffler Sondermaschinenbau AG & Co. KG",
+   "results": [
+    "https://note.com/hiroki_morishima/n/na4a97c3a799e",
+    "https://note.com/hiroki_morishima/n/ncdf20a51bf0c",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/aiskillacademy",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Schaeffler Sondermaschinenbau AG & Co. KG",
+   "results": [
+    "https://x.com/schaefflerde",
+    "https://x.com/SchaefflerGroup",
+    "https://jf.x.com/images/media-preview/2119822606266454102",
+    "https://x.com/Deu_Kurier/status/2117603010654154995",
+    "https://x.com/WSJ/status/2033903032895758827",
+    "https://x.com/PackStrat/status/1920842616767172686",
+    "https://x.com/ByRobertMurray/status/2126423613406691718"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schaeffler Sondermaschinenbau AG & Co. KG",
+   "results": [
+    "https://www.linkedin.com/showcase/schaeffler-special-machinery",
+    "https://www.linkedin.com/company/schaeffler",
+    "https://de.linkedin.com/showcase/schaeffler-special-machinery/",
+    "https://in.linkedin.com/showcase/schaeffler-special-machinery",
+    "https://de.linkedin.com/company/schaeffler",
+    "https://sk.linkedin.com/showcase/schaeffler-special-machinery/",
+    "https://nl.linkedin.com/showcase/schaeffler-special-machinery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schaeffler Sondermaschinenbau AG & Co. KG",
+   "results": [
+    "https://www.facebook.com/Schaeffler-Sondermaschinenbau-AG-Co-KG-107004662505846/",
+    "https://www.facebook.com/SchaefflerGroup/",
+    "https://www.facebook.com/Schaeffler-Sondermaschinenbau-Erlangen-108605822125549/",
+    "https://www.facebook.com/SchaefflerDeutschland/",
+    "https://www.facebook.com/SchafflerCoKg/",
+    "https://www.facebook.com/SchaefflerAmericaLatina/",
+    "https://www.facebook.com/sks.sondermaschinen/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG note 社長",
+   "results": [
+    "https://www.schaeffler-special-machinery.de/en/meta/legal-notice/",
+    "https://www.schaeffler-special-machinery.de/de/meta/impressum/",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=74936456",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/schaeffler-sondermaschinenbau-ag--co-kg.html",
+    "https://www.dnb.com/business-directory/company-profiles.schaeffler_sondermaschinenbau_ag__co_kg.0d708568d6521227ff692253f3b542ed.html",
+    "https://www.schaeffler.de/de/meta/weltweit/standorte_weltweit/standorte_weltweit_detail/?companyids=88026810"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaeffler Sondermaschinenbau AG & Co. KG X 投稿",
+   "results": [
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=88026731",
+    "https://www.schaeffler-special-machinery.de/en/",
+    "https://www.schaeffler-special-machinery.de/de/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/schaeffler-sondermaschinenbau-ag--co-kg.html",
+    "https://www.schaeffler.com/en/meta/worldwide/locations-worldwide/locations_worldwide_detail/?companyids=74936456",
+    "https://www.schaeffler.de/en//meta/worldwide/locations_worldwide/locations_worldwide_detail/?companyids=88026731",
+    "https://www.schaeffler.de/de/meta/weltweit/standorte_weltweit/standorte_weltweit_detail/?companyids=74936456"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部21頁・検索12回）"
+ }
+}

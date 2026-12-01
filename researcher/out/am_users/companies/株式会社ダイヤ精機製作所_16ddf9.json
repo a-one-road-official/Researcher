@@ -1,0 +1,1021 @@
+{
+ "name": "株式会社ダイヤ精機製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T20:31:27.827380+00:00",
+ "official_url": "http://www.daiya.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "小口 裕司",
+    "url": "https://daiya.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "董事长兼代表董事",
+    "value": "小口雄二",
+    "url": "https://daiya.co.jp/zh/company/overview/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種コレットチャック・ガイドブッシュ 高精度スピンドルユニット、研究開発支援・部品試作 半導体製造及び検査装置、精密測定器及び装置・工業計器・航空計器 電子計測器類、情報機器・光通信機器・医療機部品・F1部品 省力化機械及び装置、精密工作機械及びツール類、治工具、ゲージ類製造 コレットチャック・ガイドブッシュ",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社郵便番号",
+    "value": "394-0084",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "長野県岡谷市長地片間町1-4-20",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社電話番号",
+    "value": "0266-27-7733",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "長野県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都、大阪府",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "群馬県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "福井県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "埼玉県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "静岡県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "神奈川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "福島県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "144名（男子117名、女子27名）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "170名",
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "年間13億円（2026年3月実績）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "シチズングループ各社、(株)本田技術研究所、Astemo（株）、日本電子(株)、(株)村田製作所、(株)牧野フライス製作所、日本航空電子工業(株)、(株)ニコン、オリンパス(株)、住友重機械工業(株)、TDK(株)、ダイキン工業(株)、NITTOKU(株)、三菱重工業(株)、セイコーインスツル(株)、その他数十社",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "(株)ダイヤック 大雅精密机械（常熟）有限公司",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "その研鑽により高精度・超微細な加工を実現する製品をオンデマンドで製作いたします",
+    "url": "https://daiya.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 Archive - ダイヤ精機製作所",
+    "url": "https://daiya.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工の技術提案を行いながらお客様のご要望に沿った製品を作ります",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "スタンダード（外径把持）、インナーグリップ（内径把持）、オーバーグリップ（飛越把持）の3種類をラインナップ",
+    "url": "https://daiya.co.jp/product/collethand/collet-hand/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、研究開発や試作、高度な生産設備等における少量で高い信頼性が要求される製品を得意としております",
+    "url": "https://daiya.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "美しい心でよい製品をつくり、職域を通じて社会に貢献する",
+    "url": "https://daiya.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "新たな技術・製品開発に挑戦すると共に、環境負荷低減型の製品提供に努めます",
+    "url": "https://daiya.co.jp/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は「美しい心で良い製品をつくり、職域を通じて社会に貢献する」を「会社のモットー」に掲げ、ものづくりを通して地域活動に積極的に参加しています",
+    "url": "https://daiya.co.jp/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は２００２年にＩＳＯ１４００１を認証取得し、環境負荷低減型の製品開発・製造に努めています",
+    "url": "https://daiya.co.jp/company/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、DMTにて生産された製品は、",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "通じ、「DAIYACブランド」製品として販売いたします",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の安定供給および一層の増強を図ってまいります",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "今後とも「DAIYAC」製品に変わらぬご愛顧を賜りますよう、",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "旧三喜貿易のオリジナル製品に関するお問い合わせにつきましても",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工の技術提案を行いながらお客様のご要望に沿った製品を作ります",
+    "url": "https://daiya.co.jp/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工の技術提案を行いながらお客様のご要望に沿った製品を作ります",
+    "url": "https://daiya.co.jp/zh/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "H2ロケット、燃料電池自動車等、先端製品に関わる仕事をしてきており、やりがいを感じられます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "●開発段階からパートナーとして関わる、“未来の製品づくり”",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、当社の仕事は製品が市場に登場する何年も前の研究開発段階から始まります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現代の名工として表彰された当社の社員が、自社技術を活かして設計した製品で、今後も医療分野での展開を進めています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (10)",
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ダイヤ精機製作所は70年近くに及び、常に試作・開発に挑戦してきました",
+    "url": "https://daiya.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金1,000万円に増資、冶工具部門を充実、多品種少量生産の方向へ向かう",
+    "url": "https://daiya.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、研究開発や試作、高度な生産設備等における少量で高い信頼性が要求される製品を得意としております",
+    "url": "https://daiya.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "将资本金增加到1000万日元，扩大治工具部门，朝多品种少量生产的方向发展",
+    "url": "https://daiya.co.jp/zh/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は多品種少量生産を基軸としたものづくりの会社です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作を通じて“新しい技術の可能性”に触れられることが大きな魅力です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "部品加工から試作品製造、医療機器開発、海外事業まで、",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は1951年の創業以来、精密切削加工技術を核とした多品種・少量・超高精度のものづくりを追求してきました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「小ロット・多品種対応を主軸とする」という明確な方針のもと、特殊な加工技術が求められる開発試作に特化しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発段階の「試作」は量産よりも精度が求められ、短納期・高難度が当たり前",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "＃半導体 ＃医療機器 ＃試作 ＃研究開発 ＃文理不問 ＃技術職 ＃最先端",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "高精度スピンドルユニット、研究開発支援・部品試作",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "電子顕微鏡の「ホルダー」部品の顧客への提案、試作や、東京慈恵会医科大学と医療器具・持針器を共同開発などが評価されました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、多品種少量生産を得意としていますので、ご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "その繊細な力を検出し制御することで、ステンレスやチタンなどの“加工しにくい”と言われる素材でも、深く細い穴を開けることを可能としました",
+    "url": "https://daiya.co.jp/product/bissiah/bissiah/",
+    "pass": 1
+   },
+   {
+    "quote": "平面度も形状、材質によってバラツキはありますが、鉄鋼の角100mmで0.002mm、角200mmで0.005mmが可能です",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "（材質もアルミ、真鍮、チタンまで研削いたします",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、穴径により、さまざまな加工方法で対応いたします",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADシステムを導入しており、最適な加工方法、加工条件、治具を検討し、様々な材質を高精度に加工いたします",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "円筒研削加工は、ブランク加工から熱処理、仕上げ、 表面処理と一貫生産しますので、さまざまな形状、材質を 高精度に最適な加工方法で提供いたします",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "加工が難しいとされている様々な材質にも、熟練の技術者が対応いたします",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、ステンレス以上の耐食性があり、比重が鋼の1/2、 鋼と同等の強度があるため、航空機、ロケット、自動車、 医療機械、海洋部品に使用されています",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレスやチタンなど“加工しにくい素材”にも微細穴をあけることができます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器製造業登録（2019年7月5日）登録番号：20BZ200123",
+    "url": "https://daiya.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "第三種医療機器製造販売業許可取得（2024年3月28日）",
+    "url": "https://daiya.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に特化した品質マネジメントシステムの国際規格であるISO13485を取得",
+    "url": "https://daiya.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備分野ではマシニングによるR形状加工、薄肉加工、特殊ねじの製作など設備部品のみならず、治具、検具類の製作も行います",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、航空宇宙分野ではバルブ部品他に、F1向け部品、二輪ブレーキ部品、スロットルシャフト、治具や検具の実績もあります",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADシステムを導入しており、最適な加工方法、加工条件、治具を検討し、様々な材質を高精度に加工いたします",
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、ステンレス以上の耐食性があり、比重が鋼の1/2、 鋼と同等の強度があるため、航空機、ロケット、自動車、 医療機械、海洋部品に使用されています",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "飛行機、ロケット、自動車部品など",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "オーステナイト系ステンレスは、SUS304が多く使用され、 食品、自動車関係に使用されています",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "析出硬化系は、航空機関係に多く使用されています",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "食品関係、自動車建築材",
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "pass": 1
+   },
+   {
+    "quote": "丸型、四角型、産業用ロボット型から選択可能",
+    "url": "https://daiya.co.jp/product/collethand/collet-hand/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備分野ではマシニングによるR形状加工、薄肉加工、特殊ねじの製作など設備部品のみならず、治具、検具類の製作も行います",
+    "url": "https://daiya.co.jp/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、航空宇宙分野ではバルブ部品他に、F1向け部品、二輪ブレーキ部品、スロットルシャフト、治具や検具の実績もあります",
+    "url": "https://daiya.co.jp/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備分野ではマシニングによるR形状加工、薄肉加工、特殊ねじの製作など設備部品のみならず、治具、検具類の製作も行います",
+    "url": "https://daiya.co.jp/zh/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、航空宇宙分野ではバルブ部品他に、F1向け部品、二輪ブレーキ部品、スロットルシャフト、治具や検具の実績もあります",
+    "url": "https://daiya.co.jp/zh/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "★第三種医療機器製造販売業の許可を取得しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "※大村和弘医師は鼻副鼻腔疾患に対する内視鏡下手術で日本一と言われる技術力を持つと言われる方で、東南アジアでの医療ボランティアに携わってきた大村医師を追ったドキュメンタリー映画「Dr.Bala」という作品もあります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "H2ロケット、燃料電池自動車等、先端製品に関わる仕事をしてきており、やりがいを感じられます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の技術力を活かし、医療機器分野での事業拡大を目指しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "手がける案件は、宇宙ロケット部品、FCV（燃料電池車）の水素バルブ、医療分野向けの高精度部品など、多岐にわたります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "近年は新たな事業領域として、医療機器分野の開発にも力を入れています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "第三種医療機器製造販売業許可を取得し、東京慈恵会医科大学・大村和弘医師監修のもと",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現代の名工として表彰された当社の社員が、自社技術を活かして設計した製品で、今後も医療分野での展開を進めています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "部品加工から試作品製造、医療機器開発、海外事業まで、",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そこから生まれる部品は、次世代自動車、航空宇宙、エネルギー、医療、ロボティクス、精密機器など、最先端分野の基盤を支えています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "＃半導体 ＃医療機器 ＃試作 ＃研究開発 ＃文理不問 ＃技術職 ＃最先端",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造及び検査装置、精密測定器及び装置・工業計器・航空計器",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "電子計測器類、情報機器・光通信機器・医療機部品・F1部品",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "シチズングループ各社、(株)本田技術研究所、Astemo（株）、日本電子(株)、(株)村田製作所、(株)牧野フライス製作所、日本航空電子工業(株)、(株)ニコン、オリンパス(株)、住友重機械工業(株)、TDK(株)、ダイキン工業(株)、NITTOKU(株)、三菱重工業(株)、セイコーインスツル(株)、その他数十社",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2024年3月に第三種医療機器製造販売業の許可を取得し、販売しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "電子顕微鏡の「ホルダー」部品の顧客への提案、試作や、東京慈恵会医科大学と医療器具・持針器を共同開発などが評価されました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器に特化した品質マネジメントシステムの国際規格であるISO13485を取得",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "HANIL officetel #1423, Jaseong-ro 152( Munhyeon-dong 815),Nam-gu, Busan, Korea",
+    "url": "https://daiya.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "HANIL officetel #1423, Jaseong-ro 152( Munhyeon-dong 815),Nam-gu, Busan, Korea",
+    "url": "https://daiya.co.jp/zh/company/overview/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "旧三喜貿易のオリジナル製品に関するお問い合わせにつきましても",
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "下記コンタクトフォームよりお問い合わせいただけます",
+    "url": "https://daiya.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ダイヤ精機製作所 ｜長野県岡谷市の精密部品加工 — ダイヤ精機製作所 ｜長野県岡谷市の精密部品加工 ダイヤ精機製作所 https://daiya.co.jp",
+    "url": "https://daiya.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ダイヤ精機製作所 の会社概要・ 製品 情報 | Metoree — 株式会社 ダイヤ精機製作所 の会社概要・ 製品 情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/6112/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ダイヤ精機製作所 - シューカツNAGANO — 株式会社 ダイヤ精機製作所 - シューカツNAGANO シューカツNAGANO https://www.shukatsu-nagano.jp > 企業情報 > 諏訪エリア",
+    "url": "https://www.shukatsu-nagano.jp/company_info/2409.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ダイヤ精機製作所 - カンファレンスパーク — 株式会社 ダイヤ精機製作所 - カンファレンスパーク カンファレンスパーク https://cpk.jp > conference > company",
+    "url": "https://cpk.jp/conference/46/company/422",
+    "pass": 3
+   },
+   {
+    "quote": "(株) ダイヤ精機製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) ダイヤ精機製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp82324 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - ダイヤ精機製作所 — 会社概要 - ダイヤ精機製作所 ダイヤ精機製作所 https://daiya.co.jp > 会社情報",
+    "url": "https://daiya.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ダイヤ精機製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 ダイヤ精機製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/6112/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ダイヤ精機製作所 - シューカツNAGANO — 株式 会社ダイヤ精機製作所 - シューカツNAGANO シューカツNAGANO https://www.shukatsu-nagano.jp > 企業情報 > 諏訪エリア",
+    "url": "https://www.shukatsu-nagano.jp/company_info/2409.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) ダイヤ精機製作所 の 会社概要 | マイナビ2028 — (株) ダイヤ精機製作所 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp82324 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp82324/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ダイヤ精機製作所 — お問い合わせ - ダイヤ精機製作所 ダイヤ精機製作所 https://daiya.co.jp > contact",
+    "url": "https://daiya.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイヤ精機製作所 | 企業情報 - イプロス ものづくり — ダイヤ精機製作所 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ダイヤ精機製作所 の会社概要・製品情報 | Metoree — 株式会社 ダイヤ精機製作所 の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/6112/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ダイヤ精機製作所 | Okaya-shi Nagano - Facebook 株式会社 ダイヤ精機製作所 | Okaya-shi Nagano - Facebook Facebook https://www.facebook.com > 株式会社ダイヤ精機製作所-...",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-100063577449822/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://daiya.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/product/bissiah/bissiah/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/high-precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/hardmetal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/microhole/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/products/colletchuck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/product/collethand/collet-hand/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/product/chuckunit/chuck-unit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/products/spindle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/product/medical/needle-holder/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/2026/10/26/%E6%96%B0%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8A%E3%82%88%E3%81%B3%E4%BA%8B%E6%A5%AD%E7%B6%99%E6%89%BF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A3%BD%E5%93%81%E7%BE%A4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/tech/%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/tech/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A3%BD%E5%93%81%E7%BE%A4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/tech/%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E4%BA%8B%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/product/bissiah/bissiah/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/zh/company/history/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://daiya.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/6112/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiya.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/6112/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://daiya.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daiyaseiki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2009147/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-100063577449822/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ダイヤ精機製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://daiya.co.jp/",
+    "https://metoree.com/companies/6112/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.shukatsu-nagano.jp/company_info/2409.html",
+    "https://cpk.jp/conference/46/company/422",
+    "https://mono.ipros.com/company/detail/2009147/catalog/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://tokyo-monodukuri-seeds.jp/corporate/160",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://diaspring.info/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ダイヤ精機製作所 会社概要 事業内容",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp82324/outline.html",
+    "https://daiya.co.jp/company/overview/",
+    "https://metoree.com/companies/6112/",
+    "https://www.shukatsu-nagano.jp/company_info/2409.html",
+    "https://job.mynavi.jp/28/pc/search/corp82324/outline.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__00008274335/",
+    "https://www.r-agent.com/company/j6298/",
+    "https://mono.ipros.com/company/detail/2009147/",
+    "https://portal.monodukuri-hojo.jp/pdf/2720110271.pdf",
+    "https://ja.wikipedia.org/wiki/ダイヤ精機"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ダイヤ精機製作所 お問い合わせ メール",
+   "results": [
+    "https://daiya.co.jp/contact/",
+    "http://www.daiyaseiki.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2009147/",
+    "https://www.shimaseiki.co.jp/irj/inquiry.php",
+    "https://metoree.com/companies/6112/",
+    "https://tokyo-monodukuri-seeds.jp/corporate/160",
+    "https://www.daiya-idea.co.jp/contact/",
+    "https://job.mynavi.jp/28/pc/search/corp82324/outline.html",
+    "https://daiyac.com/info_dmt/",
+    "http://daiya-eng.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ダイヤ精機製作所",
+   "results": [
+    "https://note.com/rinentokeiei/n/n4ec4df91fb1f",
+    "https://note.com/apako_news/n/ne8a4ed1077e8",
+    "https://note.com/selvanakayama/n/n2534ccf1de34",
+    "https://note.com/kyocera_pr/n/n9a11e8473f72",
+    "https://note.com/apako_news/n/n50f3280739aa",
+    "https://note.com/3n7no_tech_pr/n/n05b965a96cda",
+    "https://note.com/good_dill292/n/nd4a23f44c9d0",
+    "https://note.com/kaedekoubou/n/nc9bf5c824e60",
+    "https://note.com/exportcontrol/n/nb3b2a73e5eb3",
+    "https://note.com/1p_semicon/n/na80129a1f038"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ダイヤ精機製作所",
+   "results": [
+    "https://x.com/logi_today/status/2115360106598805646",
+    "https://x.com/DODAI_DAIDO",
+    "https://x.com/endokikai",
+    "https://x.com/iprosai_expo",
+    "https://x.com/kogakuinrace/with_replies?lang=ar-x-fm",
+    "https://x.com/ECL86",
+    "https://x.com/yonezawa_kakujo/with_replies",
+    "https://x.com/recyclemart201",
+    "https://x.com/ragenium",
+    "https://x.com/daiyaseiki1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ダイヤ精機製作所",
+   "results": [
+    "https://id.linkedin.com/in/konishiaiko",
+    "https://jp.linkedin.com/posts/toshihide-misawa-b1858bb9_%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E9%96%8B%E7%99%BA%E4%B8%AD%E3%81%AE%E6%96%B9%E3%81%AF%E6%98%AF%E9%9D%9E%E3%81%84%E3%82%89%E3%81%97%E3%81%A6%E4%B8%8B%E3%81%95%E3%81%84-%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A7%E3%81%8A%E5%BE%85%E3%81%A1%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-activity-7368808665161617409-iF8_",
+    "https://jp.linkedin.com/in/momoko-ishijima-8ba769207",
+    "https://jp.linkedin.com/directory/companies/more-4",
+    "https://jp.linkedin.com/in/hisaochuugun"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com ダイヤ精機製作所",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-100063577449822/",
+    "https://www.facebook.com/100063577449822/posts/%E5%81%A5%E5%BA%B7%E4%BC%81%E6%A5%AD%E5%AE%A3%E8%A8%80%E3%82%92%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%81%A5%E5%BA%B7%E4%BC%81%E6%A5%AD%E5%AE%A3%E8%A8%80%E3%81%A8%E3%81%AF%E5%81%A5%E5%BA%B7%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E4%BC%81%E6%A5%AD%E5%85%A8%E4%BD%93%E3%81%A7%E5%81%A5%E5%BA%B7%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%80%E3%81%93%E3%81%A8%E3%82%92%E5%AE%A3%E8%A8%80%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7%E3%81%99%E4%BB%8A%E3%82%84%E5%9B%BD%E3%81%AE%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A8%E3%82%82%E3%81%84%E3%81%88%E3%82%8B%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E5%81%A5%E5%BA%B7%E7%AE%A1/1373952081400694/",
+    "https://www.facebook.com/photo.php?fbid=2899994480059719&set=a.492322106230367&type=3",
+    "https://www.facebook.com/100063577449822/posts/%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E5%84%AA%E8%89%AF%E6%B3%95%E4%BA%BA2021%E3%81%AB4%E5%B9%B4%E9%80%A3%E7%B6%9A%E3%81%A7%E8%AA%8D%E5%AE%9A-%E3%81%95%E3%82%89%E3%81%AB%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88500%E3%81%AB%E9%81%B8%E3%81%B0%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E7%A4%BE%E3%81%AF3%E6%9C%884%E6%97%A5%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81%E3%81%A8%E6%97%A5%E6%9C%AC%E5%81%A5%E5%BA%B7%E4%BC%9A%E8%AD%B0%E3%81%8C%E5%85%B1%E5%90%8C%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%99%E3%82%8B%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E5%84%AA%E8%89%AF%E6%B3%95%E4%BA%BA2021%E4%B8%AD%E5%B0%8F%E8%A6%8F/3888290064563484/",
+    "https://www.facebook.com/100092674211902/videos/%E5%A4%A7%E7%94%B0%E5%8C%BA%E3%81%AE%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E6%9C%80%E5%89%8D%E7%B7%9A-%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E7%8F%BE%E5%A0%B4%E3%81%AE%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AF%E5%8E%9F%E6%9D%90%E6%96%99%E8%B2%BB%E3%81%AE%E9%AB%98%E9%A8%B0%E6%88%90%E9%95%B7%E7%94%A3%E6%A5%AD%E3%81%B8%E3%81%AE%E5%8F%82%E5%85%A5%E3%81%AE%E5%A3%81%E5%BE%8C%E7%B6%99%E8%80%85%E4%B8%8D%E8%B6%B3%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%81%A8%E3%81%84%E3%81%863%E3%81%A4%E3%81%AE%E5%A4%A7%E3%81%8D%E3%81%AA%E8%AA%B2%E9%A1%8C%E3%81%AB/4123996041063893/",
+    "https://www.facebook.com/100063577449822/posts/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%A4%A7%E8%B3%9Enagano2019%E6%9C%80%E5%84%AA%E7%A7%80%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%A4%A7%E8%B3%9Enagano%E3%81%A8%E3%81%AF%E9%95%B7%E9%87%8E%E7%9C%8C%E5%86%85%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%A6%E3%82%82%E3%82%AD%E3%83%A9%E3%83%AA%E3%81%A8%E5%85%89%E3%82%8B%E6%8A%80%E8%A1%93%E3%82%92%E6%8C%81%E3%81%A4%E4%BC%81%E6%A5%AD%E3%82%84%E6%9C%80%E5%85%88%E7%AB%AF%E6%8A%80%E8%A1%93%E3%82%92%E6%94%AF%E3%81%88/2633456836713486/",
+    "https://www.facebook.com/100063577449822/posts/%E7%8F%BE%E4%BB%A3%E3%81%AE%E5%90%8D%E5%B7%A5%E3%81%AB%E5%BD%93%E7%A4%BE%E7%A4%BE%E5%93%A1%E3%81%8C%E3%81%88%E3%82%89%E3%81%B0%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F2024%E5%B9%B411%E6%9C%8811%E6%97%A5%E5%BD%93%E7%A4%BE%E3%81%AE%E7%A4%BE%E5%93%A1%E3%81%8C%E7%8F%BE%E4%BB%A3%E3%81%AE%E5%90%8D%E5%B7%A5%E3%81%A8%E3%81%97%E3%81%A6%E9%81%B8%E3%81%B0%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E7%8F%BE%E4%BB%A3%E3%81%AE%E5%90%8D%E5%B7%A5%E3%81%A8%E3%81%AF%E6%8A%80%E8%83%BD%E8%80%85%E3%81%AE%E5%9C%B0%E4%BD%8D%E3%81%A8%E6%8A%80%E8%83%BD%E6%B0%B4%E6%BA%96%E3%81%AE%E5%90%91%E4%B8%8A%E3%82%92%E5%9B%B3%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E8%A8%AD%E3%81%91%E3%82%89%E3%82%8C/1120832813379290/",
+    "https://www.facebook.com/atotorimusume/posts/%E6%98%8E%E6%97%A52000%E3%81%AF-%E6%9C%88%E4%B8%80%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E3%81%AE%E8%AB%8F%E8%A8%AA%E7%A4%BE%E9%95%B7%E3%81%A8%E8%B7%A1%E5%8F%96%E3%82%8A%E5%A8%98%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0%E3%81%AE-facebook%E3%83%A9%E3%82%A4%E3%83%96-%E4%BB%8A%E5%9B%9E%E3%81%AF%E7%B7%8A%E6%80%A5-%E5%87%BA%E6%BC%94%E3%81%A7%E8%B7%A1%E5%8F%96%E3%82%8A%E5%A8%98%E5%8D%94%E4%BC%9A%E3%81%AE%E5%A7%90%E3%81%95%E3%82%93-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B8%85%E6%B0%B4%E7%9B%B4%E5%AD%90%E3%81%95%E3%82%93%E3%81%8C%E5%87%BA/1100827915610877/",
+    "https://www.facebook.com/AyaseKougyou/posts/%E5%B9%B3%E6%88%90%EF%BC%93%EF%BC%91%E5%B9%B4%EF%BC%93%E6%9C%88%EF%BC%92%EF%BC%90%E6%97%A5%E3%81%AB%E7%B5%84%E7%B9%94%E6%94%B9%E9%9D%A9%E3%81%A8%E4%BA%BA%E8%B2%A1%E8%82%B2%E6%88%90%E4%B8%BB%E5%A9%A6%E3%81%8B%E3%82%89%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F2%E4%BB%A3%E7%9B%AE%E7%A4%BE%E9%95%B7%E3%81%AE%E6%8C%91%E6%88%A6%E3%81%A8%E9%A1%8C%E3%81%97%E3%81%A6%E5%B8%82%E5%86%85%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A5%B3%E6%80%A7%E6%B4%BB%E8%BA%8D%E3%82%84%E7%B5%8C%E5%96%B6%E8%80%85%E7%AD%89%E3%81%AE%E6%84%8F%E8%AD%98%E9%86%B8%E6%88%90%E3%82%92%E7%9B%AE%E7%9A%84%E3%81%A8%E3%81%97%E3%81%9F%E5%A5%B3%E6%80%A7%E6%B4%BB%E8%BA%8D%E6%8E%A8%E9%80%B2%E3%82%BB/387284918717021/",
+    "https://www.facebook.com/株式会社ダイヤ精機製作所-350300425029150/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ダイヤ精機製作所 note 社長",
+   "results": [
+    "https://note.com/yutaro0212/n/na93b8a9b7982",
+    "https://www.nikkei.com/article/DGXZQOFE1489H0U3A810C2000000/",
+    "https://www.youtube.com/watch?v=VKIKeN8xQ68",
+    "https://www.dailyshincho.jp/article/2021/12280555/",
+    "https://www.seikei.ac.jp/gakuen/ss/web_mag/interview_sp/98.html",
+    "https://www.shiki21.com/column/20240930134011.html",
+    "https://j7p.jp/88740",
+    "https://daiya.co.jp/company/overview/",
+    "https://ja.wikipedia.org/wiki/ダイヤ精機",
+    "https://daiya.co.jp/company/message/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ダイヤ精機製作所 X 投稿",
+   "results": [
+    "https://daiya.co.jp/",
+    "https://x.com/logi_today/status/2115360106598805646",
+    "https://www.youtube.com/watch?v=bi8azez_PaU",
+    "https://jp.indeed.com/q-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%B1%82%E4%BA%BA.html",
+    "https://metoree.com/companies/6112/",
+    "https://syukatsu-kaigi.jp/companies/30104/word_mouths",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=134",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%80%E3%82%A4%E3%83%A4%E7%B2%BE%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-100063577449822/",
+    "https://www.facebook.com/350300425029150/",
+    "https://daiya.co.jp/news/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {}
+}

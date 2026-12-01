@@ -1,0 +1,331 @@
+{
+ "name": "株式会社ダイヤモンド電子 長岡分室<技術・営業部>",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T21:01:03.188503+00:00",
+ "official_url": "http://diamonddenshi.web.fc2.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代 表 者",
+    "value": "代表取締役　塚野　明",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所 在 地",
+    "value": "◇五泉本社　〒959-1703 新潟県五泉市矢津1564     ＞ 地図はこちら TEL：0250-58-1570（代）　FAX：0250-58-170 ◇長岡分室　〒940-2127 新潟県長岡市新産4丁目1-10 NARIC ＞ 地図はこちら <技術・営業部> ◇山北分室　〒959-3943 新潟県村上市下大蔵104-10 ＞ 地図はこちら <巻線グループ> 巻線作業者募集中です",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "お取引先",
+    "value": "◇代理店・商社系お取引先 神田電子工業株式会社 \n            新潟営業所・松本営業所・福岡営業所 株式会社セルコ 株式会社ＳＲＣ 小森電機株式会社 新潟営業所 株式会社カンセン　　等(順不同、敬称略)",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "スイッチング電源用トランスを少量多品種で生産しております",
+    "url": "http://diamonddenshi.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種(1～300個)での生産が主です",
+    "url": "https://mono.ipros.com/company/detail/2045489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイヤモンド電子は、スイッチング電源用トランス・コイルを少量多品種で生産しております",
+    "url": "https://mono.ipros.com/company/detail/2045489/",
+    "pass": 3
+   },
+   {
+    "quote": "少量多品種（1～300個ぐらい）での生産が主です",
+    "url": "https://mono.ipros.com/company/detail/2045489/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "(平日AM9:00〜PM17:00)",
+    "url": "http://diamonddenshi.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "COPY RIGHT(C)2012-2023 DIAMOND DENSHI",
+    "url": "http://diamonddenshi.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(平日AM9:00〜PM17:00)",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ダイヤモンド電子 Diamond Denshi Co.,Ltd.",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "(平日AM9:00〜PM17:00)",
+    "url": "http://diamonddenshi.web.fc2.com/about.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "移転に伴い、各担当のnbicドメインメールが使用できなくなりました",
+    "url": "http://diamonddenshi.web.fc2.com/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "株式会社研電(東芝・京セラ) 日本セラミック株式会社",
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ダイヤモンド電子の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2045489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2045489/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2045489/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2045489/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://diamonddenshi.web.fc2.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://diamonddenshi.web.fc2.com/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://diamonddenshi.web.fc2.com/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.n-diaelec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045489/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045489/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-diaelec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ddc-trans/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-diaelec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.diamond-jp.com/blank-tbipx",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ダイヤモンド電子 長岡分室<技術・営業部> 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.n-diaelec.co.jp/",
+    "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "https://mono.ipros.com/company/detail/2045489/category/",
+    "https://diamonddenshi.web.fc2.com/profile.html",
+    "https://www.navitime.co.jp/poi?spot=01376-B1910181507",
+    "https://www.n-diaelec.co.jp/business/",
+    "https://mono.ipros.com/company/detail/2045489/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイヤモンド電子 長岡分室<技術・営業部> 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2045489/",
+    "https://www.n-diaelec.co.jp/",
+    "https://www.atengineer.com/pr/ddc-trans/company",
+    "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "https://mono.ipros.com/en/company/detail/2045489/",
+    "https://www.n-diaelec.co.jp/company/",
+    "https://www.diaelec-hd.co.jp/about/base/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイヤモンド電子 長岡分室<技術・営業部> お問い合わせ メール",
+   "results": [
+    "https://www.n-diaelec.co.jp/contact/",
+    "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "https://www.diamond-jp.com/blank-tbipx",
+    "https://www.diaelec-hd.co.jp/contact/",
+    "https://debe.jp/contact/",
+    "https://diamondgroup.co.jp/contact/",
+    "https://www.diaelec-hd.co.jp/about/base/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ダイヤモンド電子 長岡分室<技術・営業部>",
+   "results": [
+    "https://note.com/kigyo_navi/n/n91544fded47f",
+    "https://note.com/neo_tech_world/n/ne96b04cff8d6",
+    "https://note.com/kenkeninvest/n/n82a60ec94e90",
+    "https://note.com/shisanunyouclub/n/n1feec3d1df9d",
+    "https://note.com/interestingtopic/n/na30fc90a64c5",
+    "https://note.com/hgrx/n/nf20985fa5e7f",
+    "https://note.com/sqcd_aid/n/nc024a871c505"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ダイヤモンド電子 長岡分室<技術・営業部>",
+   "results": [
+    "https://x.com/orbray_jp/status/2034067053192351867",
+    "https://x.com/semi_journal_jp/status/2066846344636141648",
+    "https://x.com/semi_journal_jp/status/2052129857757421814",
+    "https://x.com/1p_semicon/status/2056661221445915053",
+    "https://x.com/diamondweekly/status/2112349532524810361",
+    "https://x.com/ScienceAgora/status/2094710621111832812",
+    "https://x.com/diamondweekly/status/2119913005659894122"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ダイヤモンド電子 長岡分室<技術・営業部>",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ダイヤモンド電子 長岡分室<技術・営業部>",
+   "results": [
+    "https://www.facebook.com/pages/新潟ダイヤモンド電子/348663738506334/",
+    "https://www.facebook.com/新潟支社-長岡分室-284767261639799/",
+    "https://www.facebook.com/nagasakidiamondstaff/",
+    "https://www.facebook.com/diamondmoon.official/",
+    "https://www.facebook.com/keitaro.okamoto.9/",
+    "https://www.facebook.com/TakezawaLab/posts/長岡高専-電気電子システム工学科の学生１名が直接充電型放射線電池に関わる共同研究について電気学会東京支部新潟支所研究発表会2023年10月28日においてポスター/693379776114288/",
+    "https://www.facebook.com/jeol.jp/posts/キャンペーンdiatome社製-ダイヤモンドナイフ-特別価格キャンペーンのお知らせキャンペーン期間2025年9月1日-月-2025年9月30日-火対象商品dia/1242780781199366/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイヤモンド電子 長岡分室<技術・営業部> note 社長",
+   "results": [
+    "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "https://www.n-diaelec.co.jp/",
+    "https://mono.ipros.com/en/company/detail/2045489/",
+    "https://mono.ipros.com/company/detail/2045489/",
+    "https://www.n-diaelec.co.jp/company/",
+    "https://www.diaelec-hd.co.jp/wp/wp-content/uploads/2026/03/5b40b3cfdaa2797bc18e3fb893261217.pdf",
+    "https://www.diaelec-hd.co.jp/about/base/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイヤモンド電子 長岡分室<技術・営業部> X 投稿",
+   "results": [
+    "https://www.n-diaelec.co.jp/",
+    "https://baseconnect.in/branch_offices/3128ee60-1c0c-476d-a5ca-124d4fe66589",
+    "https://mono.ipros.com/company/detail/2045489/category/",
+    "https://mono.ipros.com/en/company/detail/2045489/",
+    "https://www.diaelec-hd.co.jp/about/base/",
+    "https://x.com/dol_editors",
+    "https://www.diaelec-hd.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "name": "有限会社ピー・エー・ピーアライ",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T20:27:39.336101+00:00",
+ "official_url": "http://www.pap-arai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "新井 賢太朗",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   },
+   {
+    "label": "社長あいさつ",
+    "value": "有限会社P・A・Pアライ",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "有限会社P・A・Pアライ",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "精密プレス 金型設計製作 二次加工 マシニング加工 治工具 生産設備機器 接点カシメ 試作　他 精密プレス 金型設計製作 二次加工 マシニング加工 治工具 生産設備機器 接点カシメ 試作　他",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-2221　長野県飯田市龍江３４６７番地１",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 長野県 飯田市 [地図を見る] 担当者 新井賢太朗",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "２５名（パート含む）",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場建物",
+    "value": "１，００６㎡",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "13,000 万円 エミダス会員番号 85976",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_3.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   },
+   {
+    "quote": "この３本の柱を一貫して行う事で少量多品種・短納期・問題点の解決に柔軟に対応することが可能になります",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の開発段階の試作から量産立ち上げ、量産品の供給まで一貫してお手伝い致します",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "銅系統の小物（タンシ、板バネ等）を得意とし、試作、金型の設計製作から量産まで一貫して対応致します",
+    "url": "http://www.pap-arai.co.jp/product/product_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_5.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/environmenta.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_2.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/access_yamamoto-ic.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_3.html",
+    "pass": 1
+   },
+   {
+    "quote": "この3本の柱を一貫して行う事で少量多品種・短納期・問題点の解決に",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階での評価、設計変更、トラブル時の解決など",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレスの金型製作 試作・超少量流動品～量産品",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "※数年に１度の少量品も対応可",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレス、組立、生産設備の3本柱を一貫して行う事で少量多品種・短納期・問題解決を柔軟に対応します",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたる金型・生産設備・治工具設計製作の経験より、試作、量産準備、トラブル解決まで、御社工程でのお困り事を創意工夫で対応します",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "※金型移管 得意としております （少量品、補用品、トラブル品等）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プレス 小物 タンシ、板ばね等、試作から量産品まで一貫対応",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / 試作品加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス部品の生産：金型移管・試作・量産（１個口～）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_3.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を始めとする生産設備設計製作に必要な機械加工設備を揃えております",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "銅系統の小物（タンシ、板バネ等）を得意とし、試作、金型の設計製作から量産まで一貫して対応致します",
+    "url": "http://www.pap-arai.co.jp/product/product_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_5.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/environmenta.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "でもネジ締めする時はその逆でコネクタを下にして基板の上からネジ締めしたい”このご要望は治具を反転することで可能にしました",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "丸棒シャフトと製品保持部のわずかな位置ずれが巻き線不良の要因であり、治具の位置決めが職人技でした",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "同等の位置決めを、職人技の無い人にもできるようにする治具です",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_2.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/access_yamamoto-ic.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・金型設計製作・二次加工・治工具・マシニング加工・試作",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_3.html",
+    "pass": 1
+   },
+   {
+    "quote": "長年にわたる金型・生産設備・治工具の設計・製作の経験により、",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレスの金型製作 試作・超少量流動品～量産品",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたる金型・生産設備・治工具設計製作の経験より、試作、量産準備、トラブル解決まで、御社工程でのお困り事を創意工夫で対応します",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "※金型移管 得意としております （少量品、補用品、トラブル品等）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "■設備・治工具 部品組立用卓上治具 半田パレット 各種チェッカー",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス部品の生産：金型移管・試作・量産（１個口～）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレス 金型設計製作・製品加工（絞り・タンシ・板バネ・ブ",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "プレスロボット（80t未満）",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "“誠心誠意を基本とし顧客が求める品質納期を達成し顧客の期待とニーズに応える”の方針のもと現在ではCAD CAMを駆使した設計・製作、ISOのシステムを活かした改善活動による品質向上に取り組んでおります",
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "社内に生産設備設計製作部門を有することで、幅広い製品の組立、二次加工が可能になります",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "社内外の設備治工具製作実績は4,000種を超え、最近では当社オリジナル製品の開発にも取り組んでおります",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品を装置の投入口に入れるだけで連続的に収縮処理できます",
+    "url": "http://www.pap-arai.co.jp/product/product_5.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品積載部が溝形なので、装置の中で製品同士の重なりや絡みがなく整列して収縮処理ができます",
+    "url": "http://www.pap-arai.co.jp/product/product_5.html",
+    "pass": 1
+   },
+   {
+    "quote": "丸棒シャフトと製品保持部のわずかな位置ずれが巻き線不良の要因であり、治具の位置決めが職人技でした",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プレス 金型設計製作・製品加工（絞り・タンシ・板バネ・ブ",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせやご用命は下記の電話番号でも受け付けております",
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせやご用命は下記の電話番号でも受け付けております",
+    "url": "http://www.pap-arai.co.jp/access_yamamoto-ic.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂スペーサーを使わずLEDを基板から15mm程立ち上げて半田槽にて実装したいとのご要望で作成しました",
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形部品へ、プレス成形タンシを圧入して基板実装用コネクタに仕上げます",
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_3.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ピー ・ エー ・ ピーアライ | 企業情報 | イプロスものづくり — ピー ・ エー ・ ピーアライ | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社ピー ・ エー ・ ピーアライ | 加工 会社 ナビ - 営業製作所 — 有限 会社ピー ・ エー ・ ピーアライ | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 ピー ・ エー ・ ピーアライ 長野県 飯田市 — 有限 会社 ピー ・ エー ・ ピーアライ 長野県 飯田市 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "ピー ・ エー ・ ピーアライ の企業情報 | バフェット・コード — ピー ・ エー ・ ピーアライ の企業情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/byyp164w4f/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ピー ・ エー ・ ピーアライ 長野県 飯田市 — 有限会社 ピー ・ エー ・ ピーアライ 長野県 飯田市 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ピー ・ エー ・ ピーアライ | 加工会社ナビ - 営業製作所 — 有限会社 ピー ・ エー ・ ピーアライ | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.pap-arai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/product/product_3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/company/messege.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/business/contents_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/product/product_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/product/product_5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/company/environmenta.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/product/product_4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/company/quality.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/access_yamamoto-ic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/company/summary.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/equipment/equipment_3.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/Product%20Assembly%201-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/Product%20Assembly%202-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/Product%20Assembly%203-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/item/OI-428%203-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/pressmold-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/tanshi_4-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/tanshi_6-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/tanshi_8-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/spring_0-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/spring_1-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/spring_2-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.pap-arai.co.jp/images/photo/product/case_0-s.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2082265/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/85976/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ピー・エー・ピーアライ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.xeffect.com/small/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://mono.ipros.com/company/detail/2082265/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ピー・エー・ピーアライ 会社概要 事業内容",
+   "results": [
+    "http://www.pap-arai.co.jp/company/summary.html",
+    "https://mono.ipros.com/company/detail/2082265/",
+    "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "https://ja.nc-net.or.jp/company/85976/",
+    "https://www.buffett-code.com/company/byyp164w4f/",
+    "http://www.pap-arai.co.jp/",
+    "https://www.ecure.co.jp/j/detail/20050-05839261",
+    "https://www.arai-net.com/about/",
+    "https://job.mynavi.jp/28/pc/search/corp221261/outline.html",
+    "https://www.ipros.jp/company/detail/2082265"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "ピー・エー・ピーアライ お問い合わせ メール",
+   "results": [
+    "http://www.pap-arai.co.jp/company/summary.html",
+    "https://ja.nc-net.or.jp/company/85976/",
+    "https://eigyo-mfg.com/service/navi/company/ytk1my5YWDpT",
+    "http://www.pap-arai.co.jp/",
+    "https://secure.okbiz.jp/question-kashiwa/helpdesk?category_id=624&site_domain=default",
+    "https://otoiawase.jp/do/public/form/asp/45",
+    "https://secure.president.co.jp/cgi-bin/info/contact/potoiawase",
+    "https://cart4.shopserve.jp/-/kyno.jp/FORM/contact.cgi?_ga=2.84996432.89561068.1502926151-1726022321.1482818429",
+    "https://nc4u.jp/www.charary.com/inquiry.php",
+    "http://www.pap-arai.co.jp/contact/contact_top.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ピー・エー・ピーアライ",
+   "results": [
+    "https://note.com/pca_corporation",
+    "https://note.com/kozo_s/n/ne510d211446f",
+    "https://note.com/clipcorporation/n/ncc17cf7f06c4",
+    "https://note.com/kohei_beer/n/n9f73c510ad4f",
+    "https://note.com/diggle/n/nf975ae0a710b",
+    "https://note.com/mirin5289/n/n1612b36d5bd5",
+    "https://note.com/wayoutsp/n/n5159581ef12d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ピー・エー・ピーアライ",
+   "results": [
+    "https://x.com/PAD_editorial",
+    "https://x.com/pca_jp",
+    "https://x.com/green_garden429/status/2097249721635283154",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/PrimeReliance",
+    "https://x.com/platinum_arai/status/1758118528228753663",
+    "https://x.com/PAtec0857"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ピー・エー・ピーアライ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ピー・エー・ピーアライ",
+   "results": [
+    "https://www.facebook.com/PSIP.PCA/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/株式会社-ピーエーアール-100047355469709/",
+    "https://www.facebook.com/2022pad/",
+    "https://www.facebook.com/pal.sv3861/",
+    "https://www.facebook.com/alptakikawa/",
+    "https://www.facebook.com/rpi.co.ltd/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ピー・エー・ピーアライ note 社長",
+   "results": [
+    "https://note.com/jtechjapan/n/na01857a4c505",
+    "https://note.com/paiza/n/n60c7c2a6b734",
+    "https://note.com/paperlogic/n/n6e1aa9dba214",
+    "https://note.jp/n/nb691243fc0bf",
+    "https://note.com/awachan_tkd",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://dot.asahi.com/articles/-/292205?page=2",
+    "https://note.com/keokeo/n/n48e6bd986b15",
+    "https://salesnow.jp/db/companies/jcb21rf1cpv18vrf3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ピー・エー・ピーアライ X 投稿",
+   "results": [
+    "https://x.com/Arai_Lab",
+    "https://www.instagram.com/reel/DZzkwf6xXTO/",
+    "https://www.facebook.com/pikotaro.official/videos/ppap-x-pt-ppap10%E5%91%A8%E5%B9%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%96-%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E4%B8%80%E8%88%AC%E8%B2%A9%E5%A3%B2%E4%B8%AD-ppap10%E5%91%A8%E5%B9%B4%E3%82%92%E8%A8%98%E5%BF%B5%E3%81%97%E3%81%9F%E4%B8%80%E5%A4%9C%E9%99%90%E3%82%8A%E3%81%AE%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%96-%E3%81%8A%E5%AD%90%E3%81%95%E3%82%93%E3%82%82%E6%B0%97%E8%BB%BD%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%83%94/817040654800782/",
+    "https://www.tiktok.com/@pikotaro2016ppap/video/7671598396733394184",
+    "https://avexnet.jp/news/1033628",
+    "https://www.youtube.com/watch?v=AWN2V9x-2B0",
+    "https://www.pap-magazine.com/ja/editorial/x",
+    "https://x.com/Arai_Lab/highlights",
+    "https://www.facebook.com/pikotaro.official/videos/ppap-x-pt-ppap10%E5%91%A8%E5%B9%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%96-%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E4%B8%80%E8%88%AC%E8%B2%A9%E5%A3%B2%E4%B8%AD-ppap10%E5%91%A8%E5%B9%B4%E3%82%92%E8%A8%98%E5%BF%B5%E3%81%97%E3%81%9F%E4%B8%80%E5%A4%9C%E9%99%90%E3%82%8A%E3%81%AE%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%96-%E3%81%8A%E5%AD%90%E3%81%95%E3%82%93%E3%82%82%E6%B0%97%E8%BB%BD%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%83%94/1557883432730650/",
+    "https://review-dark.com/theme_detail?theme_id=1397847"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像12件／外部7頁・検索9回）"
+ }
+}

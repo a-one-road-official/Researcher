@@ -1,0 +1,450 @@
+{
+ "name": "Visitech AS",
+ "aliases": [],
+ "context": "旧営業リスト｜UV/AM systems｜未接触",
+ "researched_at": "2026-12-01T21:10:27.583032+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Visitech AS | Exhibitor Formnext 2026 — Visitech creates high-end UV imaging solutions for industrial additive manufacturing that shape the future of high-volume applications like hydrogel and tissue printing, dental, cosmetics, microelectronics, and many more. Building on 25 years of DLP® experience in additive manufacturing and industrial lithography, we develop and manufacture high-performance,",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/visitech-as.html",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Visitech Uses Software & Services — Explore case studies featuring Visitech as the customer — learn how vendors and partners helped Visitech solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/visitech",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech 2026 Company Profile: Valuation, Funding & Investors ...Visitech Revenue 2023: $2M Est., $1.5M Raised - LATKAVISITECH – Business Snapshot & Rival Analysis – 2026How Visitech hit $2M revenue with a 23 person team in 2023.Visitech Systems – Estimated Net Worth, Growth & Competitor Ov…Visitech AS Information - RocketReach — Information on valuation, funding, cap tables, investors, and execut",
+    "url": "https://pitchbook.com/profiles/company/170376-31",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Visitech Americas (@VisitechAS) / X Visitech provides high-end UV exposure subsystems enabling state-of-the-art solutions for additive manufacturing, and direct imaging maskless lithography.",
+    "url": "https://x.com/VisitechAS",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech Americas on X: \"Great strides being made in # ... Visitech provides high-end UV exposure subsystems enabling state-of-the-art solutions for additive manufacturing, and direct imaging maskless lithography ...",
+    "url": "https://x.com/VisitechAS/status/1410579417450139650",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech Eye Centre (@visitechdelhi) / X Visitech Eye Centre @visitechdelhi Jun 9, 2018 For Complete Eye Checkup Book Online Appointment at appointment.visitech.org Call +91 9266662116, 011-26262888 Visitech Eye Centre A-10, South Extn 2, New Delhi -110049 R-13, Greater Kailash 1, New Delhi - 110048 #visitech #drvinaygarodia #visitecheyecentre",
+    "url": "https://x.com/visitechdelhi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Visitech AS - Facebook Visitech AS is on Facebook. Join Facebook to connect with Visitech AS and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/profile.php/?id=100091355672117",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech AS - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Visitech-AS-659429017459064/",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech AS Profiles - Facebook View the profiles of people named Visitech AS. Join Facebook to connect with Visitech AS and others you may know. Facebook gives people the power to...",
+    "url": "https://www.facebook.com/public/Visitech-AS/",
+    "pass": 3
+   },
+   {
+    "quote": "Visitech As - Facebook Visitech As - Facebook ... Visitech As",
+    "url": "https://www.facebook.com/Visitech-As-102762508961931/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://visitech.com/visitech-is-ready-for-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.jp/visitech%E3%80%81%E6%97%A5%E6%9C%AC%E5%B8%82%E5%A0%B4%E3%81%B8%E6%9C%AC%E6%A0%BC%E5%A7%8B%E5%8B%95%EF%BC%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.jp/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.com/visitech-is-ready-for-japan/?print-posts=pdf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://visitech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.com/visitech-is-ready-for-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.jp/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/visitech",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://creativertical.com/from-factory-floor-to-case-study-showcasing-your-manufacturing-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://visitech.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/visitech-americas-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/170376-31",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/visitech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/visitech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/VisitechAS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/VisitechAS/status/1410579417450139650",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/visitechdelhi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100091355672117",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Visitech-AS-659429017459064/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Visitech-AS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Visitech-As-102762508961931/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/VisitechAS",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Visitech AS 日本 導入",
+   "results": [
+    "https://visitech.com/visitech-is-ready-for-japan/",
+    "https://visitech.jp/visitech、日本市場へ本格始動！/",
+    "https://visitech.jp/企業情報/",
+    "https://visitech.com/visitech-is-ready-for-japan/?print-posts=pdf",
+    "https://visitech.jp/お知らせ/",
+    "https://visitech.jp/",
+    "https://visitech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/visitech-as.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://visitech.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://glance.com/jp/about-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS Japan",
+   "results": [
+    "https://visitech.com/",
+    "https://visitech.jp/",
+    "https://visitech.com/visitech-is-ready-for-japan/",
+    "https://visitech.jp/企業情報/",
+    "http://www.visitech.co.jp/baj/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/visitech-as.html",
+    "https://www.marubun.co.jp/maker/visitech/maker/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS manufacturing customer case study",
+   "results": [
+    "https://visitech.com/",
+    "https://www.casestudies.com/customer/visitech",
+    "https://creativertical.com/from-factory-floor-to-case-study-showcasing-your-manufacturing-success/",
+    "https://visitech.com/contact/",
+    "https://3dprint.com/323620/scaling-dlp-how-visitech-moves-production-beyond-the-printer-farm/",
+    "https://visitech.rovoautomation.com/cases",
+    "https://www.vistech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS white label OR reseller OR partner program",
+   "results": [
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/visitech-americas-revenue",
+    "https://pitchbook.com/profiles/company/170376-31",
+    "https://getlatka.com/companies/visitech",
+    "https://compworth.com/company/visitech",
+    "https://getlatka.com/companies/visitech/funding",
+    "https://compworth.com/company/visitech-systems",
+    "https://rocketreach.co/visitech-as-profile_b5c7489bf42e0d16"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Visitech AS",
+   "results": [
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kbtfn744/n/nc07f01cfd24f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/maxmatsuura/n/n04f20fbdce8e",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Visitech AS",
+   "results": [
+    "https://x.com/VisitechAS",
+    "https://x.com/VisitechAS/status/1410579417450139650",
+    "https://x.com/VisiTechPR",
+    "https://x.com/visitechdelhi",
+    "https://x.com/VisitechEyecare/status/1334118645652484097",
+    "https://x.com/BioVisTech",
+    "https://x.com/BioVisTech/status/1841203964374548806"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Visitech AS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Visitech AS",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100091355672117",
+    "https://www.facebook.com/Visitech-AS-659429017459064/",
+    "https://www.facebook.com/public/Visitech-AS/",
+    "https://www.facebook.com/Visitech-As-102762508961931/",
+    "https://www.facebook.com/p/Visitech-61560179896175/",
+    "https://www.facebook.com/Visitech.HQ/",
+    "https://www.facebook.com/61560179896175/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS note 社長",
+   "results": [
+    "https://visitech.jp/企業情報/",
+    "https://21st.ai/en/companies/165181/no/drammen/-/org-number-983578977-visitech-as/summary",
+    "https://rocketreach.co/visitech-as-management_b5c7489bf42e0d16",
+    "https://yra.no/en/company/983578977/roles",
+    "https://visitech.com/company/",
+    "https://visitech.com/",
+    "https://visitech.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Visitech AS X 投稿",
+   "results": [
+    "https://x.com/VisitechAS",
+    "https://visitech.com/products/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/visitech-as.html",
+    "https://visitech.com/",
+    "https://visitech.jp/",
+    "https://x.com/i/trending/2127238605840269478",
+    "https://vizitechusa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}

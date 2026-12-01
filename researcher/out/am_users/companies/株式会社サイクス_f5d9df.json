@@ -1,0 +1,1043 @@
+{
+ "name": "株式会社サイクス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:28:31.747326+00:00",
+ "official_url": "http://sics-inc.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-6462 長野県塩尻市洗馬2925-1",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "栗林　大作",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "24名（2026年2月1日現在）",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "八十二長野銀行、長野県信用組合",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ものづくり・ことづくりにまつわる事業全般のコーディネート業およびコンサルティング、産業用ロボットの自動化ライン構築 装置開発・設計・組立・調整 ラインビルダー事業 精密部品加工全般（MC・NC加工、旋盤加工、三次元加工、精密板金加工、製缶加工、治工具設計組立他） ソフト開発設計（制御プログラム、三次元加工プログラム等） 国内外エンジニア業務請負（各種作業管理責任者、各種メカ、エレキ、ソフト調整、ロボットティーチング）",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ゼロから新しい製品を作り上げる仕事は、喜び・達成感があります",
+    "url": "https://sics-inc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "以来多くのお客様にご愛顧いただき、多種多様な製品開発、生産ラインのたち上げ等のお手伝いをさせていただきました",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の現地設置などで外出する場合もあります",
+    "url": "https://sics-inc.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が開発した製品の現地設置、生産立合などに伴い、国内全域に短期（１～３日位）・長期（１ヶ月位）の出張をお願いする場合があります",
+    "url": "https://sics-inc.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "以来多くのお客様にご愛顧頂き、多種多様な製品開発、生産ラインの",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボットを組込んだ装置、FAラインの構築、各種検査装置テスト依頼等、様々なご要望に対応致します",
+    "url": "https://sics-inc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "複数メーカーの産業用ロボットを常設し、動作確認・タクトタイム等の試験や評価を行います",
+    "url": "https://sics-inc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代ロボットSolution! 複数メーカーの産業用ロボットを常設し、動作確認・タクトタイム等の試験や評価を行います",
+    "url": "https://sics-inc.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計・製作・電気制御・電気工事・ロボット立ち上げ・ティーチング等、一貫した作業が可能です",
+    "url": "https://sics-inc.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計・製作・電気制御・電気工事・ロボット立ち上げ・ティーチング等、一貫作業を可能とし、生産ラインの自動化・省力化・システム化等、様々な分野でお客様のニーズにお応えし、良きパートナーとしてフレキシブルに対応していきます",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、創業当時より産業用ロボットを組合せたシステムに注目し、自動車、食品、医療など様々な業界の工場自動化”FACTORY AUTOMATION”に貢献してまいりました",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり・ことづくりにまつわる事業全般のコーディネート業およびコンサルティング、産業用ロボットの自動化ライン構築",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外エンジニア業務請負（各種作業管理責任者、各種メカ、エレキ、ソフト調整、ロボットティーチング）",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "業務拡張に伴い、ロボットラボ設置",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "業務拡張に伴い、ロボットラボ拡大",
+    "url": "https://sics-inc.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット・FA・制御システム等、お客様のニーズに合わせた製造ラインを構築します",
+    "url": "https://sics-inc.com/line/",
+    "pass": 1
+   },
+   {
+    "quote": "特別な資格を取得している作業員が、ロボットティーチングを行います",
+    "url": "https://sics-inc.com/line/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット制御ソフトウェアの設計・開発を行います",
+    "url": "https://sics-inc.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "車の運転（ボックス車）をお願いすることがありますので「普通自動車免許（AT限定可）」が必要となります",
+    "url": "https://sics-inc.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "制御盤、PLC・タッチパネル、ロボットティーチング等の設計開発",
+    "url": "https://sics-inc.com/new-graduate/",
+    "pass": 1
+   },
+   {
+    "quote": "自動機・省力機の制御設計、ロボットティーチング",
+    "url": "https://sics-inc.com/mid-career/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを組込んだ装置、FAラインの構築をもっとも得意としております",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "コーディネート業およびコンサルティング、産業用ロボットの",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "また、サイクスの開発した装置は、産業用機械、半導体、自動車、医療、",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "およびコンサルティング、産業用ロボットの自動化ライン構築",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品製造業向け生産管理システム「ACSEED」",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様からの電話やメールによるお問い合わせに対応したり、訪問のアポイント調整を行ったりします",
+    "url": "https://sics-inc.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新卒採用・インターンシップ・会社見学等についてのお問い合わせは、下記フォームに必要事項をご入力の上、送信してください",
+    "url": "https://sics-inc.com/new-graduate/",
+    "pass": 1
+   },
+   {
+    "quote": "キャリア採用についてのお問い合わせは、下記フォームに必要事項をご入力の上、送信してください",
+    "url": "https://sics-inc.com/mid-career/",
+    "pass": 1
+   },
+   {
+    "quote": "事業のご相談・採用のお問い合わせ｜サイクスグループ",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "入力 → 内容確認 → メールアプリで送信",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力いただく個人情報は、お問い合わせへの回答・対応にのみ利用します",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "サイクスグループ株式会社は、お名前・会社名（任意）・メールアドレス・ご相談内容を、お問い合わせへの回答・対応にのみ利用します",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールアプリでご自身が送信したお問い合わせは、info@cixes.jp のGmailで対応履歴として管理します",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の取り扱いに関するお問い合わせは、",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "下の内容を確認し、メールアプリで送信してください",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "開かない・本文が途中で切れる場合は、上の件名と本文をコピーし、普段お使いのメールサービスから info@cixes.jp へ送信してください",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "入力欄を使わず、普段お使いのメールから直接ご連絡いただけます",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 弁理士法人 特許事務所サイクス（SIKs & Co.）",
+    "url": "https://www.siks.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "料金や手続きに関するお問い合わせなど各種ご相談",
+    "url": "https://www.siks.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "弊所へのお問い合わせは、下記メールフォームからお願い致します",
+    "url": "https://www.siks.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によっては回答にお時間を頂く場合や、回答できない場合がございます",
+    "url": "https://www.siks.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "《MC・NC加工、旋盤加工、三次元加工、精密板金加工、製缶加工、治工具設計組立他（試作、量産対応可能）》",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 - 株式会社サイクス — 事業内容 - 株式会社サイクス 株式会社サイクス https://sics-inc.com > business",
+    "url": "https://sics-inc.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - 株式会社サイクス — 企業 情報 - 株式会社サイクス 株式会社サイクス https://sics-inc.com > about",
+    "url": "https://sics-inc.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社サイクス 事業 紹介 - イプロス — 株式 会社サイクス 事業 紹介 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > ... > ERP（基幹システム）",
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 ｜販売支援・催事運営など - サイクスグループ — 事業内容 ｜販売支援・催事運営など - サイクスグループ cixes.jp https://cixes.jp > business",
+    "url": "https://cixes.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社サイクス — お問い合わせ - 株式会社サイクス 株式会社サイクス https://sics-inc.com > sics-cont",
+    "url": "https://sics-inc.com/sics-cont/",
+    "pass": 3
+   },
+   {
+    "quote": "事業のご相談・採用の お問い合わせ - サイクスグループ — 事業のご相談・採用の お問い合わせ - サイクスグループ cixes.jp https://cixes.jp > contact",
+    "url": "https://cixes.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 弁理士法人 特許事務所 サイクス （SIKs & Co.） — お問い合わせ - 弁理士法人 特許事務所 サイクス （SIKs & Co.） 弁理士法人 特許事務所サイクス https://www.siks.jp > contact",
+    "url": "https://www.siks.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ジュビラント・ サイクス 公式 メール サービス - Sony Music — ジュビラント・ サイクス 公式 メール サービス - Sony Music ソニーミュージックオフィシャルサイト https://www.sonymusic.co.jp > mailService > JubilantSykes",
+    "url": "https://www.sonymusic.co.jp/mailService/JubilantSykes/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【アストラル  パーティ】 サイクス の使い方【のじゃロリ触手 ... 【アストラル  パーティ】 サイクス の使い方【のじゃロリ触手 ... note https://note.com > ゲーム > RPG (ロールプレイングゲーム)",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "ありがとう、ジョン サイクス ｜ヴァジュラid - note ありがとう、ジョン サイクス ｜ヴァジュラid - note note https://note.com > 音楽 > ハードロック・ヘヴィメタル",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "R.I.P ジョン・ サイクス 〜追悼として思い入れのある5曲を ... R.I.P ジョン・ サイクス 〜追悼として思い入れのある5曲を ... note https://note.com > 音楽 > ハードロック・ヘヴィメタル",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "ギタリストの必須条件とジョン サイクス の死 - note ギタリストの必須条件とジョン サイクス の死 - note note https://note.com > 音楽 > ロック",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス ちゃんのチップ選びを考える｜セーラ - note サイクス ちゃんのチップ選びを考える｜セーラ - note note https://note.com > ゲーム > スマホゲーム",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "【アスパ】 サイクス は強いけど難しいよねというお話 - note 【アスパ】 サイクス は強いけど難しいよねというお話 - note note https://note.com > ゲーム > カードゲーム",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス 使用感まとめ｜リーサル計算・おすすめチップ ... - note サイクス 使用感まとめ｜リーサル計算・おすすめチップ ... - note note https://note.com > ゲーム > RPG (ロールプレイングゲーム)",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス の人気・新着記事まとめ - note サイクス の人気・新着記事まとめ - note note https://note.com > tag > サイクス",
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【アストラル☆パーティ】サイクスの使い方【のじゃロリ触手娘】｜ニセモノ",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "【アストラル☆パーティ】サイクスの使い方【のじゃロリ触手娘】",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "激エロキョンシーに釣られてアスパを始めた方。",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "様々な方がアスパを始めつつある今日この頃。",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "――そんな中、2026年8月現在の最新キャラクターかつ",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "の激アツキャラクターこと「サイクス」の記事を書こうと思い立ち数日。",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "ようやく時間が取れたのでこの記事を執筆するに至りました。",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "を主軸に、相性のいい要素や細かい仕様について解説する内容となっております。",
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "pass": 3
+   },
+   {
+    "quote": "ありがとう、ジョンサイクス｜ヴァジュラ𝔦𝔡",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "ジョンサイクスが癌により65歳で逝去しました。ずっと表舞台に出てこないと思ったら闘病していたのか。いつか復活を願っていただけにショックです。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "僕のジョンサイクスの印象は、才能に溢れるけれど不運なギタリスト、です。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "ジョンサイクスのデビューはTygers Of Pang Tangの2nd、Spellbound(1981)。世はN.W.O.B.H.M.の最中、熱に沸くUKメタルシーンに現れた22歳の若きギターヒーローでした。サイクスが不参加だった1stに比べて明らかに攻撃性と構築美を増したギター。1980にOzzyに見出されたランディローズを彷彿させる存在。年齢も3歳差(サイクスの方が若い)で、近いものがありました。Tygers Of Pang Tangはツインリードなので黒いギターの方。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "その後、ソロとしてやっていこうとバンドを脱退する予定だったところ、アイルランドの英雄たるThin Lizzyのギタリストに抜擢されて彼らの最終アルバムThunder and Lightning(1983)に参加。ほとんど曲が出来上がり、レコーディングが始まる寸前での参加だったそうでほとんど作曲面では関わっていませんが、レコーディング中にスタジオで作った曲がCold Sweat。これがシングルカットもされました。この曲でサイクスを知った人も多いはず。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "（Thunder And Lightningってかなり名盤だと思うんですけどリマスターされていないんですよね。他のアルバムと並べると音量が小さいのがたまに傷…。）",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "とにかく「弾きまくるジョンサイクス」が前面に出た曲です。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、この時のThin Lizzyはセールス的には下降線で残念ながら契約を打ち切られてしまった。所属バンドを失ったサイクスにデヴィッドカバーデイルが声をかけ、Whitesnakeへの加入が決まります。",
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "pass": 3
+   },
+   {
+    "quote": "R.I.P ジョン・サイクス 〜追悼として思い入れのある5曲を語ります｜のっち♬@アーカイヴマニア",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "R.I.P ジョン・サイクス 〜追悼として思い入れのある5曲を語ります",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "2025年1月20日、ジョン・サイクスがこの世を去った。彼のギターが放つあの特有のメロディアスさ、鋭いリフ、そして感情を揺さぶるソロは、我々の魂に何度も触れてきた。それがもう新しく生まれることはないと考えると、寂しさが募るばかりだ。",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、彼が遺した音楽は、時を越えて我々の心に生き続ける。ここでは、彼が手掛けた数ある名曲の中から、個人的に「これぞサイクス！」という5曲を選び、彼の輝かしいキャリアに敬意を表したい。",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "1. 「Still of the Night」 - Whitesnake（1987年）",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "この曲は、ジョン・サイクスがギターで描く壮大な叙事詩だ。イントロの骨太なリフは、ハードロックの普遍的なエネルギーに満ちている。そしてミッドセクションのギターソロ、あれはもう「古代ギリシャの神々がオリンポス山で開く宴」とでも言いたくなるような、スケール感と美しさだ。カバディールのボーカルと相まって、ロック史に残る名曲だと言わざるを得ない。",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "2. 「Cold Sweat」 - Thin Lizzy（1983 年）",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "サイクスがThin Lizzyに参加して最初に刻んだインパクト、それがこの「Cold Sweat」。タイトル通り、体中が冷や汗で覆われるようなスリリングなギターリフで幕を開ける。彼のプレイスタイルがここで炸裂しており、フィル・ライノットとの化学反応が見事。リフがまるで拳を突き上げるかのように力強い一方、ソロでは絹のような流麗さを見せる。矛盾する要素を完璧に共存させる才能、これぞサイクスだ。",
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "pass": 3
+   },
+   {
+    "quote": "ギタリストの必須条件とジョンサイクスの死｜JazzoomCafeうっちぃ",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "2025年1月20日にJohnSykes（65歳）が無くなったと兄からLINEが届いた。",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "もちろんショックだったが改めて彼について知りたくなった。",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "「良いギタリストは良いコンポーザー（作曲家）」",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "彼のバイオをたどると「タイガーオブパンタン」と「ThinLizzy」を思い浮かべる人も多いと思うが、彼の作曲家としての本格化を辿るとすると、やはり”WHITE SNAKE”以降を言及してみたい。",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "（オジーオズボーンのオーディション秘話もおもしろそうだけど。。。）",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "まず大ヒットした”WHITE SNAKE”の「",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "」のシングルで全米2位までいった「Is this love」だ。",
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "pass": 3
+   },
+   {
+    "quote": "サイクスちゃんのチップ選びを考える｜セーラ",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "もし適当言ってても流してください。あくまでも自分用のメモです。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "初動で取れたチップでルートにある程度の方向性をもたせるべきかも？",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "スコープを取りたいならこの初動以外有り得ないと思う。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "スコープは殴りで簡単にマーク付与できて、自分の素殴りと味方への火力補助としては非常に魅力的だが、殴るためのルート取りは毎ラウンド無理なく取れるものではない（結果的に複数敵の動線に入るルートは取れない）のが理由の１つ目。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "理由の２つ目は、結局サイクスの基礎攻撃力ではマークによる自分自身の殴り打点上昇を他のアタッカーより活かせず¹反撃持ちに対して耐久を盛れてもいないサイクスで殴りに行くという選択肢は現実的に取ってよいものとは思えないこと。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "誰が殴っても打点上昇値は同じなのだが、スコープの攻撃力上昇はサイクスでは活かせない。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "別にマークをつけるだけなら扇風機でもスプレーでも、標的でも良いのに、初手でスコープを拾いに行く理由が見当たらない。",
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "pass": 3
+   },
+   {
+    "quote": "【アスパ】サイクスは強いけど難しいよねというお話｜平八郎",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "【アスパ】サイクスは強いけど難しいよねというお話",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "数多くのアスパnote情報に助けられ無事生活をアスパに破壊されたので感謝の初投稿です。",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "ほぼ一日5時間アスパに浸食されてるって本当にござるか～？",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "そろそろプレイ初めて一か月が経ったみたいやね",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "この記事読むほど熱心な人間は絶対こっちを先に読んでるし読むべきだ",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "pvp時代に一瞬でやめてしまったアスパ再始動して一か月、馬鹿の山に到達してしまった男が勢いで書いたサイクスの細々したダメージ出すためのメモを見てやってくれると幸いです。",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "毎ターン勝手に足元にQRWするセリーヌ。空の爆弾はRを使用しても消費されず、場に残り続ける。スキルは指定地点にQRW。",
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス使用感まとめ｜リーサル計算・おすすめチップ・ダメージ早見表｜アガサ",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス使用感まとめ｜リーサル計算・おすすめチップ・ダメージ早見表",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "前回の夢想号記事を公開してからしばらくして、ありがたいことにXでいくつも感想をいただいた。",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "『アストラルパーティー』ステージ攻略日記① 夢想号 ｜アガサ",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "https://t.co/fp6L7AsFt3",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "分かりやすい解説だな～と思ったら何の何の何！？？！！？（一応初心者ガチャと常設ガチャ合計150連で貰えるスターパズル150個でサイクス交換はできますが……）",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "余りにも簡単にキャラが取れるゲーム。アスパ",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "天井交換が一部コラボ限定以外は常にできるとは恐れ入った。",
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "pass": 3
+   },
+   {
+    "quote": "サイクス1戦しか使ってないサイクス使いによるダメ計算note【アストラルパーティー】",
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "サイクスのチップ取得のススメ【アストラルパーティー】",
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "【アスパ】サイクスはATMを取れ❗️【飛星の狙い方】",
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "【考察】もしアスパで同じキャラを複数体編成で来たら、どの編成が一番強いのか？【同一CP】",
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Saix ｻｲｸｽ (@sx035s) / X Saix ｻｲｸｽ (@sx035s) / X X https://x.com > ...",
+    "url": "https://x.com/sx035s",
+    "pass": 3
+   },
+   {
+    "quote": "常眠フィア on X: \" サイクス って使い方かなり簡単な部類だと ... 常眠フィア on X: \" サイクス って使い方かなり簡単な部類だと ... X https://x.com > @NemuiFia",
+    "url": "https://x.com/NemuiFia/status/2086775400034914308",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "サイクス 有美 - Global Talent & Organisational Development ... サイクス 有美 - Global Talent & Organisational Development ... LinkedIn https://uk.linkedin.com > yumisykes",
+    "url": "https://uk.linkedin.com/in/yumisykes/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsuru Ohki - 日本 サイクス - 代表取締役 - LinkedIn Mitsuru Ohki - 日本 サイクス - 代表取締役 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/mitsuru-ohki-830b9852",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "12月28日、ジョン・ サイクス の命日でした…     類稀なる天才 ... 12月28日、ジョン・ サイクス の命日でした…     類稀なる天才 ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1050157999162279/posts/2035903787254357/",
+    "pass": 3
+   },
+   {
+    "quote": "ジョン・ サイクス をたどることでシン・リジーを改めて知っ ... ジョン・ サイクス をたどることでシン・リジーを改めて知っ ... Facebook https://www.facebook.com > FUKU0520 > posts > ジョン...",
+    "url": "https://www.facebook.com/FUKU0520/posts/%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9%E3%81%8C%E4%BA%A1%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F65%E6%AD%B3%E3%81%A0%E3%81%9D%E3%81%86%E3%81%A7%E6%97%A9%E3%81%99%E3%81%8E%E3%82%8B%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8D%E3%82%A4%E3%82%AF%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%9A%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%AB%E3%83%91%E3%82%B9%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E8%B2%B7%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E3%81%99%E3%81%94%E3%81%84%E3%81%91%E3%81%A9%E3%83%87%E3%83%93%E3%83%83%E3%83%89%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%87%E3%83%BC%E3%83%AB%E3%81%AE%E5%85%88%E8%BC%A9%E9%A2%A8%E3%81%8C%E3%81%AA%E3%82%93%E3%81%8B%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%81%AA/9004380689597408/",
+    "pass": 3
+   },
+   {
+    "quote": "THIN・LIZZY ゲイリームーアとジョン サイクス の共演は THIN・LIZZY ゲイリームーアとジョン サイクス の共演は Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1050157999162279/posts/1631502647694475/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sics-inc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/sics-cont/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/new-graduate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sics-inc.com/mid-career/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2000362623/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cixes.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siks.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sx035s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NemuiFia/status/2086775400034914308",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/yumisykes/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/mitsuru-ohki-830b9852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1050157999162279/posts/2035903787254357/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FUKU0520/posts/%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9%E3%81%8C%E4%BA%A1%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F65%E6%AD%B3%E3%81%A0%E3%81%9D%E3%81%86%E3%81%A7%E6%97%A9%E3%81%99%E3%81%8E%E3%82%8B%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8D%E3%82%A4%E3%82%AF%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%9A%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%AB%E3%83%91%E3%82%B9%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E8%B2%B7%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E3%81%99%E3%81%94%E3%81%84%E3%81%91%E3%81%A9%E3%83%87%E3%83%93%E3%83%83%E3%83%89%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%87%E3%83%BC%E3%83%AB%E3%81%AE%E5%85%88%E8%BC%A9%E9%A2%A8%E3%81%8C%E3%81%AA%E3%82%93%E3%81%8B%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%81%AA/9004380689597408/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1050157999162279/posts/1631502647694475/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/selenade/n/n47c656c69cf5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サイクス 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://www.techno-labo.com/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.xeffect.com/small/",
+    "https://www.ipros.com/cg1/成形/小ロット/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サイクス 会社概要 事業内容",
+   "results": [
+    "https://sics-inc.com/business/",
+    "https://sics-inc.com/about/",
+    "https://www.ipros.com/product/detail/2000362623/",
+    "https://saix.co.jp/company/",
+    "https://cixes.jp/business.html",
+    "https://www.jobs-go.jp/jobs/company/44755",
+    "https://compalyze.co.jp/company/8010401095234",
+    "https://mono.ipros.com/company/detail/2067389/",
+    "https://www.ip2.co.jp/business/saics/",
+    "https://sics-inc.jp/company"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "サイクス お問い合わせ メール",
+   "results": [
+    "https://sics-inc.com/sics-cont/",
+    "https://cixes.jp/contact.html",
+    "https://www.siks.jp/contact/",
+    "https://www.sonymusic.co.jp/mailService/JubilantSykes/",
+    "https://mailwise-faq.cybozu.co.jp/hc/ja/articles/55656541703705-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://www.arcsystemworks.jp/portal/contact/",
+    "https://www.cybersolutions.co.jp/inquiry/",
+    "https://www.dadway.com/contact/",
+    "https://syms.jp/contactus/",
+    "https://www.sekisui.co.jp/contact_us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com サイクス",
+   "results": [
+    "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "https://note.com/yasuhide1978/n/necfe7f78a812",
+    "https://note.com/cozy_ram9690/n/naf3d6c773815",
+    "https://note.com/jazzoomcafe2011/n/n30e4ece30f02",
+    "https://note.com/negihero/n/n18fa0eb79456",
+    "https://note.com/selenade/n/n47c656c69cf5",
+    "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "https://note.com/waifugp_shibata/n/n9cb6b124285d",
+    "https://note.com/apt_rat9142/n/n144a550b3dfe"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com サイクス",
+   "results": [
+    "https://x.com/sx035s",
+    "https://x.com/olobersyko",
+    "https://x.com/NemuiFia/status/2086775400034914308",
+    "https://x.com/Real_Sykes",
+    "https://x.com/hs_jimmy/status/1881643356113207509",
+    "https://x.com/SykesCharlie",
+    "https://x.com/sx035s/status/2059954475515945411",
+    "https://x.com/amass_jp/status/2065088906018873853",
+    "https://x.com/zoids_official/status/2062006356714897562",
+    "https://x.com/sics_inc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com サイクス",
+   "results": [
+    "https://uk.linkedin.com/in/yumisykes/ja",
+    "https://jp.linkedin.com/in/mitsuru-ohki-830b9852",
+    "https://www.linkedin.com/in/brianwsykes",
+    "https://uk.linkedin.com/in/louise-sykes-b994b2a",
+    "https://jp.linkedin.com/in/yumiko-yamada-9aaaa75a",
+    "https://www.linkedin.com/pulse/ttm-squeeze-indicator-what-how-use-timothy-sykes-qmzge",
+    "https://www.linkedin.com/in/jennifer-sykes-2996806a",
+    "https://jp.linkedin.com/pulse/art-sensitivity-crucial-skill-leaders-yumi-sykes-perle?tl=ja",
+    "https://jp.linkedin.com/in/yasushi-sakurai-2b857232"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com サイクス",
+   "results": [
+    "https://www.facebook.com/groups/1050157999162279/posts/2035903787254357/",
+    "https://www.facebook.com/JohnSykesMusic/",
+    "https://www.facebook.com/FUKU0520/posts/%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9%E3%81%8C%E4%BA%A1%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F65%E6%AD%B3%E3%81%A0%E3%81%9D%E3%81%86%E3%81%A7%E6%97%A9%E3%81%99%E3%81%8E%E3%82%8B%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8D%E3%82%A4%E3%82%AF%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%9A%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%AB%E3%83%91%E3%82%B9%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E8%B2%B7%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E3%81%99%E3%81%94%E3%81%84%E3%81%91%E3%81%A9%E3%83%87%E3%83%93%E3%83%83%E3%83%89%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%87%E3%83%BC%E3%83%AB%E3%81%AE%E5%85%88%E8%BC%A9%E9%A2%A8%E3%81%8C%E3%81%AA%E3%82%93%E3%81%8B%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%81%AA/9004380689597408/",
+    "https://www.facebook.com/groups/1050157999162279/posts/1631502647694475/",
+    "https://www.facebook.com/SICSinc.jp/",
+    "https://www.facebook.com/groups/7534882570/posts/10166530464027571/",
+    "https://www.facebook.com/groups/7534882570/posts/10167678011362571/",
+    "https://www.facebook.com/groups/7534882570/posts/10165866785217571/",
+    "https://www.facebook.com/groups/guitarmeeting/posts/27047564781562110/",
+    "https://www.facebook.com/kadomatsu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "サイクス note 社長",
+   "results": [
+    "https://note.com/selenade/n/n47c656c69cf5",
+    "https://note.com/boku_utsukushii/n/nead1f891d8ff",
+    "https://note.com/apt_rat9142/n/n144a550b3dfe",
+    "https://note.com/tag/%E3%82%B5%E3%82%A4%E3%82%AF%E3%82%B9",
+    "https://note.com/nisemono_faker/n/n25bd70cd7ffb",
+    "https://note.com/limber_lemur7218/n/n2ffe9243ac10",
+    "https://note.com/knight_11133/n/nc47233b59c53",
+    "https://x.com/sadaaki",
+    "https://www.kayac.com/news/2021/05/yanasawa_blog_vol87",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サイクス X 投稿",
+   "results": [
+    "https://x.com/olobersyko",
+    "https://x.com/olobersyko?lang=ja",
+    "https://www.youtube.com/watch?v=klmApSspAdc",
+    "https://www.reddit.com/r/Metalcore/comments/1vmlmji/oli_sykes_and_courtney_laplante_will_be_featured/",
+    "https://www.pixiv.net/tags/Sykes/illustrations",
+    "https://www.instagram.com/iamalexsykes/reels/",
+    "https://www.youtube.com/TheRealSykes",
+    "https://uk.linkedin.com/in/yumisykes/ja",
+    "https://x.com/Saix_rak",
+    "https://x.com/kuinanodesuyo/status/2115751050049466560"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部21頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部21頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部21頁・検索9回）"
+ }
+}

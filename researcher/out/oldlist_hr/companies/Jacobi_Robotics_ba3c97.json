@@ -1,0 +1,1348 @@
+{
+ "name": "Jacobi Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T20:38:39.609360+00:00",
+ "official_url": "https://jacobirobotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "境外/美国",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Proven in the Digital Twin",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jacobi leads with simulation and real customer data, giving stakeholders visibility into throughput, pallet quality, and ROI - so what they buy is exactly what will run.",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Cases Proving Real Business Value",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize Palletizing with One Interface Across Projects",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 8, 2026",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ABB Robotics will integrate Jacobi's OmniPalletizer AI software within its robotics portfolio, giving system integrators a repeatable, productized path to mixed-case palletizing without upstream sequencing infrastructure.",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 13, 2026",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global productivity growth has stalled, even as millions of jobs in U.S. manufacturing, logistics, construction, and agriculture remain unfilled. Automation is the only sustainable solution, yet in 2024, fewer than 35,000 new robots were deployed in the United States—and most still rely on rigid, pre-programmed motions.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Jacobi Robotics provides intelligent automation systems that are flexible, easy to use, and affordable. Founded in Berkeley, CA by leading roboticists and AI researchers, we have transformed frontier AI technology into trusted, production systems that adapt to changes and scale across use cases.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Each deployment contributes to a shared data lake that sharpens our models. This collective intelligence enables the entire fleet to learn from experience, steadily improving performance and accelerating expansion into new applications.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We systematically evaluate industry problems based on their economic scale, social impact, and automation readiness, then prioritize the largest opportunities first. For instance, we are tackling mixed-case palletizing because in the U.S. alone, over 80 million cases are stacked by hand every day, leading to more than 80,000 reported injuries annually.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Tens of thousands of existing warehouses lack the resources or flexibility for ground-up infrastructure upgrades. Jacobi cells integrate seamlessly into existing workflows, are intuitive and easy to use for operators, and can be fully operational within days rather than months. This makes automation accessible and affordable for previously underserved facilities.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We developed the world's fastest collision-free motion planner. Leveraging this planner, we've also delivered the first unsequenced mixed-case palletizing software ever deployed in production environments.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "PhD in A.I. and Robotics from UC Berkeley. Former product manager at Cybint and engineer at Intel RealSense.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "PhD in Computer Science at Karlsruhe Institute of Technology (KIT). Developed motion planning algorithms running on hundreds of robots. Previously at KUKA.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at Carnegie Mellon University, formerly postdoc at UC Berkeley, principal architect at SuccessFactors.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at UC Berkeley. Has published over 300 papers, 3 books, and holds 9 US Patents. Co-founder and Chief Scientist at Ambi Robotics.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "PhD in A.I. and Robotics from UC Berkeley. Former product manager at Cybint and engineer at Intel RealSense.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "PhD in Computer Science at Karlsruhe Institute of Technology (KIT). Developed motion planning algorithms running on hundreds of robots. Previously at KUKA.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at Carnegie Mellon University, formerly postdoc at UC Berkeley, principal architect at SuccessFactors.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at UC Berkeley. Has published over 300 papers, 3 books, and holds 9 US Patents. Co-founder and Chief Scientist at Ambi Robotics.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Food and beverage distribution requires high throughput of products with different sizes and shapes. Jacobi's Mixed Palletizer leverages specialized end-effectors, such as the MCS series from WSR, to build dense mixed stacks, increasing speed and accuracy while reducing picking and packing mistakes.",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The Jacobi Mixed Palletizer is an AI-powered robotic system that automatically stacks cases of varying sizes and weights onto pallets in real time. It’s designed for high-throughput, mixed-case palletizing in dynamic warehouse environments without the need for pre-sequencing or manual intervention.",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "What is the price of the Mixed Palletizer?",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "How a defense manufacturer partnered with Delta Technology and Jacobi Robotics to turn chaotic, injury-prone manual pallet building into a predictable automated operation—running in production on a FANUC industrial robot.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "fully random, real-time mixed-case palletizing (no sequencing, no pre-planning) that builds in real time",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "live production operation, commissioned Q4 2025",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Customer orders are continuously accepted, packaged, and released downstream. Cases arrive to be palletized in completely random order, reflecting live demand, not pre-built waves or optimized sequences. There is:",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "No opportunity to pre-plan pallet composition",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Mixed-case palletizing is building stable outbound pallets from random, unsequenced cases—without predefined recipes or advance knowledge of what comes next.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "It’s the dock-edge problem most warehouses still do by hand.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "For a manufacturer in the defense industry, this was unacceptable. The decision was clear: remove people from the most injury-prone task without sacrificing flexibility or throughput.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "To solve the problem, the manufacturer partnered with Delta Technology to deploy a robotic mixed-case palletizing cell powered by Jacobi Robotics’ OmniPalletizer and a FANUC industrial robot.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of demanding upstream buffers, perfect flow, or a greenfield redesign, the cell drops into existing conveyor lanes and works with the case flow the building actually produces. This is the core \"brownfield-native\" premise: upgrade the workflow, not the building, including supporting dozens of SKUs in daily operation (with no SKU limit in OmniPalletizer).",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "OmniPalletizer continuously decides where the next case should go and how to place it safely when the stream is unpredictable. This is the \"holy-grail\" problem the industry has discussed for years: building stable mixed pallets under real constraints, not controlled lab conditions.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "For integrators, mixed-case palletizing has traditionally been impossible to automate, leaving SKUs on the table. Only under narrowly defined conditions, with constrained case flows, rule-heavy logic, extended commissioning, and extensive upkeep, were such projects attempted.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver a system that behaved predictably under real order fulfillment variability",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Treat mixed-case palletizing as a reusable subsystem, not a bespoke science project",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce commissioning time and project risk, including a 2-week commissioning duration",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "From an integrator standpoint, mixed-case palletizing is traditionally where projects get complicated and risky. Using Jacobi allowed us to validate performance upfront, avoid brittle custom logic, and deliver a system that worked as expected from day one. It's a much more repeatable way to deploy mixed-case palletizing for parcel operations.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "For system integrators, this approach turns mixed-case palletizing from a one-off engineering challenge into a repeatable, scalable solution. This is also why Jacobi's channel posture matters: integrators keep control of cell hardware, PLCs, and delivery, while Jacobi's OmniPalletizer provides the software \"brain\" that makes the mixed-case problem commercially viable.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Keep production running through shifts and demand spikes",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Operator training time is less than one day.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "A real-time view of the robot dynamically building mixed pallets from random case flow, adapting continuously as orders are processed, achieving 100% stability on all pallets and up to 90% cube utilization—outperforming human stacking.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Improved safety at the dock edge",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Operator training time less than one day",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Mixed-case palletizing is no longer a niche demo capability. This deployment demonstrates a production-ready path to converting chaotic manual case handling into predictable automated operations—inside real brownfield constraints.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "April 8, 2026",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "As a Technical Writer at Jacobi Robotics, you’ll translate complex robotics concepts into clear, user-friendly documentation. You’ll work with engineers and operators to create SOPs, guides, and training materials that support product use and team efficiency.",
+    "url": "https://jacobirobotics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Account Executive / Enterprise Sales Executive (Remote, USA)",
+    "url": "https://jacobirobotics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "press@jacobirobotics.com",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "and injury-prone workflows in warehouse operations. It is also one of the hardest to automate in existing",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "palletizers that require uniform box sizes, OmniPalletizer uses Jacobi's proprietary AI and motion-planning software",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "\"software-defined\" approach allows for rapid deployment and the ability to adapt to changing inventory in brownfield",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "benchmark for logistics excellence, and their interest in our technology proves the industry is",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "ready for a more intelligent, adaptable approach to automation. We are excited to deploy",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "Americas region and beyond. This program enables visionary companies to broaden their network",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "shipping and fulfillment solutions, international express, road, air and ocean transport to industrial",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "supply chain management. With approximately 400,000 employees in more than 220 countries and",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "DHL is part of DHL Group. The Group generated revenues of approximately 84.2 billion euros in 2024.",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading organizations around the world",
+    "url": "https://jacobirobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global productivity growth has stalled, even as millions of jobs in U.S. manufacturing, logistics, construction, and agriculture remain unfilled. Automation is the only sustainable solution, yet in 2024, fewer than 35,000 new robots were deployed in the United States—and most still rely on rigid, pre-programmed motions.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Tens of thousands of existing warehouses lack the resources or flexibility for ground-up infrastructure upgrades. Jacobi cells integrate seamlessly into existing workflows, are intuitive and easy to use for operators, and can be fully operational within days rather than months. This makes automation accessible and affordable for previously underserved facilities.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform supports leading hardware OEMs and is used by major system integrators, enabling smooth and rapid adoption for customers.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "There are currently more than 2.5M unfilled jobs across manufacturing, logistics, construction, and agriculture in the US. Yet, in 2022, only 40,000 robot arms were deployed, about one and a half robot arms for every one hundred unfilled positions. This is because it is too slow and too expensive to automate.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "The Jacobi Mixed Palletizer is an AI-powered robotic system that automatically stacks cases of varying sizes and weights onto pallets in real time. It’s designed for high-throughput, mixed-case palletizing in dynamic warehouse environments without the need for pre-sequencing or manual intervention.",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Is it suitable for brownfield warehouses?",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Automating a High-Risk Bottleneck: On-the-Fly Mixed-Case Palletizing at a Defense Manufacturer",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "How a defense manufacturer partnered with Delta Technology and Jacobi Robotics to turn chaotic, injury-prone manual pallet building into a predictable automated operation—running in production on a FANUC industrial robot.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "This manufacturer operates a true make-to-order fulfillment workflow, building parcel pallets for freight carriers.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "It’s the dock-edge problem most warehouses still do by hand.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "At the dock edge, this real-time variability translated directly into manual labor. Operators were continuously lifting, twisting, and repositioning mixed cases to build outbound pallets. Over time, this led to:",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "For a manufacturer in the defense industry, this was unacceptable. The decision was clear: remove people from the most injury-prone task without sacrificing flexibility or throughput.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "To solve the problem, the manufacturer partnered with Delta Technology to deploy a robotic mixed-case palletizing cell powered by Jacobi Robotics’ OmniPalletizer and a FANUC industrial robot.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "A modular robotic cell built around an industrial FANUC robot, designed to integrate directly into existing outbound lines without requiring warehouse redesign, building two destination pallets configurable by load carrier.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "An intuitive HMI that enables operators to:",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Operators removed from repetitive, high-risk palletizing tasks",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "As a Technical Writer at Jacobi Robotics, you’ll translate complex robotics concepts into clear, user-friendly documentation. You’ll work with engineers and operators to create SOPs, guides, and training materials that support product use and team efficiency.",
+    "url": "https://jacobirobotics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "and injury-prone workflows in warehouse operations. It is also one of the hardest to automate in existing",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "OmniPalletizer with DHL and show how AI-powered robots can solve the most difficult warehouse",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "to significantly transform how logistics addresses safety challenges in warehouse pallet stacking.",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "shipping and fulfillment solutions, international express, road, air and ocean transport to industrial",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "life sciences and healthcare, engineering, manufacturing & energy, auto-mobility and retail,",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "Why Most Warehouses Aren’t Designed for Automation",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "Jacobi Robotics is bringing the modern software development framework to industrial robotics. Leveraging recent breakthroughs in motion planning from UC Berkeley's BAIR (Berkeley Artificial Intelligence Research) Lab, the Jacobi Platform helps businesses",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by leading organizations around the world",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   },
+   {
+    "quote": "Built for RealWarehouse Chaos",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Automation for Mixed Palletizing – Case Study",
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Download the full case study of this innovative solution developed with Jacobi Robotics to find out how advanced Photoneo 3D vision and intelligent buffering transform the complex, random sequence mixed palletizing puzzle into a streamlined, high-throughput operation.",
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How the system is designed for rapid deployment and easy reconfiguration to accommodate higher volumes and diverse warehouse layouts.",
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "MujinOSは、Mujin自身が「統合型オートメーションプラットフォーム」「industrial automationのoperating system」と位置付けるソフトウェア基盤で、ロボットアームだけでなく、AGV・AMR、コンベヤー、センサー、倉庫設備などをメーカー横断で接続し、デジタルツイン上で統合制御する",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "同社のBright Factoryは、",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "これはIntrinsic Flowstate＋Digital Twin＋Factory Dataの思想と重なる",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemensは2026年、NVIDIAとの提携を「Industrial AI Operating System」の構築として説明している",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "までを、Siemens Xcelerator、Digital Twin、Industrial Edge、AutomationとNVIDIAのAI / Simulation基盤でつなぐ「工場全体のAI実行基盤」である",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "その具体例が、ドイツ・エアランゲンのSiemens Electronics Factoryで行われたHumanoid社HMND 01 Alphaの試験である",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "＝Industrial Robot / Controller / RobotStudioからPhysical AIへ進む",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mujinは第3層のRuntime / Controlと第7層のFactory / Warehouse Orchestrationを縦に握り、MujinController / MCX2によって第8層のSafety・産業実装まで深く入る",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bright Machinesは第4層Digital Twin、第5層Factory Data、第7層Enterprise Manufacturing Integrationを一つのDigital Threadへまとめる",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemensは第4層Digital Twin、第7層Enterprise / Factory Integration、第8層Safety・Industrial Infrastructureを既存工場側から握る",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ABBはRobotStudio、OmniCore、Industrial Robot / AMRのInstalled Baseを起点に、第3〜4層と第7〜8層をつなぐ",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Physical AI市場が、ロボット本体の性能競争だけでなく、Runtime、Simulation、Data、Foundation Model、Fleet Operations、Factory Integration、安全基盤までを含むプラットフォーム競争へ移ったことを象徴する出来事である",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://community.xcelerator.siemens.com/public/blogs/industry-signals-march-2026-31-industrial-ai-where-the-hard-work-begins",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "最新の『Warehouse Robotic Picking 2026』市場レポートでは、倉庫ロボットピッキング市場の規模を2025年に17億ドル、2030年に46億ドルと推計しており、2026-2030年の年平均成長率は21.7%である",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "出典：https://interactanalysis.jp/insight/warehouse-robot-picking-growth/",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our platform supports leading hardware OEMs and is used by major system integrators, enabling smooth and rapid adoption for customers.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Androidには、ハードウェア抽象化、OSランタイム、アプリケーションフレームワーク、SDK、アプリ配布、OEMエコシステム、クラウドサービスがある",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "BrainOSは清掃ロボットなどを中心に、OEMメーカーへAutonomy Stackを提供してきた",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "共通VLA、共通Motion Planning、共通Runtimeが普及すると、Robot BodyはPCのOEMに近づく可能性がある",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The bottleneck is no longer hardware, but software capable of handling high variability, unstructured environments, and constant change. Jacobi exists to remove this barrier. Our mission is to accelerate the adoption of robot automation, so that people can focus on meaningful and creative work.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Less-than-truckload (LTL) distribution faces constant variability, with shipments arriving in a wide range of sizes, shapes, and packaging types, making it difficult to build stable and dense pallets efficiently. The Jacobi Mixed Palletizer adapts to this variability and handles dynamic E-commerce peaks, stacking up to six pallets per system for one or multiple shippers.",
+    "url": "https://jacobirobotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "This manufacturer operates a true make-to-order fulfillment workflow, building parcel pallets for freight carriers.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Customer orders are continuously accepted, packaged, and released downstream. Cases arrive to be palletized in completely random order, reflecting live demand, not pre-built waves or optimized sequences. There is:",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Pallets must be built on the fly, in real time, as cases arrive, while still meeting stability, safety, and shipping requirements, including boxes up to 50 lbs.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "For integrators, mixed-case palletizing has traditionally been impossible to automate, leaving SKUs on the table. Only under narrowly defined conditions, with constrained case flows, rule-heavy logic, extended commissioning, and extensive upkeep, were such projects attempted.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "A modular robotic cell built around an industrial FANUC robot, designed to integrate directly into existing outbound lines without requiring warehouse redesign, building two destination pallets configurable by load carrier.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "A scalable solution ready for future expansion, with dozens of SKUs in daily operation (and no limit on number of SKUs supported), boxes up to 60 lbs, and 2 destination pallets configurable by load carrier",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 1
+   },
+   {
+    "quote": "supply chain management. With approximately 400,000 employees in more than 220 countries and",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "DHL is part of DHL Group. The Group generated revenues of approximately 84.2 billion euros in 2024.",
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "pass": 1
+   },
+   {
+    "quote": "Alphabetの子会社が、業界共有のオープンな基盤にそれほど大きな影響力を持ったら何をするのか",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月には、SoftBankが保有していたBoston Dynamics株の売却権を行使し、現代自動車グループが完全子会社化へ動いた",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Jacobi Robotics — FORTNA is expanding its automation portfolio into mixed-case palletizing through a partnership with Jacobi Robotics, bringing AI-powered OmniPalletizer capabilities to its system integration offerings.",
+    "url": "https://jacobirobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Jacobi Robotics — Jacobi cells integrate seamlessly into existing workflows, are intuitive and easy to use for operators, and can be fully operational within days rather than months. This makes automation accessible and affordable for previously underserved facilities.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "ABB × Jacobi Robotics、AI駆動の混在ケースパレタイジングを産業規模... — Apr 14, 2026 · 大企業でも工場内組合との合意形成に年単位の時間を要し、パイロット導入後のスケールアップが停滞。 一方、中国製AIパレタイジングソリューション（安価だがセキュリティ懸念）が日本市場に侵入し、価格競争が勃発。",
+    "url": "https://fastwards.io/article/j000-24c4ca6a-206d8883",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics — Jacobi Robotics Inventing the future, one building block at a time To accelerate the adoption of robot automation, so that people can focus on meaningful and creative work. We are optimistic for a future where people live healthier, happier, more creative, and more sustainable lives, enabled by the automation of manual labor.",
+    "url": "https://jacobirobotics.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Careers | Jacobi Robotics — As a Technical Writer at Jacobi Robotics, you’ll translate complex robotics concepts into clear, user-friendly documentation. You’ll work with engineers and operators to create SOPs, guides, and training materials that support product use and team efficiency.",
+    "url": "https://jacobirobotics.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics, Inc. Emeryville, CA - filing informationJacobi Group - Join us on our sustainability journey.Tokyo Roboticswww.jaka.comデル・テクノロジーズ株式会社 企業情報 | Dell 日本 — Mar 25, 2026 · Jacobi Robotics, Inc. is a Emeryville, CA based company incorporated on October 28, 2022. Filing details extracted from the California Secretary of State's Registry as of 3/25/2026. Global suppliers of activated carbo",
+    "url": "https://www.bizprofile.net/ca/emeryville/jacobi-robotics-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics — Jacobi leads with simulation and real customer data, giving stakeholders visibility into throughput, pallet quality, and ROI - so what they buy is exactly what will run. The latest industry insights, news, and stories from the supply chain community.",
+    "url": "https://jacobirobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Jacobi Robotics — Our mission is to accelerate the adoption of robot automation, so that people can focus on meaningful and creative work. Jacobi Robotics provides intelligent automation systems that are flexible, easy to use, and affordable.",
+    "url": "https://jacobirobotics.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics - LinkedIn — We're honored to be named a 2026 RBR50 Robotics Innovation Award winner by The Robot Report. 🎉 OmniPalletizer — our AI-driven mixed-case palletizing platform — was recognized for automating...",
+    "url": "https://www.linkedin.com/company/jacobi-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "公司介绍_Jacobi Robotics — Jacobi leads with simulation and real customer data, giving stakeholders visibility into throughput, pallet quality, and ROI - so what they buy is exactly what will run.",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   },
+   {
+    "quote": "Mixed Case Deployment with Delta Tech | Jacobi Robotics — Jan 13, 2026 · How a defense manufacturer partnered with Delta Technology and Jacobi Robotics to turn chaotic, injury-prone manual pallet building into a predictable automated operation—running in production on a FANUC industrial robot.",
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Automation for Mixed Palletizing – Case Study — Download the full case study of this innovative solution developed with Jacobi Robotics to find out how advanced Photoneo 3D vision and intelligent buffering transform the complex, random sequence mixed palletizing puzzle into a streamlined, high-throughput operation.",
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics automates mixed case palletizing for a ... — Jan 23, 2026 · Jacobi Robotics recently partnered with Delta Technology to help a defense manufacturer turn chaotic, injury-prone manual pallet building into a predictable automated operation.",
+    "url": "https://www.automatedwarehouseonline.com/jacobi-robotics-automates-mixed-case-palletizing-for-a-defense-manufacturer/",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics 2026 Company Profile: Valuation, Funding ...Jacobi.ai 2026 Company Profile: Valuation, Funding ...Jacobi Robotics – Company Insights & Financial Strength – 2026Jacobi Robotics - 2026 Company Profile, Funding & Competitors ...Jacobi Revenue, Funding & ValuationJacobi Robotics Stock Price, Funding, Valuation, Revenue ...Jacobi Robotics — Company Profile | The Company Check — Informat",
+    "url": "https://pitchbook.com/profiles/company/521467-66",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics – Company Insights & Financial Strength – 2026 — Discover Jacobi Robotics's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/jacobi-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics - 2026 Company Profile, Funding & Competitors ... — Mar 8, 2026 · Explore Jacobi Robotics' in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/jacobirobotics/__D3WkFVviEI3zj00rbTVPzBwxlBzWzv3nhWKU2GRYhJo",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Revenue, Funding & ValuationJacobi Robotics Stock Price, Funding, Valuation, Revenue ...Jacobi Robotics — Company Profile | The Company Check — Jacobi has revenue of $10,000,000, estimated valuation of $32,000,000, $10,000,000 in total funding. Find contacts and company information on Prospeo. Oct 16, 2025 · Their technology allows robots to work together and adapt to changes in their envir",
+    "url": "https://prospeo.io/c/jacobi-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Phone, email, website, description, services, opening hours, logo and photos.",
+    "url": "https://www.bizprofile.net/ca/emeryville/jacobi-robotics-inc",
+    "pass": 3
+   },
+   {
+    "quote": "contact@jacobirobotics.com",
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "pass": 3
+   },
+   {
+    "quote": "Email: photoneo-sales@zebra.com",
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "jp-info@interactanalysis.com",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Physical AI Infrastructure War Begins with Google's Entry ... Sep 30, 2026 · Jacobi Robotics is a dark horse in the motion planning layer, similar to Realtime Robotics and PickNik. The Jacobi Platform provides motion planning in the cloud or on-premises for industrial and collaborative robots from multiple manufacturers.",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ビンピッキング・トラック荷下ろしロボットが倉庫ロボット市場の力強... Sep 18, 2026 · PickleとAmbi Roboticsの提携、Boston DynamicsとJacobi Roboticsによる2026 MODEXでの実演など、協業と技術連携の増加もこの変化を表しており、ロボット荷下ろしとパレタイジングは統合ソリューションとして組み合わされることが増えている。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "第31章 日本の最重要伏兵、MujinOS",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本から見れば、ここは他人事ではない",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "OMTSが最初から対応しているのは、日本のファナックの機種である",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Intrinsic Coreの比較対象として、日本から見て最も重要なのがMujinである",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本のロボットメーカーは、特定のソフトウェア基盤に賭けるのではなく、GoogleのオープンソースとMujinの統合基盤の両方に機体を載せている",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業という観点でも、本稿にMujinOSを入れないとPhysical AI基盤競争の比較として不完全である",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業が中国の公開データを自社製品の学習に使う場合、ライセンス条件と、米国向け製品での調達規制の双方を確認しておく必要がある",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Google「ロボット版Android」参戦で始まるPhysical AI基盤戦争｜香川友志",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Google「ロボット版Android」参戦で始まるPhysical AI基盤戦争",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Intrinsic Core、NVIDIA＋Hugging Face、Qualcomm＋PickNik、MujinOS、中国勢、閉じた垂直統合勢、産業大手まで“40社超”を徹底比較",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Google傘下のIntrinsicが2026年9月22日（米国時間）、カナダ・トロントで開かれたROSCon 2026の場で、産業用ロボットの制御、動作計画、把持計画、姿勢推定、シミュレーション、カメラキャリブレーション、ハードウェアドライバーを含む「Intrinsic Core」をApache 2.0ライセンスでオープンソース化した。",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "表面的には「Googleがロボット用ソフトを無料公開した」というニュースに見える。しかし本質はもっと大きい。",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンでは、Androidが端末メーカーの違いを吸収し、その上にアプリ、クラウド、広告、AIという巨大な経済圏ができた。PCではWindowsが、AIではCUDAが、クラウドではAWSが、それぞれ「下の複雑さを隠し、上の開発者を集める共通基盤」を握った。",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "GoogleはIntrinsic Coreを無料化し、その上にFlowstate、高度なAIモデル、Google Cloudを置こうとしている。NVIDIAはIsaac Sim、Isaac Lab、Isaac ROS、GR00T、Cosmos、Jetson、CUDAを一体化し、ロボット開発の計算基盤そのものを取りにいく。",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "そしてこの9月、構図そのものを動かす出来事が相次いだ。",
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ビンピッキング・トラック荷下ろしロボットが倉庫ロボット市場の力強い成長を牽引｜Interact Analysis",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "ビンピッキング・トラック荷下ろしロボットが倉庫ロボット市場の力強い成長を牽引",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "倉庫ロボットピッキング市場は2025年の17億ドルから2030年には46億ドルへ拡大する見込みであり、ビンピッキングとトラック荷下ろしロボットが成長の中心となる。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "最新の『Warehouse Robotic Picking 2026』市場レポートでは、倉庫ロボットピッキング市場の規模を2025年に17億ドル、2030年に46億ドルと推計しており、2026-2030年の年平均成長率は21.7%である。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "倉庫自動化の進展に伴い、ロボットアームを備えた定置型ロボットが、パレタイジング、デパレタイジング、単品またはケース単位のピッキングを含むピッキング・搬送作業に急速に導入されている。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "注：ビンピッキングとロボットによるトラック荷下ろしが、2030年までの市場の力強い成長を牽引する。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "新興技術が倉庫ロボットピッキング市場を再構築している",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "2025年、ロボットによるパレタイジングとデパレタイジングは倉庫ロボットピッキング市場全体の83%を占めた。これは比較的成熟した用途であり、倉庫で数十年にわたり利用され、大規模自動化プロジェクトにも採用されてきた。しかし、市場構造は徐々に変化すると予測される。2030年までにパレタイジングとデパレタイジングの合計シェアは約58%へ低下し、ビン・ツー・ビンピッキングやロボットによるトラック荷下ろしなどの新用途が普及を加速する見込みである。2026-2030年の年平均成長率は、ビンピッキングが36%、ロボットによるトラック荷下ろしが64%と予測される。",
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FORTNA and Jacobi Robotics Announce Strategic Partnership to ... Apr 13, 2026 · FORTNA and Jacobi Robotics Announce Strategic Partnership to Deliver AI-Powered Mixed-Case Palletizing Solution Read full press release: bit.ly/4skIIOa #StrategicPartnership #MixedCasePalletizing #WarehouseAutomation #FORTNA #JacobiRobotics",
+    "url": "https://x.com/fortnainc/status/2043705941623816542",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Jacobi (@j0nathanj) / X Building robotics foundation models that are very capable, as well as novel user interfaces to robots intuitive. We're launching a new experience -- you can interact with real AI-powered robots, try it out!",
+    "url": "https://x.com/j0nathanj",
+    "pass": 3
+   },
+   {
+    "quote": "FORTNA design expertise and the Jacobi Robotics ... May 12, 2026 · FORTNA (@fortnainc). 31 views. FORTNA design expertise and the Jacobi Robotics OmniPalletizer bring AI-powered mixed-case palletizing to distribution and fulfillment operations. No redesign. No sequencing. No guesswork. See how it works: https://t.co/ue3nk6H9dX #FORTNA #JacobiRobotics",
+    "url": "https://x.com/fortnainc/status/2054290124330971343",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Jacobi on X: \"I'm excited to finally share what we ... Jul 27, 2026 · Jonathan Jacobi on X: \"I'm excited to finally share what we've been doing @Enigma_AI. Building robotics foundation models that are very capable, as well as novel user interfaces to robots intuitive.",
+    "url": "https://x.com/j0nathanj/status/2081784710662119821",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Jacobi on X: \"I'm excited to finally share what we ... Jul 27, 2026 · Building robotics foundation models that are very capable, as well as novel user interfaces to robots intuitive. We're launching a new experience -- you can interact with real AI-powered robots, try it out!",
+    "url": "https://x.com/j0nathanj/status/2081784710662119821",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jacobi Robotics - LinkedIn Jacobi Robotics | 6,198 followers on LinkedIn. Robotics software startup | Accelerating the adoption of robot automation",
+    "url": "https://www.linkedin.com/company/jacobi-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Max C. - Jacobi Robotics | LinkedInJacobi Robotics | LinkedInSteffen Jacobi - 42 years Reis Robotics | LinkedInJacobi.ai - LinkedInYahav Avigal - Co-Founder/CTO @ Jacobi Robotics | PhD in AI ...Jacobi In Robotics Jobs in United States (10,000+ Open Roles ... Building Jacobi Robotics. · Experience: Jacobi Robotics · Education: University of California, Berkeley · Location: San Francisco Bay Area · ",
+    "url": "https://www.linkedin.com/in/max-cao",
+    "pass": 3
+   },
+   {
+    "quote": "Jacobi Robotics | LinkedIn Jacobi Robotics | 6.199 Follower:innen auf LinkedIn. Robotics software startup | Accelerating the adoption of robot automation",
+    "url": "https://de.linkedin.com/company/jacobi-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Steffen Jacobi - 42 years Reis Robotics | LinkedInJacobi.ai - LinkedInYahav Avigal - Co-Founder/CTO @ Jacobi Robotics | PhD in AI ...Jacobi In Robotics Jobs in United States (10,000+ Open Roles ... · Experience: Reis Robotics · Location: Obernburg am Main · 500+ connections on LinkedIn. View Steffen Jacobi’s profile on LinkedIn, a professional community of 1 billion members. We are dedicated to co",
+    "url": "https://de.linkedin.com/in/steffen-jacobi-433936114/en",
+    "pass": 3
+   },
+   {
+    "quote": "Max C. - Jacobi Robotics | LinkedInLars Berscheid - Co-Founder and Technology @ Jacobi Robotics ...Max Cao and Yahav Avigal: Jacobi Robotics Founders Aiming to ...Jacobi Robotics - ForbesJacobi Robotics CEO, Founder, Key Executive Team, Board of ... Building Jacobi Robotics. · Experience: Jacobi Robotics · Education: University of California, Berkeley · Location: San Francisco Bay Area · 500+ conn",
+    "url": "https://www.linkedin.com/in/max-cao",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hamburg Startup Jobs, Internships & Co-founders | Jacobi ... May 22, 2023 · Jacobi Robotics, a US startup, is looking for a part-time worker to help with our operations in Hamburg. This will include calling various vendors, finding office spaces, receiving deliveries, purchasing equipment and more.",
+    "url": "https://www.facebook.com/groups/StartupJobsHamburg/posts/3491049507884024/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://jacobirobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jacobirobotics.com/blog/dhl-award",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://jacobirobotics.com/images/logos/logoABBRobotics.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://jacobirobotics.com/images/logos/logoFANUC.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://jacobirobotics.com/images/logos/logoPhotoneo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://jacobirobotics.com/images/logos/logoSchmalz.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://fastwards.io/article/j000-24c4ca6a-206d8883",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2161020.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bizprofile.net/ca/emeryville/jacobi-robotics-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/jacobi-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jacobirobotics.roboind.com/introduce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jacobistrategies.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rubrik.com/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/521467-66",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/533603-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/jacobi-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/jacobirobotics/__D3WkFVviEI3zj00rbTVPzBwxlBzWzv3nhWKU2GRYhJo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fortnainc/status/2043705941623816542",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/j0nathanj",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fortnainc/status/2054290124330971343",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/j0nathanj/status/2081784710662119821",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/jacobi-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/max-cao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/jacobi-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/steffen-jacobi-433936114/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/StartupJobsHamburg/posts/3491049507884024/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/max-cao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/j0nathanj/status/2081784710662119821",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/jacobi-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Jacobi Robotics 日本 導入",
+   "results": [
+    "https://jacobirobotics.com/",
+    "https://jacobirobotics.com/about-us",
+    "https://fastwards.io/article/j000-24c4ca6a-206d8883",
+    "https://k-tai.watch.impress.co.jp/docs/news/2161020.html",
+    "https://logishift.net/2026/04/09/post-3880/",
+    "https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/",
+    "https://terraise.co.jp/physical-ai/guide/japan-physical-ai-cases/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jacobirobotics.com/company",
+    "https://jacobirobotics.com/careers",
+    "https://www.bizprofile.net/ca/emeryville/jacobi-robotics-inc",
+    "https://robotics.tokyo/",
+    "https://www.jacobi.net/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jaka.com/jp/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics Japan",
+   "results": [
+    "https://jacobirobotics.com/",
+    "https://jacobirobotics.com/about-us",
+    "https://www.linkedin.com/company/jacobi-robotics",
+    "https://jacobirobotics.roboind.com/introduce/",
+    "https://www.jacobi.net/",
+    "https://www.forbes.com/profile/jacobi-robotics/",
+    "https://www.automate.org/companies/jacobi-robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics manufacturing customer case study",
+   "results": [
+    "https://jacobirobotics.com/case-study/deployment-with-delta-tech",
+    "https://jacobirobotics.com/",
+    "https://www.jacobistrategies.com/case-studies/",
+    "https://ai.photoneo.com/smart-automation-for-mixed-palletizing-case-study",
+    "https://www.automatedwarehouseonline.com/jacobi-robotics-automates-mixed-case-palletizing-for-a-defense-manufacturer/",
+    "https://www.youtube.com/watch?v=mzQbLbIVSX0",
+    "https://www.fortna.com/solutions/jacobi-robotics-mixed-case-palletizing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.rubrik.com/partners",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/521467-66",
+    "https://pitchbook.com/profiles/company/533603-71",
+    "https://compworth.com/company/jacobi-robotics",
+    "https://tracxn.com/d/companies/jacobirobotics/__D3WkFVviEI3zj00rbTVPzBwxlBzWzv3nhWKU2GRYhJo",
+    "https://prospeo.io/c/jacobi-revenue",
+    "https://www.cbinsights.com/company/jacobi-robotics/financials",
+    "https://www.thecompanycheck.com/company/b/jacobi-robotics/p31csmh0zog71xus0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Jacobi Robotics",
+   "results": [
+    "https://note.com/naoya77/n/nb2e196fc4d02",
+    "https://note.com/robizy/n/n7552effbc2c1",
+    "https://note.com/kagawatomo/n/n0c50fe4ffbfd?hl=en",
+    "https://note.com/interactanalysis/n/ncddb79b1f3c0",
+    "https://note.com/12titi/n/na7473cf744be",
+    "https://note.com/npaka/n/nc5a938a1a598",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Jacobi Robotics",
+   "results": [
+    "https://x.com/fortnainc/status/2043705941623816542",
+    "https://x.com/j0nathanj",
+    "https://x.com/fortnainc/status/2054290124330971343",
+    "https://x.com/j0nathanj/status/2081784710662119821",
+    "https://x.com/mj_jacobi/status/2126851891066024325",
+    "https://x.com/Jacobi_Robotics/status/1903069153541624079",
+    "https://x.com/Robot001_jacob"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Jacobi Robotics",
+   "results": [
+    "https://www.linkedin.com/company/jacobi-robotics",
+    "https://www.linkedin.com/in/max-cao",
+    "https://de.linkedin.com/company/jacobi-robotics",
+    "https://de.linkedin.com/in/steffen-jacobi-433936114/en",
+    "https://www.linkedin.com/company/jacobi-ai",
+    "https://www.linkedin.com/in/yahav-avigal",
+    "https://www.linkedin.com/jobs/jacobi-in-robotics-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Jacobi Robotics",
+   "results": [
+    "https://www.facebook.com/groups/StartupJobsHamburg/posts/3491049507884024/",
+    "https://www.facebook.com/JacobiIndustries/",
+    "https://www.facebook.com/profile.php/?id=61580704847670",
+    "https://www.facebook.com/jacobisales/",
+    "https://www.facebook.com/p/Industrial-Roboti-Jacob-61577924536171/",
+    "https://www.facebook.com/reel/2632167117147002/",
+    "https://www.facebook.com/robot.jacob/videos/welding-robot-weldingrobot-robot-robotfactoryprogramming-free-spraying-robotsix-/729577519429156/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics note 社長",
+   "results": [
+    "https://jacobirobotics.com/",
+    "https://jacobirobotics.com/about-us",
+    "https://www.linkedin.com/in/max-cao",
+    "https://www.crunchbase.com/person/lars-berscheid",
+    "https://www.ibtimes.com/max-cao-yahav-avigal-jacobi-robotics-founders-aiming-make-robots-safer-around-humans-3642554",
+    "https://www.forbes.com/profile/jacobi-robotics/",
+    "https://www.cbinsights.com/company/jacobi-robotics/people"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Jacobi Robotics X 投稿",
+   "results": [
+    "https://x.com/j0nathanj/status/2081784710662119821",
+    "https://x.com/rikiya_y/status/2127227179268538719",
+    "https://jacobirobotics.com/platform",
+    "https://www.linkedin.com/company/jacobi-robotics",
+    "https://www.forbes.com/profile/jacobi-robotics/",
+    "https://jacobirobotics.com/",
+    "https://studio.jacobirobotics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部30頁・検索12回）"
+ }
+}

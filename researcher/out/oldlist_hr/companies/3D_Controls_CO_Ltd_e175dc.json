@@ -1,0 +1,376 @@
+{
+ "name": "3D Controls CO., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM systems｜未接触",
+ "researched_at": "2026-12-01T20:46:22.754175+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3D Controls Co.,Ltd. Company Profile | Busan, Busan ...3dcontrols (쓰리디컨트롤즈)3DControls - Products, Competitors, Financials, Employees ...3DCONTROLS - LinkedIn — Find company research, competitor information, contact details & financial data for 3D Controls Co.,Ltd. of Busan, Busan. Get the latest business insights from Dun & Bradstreet. 세라믹 제조 분야에서 혁신적인 솔루션을 찾고 계시거나, 고객 관리를 담당하는 기업이라면 3D컨트롤즈에 문의해 주",
+    "url": "https://www.dnb.com/business-directory/company-profiles.3d_controls_coltd.ef7f9b279eb044ff890f8670587df6c5.html",
+    "pass": 3
+   },
+   {
+    "quote": "3D Control Systems 2026 Company Profile: Valuation, Funding ...3D Systems – Strategic Position & Company Metrics – 20263D Controls — Company Profile & Funding (2026) | Indexed.vc3DControls - Products, Competitors, Financials, Employees ...3D Control Systems Company Profile - Office Locations ... - Craft3D Systems - 2026 Company Profile, Team, Funding ... - Tracxn3D control systems - Crunchbase Com",
+    "url": "https://pitchbook.com/profiles/company/65833-21",
+    "pass": 3
+   },
+   {
+    "quote": "3D Controls — Company Profile & Funding (2026) | Indexed.vc — 3D Controls (3DControls Co., Ltd.) is a South Korean ceramic additive manufacturing specialist founded in December 2014. The company develops an integrated ceramic AM system that covers the full production workflow: material formulation, 3D printing, cleaning, debinding, sintering, and polishing.",
+    "url": "https://indexed.vc/companies/3d-controls",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.3dcontrols.co.kr/Company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.3dcontrols.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000157572.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nipponcat.co.jp/lp/ict-upgrade/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.johnsoncontrols.co.jp/our-capabilities/jckk-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.raise3d.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dfc-3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.3dcontrols.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.3dcontrols.co.kr/?category=0G6t2yeshV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.controls.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.3d_controls_coltd.ef7f9b279eb044ff890f8670587df6c5.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.3dcontrols.co.kr/News/?bmode=view&idx=168200635",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.3dcontrols.co.kr/News/?bmode=view&idx=168003479",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-innovations.com/product-development-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/65833-21",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://indexed.vc/companies/3d-controls",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft.co/3d-control-systems",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/3d-systems/__IjkxHUReN_la-VAaXAQLQHa0yxHCTUUpvYXNITfDc2o",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3D Controls CO. 日本 導入",
+   "results": [
+    "https://en.3dcontrols.co.kr/Company",
+    "https://en.3dcontrols.co.kr/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000157572.html",
+    "https://www.nipponcat.co.jp/lp/ict-upgrade/",
+    "https://ja.3dsystems.com/",
+    "https://3dprinter.co.jp/case/",
+    "https://www.3dmart.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.johnsoncontrols.co.jp/our-capabilities/jckk-overview",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.raise3d.jp/",
+    "https://dfc-3d.com/",
+    "https://onlineshop.nintendo.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. Japan",
+   "results": [
+    "https://en.3dcontrols.co.kr/",
+    "https://en.3dcontrols.co.kr/?category=0G6t2yeshV",
+    "https://www.controls.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.3d_controls_coltd.ef7f9b279eb044ff890f8670587df6c5.html",
+    "https://www.linkedin.com/company/3dcontrols/",
+    "https://www.3dcontrols.co.kr/",
+    "https://www.cbinsights.com/company/3dcontrols"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. manufacturing customer case study",
+   "results": [
+    "https://en.3dcontrols.co.kr/News/?bmode=view&idx=168200635",
+    "https://en.3dcontrols.co.kr/News/?bmode=view&idx=168003479",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://3d-innovations.com/product-development-case-studies/",
+    "https://www.featuredcustomers.com/vendor/3dsystems/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.3ds.com/insights/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. white label OR reseller OR partner program",
+   "results": [
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.broadcom.com/how-to-buy/partner-distributor-lookup",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.progress.com/partners?instrck=eyJhIjoiNjdjYmU2YzMtZDYyYi01MjZkLTNjN2ItZDczNmEwY2Q3OTA0IiwicyI6IjE3OTI2NTg2NDUwMjQtYjNjYTA4MzItMWZhMy00Mzk4LTk0NGUtMWU1ZjU2YjJhMDhlIiwiZCI6IldlYnNpdGUiLCJ0IjoxNzkyNjU4NjUyMzg0LCJzaSI6IjE3OTI2NTg2NDUwMjgtNDk0ZWM1MzMtOTk3OC00ZWJkLWI1NWItYjU5NDczMzljMjQyIn0="
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/65833-21",
+    "https://indexed.vc/companies/3d-controls",
+    "https://craft.co/3d-control-systems",
+    "https://tracxn.com/d/companies/3d-systems/__IjkxHUReN_la-VAaXAQLQHa0yxHCTUUpvYXNITfDc2o",
+    "https://www.cbinsights.com/company/3dcontrols",
+    "https://www.crunchbase.com/organization/3d-control-systems",
+    "https://compworth.com/company/3d-systems"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3D Controls CO.",
+   "results": [
+    "https://note.com/toinomori",
+    "https://note.com/tag/フランス+デモ",
+    "https://note.com/better_equation/n/n7fb528d61271?hl=en",
+    "https://note.com/techchance/n/nedddc5f0a4b0?hl=en",
+    "https://note.com/terranauts_lab/n/nedc124811377?hl=en",
+    "https://note.com/r360studio/n/n6634901ae34a?hl=en",
+    "https://note.com/legit_raven3477/n/n95e6081a1539"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3D Controls CO.",
+   "results": [
+    "https://x.com/customcontrolsc",
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy",
+    "https://jf.x.com/images/media-preview/2105230500763939005",
+    "https://jf.x.com/images/media-preview/2118958192696902114",
+    "https://x.com/ceccontrols",
+    "https://x.com/MIT_CSAIL/status/2122374337831260275",
+    "https://x.com/3dprinteros"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3D Controls CO.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 3D Controls CO.",
+   "results": [
+    "https://www.facebook.com/3D-Controls-173513049352287/",
+    "https://www.facebook.com/p/3D-Construction-Co-100057357794945/",
+    "https://www.facebook.com/TheControlsCompany/",
+    "https://www.facebook.com/control3dyoutube/",
+    "https://www.facebook.com/3DMechanicalService/",
+    "https://www.facebook.com/p/3D-Motion-Controls-100051715033022/",
+    "https://www.facebook.com/3dspecialtiesinc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.3dcontrols.co.kr/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=CB8470",
+    "https://en.3dcontrols.co.kr/Company",
+    "https://www.3dcontrols.co.kr/",
+    "https://www.3dcontrols.co.kr/Company",
+    "https://3dcontrolsystems.com/about/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Controls CO. X 投稿",
+   "results": [
+    "https://www.instagram.com/3dcontrols/",
+    "https://www.youtube.com/@3dcontrols",
+    "https://linktr.ee/3dcontrols",
+    "https://en.3dcontrols.co.kr/",
+    "https://www.3dcontrols.co.kr/",
+    "https://www.3dcontrols.co.kr/Company",
+    "https://x.com/3Dkinokonoko/status/2110294542276583462"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

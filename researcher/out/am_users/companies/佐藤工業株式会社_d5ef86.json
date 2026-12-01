@@ -1,0 +1,804 @@
+{
+ "name": "佐藤工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:50:50.747064+00:00",
+ "official_url": "http://www.sato-industry.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　榎本泰史",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒386-0042 長野県上田市上塩尻318番地 TEL：0268-22-1902 FAX：0268-22-1906",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック成形加工 シルク印刷、パッド印刷、ホットスタンプ印刷 プラスチック塗装 レーザー加工 組立加工 金型製作 三次元測定",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "独自の生産・調達ネットワークで、国内全域のお客様に対して、幅広い製品・サービスをご提供しております",
+    "url": "https://www.sato-industry.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "佐藤工業株式会社は、昭和59年の創業以来、工業用プラスチック製品の成形メーカーとして、素材から完成品までの一貫生産体制のもと事業を継続してまいりました",
+    "url": "https://www.sato-industry.co.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の変化とともに取り扱う製品は変わっていきますが、創業当時より大切にしてきた次の3つを社是として日々の生産活動に励んでおります",
+    "url": "https://www.sato-industry.co.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "また、多くの笑顔が生み出せる製品やサービスを提供致します",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "製品検査を行い、梱包・出荷となります",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせから、製品の納品まで",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "図面がない製品については、当社から色々内容をお聞きしたいことがありますので、お電話にてご連絡させていただきます",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "各作業工程（プレス加工や組み立て、仕上げ、出荷）において、作業環境の工夫によりＱＲコードを用いた作業ミスの防止、確実な製品を安定して供給していく体制作りに取り組んでいます",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "製造各工程において、機械や検査等も含めての作業方法を『作業手順書』として整備し、どの作業者でも同品質の製品作りが行えるよう管理し努めていきます",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "安全で優れた品質の製品やサービスの提供に努めます",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プラスチック成形加工 シルク印刷、パッド印刷、ホットスタンプ印刷 プラスチック塗装 レーザー加工 組立加工 金型製作 三次元測定",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お車でお越しの方：上信越自動車道 上田菅平ICより約15分",
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、小ロット（1個）からロボット溶接機による量産品まで対応致します",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "切断・穴開加工後の材料は、寸法確認後治具等を用い、",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "CO2/TIG/ロボット溶接機",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "県内唯一の特定機能病院として高度先進医療や救急医療を止めることがないよう、病院と共に綿密な施工計画を立案し工事を進める",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "現場内で安全衛生管理を徹底するのはもちろん、医療従事者や外来患者など第三者災害の防止にも細心の注意を払っている",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、小ロット（1個）からロボット溶接機による量産品まで対応致します",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤工業所の切削加工 試作 1個からの特徴と製作事例｜比較ハブ",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤工業所の切削加工 試作 1個から",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "受託加工のページでは、試作品や開発品を1点から受け、試作単品から数百個/月の量産加工まで対応するとしています",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品や開発品など1点から受注",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "切削試作の材質の選び方｜アルミ・ステンレス・樹脂・難削材の違いと、対応できる会社【2026年版】",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "· 切削加工の試作では、材質の選び方で費用・日数・頼める会社が変わります",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "切削の試作から量産へつなぐ｜試作と量産を同じ会社で見られるか、数量帯と工法の切り替えで選ぶ【2026年版】",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "· 切削で作った試作部品を、数十個・数百個・数千個の量産へつなぐときの会社選びを、公式に出している数量帯と体制で整理しました",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "試作専門で量産を受けない会社や、数量に応じて工法を切り替える考え方もまとめています",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "【用途別】切削加工の試作会社おすすめ3選",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEKやPOMなど、樹脂部品の試作を急ぐなら",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせから、製品の納品まで",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "お気軽にお電話、メール、FAXにてご連絡ください",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問合せの場合、連絡が翌営業日になることもあります",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "製作したい物の図面をFAXかメールでお送りください",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の個人情報ならびにご相談の内容は、お問い合わせへの回答以外の目的には使用いたしません",
+    "url": "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "※『「技術とサービス」に関するお問い合わせ』を選択した方はご入力ください",
+    "url": "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "※詳細なお問い合わせ内容やご意見をご記入ください",
+    "url": "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください",
+    "url": "https://satohkougyou-kumamoto.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記メールフォームに必要事項を入力し、送信してください",
+    "url": "https://satohkougyou-kumamoto.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームの「お問い合わせ内容」の項目に、ご要望等をご入力ください",
+    "url": "https://satohkougyou-kumamoto.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、担当者より折り返しご連絡いたします",
+    "url": "https://satohkougyou-kumamoto.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご質問などありましたら、以下のお問い合わせフォームよりお気軽にご連絡ください",
+    "url": "https://sato-indust.com/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "対応ワークサイズは手のひらサイズから1,000㎜までで、素材は鉄、アルミ、ステンレス、銅、複合材、樹脂などです",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "主に鉄やアルミ、ステンレスの加工をメインとしつつ、樹脂やカーボンなどの加工も受けると答えています",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "対応素材: 鉄、アルミ、ステンレス、銅、複合材、樹脂他",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "切削試作の材質の選び方｜アルミ・ステンレス・樹脂・難削材の違いと、対応できる会社【2026年版】",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "· 切削加工の試作では、材質の選び方で費用・日数・頼める会社が変わります",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ・ステンレス・樹脂・チタンやインコネルなどの難削材について、掲載各社の公式な対応状況と、選ぶときの考え方を整理しました",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "PEEKやPOMなど、樹脂部品の試作を急ぐなら",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用樹脂からスーパーエンプラまで35種類以上を常時在庫",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン・インコネルなどの難削材を、ミクロン単位で削るなら",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン・ハステロイ・インコネルを5軸で、1個から量産まで",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社佐藤工業所 | 福岡県筑紫野市にある切断・組立・検査・出荷ま... — また、小ロット（1個）からロボット溶接機による量産品まで対応致します。 その他アルミやステンレスなどの製作物も大歓迎です！ 納期等のご要望も、出来る限り対応いたします。 お気軽にご相談下さい。",
+    "url": "https://satou-ks.info/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤工業 — 佐藤工業のインフラツアー、鬼怒川上流ダム群の見学ツアーを催行しました トピックス 2026年11月17日 佐藤工業のインフラツアー、観光庁「観光需要分散のための地域観光資源の コンテンツ化促進事業」に採択されました トピックス 2026年11月11日 一覧を見る",
+    "url": "https://www.satokogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤工業所の切削加工 試作 1個からの特徴と製作事例｜比較ハ... — Oct 1, 2026 · 受託加工のページでは、試作品や開発品を1点から受け、試作単品から数百個/月の量産加工まで対応するとしています。 対応ワークサイズは手のひらサイズから1,000㎜までで、素材は鉄、アルミ、ステンレス、銅、複合材、樹脂などです。",
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤工業 - Wikipedia — 佐藤工業株式会社 （さとうこうぎょう）は、 北陸 創業の 大手建設会社 （ゼネコン）である。 1862年 （文久 2年）創業。 ピーク時には準大手規模の売上高 [注釈 1] を誇った。",
+    "url": "https://ja.wikipedia.org/wiki/佐藤工業",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜佐藤工業 — 佐藤工業では経営理念と経営方針に基づき、「建設品質。 」をキーワードに、 社会・お客さまの満足度向上に 取り組んでいます。 私たちは、多様化する社会の要求、時代に即した要求に応えるため、 使命と誇りをもって「建設品質。",
+    "url": "https://www.satokogyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 佐藤工業株式会社会社案内 | 佐藤工業株式会社事業内容 | 佐藤工業株式会社会社概要｜佐藤工業株式会社 — 人と自然に、地域社会と共に歩む佐藤工業の企業情報です。「会社概要」を紹介いたします。 当社は決して大きな会社ではありません。 しかし、地域に根ざし、地域の特性を知り尽くしているからこそできる「地道な仕事」があると自負しています。 一つひとつの現場に責任を持ち、安全第一・高品質・丁寧な施工を徹底。 佐藤工業株式会社 〒028-0541 岩手県遠野市松崎町白岩25の1 TEL: 0198-62-3671 FAX: 0198-62-7611 営業時間: 平日8：00〜17：00 休日: 土日 ※祝日は営業 事業について 会社案内 代表挨拶 会社概要 事業内容 実績・採用 施工実績 お知らせ 採用情報 お問い合わせ 舗装工事 アスファルト舗装工事 ここでは、アスファルトの種類と",
+    "url": "https://sato-kogyo.co.jp/corporation/about/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 佐藤工業株式会社 — 佐藤工業株式会社 〒028-0541 岩手県遠野市松崎町白岩25の1 TEL: 0198-62-3671 FAX: 0198-62-7611 営業時間: 平日8：00〜17：00 休日: 土日 ※祝日は営業 事業について 会社案内 代表挨拶 会社概要 事業内容 実績・採用 施工実績 お知らせ 採用情報 お問い合わせ",
+    "url": "https://sato-kogyo-tono.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社案内｜佐藤工業 - satokogyo.co.jp — ABOUT US 会社案内 TOP",
+    "url": "https://www.satokogyo.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜佐藤工業 — お問い合わせフォーム 佐藤工業のホームページをご覧いただき、誠にありがとうございます。 弊社へのご意見・ご質問を下記のフォームにご入力後、「入力内容を確認する」ボタンを押してください。 【必須】 の項目は必ずご記入ください。",
+    "url": "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | （有）佐藤工業 — お問い合わせの際には「個人情報の取り扱いについて」をお読みいただき、予め同意の上、お問い合わせください。 個人情報の取り扱いについて同意する（必須） 確認画面は表示されません。",
+    "url": "https://sato-indust.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社 佐藤工業 — メールが届かない場合は、迷惑メールフォルダの確認、または別のメールアドレスでのお問い合わせをお試しください。 いただいたお問い合わせにつきましては、担当者より順次ご連絡いたします。",
+    "url": "https://www.satokogyo-310.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 埼玉・東京・関東一円のサイディング工事・外壁工事は... — 埼玉県草加市を拠点に東京都、埼玉県、千葉県でサイディング工事を手がけている株式会社佐藤工業へのお問い合わせはこちらから。 施工のご依頼や求人・協力会社募集へのご応募などはもちろん、気になることは何でもご相談ください。",
+    "url": "https://www.satoukougyou.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【現場探訪】富山大学付属病院MRI棟等新営その他工事（富山市）、施工... #電子版 #日刊建設工業新聞 #日刊建設工業新聞電子版 #富山大学 #現場探訪 #佐藤工業 #内藤建築事務所 #富山大学付属病院MRI棟等新営その他工事 日刊建設工業新聞 公式",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】富山市芸術文化ホール大規模改修（富山市）施工は佐藤工... Oct 7, 2026 · 施工は佐藤工業・日本海建興・石坂建設・村松建設JV。 メインは特定天井の耐震補強で、補強用の鉄骨は総重量100トンに達する。 舞台や照明など演出用の複雑な装置・設備への影響を抑えながら慎重に作業を進めている。 工事場所は牛島町9の28。",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】蔵原新最終処分場建設工事（富山県南砺市）、施工は佐藤... Mar 18, 2026 · 施工は佐藤工業・砺波工業・藤井組・得能建設工業・森組JVが担当。 13万立方メートル超の土を掘削し盛り土、のり面整形など大規模な土工事に続き、コンクリート構造物を構築中。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【現場探訪】富山大学付属病院ＭＲＩ棟等新営その他工事（富山市）、施工は佐藤工業｜日刊建設工業新聞 公式",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】富山大学付属病院ＭＲＩ棟等新営その他工事（富山市）、施工は佐藤工業",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "富山大学杉谷キャンパス（富山市）構内にある大学付属病院で新築や増築、改修などの工事が同時進行している。施工は佐藤工業。県内唯一の特定機能病院として高度先進医療や救急医療を止めることがないよう、病院と共に綿密な施工計画を立案し工事を進める。",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "現場内で安全衛生管理を徹底するのはもちろん、医療従事者や外来患者など第三者災害の防止にも細心の注意を払っている。",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "工事場所は富山市杉谷２６３０ほか。富山大が発注した「富山大学付属病院ＭＲＩ棟等新営その他工事」は、ＭＲＩ棟の新築、災害救命センターの増築・改修、中央診療棟の改修、高エネルギー治療棟の改修、ＭＲＩ－ＣＴ装置棟の解体、第一種感染症病床の増築などで構成する。[…]",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設工業新聞2025年10月14日3面に掲載。続きは日刊建設工業新聞電子版でお読みいただけます。",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "では直近の主要ニュース・コラムをお読みいただけます。",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "に登録するとすべての記事をお読みいただけます。",
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】富山市芸術文化ホール大規模改修（富山市）施工は佐藤工業ＪＶ｜日刊建設工業新聞 公式",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】富山市芸術文化ホール大規模改修（富山市）施工は佐藤工業ＪＶ",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "富山の芸術文化の発信拠点となっている富山市芸術文化ホール（オーバード・ホール）で、大規模改修工事が進行している。施工は佐藤工業・日本海建興・石坂建設・村松建設ＪＶ。メインは特定天井の耐震補強で、補強用の鉄骨は総重量１００トンに達する。舞台や照明など演出用の複雑な装置・設備への影響を抑えながら慎重に作業を進めている。",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "工事場所は牛島町９の２８。市が発注した「富山市芸術文化ホール（大ホール）特定天井改修及び大規模改修工事」は、特定天井に指定されたつり天井の耐震補強を行う。ホールは完成から３０年が経過し、老朽化した舞台機構や照明の更新に加え、舞台床のフローティング張り替え、客席の更新なども行う。改修設計は久米設計が担当。２０２５年７月に着工し、２７年８月の完成を予定している。[…]",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "施工中のつり天井裏。手前の太い鉄骨を補強用で追加",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設工業新聞2026年10月7日3面に掲載。続きは日刊建設工業新聞電子版でお読みいただけます。",
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】蔵原新最終処分場建設工事（富山県南砺市）、施工は佐藤工業ＪＶ｜日刊建設工業新聞 公式",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "【現場探訪】蔵原新最終処分場建設工事（富山県南砺市）、施工は佐藤工業ＪＶ",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "富山県の砺波市、南砺市で構成する砺波広域圏事務組合が、南砺市蔵原の山あいで新しい最終処分場を建設している。施工は佐藤工業・砺波工業・藤井組・得能建設工業・森組ＪＶが担当。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "１３万立方メートル超の土を掘削し盛り土、のり面整形など大規模な土工事に続き、コンクリート構造物を構築中。品質管理を徹底し、厚さ２メートルのマスコンクリートを打設している。大雪の季節が迫る中、慎重ながらも急ピッチに作業が進む。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "現行の最終処分場（徳万最終処分場）は埋め立て満了の時期が近づいている。[…]",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設工業新聞2025年10月6日3面に掲載。続きは日刊建設工業新聞電子版でお読みいただけます。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "では直近の主要ニュース・コラムをお読みいただけます。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   },
+   {
+    "quote": "に登録するとすべての記事をお読みいただけます。",
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "佐藤工業（株） | LinkedIn 概要 ウェブサイト http://www.satokogyo.co.jp 佐藤工業（株）の外部リンク 業種 建設業 会社規模 社員 1,001 - 5,000名 本社 中央区、東京都",
+    "url": "https://jp.linkedin.com/company/佐藤工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 満 - 株式会社 佐藤工業の代表取締役 | LinkedIn 株式会社 佐藤工業の代表取締役 · 職歴: 株式会社 佐藤工業 · 場所: 5203223。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで佐藤 満さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/満-佐藤-337b363b6",
+    "pass": 3
+   },
+   {
+    "quote": "Shoichi kubota - 佐藤工業シンガポール支店 | LinkedInLinkedIn Login, Sign in | LinkedIn藤田晃規 - 佐藤工業株式会社 - 土木エンジニア | LinkedIn平間 宏 - 大阪支店長 - 佐藤工業株式会社 | LinkedIn Experience: 佐藤工業シンガポール支店 · Education: 金沢工業大学 / Kanazawa Institute of Technology · Location: Singapore · 9 connections on LinkedIn. View Shoichi kubota’s profile on LinkedIn, a professional... Login to LinkedIn to keep in touch with people you know, share ",
+    "url": "https://sg.linkedin.com/in/shoichi-kubota-a8a51147",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "佐藤工業 - Facebook佐藤工業株式会社 - FacebookFacebook - log in or sign up株式会社 佐藤工業 | Konan-shi Shiga - Facebook佐藤工業 | Kishiwada-shi Osaka - Facebook佐藤工業株式会社 | Kitami-shi Hokkaido - Facebook佐藤工業株式会社 | Ibara-shi Okayama - Facebook Apr 30, 2025 · ∴ 良い家を造るためにやれることは全部やっておきたい ！ ∴ #佐藤工業 #heat20g2 #付加断熱 #耐震等級3 #家造り記録 #高気密高断熱住宅 #工務店のつくる家 #大工工務店 【creaZone® Compact house】 ∴ ようやく着工しました！ ∴ まずは地盤改良工事からスタート ... Jan 4, 2026",
+    "url": "https://www.facebook.com/satohkogyo/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤工業株式会社 - FacebookFacebook - log in or sign up株式会社 佐藤工業 | Konan-shi Shiga - Facebook佐藤工業 | Kishiwada-shi Osaka - Facebook佐藤工業株式会社 | Kitami-shi Hokkaido - Facebook佐藤工業株式会社 | Ibara-shi Okayama - Facebook Jan 4, 2026 · 佐藤工業株式会社 is in Takasaki, Gunma, Japan. 補助金申請の複雑な手続き、諦めていませんか？ 商社様とタッグを組み申請書類作成から工事完了まで 、ワンストップでサポートします！ Connect with friends and the world around you on Facebook. Sep 13, 2025 · 株式会社 ",
+    "url": "https://www.facebook.com/satokogyo3011/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 佐藤工業 | Konan-shi Shiga - Facebook Sep 13, 2025 · 株式会社 佐藤工業 is in Konan, Shiga, Japan. 今回、近所の方から賽銭箱の製作依頼があり製作致し ました。 注意したのは⚠️、賽銭を入れた時に小銭🪙が引っか からないか⁉️ 角度📐と、隙間を気にしながら製作しました。",
+    "url": "https://www.facebook.com/p/株式会社-佐藤工業-100054379486813/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sato-industry.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/about/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/about/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sato-industry.co.jp/mwbhpwp/wp-content/uploads/house-living-related-products.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/mwbhpwp/wp-content/uploads/house-living-related-products-2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sato-industry.co.jp/mwbhpwp/wp-content/uploads/company.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://satou-ks.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satokogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satokogyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-kogyo.co.jp/corporation/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satohkougyou-kumamoto.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-indust.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/decn_note/n/nbeb15febd31d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/decn_note/n/nda8e99df1712",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/佐藤工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/満-佐藤-337b363b6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/in/shoichi-kubota-a8a51147",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/satohkogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/satokogyo3011/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-佐藤工業-100054379486813/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "佐藤工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://satou-ks.info/",
+    "https://www.satokogyo.co.jp/",
+    "https://hikaku-hub.com/machining-prototype/list/sato-kogyosho/",
+    "https://housing-case-factory.com/product/708/",
+    "https://satoss.co.jp/capabilities/lot-production/",
+    "https://satoss.co.jp/processing/nc-lathe/",
+    "http://www.sato-seikou.jp/results/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤工業 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/佐藤工業",
+    "https://www.satokogyo.co.jp/company/",
+    "https://sato-kogyo.co.jp/corporation/about/",
+    "https://sato-kogyo-tono.com/business",
+    "https://www.satokogyo.co.jp/company/outline.html",
+    "https://sato-kogyo-tono.com/company",
+    "https://www.kensetumap.com/company/69262/profile.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤工業 お問い合わせ メール",
+   "results": [
+    "https://www.satokogyo.co.jp/cgi-bin/form/mail.cgi",
+    "https://satohkougyou-kumamoto.com/contact",
+    "https://sato-indust.com/contact/",
+    "https://www.satokogyo-310.com/contact/",
+    "https://www.satoukougyou.jp/contact",
+    "http://s-kogyo.com/contact",
+    "https://sato-industry.net/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 佐藤工業",
+   "results": [
+    "https://note.com/satoyaku",
+    "https://note.com/decn_note/n/n6cc0a1d6c38e",
+    "https://note.com/decn_note/n/nbeb15febd31d",
+    "https://note.com/decn_note/n/nda8e99df1712",
+    "https://note.com/arcmasters/n/n2a953d2d98b8",
+    "https://tales.note.com/",
+    "https://note.com/satoyaku/n/n1b42e5ca91b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 佐藤工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 佐藤工業",
+   "results": [
+    "https://jp.linkedin.com/company/佐藤工業（株）",
+    "https://jp.linkedin.com/in/満-佐藤-337b363b6",
+    "https://www.linkedin.com/pub/dir/満/佐藤",
+    "https://sg.linkedin.com/in/shoichi-kubota-a8a51147",
+    "https://www.linkedin.com/login/",
+    "https://sg.linkedin.com/in/晃規-藤田-3aa23a248",
+    "https://jp.linkedin.com/in/宏-平間-8a57a148"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 佐藤工業",
+   "results": [
+    "https://www.facebook.com/satohkogyo/",
+    "https://www.facebook.com/satokogyo3011/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/株式会社-佐藤工業-100054379486813/",
+    "https://www.facebook.com/satou.kogyou/",
+    "https://www.facebook.com/tankanartist/",
+    "https://www.facebook.com/ZuoTengGongYeHuiShe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "佐藤工業 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部18頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部18頁・検索9回）"
+ }
+}

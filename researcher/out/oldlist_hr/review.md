@@ -2874,6 +2874,15 @@
 - 「Microprogram Information - SEMICON Japan 2026」（https://portal2026.semiconjapan.org/co/microprogram-information）
 - 「SEMICON Japan 2026」（https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd）
 
+## ECI SYSTEMS PRIVATE LIMITED（https://www.ecisystems.co.in/）
+- 「Japan and the US to ensure that Indian companies get better」（https://www.ecisystems.co.in/images/pdf/eci-systems-company-profile-march-2025.pdf）
+
+## Botsync（https://www.botsync.co/）
+- 「日本の物流現場において、AGV（無人搬送車）やAMR（自律走行搬送ロボット）の導入はもはや珍しいことではなくなりました」（https://logishift.net/2026/01/18/post-1132/）
+- 「日本企業がベンダーロックインを回避し、真の物流DXを実現するためのヒントを探ります」（https://logishift.net/2026/01/18/post-1132/）
+- 「日本企業が目指すべき方向性を知る上で、これらの違いを理解することは重要です」（https://logishift.net/2026/01/18/post-1132/）
+- 「PT Tri Centrum Fortuna, a subsidiary of the Adyawinsa group, is a leading automotive components manufacturer operating」（https://www.botsync.co/case-studies）
+
 ## Droppoint（https://www.droppoint.com.au/）
 - 「Japanese kitchen knives」（https://en.wikipedia.org/wiki/Drop_point）
 - 「Korin Japanese Trading Company」（https://en.wikipedia.org/wiki/Drop_point）
@@ -3021,6 +3030,11 @@
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
+
+## Tethon Corporation（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
+- 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
+- 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin - 3DPrint.com | Additive Manufacturing Business」（https://3dprint.com/290060/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
 
 ## VBN Components AB（https://www.vbncomponents.com）
 - 「Swedish VBN Components AB is announcing the cooperation with HTL Co. Japan Ltd. as their distributor for VBN’s Vibenite materials.」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）

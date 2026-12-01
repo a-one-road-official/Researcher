@@ -1,0 +1,694 @@
+{
+ "name": "燕器工株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T20:34:05.148609+00:00",
+ "official_url": "https://www.tsubame-kikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "相場 大史",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-1264 新潟県燕市八王寺1599",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属製品の洗浄、溶接、磨き（研磨）、組み立て、検品作業",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "燕器工株式会社-燕市の技術力でOEM製品制作",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企画・開発の段階から商品に携わるOEM製品を出荷",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ブランド力を高め、技術的にもお客様に満足していただける製品を",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報概要 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "流通するステンレス製品のほとんどがこの種類です",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "他のステンレス金属製品の中でも絞り性が高く、",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・アクセス | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の洗浄、溶接、磨き（研磨）、組み立て、検品作業",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス・アルミ製品 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/stainless-aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/stainless-aluminum/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/titan/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/titan/",
+    "pass": 1
+   },
+   {
+    "quote": "当社技術・設備紹介 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "長年金属加工に従事している従業員と若手の新しい発想力により実現し、これにより「低価格」「製品の改良」に対応",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に加工が難しいとされるチタンですが、創業以来のノウハウ・技術を活かし加工を行い、高品質な製品を作りあげています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が扱う製品については、複雑な部品構成になっているものがあります",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、空調製品については、材質・形状から表面処理の形式に至る細かい部分にまで対応しており、400種類を超えて対応しています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "そのように高い技術力で良い製品を作りだせるのは、昔から地場企業との深い繋がりがあるためです",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品を作りたいお客様（企業）全般にご利用いただいております",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われてきた技術と、設備により常に「高品質・低価格」な製品を製造しております",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "協力工場とは連携しやすく、短納期を実行しやすい環境であるため、それぞれの得意とする技術を把握し、適切な加工業者を選定し、製品の品質を高めています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、製品の高い品質と不良率の低さを誇っています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "特にこの不良率の低さは、加工の難しいチタン製品でも0.5％に抑えることに成功しました",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス製防火ダンパー | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/damber01/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/damber01/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製換気扇フード | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/ar_food01/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/ar_food01/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製カップ 570ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%82%AB%E3%83%83%E3%83%97%E3%80%80570ml/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%82%AB%E3%83%83%E3%83%97%E3%80%80570ml/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製ティーポット800ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%86%E3%82%A3%E3%83%BC%E3%83%9D%E3%83%83%E3%83%88800ml/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%86%E3%82%A3%E3%83%BC%E3%83%9D%E3%83%83%E3%83%88800ml/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製マグポット 500ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%9E%E3%82%B0%E3%83%9D%E3%83%83%E3%83%88-500ml/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%9E%E3%82%B0%E3%83%9D%E3%83%83%E3%83%88-500ml/",
+    "pass": 1
+   },
+   {
+    "quote": "カップヌードル型チタンクッカー | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E5%9E%8B%E3%83%81%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%AB%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関してやお見積り依頼など、",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E5%9E%8B%E3%83%81%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%AB%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "技術の町「燕」のブランド力と日本一のチタン加工で",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "幅広い技術と高い品質、0.1mmという限界のチタン加工技術",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製カップ 570ml",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製ティーポット800ml",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製マグポット 500ml",
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のチタン合金は強さ・軽さ・耐食性に優れ、ステンレスの60%（価格はステンレスの6倍）の比重を持つものを主に使用しています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、純度の高いチタンは生体親和性が高く骨の細胞と結合する性質を持つことから、人工骨や人工関節などの整形外科分野でも役立っています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "そのチタン合金の特徴を活かして、当社の高い技術と外注のご協力により可能になった驚きの軽さ・薄さ（0.3mm）・強さを実現した、妥協のない商品を作っています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金属特有の臭いがなく、火にかけても人体に有害な物質が出ないチタンですが、その欠点は、伸びが少なく、プレス機で油圧を掛けながら絞るのが難しいということでした",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、当社はチタンに縦横の金属の目があることに着目し、絞る方向を常に一定にすること、また専用の油圧油を開発することで驚きの薄さを実現しました",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製カップ 570ml",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製ティーポット800ml",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製マグポット 500ml",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製マグカップ300ml",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン鍋23cm セラミック",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "新潟県燕市の代名詞ステンレス鋼は、チタンほどではありませんが非常に錆びに強く、粘りのある金属です",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミの特徴といえばなんといっても比重2.1（チタン4.5、ステンレス7.93）という驚きの軽さと加工の幅広さです",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品 | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/titan/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製カップ 570ml",
+    "url": "https://www.tsubame-kikou.co.jp/category/product/titan/",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社で扱っているチタン製アウトドア用品は、軽さが日本トップクラス",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に加工が難しいとされるチタンですが、創業以来のノウハウ・技術を活かし加工を行い、高品質な製品を作りあげています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、空調製品については、材質・形状から表面処理の形式に至る細かい部分にまで対応しており、400種類を超えて対応しています",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はOEM企業のため、特にステンレス・アルミ・チタンなど",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンアウトドア用品などの取り扱いがあります",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "特にこの不良率の低さは、加工の難しいチタン製品でも0.5％に抑えることに成功しました",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製カップ 570ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%82%AB%E3%83%83%E3%83%97%E3%80%80570ml/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製ティーポット800ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%86%E3%82%A3%E3%83%BC%E3%83%9D%E3%83%83%E3%83%88800ml/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製マグポット 500ml | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%9E%E3%82%B0%E3%83%9D%E3%83%83%E3%83%88-500ml/",
+    "pass": 1
+   },
+   {
+    "quote": "カップヌードル型チタンクッカー | 燕器工株式会社 - 燕市の高い技術でOEM製品をご提案",
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E5%9E%8B%E3%83%81%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%AB%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "500度の高温な環境下でも強度を保てることから、主に航空宇宙関係、橋の下の部品、屋根、医療機器、キャンプ用品等、多岐にわたって使用されています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "主な用途としては、洋食器、システムキッチン、レンジフード、給湯器、ガスコンロなどの生活用品のほか、建築では屋根や内装に使われたり、自動車部品、鉄道車両、タンカーなどにも利用されています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、加工性がよく成型加工・切削加工が容易なため、金型などの工具類や精密な機械部品に利用されています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、アルミニウム自体は磁気に作用しないため、磁場に影響しないことから、パソコン部品やパラボラアンテナ、船の磁気コンパス、電子医療機器、飛行機の部品などに採用されています",
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、プレス加工の際に使用する金型については、改良を加えることでプレス加工の工程を一部減らすことに成功しました",
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tsubame-kikou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/category/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/category/product/stainless-aluminum/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/category/product/titan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/damber01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/ar_food01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%82%AB%E3%83%83%E3%83%97%E3%80%80570ml/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%86%E3%82%A3%E3%83%BC%E3%83%9D%E3%83%83%E3%83%88800ml/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%83%81%E3%82%BF%E3%83%B3%E8%A3%BD%E3%83%9E%E3%82%B0%E3%83%9D%E3%83%83%E3%83%88-500ml/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/product/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E5%9E%8B%E3%83%81%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%AB%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/category/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tsubame-kikou.co.jp/wptsubakikou/wp-content/themes/base/images/prod_img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/wptsubakikou/wp-content/themes/base/images/prod_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tsubame-kikou.co.jp/wptsubakikou/wp-content/themes/base/images/prod_img03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000344351/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2063224/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtox.co.jp/kakouba/company/5e3f1be50d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsubakuro-chemical.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airman.co.jp/ensystem/contact.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "燕器工 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tsubame-kikou.co.jp/",
+    "https://mono.ipros.com/product/detail/2000344351/",
+    "https://www.ipros.com/company/detail/2063224/category/",
+    "https://webdb.tsjiba.or.jp/main/company/00002002/show",
+    "https://www.tsubame-kikou.co.jp/products/",
+    "https://mono.ipros.com/company/detail/2063224/category/",
+    "https://www.k-kadokura.com/pc/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "燕器工 本社 会社概要 事業内容",
+   "results": [
+    "https://www.tsubame-kikou.co.jp/company/",
+    "https://www.tsubame-kikou.co.jp/",
+    "https://xtox.co.jp/kakouba/company/5e3f1be50d/",
+    "https://webdb.tsjiba.or.jp/main/company/00002002/show",
+    "https://eigyo-mfg.com/service/navi/company/0WIIBTXv2E53",
+    "https://compalyze.co.jp/company/9110001016042",
+    "https://baseconnect.in/companies/31e760d8-36cb-4551-b387-ca08c8d51ddf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "燕器工 本社 お問い合わせ メール",
+   "results": [
+    "https://www.tsubame-kikou.co.jp/contact/",
+    "https://tsubakuro-chemical.com/inquiry/",
+    "https://www.airman.co.jp/ensystem/contact.html",
+    "https://www.tsubame-kikou.co.jp/",
+    "https://www.k-entec.co.jp/contact/",
+    "https://www.nikko-net.co.jp/inquiry/",
+    "https://www.kakusee.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 燕器工 本社",
+   "results": [
+    "https://note.com/uedahonsha",
+    "https://note.com/nakatani_kiko",
+    "https://note.com/frepara/n/n9a20c2083d52",
+    "https://note.com/kosha_design/n/na90b13ce1610",
+    "https://note.com/boozerjp/n/ncb7894cb9be9",
+    "https://note.com/nakatani_kiko/n/nf3d708ba47a4",
+    "https://note.com/kajidonya/n/n0fc24fc084bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 燕器工 本社",
+   "results": [
+    "https://x.com/niigata_nippo/status/2120369775226540151",
+    "https://x.com/freelance_jp/status/2114145042332094655",
+    "https://x.com/freelance_jp/status/2115605803982033294",
+    "https://x.com/horietitanium",
+    "https://x.com/toyotomikikosns/status/2119573181380141542",
+    "https://x.com/YakultHonsha/status/2112415610068209728",
+    "https://x.com/iluckykana/status/2127462670668284396"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 燕器工 本社",
+   "results": [
+    "https://www.linkedin.com/pub/dir/工/燕",
+    "https://business.linkedin.com/fr/fr/advertise/linkedin-pages",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://jp.linkedin.com/company/北越工業（株）",
+    "https://jp.linkedin.com/company/明道メタル（株）",
+    "https://cn.linkedin.com/",
+    "https://cn.linkedin.com/in/工-燕-270653156"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 燕器工 本社",
+   "results": [
+    "https://www.facebook.com/bappakahiro/",
+    "https://business.facebook.com/groups/1296763993681099/",
+    "https://www.facebook.com/endokogyo/about/",
+    "https://business.facebook.com/groups/795775661061602/",
+    "https://www.facebook.com/groups/218583628580888/permalink/2707985802973979/",
+    "https://www.facebook.com/niigatakeizai/posts/金属洋食器メーカーの燕物産株式会社燕市は12月1日東武百貨店池袋本店東京都豊島区の2027年の体験型福袋企画に参画すると発表した普段は一般公開していない本社工場/1853706460095796/",
+    "https://www.facebook.com/ibtvisions/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ShorelineSisterhood/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "燕器工 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.tsubame-kikou.co.jp/company/",
+    "https://www.tsubame-kikou.co.jp/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/9110001016042",
+    "https://www.kyoei-shinkumi.jp/story/20250806.html",
+    "https://note.com/frepara/n/n9a20c2083d52"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "燕器工 本社 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部5頁・検索9回）"
+ }
+}

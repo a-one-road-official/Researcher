@@ -1,0 +1,659 @@
+{
+ "name": "株式会社岩原",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T20:47:36.186598+00:00",
+ "official_url": "http://kk-iwahara.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　岩原　孝博",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒394-0083 長野県岡谷市長地柴宮二丁目5-7",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "8名（2020年8月現在）",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "株式会社岩原は、徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、短納期・多品種・少量生産に応じております。また製品設計においては、コスト低減のためにユーザーの立場に立ち、VEを推進しております。",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "加工困難な 材質、形状でも高精度、高品質な製品をご提供いたします",
+    "url": "http://kk-iwahara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また製品設計においては、コスト低減のためにユーザーの立場に立ち、VEを推進しております",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "満足する製品およびサービス、",
+    "url": "https://iwaharasangyou.co.jp/works/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "加工困難な 材質、形状でも高精度、高品質な製品をご提供いたします",
+    "url": "http://kk-iwahara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤による純チタンムク切断材料 から切削加工したチタングラスシリーズ",
+    "url": "http://kk-iwahara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ROCKFIELD チタングラスが「東急ハンズ 長野店」でお買い求めいただけるようになりました",
+    "url": "http://kk-iwahara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ROCKFIELD チタングラスが「諏訪湖サービスエリア 下り線」でお買い求めいただけるようになりました",
+    "url": "http://kk-iwahara.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "強度・軽さ・耐熱性を備え、白金や金とほぼ同等の耐食性を持つといわれ、様々な分野で活用されているチタン",
+    "url": "http://kk-iwahara.co.jp/rockfield/",
+    "pass": 1
+   },
+   {
+    "quote": "ROCK FIELDチタングラスは、製錬・加工が難しいこの素材を贅沢に使用しています",
+    "url": "http://kk-iwahara.co.jp/rockfield/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは無味無臭で、金属臭が無く、飲み物を美味しくまろやかに演出します",
+    "url": "http://kk-iwahara.co.jp/rockfield/",
+    "pass": 1
+   },
+   {
+    "quote": "また、チタンは人の体や肌に優しい、アレルギーを起しにくいやさしい素材です",
+    "url": "http://kk-iwahara.co.jp/rockfield/",
+    "pass": 1
+   },
+   {
+    "quote": "ROCKFIELD チタングラスが「諏訪湖サービスエリア 下り線」でお買い求めいただけるようになりました | 株式会社 岩原",
+    "url": "http://kk-iwahara.co.jp/news/150/",
+    "pass": 1
+   },
+   {
+    "quote": "ROCKFIELD チタングラスが「諏訪湖サービスエリア 下り線」でお買い求めいただけるようになりました",
+    "url": "http://kk-iwahara.co.jp/news/150/",
+    "pass": 1
+   },
+   {
+    "quote": "是非お手にとって、削り出しチタングラスの質感をお確かめください",
+    "url": "http://kk-iwahara.co.jp/news/150/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社岩原は、徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、短納期・多品種・少量生産に応じております",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社岩原は、徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、短納期・多品種・少量生産に応じております",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "小型モーター部品、光学部品、自動車部品、電子部品、事務用機器部品、医療機器部品、防災機器部品等",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内 | 株式会社 岩原会社案内 - 岩原産業株式会社事業内容 - 岩原産業株式会社会社概要 | 神奈川県を中心に土木、建築施設、オフィス、住宅のリニュ...株式会社岩原（公式ホームページ）事業案内｜株式会社岩原（公式ホームページ）株式会社 岩原 — 〒394-0083 長野県岡谷市長地柴宮二丁目5-7 TEL.0266-27-0014 FAX.0266-27-0015 お取引企業のみなさまに支えられ、岩原産業のスタッフ一同の努力があること、わたくしたちを信頼し発注いただくお客様への感謝を常に忘れず、今後も地域に貢献してまいります。 事業内容 設備工事 空気調和設備工事 （空調設備工事） 建物内にいる方々が快適にすごせるように、温度・湿度・空気の流れや汚染物質を制御する設備を導入する工事全般を行います。 企業紹介 1985年7月に宮崎県で設立された建設企業です。 給排水設備工事事業、地",
+    "url": "http://kk-iwahara.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 岩原産業株式会社事業内容 - 岩原産業株式会社会社概要 | 神奈川県を中心に土木、建築施設、オフィス、住宅のリニュ...株式会社岩原（公式ホームページ）事業案内｜株式会社岩原（公式ホームページ）株式会社 岩原 — お取引企業のみなさまに支えられ、岩原産業のスタッフ一同の努力があること、わたくしたちを信頼し発注いただくお客様への感謝を常に忘れず、今後も地域に貢献してまいります。 事業内容 設備工事 空気調和設備工事 （空調設備工事） 建物内にいる方々が快適にすごせるように、温度・湿度・空気の流れや汚染物質を制御する設備を導入する工事全般を行います。 企業紹介 1985年7月に宮崎県で設立された建設企業です。 給排水設備工事事業、地盤安定化工事事業、内装施工事業、塗装施工事業、外観改修工事事業、建物周辺の造園・設備工事事業、商業施設リノベーション事業などを展開しています。 Oct",
+    "url": "https://iwaharasangyou.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 岩原産業株式会社 — 事業内容 設備工事 空気調和設備工事 （空調設備工事） 建物内にいる方々が快適にすごせるように、温度・湿度・空気の流れや汚染物質を制御する設備を導入する工事全般を行います。",
+    "url": "https://iwaharasangyou.co.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 神奈川県を中心に土木、建築施設、オフィス、住宅のリニュ...株式会社岩原（公式ホームページ）事業案内｜株式会社岩原（公式ホームページ）株式会社 岩原 — 企業紹介 1985年7月に宮崎県で設立された建設企業です。 給排水設備工事事業、地盤安定化工事事業、内装施工事業、塗装施工事業、外観改修工事事業、建物周辺の造園・設備工事事業、商業施設リノベーション事業などを展開しています。 Oct 27, 2026 · 事業案内 OUR WORKS 当社では、建築材料全般にて豊富なアイテムを取りそろえております。 各種工事も行っており、常にお客様のニーズに対応したサービスをご提案いたしております。 お問い合わせ・お見積もり依頼は、ぜひお気軽にご相談ください。 採用情報 【地域型住宅グリーン化事業】とは、地域における木造住宅の生産体制の強化、環境負荷の低減を図ることを目的とし、国土交通省の採",
+    "url": "https://iwahara.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岩原（公式ホームページ） — Oct 27, 2026 · 事業案内 OUR WORKS 当社では、建築材料全般にて豊富なアイテムを取りそろえております。 各種工事も行っており、常にお客様のニーズに対応したサービスをご提案いたしております。 お問い合わせ・お見積もり依頼は、ぜひお気軽にご相談ください。 採用情報",
+    "url": "https://iwahara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ｜株式会社岩原（公式ホームページ）お問合せ | 岩原スキー場お問い合わせ | 株式会社 岩原株式会社岩原（公式ホームページ）お問い合わせ | 岩原果樹園岩原じょんのび温泉 | お問い合わせ — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 お名前（必須） Name (require) メールアドレス (必須) E-mail (require) 電話番号 (必須) Telephone (require) Enter country code for international numbers. 問い合わせ内容 (必須) Inquiry details (require) PRODUCTS ABOUT WHAT’S NEW ROCKFIELD お問い合わせ CO",
+    "url": "https://iwahara.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 岩原 — PRODUCTS ABOUT WHAT’S NEW ROCKFIELD お問い合わせ COPYRIGHT © 株式会社 岩原 〒394-0083 長野県岡谷市長地柴宮二丁目5-7 TEL. 0266-27-0014 FAX. 0266-27-0015",
+    "url": "https://kk-iwahara.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "岩原じょんのび温泉 | お問い合わせ — お問い合わせフォーム いただいたお問い合わせには、担当者が数日中にご返答いたします。 なお、お問い合わせいただいた内容によっては、ご返答にお時間をいただく場合がございます。 あらかじめご了承ください。 ※ は必須入力項目です。",
+    "url": "https://chillax-hotel.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 岩原果樹園 — TEL/FAX：0551-46-2067 携帯電話：090-8178-8031 お電話の受付時間 9：00〜17：00 〒408-0004 山梨県北杜市高根町堤669-2 プライバシーポリシー リンク集 © 1994 IWAHARA KAJYUEN All Rights Reserved.",
+    "url": "https://iwahara-orchard.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ 岩原観光協会公式ホームページ（Official Site) — ご住所 電話番号 FAX番号 携帯番号 e-mail （必須） 半角入力 - 確認入力 （もう一度入力して下さい） ※携帯メールやフリーメールのご利用はお控え下さい。 お申し込みやお返事メールが届かない等のトラブルが多くなっております。 お問合せ内容",
+    "url": "https://yuzawa.jp/cgi/ks_mail.cgi",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://iwahara.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■こちらのお問い合わせフォームからのセールス・勧誘等（営業メール）は、固くお断りいたします",
+    "url": "https://iwahara.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "いただいたお問い合わせには、担当者が数日中にご返答いたします",
+    "url": "https://chillax-hotel.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせいただいた内容によっては、ご返答にお時間をいただく場合がございます",
+    "url": "https://chillax-hotel.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かり個人情報は、当館からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://chillax-hotel.com/ja/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "岩原修爾の記事一覧｜note 岩原修爾さんの記事一覧です。",
+    "url": "https://note.com/iwaharashuji/all",
+    "pass": 3
+   },
+   {
+    "quote": "ジャムジャムジェンベ｜ホシヨミ〼 Apr 13, 2024 · ジェンベプレイヤーの岩原大輔さん😃 アフリカンを演奏する人ならご存知のハズ！なこの方 IwaharaDaisuke 岩原大輔 世界で活躍する日本人ジャンベ（Djembe）プレイヤー、岩原大輔（Iwahara Daisuke）の公式ホームページです。 iwaharadaisuke.com 震災前にご縁が繋がり、以来ほぼ必ず年に1度は来松して ...",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "『岩原神楽～長刀の舞』｜ダークマター Jul 23, 2026 · 2025年10月 高知県長岡郡大豊町岩原神社にて 『岩原神楽～長刀の舞』 岩原神楽(いわはらかぐら)は、高知県長岡郡大豊町岩原に伝わる神楽で、隣接する永渕地区の永渕神楽とあわせて「岩原・永渕神楽」と総称されています。国指定重要無形民俗文化財「土佐の神楽」を構成する一つです。 起源 ...",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "260520 #16｜岩原とは、岩盤と台地縁と谷戸が重なり、内陸の“動と静の... 岩原とは、岩盤が露出する台地縁と、谷戸が深く刻まれた湿潤な土地が接する地点に生まれた“境界の中心地名”である。現在は住宅地や農地として静かに存在しているが、その地層を掘り下げると、岩の台地、湧水を抱えた谷戸、古道の通過点、村境の固定、そして集落形成の原理という ...",
+    "url": "https://note.com/hip_walrus6028/n/nf1d2cb19a15a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "番外 KHABAROVSK ハバロフスク・ホームステイ",
+    "url": "https://note.com/iwaharashuji/all",
+    "pass": 3
+   },
+   {
+    "quote": "大蔵山 864.3m 菅名岳 909.2m",
+    "url": "https://note.com/iwaharashuji/all",
+    "pass": 3
+   },
+   {
+    "quote": "越後白山 1012.4m 粟ヶ岳 1292.7m",
+    "url": "https://note.com/iwaharashuji/all",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカンを演奏する人ならご存知のハズ！なこの方",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "震災前にご縁が繋がり、以来ほぼ必ず年に1度は来松していただいております。",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "震災後の翌年2012年には応援ライブを開催していただき…",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "ツアー初日にして気合を入れて張ってくれていた",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "なんともめでたかった彦ハウスライブ 2012.8",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "今ではシシド・カフカさん率いる el tempo",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "のメンバーとして、さらにワールドワイドに活躍中のパーカッショニストの岩原さんに",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "ゆるゆるとジェンベワークショップをしていただく運びになりました✨",
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月 高知県長岡郡大豊町岩原神社にて",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "岩原神楽(いわはらかぐら)は、高知県長岡郡大豊町岩原に伝わる神楽で、隣接する永渕地区の永渕神楽とあわせて「岩原・永渕神楽」と総称されています。国指定重要無形民俗文化財「土佐の神楽」を構成する一つです。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "岩原神楽の起源を示す確かな史料は乏しく、学術的に確定した史実ではありませんが、地元の「磐原神社の創祀沿革」という文書によれば、天慶(938～947)から天暦(947～957)の頃、岡崎権六郎重良という人物が伊勢から神を勧請し、奥荒に社殿を建てて伊勢大明神として祀ったのが始まりと伝えられています。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "その後、享徳2年(1452)の大洪水により三宝山に社地を移し、翌年の遷宮に奉納した人々の子孫が今も「神御子」として神に直接仕える制度が残っていることから、神楽はこの頃に始まったと考えられています。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "永渕神楽については、戦乱に敗れた則倉佐仲という人物が京都から讃岐・阿波を経てこの地に定住し、伝えたという説があります。両者は同種同系のものであるため、区別せず「岩原永渕神楽」と一括して呼ばれています。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "※これらはすべて社伝・地域伝承であり、史実として断定されたものではありません。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "祭りに際しては「祷屋(とうや)」と呼ばれる祭場を立て、酒宴を開いて「散華」と称する六根清浄の行を行い、12月の月歌をうたって時には乱舞し、その後その家の庭先で神楽を舞うという構成です。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   },
+   {
+    "quote": "こうした形式は高知県内でも他に類例のない貴重なものとされています。",
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "岩原スキー場 (@iwappara) / X 岩原Lovers ️の皆さん😆 2025-2026seasonありがとうございました☺️ 横に広くて、上手になった気にさせるゲレンデを来シーズンも楽しくオープン出来るように明日から準備していきます😌 「失笑」は、ほめ言葉！挑戦していきます ️ #iwappara #岩原",
+    "url": "https://x.com/iwappara",
+    "pass": 3
+   },
+   {
+    "quote": "岩原 一 (@iwaharathe10th) / X 作品（絵画）投稿用です。 副業は画家（2026年春季二科展入選作家）、自由律俳人をやっています（層雲同人、第六回放哉 ...",
+    "url": "https://x.com/iwaharathe10th",
+    "pass": 3
+   },
+   {
+    "quote": "岩原 一 (@iwaharathe10th) / X Apr 22, 2020 · 一週間に渡って開催されました岩原一二科展入選個人展覧会を無事終了することが出来ました。 おかげさまで多くのお客様にご来場いただきまして、誠にありがとうございます。 私も感無量です。",
+    "url": "https://x.com/iwaharathe10th",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by 岩原 一 (@iwaharathe10th) / X 作品（絵画）投稿用です。 副業は画家（2026年春季二科展入選作家）、自由律俳人をやっています（層雲同人、第六回放哉賞入選）。 Joined April 2020 21Following 4Followers Mention Follow RepostsMediaMedia 岩原 一 reposted Fashion Press @fashionpressnet Nov 8, 2023",
+    "url": "https://x.com/iwaharathe10th/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "岩原スキー場 (@iwappara) / X 岩原は 2026年12月19日 オープン予定🥳 「もう一度 ここから⋯」 やれなかった技と上達、今シーズンはやるのです🙌🏻 【予告】 「中級以上限定、もう一度ここで⋯ 次の遊び⋯」😎 「初級者バーン拡張」☝🏻 「キッパラ、やっぱり雪は 穴を掘って欲しい。",
+    "url": "https://x.com/iwappara",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "70+ \"岩原\" profiles | LinkedIn View the profiles of professionals named \"岩原\" on LinkedIn. There are 70+ professionals named \"岩原\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/+/岩原",
+    "pass": 3
+   },
+   {
+    "quote": "岩原 空 - -- | LinkedIn岩原（IWAHARA） ケイシ（KEISHI） - ゲームプロデューサー、ゲームデ...LinkedIn: Log In or Sign Up*Welcome to Akane Iwahara* Meet Akane Iwahara, who joined our ...Charis Hickey - Experienced Marketing Specialist | Strategic ...Judit Csenge Vizi - AI Enablement Coach | Change Management ... -- · 職歴: 株式会社 professionalbank · 学歴: 宇都宮大学 · 場所: 1000001 · LinkedInのつながり500人以上。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinked",
+    "url": "https://jp.linkedin.com/in/空-岩原-1b7108240",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kk-iwahara.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/rockfield/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/news/150/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://kk-iwahara.co.jp/wordpress/wp-content/themes/iwahara/images/page/products_ttl.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/wordpress/wp-content/themes/iwahara/images/page/products_txt.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/wordpress/wp-content/themes/iwahara/images/page/products_txt_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://kk-iwahara.co.jp/wordpress/wp-content/themes/iwahara/rockfield/images/cereal_ttl.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/346169013/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/346169011/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/106127/product/detail/260042/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaharasangyou.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaharasangyou.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwahara.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chillax-hotel.com/ja/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iwaharashuji/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/youmei6619/n/na08dd54db2bf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masa1990/n/n43fe1dc8a056",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hip_walrus6028/n/nf1d2cb19a15a",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/iwappara",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwaharathe10th",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/+/岩原",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/空-岩原-1b7108240",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwaharathe10th",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwaharathe10th/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwappara",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩原 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/346169013/",
+    "https://mono.ipros.com/product/detail/346169011/",
+    "https://ja.nc-net.or.jp/company/106127/product/detail/260042/",
+    "https://ja.nc-net.or.jp/company/106127/product/detail/262927/",
+    "http://www.i-model.jp/",
+    "https://www.i-model.jp/syourot.html",
+    "http://kk-iwahara.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩原 会社概要 事業内容",
+   "results": [
+    "http://kk-iwahara.co.jp/about/",
+    "https://iwaharasangyou.co.jp/company/",
+    "https://iwaharasangyou.co.jp/works/",
+    "https://iwahara.co.jp/company/",
+    "https://iwahara.jp/",
+    "https://iwahara.jp/pages/26/",
+    "http://kk-iwahara.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩原 お問い合わせ メール",
+   "results": [
+    "https://iwahara.jp/pages/5/",
+    "https://kk-iwahara.co.jp/contact/",
+    "https://chillax-hotel.com/ja/contact/",
+    "https://iwahara-orchard.jp/contact/",
+    "https://yuzawa.jp/cgi/ks_mail.cgi",
+    "https://iwa-ppara.com/contact/",
+    "https://iwahara.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岩原",
+   "results": [
+    "https://note.com/iwaharashuji/all",
+    "https://note.com/youmei6619/n/na08dd54db2bf",
+    "https://note.com/masa1990/n/n43fe1dc8a056",
+    "https://note.com/hip_walrus6028/n/nf1d2cb19a15a",
+    "https://tales.note.com/",
+    "https://note.com/zackshi_matsu/n/n8e40b156d811",
+    "https://note.com/esnet_recruite/n/nb6016121831f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岩原",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://help.x.com/en",
+    "https://x.com/iwappara",
+    "https://x.com/iwaharathe10th",
+    "https://x.com:2096/iwa_kmm",
+    "https://x.com/lupinthe3rd33",
+    "https://x.com/hashtag/岩原洋平"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩原",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/岩原",
+    "https://jp.linkedin.com/in/空-岩原-1b7108240",
+    "https://pe.linkedin.com/posts/embassy-of-switzerland-in-japan_welcome-to-akane-iwahara-meet-akane-iwahara-activity-7288450545097334786-6Ias",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/in/ケイシ（keishi）-岩原（iwahara）-331b08381",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 岩原",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岩原 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://plus-note.jp/message.html",
+    "https://www.instagram.com/reel/DXLfUYND43t/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/esnet_recruite/n/nb6016121831f",
+    "http://tononews.com/blog-entry-11996.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩原 X 投稿",
+   "results": [
+    "https://x.com/iwaharathe10th",
+    "https://x.com/iwaharathe10th/reposts",
+    "https://x.com/iwappara",
+    "https://search.yahoo.co.jp/realtime/search/岩原/",
+    "https://www.iwara.tv/",
+    "https://x.com/arihiro006/status/2127737238373212259",
+    "https://x.com/asuka_2goki/status/1742883248169230692"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索9回）"
+ }
+}

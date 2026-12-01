@@ -1,0 +1,1039 @@
+{
+ "name": "シンコー株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:54:35.635949+00:00",
+ "official_url": "http://www.sinko-co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "＜シンコー株式会社　本社工場＞",
+    "value": "＜シンコー株式会社　見附工場＞",
+    "url": "https://sinko-co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "ご住所",
+    "value": "〒",
+    "url": "https://sinko-co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒949-7402　新潟県魚沼市田戸61-1 TEL：025-794-4041　／　FAX：025-794-4675",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第二工場",
+    "value": "〒949-7416　新潟県魚沼市下島585番地 TEL：025-794-5559　／　FAX：025-794-5521",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   },
+   {
+    "label": "見附工場",
+    "value": "〒954-0086　新潟県見附市福島町430番地 TEL：0258-66-2845　／　FAX：0258-66-2846",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   },
+   {
+    "label": "堀之内工場",
+    "value": "敷地面積／2,850㎡ 工場面積／1,600㎡",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   },
+   {
+    "label": "第二工場",
+    "value": "敷地面積／2,970㎡ 工場面積／1,065㎡",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   },
+   {
+    "label": "見附工場",
+    "value": "敷地面積／15,343㎡ 工場面積／3,600㎡",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　小林　一則",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "159名",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "□材料開発：単結晶材・多結晶材（サファイア、フェライト） □超硬材料の精密加工（ミクロン・サブミクロンの機械加工） □加工内容：切断、研削、溝入れ、ラップ、ポリッシュ、洗浄、検査 □材料：サファイア、フェライト、ＰＺＴ、ＣｕＷ、ガーネット、水晶、ガラス、アルミナ、窒化アルミ、セラミックス、Ｎｉ、Ａｌ、Ｗ、Ｍｏ、他 □膜形成、接着、加工：ガラス・金属膜のスパッタリング（Å単位）、ガラスボンディング □精密アッセンブリー：クリーンルームを使用する組立、検査 □クリーンルーム６５０㎡（クラス１０,０００） □検査受託業務(ウェハ表面解析、他) □見附工場(見附市福島町) □第二工場(魚沼市下島)",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新製品開発等の様々なニーズにお応え致します",
+    "url": "https://sinko-co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工が難しい素材、開発中製品の加工についてもご相談ください",
+    "url": "https://sinko-co.jp/pages/63/",
+    "pass": 1
+   },
+   {
+    "quote": "製品、加工条件に合ったダイシングテープにマウントし、ダイシング切断やパターンに合わせ高精度なアライメント切断、ベベルカットや溝入れ加工も対応できます",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "製品により条件の合った仕様のダイサーで試作～量産まで対応可能です",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "3インチ高トルク仕様のダイサーでは今までスライサー加工していた2～3㎜の厚みのある精密製品もダイサーで対応できます",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の汚れ、付着物によって2流体洗浄、高圧洗浄の使い分けが可能です",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "・ 製品に直接触れることなく加工しますので、成膜品も対応可能です",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "製品、加工条件に合ったWAXで接着し、パターンや製品エッジに合わせ短冊切断、個片切断、深溝加工、幅広溝入れ加工も対応できます",
+    "url": "https://sinko-co.jp/pages/76/",
+    "pass": 1
+   },
+   {
+    "quote": "パターン、製品エッジに合わせた高精度な切断溝入れ加工が可能です",
+    "url": "https://sinko-co.jp/pages/76/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ピッチに合わせたマルチブレード化も可能です",
+    "url": "https://sinko-co.jp/pages/76/",
+    "pass": 1
+   },
+   {
+    "quote": "当社、プラント事業本部ではお客様の要求事項について適用される法令・規制に準拠した製品をご提供することを目的とし、国際品質マネジメントシステム規格JIS Q9001：2015（ISO9001：2015）を確立、運用しております",
+    "url": "https://shincoh.co.jp/pages/52/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はお客様のニーズに沿った製品やサービスを提供することにより社会貢献出来る企業を目指し、2018年７月１日「コンプライアンス行動指針」を制定するとともに、コンプライアンス委員会やコンプライアンス相談窓口等の社内体制を整備しました",
+    "url": "https://shincoh.co.jp/pages/52/",
+    "pass": 3
+   },
+   {
+    "quote": "同社は産業用から一般生活用途まで幅広いゴム製品を製造するメーカーで、今回の投資は主要取引先からの増産要請や品質向上、生産性改善に対応するための設備増強が目的となる",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "また、異物混入対策など製造環境の改善に重点が置かれており、製品信頼性強化と新規取引先開拓に向けた生産余力確保も狙う",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "建設機械・農業機械・汎用製品など、多様なゴム製品供給体制を強みとし、2024年度売上高は約80億9,983万円",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "一見するとそうでもないと思われるかもしれませんが、そこには日々たくさんの人が関わっていて、より良い製品を届けるための技術と工夫が詰まっています",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産迄、",
+    "url": "https://sinko-co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産迄の対応力と高精度な加工技術で、",
+    "url": "https://sinko-co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品により条件の合った仕様のダイサーで試作～量産まで対応可能です",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の機種から最大12インチ対応の機種まで幅広くそろえているため、多品種小ロットから大量生産まで、多様なニーズにお応え致します",
+    "url": "https://sinko-co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒットサンク株式会社 縫製試作・小ロット縫製のパイオニア | シンコー",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "ウィステリア・グループの縫製部門でもあり、新しい加工方法や製造ラインの研究、試作モデリング、量産試作、量産までをしています",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "縫製試作、小ロット生産の先駆者的存在で、多くの企業様の多品種化のお手伝いをしています",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットに着せるものやパワーツール等の工具入れの試作もしています",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "大小自動裁断機は、中国の南通シンコーと同じシステムで、ここで試作・修正されたデータはネットを通して、直ぐに反映させられます",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "多くの企業様が、試作・量産試作まで、ヒットサンク株式会社でアウトソースし、量産を日中両国で行うことで、高い品質維持を実現しています",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "資材の企画在庫販売が本業である本社から、小ロットで資材を仕入れることが出来る為、国内の工場では1個の試作や小ロット生産の対応が可能です",
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "pass": 3
+   },
+   {
+    "quote": "多くのお客様が、最初は日本で小ロット縫製し、販売が増えれば中国で縫製しています",
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "pass": 3
+   },
+   {
+    "quote": "尚、中国便は毎週1便の契約コンテナがあり、その中に入れるだけなので、小ロットの輸送もコストが安く収まります",
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "広義のセラミックス材料（セラミックス、ガラス、石英、結晶物、硬くて脆い新素材）に対応しています",
+    "url": "https://sinko-co.jp/pages/63/",
+    "pass": 1
+   },
+   {
+    "quote": "□材料：サファイア、フェライト、ＰＺＴ、ＣｕＷ、ガーネット、水晶、ガラス、アルミナ、窒化アルミ、セラミックス、Ｎｉ、Ａｌ、Ｗ、Ｍｏ、他",
+    "url": "https://sinko-co.jp/pages/22/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではタイヤモンドブレード、ダイヤモンドワイヤ等を使用し対象物（素材）に合った精密切断加工を行っており今まで培ってきた加工技術により脆弱性や光学ガラス、圧電セラミックス加工も対応しております",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミナ、窒化アルミニウム、チタン酸バリウム、ガラス材、シリコンウェーハ、ガラエポ樹脂基板、圧電セラミックス",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス、アルミナ、ジルコニア、PZT、窒化アルミ（ALN）、ビスマステルル、LTCC、チタン酸バリウム、チタン酸ストロンチウム、ガラス、水晶、炭化ケイ素（セラミック、単結晶）、石英、サファイア、樹脂",
+    "url": "https://sinko-co.jp/pages/74/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス（ジルコニア、PZT、窒化アルミ（AlN）、ビスマステルル、チタン酸バリウム、チタン酸ストロンチウム）、ガラス、機能結晶（LN、Si）、石英",
+    "url": "https://sinko-co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではタイヤモンドブレード、ダイヤモンドワイヤ等を使用し対象物（素材）に合った精密切断加工を行っており、今まで培ってきた加工技術により脆性材や光学ガラス、圧電セラミックス加工も対応しております",
+    "url": "https://sinko-co.jp/pages/76/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミナ、窒化アルミニウム、ガラス材、圧電セラミックス",
+    "url": "https://sinko-co.jp/pages/76/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス棒・セラミックスの加工を得意としており、番手の異なる数種類の砥石で面粗さを調整します",
+    "url": "https://sinko-co.jp/pages/79/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品用各種セラミックス、単結晶材料、光学ガラス、石英等の高精度研磨加工を行います",
+    "url": "https://sinko-co.jp/pages/81/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス（窒化珪素（SiN））、アルミナ、ジルコニア、窒化アルミ（ALN）、チタン酸バリウム、チタン酸ストロンチウム、ガラス、炭化ケイ素（セラミック、単結晶）、石英、サファイア",
+    "url": "https://sinko-co.jp/pages/81/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://sinko-co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社シンコー（公式ホームページ）",
+    "url": "https://www.sinkoo.com/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://www.sinkoo.com/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■お問い合わせは24時間いつでもご利用いただけますが、弊社での内容確認・対応は弊社の営業日となります",
+    "url": "https://www.sinkoo.com/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ丨株式会社シンコー：内装・外装建材",
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームをご利用の際は、必ず下記「",
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせの内容によっては、ご返答が遅れる場合がございます",
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "b）お問い合わせいただいたご質問への回答のご連絡",
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボットに着せるものやパワーツール等の工具入れの試作もしています",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "その技術力の高さから、ロボットの縫製やハーネスの縫製までもこなしてしまいます",
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ヒットサンク株式会社 縫製試作・小ロット縫製のパイオニア | シンコ... — 縫製試作、小ロット生産の先駆者的存在で、多くの企業様の多品種化のお手伝い。 中国南通シンコーの縫製部門と連携し、納期、コスト、品質要求にフレキシブルに対応しています。 ロボットに着せる物やパワーツール等の工具入れの試作も。",
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "pass": 3
+   },
+   {
+    "quote": "シンコー株式会社 — Sep 16, 2026 · 新潟県魚沼市にある≪シンコー株式会社≫は磁気ヘッド（VTR、DVC）製造からミクロン、サブミクロンの機械加工・精密アッセンブリー、超硬材料の精密加工や材料開発などの業務を展開しております。",
+    "url": "https://sinko-co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "縫製 多品種小ロット › シンコー — 資材の企画在庫販売が本業である本社から、小ロットで資材を仕入れることが出来る為、国内の工場では1個の試作や小ロット生産の対応が可能です。 また大量生産でコストダウンをお考えのお客様の為に、中国工場での生産対応も承っております。",
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "pass": 3
+   },
+   {
+    "quote": "化学製品の受託生産 - シンコー技研 — お客様のニーズを的確に把握し安定した製品供給をいたします。 ラボスケールから工業化まで確実･迅速に行うことをモットーとし、少量試作～量産化についてもコーディネートさせていただきます。",
+    "url": "https://www.shinkogiken.com/production-on-assignment/",
+    "pass": 3
+   },
+   {
+    "quote": "自社 研究・開発・生産 - シンコー技研 — また、産官学連携も有効に実施し、大学・産業技術総合研究所との協力体制のもとに顧客・市場が要望しているテーマを探求し、自社技術とマッチしたところを深掘りし、的確に少量試作から量産化へとつなげて行きます。",
+    "url": "https://www.shinkogiken.com/research-and-development/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜シンコー株式会社（公式ホームページ）シンコー株式会社（公式ホームページ）会社概要 | 企業情報 | 業務厨房用機器・理化学用機器：シンコー株式...事業内容 | 株式会社シンコー会社概要 › シンコー — 当社、プラント事業本部ではお客様の要求事項について適用される法令・規制に準拠した製品をご提供することを目的とし、国際品質マネジメントシステム規格JIS Q9001：2015（ISO9001：2015）を確立、運用しております。 Sep 19, 2025 · チャレンジしてみませんか？ シンコー株式会社では､各事業部で若い世代からベテランまで幅広い世代の従業員が元気に活躍中。 営業職や配送､工場勤務など様々な職種で､皆様のご応募お待ちしております。 詳しい情報は「採用特設サイト」をチェック！ 称号 シンコー株式会社 創業 昭和35年11月 設立 昭和38年6月 本社・工場所在地 ",
+    "url": "https://shincoh.co.jp/pages/52/",
+    "pass": 3
+   },
+   {
+    "quote": "シンコー株式会社（公式ホームページ） — Sep 19, 2025 · チャレンジしてみませんか？ シンコー株式会社では､各事業部で若い世代からベテランまで幅広い世代の従業員が元気に活躍中。 営業職や配送､工場勤務など様々な職種で､皆様のご応募お待ちしております。 詳しい情報は「採用特設サイト」をチェック！",
+    "url": "https://shincoh.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 業務厨房用機器・理化学用機器：シンコー株式... — 称号 シンコー株式会社 創業 昭和35年11月 設立 昭和38年6月 本社・工場所在地 〒632-0102 奈良県奈良市上深川町758番地10 電話番号 0743-84-0140（代表) 代表者 代表取締役社長 魚山 英樹 資本金 1,130万円（2020年5月31日付） 従業員数 66名（2020年5月31日付） 事業内容",
+    "url": "https://www.sinko-ltd.co.jp/company/summary/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 › シンコー — 社名 シンコー株式会社 (本社)（Wisteria Group の中核事業、事実上のヘッドクォーター会社） 〒",
+    "url": "https://www.sincol-n.co.jp/?company=会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - シンコー株式会社 — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 お問い合わせ専用のメールフォームです。",
+    "url": "https://sinko-co.jp/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社シンコー（公式ホームページ）お問い合わせ丨株式会社シンコー：内装・外装建材お問い合わせ｜世界のシンコーお問い合わせ | 世界のシンコー タンカー用カーゴオイルポンプ、駆動...お問い合わせ | シンコー株式会社お問い合わせ | 業務厨房用機器・理化学用機器：シンコー株式会社 — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 株式会社シンコーへのお問い合わせはこちら。 内装・外装建材（建材商事、建材メーカー）など様々な事業でお客様をサポートいたします。 まずはお気軽にお問い合わせください。 ポンプ、タービンの専門メーカー株式会社シンコーへのお問い合わせはこちら。 「世界のシンコー」はタンカー用カーゴオイルポンプ、駆動用タービン、船用LNGポンプで",
+    "url": "https://www.sinkoo.com/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ丨株式会社シンコー：内装・外装建材 — 株式会社シンコーへのお問い合わせはこちら。 内装・外装建材（建材商事、建材メーカー）など様々な事業でお客様をサポートいたします。 まずはお気軽にお問い合わせください。",
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜世界のシンコー — ポンプ、タービンの専門メーカー株式会社シンコーへのお問い合わせはこちら。 「世界のシンコー」はタンカー用カーゴオイルポンプ、駆動用タービン、船用LNGポンプで世界シェアNO.1！",
+    "url": "https://www.shinkohir.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 世界のシンコー タンカー用カーゴオイルポンプ、駆動... — 舶用製品について メールフォームでのお問い合わせ 新規のお引き合い 技術的なお問い合わせ アフターサービスについて その他のお問い合わせ お電話でのお問い合わせ TEL. 082-508-1000 FAXでのお問い合わせ FAX. 082-508-1020",
+    "url": "https://www.shinkohir.co.jp/contact-page/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "OA事業部は「JIS Q 27001:2023（ISO/IEC 27001:2022）+ Amd 1:2024」規格改正への移行審査、並びに移行後のISMS再認証審査、に合格しました",
+    "url": "https://shincoh.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "手軽に情報発信できる、Twitter や、 Instagram といった SNS",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "宮崎県、シンコーの新精練工場建設を立地企業（増設）として認定 Nov 26, 2025 · ＜プロジェクト概要＞ 工場名：株式会社シンコー 新精練工場 所在地： 宮崎県都城市高城町大井手1945番地1 敷地面積：48,580㎡ 建築面積：2,214㎡ 延床面積：5,461㎡ 事業内容：ゴム精練、シート加工 設備投資額：2025年度 11億円／2026年度 17億円／2027年度 5億1,600 ...",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンコーは note をはじめました。 Apr 24, 2021 · 株式会社シンコーの note が、ここからスタートします。 まずは自己紹介として、 ーー 株式会社シンコーはどんな会社なのか？ ーー なぜ、note をはじめることになったのか？ ーー note で何をするのか？ このような内容をご紹介させていただきます。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "【実走9,000kmレビュー】シンコー E804／E805 × Vストローム250SXオン... Dec 3, 2025 · はじめに 今回の記事では、Vストローム250SXにシンコーのブロックタイヤ「E804（フロント）／E805（リア）」を装着し、約9,000kmにわたって走り込んだ実走レビューをお届けします。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "さらば！シンコー旧本社ビル｜桑原亘之介 May 7, 2024 · ビートルズへの直撃取材など音楽ファンが楽しみにしていたその雑誌を発行していたのがシンコーミュージック・エンタテイメント（旧・新興楽譜出版社）だ。 2024年、同社は創立92年となる。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "宮崎県、シンコーの新精練工場建設を立地企業（増設）として認定｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "宮崎県、シンコーの新精練工場建設を立地企業（増設）として認定",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "（宮崎県都城市）を県の立地企業（増設）として認定したと発表した。同社は産業用から一般生活用途まで幅広いゴム製品を製造するメーカーで、今回の投資は主要取引先からの増産要請や品質向上、生産性改善に対応するための設備増強が目的となる。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "新工場は「新精練工場」として都城市高城町に建設される。敷地面積は約4万8,500㎡で、延床面積は5,461㎡。2025年11月に着工し、2026年12月の完成、2027年1月の操業開始を予定している。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "設備投資額は総額約33億1,600万円。新工場ではゴム精練・シート加工を行い、生産額は2025年度に82億円、2026年度に85億円、2027年度には100億円規模まで引き上げる計画。新規雇用人数は12名で、段階的に採用を進める。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "今回の設備投資により、省力化設備や安全性向上設計を導入することで職場環境の改善と品質の安定化を図る。また、異物混入対策など製造環境の改善に重点が置かれており、製品信頼性強化と新規取引先開拓に向けた生産余力確保も狙う。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "同社は1969年設立。建設機械・農業機械・汎用製品など、多様なゴム製品供給体制を強みとし、2024年度売上高は約80億9,983万円。従業員数は167人。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "今回の企業立地認定を通じ、宮崎県は引き続き製造業誘致と地域雇用創出を進める方針。",
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンコーは note をはじめました。｜株式会社シンコー",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンコーは note をはじめました。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "この記事をご覧いただいている全てのみなさま、はじめまして。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンコーの note が、ここからスタートします。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "ーー 株式会社シンコーはどんな会社なのか？",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "ーー なぜ、note をはじめることになったのか？",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "このような内容をご紹介させていただきます。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の簡単な紹介から、note をはじめる理由を出来る限り詳細に書いていきたいと思います。",
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "pass": 3
+   },
+   {
+    "quote": "【実走9,000kmレビュー】シンコー E804／E805 × Vストローム250SXオンもオフも楽しめる“万能ブロックタイヤ”の本当の姿｜デューク",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "【実走9,000kmレビュー】シンコー E804／E805 × Vストローム250SXオンもオフも楽しめる“万能ブロックタイヤ”の本当の姿",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "今回の記事では、Vストローム250SXにシンコーのブロックタイヤ「E804（フロント）／E805（リア）」を装着し、約9,000kmにわたって走り込んだ実走レビューをお届けします。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "など、スペック表だけでは分からない“生の情報”が見えてきます。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "E804/E805を選んだきっかけは、「オンもオフも両方走りたいけど、コストは抑えたい」という単純な理由でした。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "Vストローム250SXは軽量アドベンチャーとして林道適性が高いため、どうしてもブロックタイヤを履きたくなるバイクです。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "林道：30%（奈良・和歌山・三重・紀伊山地中心）",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "フラットダートからガレ場、深砂利、雨の舗装路、気温0〜35度のさまざまなコンディションで使用しました。",
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "pass": 3
+   },
+   {
+    "quote": "日本の洋楽専門誌の先駆けといえばミュージック・ライフ。ビートルズへの直撃取材など音楽ファンが楽しみにしていたその雑誌を発行していたのがシンコーミュージック・エンタテイメント（旧・新興楽譜出版社）だ。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "２０２４年、同社は創立９２年となる。本社ビルが東京都千代田区神田小川町から、近所ではあるが錦町に移転したのを機に訪ねた。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "同社の神田小川町の旧本社ビルの入り口を入ると熱狂する観客たちの写真と、エレベーター脇のビートルズの大きな写真が出迎えてくれる。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "ビートルズ最後のツアーとなった１９６６年の北米公演の際の８月２３日（ニューヨーク、シェイ・スタジアム）と同２８日（ロサンゼルス、ドジャー・スタジアム）での写真。撮影したのは長谷部宏さん。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "「ミュージック・ライフ」の星加ルミ子編集長（当時）が日本のメディアとしてビートルズに初の単独取材をしたのは１９６５年６月１５日のことだった。同行したのは長谷部カメラマンだ。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "「ビートルズは世界的なスーパースターでした。とっつき悪いのではないかと思っていましたが、実にフレンドリーで気取りがなく、私は胸をなでおろしました。特別な才能を持った気取りのない普通の男の子というのが彼らの第一印象でした」と星加さんは回想した。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "歴史的会見を終えてホテルに戻って、日本に電報を打った。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   },
+   {
+    "quote": "ビートルズの情報に飢えていたファンたちは大歓迎だった。ビートルズとの会見の模様を伝えた６５年８月号は飛ぶように売れ、いつもならば５万部くらいのところを大きく上回る２５万部を売り切ったのだった。",
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "シンコーミュージック (@shinkomusic) / X シンコーミュージック公式アカウントです。 新刊・重版のほか、イベントに関する情報をお届けします。 ※ご質問・お問い合わせはこちらまで⇒ shinko-music.co.jp/contact/",
+    "url": "https://x.com/shinkomusic",
+    "pass": 3
+   },
+   {
+    "quote": "sincol シンコー (@sincoln) / X 椅子とベッド用資材のリーディングカンパニー、シンコー株式会社は経済産業省が実施した「次代を担う繊維産業企業100選」において、「サステナビリティ／環境配慮」の分野で優れた取組をしている企業として選定されました。",
+    "url": "https://x.com/sincoln",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社シンコー (@shinko_fukuoka) / X 福岡県で #おしぼり #タオル #清拭タオル #エチケットタオル を中心にレンタル事業を主に展開している株式会社シンコーの公式Twitterです。 安心・安全・品質・スピーディー・地域密着をモットーに、おもてなしに繋がる情報を発信していきます。",
+    "url": "https://x.com/shinko_fukuoka",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社シンコー (@SHINKO1127) / X パシフィコ横浜で開催されるテクニカルショウに参加です🤗 皆んなの夢や希望が！ ？ いや日本の未来が…革新が…なんて思いを馳せながら見学をenjoyしてきます〜 (*´ω`*)私達！ シンコーを見かけましたら是非お声掛けくださ〜い😉",
+    "url": "https://x.com/SHINKO1127",
+    "pass": 3
+   },
+   {
+    "quote": "イッシー on X: \"シンコーミュージック フジロック1997 エピソード投... シンコーミュージック フジロック1997 エピソード投稿 #mixi_diary https://t.co/CE3qHslU01 23 Nov 2026 13:17:09",
+    "url": "https://x.com/eigatorock/status/2124854768044839299",
+    "pass": 3
+   },
+   {
+    "quote": "シンコーCOM on X: \"@O2LabO2Lab 関西圏の強豪校からはスカウトされな... シンコーCOM on X: \"@O2LabO2Lab 関西圏の強豪校からはスカウトされなかったのかね。 \" / X シンコーCOM on X: \"@O2LabO2Lab 関西圏の強豪校からはスカウトされなかったのかね。 松 MATSU／野球記事紹介 (毎日投稿） @O2LabO2Lab 15h",
+    "url": "https://x.com/shin500com/status/2109596549600915958",
+    "pass": 3
+   },
+   {
+    "quote": "シンコーミュージック on X: \"「BOØWY HUNT 1981-1988」発売目前企画... Oct 13, 2026 · 「BOØWY HUNT 1981-1988」発売目前企画として、本日より関係者証言を少しずつポストします。 🎁幻のシューケース柄クリアファイル（ブルー）＋ポストカード2枚セットが付くのはシンコー直販だけ！ boowyhunt.official.ec",
+    "url": "https://x.com/shinkomusic/status/2109937732705554619",
+    "pass": 3
+   },
+   {
+    "quote": "サカオニの広告投稿サイト on X: \"@brbr_m4w ダンロップとかシンコー... Oct 29, 2026 · ばるばる @brbr_m4w 4h ミシュランのムースが50ml 1000円で売ってたけどAmazonで無い感じ 現状の選択肢としてはミタスかX-gripか 2 1 229 サカオニの広告投稿サイト @sakaoni_bot Show translation ダンロップとかシンコーもあるんちゃう 4:48 PM · Oct 29, 2026 · 91 Views 1 ばるばる ...",
+    "url": "https://x.com/sakaoni_bot/status/2115848154910478567",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）シンコー | LinkedIn （株）シンコー | LinkedInのフォロワー数2人。 （株）シンコー 機械製造業 広島市南区、広島県 2人のフォロワー",
+    "url": "https://jp.linkedin.com/company/（株）シンコー",
+    "pass": 3
+   },
+   {
+    "quote": "シンコー株式会社 | LinkedIn シンコー株式会社 | LinkedInのフォロワー数13人。 すわるとねるに関する資材の企画開発＆ロジスティック＆販売。 JIS物性試験設備完備。 FMVSS試験設備完備。",
+    "url": "https://jp.linkedin.com/company/シンコー株式会社",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社シンコー | Toyama-shi Toyama - Facebook Nov 16, 2026 · 【シンコースタッフ限定！ 炊き込みご飯&豚汁会のお知 らせ】 日ごろの感謝をこめて、 シンコーファームで収穫した ネギ、サツマイモ・里芋・玉ねぎ を使い、 栄養士スタッフを中心に手づくりの 特製豚汁と炊き込みご飯を炊き出しします。",
+    "url": "https://www.facebook.com/p/株式会社シンコー-100077516049193/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンコー | Toyama-shi Toyama - Facebook Nov 17, 2026 · 株式会社シンコー, Toyama-shi. 78 followers · 22 talking about this · 473 were here. 富山発・金属部品メーカー シンコーの日常、のぞいてみる？ 👀 モノづくりの裏側＆笑顔あふれる職場をお届け中 楽しんで働く♥心と体を健康に😊 ⭐︎ブライト...",
+    "url": "https://www.facebook.com/profile.php/?id=100077516049193",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sinko-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/63/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/22/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/21/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/74/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/75/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/76/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/79/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/74/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/76/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shincoh.co.jp/pages/52/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shincoh.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sinko-ltd.co.jp/company/summary/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sinkoo.com/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinko-kenzai.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dyukuchannel/n/n1737014889e3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuwa589/n/nd695e0de603d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shinkomusic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sincoln",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shinko_fukuoka",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SHINKO1127",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/（株）シンコー",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/シンコー株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社シンコー-100077516049193/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100077516049193",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eigatorock/status/2124854768044839299",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin500com/status/2109596549600915958",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shinkomusic/status/2109937732705554619",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sakaoni_bot/status/2115848154910478567",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シンコー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sincol-n.co.jp/?page_id=383",
+    "https://sinko-co.jp/",
+    "https://www.sincol-n.co.jp/?project=3145",
+    "https://www.shinkogiken.com/production-on-assignment/",
+    "https://www.shinkogiken.com/research-and-development/",
+    "http://www.shinko88.sakura.ne.jp/",
+    "https://www.y-synco.com/develop_trial.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコー 会社概要 事業内容",
+   "results": [
+    "https://shincoh.co.jp/pages/52/",
+    "https://shincoh.co.jp/",
+    "https://www.sinko-ltd.co.jp/company/summary/index.php",
+    "https://www.sincol-n.co.jp/?company=会社概要",
+    "https://www.kk-shinko.com/company/profile/",
+    "https://www.o-sincol.co.jp/company/outline/",
+    "https://shincou.com/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコー お問い合わせ メール",
+   "results": [
+    "https://sinko-co.jp/pages/3/",
+    "https://www.sinkoo.com/pages/5/",
+    "https://www.shinko-kenzai.com/contact/",
+    "https://www.shinkohir.co.jp/contact.html",
+    "https://www.shinkohir.co.jp/contact-page/",
+    "https://o-sincol.co.jp/contact",
+    "http://www.sinko-ltd.co.jp/contact/index.php"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シンコー",
+   "results": [
+    "https://note.com/sankituushin/n/ne868af4ab4a3",
+    "https://note.com/shinko_fukuoka/n/n83748ffa7692",
+    "https://note.com/dyukuchannel/n/n1737014889e3",
+    "https://note.com/kuwa589/n/nd695e0de603d",
+    "https://note.com/dyukuchannel/n/nddce1a660944",
+    "https://note.com/calm_tucan2717/n/nd7682415ad7d",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シンコー",
+   "results": [
+    "https://x.com/shinkomusic",
+    "https://x.com/sincoln",
+    "https://x.com/shinko_fukuoka",
+    "https://x.com/SHINKO1127",
+    "https://x.com/shinkomusic_s",
+    "https://x.com/hiratsukashinko",
+    "https://x.com/shinkomusic/status/2107713816792592713"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シンコー",
+   "results": [
+    "https://jp.linkedin.com/company/（株）シンコー",
+    "https://jp.linkedin.com/company/シンコー株式会社",
+    "https://www.linkedin.com/login/inkedin",
+    "https://www.linkedin.com/",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シンコー",
+   "results": [
+    "https://www.facebook.com/p/株式会社シンコー-100077516049193/",
+    "https://www.facebook.com/profile.php/?id=100077516049193",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/sincol.nagoya/",
+    "https://www.facebook.com/aptshinko/",
+    "https://www.facebook.com/SKWGroup/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.sinko-ltd.co.jp/company/message/index.php",
+    "https://www.shinko-ltd.co.jp/corporate/philosophy.html",
+    "https://shincoh.co.jp/pages/53/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコー X 投稿",
+   "results": [
+    "https://x.com/eigatorock/status/2124854768044839299",
+    "https://x.com/shin500com/status/2109596549600915958",
+    "https://x.com/shinkomusic/status/2109937732705554619",
+    "https://x.com/sakaoni_bot/status/2115848154910478567",
+    "https://x.com/shinkomusic/status/2104405746473378102",
+    "https://x.com/shinkomusic/status/2107713816792592713",
+    "https://news.livedoor.com/article/detail/32901624/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

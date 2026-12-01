@@ -1,0 +1,1025 @@
+{
+ "name": "株式会社ホクト精工",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T20:27:35.870351+00:00",
+ "official_url": "http://www.hokuto-seikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役　竹森松雄",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "58名",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "約7億円",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "長野県千曲市大字羽尾1562",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "本社工場、上山田工場",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "精密プラスチック金型設計製作、各種成形加工",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ホクト精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、エンジエアリングプラスチック製品の専門メーカーとして、",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、エンジエアリングプラスチック製品の専門メーカーとして、",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計から製作、製品の成型、量産まで対応！金型事業部",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造 - メーカー・企業46社の業務用製品ランキング | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "名東電産で製造する精密プレス金型は、豊富な経験と蓄積された技術がベースになっており、当社で生産される各種製品にその技術が脈打っています",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型技術の良し悪しが即製品の良し悪し、またコストにも関連してきます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "食品、医療、工業各グレードまたは一般用液体シリコンゴム製品を金型の製造から成形まで生産します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "専門な金型設計・製造チームを持ち、豊富な経験で高品質な製品を提供致します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "龍江精工は、金型技術を核とした一貫体制で貴社の製品戦略を強力にサポートします",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、エンジエアリングプラスチック製品の専門メーカーとして、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に求められるのは、ミクロン単位の正確さと品質の良さです",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "全プロセスで品質を追求！豊富な経験が高精度な製品を作り上げます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■自社開発製品、外販",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "「今まで鉄製であった製品を樹脂に変更したい」などのご相談にもお応えします",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "ベトナム工場（Sanko Mold Vietnam Co., Ltd.）は、主に自動車部品や家電製品向けの金型製造を手掛けており、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "熟練作業者の育成に努め、お客様に満足いただける製品を",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "量産加工部門では自動車、建築資材、家電製品等の部品について、鉄から",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車、建築資材、家電製品等のプレス金型、モールド金型の製造",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大成は、デザイン・製品設計・試作・金型・製造・組立・検査と、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車部品の製品設計から金型製造までを一元的に行うことが可能です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "シボリ金型永年にわたって培ってきた技術とノウハウと経験が製品づくりには不可欠です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の企画段階から、安全性・機能性・経済性を求めて、ユーザーニーズに",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計から製作、製品の成型、量産まで対応！金型事業部",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "一般家電部品・自動車部品・工業部品・精密機械部品・一般雑貨品などの金型の設計から製作、製品の成型、量産まで対応します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の、3Dスキャナーを使った製品設計・金型設計(リバースエンジニアリング)",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "製品設計（デザイン）から金型設計そして製品生産（成形加工）の各工程の中で、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・高難度の製品を製造していくなかで、いつのまにか高い技術者に育っていきます",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "自社で設計、金型製作、成形加工したプラスチック製品が世間に出ているのを見かけたとき",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "品質･環境ISOを取得しており、高品質な製品を提供しています",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "【試作歓迎】食品容器の金型ならご相談ください",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "設計から、試作品作成、量産対応まで一貫体制でサポートさせて頂きます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、小ロット生産、先行量産にご利用いただいています",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、小ロット生産、先行量産にご利用していただけます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品の短納期提供から金型製作、容器完成まで一気通貫でサポート！他社と圧倒的に差別化できる独自容器の企画開発で売上アップを実現",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期試作： トレンドを逃さないスピーディな試作提供（特に化粧品・パッケージ向け）",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "いたるまで、多様なエンプラ製品を多品種小ロットで供給",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大成は、デザイン・製品設計・試作・金型・製造・組立・検査と、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機器の小型化など、あらゆるニーズに対応する多種少量生産と",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計～加工～組立～試作成形まで社内一貫生産！使用成形機は40トン～200トンクラス",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計～加工～組立～試作成形まで社内一貫生産で、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "少数の製品づくりや試作においても、お客様のお役に立ちたいと願っております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の加工機、技術で試作金型から量産金型、成形加工に至る一貫体制で顧客ニーズに対応",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "複雑な形状や微細な形成にも対設応！クリーンな作業環境により、精密な金型製作を実現",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "技術設備で、高精度な金型製作をスピーディーに行える体制を整えています",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、クリーンな作業環境により、精密な金型製作を実現しています",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■焼入金型（SKD-11相当）",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■異材2色金型",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造、エンプラ成形のスペシャリスト！ニーズにフレキシブルに応えます",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作、成形加工を一貫して行う生産システムを確立して事業を",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "OA機器をはじめ、光学機器等の精密部品から、自動車部品、家庭用品に",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造、エンプラ成形のスペシャリスト！ニーズにフレキシブルに応えます",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作、成形加工を一貫して行う生産システムを確立して事業を",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "OA機器をはじめ、光学機器等の精密部品から、自動車部品、家庭用品に",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "プラ部品事業 ―プラスチック金型・機械部品―",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計から製作、製品の成型、量産まで対応！金型事業部",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "【会社紹介】拡散接合・金型・精密加工・技術開発の総合対応",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "【化粧品業界向け】他社プリフォーム金型の修理・メンテナンス対応",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "【試作歓迎】食品容器の金型ならご相談ください",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造 - メーカー・企業46社の業務用製品ランキング | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "鍛造シミュレーションの歴史から、変形挙動の予測による工程設計支援や金型の応用力予測による寿命改善などを解説",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "変形挙動の予測による工程設計支援や金型の応用力予測による",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "鍛造シミュレーションを活用した冷間鍛造金型の破損予測と寿命向上",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "本資料では、冷間鍛造金型の寿命改善に対するシミュレーションの活用方法について",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "事例を紹介するとともに、超硬合金の疲労破壊モデルに基づいた冷間鍛造金型の",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "小型電子部品、電子機器など、高精度、高品質が要求される金型の設計・製作を行います",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な実績を持つ設計スタッフがその経験をいかして、金型部品の構造はもとより、樹脂選定の提案まで、お客様を満足させる設計を行い、短納期での製造と販売を行います",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形用金型製造や設計支援・加工支援を行なっております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・高耐久性！豊富な経験と蓄積された技術で製造する精密プレス金型",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "名東電産で製造する精密プレス金型は、豊富な経験と蓄積された技術がベースになっており、当社で生産される各種製品にその技術が脈打っています",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型技術の良し悪しが即製品の良し悪し、またコストにも関連してきます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の耐久性も品質とコストに影響をおよぼしますので重要な要素です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の製造するプリント基板用プレス金型、金属材料用順送プレス金型、電気絶縁材料用コンパウンド金型、プラスチックシート打抜用金型など、難易度を要求されるものばかりですが、「品質と耐久性」で高い評価と信頼をいただいております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "コスモ精機では『プラスチック成形用の金型』を製作しております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■熱可塑性プラスチック成型金型 ※当社の製作する金型です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計から、マシニング加工、ワイヤーカット、放電加工、研磨加工まで",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "三輝モールド有限会社より、「プラスチック金型製造」のご案内です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "【OEMサービス】液体シリコンゴム金型製造",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "食品、医療、工業各グレードまたは一般用液体シリコンゴム製品を金型の製造から成形まで生産します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "台湾の製造業が得意してきた高品質を維持し、弊社は最良の金型製造サービスを提供致します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "→金型製作→生産管理、またはリバースエンジニアリング",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "【台湾製造】医療用射出成型品生産及び金型製造",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形材料はRoHS, SGS, FDAなど医療用グレード国際標準に準拠しております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "専門な金型設計・製造チームを持ち、豊富な経験で高品質な製品を提供致します",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造、エンプラ成形のスペシャリスト！顧客ニーズにフレキシブルに応えます",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホクト精工は、エンジエアリングプラスチック製品の専門メーカーとして、金型製作、成形加工を一貫して行う生産システムを確立し、OA機器、光学機器等の精密部品から、自動車部品、家庭用品にいたるまで、多様なエンプラ製品を多品種小ロットで供給しています",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密プラスチック金型設計製作・各種成形加工・製品組立",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の加工機、技術で試作金型から量産金型、成形加工に至る一貫体制で顧客ニーズに対応",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "自社で設計、金型製作、成形加工したプラスチック製品が世間に出ているのを見かけたとき",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "毎回違う金型を製作するので一つの金型が出来上がった時の達成感があります",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "精密プラスチック金型設計製作、各種成形加工",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD・CAMシステムを駆使し、完全図面レスを実現",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、3DCAD・CAMシステムとマシニングセンターを完全リンク",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■3D・CAD・CAM",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "品質つくり込みの思想を取り入れた経済的な水準において、CAD/CAMデータ",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "ベトナム工場（Sanko Mold Vietnam Co., Ltd.）は、主に自動車部品や家電製品向けの金型製造を手掛けており、",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■CAD/CAMシステムの導入で設計の効率化が確立",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■加工機械：3D CAD/CAM、MC、ワイヤーカット、型彫り放電など",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "※詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "■詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "豊富な実績を持つ設計スタッフがその経験をいかして、金型部品の構造はもとより、樹脂選定の提案まで、お客様を満足させる設計を行い、短納期での製造と販売を行います",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "○樹脂選定からコストダウンについての提案まで可能",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "機械・加工技術の進歩と新樹脂の開発により、プラスチックにて",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "→見積もり ＆ 樹脂流動解析モールドフローを 無料提供",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "高度な設計力： 樹脂の流れを最適化し、生産効率を最大化する精密な金型設計",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "「セラミック・カバーCC100」の取扱実績がございます",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "「今まで鉄製であった製品を樹脂に変更したい」などのご相談にもお応えします",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、樹脂金型設計製作及びプラスチック部品製造に特化した会社です",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂射出成形用金型の製造（インサート金型も製作可）",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、樹脂射出成形用金型の製造を行っております",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：プリハードン鋼、焼入鋼、各種鋼材に対応",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■加工内容：樹脂射出成形用金型の製造（インサート金型製作可）",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "■弱電部品 ■スクリュー ■樹脂キャップ ■測定機ケース ■自販機部品 など",
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホクト精工 の 製品 ・サービス一覧｜イプロスものづくり — ホクト精工 の 製品 ・サービス一覧｜イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 株式会社ホクト精工",
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ホクト精工 事業紹介 - イプロス — 株式会社 ホクト精工 事業紹介 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 金型 > プラスチック金型",
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "pass": 3
+   },
+   {
+    "quote": "ホクト精工 | 企業情報 - イプロス ものづくり — ホクト精工 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ホクト精工 （長野県）の 会社概要 ・役員 | Compalyze — 株式会社 ホクト精工 （長野県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/5100001037646",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ホクト精工 企業詳細 - 長野市 - おしごとながの — 株式 会社ホクト精工 企業詳細 - 長野市 - おしごとながの おしごとながの https://oshigoto.nagano.jp > company_information",
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "pass": 3
+   },
+   {
+    "quote": "ホクト精工 - 長野市 - 企業ガイドながの2027 — ホクト精工 - 長野市 - 企業ガイドながの2027 長野労務対策協議会 https://www.nagano-kigyo-guide.gr.jp > company",
+    "url": "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co178/",
+    "pass": 3
+   },
+   {
+    "quote": "ホクト精工 — ホクト精工 ホクト精工 http://www.hokuto-seikou.co.jp",
+    "url": "http://www.hokuto-seikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ホクト精工 | NAGANOものづくり 諏訪圏企業ガイド — 株式会社 ホクト精工 | NAGANOものづくり 諏訪圏企業ガイド NAGANOものづくり諏訪圏ガイド https://suwa.monozukuri.or.jp > detail",
+    "url": "https://suwa.monozukuri.or.jp/detail/01450/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.hokuto-seikou.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2050689/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000246551/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2050689/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5100001037646",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hokto-kinoko.co.jp/lang/en/soudanshitsu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hokutokikaku.co.jp/support.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ホクト精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2050689/category/",
+    "https://mono.ipros.com/product/detail/2000246551/",
+    "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0/",
+    "https://www.nice-o.or.jp/wp-content/uploads/2022/05/2021%E7%89%B9%E8%89%B2%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E4%BF%9D%E6%9C%89%E4%BC%81%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF.pdf",
+    "https://newji.ai/procurement-purchasing/prototyping-ideas-to-reality-low-risk-small-batch-production-guide/",
+    "https://kigyouten.ait.ac.jp/wp-content/themes/ait-ac-kigyouten-theme/dist/pdf/aimeikai_guidebook_2025_002_v2.pdf",
+    "https://www.navit-j.com/service/joseikin-now/download/jigyousaikouchiku05.pdf",
+    "https://www.shibuya-zei.jp/wp-content/uploads/2021/06/53048797759040450f751531c2df27df.pdf",
+    "https://mono.ipros.com/company/detail/2050689/catalog/",
+    "https://www.aperza.com/catalog/page/2727/20003/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ホクト精工 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2050689/",
+    "https://compalyze.co.jp/company/5100001037646",
+    "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co178/",
+    "https://www.hokto-kinoko.co.jp/corporate/kigyou/gaiyou/",
+    "https://www.aperza.com/aboutus/page/2727/",
+    "https://mono.ipros.com/product/detail/2000246551/",
+    "https://corp.wiki.fc2.com/m/wiki/%E3%83%9B%E3%82%AF%E3%83%88%E7%B2%BE%E5%B7%A5",
+    "https://salesnow.jp/db/companies/jcbtpf333xymwj3a",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2028/company/co184/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "ホクト精工 お問い合わせ メール",
+   "results": [
+    "http://www.hokuto-seikou.co.jp/",
+    "https://www.hokto-kinoko.co.jp/lang/en/soudanshitsu/",
+    "http://www.hokutokikaku.co.jp/support.php",
+    "https://www.hokto-kinoko.co.jp/lang/en/soudanshitsu/thanks/",
+    "https://suwa.monozukuri.or.jp/detail/01450/",
+    "https://www.nagano-kigyo-guide.gr.jp/kigyo-guide2027/company/co178/",
+    "https://compalyze.co.jp/company/5100001037646",
+    "https://oshigoto.nagano.jp/company_summary/company_information/473/",
+    "https://www.hokto-kinoko.co.jp/soudanshitsu/",
+    "https://www.hokuto-lp.com/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ホクト精工",
+   "results": [
+    "https://note.com/kabutabi2000/n/n3a0a51861146?hl=en",
+    "https://note.com/happy_hebe580/n/nd3ff05968f52",
+    "https://note.com/fisco_jp/n/n125f05329600",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/kabu_suki_/n/naa2735c9d947",
+    "https://note.com/happy_hebe580/n/ned0b54827adf",
+    "https://note.com/kuwahara999/n/n3c80d457ba1f",
+    "https://note.com/shinki_ir/n/n572c42a7f3b4",
+    "https://note.com/harapeko_3087/n/n1502f1d26182",
+    "https://note.com/happy_hebe580/n/nf9ec224c80ed"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ホクト精工",
+   "results": [
+    "https://x.com/boaluznagano/status/2071215356920693064",
+    "https://x.com/boaluznagano/status/1990318940367540598",
+    "https://x.com/boaluznagano/status/2067807109413237175",
+    "https://x.com/boaluznagano/status/1990655622640283962",
+    "https://x.com/boaluznagano/status/2057612405253812516",
+    "https://x.com/financial_lens/status/2121386457978007583",
+    "https://x.com/Pelican_Blog/status/2079359048902959602",
+    "https://x.com/abn_tv/all",
+    "https://x.com/Kazzn_blog",
+    "https://x.com/dieci_X10/status/2120785441800810500"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com ホクト精工",
+   "results": [
+    "https://jp.linkedin.com/company/%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/tatsuro-fujita-78831645",
+    "https://www.linkedin.com/pub/dir/+/Toyozawa",
+    "https://www.linkedin.com/pub/dir/%E3%81%91%E3%82%93%E3%81%84%E3%81%A1/%E9%88%B4%E6%9C%A8",
+    "https://jp.linkedin.com/in/masamichi-suda-20165a42",
+    "https://jp.linkedin.com/in/arata-jingu/ja",
+    "https://jp.linkedin.com/directory/companies/h",
+    "https://jp.linkedin.com/in/%E6%9C%89%E4%BA%AE-%E5%A4%AA%E7%94%B0-9569a6190",
+    "https://jp.linkedin.com/directory/companies/d",
+    "https://jp.linkedin.com/directory/companies/z"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ホクト精工",
+   "results": [
+    "https://www.facebook.com/100054318588608/photos/%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E6%97%A5%E3%81%AF-%E3%81%A9%E3%81%93%E3%81%8B%E5%87%BA%E3%81%8B%E3%81%91%E3%82%8B%E6%89%80%E6%B1%BA%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%99%E3%81%8B%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%E3%82%AA%E3%83%96%E3%83%9B%E3%82%AF%E3%83%88%E3%81%AF-%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%B8%82%E5%9C%9F%E5%B8%AB%E3%81%AB%E3%81%82%E3%82%8B100%E6%BA%80%E3%83%9C%E3%83%AB%E3%83%88%E7%A6%8F%E7%9F%A5%E5%B1%B1%E3%81%A7%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%99-13%E6%99%82%E3%81%A815%E6%99%82%E3%81%AE%E4%BA%8C%E5%9B%9E%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E5%86%B7%E3%82%84%E3%81%8B/785144551586777/",
+    "https://www.facebook.com/184523271648911/",
+    "https://www.facebook.com/100054318588608/photos/%E5%85%88%E3%81%BB%E3%81%A9100%E6%BA%80%E3%83%9C%E3%83%AB%E3%83%88%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%BA%97%E3%81%95%E3%82%93%E3%81%A7%E3%82%B7%E3%83%A7%E3%83%BC%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%83%93%E3%83%87%E3%82%AA%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%A7%E6%92%AE%E5%BD%B1%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%8C%E6%97%A9%E9%80%9F%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AC%E3%82%A4%E3%81%AB%E7%B7%A8%E9%9B%86%E3%81%97%E3%81%A6%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%95%E3%81%99%E3%81%8C%E6%97%A9%E3%81%84-%E3%81%9D%E3%81%97%E3%81%A6%E3%81%9D%E3%82%8C%E3%82%92%E5%B1%95/787432121358020/?locale=zh_CN",
+    "https://www.facebook.com/boaluznagano/posts/2025%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%83%A6%E3%83%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E7%99%BA%E8%A1%A8%E3%81%A8%E3%83%A6%E3%83%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%83%9C%E3%82%A2%E3%83%AB%E3%83%BC%E3%82%B9%E9%95%B7%E9%87%8E%E3%81%AF2025%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%82%82athleta%E3%83%BC%E3%82%A2%E3%82%B9%E3%83%AC%E3%82%BF%E3%83%BC%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E3%83%A6%E3%83%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A8%E3%83%88%E3%83%AC/1014812830631366/",
+    "https://www.facebook.com/p/%E5%85%AB%E3%83%B6%E5%B2%B3%E3%82%BC%E3%83%B3%E3%83%9E%E3%82%A4%E5%B1%8B-100054416743311/",
+    "https://www.facebook.com/takao.amano.98/",
+    "https://www.facebook.com/boaluznagano/videos/1123%E6%97%A5-%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%AF%E3%83%A9%E3%83%96%E5%88%9D%EF%B8%8F%E6%9D%A5%E5%A0%B4%E8%80%85-%E5%85%88%E7%9D%803000%E5%90%8D%E6%A7%98%E3%81%AB%E3%83%99%E3%83%BC%E3%82%B9%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%84%E3%82%92%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88-2025%E5%B9%B411%E6%9C%8823%E6%97%A5%E6%97%A51400-kickoff-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%AA%E3%83%B3%E3%82%B0%E9%95%B7%E9%87%8E/700559686038478/",
+    "https://www.facebook.com/boaluznagano/posts/-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E6%B3%95%E8%A2%AB-3000%E5%90%8D%E6%A7%98%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88-6%E6%9C%8828%E6%97%A5%E6%97%A5%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%AA%E3%83%B3%E3%82%B0%E9%96%8B%E5%B9%95%E6%88%A6%E3%81%AB%E3%81%A6%E6%9D%A5%E5%A0%B4%E8%80%85%E5%85%88%E7%9D%803000%E5%90%8D%E6%A7%98%E3%81%B8%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E6%B3%95%E8%A2%AB%E3%82%92%E7%84%A1%E6%96%99%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%81%93%E3%81%93%E3%81%A7%E3%81%97%E3%81%8B%E6%89%8B%E3%81%AB%E5%85%A5%E3%82%89%E3%81%AA%E3%81%84%E9%99%90%E5%AE%9A%E3%83%87/1331757432270236/",
+    "https://www.facebook.com/Igarashidesignstudio/",
+    "https://www.facebook.com/株式会社ホクト精工-511474018984162/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ホクト精工 note 社長",
+   "results": [
+    "https://www.nikkan.co.jp/articles/view/562949",
+    "https://kanagata-shimbun.com/170602ganbarekanagata-hokutoseikou/",
+    "https://cnavi.g-search.or.jp/detail/5100001037646.html",
+    "https://note.com/kaneiri14/n/n0f67e02f4732",
+    "https://corp.wiki.fc2.com/m/wiki/%E3%83%9B%E3%82%AF%E3%83%88%E7%B2%BE%E5%B7%A5",
+    "https://www.hokto-kinoko.co.jp/corporate/kigyou/goaisatsu/",
+    "https://note.com/factoryscientist/n/nf2d2848592c8",
+    "https://www.hokto-kinoko.co.jp/employ/job/start.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://nagano-pma.jp/会員名簿【正会員】㈱ホクト精工"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ホクト精工 X 投稿",
+   "results": [
+    "https://x.com/hokto_official",
+    "http://www.hokuto-seikou.co.jp/",
+    "https://www.hokto-kinoko.co.jp/corporate/ir/news/",
+    "https://x.com/hokto_official/highlights",
+    "https://www.hokto-kinoko.co.jp/corporate/kigyou/jigyousyo/",
+    "https://www.hokto-kinoko.co.jp/corporate/kigyou/message/",
+    "https://www.hokto-kinoko.co.jp/anshinhinshitsu/syouhichiseisan/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

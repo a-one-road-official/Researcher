@@ -1,0 +1,952 @@
+{
+ "name": "株式会社小千谷精工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T20:31:07.097404+00:00",
+ "official_url": "http://www.ojiya-seiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722 新潟県小千谷市川井575-1 TEL：(0258)89-4313 FAX：(0258)89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒949-8722　新潟県小千谷市川井575-1 Tel : 0258-89-4313 Fax: 0258-89-4314",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL：(0258)89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL：(0258)89-3911 FAX：(0258)89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 新潟県小千谷市山谷96-6 小千谷第一工業団地内 TEL：(0258)94-4718 FAX：(0258)94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒150-0044 東京都渋谷区円山町5番5号 Navi渋谷Ⅴ 3階 TEL:090-1439-1455",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第一工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3938",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   },
+   {
+    "label": "内ヶ巻第二工場",
+    "value": "〒949-8722 新潟県小千谷市川井3045-1 TEL:0258-89-3911 FAX:0258-89-3961",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   },
+   {
+    "label": "山谷工場",
+    "value": "〒947-0043 小千谷市大字山谷字新保96-6 TEL:0258-94-4718 FAX:0258-94-4719",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プレス加工 NC板金加工 レーザー加工 スクリーン印刷 パッド印刷 各種組立 シートプレス 金型製作 液晶モジュール検査 溶接加工",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "プレス加工・金型",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "福原　秀治",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "52名",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "株式会社東芝 東芝ディーエムエス株式会社 株式会社ソード エヌエスアドバンテック株式会社 宮本警報器株式会社 SMC株式会社 鶴崎海陸運輸株式会社 原田工業株式会社 株式会社アイオイ・システム 他 ［順不同］",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "高品質・高精度を誇る当社の製品は、自動車から産業機器、各種電化製品にいたるまで、あらゆる分野で活躍しています",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の識別を明確にし、工程内検査を行い、製品品質を維持し保証します",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "満足いただける品質の製品をお客様にお届けいたします",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は新潟県を拠点とし、自動車・産業機器・電化製品向けの精密部品を試作品から量産までリアルタイム対応するメーカーです",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (64)",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・高精度を誇る当社の製品は、自動車から",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   },
+   {
+    "quote": "各種電化製品に至るまで、あらゆる分野で活躍しています",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密な技術で、試作品から量産までリアルタイムに対応いたします",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット生産から量産まで素早い対応を実現します",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に頂いた図面、三次元・二次元データを展開し試作品を作ります",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "合格した試作品は各部門の連携で量産されます",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なプレス量産加工に限らず、小ロット生産、金型化検討段階の試作、プレスから脱脂、梱包、物流までの一貫対応による低コスト化が可能ですので、まずはお気軽にご相談ください",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "quote": "図面あるいは電子メールに添付された三次元・二次元データより展開し、各種工作機械を駆使して試作品・量産品を作ります",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、量産など素早い対応に努めます",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "25ｔ〜150ｔのプレス機を駆使し、多品種小ロットでの量産に素早く対応いたします",
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は新潟県を拠点とし、自動車・産業機器・電化製品向けの精密部品を試作品から量産までリアルタイム対応するメーカーです",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工（25トン～150トン）、NC板金加工、スクリーン印刷、シートプレス、各種組立などの工程を自社で一貫して手がけ、多品種小ロットから大量生産まで対応",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "精密な技術で、一つ一つの部品を試作品から量産まで、リアルタイムで",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "高品質・高精度を誇る当社の製品は、自動車から産業機器、各種電化製品にいたるまで、あらゆる分野で活躍しています",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 小千谷精工は、金属プレス加工および通信機器、自動車関連等の部品組立の製造拠点として、品質の提供により豊かな価値を創造し、「社会地球環境保全」への貢献を目指します",
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 小千谷精工は、金属プレス加工および通信機器、自動車関連等の部品組立の製造拠点として、",
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工・金型/事業概要/株式会社小千谷精工｜各種精密部品",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社創業以来、自動車、通信機器、家電など幅広い業界の協力工場として歩んできました",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業時から培った技術、ノウハウを活かしながら、金属プレス金型の設計・製作、金属プレス部品の製造を行っています",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なプレス量産加工に限らず、小ロット生産、金型化検討段階の試作、プレスから脱脂、梱包、物流までの一貫対応による低コスト化が可能ですので、まずはお気軽にご相談ください",
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は新潟県を拠点とし、自動車・産業機器・電化製品向けの精密部品を試作品から量産までリアルタイム対応するメーカーです",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "事業所として本社・複数工場（本社工場・内ヶ巻第一・第二・山谷工場）を持ち、各種機器の文字板プレスや自動車用メーター・リモコン等のスクリーン・パッド印刷、組立まで実績あり",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたり自動車関連機器や通信機器部品で信頼を得ています",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・高精度を誇る当社の製品は、自動車から",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "図面あるいは電子メールに添付された三次元・二次元データより展開し、各種工作機械を駆使して試作品・量産品を作ります",
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、図面のメールやFAXだけでもお見積りさせていただきます",
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "お気軽にお問い合わせ、ご相談ください",
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D CAD・CAM",
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "各種ASSY製作のための樹脂成型品、文字板のビス止め、パッキン貼りなどの組立作業やくもり止め加工も行っています",
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "生産体制Pproduction - 株式会社小千谷精工 — 生産体制Pproduction - 株式会社小千谷精工 株式会社小千谷精工 https://www.ojiya-seiko.co.jp > production",
+    "url": "https://www.ojiya-seiko.co.jp/production/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 小千谷精工 | 公益財団法人にいがた産業創造機構 ... — 株式会社 小千谷精工 | 公益財団法人にいがた産業創造機構 ... 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > ... > 製缶・板金・溶接",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工・金型Press / Mold making - 株式会社小千谷精工 — プレス加工・金型Press / Mold making - 株式会社小千谷精工 株式会社小千谷精工 https://www.ojiya-seiko.co.jp > business > press",
+    "url": "https://www.ojiya-seiko.co.jp/business/press.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 小千谷精工 の 会社概要 ・製品情報 - Metoree — 株式会社 小千谷精工 の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46182/",
+    "pass": 3
+   },
+   {
+    "quote": "小千谷精工 | 企業 情報 | イプロスものづくり — 小千谷精工 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 /株式会社 小千谷精工 ｜各種精密部品 — 会社概要 /株式会社 小千谷精工 ｜各種精密部品 株式会社小千谷精工 https://www.ojiya-seiko.co.jp > company",
+    "url": "https://www.ojiya-seiko.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社小千谷精工 の求人 情報 - 新潟転職Komachi — 株式 会社小千谷精工 の求人 情報 - 新潟転職Komachi 新潟転職Komachi https://niigata-oshigoto.com > detail",
+    "url": "https://niigata-oshigoto.com/c/detail/4048",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ Contact us - 株式会社小千谷精工 — お問い合わせ Contact us - 株式会社小千谷精工 株式会社小千谷精工 https://www.ojiya-seiko.co.jp > contact",
+    "url": "https://www.ojiya-seiko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 小千谷精工 の会社概要・製品情報 - Metoree — 株式会社 小千谷精工 の会社概要・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46182/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ojiya-seiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/business/press.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/business/nc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/business/screen.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/business/sheetpress.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/business/assy.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/tit_production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/production/flow01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/production/flow02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/production/flow03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/production/flow04.jpg?2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/production/flow05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.ojiya-seiko.co.jp/img/imgbtn_production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46182/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2077109/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46182/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "小千谷精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ojiya-seiko.co.jp/production/",
+    "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.niigata-kigyo-navi.jp/search/company/964",
+    "https://jp.arrk.com/service/lvp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "小千谷精工 会社概要 事業内容",
+   "results": [
+    "https://www.ojiya-seiko.co.jp/business/press.html",
+    "https://metoree.com/companies/46182/",
+    "https://mono.ipros.com/company/detail/2077109/",
+    "https://www.ojiya-seiko.co.jp/company/",
+    "https://niigata-oshigoto.com/c/detail/4048",
+    "https://compalyze.co.jp/company/7110001025334",
+    "https://www.niigata-kigyo-navi.jp/search/company/964",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=7110001025334&industry_classification_middle_number=24&industry_classification_minor_number=&industry_classification_sub_number=",
+    "https://www.yukiwa.co.jp/company/company.php",
+    "https://www.ojiya-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "小千谷精工 お問い合わせ メール",
+   "results": [
+    "https://www.ojiya-seiko.co.jp/contact/",
+    "https://pr.mono.ipros.com/nico/product/detail/2001546539/",
+    "https://metoree.com/companies/46182/",
+    "https://www.city.ojiya.niigata.jp/form/detail.php?sec_sec1=2",
+    "https://www.yukiwa.co.jp/company/office.php",
+    "https://www.ojiya-seiko.co.jp/business/press.html",
+    "https://www.niigata-kigyo-navi.jp/search/company/964",
+    "https://niigata-oshigoto.com/c/detail/4048",
+    "https://compalyze.co.jp/company/7110001025334",
+    "https://www.ojiya-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 小千谷精工",
+   "results": [
+    "https://note.com/scoa/n/n1a0078a442bc",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:x.com 小千谷精工",
+   "results": [
+    "https://x.com/arihasegawa/status/2087049147060978137",
+    "https://x.com/nabb_rabbits/status/1959892043121283160",
+    "https://x.com/HexagonScrew/status/1861519360357249174",
+    "https://x.com/uchigamaki_iono",
+    "https://x.com/nabb_rabbits/status/2089536104978584039",
+    "https://x.com/katare_niigata",
+    "https://x.com/sirayuki_mei/all"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 小千谷精工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 小千谷精工",
+   "results": [
+    "https://www.facebook.com/abekoseika/posts/%E6%96%B0%E6%BD%9F%E3%81%86%E3%81%A9%E3%82%93-%E3%81%9F%E3%81%AD%E3%82%84%E9%98%BF%E9%83%A8%E5%B9%B8%E8%A3%BD%E8%8F%93%E3%81%8C%E3%81%86%E3%81%A9%E3%82%93%E5%BA%97%E3%82%92%E9%96%8B%E3%81%8D%E3%81%BE%E3%81%99%E6%96%B0%E6%BD%9F%E7%9C%8C%E7%94%A3%E7%B1%B3%E7%B2%89%E3%82%92100%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E7%B1%B3%E7%B2%89%E9%BA%BA%E5%B0%82%E9%96%80%E5%BA%97%E3%81%A7%E3%81%99%E7%8B%AC%E8%87%AA%E8%A3%BD%E6%B3%95%E3%81%AE%E9%BA%BA%E3%81%AF%E3%81%A4%E3%82%8B%E3%81%A4%E3%82%8B%E3%82%82%E3%81%A1%E3%82%82%E3%81%A1%E3%81%AE%E9%A3%9F%E6%84%9F%E6%9C%AC%E6%97%A5%E3%81%AF%E7%A4%BE%E5%93%A1%E3%81%8C%E3%81%8A%E5%AE%A2%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%AE%E7%B7%B4%E7%BF%92%E6%97%A5/4636851496436680/?locale=ms_MY",
+    "https://www.facebook.com/ojiya.tetuden/",
+    "https://www.facebook.com/tetuden.mokuyoukai/",
+    "https://www.facebook.com/tetuden.mokuyoukai/posts/%E5%B0%8F%E5%8D%83%E8%B0%B7%E9%89%84%E5%B7%A5%E9%9B%BB%E5%AD%90%E6%9C%A8%E6%9B%9C%E4%BC%9A%E7%95%AA%E5%A4%96%E7%B7%A8-%E5%B0%8F%E5%8D%83%E8%B0%B7%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80%E3%81%AB%E5%9C%A8%E7%B1%8D%E3%81%978%E5%B9%B4%E9%96%93%E3%81%AB%E6%B8%A1%E3%82%8A%E5%B0%8F%E5%8D%83%E8%B0%B7%E9%89%84%E5%B7%A5%E9%9B%BB%E5%AD%90%E3%81%AE%E6%8B%85%E5%BD%93%E4%BA%8B%E5%8B%99%E5%B1%80%E3%81%A8%E3%81%97%E3%81%A6%E3%81%94%E5%B0%BD%E5%8A%9B%E9%A0%82%E3%81%84%E3%81%9F%E6%A1%9C%E4%BA%95%E8%B2%B4%E5%B0%86%E3%81%95%E3%82%93%E3%81%8C%E3%81%93%E3%81%AE%E5%BA%A6%E3%81%94%E5%8D%92%E6%A5%AD%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%81%A7%E9%80%81%E5%88%A5%E4%BC%9A%E5%A3%AE%E8%A1%8C%E4%BC%9A%E3%82%92%E8%A8%AD/2056545541325190/",
+    "https://www.facebook.com/tetuden.mokuyoukai/photos/2071150346531376/",
+    "https://www.facebook.com/61594673925099/posts/%E3%83%9C%E3%82%A4%E3%83%A9%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8B%E3%81%8B%E3%82%89%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A0%E3%81%A8%E6%80%9D%E3%82%8F%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%A0%E3%81%93%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AF%E8%87%AA%E5%88%86%E3%81%9F%E3%81%A1%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E9%89%84%E3%82%92%E5%88%87%E3%82%8A%E3%82%BF%E3%83%B3%E3%82%AF%E3%82%92%E7%B5%84%E3%81%BF%E5%9F%BA%E6%9D%BF%E3%81%AE%E7%B7%9A%E3%82%921%E6%9C%AC%E3%81%9A%E3%81%A4%E5%B7%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%8F%E7%9B%A4%E3%81%AE%E4%B8%AD%E3%81%AF%E8%89%B2%E3%81%A7%E5%BD%B9%E5%89%B2%E3%81%8C%E5%88%86%E3%81%8B%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E6%9C%80/122124720705489130/",
+    "https://www.facebook.com/koshino.jamikaki.bon.odori/posts/%E7%A5%AD%E3%82%8A%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A83%E6%97%A5%E3%81%8A%E5%A4%A9%E6%B0%97%E3%81%8C%E9%9B%A8%E4%BA%88%E5%A0%B1%E3%81%A7%E3%81%99%E3%81%8C%E5%BD%93%E6%97%A5%E3%81%AF%E9%9B%A8%E5%A4%A9%E6%B1%BA%E8%A1%8C%E8%8D%92%E5%A4%A9%E4%B8%AD%E6%AD%A2%E3%81%A8%E3%81%97%E3%81%BE%E3%81%99%E4%BB%8A%E6%97%A5%E3%81%AF%E6%BA%80%E6%9C%88%E6%BA%80%E6%9C%88%E3%81%AB%E6%99%B4%E3%82%8C%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%82%88%E3%81%86%E3%81%8B%E3%81%AA%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%82%82%E5%BD%93%E6%97%A5%E6%99%B4%E3%82%8C%E3%82%8B%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%92%E7%89%87%E8%B2%9D%E3%81%AE%E3%82%AA%E3%83%8E%E3%83%85%E3%82%AB%E7%B2%BE%E5%B7%A5%E3%81%95%E3%81%BE%E3%81%A8%E3%81%A0/131583849583410/",
+    "https://www.facebook.com/gallery.iriya/photos/%E5%92%8C%E7%94%B0%E3%82%84%E3%82%88%E3%81%84-%E5%B1%B1%E5%B4%8E%E5%92%8C%E5%AD%90%E5%B1%95-2017-%E5%B9%B45%E6%9C%888%E6%97%A5%E3%81%8B%E3%82%895%E6%9C%8820%E6%97%A5%E6%97%A5%E4%BC%91-11%E6%99%8230%E5%88%8619%E6%99%8230%E5%88%86%E6%9C%80%E7%B5%82%E6%97%A516%E6%99%82-%E3%83%AC%E3%82%BB%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-5%E6%9C%8812%E6%97%A5-17%E6%99%82-%E5%92%8C%E7%94%B0%E3%82%84%E3%82%88%E3%81%84%E6%B0%8F%E3%81%AF%E9%95%B7%E5%B9%B4%E3%82%A4%E3%83%B3%E3%83%80/1259610194157270/",
+    "https://www.facebook.com/tennis.no.mikata/posts/-10%E6%9C%8825%E6%97%A5%E6%97%A5%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%AB%E4%BD%93%E9%A8%93%E4%BC%9A%E9%96%8B%E5%82%AC%E6%A8%AA%E9%A0%88%E8%B3%80%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%BC%E5%85%AC%E5%9C%92%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%9D%E3%81%A0%E3%81%A1%E3%81%AE%E3%81%9F%E3%81%AD%E3%81%AB%E8%91%89%E5%B1%B1%E3%83%86%E3%83%8B%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%96%E3%81%8C%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%99%E4%BB%8A%E5%9B%9E%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E4%BB%8A%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%94%E3%83%83%E3%82%AF%E3%83%AB%E3%83%9C/28440545348950226/",
+    "https://www.facebook.com/61594673925099/videos/%E3%83%9C%E3%82%A4%E3%83%A9%E3%81%AF%E3%81%A9%E3%81%93%E3%81%8B%E3%81%8B%E3%82%89%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A0%E3%81%A8%E6%80%9D%E3%82%8F%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%A0-%E3%81%93%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AF%E8%87%AA%E5%88%86%E3%81%9F%E3%81%A1%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B-%E9%89%84%E3%82%92%E5%88%87%E3%82%8A%E3%82%BF%E3%83%B3%E3%82%AF%E3%82%92%E7%B5%84%E3%81%BF-%E5%9F%BA%E6%9D%BF%E3%81%AE%E7%B7%9A%E3%82%921%E6%9C%AC%E3%81%9A%E3%81%A4%E5%B7%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%8F-%E7%9B%A4%E3%81%AE%E4%B8%AD%E3%81%AF%E8%89%B2%E3%81%A7%E5%BD%B9%E5%89%B2%E3%81%8C%E5%88%86%E3%81%8B%E3%82%8C/1825150621867339/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "小千谷精工 note 社長",
+   "results": [
+    "https://www.ojiya-seiko.co.jp/company/",
+    "https://www.buffett-code.com/company/6xeeax04nh/",
+    "https://www.ojiya-seiko.co.jp/voice/",
+    "https://note.com/sakai_ojiya/m/m6a0d70cf9aaf",
+    "https://seizougenba.com/node/9431",
+    "https://www.nikkan.co.jp/articles/view/732353",
+    "https://www.yukiwa.co.jp/topics/topics2017.php",
+    "https://note.com/kaneiri14/n/n0f67e02f4732",
+    "https://www.ojiya-seiko.co.jp/",
+    "https://compalyze.co.jp/company/7110001025334"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "小千谷精工 X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=I58jAmBdC7o",
+    "https://x.com/arihasegawa/status/2087049147060978137",
+    "https://www.yukiwa.co.jp/topics/topics.php",
+    "https://www.instagram.com/p/DcKsxPlkoLZ/",
+    "https://www.city.ojiya.niigata.jp/uploaded/attachment/35293.pdf",
+    "https://www.ojiyacci.org/report/report_587.pdf",
+    "https://www.diaseiko.com/",
+    "https://www.instagram.com/reel/DA-kvKpyG5i/?hl=ja",
+    "https://x.com/hashtag/%E5%B0%8F%E5%8D%83%E8%B0%B7",
+    "https://www.instagram.com/reel/DKIrcELOjyJ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部6頁・検索9回）"
+ }
+}

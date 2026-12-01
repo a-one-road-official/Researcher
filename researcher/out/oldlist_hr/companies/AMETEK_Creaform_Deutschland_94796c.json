@@ -1,0 +1,373 @@
+{
+ "name": "AMETEK Creaform Deutschland",
+ "aliases": [],
+ "context": "旧営業リスト｜3D metrology｜未接触",
+ "researched_at": "2026-12-01T21:06:13.303849+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ametek GmbH Div. Creaform Deutschland sucht Sales Demand ... Oct 16, 2026 · Company Description Ametek GmbH Div. Creaform Deutschland is part of a global technology group known for advanced engineering solutions and high-performance products.",
+    "url": "https://de.linkedin.com/jobs/view/sales-demand-specialist-dach-4480352840",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag von AMETEK Deutschland Entdecken Sie, wie die revolutionäre 3D-Scanning-Technologie von Creaform und AMETEK Aerospace & Defense dazu beigetragen hat, den Hypercar von Koenigsegg zu perfektionieren.",
+    "url": "https://www.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AMETEK GmbH – Division Creaform Deutschland - Facebook AMETEK GmbH – Division Creaform Deutschland",
+    "url": "https://www.facebook.com/AMETEK-GmbH-Division-Creaform-Deutschland-1450676731711927/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ametek.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://store.ametek.de/kontaktinformationen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creaform-engineering.com/en/about-us/offices-worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ametek.com/contact-us/global-locations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://store.ametek.de/creaform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creaform3d.com/en/about-us/offices-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ametek.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://creaform3d-ow.stage-cd.ametekweb.com/de/about-us/offices-worldwide",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.environmental-expert.com/companies/creaform-ametek-inc-57457/articles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.ametek.de/creaform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rs.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ametek.co.uk/-/media/project/oneweb/oneweb/ameteknonenglish/our-stories/case-study---creaform-koenigsegg-hypercar.pdf?la=en-gb&revision=bfeed89f-6312-4365-ac5f-ede3cdf3be5f&hash=C9B55AF6A22E3371DBB16AFA8A55EF9B",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ametek.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ametek-germany-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/43050-34",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ametek_gmbh.c2bf54fa6ef4973d89f0c49ee5018b07.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ametek",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/jobs/view/sales-demand-specialist-dach-4480352840",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AMETEK-GmbH-Division-Creaform-Deutschland-1450676731711927/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AMETEK Creaform Deutschland 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AMETEK Creaform Deutschland 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ametek.com/",
+    "https://store.ametek.de/kontaktinformationen/",
+    "https://www.creaform-engineering.com/en/about-us/offices-worldwide/",
+    "https://www.ametek.com/contact-us/global-locations",
+    "https://www.ametek.co.jp/business-directory",
+    "https://store.ametek.de/",
+    "https://www.creaform3d.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland Japan",
+   "results": [
+    "https://store.ametek.de/creaform/",
+    "https://www.creaform3d.com/en/about-us/offices-worldwide",
+    "https://www.ametek.de/",
+    "https://creaform3d-ow.stage-cd.ametekweb.com/de/about-us/offices-worldwide",
+    "https://store.ametek.de/",
+    "https://www.creaform3d.com/ja/about-us/offices-worldwide",
+    "https://www.polyworks.com/ja-jp/organization/creaform-deutschland-gmbh-ametek"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland manufacturing customer case study",
+   "results": [
+    "https://www.environmental-expert.com/companies/creaform-ametek-inc-57457/articles",
+    "https://store.ametek.de/creaform/",
+    "https://rs.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "https://www.ametek.co.uk/-/media/project/oneweb/oneweb/ameteknonenglish/our-stories/case-study---creaform-koenigsegg-hypercar.pdf?la=en-gb&revision=bfeed89f-6312-4365-ac5f-ede3cdf3be5f&hash=C9B55AF6A22E3371DBB16AFA8A55EF9B",
+    "https://www.insvision3d.com/en/news/industry-articles/ametek-creaform/",
+    "https://www.creaform3d.com/",
+    "https://www.creaform3d.com/de"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.ametek.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.teachable.com/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ametek-germany-revenue",
+    "https://pitchbook.com/profiles/company/43050-34",
+    "https://www.dnb.com/business-directory/company-profiles.ametek_gmbh.c2bf54fa6ef4973d89f0c49ee5018b07.html",
+    "https://compworth.com/company/ametek",
+    "https://www.crunchbase.com/organization/creaform",
+    "https://www.wlw.com/en/company/ametek-gmbh-division-creaform-deutschland-1664862",
+    "https://www.creaform3d.com/en/about-us/press-releases/ametek-acquires-creaform"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AMETEK Creaform Deutschland",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/kentabright",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AMETEK Creaform Deutschland",
+   "results": [
+    "https://x.com/AMETEKInc",
+    "https://x.com/Ametek_India",
+    "https://x.com/spencerpratt/status/2118762477060251823",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/MaciejBerek/status/2116319183164117236",
+    "https://x.com/7NewsBrisbane/status/2125844735872967000",
+    "https://x.com/bnicholsonsmith/status/2126701604980301849"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AMETEK Creaform Deutschland",
+   "results": [
+    "https://de.linkedin.com/jobs/view/sales-demand-specialist-dach-4480352840",
+    "https://www.linkedin.com/company/ametek",
+    "https://cf.linkedin.com/company/faro-creaform-ametek",
+    "https://www.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "https://rs.linkedin.com/posts/ametek-germany_creaform-ametek-team-activity-7009645877547913216-vJw1",
+    "https://rs.linkedin.com/posts/ametek-germany_case-study-creaform-koenigsegg-hypercarpdf-activity-7048566236724523009-dwWy",
+    "https://de.linkedin.com/in/otiliaprian"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AMETEK Creaform Deutschland",
+   "results": [
+    "https://www.facebook.com/Creaform.Germany/",
+    "https://www.facebook.com/AMETEK-GmbH-Division-Creaform-Deutschland-1450676731711927/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/farocreaform/",
+    "https://www.facebook.com/Creaform.Germany/posts/3d-scanning-quality-control-and-inspection-is-a-fast-problem-solver-in-foundry-o/567039723826878/",
+    "https://www.facebook.com/Creaform.Germany/posts/creaform-erleichtert-und-bereichert-unsere-forschung-im-bereich-des-stahlbaus-un/1436015550262620/",
+    "https://www.facebook.com/Creaform.Germany/photos/1218398242024353/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland note 社長",
+   "results": [
+    "https://store.ametek.de/creaform/",
+    "https://www.wileyindustrynews.com/en/companies/ametek-gmbh-division-creaform-deutschland",
+    "https://www.creaform3d.com/zh/about-us/offices-worldwide",
+    "https://www.ametek.de/",
+    "https://www.theofficialboard.com/org-chart/creaform",
+    "https://www.euroguss.de/en/exhibitors/ametek-gmbh-division-creaform-2464238",
+    "https://www.creaform3d.com/de"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMETEK Creaform Deutschland X 投稿",
+   "results": [
+    "https://store.ametek.de/creaform/",
+    "https://www.ametek.de/",
+    "https://www.polyworks.com/en-us/organization/creaform-deutschland-gmbh-ametek",
+    "https://www.wileyindustrynews.com/en/companies/ametek-gmbh-division-creaform-deutschland",
+    "https://store.ametek.de/go-scan3d/",
+    "https://www.creaform3d.com/de",
+    "https://www.creaform3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）"
+ }
+}
