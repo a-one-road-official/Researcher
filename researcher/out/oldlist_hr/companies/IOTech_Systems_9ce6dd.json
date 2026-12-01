@@ -1,0 +1,1455 @@
+{
+ "name": "IOTech Systems",
+ "aliases": [],
+ "context": "旧営業リスト｜製造データ基盤｜AI送信済み",
+ "researched_at": "2026-12-01T19:24:18.557234+00:00",
+ "official_url": "https://iotechsys.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$105,000",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "The Catalyst, 3 Science Square, Newcastle Helix, NEWCASTLE UPON TYNE, Tyne & Wear NE4 5TG, GB",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "EdgeX Latest Product Release",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open, vendor-neutral software to connect industrial systems, prepare data for AI, and manage edge deployments at scale.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial devices generate vast amounts of data that can be too costly or slow to process entirely in the cloud.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Private and sensitive operational data needs to stay local so it can be processed and analyzed without leaving the site.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial deployments combine devices, protocols, hardware, and software that must work together to deliver reliable data.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect OT devices, sensors, and protocols to acquire real-time data across your industrial operations.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI isn’t just for production operation – it’s also transforming how edge syste",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ms are onboarded, provisioned and maintained.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "our API-First approach, rich metadata, and modular microservices, IOTech software offers a comprehensive foundation for AI-based workflows that amplify your workforce.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically label device points using ontologies like Project Haystack, dramatically reducing commissioning time across buildings, HVAC and industrial systems.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform enables AI assistants to automate tedious tasks such as onboarding IOT devices, diagnosing issues, visualizing operations, and more.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Request an invite for a private preview of IOTech’s AI-features:",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect industrial devices and protocols across diverse operational environments.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify data across building systems to support AI, improve visibility, and optimize operations.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock machine data for real-time insights, predictive maintenance, and smarter production.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EdgeX Latest Product Release",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech is proud to partner with industry's leading technology providers to deliver a broad set of IoT hardware and software solutions that have been optimized for edge systems using our software products.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech’s partners include industrial solution providers, hardware vendors, cloud and mobile service providers and system integrators who are the supply chains to multiple vertical IoT market domains.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Solution Providers",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "EdgeX Latest Product Release",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate machines and industrial systems to improve productivity, visibility and manufacturing performance.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "EdgeX Latest Product Release",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect, contextualize and operationalize industrial data to optimize production, improve efficiency and accelerate AI-driven manufacturing.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial data is spread across machines, systems and applications",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Normalize data across protocols",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process data locally for real-time decisions",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Maintenance",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect manufacturing issues early and improve product quality.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Optimization",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Track, analyze, and optimize energy usage across all production lines.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare clean, contextualized data for industrial AI.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide low-latency access to manufacturing information",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech’s Edge Management providesprovides centralized lifecycle management for industrial edge infrastructure, enabling secure deployment, monitoring, and updates at scale.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardize deployments across production lines and facilities",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to our team about how IOTech helps manufacturers unify operational data, enable real-time intelligence and prepare for industrial AI.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "EdgeX Latest Product Release",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s leading industrial edge providers and users, IOTech Edge Central makes industrial data easily accessible and ready for use by edge AI systems.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge Central is the most comprehensive software solution for the edge and includes device connectivity, data processing, and edge management. Our modular and flexible open edge computing platform greatly reduces the time-to-value for edge deployments and protect software investment beyond the hardware lifecycle.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech’s open edge software platform and management solution shields developers and users from the complexities of the edge. We provide a software foundation that delivers maximum choice, flexibility, and accelerated adoption of your edge solutions.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "To maximize user choice all IOTech’s edge products are ‘open’, which at a minimum, means our edge software solutions are silicon, hardware, operating system, software application and Cloud agnostic. We also have wherever possible adopted open standards for example standard APIs that enable “plug and play” of any software and AI application at the edge.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The edge is where the IT computer meets the OT ‘thing’ and there is a multitude of Southbound ‘connectivity’ protocols which work at or close to real-time. IOTech connectivity is a configuration versus a programming task and we also provide as standard data cleaning capability as part of the connector!",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech Edge Central is an open edge data platform that covers the full spectrum of ‘soft’ and ‘hard’ real-time needs. We provide access to “real-time” data e.g., millisecond or even microsecond response times, and in the case of hard real-time, a guaranteed predictable response.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge systems can be both very large-scale and highly distributed. This makes their smooth management both critical and difficult. While today’s enterprise management and deployment systems work very well in Enterprise / Cloud environments, they are not well-suited to edge deployments.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "provides application-agnostic node and application management at the Edge.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "There is a wide variety of commoditised hardware available to run time-critical edge applications and AI, from industrial server-class platforms, edge gateways, programmable controllers and at the ‘far edge’ highly memory-constrained microcontrollers. IOTech has a software solution for all of these.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech supports LF Edge, the premier open-source ecosystem for the edge; LF edge’s leading project is EdgeX foundry – a vendor-neutral open software platform that provides a common framework for industrial IoT edge computing. Learn more about EdgeX and IOTech’s leadership in the development of the leading open edge data platform on our",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "OPEN INDUSTRIAL EDGE SOFTWARE",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open, vendor-neutral software to connect industrial systems, prepare data for AI, and manage edge deployments at scale.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial devices generate vast amounts of data that can be too costly or slow to process entirely in the cloud.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial operations need ultra-low latency decisions to respond to changing conditions and take immediate local action.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial deployments combine devices, protocols, hardware, and software that must work together to deliver reliable data.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech addresses these challenges with an open edge data platform that brings cloud-like simplicity to industrial environments.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Industrial Data to Intelligent Decisions",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect OT devices, sensors, and protocols to acquire real-time data across your industrial operations.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically label device points using ontologies like Project Haystack, dramatically reducing commissioning time across buildings, HVAC and industrial systems.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-Grade Connectivity",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect industrial devices and protocols across diverse operational environments.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Manufacturing",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our software, access technical resources, or speak with our experts about your industrial edge requirements.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech’s partners include industrial solution providers, hardware vendors, cloud and mobile service providers and system integrators who are the supply chains to multiple vertical IoT market domains.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Solution Providers",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Edge Software Solutions | IOTech Systems",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Solutions Built for the Intelligent Edge",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how IOTech helps organisations build AI-ready industrial operations with secure edge connectivity and trusted operational data.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate secure industrial operations with IOTech’s AI-Ready Manufacturing Platform.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate machines and industrial systems to improve productivity, visibility and manufacturing performance.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time factory intelligence",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Solutions | IOTech Systems, IIoT Edge Software",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Powering Industrial Intelligence",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect, contextualize and operationalize industrial data to optimize production, improve efficiency and accelerate AI-driven manufacturing.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Starts with Industrial Data",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing AI is only as effective as the data behind it.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech connects, contextualizes and operationalizes industrial data to create a foundation for intelligent manufacturing.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Challenges of Modern Manufacturing",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial data is spread across machines, systems and applications",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring Factory Data Together at the Edge",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The IOTech Edge Platform connects any industrial source, normalizes data and delivers it where you need it—securely and reliably.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect manufacturing issues early and improve product quality.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase overall plant throughput and reduce daily operational costs.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Track, analyze, and optimize energy usage across all production lines.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver real-time operational insights into every industrial asset.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare clean, contextualized data for industrial AI.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One Intelligent Edge Layer for Modern Manufacturing",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "King Steel uses the IOTech Edge Platform to connect industrial systems, standardize operational data, and create the trusted foundation required for real-time operations and industrial AI.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect Modbus, Siemens S7, and other industrial systems through a single edge platform",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform raw machine signals into trusted manufacturing information",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Factory Intelligence",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly connect Modbus, Siemens S7, and industrial systems",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide low-latency access to manufacturing information",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage Industrial Edge Infrastructure at Scale",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "As manufacturers deploy more connected systems, managing edge applications across multiple sites becomes increasingly complex.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech’s Edge Management providesprovides centralized lifecycle management for industrial edge infrastructure, enabling secure deployment, monitoring, and updates at scale.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech Edge Central is an open edge data platform that makes industrial data easily accessible and ready for edge AI",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech solves industrial edge complexity to power edge AI.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s leading industrial edge providers and users, IOTech Edge Central makes industrial data easily accessible and ready for use by edge AI systems.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "There is a wide variety of commoditised hardware available to run time-critical edge applications and AI, from industrial server-class platforms, edge gateways, programmable controllers and at the ‘far edge’ highly memory-constrained microcontrollers. IOTech has a software solution for all of these.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech supports LF Edge, the premier open-source ecosystem for the edge; LF edge’s leading project is EdgeX foundry – a vendor-neutral open software platform that provides a common framework for industrial IoT edge computing. Learn more about EdgeX and IOTech’s leadership in the development of the leading open edge data platform on our",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing / Industry 4.0",
+    "url": "https://iotechsys.com/industrial-solutions/building-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "As DER deployments scale, operators face growing challenges in integration, data management, real-time control, and security.",
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "pass": 1
+   },
+   {
+    "quote": "DERs generate continuous telemetry and events that are costly to centralize in the cloud. Operators need real-time insight and action at the edge.",
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The edge is where the IT computer meets the OT ‘thing’ and there is a multitude of Southbound ‘connectivity’ protocols which work at or close to real-time. IOTech connectivity is a configuration versus a programming task and we also provide as standard data cleaning capability as part of the connector!",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech helps companies become more efficient, reduce costs and generate more revenue opportunities, across several markets",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized as a leader in Edge Computing, IOTech is continually growing and evolving as a business. Our success is not only built upon the quality and performance of our products but also on the hard work and talent of our employees.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech encourages employees to continuously learn new skills and technologies through professional development opportunities, training, and participation in industry events. We have created an open and collaborative environment where abilities can be developed and our employee’s career ambitions fulfilled.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We work in a fast-paced environment that offers employees the opportunity to make a difference and operate as a member of a truly dynamic team. We also believe that a balance of work and family life is integral to a long and successful career with IOTech.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "A career with IOTech offers an unrivalled opportunity to be at the forefront of software product innovation covering a broad technology spectrum; you will also be a part of a truly world-class team at the forefront of Edge Computing.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/industrial-solutions/building-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/building-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/meet-the-team/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/meet-the-team/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/company/updates/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/company/updates/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/products/edge-manager/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/products/edge-manager/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://iotechsys.com/tag/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://iotechsys.com/tag/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "IOT ech Systems © 2025. All products and company names listed are trademarks or trade names of their respective companies.",
+    "url": "https://iotechsys.com/wp-content/uploads/iotech-shift-case-study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "industrial systems data acquisition, local Al, and business outcomes",
+    "url": "https://iotechsys.com/wp-content/uploads/Manufacturing-Small-Diagram-768x384.png",
+    "pass": 2
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems Revenue",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At IOTech Systems",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of IOTech Systems?",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does IOTech Systems have?",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/iotech-systems/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/iotech-systems/financials",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Contact IOTech to find out more about how to become a partner.",
+    "url": "https://iotechsys.com/company/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower OEMs, system integrators, and enterprise teams by securely isolating multiple independent tenants from a single controller.",
+    "url": "https://iotechsys.com/products/edge-manager/",
+    "pass": 1
+   },
+   {
+    "quote": "IOTech develops market leading ‘open’ edge computing and management software products for the edge infrastructure market. Their software products are embedded into the edge solution offerings of major OEMs, ISVs and Systems Integrators.",
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Edge Central, the industrial-grade version of EdgeX Foundry, is the foundation for Industrial OT solutions adopted by numerous leading Industrial OEMs, ISVs, and SIs across global vertical markets.",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For additional information on IOT ech, contact us at",
+    "url": "https://iotechsys.com/wp-content/uploads/iotech-shift-case-study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IOTech Systems | We Power Edge AI — From troubleshooting to commissioning sites to routine administration, our API-First approach, rich metadata, and modular microservices, IOTech software offers a comprehensive foundation for AI-based workflows that amplify your workforce.",
+    "url": "https://iotechsys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems | Dell Technologies 日本 — Used by the world's leading providers and consumers of industrial edge solutions, IOTech makes industrial data easily accessible, actionable and manageable. Our solution is the most comprehensive foundational software solution for the Edge including connectivity, processing and edge management.",
+    "url": "https://uat.delltechnologies.com/partner/ja-jp/partner/edge-ecosystem/find-a-partner/iotech-systems.htm",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems - LinkedIn 日本 — IOTech Edge Central, based on EdgeX Foundry, is the most comprehensive foundational open edge data platform and includes connectivity, processing, and edge management.",
+    "url": "https://jp.linkedin.com/company/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems | We Power Edge AI — Open, vendor-neutral software to connect industrial systems, prepare data for AI, and manage edge deployments at scale. Industrial devices generate vast amounts of data that can be too costly or slow to process entirely in the cloud.",
+    "url": "https://iotechsys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Company | IOTech Systems, Open Edge Software — Discover IOTech System, the Open Edge Software company. Meet our team, partners, and current and future projects we are involved in. IOTech’s world-class team is empowering businesses to achieve transformational outcomes through the next generation of edge software solutions.",
+    "url": "https://iotechsys.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems | LinkedIn — The Leader in Open Edge Computing | IOTech makes industrial data easily accessible, actionable, and manageable for the world's leading providers and consumers of industrial edge solutions.",
+    "url": "https://jp.linkedin.com/company/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "8 IOTech Systems Customer Reviews & References — Read 8 IOTech Systems reviews and testimonials from customers, explore case studies and customer success stories, and watch customer videos to see why companies chose IOTech Systems as their Industrial IoT Software",
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems | We Power Edge AI — AI isn’t just for production operation – it’s also transforming how edge systems are onboarded, provisioned and maintained. IOTech is pioneering advanced AI tools to create new user interfaces, increase efficiencies, and expose substantial value to the teams that maintain edge devices.",
+    "url": "https://iotechsys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems Revenue, Funding & Valuation - prospeo.io — IOTech Systems has revenue of $5,000,000, estimated valuation of $16,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems 2026 Company Profile: Valuation, Funding ...IOTech Systems Stock Price, Funding, Valuation, Revenue ...IOTech - 2026 Company Profile, Team, Funding, Competitors ...IOTech - 2026 Company Profile, Funding & Investors | The ...IOTech Systems – Strategic Position & Company Metrics – 2026ioTech Revenue, Funding & Valuation — Information on valuation, funding, cap tables, investors, and e",
+    "url": "https://pitchbook.com/profiles/company/229645-81",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems Stock Price, Funding, Valuation, Revenue ... — Aug 29, 2023 · See IOTech Systems funding rounds, investors, investments, exits and more. Evaluate their financials based on IOTech Systems's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/iotech-systems/financials",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech - 2026 Company Profile, Team, Funding, Competitors ...IOTech - 2026 Company Profile, Funding & Investors | The ...IOTech Systems – Strategic Position & Company Metrics – 2026ioTech Revenue, Funding & Valuation — Mar 18, 2026 · IOTech is a series B company based in Newcastle Upon Tyne (United Kingdom), founded in 2010 by Ha Minh and Anna Duong. It operates as a Developer of open edge data pl",
+    "url": "https://tracxn.com/d/companies/iotech/__GszkTy2ZEtFjiRAbkKT74_FQ6B07P72fFIByEFRvMLA",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "IOTech Systems - LinkedIn The Leader in Open Edge Computing | IOTech makes industrial data easily accessible, actionable, and manageable for the world's leading providers and consumers of industrial edge solutions.",
+    "url": "https://www.linkedin.com/company/iotech-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "iotech.systems - LinkedIn iotech.systems | 42 followers on LinkedIn. Crossroads of technology, imagination & common sense | Optimal solution is just a click away.",
+    "url": "https://www.linkedin.com/company/IOTechSystems",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems | LinkedIn The Leader in Open Edge Computing | IOTech makes industrial data easily accessible, actionable, and manageable for the world's leading providers and consumers of industrial edge solutions.",
+    "url": "https://jp.linkedin.com/company/iotech-systems",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookIOTech - FacebookIOTech Systems: Building for the IoT needs of tomorrow, today ...IoTech International | Boynton Beach FL - Facebookiotech - FacebookIO Tech CC | Walvis Bay - FacebookIoTech Solutions | Port Elizabeth SP - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. Sep 9, 2021 · IOTech.",
+    "url": "https://www.facebook.com/IOTechSystems/",
+    "pass": 3
+   },
+   {
+    "quote": "IOTech Systems: Building for the IoT needs of tomorrow, today ... May 1, 2020 · Interested in knowing about what we do at IOTech? Watch our corporate video - visit https://www.iotechsys.com #edgecomputing #edgeX #iotsolutions...",
+    "url": "https://www.facebook.com/watch/?v=270268274369765",
+    "pass": 3
+   },
+   {
+    "quote": "IoTech International | Boynton Beach FL - Facebookiotech - FacebookIO Tech CC | Walvis Bay - FacebookIoTech Solutions | Port Elizabeth SP - Facebook Apr 8, 2026 · 🦷 Dental Teams — Ready to Level Up? 💥 ioTech’s molecular iodine is changing the game in dentistry — powerful, effective, and unlike anything your office has used before. Aug 21, 2018 · Control your house 24/7, anywhere, anytime using Sma",
+    "url": "https://www.facebook.com/iotechinternational/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iotechsys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/building-automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/meet-the-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/company/updates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/building-automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/industrial-solutions/renewable-energy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/products/edge-manager/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iotechsys.com/tag/partnerships/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://iotechsys.com/wp-content/uploads/iotech-shift-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://iotechsys.com/wp-content/uploads/2026/02/Manufacturing2-1024x577.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iotechsys.com/wp-content/uploads/Manufacturing-Small-Diagram-768x384.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iotechsys.com/wp-content/uploads/manufacturing1-768x512.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iotechsys.com/wp-content/uploads/manufacturing2-1024x683.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://uat.delltechnologies.com/partner/ja-jp/partner/edge-ecosystem/find-a-partner/iotech-systems.htm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/iotech-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.1nce.com/ja-jp/resources/references/iotech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ctc-g.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iftc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-o-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iotechglobal.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/1nce/case-study/iotech-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://iotech-automation.de/en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/iotech-systems-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/229645-81",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/iotech-systems/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/iotech/__GszkTy2ZEtFjiRAbkKT74_FQ6B07P72fFIByEFRvMLA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/iotech-systems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/IOTechSystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IOTechSystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watch/?v=270268274369765",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iotechinternational/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/iotech-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IOTech Systems 日本 導入",
+   "results": [
+    "https://iotechsys.com/",
+    "https://uat.delltechnologies.com/partner/ja-jp/partner/edge-ecosystem/find-a-partner/iotech-systems.htm",
+    "https://jp.linkedin.com/company/iotech-systems",
+    "https://www.1nce.com/ja-jp/resources/references/iotech",
+    "http://www.iotech.jp/",
+    "https://progfyuga.github.io/iotech/",
+    "http://www.iotech.jp/business.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.ctc-g.co.jp/en/",
+    "https://www.iftc.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://techno-controls.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems Japan",
+   "results": [
+    "https://iotechsys.com/",
+    "https://i-o-tech.com/",
+    "https://iotechsys.com/company/",
+    "http://www.iotechglobal.io/",
+    "https://jp.linkedin.com/company/iotech-systems",
+    "https://iotech.systems/",
+    "https://progfyuga.github.io/iotech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/1nce/case-study/iotech-customer-case-study",
+    "https://www.featuredcustomers.com/vendor/iotech-systems",
+    "https://iotechsys.com/",
+    "https://iotech-automation.de/en/case-studies",
+    "https://www.iotechnam.com/projects/",
+    "https://www.casestudies.com/customer/iotech",
+    "https://www.cbinsights.com/company/iotech-systems/customers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/iotech-systems-revenue",
+    "https://pitchbook.com/profiles/company/229645-81",
+    "https://www.cbinsights.com/company/iotech-systems/financials",
+    "https://tracxn.com/d/companies/iotech/__GszkTy2ZEtFjiRAbkKT74_FQ6B07P72fFIByEFRvMLA",
+    "https://www.thecompanycheck.com/company/b/iotech/5mtddqzddfsoviyow",
+    "https://compworth.com/company/iotech-systems",
+    "https://prospeo.io/c/iotech-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IOTech Systems",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/naru797574",
+    "https://note.com/kenhori2",
+    "https://note.com/hnd_nrt_base/n/n8ba013f1f595?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IOTech Systems",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com IOTech Systems",
+   "results": [
+    "https://www.linkedin.com/company/iotech-systems/",
+    "https://www.linkedin.com/company/IOTechSystems",
+    "https://ng.linkedin.com/company/iotech-limited",
+    "https://uk.linkedin.com/company/io-tech-group",
+    "https://uk.linkedin.com/in/james-butcher-15698115",
+    "https://hk.linkedin.com/company/iotech-solutions-limited",
+    "https://tw.linkedin.com/in/davidchangtw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com IOTech Systems",
+   "results": [
+    "https://www.facebook.com/IOTechSystems/",
+    "https://www.facebook.com/iotechcom/",
+    "https://www.facebook.com/watch/?v=270268274369765",
+    "https://www.facebook.com/iotechinternational/",
+    "https://www.facebook.com/iotechnam/",
+    "https://www.facebook.com/people/IoTech-Solutions/61579090790481/",
+    "https://www.facebook.com/iotech.future/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems note 社長",
+   "results": [
+    "https://iotechsys.com/",
+    "https://iotechsys.com/company/meet-the-team/",
+    "https://theorg.com/org/iotechsystems",
+    "https://jp.linkedin.com/company/iotech-systems",
+    "https://www.cbinsights.com/company/iotech-systems/people",
+    "https://iotech.systems/",
+    "https://uk.linkedin.com/in/keith-steele"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IOTech Systems X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像5件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像5件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像5件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式17頁／PDF・画像5件／外部26頁・検索12回）"
+ }
+}

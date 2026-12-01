@@ -1,0 +1,474 @@
+{
+ "name": "株式会社Youfit 東京事務所、福岡本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T19:40:00.091670+00:00",
+ "official_url": "https://www.youfit.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T9290001067332 ( 国税庁リンク )",
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "Webサービスの開発 計測機器と連動するシステム開発 音・振動など解析するソフトウェア開発 再生医療に関連するシステム・ソフトウェア開発 Android、iPhoneのアプリ開発 電気通信事業者 (届出番号：H-05-01859)",
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "自社サービスの開発 システムの開発 ※開発を行いながら自社サービスを制作",
+    "url": "https://www.youfit.co.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員(役員含めず)",
+    "value": "36名",
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "[ 福岡本社 ] 〒812-0013 福岡市博多区博多駅東3-1-26 博多駅イーストプレイス3階 ※博多駅より徒歩7分 Tel：092-292-1942（代表） Fax：092-292-1943 [ 東京システム開発拠点 ] 〒153-0064 東京都目黒区下目黒3-7-3 プレスタ目黒5F Tel：03-6420-0624（代表）",
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "私たちはオーダーメイドのシステムを開発する会社です",
+    "url": "https://www.youfit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "下記にオーダーメイドで制作したシステム、ソフトウェア(200以上)の一部を紹介しています",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはオーダーメイドのシステムを開発する会社です",
+    "url": "https://mono.ipros.com/company/detail/2113889/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "再生医療に関連するシステム・ソフトウェア開発",
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "pass": 1
+   },
+   {
+    "quote": "定点カメラと対象物を追尾可能なズームカメラを使用して画角に入ってきた航空機を自動で型式判別する",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "従来人的操作を行っていた液中パーティクル(LPC)操作をロボットでフルオート化",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットアームは「ホームポジション」、チューブは「パージボトル①」に挿入された状態を初期状態として自動操作を始める",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "3.5人月／オムロン社製 TMシリーズのロボット、",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "・再生医療に関連するシステム・ソフトウェア開発",
+    "url": "https://mono.ipros.com/company/detail/2113889/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "あなたが欲しい商品の価格を「楽天市場」「amazon」「YAHOO!ショッピング」で比較して、安値順に一覧表示できるサービスです",
+    "url": "https://www.youfit.co.jp/buisiness",
+    "pass": 1
+   },
+   {
+    "quote": "Amazon、楽天、Yahoo!の商品データを一括取得",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "、JavaScript、楽天・Yahoo！・Amazon API",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "①Line、②Facebook、③Yahoo!、④Twitter、⑤Instagram、⑥Google+",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "Line、Facebook、Twitter、Instagram、Google+、Yahoo!、Amazon、Mixi",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "SNSと言っても、Amazon、Yahoo!、PayPalなども含まれます",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "(Instagramが存在しない理由は、恐らくですが、GIGYAのサービスに無いないのか、Facebookに組み込まれているかのどちらかだと思います",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "SNS利用普及率は、LINE 72.1％、Twitter 40.8％、Facebook 36.1％、Instagram 22.1％、Google+ 11.4％となっています",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "何処かのサイトで見ましたが、Instagramは若者を中心に爆発的に広まっているようです",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "という事でInstagramも入れたい所ですが、LINEユーザに含まれていそうなので、優先順位を少し下げます",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "可能であれば、Twitter、Instagramも入れたい所",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "優先順位は、①Line、②Facebook、③Yahoo!、④Twitter、⑤Instagram、⑥Google+",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "サービスのターゲット層によるが、10代～30代を狙うのであればLINE、Twitter、Instagram の3つは入れたい所",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メール・電話・FAXの代わりにスマホ、タブレットで受発注を行う",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "メールサーバ設定、メール定時通報設定、施設管理、操作履歴確認",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "閾値超過メール通知、機器故障メール通知、通信エラーメール通知、トラブル時のコメント入力、培養機器データPDF出力、記録計データ取込み機能",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "強震計(地震計)の数値をWeb表示・メール通知するWebソフトウェア(リオン製：SM-24～29)",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "センサーテスト、メールサーバ環境設定、メール通報内容設定、メール送信先登録",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "波形データCSV出力、最大震度表示機能、閾値超過地震メール(計測震度)、故障メール",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "成長したら自動でメール通知するソフトウェア",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "細胞監視設定、メール送信設定、撮影画像確認、細胞画像スライドショー表示",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "細胞画像スライドショー表示、細胞変化量閾値超えメール通知、定期メール通知",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "テレメータ(6台)、計測震度計(2台)より送られてきた計測震度計データ、振動データを元に地震検知メールを発報するシステム",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "予め設定していた閾値(SI値、gal値)を超過した際に自動で警報メールを発報する",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "メール通報、グラフ表示、警報履歴なども多彩",
+    "url": "https://www.youfit.co.jp/websystem",
+    "pass": 1
+   },
+   {
+    "quote": "SNSをしていない人向けに、メールでのログイン認証は必須",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   },
+   {
+    "quote": "こちらは、最初に少し述べていますが、メールログイン認証を作り込む必要があります",
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2113889/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://mono.ipros.com/company/detail/2113889/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.youfit.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/corporatedata",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/property-web-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/buisiness",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/websystem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/archives/6333",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/archives/6077",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/archives/3965",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/archives/category/pg/web",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youfit.co.jp/archives/1519",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.youfit.co.jp/wp-content/themes/youfit_theme/images/%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%99%BA%E8%A1%8C%E4%BA%8B%E6%A5%AD%E8%80%85%E7%99%BB%E9%8C%B2%E7%95%AA%E5%8F%B7.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2113889/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ufit.co.jp/pages/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ufit.co.jp/pages/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.fitfit.jp/contact/personal",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Youfit 東京事務所、福岡本社 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Youfit 東京事務所、福岡本社 会社概要 事業内容",
+   "results": [
+    "https://www.youfit.co.jp/corporatedata",
+    "https://mono.ipros.com/company/detail/2113889/",
+    "https://ufit.co.jp/pages/company",
+    "https://www.ipros.com/company/detail/2113889/",
+    "https://joyfit.jp/company/",
+    "https://baseconnect.in/companies/6bf6bd7c-38fe-46e9-a5f1-eaa060ae47cd",
+    "https://www.youfit.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Youfit 東京事務所、福岡本社 お問い合わせ メール",
+   "results": [
+    "https://www.youfit.co.jp/contact",
+    "https://ufit.co.jp/pages/contact",
+    "https://corp.fitfit.jp/contact/personal",
+    "https://joyfit.jp/inquiry/",
+    "https://ufit.co.jp/pages/contact-top",
+    "https://www.ipros.com/company/detail/2113889/",
+    "https://www.youfit.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Youfit 東京事務所、福岡本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Youfit 東京事務所、福岡本社",
+   "results": [
+    "https://x.com/youfit",
+    "https://x.com/youfitgyms",
+    "https://x.com/youfitgyms/with_replies",
+    "https://x.com/",
+    "https://x.com/youfitgyms/status/282855696121335809",
+    "https://x.com/timtheaton/status/2117153170661031947",
+    "https://x.com/WorldBankTokyo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Youfit 東京事務所、福岡本社",
+   "results": [
+    "https://jp.linkedin.com/in/真-生座本-1a5b292a3",
+    "https://www.linkedin.com/pub/dir/Youfit/",
+    "https://www.linkedin.com/company/youfitgyms",
+    "https://in.linkedin.com/company/youfit.training",
+    "https://id.linkedin.com/company/youvitindonesia",
+    "https://uk.linkedin.com/company/you-fit-health-clubs",
+    "https://ch.linkedin.com/in/maria-ichim-colas-9593a818a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Youfit 東京事務所、福岡本社",
+   "results": [
+    "https://www.facebook.com/youfit/",
+    "https://www.facebook.com/YouFitGyms/about/",
+    "https://www.facebook.com/YouFitGyms/posts/you-can-now-contact-us-directly-by-calling-888-youfit-1-between-9am-and-4pm-your/10158313712289166/",
+    "https://www.facebook.com/fb-answers/youfit-gym-locations/",
+    "https://www.facebook.com/YouFit.jo/",
+    "https://www.facebook.com/YouFitHealthClubs/",
+    "https://www.facebook.com/groups/1335531583451101/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Youfit 東京事務所、福岡本社 note 社長",
+   "results": [
+    "https://note.com/kumakurakeiko/n/nb0aec9890114",
+    "https://jp.linkedin.com/in/真-生座本-1a5b292a3",
+    "https://compalyze.co.jp/company/9290001067332",
+    "https://www.ipros.com/company/detail/2113889/",
+    "https://mono.ipros.com/company/detail/2113889/",
+    "https://www.youfit.co.jp/",
+    "https://www.youfit.co.jp/message"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Youfit 東京事務所、福岡本社 X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Youfit",
+    "https://x.com/ufit_official",
+    "https://www.youfit.co.jp/corporatedata",
+    "https://www.facebook.com/YouFitGyms/",
+    "https://www.youfit.co.jp/",
+    "https://www.youfit.co.jp/archives/category/blog",
+    "https://www.youfit.co.jp/archives/428"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部4頁・検索9回）"
+ }
+}

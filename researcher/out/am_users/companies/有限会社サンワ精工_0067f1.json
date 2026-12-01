@@ -1,0 +1,661 @@
+{
+ "name": "有限会社サンワ精工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:47:27.329815+00:00",
+ "official_url": "http://sanwaseikou.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "■代表者",
+    "value": "代表取締役社長　山田　匡彦",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "■所在地",
+    "value": "〒386-0151 長野県上田市芳田1912",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■営業品目",
+    "value": "設計･3Dモデリングから 加工･組立までの一貫製造 多品種小ロット生産まで対応いたしております。 ◇3Dモデリング ◇3D加工 ◇5軸加工 ◇3DCAD/CAM ◇マシニング加工 ◇NC旋盤加工 ◇試作品 ◇機械部品 ◇ダイキャスト金型 ◇機械設計 ◇省力化機器",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "■従業員数",
+    "value": "13名",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "■主要取引先",
+    "value": "（アイウエオ順） ◆アート金属工業株式会社 ◆山洋電気株式会社 ◆東京特殊電線株式会社 ◆日置電機株式会社",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "label": "■取引先銀行",
+    "value": "◆八十二銀行　神科支店 ◆長野県信用組合　神科支店",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様を第一に考え、親切・丁寧・確実な応対と製品をご提供してまいります",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工・サンプル製品開発の、設計加工支援や効率化による納期短縮を実現",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・非鉄・鋼材の試作品･サンプル製品等を、モデリングから加工まで幅広く対応致します",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品、部品の加工及び仕上げ等",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様を第一に考え、親切・丁寧・確実な応対と製品をご提供してまいります",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は主に、試作品･機械部品･ダイキャスト金型･省力化機器等を設計、加工、組立まで一貫製造しています",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため短納期で試作品、多品種小ロット生産まで対応致しております",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は主に、試作品・機械部品・ダイキャスト金型･省力化機器等の設計から、加工、組立まで一貫製造をしています",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット生産まで対応いたしております",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工・サンプル製品開発の、設計加工支援や効率化による納期短縮を実現",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・非鉄・鋼材の試作品･サンプル製品等を、モデリングから加工まで幅広く対応致します",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は主に、試作品･機械部品･ダイキャスト金型･省力化機器等を設計、加工、組立まで一貫製造しています",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため短納期で試作品、多品種小ロット生産まで対応致しております",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は主に、試作品･機械部品･ダイキャスト金型･省力化機器等を設計、加工、組立まで一貫製造しています",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は主に、試作品・機械部品・ダイキャスト金型･省力化機器等の設計から、加工、組立まで一貫製造をしています",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "複合面5軸3D加工 …機械部品や金型を5軸加工",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は主に、試作品･機械部品･ダイキャスト金型･省力化機器等を設計、加工、組立まで一貫製造しています",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、各種最先端3D加工機器の性能をさらに発揮させるために、3DCAD/CAMシステムを用いており、加工図面不要なペーパーレス環境で加工します",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "また、各種のマシニングセンタの性能をさらに発揮させるため、設計や3Dモデリング、NCデータへの変換～加工を3DCAD/CAMを用いて行っています",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しております",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dモデリング ・ CAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "3D設計業務をはじめ、3Dモデリング、NCデータへの変換～加工をCAD/CAMを用いて行っています",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "３DCAD/CAMでNCデータを製作している為、通常の機械部品等も IGES DXFデータ しか無いといったペーパーレス環境でも対応可能です",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD｜3DCAM｜設計｜加工",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "また、各種最先端3D加工機器の性能をさらに発揮させるために、3DCAD/CAMシステムを用いており、加工図面不要なペーパーレス環境で加工します",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、最先端加工機器及び、3DCAD/CAMシステム、加工機械を各種設備しており、試作品･機械部品･ダイキャスト金型･省力化機器等の設計から組立まで一貫製造ができる環境です",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "◇3DCAD/CAM",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂・非鉄・鋼材の試作品･サンプル製品等を、モデリングから加工まで幅広く対応致します",
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話、もしくは｢お問い合わせ｣ページからご連絡下さい",
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD... — また、各種最先端3D加工機器の性能をさらに発揮させるために、3DCAD/CAMシステムを用いており、加工図面不要なペーパーレス環境で加工します。 そのため短納期で試作品、多品種小ロット生産まで対応致しております。",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品 設計サービス サンワ精工 | イプロスものづくり — 当社は主に、試作品・機械部品・ダイキャスト金型・省力化機器等を 設計、加工、組立まで一貫製造しています。 試作品加工・サンプル製品開発の設計加工支援や効率化による納期短縮を 実現。",
+    "url": "https://mono.ipros.com/product/detail/2000474498/",
+    "pass": 3
+   },
+   {
+    "quote": "サンワ精工の製品・サービス一覧｜イプロスものづくり — Oct 23, 2019 · 当社は、先進加工機器及び、3DCAD/CAMシステム、加工機械を 各種設備しており、試作品・機械部品・ダイキャスト金型・省力化機器等の 設計から組立まで一貫製造ができる環境を確立しています。",
+    "url": "https://mono.ipros.com/company/detail/2083211/category/",
+    "pass": 3
+   },
+   {
+    "quote": "サンワ精工｜試作品｜機械部品｜省力化機器｜ダイキャスト金型｜3DCAD... — 有限会社 サンワ精工からのお知らせ ... 有限会社 サンワ精工 〒386-0151 長野県上田市芳田1912 TEL.0268-35-2787 FAX.0268-35-2505 ──────────── 営業品目 設計･3Dモデリングから 加工･組立までの一貫製造 多品種小ロット生産まで対応",
+    "url": "http://www.sanwaseikou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - サンエー精工会社概要｜自動車・機械部品のオーダーメイド製造は三輪精機株式会社会社概要 | 三和精工株式会社会社概要｜有限会社サンワ精工会社概要 | 企業情報 | 株式会社サンワ会社概要 | 会社案内 | 工作機械や工場設備、建設業等、工場の課題解... — 沿革 1970年 8月 サンエー精工株式会社 東京都渋谷区東に設立 1974年 9月 東京都渋谷区恵比寿に移転、資本金500万円に増資 1979年 10月 資本金800万円に増資 1981年 2月 東京都板橋区前野町に板橋工場を設置し、生産部門設立 【空圧・油圧技術の専門家】三輪精機株式会社 (本社:埼玉県川越市)は、国内シェア100％を誇るキャブチルト装置をはじめ、自動車部品・産業機械用機器の開発・製造・販売を自社で一貫支援します。 認証取得、1938年の創業からの沿革をご紹介します。 お客様のニーズに更にお応えすべく、",
+    "url": "https://saney-seiko.com/corporate_information/company_profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 三和精工株式会社会社概要｜有限会社サンワ精工会社概要 | 企業情報 | 株式会社サンワ会社概要 | 会社案内 | 工作機械や工場設備、建設業等、工場の課題解... — お客様のニーズに更にお応えすべく、より良い製品造りに励んでまいりますので 皆様のご指導ご鞭撻の程宜しくお願い申し上げます。 三和精工株式会社 代表取締役社長 木村 英明 ... 設備概要は、こちらから 会社概要 ガスにはプロパンガス、都市ガスがありますが、それぞれの工事内容などが異なるので注意が必要です。 ダクト工事 ダクトとは気体を運ぶ管のことです。 おもに空調、換気、排煙などを目的として天井裏などに設置されます。 会社概要 商号 株式会社サンワ 本社所在地 〒371-0846 群馬県前橋市元総社町521-7 創業 1946年（昭和21年）2月11日 代表者 代表取締役会長 遠藤祐司 代表取締役社長 遠藤宗司",
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜有限会社サンワ精工会社概要 | 企業情報 | 株式会社サンワ会社概要 | 会社案内 | 工作機械や工場設備、建設業等、工場の課題解... — ガスにはプロパンガス、都市ガスがありますが、それぞれの工事内容などが異なるので注意が必要です。 ダクト工事 ダクトとは気体を運ぶ管のことです。 おもに空調、換気、排煙などを目的として天井裏などに設置されます。 会社概要 商号 株式会社サンワ 本社所在地 〒371-0846 群馬県前橋市元総社町521-7 創業 1946年（昭和21年）2月11日 代表者 代表取締役会長 遠藤祐司 代表取締役社長 遠藤宗司 資本金 3,000万円 売上高 166億円（2025年6月） グループ会社 大泉石油 (株) (有)埼玉三和 (株 ... 日本製紙クレシア株式会社 日本トレクス株式会社 日立建機株式会社 日野自動車株式会社 HinoMotorsPhili",
+    "url": "https://www.kensetumap.com/company/341015/profile.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社サンワ | Maebashi-shi Gunma - Facebook三和メッキ工業株式会社 | Fukui-shi Fukui - FacebookFacebook - log in or sign upLog Into Facebook株式会社サンワ | Akita-shi Akita - Facebook株式会社 静岡商工データ - 【ssdnet（http://ssd-net.com/）更新情報...サンワサプライ株式会社-Sanwa Supply | Okayama-shi Okayama Nov 5, 2026 · 🏆 サンワが群馬県大会6連覇達成！ 🏆 9月29日 (火)に開催された「第11回 キーパー技術コンテスト群馬県チャンピオン決定戦」 で、なんとサンワの選手が1･2位を独占する大快挙を達 成しました！ ！ 三和メッキ工業株式会社, Fukui-shi. 5,5",
+    "url": "https://www.facebook.com/sunwaofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "三和メッキ工業株式会社 | Fukui-shi Fukui - FacebookFacebook - log in or sign upLog Into Facebook株式会社サンワ | Akita-shi Akita - Facebook株式会社 静岡商工データ - 【ssdnet（http://ssd-net.com/）更新情報...サンワサプライ株式会社-Sanwa Supply | Okayama-shi Okayama 三和メッキ工業株式会社, Fukui-shi. 5,530 followers · 279 talking about this · 538 were here. 当社は、全国のお客様に「めっき技術」を提供する事業を行っております 他の業者でできないメッキ加工も諦めずにご連絡下さい Connect with friends and the world aroun",
+    "url": "https://www.facebook.com/sanwaplating/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://sanwaseikou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanwaseikou.com/publics/index/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanwaseikou.com/publics/index/7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanwaseikou.com/publics/index/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanwaseikou.com/publics/index/6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sanwaseikou.com/publics/index/8/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.sanwaseikou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-q.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwaseikou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saney-seiko.com/corporate_information/company_profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanwa-seiko.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwa-jp.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwaseiko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-tool.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/sunwaofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanwaplating/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンワ精工 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.sanwaseikou.com/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.sanwa-q.co.jp/",
+    "https://mono.ipros.com/product/detail/2000474498/",
+    "https://mono.ipros.com/company/detail/2083211/category/",
+    "http://sanwaseiki.info/",
+    "http://www.sanwakanagata.co.jp/business/prototyping/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワ精工 会社概要 事業内容",
+   "results": [
+    "http://www.sanwaseikou.com/",
+    "https://saney-seiko.com/corporate_information/company_profile/",
+    "http://www.sanwa-seiko.co.jp/company.html",
+    "https://www.kensetumap.com/company/341015/profile.php",
+    "https://www.sun-wa.co.jp/company/info/",
+    "https://www.sanwaseiki.co.jp/company/outline/",
+    "https://www.n-sanwa-sangyo.co.jp/company/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワ精工 お問い合わせ メール",
+   "results": [
+    "https://www.sunwa-jp.co.jp/inquiry/",
+    "https://sanwaseiko.co.jp/contact/",
+    "https://www.sanwa-tool.com/contact",
+    "http://www.sanwa-seiko.co.jp/contact.html",
+    "https://www.sunwa-jp.co.jp/mail.php",
+    "http://www.sanseikou.co.jp/contact/index.html",
+    "https://r.goope.jp/sanwaseiko/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンワ精工",
+   "results": [
+    "https://note.com/3wa/n/nc440a448270a",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/clipcorporation/n/ncc17cf7f06c4",
+    "https://note.com/genkaitoushi/n/na9edb7e1f802",
+    "https://note.com/deco_interio/n/nb0c9f5808c58",
+    "https://note.com/unsoluble_sugar/n/n7fdde2a5ad4c",
+    "https://note.com/clipcorporation/n/nde0248702cf6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンワ精工",
+   "results": [
+    "https://x.com/079HzJJlHSlPNIP",
+    "https://x.com/sanadaseiko",
+    "https://x.com/sanwachemical",
+    "https://x.com/sanwadenshi",
+    "https://x.com/079HzJJlHSlPNIP/status/2024083775442034947",
+    "https://x.com/sanwa111",
+    "https://x.com/sanwa_neji"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンワ精工",
+   "results": [
+    "https://tw.linkedin.com/company/sanwa-engineering-corp",
+    "https://www.linkedin.com/login/",
+    "https://jp.linkedin.com/company/top-seiko-co-ltd",
+    "https://in.linkedin.com/company/linkedin",
+    "https://jp.linkedin.com/in/美咲-中村-563b59286",
+    "https://www.linkedin.com/",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンワ精工",
+   "results": [
+    "https://www.facebook.com/sunwaofficial/",
+    "https://www.facebook.com/sanwaplating/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/sanwa.co.ltd/",
+    "https://www.facebook.com/shokodata/posts/ssdnethttpssd-netcom更新情報倒産情報2件更新東京都-株システムトラスト愛知県-有サンワ精工詳細はssdnethttpssd-netcomにて/532222586881770/",
+    "https://www.facebook.com/SanwaSupplyJP/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワ精工 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "サンワ精工 X 投稿",
+   "results": [
+    "http://www.sanwaseikou.com/",
+    "https://x.com/KASHIMA_KobetU/status/2127639557571297294",
+    "https://x.com/sanwadirect/status/2085651959546355989",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://sanwa-seiko.com/",
+    "http://www.sanwa-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

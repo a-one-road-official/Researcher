@@ -1,0 +1,1369 @@
+{
+ "name": "Factbird",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T19:34:22.295529+00:00",
+ "official_url": "https://www.factbird.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$16.7M",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our new productivity benchmark report is out!",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cut downtime. Improve efficiency. Reduce cost.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time production monitoring that helps manufacturers find and fix losses on the shop floor.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drawn from real production data, across 40+ countries.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity increase",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain insights and drive improvements.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Live production dashboards",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build skills and drive continuous improvement.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured onboarding",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital training and qualification",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous improvement tools",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCTIVITY GAINS BY INDUSTRY",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every role. Every shift. One platform and the productivity to prove it.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "*Average productivity gains by industry.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird connects to the systems you already run, from your PLCs and MES to your ERP and BI tools, using open protocols and APIs. Make your production data more actionable, more connected, and more valuable across your operation.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three applications for improving your shop floor operations",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time clarity on performance (Production Insights), execute flawlessly on the shop floor (Connected Operations), and build a culture of continuous improvement (Knowledge Excellence) – all in one easy, AI-enabled, low-risk system.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Production Insights",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See what's happening and improve what matters.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "real-time production monitoring",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", and stop using paper or static files. Make standard operating procedures convenient to update and share with frontline workers.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "improve agility and efficiency in production by linking quality management to operations.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring corrective, preventive, and predictive",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "continuous improvement",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and variation control tools to systematically improve.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence for real-time production decisions",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance your manufacturing operations with Factbird's easy-to-setup Manufacturing Intelligence solutions. Collect, manage, and analyze production data from multiple sources to improve your manufacturing operations.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Turn data into actionable insights with our built-in monitoring and analysis tools. Optimize processes, boost quality control, and improve efficiency from day one.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Increase productivity",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce downtime, ensure consistent product quality, and increase output with actionable intelligence.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Move operators and managers away from hunches and towards a rewarding, fact-based approach to improvement.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced encryption and secure network communication ensure maximum protection of your data.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Utilize data-driven recommendations to streamline manufacturing processes, reduce waste, and improve overall efficiency.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Foster excellence from the floor to the boardroom by visualizing KPIs such as production rates, defect rates, and equipment efficiency on customizable dashboards.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Preventive maintenance.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Automated analytics and tools for continuous improvement",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Remove manual and paper based tasks, close the loop of collecting data from production processes, analyzing it, and implementing improvement actions back into the operation.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Downtime live output tracking, pareto charts, OEE analysis, video analytics, and much more.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Unified production data enables effective decision-making",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Unify diverse data, such as production performance, process parameters, energy consumption, and raw material costs, for more informed decision-making.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence provides real-time visibility into production processes by integrating data from various sources. This data-driven approach enables you to make informed decisions, optimize operations, and enhance efficiency.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "See how Raymundo's boosted their efficiency with real-time production data and easy-to-use analysis tools from Factbird.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Capture more production data with our peripheral devices",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Need something specific? Choose from a wide range of sensors from distance and diffuse to humidity, temperature, vibration, pressure, and more. Built to fit your process, whatever the setup.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Log events, reduce downtime, and simplify repetitive tasks. Your frontline team feeds the cloud with clean, structured data fueling faster decisions and deeper insights.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird Partner Program for Integrators and Consultants",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "FACTBIRD PARTNER PROGRAM",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get your clients from guesswork to real-time production insight in no time, while opening a recurring revenue stream alongside the work you already do. Join a network of consultants, system integrators, and resellers helping manufacturers truly understand and improve what happens on their shop floor.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence is one of the fastest-growing categories on the factory floor, and you don't need a rewiring project to get in on it. Factbird plugs into what your clients already run, so you're delivering actual value from day one.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring revenue, not one-off projects",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Add a subscription product to your portfolio and earn on it for as long as your client keeps it, alongside the advisory or integration work you already bill.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing that's already built",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sensors and software go live without touching the PLC or waiting on IT. Our joint proof-of-concept playbook is built to show a client real numbers in about 30 days.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A few months in, you can show exactly how your client's KPIs have moved since day one. Your recommendations aren't opinion anymore, they're evidence. That's how a project turns into a relationship, and a relationship into the next call.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "No technical training required",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You sell Factbird and put it in. We train your team, price the deal with you and back you up.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deal registration and protected opportunities",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You own the customer relationship: selling, deploying, training their people and handling first-line support.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branding rights and priority inbound leads",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated marketing campaigns to win new accounts and grow the ones you have",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Factbird | Manufacturing Intelligence Suite",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time production monitoring that helps manufacturers find and fix losses on the shop floor.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The AI-powered manufacturing intelligence platform for your shop floor operations",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No more waiting for the weekly report to find out how the shop floor actually performed.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three applications for improving your shop floor operations",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time clarity on performance (Production Insights), execute flawlessly on the shop floor (Connected Operations), and build a culture of continuous improvement (Knowledge Excellence) – all in one easy, AI-enabled, low-risk system.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading manufacturers use Factbird to improve. You can too.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We are currently experiencing an extraordinary 13-day streak with 92% uptime on one of our production lines. It's truly astonishing when we consider the past performance of the line.\"",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading manufacturers",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers are running on incomplete information.",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Limited shop floor visibility",
+    "url": "https://www.factbird.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence Software and Solutions | Factbird",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence for real-time production decisions",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance your manufacturing operations with Factbird's easy-to-setup Manufacturing Intelligence solutions. Collect, manage, and analyze production data from multiple sources to improve your manufacturing operations.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Your path to more efficient manufacturing",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Move operators and managers away from hunches and towards a rewarding, fact-based approach to improvement.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Utilize data-driven recommendations to streamline manufacturing processes, reduce waste, and improve overall efficiency.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Measure quality metrics to reduce waste and defects for more efficient manufacturing.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "What is Manufacturing Intelligence?",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence provides real-time visibility into production processes by integrating data from various sources. This data-driven approach enables you to make informed decisions, optimize operations, and enhance efficiency.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence in action",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "The #1 manufacturing intelligence software for usability and setup",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by hundreds of manufacturers.",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Grow your business with manufacturing intelligence",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get your clients from guesswork to real-time production insight in no time, while opening a recurring revenue stream alongside the work you already do. Join a network of consultants, system integrators, and resellers helping manufacturers truly understand and improve what happens on their shop floor.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing intelligence is one of the fastest-growing categories on the factory floor, and you don't need a rewiring project to get in on it. Factbird plugs into what your clients already run, so you're delivering actual value from day one.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branded campaigns, social kits, and one-pagers you can localize for your market, plus joint webinars and a spot in our partner directory where manufacturers looking for help can find you.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Consultants, system integrators, technology vendors, and resellers who work with manufacturers, most often in food, beverage, and packaging. If you help plants improve throughput, quality, or uptime, there's probably a fit.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing Analytics Software | Factbird",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing analytics for continuous improvement",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird's live and historical advanced manufacturing analytics help you understand and optimize your production process. Make use of downtime, defects and rejects, process parameters, and video process analytics to help you make better decisions.",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "We are supporting you every step of the way as you work towards building a smart, digital factory. Don’t miss out on the power of data-driven improvements and stay competitive in the Industry 4.0 landscape.",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by hundreds of manufacturers.",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Equipment and Devices",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "How to reduce downtime with instant visibility into manufacturing process",
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing AI Software for the Shop Floor | Factbird",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Bring data from every line, machine, operator, and shop floor environment into one data layer, with built-in AI that takes you from “what happened” to “what to do.”",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "AI that connects every line, machine, operator, and shop floor data, and turns it into decisions that move the bottom line.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "How AI can help improve your factory",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "From capturing machine blind spots to connecting AI to your production data, here’s how Factbird’s Manufacturing AI can help.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Type a question the way you’d ask a colleague, and the AI Assistant answers from your live production data. It works with your shifts, products, and stop reasons, so the reply fits your plant.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Built for everyone who runs the plant",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Shift leaders, plant managers, and leadership use different parts of Factbird AI, all on the same production data.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "The difference manufacturers see on their own lines",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Sintex case study",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Danfoss case study",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird's Manufacturing AI FAQ",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "What is Manufacturing AI in Factbird?",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing AI in Factbird is the set of AI tools inside the Factbird platform: the AI Assistant, AI Report Builder, AI Activity Creator, Visual Intelligence, and Factbird MCP. They all work on the same production data.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "What can manufacturing AI software do on the shop floor?",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "In Factbird, manufacturing AI answers questions about OEE, downtime and performance in plain language, builds production reports from a description, turns paper checklists into digital activities, turns camera footage into production data, and brings your Factbird data into AI tools such as Microsoft Copilot, Claude, and ChatGPT.",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Software Development for Manufacturing | Factbird",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intelligence Platform",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Turning data into actions and business value, designed for shop floor operations.",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your factory data to ERP/MES/BI systems and data lakes with APIs, connectors, and webhooks.",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Equipment and Devices",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "How Royal Unibrew optimized production lines and increase OEE by 14% after a few short weeks.",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how top manufacturers are driving improvement with Factbird.",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Read a full case study",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   },
+   {
+    "quote": "Podcast series for discussions with industry experts on manufacturing.",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Factbird Partner Program for Integrators and Consultants",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "FACTBIRD PARTNER PROGRAM",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get your clients from guesswork to real-time production insight in no time, while opening a recurring revenue stream alongside the work you already do. Join a network of consultants, system integrators, and resellers helping manufacturers truly understand and improve what happens on their shop floor.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Reseller margin plus recurring revenue share",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Consultants, system integrators, technology vendors, and resellers who work with manufacturers, most often in food, beverage, and packaging. If you help plants improve throughput, quality, or uptime, there's probably a fit.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird referral program",
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Get your clients from guesswork to real-time production insight in no time, while opening a recurring revenue stream alongside the work you already do. Join a network of consultants, system integrators, and resellers helping manufacturers truly understand and improve what happens on their shop floor.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring revenue, not one-off projects",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Every model earns you commission on the revenue you bring in. The difference is how much of the sale and the delivery you want to own, and you can start at one level and move up.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Simple agreement, no revenue commitment",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We handle delivery and carry the risk. You stay in the loop",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Reseller margin plus recurring revenue share",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "No joining fee and no revenue commitment for referral partners. Sales and delivery partners commit to certification instead. The investment is your team's time, not a payment to us.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "That's up to you. We have partners ramping up in one to two weeks, others in months. Our team makes sure you're well equipped, and we usually carry out the first project with your team shadowing to build confidence and trust. Then we reverse it and support you.",
+    "url": "https://www.factbird.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Nick reads the line from wherever he is. The operators are on it, and they carry the same system in their pockets. By using Factbird's",
+    "url": "https://www.factbird.com/case-studies/wente-vineyards",
+    "pass": 1
+   },
+   {
+    "quote": "Factbird Revenue 2025: $1.2M, $16.7M Raised",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird's annual revenue was $1.2M in June 2025.",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird CEO & employees",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Søren Schønnemann is CEO of Factbird. Factbird has 11 employees (June 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Factbird's revenue?",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird's annual revenue was",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Factbird have?",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of June 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "PDF by email, every Monday",
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Proactively monitor data from analog sensors on your critical equipment and detect problems before they happen. The system includes alarms to monitor your machine – from temperature to vibrations and sends notifications by SMS or e-mail if there are any irregularities or risk of developing a fault.",
+    "url": "https://www.factbird.com/industries/industrial-equipment-and-devices",
+    "pass": 1
+   },
+   {
+    "quote": "Receive alerts via email or SMS when problems are detected based on temperature, vibrations, humidity, energy consumption, or other factors that might signal irregularities or contribute to malfunction.",
+    "url": "https://www.factbird.com/industries/automotive",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Factbirdの導入事例と日本での相談｜生産計画・段取り（デンマーク・2016年）｜GAMATCH",
+    "url": "https://ga-match.co.jp/ai-catalog/factbird/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Factbirdの導入事例と日本での相談｜生産計画・段取り（デンマーク・2... — Factbird（デンマーク・2016年設立）：後付けのセンサーとクラウドで、ラインの稼働・停止理由・OEEを可視化。 公開事例の成果は「段取り替え時間−54%」です。 包装材メーカーでロール交換が4.5〜7分に（従来の想定は10〜15分）。",
+    "url": "https://ga-match.co.jp/ai-catalog/factbird/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird | Manufacturing Intelligence Suite — Factbird connects to the systems you already run, from your PLCs and MES to your ERP and BI tools, using open protocols and APIs. Make your production data more actionable, more connected, and more valuable across your operation.",
+    "url": "https://www.factbird.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird (Manufacturing Execution Systems (MES)) の機能、メリット... — Factbird の機能、料金プラン、他の Manufacturing Execution Systems (MES) SaaS ビジネスの人気のある代替品などについて詳しく学びましょう。",
+    "url": "https://saasbrowser.com/ja/saas/116872/factbird",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird MCP now works with Claude for Manufacturing — Customers can now connect Factbird MCP to Claude for Manufacturing, giving its manufacturing AI agents the live shop floor data they need to make the most impact and deliver the most value.",
+    "url": "https://www.factbird.com/news/factbird-turns-claude-for-manufacturing-into-an-ai-agent-that-knows-your-shop-floor",
+    "pass": 3
+   },
+   {
+    "quote": "From challenge to solution: How Factbird transitioned its IoT ... — The Factbird solution is simple to deploy and delivers rapid results. It comprises a cloud software suite and an IIoT edge device, Factbird® DUO, designed to seamlessly capture multisource industrial data and securely transmit it to the cloud.",
+    "url": "https://ektos.net/da/cases/from-challenge-to-solution-how-factbird-transitioned-its-iot-device-production-to-europe/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird | Manufacturing Intelligence Suite — Factbird’s built-in AI helps you accomplish what you want fast. Get instant answers about production performance, use AI vision to count what sensors otherwise miss, and turn paper routines into smooth digital workflows.",
+    "url": "https://www.factbird.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbirdの導入事例と日本での相談｜生産計画・段取り（デンマーク・2... — 課題を お聞きし、 カタログから 候補を 選んで 進め方を ご提案します。 Factbird（デンマーク・2016年設立）：後付けのセンサーとクラウドで、ラインの稼働・停止理由・OEEを可視化。 公開事例の成果は「段取り替え時間−54%」です。 包装材メーカーでロール交換が4.5〜7分に（従来の想定は10〜15分）。",
+    "url": "https://ga-match.co.jp/ai-catalog/factbird/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Intelligence Software and Solutions | FactbirdFactbird Launches Visual Intelligence and Factbird MCP: AI ...Factbird - LinkedIn — Enhance your manufacturing operations with Factbird's easy-to-setup Manufacturing Intelligence solutions. Collect, manage, and analyze production data from multiple sources to improve your manufacturing operations. Turn data into actionable insights with o",
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird Launches Visual Intelligence and Factbird MCP: AI ... — Nov 16, 2026 · Factbird is a System of Action, built for manufacturers who have plenty of data and struggle to act on it. It connects production data from every line, machine, and operator into one live data...",
+    "url": "https://www.businesswire.com/news/home/20261113769016/en/Factbird-Launches-Visual-Intelligence-and-Factbird-MCP-AI-That-Sees-the-Shop-Floor-and-Connects-to-Any-AI-Assistant",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird - LinkedIn — Food and beverage, pharmaceutical, packaging, and industrial manufacturers use Factbird to cut downtime, increase OEE, and run every site to the same standard.",
+    "url": "https://www.linkedin.com/company/factbird-aps/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Case Studies You Can Learn From - Factbird — Read case studies from some of our 300+ customers worldwide to learn how Factbird helps manufacturers increase efficiency and improve the bottom line. Trusted by hundreds of manufacturers. Are you next?",
+    "url": "https://www.factbird.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Case Studies You Can Learn From - factbird.com — Read case studies from some of our 300+ customers worldwide to learn how Factbird helps manufacturers increase efficiency and improve the bottom line.",
+    "url": "https://www.factbird.com/pl/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird B2B Case Studies & Customer Successes — See how Factbird solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/factbird",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: 80 Acres Farms replaces handwritten downtime logs ... — 80 Acres Farms partnered with Factbird (Information Technology and Services) to solve key challenges. \"80 Acres Farms replaces paper logs with Factbird in 48 hours\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/factbird/case-study/80-acres-farms-replaces-paper-logs-with-factbird-in-48-hours",
+    "pass": 3
+   },
+   {
+    "quote": "26 Factbird Case Studies, Success Stories, & Customer Stories — Factbird has a 4.8/5 star rating. Learn what their customers think, get 15 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/factbird/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird Revenue 2025: $1.2M, $16.7M Raised - getlatka.com — Nov 6, 2026 · Factbird 2025 revenue: $1.2M. Total funding: $16.7M across 3 rounds. 11 employees. Industry: Manufacturing Intelligence Software. Updated Nov 6, 2026.",
+    "url": "https://getlatka.com/companies/factbird.com",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, acquisitions, investors, and executives for Factbird. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/489026-71",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird – Market Position & Workforce Comparison – 2026 — Discover Factbird's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/factbird",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird - 2025 Company Profile, Team, Funding & Competitors ... — Sep 15, 2025 · Factbird - About the company Factbird is a series B company based in Copenhagen (Denmark), founded in 2016. It operates as a Cloud based data discovery platform. Factbird has raised $16M in funding from Expedition Growth Capital and Danmarks Eksport og Investeringsfond.",
+    "url": "https://tracxn.com/d/companies/factbird/__vZIps5kcP-GtDdqTQAc2ov2vSe2vjF0Ah5aGbFuaqcs",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird Stock Price, Funding, Valuation, Revenue & Financial ... — Aug 6, 2026 · The platform offers insights into machine performance, maintenance needs, and energy consumption. It serves the manufacturing industry with tools for operators and management to enhance production processes and energy usage. It was founded in 2017 and is based in Odense, Denmark.",
+    "url": "https://www.cbinsights.com/company/blackbird-4/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Factbird (@factbird_aps) / X Know for a fact what is causing downtime. Facbird helps manufacturers gather, manage, and analyze production data to improve productivity. Denmark factbird.com Joined April 2022 127 Following 16 Followers PostsPosts RepliesReplies MediaMedia",
+    "url": "https://x.com/factbird_aps",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Factbird - LinkedIn Food and beverage, pharmaceutical, packaging, and industrial manufacturers use Factbird to cut downtime, increase OEE, and run every site to the same standard.",
+    "url": "https://www.linkedin.com/company/factbird-aps",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird - LinkedIn Factbird is a game-changing manufacturing intelligence solution that simplifies data capture, analysis, and action. We help manufacturers increase efficiency and reduce waste with easy-to-set-up...",
+    "url": "https://www.linkedin.com/products/factbird-aps-factbird/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird - LinkedIn Factbird helps manufacturers see why their lines stop and what to fix first. Its production monitoring and OEE software collects live data from machines and operators, so teams can move away from...",
+    "url": "https://dk.linkedin.com/company/factbird-aps",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird | LinkedIn Factbird helps manufacturers see why their lines stop and what to fix first. Its production monitoring and OEE software collects live data from machines and operators, so teams can move away from...",
+    "url": "https://de.linkedin.com/company/factbird-aps",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The FactBird - FacebookFact Bird - FacebookFact.Bird - FacebookFactbird - Exciting milestone alert ... - FacebookYouTube channel - FactBird | By Fact.Bird | FacebookYouTube channel- FactBird | By Fact.Bird - FacebookYouTube channel.. FactBird | By Fact.Bird - Facebook Aug 3, 2024 · The FactBird. 141 likes. This is an official page of The FactBird YouTube channel. Search and get a lot of awesome an",
+    "url": "https://www.facebook.com/thefactbird/",
+    "pass": 3
+   },
+   {
+    "quote": "Fact Bird - Facebook Fact Bird is on Facebook. Join Facebook to connect with Fact Bird and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/fact.bird.2024/",
+    "pass": 3
+   },
+   {
+    "quote": "Fact.Bird - Facebook Mar 16, 2024 · YouTube channel = 😊 FactBird 😊 YouTube channel = 😊 FactBird 😊 Kalpita Malla and Debjit Bhowmik 2",
+    "url": "https://www.facebook.com/FactBird/",
+    "pass": 3
+   },
+   {
+    "quote": "Factbird - Exciting milestone alert ... - Facebook May 7, 2024 · 🚀 Exciting milestone alert 🚀 Factbird has surpassed €5 million in Annual Recurring Revenue (ARR), officially entering its scale-up phase! This milestone...",
+    "url": "https://www.facebook.com/Factbirdaps/posts/-exciting-milestone-alert-factbird-has-surpassed-5-million-in-annual-recurring-r/422877437157262/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.factbird.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/advanced-manufacturing-analytics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/product/built-in-manufacturing-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/capabilities/customized-software-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/production-monitoring-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/oee-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/quality-and-compliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/connected-worker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/solutions/utility-monitoring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/food-and-beverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/consumer-packaged-goods",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/paper-plastic-and-packaging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/industrial-equipment-and-devices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/pharmaceutical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/construction-and-building",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/case-studies/wente-vineyards",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/644a3176eea06fac2c565e21/6687f0096f2d839e3329b8e3_Manufacturing%20Intelliengce%20Connecting%20Data%20Sources.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/644a3176eea06fac2c565e21/647512f890745d54a1d9b773_Layer_1%20(12).svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/644a3176eea06fac2c565e21/6475112bb7016b57bf920b24_Layer_1%20(3).svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/644a3176eea06fac2c565e21/65f2d3df92ff102b0b808d5b_Scrap%20and%20waste%20analysis%20for%20manufacturing%20Factbird.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ga-match.co.jp/ai-catalog/factbird/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saasbrowser.com/ja/saas/116872/factbird",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ga-match.co.jp/ai-catalog/factbird/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261113769016/en/Factbird-Launches-Visual-Intelligence-and-Factbird-MCP-AI-That-Sees-the-Shop-Floor-and-Connects-to-Any-AI-Assistant",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/factbird",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/factbird/case-study/80-acres-farms-replaces-paper-logs-with-factbird-in-48-hours",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/factbird.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489026-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/factbird",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/factbird/__vZIps5kcP-GtDdqTQAc2ov2vSe2vjF0Ah5aGbFuaqcs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/factbird_aps",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/factbird-aps",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/factbird-aps-factbird/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dk.linkedin.com/company/factbird-aps",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/factbird-aps",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thefactbird/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fact.bird.2024/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FactBird/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Factbirdaps/posts/-exciting-milestone-alert-factbird-has-surpassed-5-million-in-annual-recurring-r/422877437157262/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/factbird_aps",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Factbird 日本 導入",
+   "results": [
+    "https://ga-match.co.jp/ai-catalog/factbird/",
+    "https://www.factbird.com/",
+    "https://saasbrowser.com/ja/saas/116872/factbird",
+    "https://www.factbird.com/news/factbird-turns-claude-for-manufacturing-into-an-ai-agent-that-knows-your-shop-floor",
+    "https://ektos.net/da/cases/from-challenge-to-solution-how-factbird-transitioned-its-iot-device-production-to-europe/",
+    "https://support.factbird.com/hc/en-us/sections/25884301532060-Set-Up-Your-Hardware",
+    "https://webcatalog.io/ja/apps/factbird"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Factbird Japan",
+   "results": [
+    "https://www.factbird.com/",
+    "https://ga-match.co.jp/ai-catalog/factbird/",
+    "https://www.factbird.com/solutions/manufacturing-intelligence",
+    "https://www.businesswire.com/news/home/20261113769016/en/Factbird-Launches-Visual-Intelligence-and-Factbird-MCP-AI-That-Sees-the-Shop-Floor-and-Connects-to-Any-AI-Assistant",
+    "https://www.linkedin.com/company/factbird-aps/home/",
+    "https://cloud.factbird.com/",
+    "https://dashbird.factbird.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird manufacturing customer case study",
+   "results": [
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.factbird.com/pl/resources/case-studies",
+    "https://www.casestudies.com/company/factbird",
+    "https://www.casestudies.com/company/factbird/case-study/80-acres-farms-replaces-paper-logs-with-factbird-in-48-hours",
+    "https://www.featuredcustomers.com/vendor/factbird/case-studies",
+    "https://support.factbird.com/hc/en-us",
+    "https://valuehub.valuecore.ai/valuehub/category/erp_manufacturing_manufacturing_intelligence_software/factbird/business-documents"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.rubrik.com/partners",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/factbird.com",
+    "https://pitchbook.com/profiles/company/489026-71",
+    "https://compworth.com/company/factbird",
+    "https://tracxn.com/d/companies/factbird/__vZIps5kcP-GtDdqTQAc2ov2vSe2vjF0Ah5aGbFuaqcs",
+    "https://www.cbinsights.com/company/blackbird-4/financials",
+    "https://acquirezy.com/organization/factbird-aps",
+    "https://www.zoominfo.com/c/factbird-aps/5000000251"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Factbird",
+   "results": [
+    "https://note.com/forestbird_with/n/n2ef91d4aaf0c?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/tag/Meta+Muse",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/10works/n/n136cb79c9035",
+    "https://note.com/ruuuko0329/n/n12d5e33bd6a6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Factbird",
+   "results": [
+    "https://x.com/factbird_aps",
+    "https://x.com/",
+    "https://x.com/factcheckbird",
+    "https://x.com/Scientific_Bird",
+    "https://x.com/factretriever",
+    "https://x.com/Lwax4na/status/2119158567148343689",
+    "https://x.com/TbirdTmoney"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Factbird",
+   "results": [
+    "https://www.linkedin.com/company/factbird-aps",
+    "https://www.linkedin.com/products/factbird-aps-factbird/",
+    "https://dk.linkedin.com/company/factbird-aps",
+    "https://de.linkedin.com/company/factbird-aps",
+    "https://dk.linkedin.com/in/sorenschoennemann",
+    "https://uk.linkedin.com/jobs/view/large-enterprise-account-director-emea-at-factbird-4482845356",
+    "https://uk.linkedin.com/jobs/view/operational-excellence-consultant-manufacturing-intelligence-at-factbird-4493431239"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Factbird",
+   "results": [
+    "https://www.facebook.com/thefactbird/",
+    "https://www.facebook.com/fact.bird.2024/",
+    "https://www.facebook.com/FactBird/",
+    "https://www.facebook.com/Factbirdaps/posts/-exciting-milestone-alert-factbird-has-surpassed-5-million-in-annual-recurring-r/422877437157262/",
+    "https://www.facebook.com/FactBird/videos/youtube-channel-factbird/320951476224971/",
+    "https://www.facebook.com/FactBird/videos/youtube-channel-factbird/335977428055709/",
+    "https://www.facebook.com/FactBird/videos/833081400911343/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.factbird.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://www.cbinsights.com/company/blackbird-4/people",
+    "https://dk.linkedin.com/in/sorenschoennemann",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Factbird X 投稿",
+   "results": [
+    "https://x.com/factbird_aps",
+    "https://www.factbird.com/",
+    "https://cloud.factbird.com/",
+    "https://dashbird.factbird.com/",
+    "https://support.factbird.com/hc/en-us/articles/27013124880668-How-to-sign-an-activity",
+    "https://support.factbird.com/hc/en-us/articles/27593041617308-How-to-create-a-report",
+    "https://auth.cloud.rc.factbird.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

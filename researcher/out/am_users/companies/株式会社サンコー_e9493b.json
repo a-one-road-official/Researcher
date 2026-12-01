@@ -1,0 +1,1612 @@
+{
+ "name": "株式会社サンコー",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T19:44:19.310061+00:00",
+ "official_url": "http://www.sko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長 田村 正則（たむら まさのり） 代表取締役社長 竹村 潔（たけむら きよし）",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役会長（経営基盤、財務）",
+    "value": "田村 正則",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長（全般）",
+    "value": "竹村 潔",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "560名（連結：2026年3月現在）",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車関連製品、事務機関連製品、デジタル家電関連製品に関するプレス製品、 メカトロ製品及びプラスチック製品の製造販売",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "本社：〒399-0782 長野県塩尻市広丘野村959番地 工場：堀金工場、三田工場、梓川工場、福岡耳納工場",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "営業拠点",
+    "value": "愛知県安城市、福岡県久留米市",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "label": "工場",
+    "value": "堀金工場、三田工場、梓川工場、福岡耳納工場",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "label": "全工場ISO9001",
+    "value": "2000年版を認証取得",
+    "url": "https://www.sko.co.jp/corporate/history",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上（連結）",
+    "value": "182億8,900万円（2026年3月期）",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先（50音順）（敬称略）",
+    "value": "株式会社アイシン、Astemo株式会社、NECプラットフォームズ株式会社、大崎電気工業株式会社、オートリブ株式会社、キヤノン株式会社、京セラ株式会社、しげる工業株式会社、ジョイソン・セイフティ・システムズ・ジャパン合同会社、株式会社GSユアサ、住友電装株式会社、株式会社住理工大分AE、ソニー株式会社、TDK株式会社、株式会社デンソー、株式会社デンソーテン、株式会社東芝、株式会社豊田自動織機、株式会社ニコン、ニチコン株式会社、株式会社ニフコ、ビークルエナジージャパン株式会社、三菱電機モビリティ株式会社、矢崎総業株式会社、ヤマハ発動機株式会社 他",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒399-0782 長野県塩尻市広丘野村959番地",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは、これまでお客様のご要望に応じ、高品質で低価格な製品を提供し続けることで、多くのお客様から信頼をいただいております",
+    "url": "https://www.sko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連製品、事務機関連製品、デジタル家電関連製品に関するプレス製品、",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "quote": "メカトロ製品及びプラスチック製品の製造販売",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成形解析（シミュレーション）を活用した金型設計と、高い生産性を誇る自社製ロボット搬送装置により、高品質な製品を提供します",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品形状に合わせて最適なフランジ形状を設定するため、材料使用量を最小限に抑えた環境にやさしいモノづくりを実現しています",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "掲載画像と類似製品では、絞り深さ70mm程度までの実績があります",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "プレス製品は堀金と耳納の2工場で量産加工を行っています",
+    "url": "https://www.sko.co.jp/facilities/press",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品量産設備 - 株式会社サンコー",
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "射出成型機は15t~350tまでの縦型･横型を合わせて60台を保有しています｡また､ｲﾝｻｰﾄやｱｾﾝﾌﾞﾘ等の複合製品も数多く生産しています｡",
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、グローバル競争が激化する中で日本の部品メーカー自体の立ち位置が徐々に難しくなる中で、これからも企業として永続的に発展・存続していくためには、もう一度自分たちの技術を足元から見直し、単なる部品製造にとどまらない高付加価値製品をお客様に提供するために新たな段階に進むべき時であると強く考えております",
+    "url": "https://www.sko.co.jp/corporate/greeting",
+    "pass": 1
+   },
+   {
+    "quote": "設備力、開発技術力、生産技術力、価格競争力、人材力、これらの抜本的強化を行い、サンコーのメーカーとしての根幹を徹底して見直すことで、「特定の製品：サンコー」といったブランド力の強化を図っていきたいと考えております",
+    "url": "https://www.sko.co.jp/corporate/greeting",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、精密プレス加工を中核とし、電子機器、車載製品、EV関連部品の一貫生産体制を構築することで、大手企業と直接取引が可能な高い技術力を強みとしてまいりました",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1961年の創業以来、社是である「我々会社の目的は社会の要請に応じ優秀な製品を最も廉価で生産・供給する事によってお互の福利を増進するにある」を経営理念として、プレス部品、プラスチック部品、組立ユニットを中心に、電機製品および自動車製品向けの部品・ユニットを生産してまいりました",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "当社はデジタル技術が進化する新しい社会で、技術やスピードが更に進化した製品・サービスを提供していくためには、DXの推進が不可欠であると考えております",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "更に長年取引のある既存顧客に対しても付加価値の高い製品を提供していき、より一層信頼を高めていけると考えております",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、これらの取り組みが、当社の経営理念である「我々会社の目的は社会の要請に応じ優秀な製品を最も廉価で生産・供給する事によってお互の福利を増進するにある」を、デジタル時代にふさわしい形で実現していきます",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "これらの取り組みにより、現場のムリ・ムダ・ムラを大幅に削減し、高品質な製品を安定的に供給することで競争力を高め、 (1)デジタルを活用した営業・見積・受注活動の高度化、(2)現場作業の省人化・自動化（ロボット化等）、(3)データ活用による生産効率化と品質の作り込みを行い、当社の課題である新規顧客を獲得するとともに、既存顧客に対しての技術力と信頼性を一層高め、売上・利益の拡大と会社の持続的発展を目指します",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "2030年までに高付加価値製品の受注比率を20％以上に高める",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、CS精神に根ざした企業活動を展開しており、高品質の製品を供給することはもとより、社会・地球環境にも配慮した製品をつくることも重要だと考えます",
+    "url": "https://www.sko.co.jp/corporate/environment",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計段階で肉厚減少率の解析を行い、クラックの発生を未然に防ぐ最適な製品づくりに取り組んでいます",
+    "url": "https://www.sko.co.jp/product/press-02",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成型シミュレーションを活用することで、初期トライから高品質な製品を短納期で提供可能です",
+    "url": "https://www.sko.co.jp/product/press-03",
+    "pass": 1
+   },
+   {
+    "quote": "ランニングコストの面でも優れた製品となっています",
+    "url": "https://www.sko.co.jp/product/plastic-02",
+    "pass": 1
+   },
+   {
+    "quote": "プレスの強度と樹脂の形状自由度を融合させた製品が可能です",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "プレスと樹脂を共に社内対応出来る強みを生かし、 長年培った独自の技術により製品精度を確保します",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "また、摺動部（スライド部）には最適な材料を選定し、動作音の低減と製品の長寿命化を両立しました",
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-01",
+    "pass": 1
+   },
+   {
+    "quote": "よる経済への影響を懸念し保守的に見込んでいたものの、主力事業である自動車関連製品はＨＥＶや",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "では一部の自動車および弱電関連製品の受注が好調で、売り上げを押し上げました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "このような状況下、当社グループ（当社及び連結子会社）の経営状況は、主力事業である自動車関連製品は、一部",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "メーカーによるＢＥＶ開発計画の中止の影響で新製品（新型車）の受注に大きな影響が生じました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループの製品別概況は、次の通りであります",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "安全関連、車載電装品等の自動車関連製品の売上高は76億３千６百万円（前年同期比20.3％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "電力会社向けスマートメーター等の住宅設備関連製品の売上高は４億８千２百万円（前年同期比45.9％減）とな",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "デジタルカメラ等のデジタル家電関連製品の売上高は12億５百万円（前年同期比28.3％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プリンター等の事務機関連製品の売上高は１億２千４百万円（前年同期比14.9％減）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その他の製品の売上高は３億２千２百万円（前年同期比22.5％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "子部品関連製品、産業用機器関連製品であります",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品 255,238 230,113",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ナフサ由来の製品の価格上昇や納入制限など不安定な状況が続いています",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "このような状況下、当社グループ（当社及び連結子会社）の経営状況は、主力の自動車関連製品で、以前より生産",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ジタル家電関連製品ではデジタルカメラの受注が計画を上回る結果となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社グループの製品別概況は、次の通りであります",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "安全関連、車載電装品等の自動車関連製品の売上高は37億７千９百万円（前年同四半期比21.9％増）となりまし",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "電力会社向けスマートメーター等の住宅設備関連製品の売上高は２億３千５百万円（前年同四半期比47.3％減）",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "デジタルカメラ等のデジタル家電関連製品の売上高は５億８千万円（前年同四半期比31.9％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プリンター等の事務機関連製品の売上高は６千２百万円（前年同四半期比21.4％減）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その他の製品の売上高は１億９千万円（前年同四半期比69.2％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "子部品関連製品、産業用機器関連製品であります",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品 255,238 260,058",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "料ロスの削減、製品の小型・計量化や部品点数の削減、リサイクル・リ",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車関連製品、住宅設備関連製品、事務機関連製品、デジタル家電関連",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品に関するプレス製品、メカトロ製品及びプラスチック製品の製造販売",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "主力の自動車関連製品は既存製品に加え新規量産開始もあり売上が好調だった",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ことや新製品向けの生産設備・金型売上が寄与し、売上高は計画を上回る好調",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特に、製品洗浄に用いられるジクロロメタン（塩化メ",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2.プレス製品・組立製品、プラスチック製品及びメカトロ組立製品の製造",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "易に分けられない製品や備品類の分別やプラスチック製の梱包資材の再資源化が課題となって",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お客様のニーズに柔軟に対応し、高品質な製品を短納期かつ安定的に供給します",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に満足していただけるよう高品質な製品を短納期かつ安定的に供給いたします",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "長年の実績と、幅広いラインナップでお客様の合金生産を手助けいたします",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ製品に対する品質向上が強く求められている今、多くのメリットが認められ、急速に普及が進んでおります",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車関連製品、事務機関連製品、デジタル家電関連製品に関するプレス製品、",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 1
+   },
+   {
+    "quote": "各種精密プレス金型および治工具製作、精密プレス加工等を目的として株式会社サンコーの商号により資本金1,600万円をもって長野県岡谷市に設立",
+    "url": "https://www.sko.co.jp/corporate/history",
+    "pass": 1
+   },
+   {
+    "quote": "自動車エアバッグ用角絞り加工 - 株式会社サンコー",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成形解析（シミュレーション）を活用した金型設計と、高い生産性を誇る自社製ロボット搬送装置により、高品質な製品を提供します",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計時にプレス成形シミュレーションを活用することで、実試作時のエラーを最小限に抑え、短納期での初品納入が可能です",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "自社製のロボット搬送装置により、月間数十万個の安定した生産が可能です",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "生産ラインは、順送ラインとロボットラインになります",
+    "url": "https://www.sko.co.jp/facilities/press",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の重要部品の溶接にも対応可能な多関節溶接ロボットを保有",
+    "url": "https://www.sko.co.jp/facilities/press",
+    "pass": 1
+   },
+   {
+    "quote": "人とロボットの協働作業による組み立てラインで",
+    "url": "https://www.sko.co.jp/facilities/press",
+    "pass": 1
+   },
+   {
+    "quote": "スカラロボットを活用したナットおよびカラーの供給を",
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "産業ロボットを活用した検査機への部品供給から梱包までを",
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "部品の供給、取り出しを双腕ロボットを利用して省人化",
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1963年の創業以来、精密プレス加工技術を核にテレビやデジタルカメラなどの身近な電子機器、自動車の内装やカーナビ、ETCといった車載商品を支える部品を製造してきました",
+    "url": "https://www.sko.co.jp/corporate/greeting",
+    "pass": 1
+   },
+   {
+    "quote": "金型の設計製作からメカユニットの組立まで一貫生産可能な体制を敷き、国内大手メーカーを含む「幅広いお客様」と直接のお取引があることが当社の強みです",
+    "url": "https://www.sko.co.jp/corporate/greeting",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、金型設計・加工における専門技術者の育成、高性能な生産設備への投資、そして顧客の品質・納期要求に的確に応える顧客本位の組織マネジメントを通じて、お客様の期待に応えながら、長年にわたり堅実な経営を続けてきました",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1961年の創業以来、社是である「我々会社の目的は社会の要請に応じ優秀な製品を最も廉価で生産・供給する事によってお互の福利を増進するにある」を経営理念として、プレス部品、プラスチック部品、組立ユニットを中心に、電機製品および自動車製品向けの部品・ユニットを生産してまいりました",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "この理念に基づき、当社は金型技術を核とした強みをさらに進化させ、品質・コスト・納期（QCD）・サービスを総合的に高め、更に人材育成・社会貢献活動も推進し、より幅広い分野の多くの顧客から選ばれ続ける企業へと成長していきます",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "プレス・プラスチック金型技術などの固有技術",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "国内の自動車部品メーカー、電気機器メーカー等、多くの優良企業と長期的に取引",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "長年の取引規模による金型の安定した受注と効率的な生産",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "まず、営業・金型設計・品質・量産・サプライチェーンなど、全社の業務プロセスをデジタル化し、データを正確かつ迅速に活用できる基盤を整備します",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、営業・金型設計・品質・量産・サプライチェーンなど、全社の業務プロセスをデジタル化し、製販一体の情報共有、設計や量産準備の効率化、トレーサビリティの確立、サプライチェーンの最適化などを実現します",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "これらの取り組みにより、現場のムリ・ムダ・ムラを大幅に削減し、高品質な製品を安定的に供給することで競争力を高め、 (1)デジタルを活用した営業・見積・受注活動の高度化、(2)現場作業の省人化・自動化（ロボット化等）、(3)データ活用による生産効率化と品質の作り込みを行い、当社の課題である新規顧客を獲得するとともに、既存顧客に対しての技術力と信頼性を一層高め、売上・利益の拡大と会社の持続的発展を目指します",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "(2) 金型設計・開発技術のデジタル化",
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "pass": 1
+   },
+   {
+    "quote": "ISO9001 認証取得（プレス金型）",
+    "url": "https://www.sko.co.jp/corporate/iso-iatf",
+    "pass": 1
+   },
+   {
+    "quote": "当社は品質マネジメントの国際規格であるISO9001を2005年に認証取得し、お客様に安心していただける品質管理システムを構築しておりましたが、この度、自動車産業の国際的な品質マネジメント規格であるIATF16949を認証取得しました",
+    "url": "https://www.sko.co.jp/corporate/iso-iatf",
+    "pass": 1
+   },
+   {
+    "quote": "自動車助手席用エアバッグ部品 - 株式会社サンコー",
+    "url": "https://www.sko.co.jp/product/press-02",
+    "pass": 1
+   },
+   {
+    "quote": "高性能・最新鋭のマシニングセンターによりパーツを3D加工して金型を製作することで、高精度な深絞り形状を実現します",
+    "url": "https://www.sko.co.jp/product/press-02",
+    "pass": 1
+   },
+   {
+    "quote": "DC-DCコンバータ 車体取付用ブラケット",
+    "url": "https://www.sko.co.jp/product/press-03",
+    "pass": 1
+   },
+   {
+    "quote": "車体取付部については、検査治具等を用いた確実な品質保証体制を整えています",
+    "url": "https://www.sko.co.jp/product/press-03",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作前にプレス成型解析を活用することで最適な工程をシミュレートします",
+    "url": "https://www.sko.co.jp/product/press-04",
+    "pass": 1
+   },
+   {
+    "quote": "ヒンジ部は成形直後に治具による矯正開閉を行うことで柔軟性を持たせ、低温環境下でも割れが発生しないよう最適なチューニングを施しています",
+    "url": "https://www.sko.co.jp/product/plastic-01",
+    "pass": 1
+   },
+   {
+    "quote": "ベースには金型の駒替えによる2機種切り替え機構を採用しており、1つの金型で複数機種の生産対応が可能です",
+    "url": "https://www.sko.co.jp/product/plastic-01",
+    "pass": 1
+   },
+   {
+    "quote": "多数個取りで450tクラスの成形機を使用するため、金型交換の効率化を図っています",
+    "url": "https://www.sko.co.jp/product/plastic-02",
+    "pass": 1
+   },
+   {
+    "quote": "マグネットクランプ（電磁力による金型固定）やマルチカプラ（複雑な冷却水管をまとめてワンタッチで接続）を導入することで、生産効率のさらなる向上を実現しています",
+    "url": "https://www.sko.co.jp/product/plastic-02",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを組み込んだ効率の良い生産ラインを構築しています",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の安全規格に適合させるため、一定の衝撃が加わった際に動作を規制する機構を搭載しています",
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-03",
+    "pass": 1
+   },
+   {
+    "quote": "絞り多用のプレス部品を採用することにより、自動車に必要とされる軽量化・高強度化を同時に可能にしました",
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-03",
+    "pass": 1
+   },
+   {
+    "quote": "よる経済への影響を懸念し保守的に見込んでいたものの、主力事業である自動車関連製品はＨＥＶや",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "では一部の自動車および弱電関連製品の受注が好調で、売り上げを押し上げました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "このような状況下、当社グループ（当社及び連結子会社）の経営状況は、主力事業である自動車関連製品は、一部",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "安全関連、車載電装品等の自動車関連製品の売上高は76億３千６百万円（前年同期比20.3％増）となりました",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "このような状況下、当社グループ（当社及び連結子会社）の経営状況は、主力の自動車関連製品で、以前より生産",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "安全関連、車載電装品等の自動車関連製品の売上高は37億７千９百万円（前年同四半期比21.9％増）となりまし",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社は、精密プレス加工と金型技術を基盤に、設計・製作から加工、組",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車関連製品、住宅設備関連製品、事務機関連製品、デジタル家電関連",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "主力の自動車関連製品は既存製品に加え新規量産開始もあり売上が好調だった",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ことや新製品向けの生産設備・金型売上が寄与し、売上高は計画を上回る好調",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "禁止10物質）および自動車業界を中心とするELV指令（使用禁止4物質）で規制される物質の使用は",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対象範囲 1. プレス金型、プラスチック金型の設計・開発及び製造",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "サイクル・リユース率向上のため、プラスチック成形でのホットランナー金型導入による発生",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "源対策を積極的に推進するほか、金型交換時のパージ樹脂削減、複合品や備品等の有価物化に",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "産業廃棄物の排出については、金型構造改善による材料使用量の削減、材料、部品、備品な",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・資源効率化の面では、成形金型のホットランナー化により材料使用量を2.5t削減する成果",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "488 Moo 4, Tambol U-Thai, Amphur U-thai,",
+    "url": "https://www.sko.co.jp/corporate/office",
+    "pass": 1
+   },
+   {
+    "quote": "楽天やAmazonにも出店し、各カテゴリでランキング1位も度々獲得",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "お支払い方法は、クレジットカード、代金引換、銀行振込（前払い）、コンビニ先払い、キャリア決済、PayPay、AmazonPay、楽天ペイ、ペイディよりお選びいただけます",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "Anker MagGo Wireless Charging Station (3-in-1 Stand)をAmazonで確認する",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonでサンコー 3台同時に力強く充電できるワイヤレス充電器を探す",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "※当記事はAmazonアソシエイト・楽天アフィリエイトプログラムを利用しています",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonでサンコー 半固体 モバイルバッテリー 5000mAhを探す",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "※当記事はAmazonアソシエイト・楽天アフィリエイト・バリューコマース（Yahoo!ショッピング）・A8.netのアフィリエイトプログラムを利用しています",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【Amazonで見る】サンコー ひんやり水流快眠マット",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型設計時にプレス成形シミュレーションを活用することで、実試作時のエラーを最小限に抑え、短納期での初品納入が可能です",
+    "url": "https://www.sko.co.jp/product/press-01",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや短納期など柔軟な対応で販売しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットや短納期など、柔軟に対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "3種類のサイズで、小ロットや短納期などに柔軟に対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "在庫販売し小ロット短納期にも対応しております",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナルの献立(OEM)製造を小ロットにて承ります",
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "プレスの強度と樹脂の形状自由度を融合させた製品が可能です",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "プレスと樹脂を共に社内対応出来る強みを生かし、 長年培った独自の技術により製品精度を確保します",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "プレスと樹脂の窓口を一本化出来ますので、 納期短縮が可能となります",
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "pass": 1
+   },
+   {
+    "quote": "源対策を積極的に推進するほか、金型交換時のパージ樹脂削減、複合品や備品等の有価物化に",
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "マグネシウム地金（Mg 99.9%）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "安定した品質の純マグネシウムインゴットです",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタン（Titanium Aluminum）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンボロン（Titanium Boron Aluminum）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンタブレット（Titanium tablet）",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックフォームフィルターはアルミ合金の精製過程で使用することにより低コストで効率的に介在物の除去をすることが出来ます",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社サンコージャパン — Business Information サンコージャパンでは、 アルミニウム合金製造に必要な原料を海外より輸入し販売しております。 現代社会において暮らしに欠かせないアルミニウム。 お客様のニーズに柔軟に対応し、高品質な製品を短納期かつ安定的に供給します。",
+    "url": "https://www.sankojapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱製品 株式会社サンコージャパン — Feb 2, 2002 · アルミニウム新地金（Al99.7%）小型塊 小型塊（6.5kg） 安定した品質のアルミインゴットを、ハンドリングしやすい小型サイズで用意しております。小ロットや短納期など、柔軟に対応しております。",
+    "url": "http://www.sankojapan.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで一社で頼むには？小ロットの試作・金型・プレス・樹... — 試作から量産まで一社で頼むには？小ロットの試作・金型・プレス・樹脂成形・組立をワンストップで 公開： 2026年11月2日 ｜最終更新： 2026年11月2日 ｜最終点検： 2026年11月1日 ｜カテゴリ：一貫生産・受託設計｜運営：株式会社サンコー プレス部品・プラスチック成形品・調達部品を集めて ...",
+    "url": "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー（精密機械部品製造・機械設計製作） — 株式会社サンコーは千葉県野田市の精密機器部品製造会社です。工業用・産業用機械・部品・治工具等の製造、試作品など少ロットから生産致します。5軸複合機をはじめ、最新鋭の機械設備の導入を図り、より複雑で精密な加工の事業により地域へ社会へと貢献していきたいと考えております。",
+    "url": "https://sanko77-7.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社サンコー事業内容｜会社概要｜サンコー株式会社サンコー株式会社 ｜ 会社概要会社概要・代表挨拶 | 株式会社サンコー会社概要：株式会社サンコー会社情報-会社概要 | 株式会社サンコー株式会社サンコー — 会社概要 称号 株式会社サンコー 設立 昭和38年（1963年）9月2日 代表者 代表取締役会長 田村 正則（ 事業内容 調理現場がたすかる 一品 ひとしな を作ります。 ハレもケも、外食も給食も中食も。 オリジナルの献立 (OEM)製造を小ロットにて承ります 会社名 サンコー株式会社 （Thanko,inc.）東証プライム上場 日本毛織株式会社グループ 代表取締役CEO 荒井 太智（あらい たいち） 資本金 3,800万円 設立 2003年6月26日 所在地 〒101-0021 東京都千代田区外神田1-8-13 NREG秋葉原ビル 4階 適格請求書発行事業者登録番号 ",
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜会社概要｜サンコー株式会社 — 事業内容 調理現場がたすかる 一品 ひとしな を作ります。 ハレもケも、外食も給食も中食も。 オリジナルの献立 (OEM)製造を小ロットにて承ります",
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー株式会社 ｜ 会社概要 — 会社名 サンコー株式会社 （Thanko,inc.）東証プライム上場 日本毛織株式会社グループ 代表取締役CEO 荒井 太智（あらい たいち） 資本金 3,800万円 設立 2003年6月26日 所在地 〒101-0021 東京都千代田区外神田1-8-13 NREG秋葉原ビル 4階 適格請求書発行事業者登録番号 T3010001120157 事業内容 1. 家電製品の ...",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・代表挨拶 | 株式会社サンコー会社概要：株式会社サンコー会社情報-会社概要 | 株式会社サンコー株式会社サンコー — サンコーの会社概要をご紹介いたします。本社所在地やアクセス情報、連絡先メールアドレスも掲載しておりますので、ご入用の方はこちらをご参考ください。 また、弊社代表から皆さまへのメッセージもぜひご覧いただけますと幸いです。社名の由来となった「三つの幸せ」や、1962年の創業 ... 1975年に創業。自動販売機オペレーター、飲料製造販売、カフェ・レストラン事業、コンビニエンスストア事業などを展開。 サンコーは住環境づくりの専門商社です。 株式会社 サンコー お問い合わせ 082-285-0020 株式会社 サンコー ホーム 事業内容 施工実績 会社概要 お問合せフォーム 〒734-0021 広島県広島市南区上東雲町25-5 TEL (082) 285-0020 FAX",
+    "url": "https://www.sanko-gp.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報-会社概要 | 株式会社サンコー — サンコーは住環境づくりの専門商社です。",
+    "url": "https://www.kabu-sanko.jp/company_about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンコー株式会社 — ・お客様の個人情報およびいただいたお問い合わせ内容は厳重な取り扱いを行います。 ・休日を挟んだ場合やお問い合わせの内容によっては、回答までに日数がかかる場合がございます。 ・お問い合わせいただいた内容によっては、電子メールではなくお電話やお手紙で回答する場合もござい ...",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーお問い合わせ窓口 【公式】サンコー通販サイト — サンコーお問い合わせ窓口 | THANKO｜【公式】サンコー通販サイト｜サンコーの公式通販サイト ネッククーラーやラクアなどの人気家電がたくさん！「あっこれいいね!!」が、きっと見つかる。 おもしろくて役立つアイテムがいっぱいの通販サイト「サンコー通販オンラインショップ」です。",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜個人のお客様 | 株式会社サンコー — （プロパイダーによっては「迷惑メール」での受信もせず、はじかれてしまう可能性もございます）大変お手数ですが、「sanko-gp.co.jp」のドメインからのメールが受信できるように設定をお願いいたします。 設定方法は各携帯キャリアへお問い合わせ ...",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社サンコー — 株式会社サンコー 2026年度版会社案内 掲載のお知らせ 2026/08/20 PR TIMESでの弊社サンコーのニュースリリースが22のメディアサイトで転載・紹介されました 2026/08/19 デマンドレスポンスサービスの普及に向けた取り組みについて 2026/08/03 安青錦優勝！ ！！ 2026/07/31",
+    "url": "https://www.kabu-sanko.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 三甲株式会社 — お問い合わせ サンコーの製品やサービスに関するご質問やご依頼、カタログのご請求、会社情報等は以下よりお気軽にお問い合わせください。 お電話での お問い合わせ 各都道府県にございますお近くの 営業所へお問い合わせください。",
+    "url": "https://www.sanko-kk.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "【重要】お客様のメールアドレス流出に関するお詫びとお知らせ",
+    "url": "https://www.thanko.co.jp/view/company",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様の個人情報およびいただいたお問い合わせ内容は厳重な取り扱いを行います",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・休日を挟んだ場合やお問い合わせの内容によっては、回答までに日数がかかる場合がございます",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・お問い合わせいただいた内容によっては、電子メールではなくお電話やお手紙で回答する場合もございます",
+    "url": "https://www.sanko-kk.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーお問い合わせ窓口 【公式】サンコー通販サイト",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "※ご予約商品入荷時、メールにて入荷のご案内差し上げております",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "会員登録なし（ゲスト購入）のお客様はメールでのご連絡をお願いいたします",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かりした大切な個人情報（住所・氏名・メールアドレスなど）を、",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "■商品のご注文や出荷についてのお問い合わせ",
+    "url": "https://www.thanko.jp/view/page/support",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜個人のお客様 | 株式会社サンコー",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせいただいた内容に基づき、弊社担当よりお電話にて回答・確認をさせていただくことがございます",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "商品名（商品に関するお問い合わせの場合は、必ず商品名をご記入ください）",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、「sanko-gp.co.jp」のドメインよりメールを送信させていただきますが、プロパイダーによって、サーバー側でセキュリティの強化等により、弊社からのご連絡が迷惑メールと判断されている可能性がございます",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   },
+   {
+    "quote": "（プロパイダーによっては「迷惑メール」での受信もせず、はじかれてしまう可能性もございます）大変お手数ですが、「sanko-gp.co.jp」のドメインからのメールが受信できるように設定をお願いいたします",
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "THANKO (サンコー)はどこの国の家電ブランド？実店舗で買える？タンク... Jan 13, 2025 · THANKO (サンコー)のタンク式食器洗い乾燥機 工事不要！すぐに使えるタンク式食洗機 ラクアの最大の特長は、タンク式設計により水道工事が不要で、購入後すぐに使える点です。給水タンクに水を注ぐだけで使用可能なため、設置場所を選びません。さらに、蛇口からの給水にも対応しており ...",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口... Aug 31, 2026 · サンコー 3台同時に力強く充電できるワイヤレス充電器は、iPhone・Apple Watch・AirPodsの置き場所をひとつにまとめ、ケーブルを減らしたい方に向くQi2認証の3in1モデルです。 MPP25W対応機種と15V対応のUSB PD充電器を用意できるなら、最大25Wの充電も狙えます。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コ... Oct 29, 2026 · サンコーは2026年10月26日、半固体リチウムイオン電池を採用した薄型モバイルバッテリー「PD対応半固体モバイルバッテリー 5000mAh」（型番：TKMB26HBK-BT5000）を発売しました。 厚さ約11mmのスリムな本体に5,000mAhの容量と最大20WのUSB PD出力を詰め込み、電解液を半固体化することで液漏れや発火 ...",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦... Aug 26, 2025 · 【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？ 寝苦しい夜の救世主か、その実力と注意点を徹底レビュー でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成 2025年8月26日 14:09",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "Twitterで100RT以上の投稿。｜サンコー公式｜note Feb 16, 2023 · 「おひとりさま焼肉プレート」の商品ページの撮影がてら、ネタでオフィスで焼肉を焼いた様子を投稿してみたところ、「ワロタ😂」「サンコーヤベぇな（褒め」などの反響をいただきました。 RT数は127件。",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "THANKO(サンコー)はどこの国の家電ブランド？実店舗で買える？タンク式食器洗い乾燥機｜どこの国のメーカーなの？",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "THANKO(サンコー)はどこの国の家電ブランド？実店舗で買える？タンク式食器洗い乾燥機",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事はプロモーションが含まれています。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は生成AIを活用して作成しています。内容は運営者が確認し、わかりやすく整えて公開しています。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "家事の効率化を目指す人々にとって、食器洗いの負担を軽減する「タンク式食洗機」は画期的なアイテムです。THANKO（サンコー）が提供する「ラクア」は、工事不要で手軽に設置可能なシンプルかつ高機能な製品です。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、ラクアの特長や、どこの国の家電ブランドか、実店舗で買えるか、などを紹介します。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "THANKO(サンコー)のタンク式食器洗い乾燥機",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "ラクアの最大の特長は、タンク式設計により水道工事が不要で、購入後すぐに使える点です。給水タンクに水を注ぐだけで使用可能なため、設置場所を選びません。さらに、蛇口からの給水にも対応しており、既存の食洗機からの買い替えにも最適です。",
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口コミ評判と特徴 Qi2対応25Wとナイトライトを1台に集約｜ガジェット沼｜デスクすっきり環境",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器 のレビュー・口コミ評判と特徴 Qi2対応25Wとナイトライトを1台に集約",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーの「3台同時に力強く充電できるワイヤレス充電器」は、iPhone・Apple Watch・AirPodsを1か所にまとめるQi2認証の3in1充電スタンドです。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "最大25Wのワイヤレス充電に対応し、マグネットで位置を合わせやすいので、枕元やデスクの充電ケーブルを減らしたいときに役立ちます。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "3段階調光の昇降式ナイトライトも備えており、充電器だけでなくベッドサイドの灯りも兼ねたい方に向く1台です。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器の公式サイトで確認する",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー 3台同時に力強く充電できるワイヤレス充電器はこんな人におすすめ",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "次のような使い方をしたい方に、サンコー 3台同時に力強く充電できるワイヤレス充電器は合います。",
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コミ評判と特徴 厚さ11mmの薄型設計と安全性を検証｜ガジェット沼｜デスクすっきり環境",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAh のレビュー・口コミ評判と特徴 厚さ11mmの薄型設計と安全性を検証",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコーは2026年10月26日、半固体リチウムイオン電池を採用した薄型モバイルバッテリー「PD対応半固体モバイルバッテリー 5000mAh」（型番：TKMB26HBK-BT5000）を発売しました。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "厚さ約11mmのスリムな本体に5,000mAhの容量と最大20WのUSB PD出力を詰め込み、電解液を半固体化することで液漏れや発火リスクを抑えた設計が特徴です。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "薄さと携帯性を重視してモバイルバッテリーを選びたい方、安全性にもこだわりたい方に向いている1台だと感じます。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "サンコー PD対応半固体モバイルバッテリー 5000mAhはこんな人におすすめ",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "こんな方にはチェックしてほしいモデルです。",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "シャツの胸ポケットにも入る薄型のモバイルバッテリーを探している方",
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦しい夜の救世主か、その実力と注意点を徹底レビュー｜でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "【口コミ】サンコー「ひんやり水流快眠マット」は本当に涼しい？寝苦しい夜の救世主か、その実力と注意点を徹底レビュー",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "でもでもサーチ※この記事にはPRが含まれます／一部AIにより作成",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "「夏の夜、暑くて何度も目が覚める…エアコンは寒いし、体がだるくなる…🥵」",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "「電気代を気にせず、朝までぐっすり眠れる方法はないかな？」",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "熱帯夜が続く日本の夏。快適な睡眠を求めて、多くの人が頭を悩ませています。",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "そんな\"睡眠難民\"の救世主として登場したのが、ユニークな家電でおなじみのサンコーが開発した「",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "エアコンのように冷えすぎず、扇風機のように生ぬるくない。マット内に冷たい水を循環させることで、ひんやりと心地よい眠りを提供するという画期的なアイテムです。「寝苦しさから解放された！」という声がある一方で、「準備や手入れが面倒」「音が気になる」といった気になる口コミも…。",
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "pass": 3
+   },
+   {
+    "quote": "Twitterで100RT以上の投稿。｜サンコー公式",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "Twitterを担当していると気になるのが、RT数やいいね数。",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "今回はTwitterで100RTこえた投稿をいくつかご紹介します。人気の企業垢さんにはなかなか手が届きませんが、ご参考までにご覧いただけるとうれしいです。",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "Twitterを運営しているとつねにネタ不足に陥ります。入社当初はひたすら調理家電で料理をつくって投稿したり、オフィスで焼肉したりといろいろと冒険していました。",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "」の商品ページの撮影がてら、ネタでオフィスで焼肉を焼いた様子を投稿してみたところ、「ワロタ😂」「サンコーヤベぇな（褒め」などの反響をいただきました。RT数は127件。",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "https://t.co/SW6fAhOKoh",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "pic.twitter.com/ZFvs4vVf0u",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   },
+   {
+    "quote": "— サンコーレアモノショップ公式 (@thanko_web)",
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "サンコーインダストリー（株） | LinkedIn サンコーインダストリー（株） 卸売業 大阪市西区、大阪府 10人のフォロワー",
+    "url": "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "サンコー | Chiyoda-ku Tokyo - Facebook株式会社サンコー | Koto-ku Tokyo - Facebook株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Oct 16, 2026 · サンコー, Chiyoda. 11,283 followers · 19 talking about this · 35 were here. 面白くて役立つ家電、生活用品、PCグッズなどを企画・製造・販売する Apr 30, 2024 · 株式会社サンコーさんの インパクト大の『やぶる』お年賀状 昨年2021年の「印刷は終わった」の スクラッチ印刷のお年賀に引き",
+    "url": "https://www.facebook.com/thanko.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー | Koto-ku Tokyo - Facebook株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Apr 30, 2024 · 株式会社サンコーさんの インパクト大の『やぶる』お年賀状 昨年2021年の「印刷は終わった」の スクラッチ印刷のお年賀に引き続き、 今回は、やぶることで現れる小さな文字が、 これからサンコーさんが 創り出していくものというメッセージだそう。 Dec 27, 2018 · 株式会社サンコー. 553 likes. 当社は、BPOサービス、電子ファイリングサービス、GIS、システム開発、デ Mar 19, 2026 · 株式会社サンコ",
+    "url": "https://www.facebook.com/sanko1.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー - Facebook株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Dec 27, 2018 · 株式会社サンコー. 553 likes. 当社は、BPOサービス、電子ファイリングサービス、GIS、システム開発、デ Mar 19, 2026 · 株式会社サンコー is at 幕張メッセ (Makuhari Messe). 本日から三日間、スーパーマーケットトレードショウ に出展しております。 5ホール507にてお待ちしております！ 是非お立ち寄り ください！ またまた開催中のご案内で申し訳ありません。 Nov 10, 2026 · サンコー物産株式会社. 371 followers · 71 t",
+    "url": "https://www.facebook.com/sancoh.company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンコー - Facebookサンコー物産株式会社 - FacebookSanko Corporation （三幸コーポレーション） | Numazu-shi Shizuoka株式会社サンコー技研 - Facebook Mar 19, 2026 · 株式会社サンコー is at 幕張メッセ (Makuhari Messe). 本日から三日間、スーパーマーケットトレードショウ に出展しております。 5ホール507にてお待ちしております！ 是非お立ち寄り ください！ またまた開催中のご案内で申し訳ありません。 Nov 10, 2026 · サンコー物産株式会社. 371 followers · 71 talking about this. 私たちは、住環境資材のスペシャリスト集団です！ Mar 15, 2026 · Sanko Corporation （三幸コーポレーション）, Num",
+    "url": "https://www.facebook.com/sanko.kashi/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "サンコー【公式】 on X: \"\\ 雨の日もごきげんに♪ ／ ニッケ × サンコ... Jul 6, 2026 · \\ 雨の日もごきげんに♪ ／ ニッケ🐏 × サンコー🔌 プレゼントキャンペーン🥳🎉 お家でも外でもごきげんにすごせる セットを1名様にプレゼント☔️🎁 ☁️パッチワーククッションカバー ⛱️ファンブレラPOLE PLUS グレー 応募方法 ①@nikke_woolen と @thanko_web をフォロー ②この投稿をリポスト ...",
+    "url": "https://x.com/thanko_web/status/2071413341168554056",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/press-01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/facilities/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/facilities/plastic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/greeting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/sdgs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/dx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/iso-iatf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/environment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/corporate/safetyandhealth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/press-02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/press-03",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/press-04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/plastic-01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/plastic-02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/plastic-03",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/plastic-04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-03",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sko.co.jp/product/mechanism-development-design-04",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_261106.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Notice-About-Revisions-to-Consolidated-Earnings-Forecast_260807.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/Earnings-Report_261106.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/08/Earnings-Report_260807.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2026/11/2025-Environmental-Report.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sko.co.jp/wp-content/uploads/2022/11/top-product-img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.sanko2000.com/manufacturer/m02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sankojapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sankojapan.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-o.co.jp/company/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thanko.co.jp/view/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-kk.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thanko.jp/view/page/support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-gp.co.jp/contact-personal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mocchan/n/n0e944793e34f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mocchan/n/nadc12d7d38c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thanko.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanko1.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sancoh.company/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanko.kashi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/thanko_web/status/2071413341168554056",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンコー 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://www.sankojapan.com/",
+    "http://www.sankojapan.com/products/",
+    "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "https://sanko77-7.jp/",
+    "https://www.sanko-o.co.jp/product/product_1",
+    "https://www.sanko-kk.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー 会社概要 事業内容",
+   "results": [
+    "https://www.sko.co.jp/corporate/profile",
+    "https://www.sanko-o.co.jp/company/business",
+    "https://www.thanko.co.jp/view/company",
+    "https://www.sanko-gp.co.jp/about/",
+    "https://www.kabu-sanko.jp/company_about/",
+    "https://kk-sanko.jp/",
+    "https://sanko-group-co-jp.prm-ssl.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー お問い合わせ メール",
+   "results": [
+    "https://www.sanko-kk.net/contact/",
+    "https://www.thanko.jp/view/page/support",
+    "https://www.sanko-gp.co.jp/contact-personal/",
+    "https://www.kabu-sanko.jp/contact/",
+    "https://www.sanko-kk.co.jp/inquiry/",
+    "http://sanko-inner.com/お問い合わせ/",
+    "https://sanko-dan.co.jp/contact.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンコー",
+   "results": [
+    "https://note.com/dokonokuninano/n/n95ec9f0ea532",
+    "https://note.com/mocchan/n/n0e944793e34f",
+    "https://note.com/mocchan/n/nadc12d7d38c1",
+    "https://note.com/calm_tucan2717/n/n4ec9dee9d0f7",
+    "https://note.com/glad_sloth3100/n/nadf406f39a0d",
+    "https://note.com/monomaru/n/n82ed62aee540",
+    "https://note.com/sanko_pr/n/n01debab51fe3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンコー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com サンコー",
+   "results": [
+    "https://www.linkedin.com/company/sanko-america-corporation",
+    "https://www.linkedin.com/company/sanko-ib-co-ltd",
+    "https://jp.linkedin.com/company/サンコーインダストリー（株）",
+    "https://jp.linkedin.com/company/sunco-japan",
+    "https://in.linkedin.com/company/sanko-holding",
+    "https://mx.linkedin.com/company/sanko-electrónica-mexico-s.a.-de-c.v.",
+    "https://mg.linkedin.com/company/sanko-africa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンコー",
+   "results": [
+    "https://www.facebook.com/thanko.jp/",
+    "https://www.facebook.com/sanko1.co.jp/",
+    "https://www.facebook.com/sancoh.company/",
+    "https://www.facebook.com/sanko.kashi/",
+    "https://www.facebook.com/Sankobussan/",
+    "https://www.facebook.com/sankogiken/",
+    "https://www.facebook.com/sankoglobal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー note 社長",
+   "results": [
+    "https://www.sko.co.jp/corporate/profile",
+    "https://the-shashi.com/tse/6964/executives/",
+    "https://the-shashi.com/tse/6964/ceo/",
+    "https://kigyo-scope.jp/company/6964/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.kabu-sanko.jp/company_about/index.html",
+    "https://www.sko.co.jp/employ/ceo-message"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンコー X 投稿",
+   "results": [
+    "https://x.com/thanko_web/status/2071413341168554056",
+    "https://search.yahoo.co.jp/realtime/search/サンコー/",
+    "https://www.thanko.jp/",
+    "https://note.com/thanko_official/n/n42f26e9bfeb7",
+    "https://x.com/thanko_web/status/2110566345251471755",
+    "https://news.yahoo.co.jp/articles/c24e81a0cadbb2a7a6952c94eedc33c08836453d",
+    "https://help.x.com/ja/using-x/edit-post"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {}
+}

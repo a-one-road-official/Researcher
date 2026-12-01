@@ -1,0 +1,381 @@
+{
+ "name": "株式会社利久電器 本社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T19:17:35.721350+00:00",
+ "official_url": "http://www.rikyu-denki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "電子部品製造販売",
+    "url": "https://rikyu-denki.co.jp/info/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "17名（男子12名　女子5名）",
+    "url": "https://rikyu-denki.co.jp/info/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社】 〒396-0012  長野県伊那市上新田2595 電話 0265-72-2108    FAX  0265-72-6684 【東京営業所】 〒168-0073  東京都杉並区下高井戸1-35-8 電話  03-3304-2671    FAX  03-3304-2673 【佐渡工場】 〒952-0109  新潟県佐渡市新穂大野1874-3 電話  0259-22-3171    FAX  0259-22-3172 【小諸工場】 〒384-0808  長野県小諸市御影新田釜神1521 電話  0267-22-1394    FAX  0267-23-1356 【はびろ工場】 〒396-0041  長野県伊那市西箕輪羽広3417-1 電話  0265-72-8864   FAX0265-78-3010",
+    "url": "https://rikyu-denki.co.jp/info/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要納入先",
+    "value": "㈱秋月電子通商、加賀電子㈱、㈱公用商事、光洋電子工業㈱、㈱SANKYO、三和電気㈱、セイデンテクノ㈱、タイガー魔法瓶㈱、パナソニック㈱、ミクロン電気㈱グループ、三菱マテリアル㈱、ヤギシタ電機㈱、友晃電気㈱、理研電具製造㈱",
+    "url": "https://rikyu-denki.co.jp/info/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "固定抵抗器、抵抗ネットワーク、ハイブリッドIC、各種基板アッセンブリなどの主要製品を、小ロット短納期でニーズにお応えしております",
+    "url": "https://rikyu-denki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素皮膜抵抗、金属皮膜抵抗、厚膜抵抗、巻線抵抗、セメント抵抗、抵抗ネットワーク、ハイブリットＩＣ、各種アッセンブリなどの主要製品をラインナップし低抵抗から高抵抗まで対応しております",
+    "url": "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (32)",
+    "url": "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(32)",
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "pass": 3
+   },
+   {
+    "quote": "炭素皮膜抵抗、金属皮膜抵抗、厚膜抵抗、巻線抵抗、セメント抵抗、抵抗ネットワーク、ハイブリットＩＣ、各種アッセンブリなどの主要製品をラインナップし低抵抗から高抵抗まで対応しております",
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (32)",
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社、カタログラインナップRMシリーズの製造技術を応用したカスタム品となりますので、",
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(32)",
+    "url": "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "アミューズメント業界を中心に、産業機器分野など今後の国内ユーザーニーズである多品種小ロット、短納期態勢を実現し、すべてに誠意を持って対応することにより、ユーザーの大きな信頼を得ています",
+    "url": "https://rikyu-denki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "固定抵抗器、抵抗ネットワーク、ハイブリッドIC、各種基板アッセンブリなどの主要製品を、小ロット短納期でニーズにお応えしております",
+    "url": "https://rikyu-denki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、アミューズメント業界を中心に、産業機器分野など今後の国内ユーザーニーズである多品種小ロット、短納期態勢を実現し、すべてに誠意をもって対応することにより、ユーザーの信頼を得ています",
+    "url": "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、アミューズメント業界を中心に、産業機器分野など今後の国内ユーザーニーズである多品種小ロット、短納期態勢を実現し、すべてに誠意をもって対応することにより、ユーザーの信頼を得ています",
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "1. 自動返信メールとは別に、イプロスサイトよりメールを送信いたします",
+    "url": "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "pass": 3
+   },
+   {
+    "quote": "3. お問い合わせに対するご返答、今後の打ち合わせに関するご相談について返信をいたします",
+    "url": "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "プレート抵抗器 の製品一覧｜ 利久電器 - イプロス — プレート抵抗器 の製品一覧｜ 利久電器 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 株式会社利久電器 本社",
+    "url": "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rikyu-denki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rikyu-denki.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rikyu-denki.co.jp/mail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rikyu-denki.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://rikyu-denki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2326/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rikyu-denki.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047928/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkc.jp/cc/senkei/202311_system03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rikyu-denki.co.jp/mail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2326/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "利久電器 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://rikyu-denki.co.jp/",
+    "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "https://metoree.com/companies/2326/",
+    "https://www.indexpro.co.jp/SearchProduct/2424",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://pr.mono.ipros.com/rikyu-denki/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://denken-ec.com/trial/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "利久電器 本社 会社概要 事業内容",
+   "results": [
+    "https://rikyu-denki.co.jp/info/",
+    "https://mono.ipros.com/company/detail/2047928/",
+    "https://www.tkc.jp/cc/senkei/202311_system03",
+    "https://metoree.com/companies/2326/",
+    "https://www.sadoko.net/rikyu-denki/",
+    "https://compalyze.co.jp/company/2100001020943",
+    "https://www.atengineer.com/pr/rikyu-denki/company",
+    "https://companydata.tsujigawa.com/company2/2100001020943/",
+    "https://www.genkibiz.net/member/417/",
+    "https://pr.mono.ipros.com/rikyu-denki/information/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "利久電器 本社 お問い合わせ メール",
+   "results": [
+    "https://rikyu-denki.co.jp/mail/",
+    "https://mono.ipros.com/company/detail/2047928/category/70271/",
+    "https://metoree.com/companies/2326/",
+    "https://www.genkibiz.net/member/417/",
+    "https://www.sadoko.net/rikyu-denki/",
+    "https://pr.mono.ipros.com/rikyu-denki/",
+    "https://rikyu-denki.co.jp/",
+    "https://ssl2.attend.jp/e13643/contact/",
+    "https://www.mapion.co.jp/phonebook/M26039/20209/22030129167/",
+    "https://rikyu-japan.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 利久電器 本社",
+   "results": [
+    "https://note.com/spacefuu/n/n932849470a4d",
+    "https://note.com/majimuriko/n/nc18cbab04f97",
+    "https://note.com/mallmeguri/n/n475b67d5c595",
+    "https://note.com/clipcorporation/n/ncac634f36080",
+    "https://note.com/vast_bonobo3507/n/n9bb1d5901229",
+    "https://note.com/clipcorporation/n/n2af20e536197",
+    "https://note.com/aobata_jpn/n/nd344f59708ca",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/mafura_marimo/n/nef33940fb0e5",
+    "https://note.com/company_scope/n/n94718ca97dcd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 利久電器 本社",
+   "results": [
+    "https://x.com/fuku_2012rez1m/status/2039652651647070443",
+    "https://x.com/mapfan7/status/2022502410175012990",
+    "https://x.com/fuyuji/status/2126297064627908691",
+    "https://x.com/ichiro_sakimono/status/2126276231414837683",
+    "https://x.com/bestdenki_jp/status/2039134374894223581",
+    "https://x.com/ichiro_sakimono/status/2126298325888721395",
+    "https://x.com/sumiya_D1926"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 利久電器 本社",
+   "results": [
+    "https://jp.linkedin.com/in/%E8%97%A4%E4%B9%83-%E9%AB%99%E7%94%B0-aa0464305",
+    "https://jp.linkedin.com/in/shoichiro-ito-23b251239",
+    "https://jp.linkedin.com/in/昭一郎-伊藤-7b0011102",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/pub/dir/利久/",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://de.linkedin.com/in/rocio-lorenzo-1936841b1",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 利久電器 本社",
+   "results": [
+    "https://www.facebook.com/groups/230762113704708/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/shoichiro.ito.3/",
+    "https://www.facebook.com/hiroyuki.tanaka.79/",
+    "https://www.facebook.com/LIFEGEARMIT/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/52lingshang/",
+    "https://www.facebook.com/tkc.co.jp/posts/ユーザー事例継続masシステム株式会社利久電器-様長野県伊那市に本社を構える利久電器様は固定抵抗器のメーカーとして60年以上の業歴を持ちます果敢な事業買収策から/833601658770469/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "利久電器 本社 note 社長",
+   "results": [
+    "https://www.tkc.jp/cc/senkei/202311_system03",
+    "https://rikyu-denki.co.jp/info/",
+    "https://pr.mono.ipros.com/rikyu-denki/product/detail/2001315070/",
+    "https://metoree.com/companies/2326/",
+    "https://pr.mono.ipros.com/rikyu-denki/",
+    "https://rikyu-denki.co.jp/",
+    "https://note.com/holy_nerine2106",
+    "https://note.com/holy_nerine2106/n/nf43461ee2dc3",
+    "https://dimension-note.jp/articles/interview/12706/",
+    "https://jp.linkedin.com/in/shoichiro-ito-23b251239"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "利久電器 本社 X 投稿",
+   "results": [
+    "https://rikyu-denki.co.jp/",
+    "https://metoree.com/companies/2326/",
+    "https://rikyu-denki.co.jp/info/",
+    "https://syukatsu-kaigi.jp/companies/55814/post_items/11/word_mouths",
+    "https://metoree.com/categories/2108/",
+    "https://www.instagram.com/p/DgZTGuZkgti/",
+    "https://www.nestle.co.jp/media?page=85",
+    "https://rikyu-denki.co.jp/author/shotaro/",
+    "https://x.com/rikyu_info/status/2101989834654896595",
+    "https://x.com/ryuchell1978/status/2126555340003250458"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

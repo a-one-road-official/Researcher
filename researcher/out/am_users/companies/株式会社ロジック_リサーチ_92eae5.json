@@ -1,0 +1,658 @@
+{
+ "name": "株式会社ロジック･リサーチ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:18:04.072985+00:00",
+ "official_url": "http://www.logic-research.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "取締役社長：",
+    "value": "土屋　忠明",
+    "url": "http://www.logic-research.co.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容：",
+    "value": "LSIの開発・製造・販売",
+    "url": "http://www.logic-research.co.jp/profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地（本社）：",
+    "value": "福岡県福岡市早良区百道浜3丁目8番33号",
+    "url": "http://www.logic-research.co.jp/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "福岡市早良区百道浜３丁目８番３３号",
+    "url": "http://www.logic-research.co.jp/catalog/LRMD35051_DataSheet.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "HD-PLC Insideコア、SMICのシャトルサービスにて試作、2014年2月ES出荷予定",
+    "url": "http://www.logic-research.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・2019/11：再配線による多品種IC開発手法研究開始",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・2024/4：少量多品種LSI研究開発のためにFSMC*設立",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・2025/1：ミニマルファブによる試作事業スタート",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産半導体製品に特化したカスタムICの開発可能なファブレス半導体メーカー",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発用途や限量生産向けカスタムICについて、仕様検討、回路設計、レイアウト、試作、試験開発、量産までお引き受け可能です",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "✓研究開発向けLSI試作開発（レイアウト設計～MPW試作等）",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "第３回[九州]半導体産業展に出展します",
+    "url": "http://www.logic-research.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "12/14(水)~12/16(金)「SEMICON Japan 2022」出展ブース2410:福岡県半導体デジタル産業振興会議に出展",
+    "url": "http://www.logic-research.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "九州半導体・エレクトロニクスイノベーション協議会",
+    "url": "http://www.logic-research.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "：半導体ファブレスメーカーのビジネスモデル開始",
+    "url": "http://www.logic-research.co.jp/profile3.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の場合は、近隣の市営駐車場をご利用下さい",
+    "url": "http://www.logic-research.co.jp/profile5.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の競争力の源泉であるLSIを、弊社の豊富な経験と技術力を持つ半導体設計陣営と、強いパートナーシップで連携しているLSI製造会社を駆使し、最高のコストパフォーマンスで供給致します",
+    "url": "http://www.logic-research.co.jp/profile2.html",
+    "pass": 1
+   },
+   {
+    "quote": "既存半導体メーカーが製造終息を宣言されたLSIを再開発します",
+    "url": "http://www.logic-research.co.jp/business2.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡市の半導体ファブレスメーカー／LSIの開発・製造・販売を手掛ける",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "旧型半導体製品の再設計（アナログ、デジタル）／週1〜OK・経験活かせる・シニア世代活躍中",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "旧型半導体製品の再設計（アナログ、デジタル）をご担当いただきます",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、半導体ファブレスメーカーです",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・1992/3：半導体メーカーからの受託設計(通信用GA)を開始",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・2000/5：半導体ファブレスメーカーのビジネスモデル開始",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー系 ＞ 電子・電子部品・半導体（メーカー）",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産半導体製品に特化したカスタムICの開発可能なファブレス半導体メーカー",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "半導体ファブレス・メーカーとして、20年以上の実績があり様々なLSIの開発～量産が可能です",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "■高品質半導体製造工場と連携し、ご所望のカスタム半導体製品を実現します",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "半導体のお悩み事は、何でもご相談下さい",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "■弊社は半導体開発に熟練したエンジニアが在籍しており様々なお困りごとを解決します",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "✓既存半導体の解析（開封～回路図起こし、コスト解析等）",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "✓半導体ICが搭載された、基板解析",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "：自社ブランド製品量産開始（大手民生機器メーカーに採用）",
+    "url": "http://www.logic-research.co.jp/profile3.html",
+    "pass": 1
+   },
+   {
+    "quote": "：0.18umプロセス製品を初導入",
+    "url": "http://www.logic-research.co.jp/profile3.html",
+    "pass": 1
+   },
+   {
+    "quote": "：0.13umプロセス製品設計開始",
+    "url": "http://www.logic-research.co.jp/profile3.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品 - 株式会社 ロジック・リサーチ",
+    "url": "http://www.logic-research.co.jp/business8.html",
+    "pass": 1
+   },
+   {
+    "quote": "既に、多くの国内大手電機メーカー様にご採用を頂き、お客様の製品競争力を 支えており、年間数生産量が百万個から数千個まで、あらゆるご要求にお答えしております",
+    "url": "http://www.logic-research.co.jp/profile2.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にて開発された製品を、ロジック・リサーチの最新手法で再開発をしたり、複数の個別部品を集積することでコストダウン効果を実現します",
+    "url": "http://www.logic-research.co.jp/business2.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他のその他のその他のその他のPKG ラインナップ ラインナップ ラインナップ ラインナップ",
+    "url": "http://www.logic-research.co.jp/catalog/LRMD35051_DataSheet.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "旧型半導体製品の再設計（アナログ、デジタル）／週1〜OK・経験活かせる・シニア世代活躍中",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "旧型半導体製品の再設計（アナログ、デジタル）をご担当いただきます",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "旧い製品(GA,汎用品)で生産中止予定品を再開発します",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・2001/3：自社ブランド製品量産開始（大手メーカーに採用）",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "・2007/9：0.18umプロセス製品を初導入",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "ルネサスMCPサーバーを通じて、AIエージェントが製品情報と技術ドキュメントにアクセスできます",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産半導体製品に特化したカスタムICの開発可能なファブレス半導体メーカー",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "■高品質半導体製造工場と連携し、ご所望のカスタム半導体製品を実現します",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail ： info@logic-research.co.jp",
+    "url": "http://www.logic-research.co.jp/catalog/LRMD35051_DataSheet.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-Mail： info@nedia.or.jp",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ファブレスIC設計 株式会社 ロジック ・ リサーチ — ファブレスIC設計 株式会社 ロジック ・ リサーチ ロジック・リサーチ https://www.logic-research.co.jp",
+    "url": "https://www.logic-research.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - ASIC設計・サービス - 株式 会社 ロジック ・ リサーチ — 事業内容 - ASIC設計・サービス - 株式 会社 ロジック ・ リサーチ ロジック・リサーチ https://www.logic-research.co.jp > business1",
+    "url": "https://www.logic-research.co.jp/business1.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ロジック ・ リサーチ の 会社概要 ・製品情報 - Metoree — 株式会社 ロジック ・ リサーチ の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/994/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ロジック ・ リサーチ の求人・採用 情報 - シニアジョブ — 株式 会社ロジック ・ リサーチ の求人・採用 情報 - シニアジョブ シニアジョブ https://seniorjob.jp > company-8738",
+    "url": "https://seniorjob.jp/company-8738/",
+    "pass": 3
+   },
+   {
+    "quote": "ロジック ・ リサーチ | 企業 情報 | イプロスものづくり — ロジック ・ リサーチ | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/6754/",
+    "pass": 3
+   },
+   {
+    "quote": "[広告] ロジック ・ リサーチ | 事務局便り — [広告] ロジック ・ リサーチ | 事務局便り nedia.or.jp https://www.nedia.or.jp > publicity_index > logic-research",
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 ロジック ・ リサーチ — お問い合わせ - 株式会社 ロジック ・ リサーチ ロジック・リサーチ https://www.logic-research.co.jp > contact",
+    "url": "https://www.logic-research.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ロジック ・ リサーチ | Renesas ルネサス — 株式会社 ロジック ・ リサーチ | Renesas ルネサス Renesas https://www.renesas.com > partners > logic-research",
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 ロジック ・ リサーチ — お問い合わせ - 株式会社 ロジック ・ リサーチ ロジック・リサーチ https://www.logic-research.co.jp > contact1",
+    "url": "https://www.logic-research.co.jp/contact1.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "浦 伸吾 - 株式会社 ロジック ・ リサーチ - ハードウェアエンジニア 浦 伸吾 - 株式会社 ロジック ・ リサーチ - ハードウェアエンジニア LinkedIn https://jp.linkedin.com > 伸吾-浦-a76639149",
+    "url": "https://jp.linkedin.com/in/%E4%BC%B8%E5%90%BE-%E6%B5%A6-a76639149",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.logic-research.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/profile3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/profile5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/profile2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/business5.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.logic-research.co.jp/catalog/dac_dsJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/catalog/thermal_pop.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/catalog/LRMD35051_DataSheet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/img/title_profile5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/img/title_business8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.logic-research.co.jp/img/title_profile.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/994/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://seniorjob.jp/company-8738/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E4%BC%B8%E5%90%BE-%E6%B5%A6-a76639149",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ロジック・リサーチ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.logic-research.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://eht.co.jp/small-lot/",
+    "https://www.el-okamoto.co.jp/tech20251021/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.logic-research.co.jp/business8.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ロジック・リサーチ 会社概要 事業内容",
+   "results": [
+    "https://www.logic-research.co.jp/business1.html",
+    "https://metoree.com/companies/994/",
+    "https://seniorjob.jp/company-8738/",
+    "https://mono.ipros.com/company/detail/6754/",
+    "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E961EXeR_0_Ows0NgjKjE9de5QvlPNIiOcETZjkjl0kb9mYowCNa0",
+    "https://mitsuketech-fukuoka.jp/corporates/detail/62fdca17-f9a2-49a1-847d-58c5a9940a04",
+    "https://www.logic-research.co.jp/profile.html",
+    "https://prtimes.jp/main/html/rd/p/000000023.000101617.html",
+    "https://www.logic-research.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ロジック・リサーチ お問い合わせ メール",
+   "results": [
+    "https://www.logic-research.co.jp/contact.html",
+    "https://www.renesas.com/ja/products/asic-ip/intellectual-property-ip/partners/logic-research?srsltid=AY6E963anXpEsBbtuHL567twVPL3LhgF-Tzf6_zLzmcdTKedPjepvAnl",
+    "https://www.nedia.or.jp/staff_letter/publicity/publicity_index/logic-research",
+    "https://mitsuketech-fukuoka.jp/corporates/detail/62fdca17-f9a2-49a1-847d-58c5a9940a04",
+    "https://www.logic-research.co.jp/contact1.html",
+    "https://www.logic-tr.jp/inquiry/",
+    "https://logic-products.com/contact.php",
+    "https://www.logic-c.com/contact",
+    "https://www.roche-diagnostics.jp/contact",
+    "https://www.logic-research.co.jp/contact2.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ロジック・リサーチ",
+   "results": [
+    "https://note.com/morritter/n/nf7a903e19c27",
+    "https://note.com/trans_n_ai/n/n20fe5f3dbeae",
+    "https://note.com/nice_rat9017/n/n99069f881628",
+    "https://note.com/japan_d2/n/n9074328135da",
+    "https://note.com/kabutabi2000/n/n4dc867c3f1a7",
+    "https://note.com/super_whale323/n/ne2c9ad2c2a8c",
+    "https://note.com/wealthnavi_ins/n/nf5ffb1c03c9b",
+    "https://note.com/fastest_purple/n/nc37c8dcffd64",
+    "https://note.com/us_kabu_journal/n/n9d2d5c5036ae",
+    "https://note.com/hiraku_research/n/nd3d89c2bd1a7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ロジック・リサーチ",
+   "results": [
+    "https://x.com/IGPI_PR/status/1933056681086222748",
+    "https://x.com/researchpod0101",
+    "https://x.com/ccb_tokyo/status/2121171853750264313",
+    "https://x.com/fiction_log/status/1617285048704839680",
+    "https://x.com/kouta_hikichi/status/1816082419826700430",
+    "https://x.com/wagamamayade/status/2118282424077484227",
+    "https://x.com/t_ryoma1985/status/2113009432921882848",
+    "https://x.com/PERAGARU1/status/2008522148953174459",
+    "https://x.com/rinte0321/status/1886932658384720230",
+    "https://x.com/masahirochaen/status/2025051977584201939"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "site:linkedin.com ロジック・リサーチ",
+   "results": [
+    "https://jp.linkedin.com/in/%E4%BC%B8%E5%90%BE-%E6%B5%A6-a76639149",
+    "https://www.linkedin.com/pub/dir/%E4%BC%B8%E5%90%BE/+",
+    "https://jp.linkedin.com/in/%E5%96%84%E6%B2%BB-%E7%AA%AA%E7%94%B0-b7072315b",
+    "https://jp.linkedin.com/in/ydohi",
+    "https://jp.linkedin.com/in/hiroki-akaboshi-6369421b4",
+    "https://jp.linkedin.com/jobs/view/4494-%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E8%81%B7%EF%BC%88%E9%87%8F%E5%AD%90%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E9%A0%98%E5%9F%9F%EF%BC%89-ti-at-nec-corporation-4435115119",
+    "https://jp.linkedin.com/in/heon-song",
+    "https://jp.linkedin.com/pulse/from-screens-streets-how-field-ux-research-morocco-helped-redesign-paaif?tl=ja",
+    "https://jp.linkedin.com/pulse/meta-analysis-meta-analyis-ai-deep-research-raymond-uzwyshyn-ph-d--ridvc?tl=ja",
+    "https://www.linkedin.com/company/logic-research-labs"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ロジック・リサーチ",
+   "results": [
+    "https://www.facebook.com/igpi.jp/posts/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9atac%E3%81%AB%E3%82%88%E3%82%8B%E5%8D%8A%E5%B0%8E%E4%BD%93%E9%96%8B%E7%99%BA%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AE%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E5%8C%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E5%85%88%E7%AB%AF%E6%8A%80%E8%A1%93%E5%85%B1%E5%89%B5%E6%A9%9F%E6%A7%8Batac%E3%81%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%82%92%E5%BD%93%E7%A4%BE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AB%E8%BF%8E%E3%81%88/1047399820825831/",
+    "https://www.facebook.com/media/set/?set=a.376278082502774&type=3&locale=hi_IN",
+    "https://www.facebook.com/talikicorp/posts/taliki%E3%81%AE%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%94%E7%B4%B9%E4%BB%8B%E4%BA%AC%E9%83%BD%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%83%91%E3%83%BC%E3%82%AF%E3%81%A86%E5%B9%B4%E9%80%A3%E7%B6%9A%E3%81%A7%E5%85%B1%E5%89%B5%E3%81%97%E9%96%8B%E5%82%AC%E3%81%97%E3%81%A6%E3%81%84%E3%82%8Bcom-pj%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99taliki%E5%8F%96%E7%B7%A0/993182789719293/",
+    "https://www.facebook.com/JASC.page/posts/71%E5%9B%9E%E5%8F%82%E5%8A%A0%E8%80%85-%E8%87%AA%E5%B7%B1%E7%B4%B9%E4%BB%8B26%E4%BA%BA%E7%9B%AE%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%81%AF%E7%AC%AC71%E5%9B%9E%E6%97%A5%E7%B1%B3%E5%AD%A6%E7%94%9F%E4%BC%9A%E8%AD%B0%E6%97%A5%E6%9C%AC%E5%81%B4%E5%8F%82%E5%8A%A0%E8%80%85%E3%81%AE%E6%B7%B1%E6%B4%A5%E4%BD%91%E9%87%8E%E3%81%A7%E3%81%99-%E5%90%8D%E5%89%8D%E6%B7%B1%E6%B4%A5-%E4%BD%91%E9%87%8E%E3%81%B5%E3%81%8B%E3%81%A4-%E3%82%86%E3%81%86%E3%81%AE-%E6%89%80%E5%B1%9E%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6%E6%B3%95%E5%AD%A6%E9%83%A82%E5%B9%B4-%E5%87%BA%E8%BA%AB%E6%9D%B1%E4%BA%AC%E9%83%BD-%E5%88%86%E7%A7%91%E4%BC%9A/2840707522612977/",
+    "https://www.facebook.com/BoxJapanOfficial/posts/box-ai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AB%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%81%8C%E7%99%BB%E5%A0%B4%E7%A4%BE%E5%86%85%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E7%89%B9%E5%8C%96%E3%81%97%E3%81%9F%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AE%E5%88%86%E6%9E%90%E3%81%A7%E4%BC%81%E6%A5%AD%E5%86%85%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%82%92%E5%AE%89%E5%85%A8%E3%81%AB%E5%88%86%E6%9E%90%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E4%BE%8B%E3%81%88%E3%81%B0%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%BC%E3%82%B5%E3%82%AF%E3%82%BB%E3%82%B9%E6%8B%85%E5%BD%93%E8%80%85%E8%A7%A3%E7%B4%84%E3%81%AE%E8%A6%81%E5%9B%A0/1263237289136984/",
+    "https://www.facebook.com/skillshift/posts/-%E6%96%B0%E7%87%83%E6%96%99%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9A%E3%83%AC%E3%83%83%E3%83%88%E4%BA%8B%E6%A5%AD%E5%8C%96%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%B8%82%E5%A0%B4%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%81%A8%E6%88%A6%E7%95%A5%E5%A3%81%E6%89%93%E3%81%A1%E3%83%97%E3%83%AD%E5%8B%9F%E9%9B%86%E5%88%87%E3%82%8C%E3%81%AA%E3%81%84%E6%9C%A8%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%82%92%E6%8E%B2%E3%81%92%E5%B3%B6%E6%A0%B9%E7%9C%8C%E9%9B%B2%E5%8D%97%E5%B8%82%E3%81%A7%E7%89%B9%E6%AE%8A%E4%BC%90%E6%8E%A1%E3%81%8B%E3%82%89%E6%9C%A8%E8%B3%AA%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%81%BE%E3%81%A7%E6%89%8B%E3%81%8C%E3%81%91%E3%82%8B%E3%83%97%E3%83%AD%E9%9B%86%E5%9B%A3%E6%A0%AA/1527360569200307/",
+    "https://www.facebook.com/rootsjourney.jp/posts/%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E5%81%B4%E3%81%B8%E8%B6%8A%E5%A2%83%E3%81%99%E3%82%8B-tedx-%E7%99%BB%E5%A3%87roots-%E4%B8%AD%E5%B1%B1ted-x-kyoto-university-%E3%81%AB%E4%B8%AD%E5%B1%B1%E3%81%8C%E7%99%BB%E5%A3%87%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E5%8B%95%E7%94%BB%E3%81%8C%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9Fted%E3%81%A8%E8%A8%80%E3%81%86%E3%81%A8/1356315789625419/",
+    "https://www.facebook.com/JPRbusiness/",
+    "https://www.facebook.com/digitalresearchparkcenter/?locale=ja_JP",
+    "https://www.facebook.com/pages/ロジック･リサーチ/1377189395869728/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ロジック・リサーチ note 社長",
+   "results": [
+    "https://prtimes.jp/main/html/rd/p/000000023.000101617.html",
+    "https://note.com/digital_vorn/n/ne3afa8829947",
+    "https://note.com/sotoyota/n/n8b89d761edae",
+    "https://www.logic-research.co.jp/profile2.html",
+    "https://www.npo-hab.org/051_079.html",
+    "https://dimension-note.jp/articles/interview/2107/",
+    "https://note.com/logic_c/n/n31a7e9943cff",
+    "https://note.com/hara3281/n/n32c6a159d311",
+    "http://www.logic-research.co.jp/profile.html",
+    "https://www.logic-research.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ロジック・リサーチ X 投稿",
+   "results": [
+    "https://www.logic-research.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000023.000101617.html",
+    "https://qiita.com/kix/items/253a9796bc710da3326f",
+    "https://x.com/datachain_jp/media",
+    "https://www.logic-research.co.jp/profile2.html",
+    "https://schoo.jp/course/6539",
+    "https://zenn.dev/liushengli/articles/05133facfd294f",
+    "https://www.reddit.com/r/Logic_Studio/comments/1ux406s/troubleshooting_logic_stopping_playback_after_a/?tl=ja",
+    "https://note.com/pokemimi/n/n6306c1aff751",
+    "https://x.com/psycologic2026"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式12頁／PDF・画像6件／外部8頁・検索9回）"
+ }
+}

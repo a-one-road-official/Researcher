@@ -1,0 +1,1229 @@
+{
+ "name": "アスザック株式会社 ファインセラミックス事業部",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:43:26.211871+00:00",
+ "official_url": "http://www.asuzac-ceramics.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業部名",
+    "value": "ファインセラミックス事業部",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "事業部設立",
+    "value": "1981年　10月",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "セラミックスの開発・製造・加工・販売",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "事業部名",
+    "value": "ファインセラミックス事業部",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   },
+   {
+    "label": "事業部設立",
+    "value": "1981年　10月",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "セラミックスの開発・製造・加工・販売",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社　〒382-8508 長野県上高井郡高山村大字中山981",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社　〒382-8508 長野県上高井郡高山村大字中山981",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工 場",
+    "value": "高山工場 所在地はこちら",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "営業所",
+    "value": "本社・東京・大阪 所在地はこちら",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "label": "工 場",
+    "value": "高山工場 所在地はこちら",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   },
+   {
+    "label": "営業所",
+    "value": "本社・東京・大阪 所在地はこちら",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "アルミナ、炭化珪素、多孔質セラミックス製品の製造販売｜ファインセラミックス事業部 アスザック",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品をご提案いたします",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種フィルター、環境関連、自動車関連、パーツフィーダ、宇宙関連、医療機器などセラミックス製品",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックにファインセラミックスをお任せください！ きっとご満足のいく製品をご提供できます",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス アスザック オリジナル製品｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品情報一覧｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "またエアコンやテレビ、洗濯機、冷蔵庫、LED電球などの様々なデジタル電化製品にも半導体が用いられ、現代生活に欠かせない存在です",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックでは半導体の製造から搬送・保管まで一貫して製品を破損や汚れから保護するのに最適なファインセラミックス製品をご用意しております",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "私どもはお客様との関係を深め、ニーズを的確に把握しつつ中長期的視点でのお客様のロードマップに合わせた、開発スケジュールを基に製品開発を進めて参ります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックで生産されているセラミック製品の分析、観察し、品質保証をしています",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定など最新設備にて検査を実施し、お客様の要求品質を満たした製品を送り届けます",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造工程にも耐えられる精密洗浄を実施し、お客様に安心される製品を出荷しています",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス チャンバー部品｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス 搬送ハンド 真空チャック式搬送ハンド 搬送アーム｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "※製品サイズによりますので詳しくはお問い合せ下さい",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス 多孔質チャック｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品分野 基板・圧膜・サーマルプリント・グレーズ｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products3-1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型セラミックス・大型セラミック・太陽電池分野・液晶製造装置用部材・液晶ガラス基板の搬送ロボットアーム 大型部品も1点から特注可能｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "物性表、会社案内、製品資料などの資料",
+    "url": "http://www.asuzac-ceramics.jp/pdf/pdf.htm",
+    "pass": 1
+   },
+   {
+    "quote": "安心 ・ 安全な食材を最適な状態で産地から取り寄せて加工した製品は、 技術力 ・",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ア ス ザ ッ ク は 、C O2の排出量が少ない地球環境温暖化防止に繋がるバイコン製品を、 日本でいち",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "コンク リート二次製品は、 小さな製品から大型製品にいたるまで、 品質が安定し、 安全 ・ 安心であ",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "私たちは、 工期短縮のための二次製品ではなく、 二次製品であるが故の強度、 耐",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "海外に２つの鋳造設備を有し、 少量多品種の部品製品から、 大型品の高速 ・ 大量生産まで、 フレキ",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "今後、 さらに持てる技術を駆使し、 芸術性の高い景観製品から日本工業を支える精密機器部品ま",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "で、 あらゆる産業ニーズに応えるアルミ製品をご提案いたします",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ファインセラミックス製品群 曲げ試験機 マシニングセンター",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2.お客様や社会に、 常に新しい ・ 期待以上の価値 （製品 ・",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の形状や使用状態により異なる場合があります",
+    "url": "http://www.asuzac-ceramics.jp/material/material.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の形状や使用状態により異なる場合があります",
+    "url": "http://www.asuzac-ceramics.jp/material/busei-takositu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の形状や使用状態により異なる場合があめります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の形状や使用状態により異なる場合があります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ファインセラミックス製品情報一覧｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "またエアコンやテレビ、洗濯機、冷蔵庫、LED電球などの様々なデジタル電化製品にも半導体が用いられ、現代生活に欠かせない存在です",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "アスザックでは半導体の製造から搬送・保管まで一貫して製品を破損や汚れから保護するのに最適なファインセラミックス製品をご用意しております",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "私どもはお客様との関係を深め、ニーズを的確に把握しつつ中長期的視点でのお客様のロードマップに合わせた、開発スケジュールを基に製品開発を進めて参ります",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミナ、炭化珪素、多孔質セラミックス製品の製造販売｜ファインセラミックス事業部 アスザック",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品をご提案いたします",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種フィルター、環境関連、自動車関連、パーツフィーダ、宇宙関連、医療機器などセラミックス製品",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックはファインセラミックスの一貫製造メーカーです",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高純度アルミナセラミックスAl2O3・ブラックアルミナ・炭化ケイ素（SiC)・多孔質（ポーラス）チャックなど各種セラミックの製造販売しています",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "超大型セラミックスや空洞一体型ハンドなど、他社には真似の出来ない商品を取り揃えています",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックにファインセラミックスをお任せください！ きっとご満足のいく製品をご提供できます",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック株式会社ファインセラミックス事業部は、経済産業省創設 おもてなし規格認証 紺認証の事業者に登録されました",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス事業部 お客様感動委員会",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス事業部は、SDGsの17の目標の中から7つの目標に向けた取り組みとして、「SDGs 成熟度評価レベル：ＳＤＧｓ★★」に認定されました",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス アスザック オリジナル製品｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "口座名義 アスザック株式会社 ファインセラミックス事業部",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス製品情報一覧｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックでは半導体の製造から搬送・保管まで一貫して製品を破損や汚れから保護するのに最適なファインセラミックス製品をご用意しております",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ディスプレイを作る上でセラミックスは欠かせない存在となっています",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型パネルを作る上で大型セラミックスの需要がが求められています",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックは世界最大級の大型セラミックス製造することが出来ます",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "各種大型基板の他、セラミックコンデンサー、フェライトなどの焼成用治具として使用されています",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・代表挨拶・環境方針｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスは、陶磁器、ガラス、セメントなどの天然無機物を焼き固めたものを指しますが、ファインセラミックスはアルミナ、ジルコニア、窒化ケイ素などの精製された人工原料を用いて、特定の機能(高硬度、耐磨耗、絶縁性、耐熱性、耐食性、導電性、伝熱性など）を最大限引き出すように製造されたものです(アドバンスドテクニカルセラミックス)",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "今後も私たちは近未来予測に見合うイノベーションの実現を求めてファインセラミックスしか出来ない機能を通して豊かな社会の発展に貢献して行きます",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置向けファインセラミックス製造販売開始",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "(株)アキタ理研からアスザック(株)ファインセラミックス事業部に社名変更",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "私たちアスザックファインセラミックス事業部の品質管理部門は",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックで生産されているセラミック製品の分析、観察し、品質保証をしています",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス・海外工場｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "※タクシーでお越しの際はドライバーに、「アスザック ファインセラミックス事業部 加工センターまで」とお伝えください",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス チャンバー部品｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス 搬送ハンド 真空チャック式搬送ハンド 搬送アーム｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスを使う理由としましては、高強度によるタワミ削減、高温環境にも強く、金属汚染、発塵といった問題点を解決する為に使用されています",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "電気絶縁性が高く、耐摩耗性、化学的安定性もある割に比較的安価で、 ファインセラミックスの代表的な材料です",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス 多孔質チャック｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "微細な孔で構成された多孔質セラミックスチャックです",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "多孔質セラミックスが開発されるまでは細かな穴を開けて薄いワークに対応してきましたが、その僅かな凹みが、フィルム、極薄ウエハの回路にダメージを与え、使用出来ない事が増えています",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "多孔質セラミックスを使用することで改善され、フィルム、ウエハ保持に活躍の機会が増えてきています",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "吸着部「多孔質アルミナセラミックス：AZPW-40」",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "外周部「緻密質アルミナセラミックス：AR-99.6」",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂多孔質では使用できない数百度の高温環境でもセラミックスならば耐えられます",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク形状や材質、取付ける装置、ご使用される環境に合わせたカスタム品を製作します",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "サイズや形状、ベース部分の材質など様々な仕様にお応えします",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "目の細かな多孔質セラミックス全面からエアを吹き出すことによって搬送品を非接触で浮上できます",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ポーラス体(多孔質)は高純度セラミックスのため金属コンタミが発生しません！",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "吸着部「黒色多孔質アルミナセラミックス：AZPWB40」",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "外周部「黒色緻密質アルミナセラミックス：ARB99.6」",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "多孔質セラミックスハンド・チャック吸着比較実験",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品分野 基板・圧膜・サーマルプリント・グレーズ｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products3-1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/products3-1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型セラミックス・大型セラミック・太陽電池分野・液晶製造装置用部材・液晶ガラス基板の搬送ロボットアーム 大型部品も1点から特注可能｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザック ファインセラミックス事業部TOP",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型アルミナセラミックスの用途としては、高強度・電気絶縁性・耐熱性・耐プラズマ性などのセラミックス特性を活かし、ディスプレイ製造装置用絶縁シールドやガラス搬送用ロボットハンドなどに使用されております",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野 セラミックス トレー｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/tray.htm",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "一品から製作しますので試作や多品種ワークのオリジナル専用チャックに！",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/products3-1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型セラミックス・大型セラミック・太陽電池分野・液晶製造装置用部材・液晶ガラス基板の搬送ロボットアーム 大型部品も1点から特注可能｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発用、少量多品種生産に如何でしょうか？",
+    "url": "http://www.asuzac-ceramics.jp/products/tray.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/products/tray.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/kenkyu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "http://www.asuzac-ceramics.jp/pdf/pdf.htm",
+    "pass": 1
+   },
+   {
+    "quote": "海外に２つの鋳造設備を有し、 少量多品種の部品製品から、 大型品の高速 ・ 大量生産まで、 フレキ",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   },
+   {
+    "quote": "特注サイズや形状も、1点から承ります",
+    "url": "https://asuzac-ceramics.jp/contact/contact.htm",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "各種フィルター、環境関連、自動車関連、パーツフィーダ、宇宙関連、医療機器などセラミックス製品",
+    "url": "http://www.asuzac-ceramics.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パーソナルコンピューターやスマートフォンなどの機器の内部には、様々な大きさや種類の半導体が使われております",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "またエアコンやテレビ、洗濯機、冷蔵庫、LED電球などの様々なデジタル電化製品にも半導体が用いられ、現代生活に欠かせない存在です",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アスザックでは半導体の製造から搬送・保管まで一貫して製品を破損や汚れから保護するのに最適なファインセラミックス製品をご用意しております",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "各種大型基板の他、セラミックコンデンサー、フェライトなどの焼成用治具として使用されています",
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "pass": 1
+   },
+   {
+    "quote": "その特性を生かし着実にその用途範囲、市場規模を拡大してきており、部品・部材として情報エレクトロニクス・自動車・エネルギー・環境等さまざまな産業分野で利用されています",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置向けファインセラミックス製造販売開始",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造工程にも耐えられる精密洗浄を実施し、お客様に安心される製品を出荷しています",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道「小布施スマートIC」から15分",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道「須坂長野東インター」から20分",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置の真空部品として当社品の採用が進んでいます",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体の微細化や超高層化が進む中で、そのプロセスに対応できる材料をご提供することができます",
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンウエハをロボットを使い、カセットやプロセスチャンバーからの出し入れする際に使用します",
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型セラミックス・大型セラミック・太陽電池分野・液晶製造装置用部材・液晶ガラス基板の搬送ロボットアーム 大型部品も1点から特注可能｜ファインセラミックス製品｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "大型アルミナセラミックスの用途としては、高強度・電気絶縁性・耐熱性・耐プラズマ性などのセラミックス特性を活かし、ディスプレイ製造装置用絶縁シールドやガラス搬送用ロボットハンドなどに使用されております",
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野 セラミックス トレー｜ファインセラミックス事業部 アスザック株式会社",
+    "url": "http://www.asuzac-ceramics.jp/products/tray.htm",
+    "pass": 1
+   },
+   {
+    "quote": "アク セス／上信越自動車道須坂長野東イ ン",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体製造装置向けファインセラミックス製造販売開始",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "パーソナルコンピューターやスマートフォンなどの機器の内部には、様々な大きさや種類の半導体が使われております",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "またエアコンやテレビ、洗濯機、冷蔵庫、LED電球などの様々なデジタル電化製品にも半導体が用いられ、現代生活に欠かせない存在です",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "アスザックでは半導体の製造から搬送・保管まで一貫して製品を破損や汚れから保護するのに最適なファインセラミックス製品をご用意しております",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "各種大型基板の他、セラミックコンデンサー、フェライトなどの焼成用治具として使用されています",
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "pass": 3
+   },
+   {
+    "quote": "その特性を生かし着実にその用途範囲、市場規模を拡大してきており、部品・部材として情報エレクトロニクス・自動車・エネルギー・環境等さまざまな産業分野で利用されています",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置向けファインセラミックス製造販売開始",
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※弊社からの見積もり回答メール（商品内容・値段・納期など記載）に対するお客様からのご連絡がない場合は、ご注文確定になりません",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "弊社からの見積もり回答の詳細内容でよろしければ、「注文します」と返信メールをお願い致します",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "注文時の最終ご確認メールでお知らせ致します",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "商品到着後7日以内に電話またはメールでご連絡ください",
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "pass": 1
+   },
+   {
+    "quote": "受託開発・共同開発のお問い合わせ｜アスザック ファインセラミックス事業部",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/kenkyu.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact the server administrator at",
+    "url": "http://www.asuzac-ceramics.jp/shop/kyuinhand.htm",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜アスザック ファインセラミックス事業部",
+    "url": "https://asuzac-ceramics.jp/contact/contact.htm",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "981 Oaza, Nakayama, Takayama, Kamitakai, Nagano, Japan 382-8508",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "pass": 1
+   },
+   {
+    "quote": "http://www.asuzac-ceramics.jp/",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "TED HE MPamv — |preo7 SEPBR*'] 40 3.0 3.0 4.0 7.0 2-3 2-3 3.0 1.4 3.2",
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ｜アスザック ファインセラミックス事業部 — お問い合わせ 特注サイズや形状も、1点から承ります。 お気軽にお問い合わせください。 アスザック株式会社 ファインセラミックス事業部 026-248-1626 受付時間：9:00～17:00（土日祝休み） FAX : 026-251-2160 お問い合わせフォーム",
+    "url": "https://asuzac-ceramics.jp/contact/contact.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.asuzac-ceramics.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/original.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/products.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/summary.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/access.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/products1.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/hand.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/products5.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/products3-1.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/products2.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/products/tray.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/kenkyu.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/pdf/pdf.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/shop/kyuinhand.htm",
+    "status": "http_500",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzac.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/pdf/sdgs.pdf",
+    "status": "http_500",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/pdf/se.pdf",
+    "status": "http_500",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/pdf/jcqa.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/material/material.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/material/busei-takositu.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/aboutus/asuzacfc.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/kyuin-zu.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/pless-zu.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/kyuchaku-zu.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/tray-zu.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/takositu-umekomi.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/takositu.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/ryomentakosituchack.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/hand/seidenkikakusan-alumina.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/img_products02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/img_products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/img_products03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.asuzac-ceramics.jp/images/products/img_products10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://asuzac-ceramics.jp/products/products.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccnet21.ne.jp/company/5792",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/249189/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asuzac.co.jp/company/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asuzac.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asuzac-ceramics.jp/contact/contact.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/87349/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asuzac-concrete.jp/contact/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アスザック ファインセラミックス事業部 取扱製品 試作 小ロット",
+   "results": [
+    "https://asuzac-ceramics.jp/products/products.htm",
+    "https://www.ccnet21.ne.jp/company/5792",
+    "https://www.ipros.com/company/detail/249189/",
+    "https://asuzac.co.jp/business/",
+    "https://asuzac.co.jp/index.html",
+    "https://mono.ipros.com/company/detail/249189/",
+    "https://asuzac-ceramics.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスザック ファインセラミックス事業部 会社概要 事業内容",
+   "results": [
+    "https://asuzac.co.jp/company/data/",
+    "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "https://asuzac.co.jp/business/",
+    "https://gijutsu-hyakka.com/companies/asuzac-ceramics/",
+    "https://www.ccnet21.ne.jp/company/5792",
+    "https://mono.ipros.com/company/detail/249189/",
+    "https://asuzac-ceramics.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスザック ファインセラミックス事業部 お問い合わせ メール",
+   "results": [
+    "https://asuzac-ceramics.jp/contact/contact.htm",
+    "https://ja.nc-net.or.jp/company/87349/inquiry/",
+    "https://asuzac-concrete.jp/contact/contact/",
+    "https://asuzac.co.jp/index.html",
+    "https://ja.nc-net.or.jp/company/88244/inquiry/",
+    "https://asuzac.co.jp/business/",
+    "https://asuzac-ceramics.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アスザック ファインセラミックス事業部",
+   "results": [
+    "https://note.com/puripuridaijin/n/n08e870ba9a53",
+    "https://note.com/snowflake_note/n/nbbea1b5929f9",
+    "https://note.com/qy_research/n/n252535dd53c0",
+    "https://note.com/puripuridaijin/n/n9ae30d8abe4e",
+    "https://note.com/lush_loris6793/n/n87688c638fce",
+    "https://note.com/loyal_myrtle1528/n/n958ae6b564f8",
+    "https://note.com/qy_research/n/n05932683653c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アスザック ファインセラミックス事業部",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://jf.x.com/images/media-preview/2119290057127592026",
+    "https://x.com/eetimes_jp/status/2053695362146447582",
+    "https://x.com/semicon_eng1/status/2052355146731106685",
+    "https://x.com/ohmura_hideaki/status/2118642270391939261",
+    "https://x.com/chemicaldailyad/status/1915530318154715580",
+    "https://x.com/TabbyNagoya/status/2028319036191227984"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アスザック ファインセラミックス事業部",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com アスザック ファインセラミックス事業部",
+   "results": [
+    "https://www.facebook.com/ファインセラミック-アスザック株式会社-202742679585725/",
+    "https://www.facebook.com/asuzac.al/",
+    "https://www.facebook.com/asuzac.almi/",
+    "https://www.facebook.com/asuzac.al/posts/アスザック株式会社-アルミ事業部ではこの度11月にはビッグサイトにてジャパンホームショービルディングショー2024に出展いたします開催日時2024年11月20日/817019340481335/",
+    "https://www.facebook.com/アスザック株式会社-100526299474690/",
+    "https://www.facebook.com/asuzac.al/posts/アルミ鋳物の表面にテクスチャ表面模様をつけられます様々なテクスチャをアルミ鋳物のパネルや門扉などのアルミ鋳物製品に転写することができます表面はもちろん裏面や側面/223847463130205/",
+    "https://www.facebook.com/asuzac.al/posts/aiを活用して新たなデザイン提案を行っています最新技術によって生まれたデザイン案をご紹介しておりますのでぜひご覧くださいこれらのデザインは弊社で製造が可能なもの/1258009916382273/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスザック ファインセラミックス事業部 note 社長",
+   "results": [
+    "https://asuzac-ceramics.jp/aboutus/summary.htm",
+    "https://asuzac.co.jp/business/",
+    "https://asuzac.co.jp/company/",
+    "https://ja.nc-net.or.jp/company/87349/history/",
+    "http://asuzacgroup.jp/",
+    "https://gijutsu-hyakka.com/companies/asuzac-ceramics/",
+    "https://asuzac-ceramics.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスザック ファインセラミックス事業部 X 投稿",
+   "results": [
+    "https://asuzac-ceramics.jp/aboutus/hinsitu.htm",
+    "https://asuzac.co.jp/business/",
+    "https://asuzac.co.jp/index.html",
+    "https://gijutsu-hyakka.com/companies/asuzac-ceramics/",
+    "https://asuzac-space.jp/",
+    "https://asuzac-ceramics.jp/",
+    "https://x.com/asa2015_sq/status/2127739541155135954"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式15頁／PDF・画像19件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像19件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像19件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像19件／外部9頁・検索9回）"
+ }
+}

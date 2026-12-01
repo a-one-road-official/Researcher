@@ -1,0 +1,275 @@
+{
+ "name": "株式会社新潟容器製作所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T19:44:02.633931+00:00",
+ "official_url": "https://www.niigatayoukiseisakusho-hp.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "より良い製品を作るために、",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "気密検査前、製品乾燥",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-5",
+    "pass": 1
+   },
+   {
+    "quote": "製品・技術紹介 | 株式会社 新潟容器製作所",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/%E8%A3%BD%E5%93%81-%E6%8A%80%E8%A1%93%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "一枚の板に圧力を加える（絞る）ことで凹ませ、継ぎ目�がない容器状の製品を成形する加工",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/%E8%A3%BD%E5%93%81-%E6%8A%80%E8%A1%93%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "３Dプリンター 製品試作",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/%E8%A3%BD%E5%93%81-%E6%8A%80%E8%A1%93%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質向上・個人のスキルアップのために溶接教育、練習に取り組んでいます",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-3",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "３Dプリンター 製品試作",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/%E8%A3%BD%E5%93%81-%E6%8A%80%E8%A1%93%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "◆溶接ロボット安全衛生教育修了者（6人）",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-3",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "定期的にアクション会議を開催し、社��内や各課の目標、目的、課題、問題点、改善点など、社員からも意見を出していただき、会社全体でOne Teamとなり、PDCA活動に力を入れています",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-3",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 新潟容器製作所｜新潟県新潟市北区新崎386－7｜作動油タンク... — 株式会社 新潟容器製作所 薄板鋼板の切断 プレス 組立 溶接 気密検査 塗装 製品検査と原材料から完成品まで一貫したラインを構築しています。単品から多品種小ロットも対応 スポット溶接 シーム溶接 MAG溶接 TIG溶接 ロウ付け ロボット溶接 各種タンク ステンレスタンクの製造 使用材料はボン ...",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品製造 (板金溶接)サービス 新潟容器製作所 | イプロスものづく... — Jun 20, 2025 · 株式会社新潟容器製作所は、金属製品製造業 (板金溶接業)を営んでいる 会社です。 主として薄板鋼板の切断→プレス→組立・溶接→塗装→検査と原材料から 完成品まで一貫したラインを組んでいます。 単品から量産品まで幅広く対応可能。シーム溶接機、ロボット溶接機、 3DCAD、3Dプリンター ...",
+    "url": "https://mono.ipros.com/product/detail/2001534280/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 新潟容器製作所 — ・お問い合わせフォームをご利用の際は、必ず「個人情報保護方針」をお読みになり、同意のうえご記入ください。",
+    "url": "https://www.niigatayoukiseisakusho-hp.com/contact-4",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.niigatayoukiseisakusho-hp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-5-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niigatayoukiseisakusho-hp.com/%E8%A3%BD%E5%93%81-%E6%8A%80%E8%A1%93%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niigatayoukiseisakusho-hp.com/about-3",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kobayashi-weld.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yume-kobo.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nyk-nagaoka.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新潟容器製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.niigatayoukiseisakusho-hp.com/",
+    "https://www.kobayashi-weld.com/",
+    "http://www.yume-kobo.net/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://mono.ipros.com/product/detail/2001534280/",
+    "https://mono.ipros.com/company/detail/2116700/catalog/",
+    "https://www.niigatayoukiseisakusho-hp.com/製品-技術紹介"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟容器製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "新潟容器製作所 お問い合わせ メール",
+   "results": [
+    "https://www.niigatayoukiseisakusho-hp.com/contact-4",
+    "https://www.niigatayoukiseisakusho-hp.com/",
+    "https://nyk-nagaoka.co.jp/contact.html",
+    "https://www.proshop510.jp/contact/",
+    "https://peach-brand.co.jp/contact/",
+    "https://www.nyk-group.co.jp/contact/index.php",
+    "https://kinshi.co.jp/form/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新潟容器製作所",
+   "results": [
+    "https://note.com/kajidonya/n/nee78f8dd405b",
+    "https://note.com/tamakiss/n/n02a574466615",
+    "https://tales.note.com/",
+    "https://note.com/arcmasters/n/n15a95ebe5567",
+    "https://note.com/asanebo_/n/nc130d565e5b3",
+    "https://note.com/project23/n/nbb9025abc1c4",
+    "https://note.com/k5_/n/nfda6c4bc0481"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新潟容器製作所",
+   "results": [
+    "https://x.com/netatank/status/2127724518416470187",
+    "https://x.com/NSG_GROUP_pr/status/2118629508240781406",
+    "https://x.com/albirex_pr/status/2076139489219805636",
+    "https://x.com/ookura_ss",
+    "https://x.com/NiikeiNews/status/2048948363018764762",
+    "https://x.com/honma_koinu",
+    "https://x.com/ikasmy/status/1871066910059819250"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新潟容器製作所",
+   "results": [
+    "https://www.linkedin.com/in/arielle-klepach-72b41552",
+    "https://id.linkedin.com/jobs/view/l-oreal-seedz-management-trainee-2026-commercial-at-l-oréal-4450336789",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://jp.linkedin.com/jobs/view/＜新潟市北区＞アルミ容器の検査・梱包資材準備-日払いok【未経験でも活躍できる！】残業月20h以上！高収入ゲットの大チャンス☆-at-株式会社綜合キャリアオプション-4478743940",
+    "https://jp.linkedin.com/jobs/view/＜新潟市北区＞アルミ容器の検査・梱包資材準備-日払いok【経験がなくても大丈夫☆】残業月20h以上！高収入ゲットの大チャンス☆-at-株式会社綜合キャリアオプション-4490173568",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 新潟容器製作所",
+   "results": [
+    "https://www.facebook.com/people/株式会社ホンマ製作所/100067454745628/",
+    "https://www.facebook.com/koinu.honma/",
+    "https://www.facebook.com/yamayoshi1918/",
+    "https://www.facebook.com/TAKEDAKANAGATA/",
+    "https://www.facebook.com/p/株式会社ステンレス容器製作所-sys-100080791864932/",
+    "https://www.facebook.com/marusan.wapping/videos/年末年始の集まりに欠かせないオードブル皿容器各種ご用意しています️サイズ種類いろいろ束買いはもちろん少量でのご購入もokです食品コーナーに常設しておりますのでサ/4882540718639601/",
+    "https://www.facebook.com/p/株式会社-田村義肢製作所-100063573759071/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟容器製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://works.aqsh.co.jp/companies/3110001004151",
+    "https://prumium.jp/companies/3110001004151",
+    "https://www.niigatayoukiseisakusho-hp.com/トピックス",
+    "https://www.niigatayoukiseisakusho-hp.com/about-5-1",
+    "https://x.com/note_corp/status/2074734197949034502",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟容器製作所 X 投稿",
+   "results": [
+    "https://www.niigatayoukiseisakusho-hp.com/",
+    "https://www.niigatayoukiseisakusho-hp.com/blank-1",
+    "https://www.instagram.com/niigatayouki/",
+    "https://www.instagram.com/p/DXtP4QjD8OT/",
+    "https://x.com/MISUIBU_sjk/status/2106206888157409759",
+    "https://x.com/macura_Levorge/status/2105549287182799189",
+    "https://www.niigata-zokei.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部3頁・検索9回）"
+ }
+}

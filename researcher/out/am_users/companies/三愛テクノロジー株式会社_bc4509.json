@@ -1,0 +1,1001 @@
+{
+ "name": "三愛テクノロジー株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:22:20.931752+00:00",
+ "official_url": "https://sanaitech.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場所在地",
+    "value": "〒959-1151　新潟県三条市猪子場新田435番地2\nTEL：0256-46-8868\nFAX：0256-46-8685",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック成形用金型設計製作",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "33名（2026年3月現在）",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "28名",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社エイジ化成\n株式会社イイダモールド\n株式会社エイム\n株式会社北日本金型\nグリーンパル株式会社\n株式会社笹川プラスチック工業所\nＪＥＪアステージ株式会社\nタカハタプレシジョン山梨株式会社\n田上化工株式会社\n天馬株式会社\n東新プラスチック株式会社\n東邦工業株式会社\n外山工業株式会社\nニックス株式会社\nニッソーファイン株式会社\nニプロプレシジョンモールド株式会社\n株式会社ハヤトエンプラ\n古河電池株式会社\n（敬称略、五十音順） (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "三愛テクノロジー株式会社 - 三愛テクノロジー株式会社｜プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型」を作って、",
+    "url": "https://sanaitech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三愛テクノロジーの金型は御社のご都合に合わせた",
+    "url": "https://sanaitech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "物創りの原点、金型は未来を創ります",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "労働集約企業である日本の金型メーカーは、中国をはじめ東南アジア企業に押され、淘汰されつつあります",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本で金型メーカーが成長する為、大胆な改革、イノベーションで海外企業に価格、納期、品質で勝るべく邁進してまいります",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型専業として株式会社三愛マクセルに改組",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・北陸自動車道「三条燕IC」より国道289号線を経由し国道8号線を長岡方面に約6km",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・北陸自動車道「中之島見附IC」より国道8号線を新潟方面に約11km",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・北陸自動車道「栄スマートIC」より国道8号線に向かい新潟方面に約3km",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型 製作 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では360～850tクラスの射出成形金型の製作実績を多数有しており、またインサート成形金型や２色成形金型など、多種多様な射出成形金型の製作にも対応しております",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "360～850tクラスの射出成形金型ならお任せください",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、360～850tクラスの射出成形金型の製作を最も得意としております",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "コンテナボックスや衣類収納ケースの金型製作で培った実績と技術ノウハウを駆使して、特に箱型形状の射出成形金型の製作について、実績が多数ございます",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "直近では、買い物カゴや、医療用ゴミ箱など、国内外問わず様々な射出成形金型の製作依頼をいただいております",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "数十年前に設計された金型の場合は、さらに量産性を改善したり、メンテナンス頻度を減らすように工夫できる可能性もございます",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "既存金型の更新を検討されていたり、新製品のために新型の製作予定の際は、ぜひ当社にご相談ください",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "インサート成形金型やスーパーエンプラ成形用金型など、",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、様々な種類の射出成形金型の製作を行ってまいりました",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "通常の射出成形金型の製作はもちろんのこと、",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "・２色成形金型",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "など、様々な射出成形金型の製作を行ってまいりました",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "上記以外の金型でも、協力メーカー様と製作検討をいたしますので、射出成形金型の製作のことならお任せください",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "850tクラスの射出成形金型の製作対応",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では850tクラスの中型射出成形金型の製作に対応するために、大型の加工設備を複数保有しております",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "牧野フライス製作所製のV90Sをはじめとして、9台以上のマシニングセンタや、10tクレーンなど、中・大型金型の製作向けの設備をすべて自社保有しております",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型 部品加工 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では射出成形金型の設計・製作だけでなく、構成要素単位での部品加工にも対応しております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "既存の金型部品の一部改造や、図面の無い金型部品であれば3Dスキャンで図面作成段階から対応いたします",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な射出成形金型の部品加工にも対応いたします",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、射出成形金型全体の設計・製作にも対応しておりますが、金型部品単体での加工にも対応しております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "特に850～2000tクラスの中・大型金型の場合、金型部品の加工に対応できるサプライヤーも少なくなってしまいます",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "下記の様な金型部品について、加工対応も行っております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "また、購入部品への追加工により、コストを抑えた特注金型部品の製作にも対応しております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "既存の金型部品の一部改造もご提案いたします",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型は1つの単価も非常に高価となるため、一部の部品のみを改造して使用することで、コストを抑えながら金型を使い続けることも可能です",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、射出成形金型の設計製作から射出成形金型の修理メンテナンスまで一貫して対応している、射出成形金型のプロフェッショナルです",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型について知り尽くした当社だからこそ、どの部品をどう改善すれば既存の射出成形金型を使用し続けられるか、ユニットごと改造した方がよい、という最適なご提案をすることができます",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "図面のない金型部品であっても、",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "万が一金型の図面がない場合であっても、当社では金型全体から部品単位まで図面作成にも対応しております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "数十年前の金型の場合、金型全体も部品単位での構成図でも、全く図面が残っていないという場合も多々ございます",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "また、海外製金型の場合や、既存金型メーカーが製作された金型の場合も、図面がないというケースが多くなります",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "図面のない金型や金型部品の製作を検討されている場合は、ぜひ当社までご相談ください",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型 設計 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、流動解析や3Dプリンター、3次元CADなどのデジタルツールを駆使しながら、手戻りが少なくコストメリットが働く、最適な射出成形金型の設計を行っております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元設計と2次元設計を使い分けながら、QCDバランスが整った金型設計を行うために、当社では積極的な技術提案もいたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析を駆使した金型設計で、",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では射出成形金型を設計する際に、流動解析も行いながら、理想的な金型設計を行っております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形では、金型内部という目に見えない場所で、溶融樹脂が流れて製品の形になります",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では射出成形金型の設計をする際に流動解析ソフトを駆使することで、冷却不良箇所の特定や、離型後の収縮・ソリ変形の発生箇所を予測しながら、金型設計を行っております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析を金型設計時に行うことで、射出成形に関するトラブルの早期発見につながり、手戻り防止＆短納期での納品を実現しております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様から製品データをいただき、まずは3次元CADにて金型設計を行います",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、3次元データだけだと精度が拾えなかったり、現場で実際に金型を製作する際に交差を判断できなかったり、ラフで良い箇所と精度が必要な箇所を区別できない場合もございます",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため当社では、3次元設計と2次元設計を使い分けながら、精度とコストの両面から最適な射出成形金型の設計を行っております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ製品図面通りに製作するのではなく、より精度が向上するように、よりコストメリットが働くように、お客様が最も必要とする要素を最大限に考慮した、QCDバランスが整った射出成形金型を設計いたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面からいきなり金型や射出成形品を製作すると、実際にモノができてからわかるトラブルも多く、手戻りや余分なコストが発生してしまいます",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "既存金型の更新を検討されていたり、新製品のために新型の製作予定の際は、ぜひ当社にご相談ください",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形では、金型内部という目に見えない場所で、溶融樹脂が流れて製品の形になります",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "コンテナボックスやゴミ箱のような箱型形状の製品では、偏肉調整も重要となりますが、事前の流動解析も大切な要素になります",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様から製品データをいただき、まずは3次元CADにて金型設計を行います",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "また、どうしても製品の形状によっては、厚肉でひけが発生する恐れがあったり、安定成形が難しくコストアップが予想されたりする製品もございます",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ製品図面通りに製作するのではなく、より精度が向上するように、よりコストメリットが働くように、お客様が最も必要とする要素を最大限に考慮した、QCDバランスが整った射出成形金型を設計いたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面からいきなり金型や射出成形品を製作すると、実際にモノができてからわかるトラブルも多く、手戻りや余分なコストが発生してしまいます",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、3Dプリンターで製品図面をもとに試作品を製作して、離型性や成形性など、金型製作の視点と射出成形の視点を合わせながら、最適な射出成形金型の設計提案をいたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし量産中のため、その場ですぐに修理して、できる限り早急に生産を開始したい、というお困りごとを抱えている成形メーカー様や製品メーカー様が多くいらっしゃいます",
+    "url": "https://sanaitech.co.jp/business_maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため当社では、お客様の工場の中でできる金型のメンテナンス項目を一覧としてラインナップしており、専門的な技術資料もご用意しております",
+    "url": "https://sanaitech.co.jp/business_maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "特に当社では、中型製品のハイサイクル成形による量産を得意としております",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "その他にも、軽量かつ複雑形状が求められる自動車部品や、工業部品、OA家電製品、医療用品、農機部品、建機部品、遊興機部品など、様々な業界に向けて射出成形品の量産実績がございます",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "自社の工場で試作トライまで対応することで、結果としてお客様に最短納期で製品や金型をお届けすることができます",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "製品 - 三愛テクノロジー株式会社三愛テクノロジー株式会社は、プラスチック成形用金型を設計・製造する会社です",
+    "url": "https://sanaitech.co.jp/case_kanagata/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(37)",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (37)",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   },
+   {
+    "quote": "【加工事例】DIY用品コンテナ金型、製品外観変更",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "インサート成形金型やスーパーエンプラ成形用金型など、",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形では、金型内部という目に見えない場所で、溶融樹脂が流れて製品の形になります",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "また、購入部品への追加工により、コストを抑えた特注金型部品の製作にも対応しております",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "最新の3Dプリンターを用いたプラスチック成形品の試作で、",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では最新の3Dプリンター（フュージョンテクノロジー製 L‐DEVO M4040 TP）を保有しており、積層加工品を実際に手に取りながらプラスチック成形品の試作開発から対応しております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際にモノをラフな形にして、金型製作時や成形時に発生すると想定されるトラブルを事前に把握して、単品での試作を重ねながら量産検討するのが望ましい方法となります",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、3Dプリンターで製品図面をもとに試作品を製作して、離型性や成形性など、金型製作の視点と射出成形の視点を合わせながら、最適な射出成形金型の設計提案をいたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターによる試作品を手に取りながら、お客様に試作開発段階から安心してご依頼いただける生産体制を整えております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "また量産前の試作トライ成形も行っておりますので、金型設計～金型製作～試作トライ成形～量産成形まで、すべて一貫対応いたします",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型を用いた試作トライ成形にも社内で一貫対応",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに当社では、射出成形の量産生産だけでなく、品質や機能を確認するための試作トライ成形にも対応しております",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の工場に納品後に試作トライを行って、万が一金型修正をしなければならない場合、金型を成形機から取り外して、再度金型の製作工場に持ち込んで加工する必要しなければなりません",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし当社では、金型を製作した工場ですぐに試作トライをすることができるため、万が一金型に不具合があった場合であってもすぐに修正対応することができます",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "自社の工場で試作トライまで対応することで、結果としてお客様に最短納期で製品や金型をお届けすることができます",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "当社での試作トライでは350tまで対応しておりますが、ご要望に応じて850tまでの成形品の試作トライ対応を行っております",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作から試作トライ、量産まで丸ごとお願いしたいという場合は、ぜひご相談くださいませ",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   },
+   {
+    "quote": "■プラスチック成形・射出成形品 試作・量産成形",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   },
+   {
+    "quote": "金型数やスケジュールに応じたオーダーメイドのプランをご提供いたしますので、ご相談ください",
+    "url": "https://kanagataya.jp/faq/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_production/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、流動解析や3Dプリンター、3次元CADなどのデジタルツールを駆使しながら、手戻りが少なくコストメリットが働く、最適な射出成形金型の設計を行っております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "最新の3Dプリンターを用いたプラスチック成形品の試作で、",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では最新の3Dプリンター（フュージョンテクノロジー製 L‐DEVO M4040 TP）を保有しており、積層加工品を実際に手に取りながらプラスチック成形品の試作開発から対応しております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、3Dプリンターで製品図面をもとに試作品を製作して、離型性や成形性など、金型製作の視点と射出成形の視点を合わせながら、最適な射出成形金型の設計提案をいたします",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターによる試作品を手に取りながら、お客様に試作開発段階から安心してご依頼いただける生産体制を整えております",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "（流動解析,3Dプリンター試作）",
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "射出成形金型 設計 - 三愛テクノロジー 株式会社 — 射出成形金型 設計 - 三愛テクノロジー 株式会社 三愛テクノロジー株式会社 https://sanaitech.co.jp > business_layout",
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 三愛テクノロジー 株式会社 — 会社概要 - 三愛テクノロジー 株式会社 三愛テクノロジー株式会社 https://sanaitech.co.jp > company",
+    "url": "https://sanaitech.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三愛テクノロジー | 企業 情報 | イプロスものづくり — 三愛テクノロジー | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "pass": 3
+   },
+   {
+    "quote": "EQUIPMENT設備 - 三愛テクノロジー株式会社 — EQUIPMENT設備 - 三愛テクノロジー株式会社 三愛テクノロジー株式会社 https://sanaitech.co.jp > equipment",
+    "url": "https://sanaitech.co.jp/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "三愛テクノロジー 株式 会社 の企業 情報 | バフェット・コード — 三愛テクノロジー 株式 会社 の企業 情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/e2ir840tp7/",
+    "pass": 3
+   },
+   {
+    "quote": "三愛テクノロジー 株式 会社 ：企業 情報 - 新潟市 — 三愛テクノロジー 株式 会社 ：企業 情報 - 新潟市 にいがた就職応援団 https://www.niigata-job.ne.jp > company",
+    "url": "https://www.niigata-job.ne.jp/2027/c/company.html?cmp_id=1147",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT US お問い合わせ - 三愛テクノロジー株式会社 — CONTACT US お問い合わせ - 三愛テクノロジー株式会社 三愛テクノロジー株式会社 https://sanaitech.co.jp > contact",
+    "url": "https://sanaitech.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "PRIVACY個人情報保護方針 - 三愛テクノロジー株式会社 — PRIVACY個人情報保護方針 - 三愛テクノロジー株式会社 三愛テクノロジー株式会社 https://sanaitech.co.jp > privacy",
+    "url": "https://sanaitech.co.jp/privacy/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "プラスチック金型の修理・設計のお問い合わせ | 三愛テクノロジー株式会社",
+    "url": "https://plastic-mold-maintenance.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "皆様からいただきましたお問い合わせは、",
+    "url": "https://plastic-mold-maintenance.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "修理対象か不明な場合にはお問い合わせいただければ確認させていただきます",
+    "url": "https://kanagataya.jp/faq/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでの添付、クラウドストレージでの共有などどのような方法でも結構です",
+    "url": "https://kanagataya.jp/faq/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": ". 新型マシニングセンタ #a91nx 導入/ # 三愛テクノロジー 株式 ... . 新型マシニングセンタ #a91nx 導入/ # 三愛テクノロジー 株式 ... Facebook https://www.facebook.com > MAKINO.QualityFirst > posts",
+    "url": "https://www.facebook.com/MAKINO.QualityFirst/posts/%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-a91nx-%E5%B0%8E%E5%85%A5-%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%A7%98-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E5%90%8D%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-youtube-makino-%E6%A8%AA%E5%BD%A2%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-/1175806934545266/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sanaitech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/business_production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/business_parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/business_layout/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/business_maintenance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/business_volume/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanaitech.co.jp/case_kanagata/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/title.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/title_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/business_production/img6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/top/list_product_bt1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sanaitech.co.jp/wp-content/themes/sanaitech/images/top/list_product_bt2.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067782/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://plastic-mold-maintenance.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagataya.jp/faq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/MAKINO.QualityFirst/posts/%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-a91nx-%E5%B0%8E%E5%85%A5-%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%A7%98-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E5%90%8D%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-youtube-makino-%E6%A8%AA%E5%BD%A2%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-/1175806934545266/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三愛テクノロジー 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://sanaitech.co.jp/business_layout/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://www.xeffect.com/small/",
+    "https://mono.ipros.com/cg3/%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E7%94%A8%E9%87%91%E5%9E%8B/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://www.youtube.com/watch?v=GQ1tDa_Nm3E",
+    "https://sanaitech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三愛テクノロジー 会社概要 事業内容",
+   "results": [
+    "https://sanaitech.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2067782/",
+    "https://sanaitech.co.jp/equipment/",
+    "https://www.buffett-code.com/company/e2ir840tp7/",
+    "https://www.niigata-job.ne.jp/2027/c/company.html?cmp_id=1147",
+    "https://baseconnect.in/companies/917ae258-147b-46c8-be70-55435dc37d81",
+    "https://plastic-mold-maintenance.com/download/company-profile-pdf/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=815",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=3110001029165",
+    "https://sanaitech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三愛テクノロジー お問い合わせ メール",
+   "results": [
+    "https://sanaitech.co.jp/contact/",
+    "https://plastic-mold-maintenance.com/contact/",
+    "https://kanagataya.jp/faq/",
+    "https://sanaitech.co.jp/privacy/",
+    "https://plastic-mold-maintenance.com/download/plastic-mold-maintenance-price-list-pdf/",
+    "https://www.san-ai-obblitech.com/technology.html",
+    "https://aisantec.satori.site/contact/",
+    "https://www.sbs-nexthird.co.jp/sbsnexd/sbs-sanai/",
+    "https://sanaitech.co.jp/company/",
+    "https://www.sanai-hd.jp/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 三愛テクノロジー",
+   "results": [
+    "https://note.com/sanaikrd/n/n219299be2205",
+    "https://note.com/sanaikrd",
+    "https://note.com/sanaikrd/n/na5e2dcf3ef30",
+    "https://note.com/tag/%E8%BE%BB%E4%BB%81%E6%88%90",
+    "https://note.com/tag/%E5%AF%84%E3%82%8A%E6%B7%BB%E3%81%84%E3%82%B3%E3%83%88%E3%83%90%E3%81%AE%E3%83%81%E3%82%AB%E3%83%A9",
+    "https://note.com/tag/%E5%A4%A7%E4%BA%8B%E3%81%AA%E4%B8%80%E6%AD%A9",
+    "https://note.com/tag/%E5%AE%87%E5%AE%99%E9%A3%9B%E8%A1%8C%E5%A3%AB",
+    "https://note.com/tag/%E6%B1%9F%E5%9C%8B%E9%A6%99%E7%B9%94",
+    "https://note.com/tag/%E3%82%B5%E3%83%AA%E3%82%A8%E3%83%AA",
+    "https://note.com/sanaikrd/n/n99c42e22b330"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 三愛テクノロジー",
+   "results": [
+    "https://x.com/makinomilling/status/1890192399693156417",
+    "https://x.com/Care_news/status/2023595759334289460",
+    "https://x.com/saganofficial17/status/1774618832470262106",
+    "https://x.com/towanomori/status/2126474843671744636",
+    "https://x.com/sanai_coop",
+    "https://x.com/study_just2020/status/2116744356313096214",
+    "https://x.com/towanomori/status/1838170283376840889",
+    "https://x.com/towanomori/status/2064181469229298133",
+    "https://x.com/towanomori/status/2030981235141693796",
+    "https://x.com/sorave55/status/2120115181472887207"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 三愛テクノロジー",
+   "results": [
+    "https://www.linkedin.com/pub/dir/HITOMI/+/jp-7675-Saitama,-Japan",
+    "https://jp.linkedin.com/in/ichiro-terai-94445175",
+    "https://www.linkedin.com/pub/dir/Kazuaki/Tanaka",
+    "https://my.linkedin.com/in/noelchuah",
+    "https://sg.linkedin.com/company/xenera-corp",
+    "https://www.linkedin.com/pub/dir/Meiru/+",
+    "https://uk.linkedin.com/in/michael-vavakis",
+    "https://www.linkedin.com/pub/dir/Takayuki/+/jp-7675-Saitama,-Japan",
+    "https://www.linkedin.com/pub/dir/%E3%81%BF%E3%82%88%E3%81%97/+",
+    "https://www.linkedin.com/company/三愛（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 三愛テクノロジー",
+   "results": [
+    "https://www.facebook.com/MAKINO.QualityFirst/posts/%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-a91nx-%E5%B0%8E%E5%85%A5-%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%A7%98-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E5%90%8D%E4%B8%89%E6%84%9B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-youtube-makino-%E6%A8%AA%E5%BD%A2%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-/1175806934545266/",
+    "https://www.facebook.com/p/%E4%B8%89%E6%84%9B%E5%8F%8B%E5%A5%BD%E4%BA%A4%E6%B5%81%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88-100068872332288/",
+    "https://www.facebook.com/sanaikaisougoubyouin/posts/%E4%B8%89%E6%84%9B%E4%BC%9A%E7%B7%8F%E5%90%88%E7%97%85%E9%99%A2-%E5%81%A5%E5%BA%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E4%BB%8A%E3%81%8B%E3%82%89%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%95%E3%83%AC%E3%82%A4%E3%83%AB%E4%BA%88%E9%98%B2%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%82%92%E5%BB%B6%E3%81%B0%E3%81%9D%E3%81%86%E6%97%A5%E7%A8%8B2026%E5%B9%B46%E6%9C%8820%E6%97%A5%E5%9C%9F%E6%99%82%E9%96%9314001530%E5%8F%97%E4%BB%98-1330%EF%B8%8F%E8%AC%9B%E5%B8%AB%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7/1513008933858660/",
+    "https://www.facebook.com/smashitsports/videos/new-drop-alert-the-2025-axe-warp-usssa-baseball-bat-is-here-and-its-a-game-chang/1310571979992061/",
+    "https://www.facebook.com/sanaikaisougoubyouin/posts/%E4%B8%89%E6%84%9B%E4%BC%9A%E7%B7%8F%E5%90%88%E7%97%85%E9%99%A2-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85-%E4%BC%91%E8%A8%BA%E6%97%A5-2024%E5%B9%B412%E6%9C%8830%E6%97%A5%E6%9C%88%E5%8D%88%E5%BE%8C-2025%E5%B9%B41%E6%9C%883%E6%97%A5%E9%87%91-%E9%80%9A%E5%B8%B8%E8%A8%BA%E7%99%82%E5%86%8D%E9%96%8B-2025%E5%B9%B41%E6%9C%884%E6%97%A5%E5%9C%9F%E3%81%8B%E3%82%89%E9%80%9A%E5%B8%B8%E9%80%9A%E3%82%8A%E8%A8%BA%E7%99%82%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E7%B7%8A%E6%80%A5/1111348930691331/",
+    "https://www.facebook.com/ricoh.jp/posts/%E3%83%AA%E3%82%B3%E3%83%BC%E3%81%AF%E4%BB%8A%E5%B9%B4%E3%81%A790%E5%91%A8%E5%B9%B4%E3%82%92%E8%BF%8E%E3%81%88%E3%81%BE%E3%81%99%E5%89%B5%E6%A5%AD%E3%81%AE%E7%B2%BE%E7%A5%9E%E4%B8%89%E6%84%9B%E7%B2%BE%E7%A5%9E%E4%BA%BA%E3%82%92%E6%84%9B%E3%81%97-%E5%9B%BD%E3%82%92%E6%84%9B%E3%81%97-%E5%8B%A4%E3%82%81%E3%82%92%E6%84%9B%E3%81%99%E3%81%AE%E3%82%82%E3%81%A8%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E3%81%AF%E3%81%9F%E3%82%89%E3%81%8F%E3%81%AB%E5%AF%84%E3%82%8A%E6%B7%BB%E3%81%84%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-1936%E5%B9%B4%E3%81%AE%E5%89%B5%E6%A5%AD%E3%81%8B%E3%82%89%E7%8F%BE%E4%BB%A3%E3%81%BE%E3%81%A7%E5%83%8D%E3%81%8D/1308913344379800/",
+    "https://www.facebook.com/catsuka.nolife/videos/nezumikozo-jirokichi/1515825510246090/",
+    "https://www.facebook.com/sanaikaisougoubyouin/posts/%E5%81%A5%E5%BA%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E9%96%8B%E5%82%AC%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-%E4%B8%89%E6%84%9B%E4%BC%9A%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E5%B8%AB%E7%90%86%E5%AD%A6%E7%99%82%E6%B3%95%E5%A3%AB-%E3%82%B1%E3%82%A2%E3%83%94%E3%83%AA%E3%82%AB%E3%81%BF%E3%81%95%E3%81%A8%E6%89%80%E9%95%B7-%E5%9C%B0%E5%9F%9F%E5%8C%85%E6%8B%AC%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%BF%E3%81%9A%E3%81%AC%E3%81%BE%E6%89%80%E9%95%B7-%E5%8C%BB%E7%99%82%E7%A6%8F%E7%A5%89%E7%9B%B8%E8%AB%87%E5%AE%A4%E3%81%AE%E5%8C%BB%E7%99%82/989635056196053/",
+    "https://www.facebook.com/sanaikaisougoubyouin/posts/2026%E5%B9%B45%E6%9C%886%E6%97%A5%E6%B0%B4%E7%A5%9D%E3%81%AF%E9%80%9A%E5%B8%B8%E9%80%9A%E3%82%8A%E8%A8%BA%E7%99%82%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%9F%E3%81%A0%E3%81%97%E4%B8%80%E9%83%A8%E4%BC%91%E8%A8%BA%E3%81%A8%E3%81%AA%E3%82%8B%E8%A8%BA%E7%99%82%E7%A7%91%E3%81%8C%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E3%81%94%E6%9D%A5%E9%99%A2%E5%89%8D%E3%81%AB%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%BE%E3%81%9F%E3%81%AF%E3%81%8A%E9%9B%BB%E8%A9%B1%E3%81%AB%E3%81%A6%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%99%E3%82%88%E3%81%86%E3%81%8A%E9%A1%98%E3%81%84/1485612903264930/",
+    "https://www.facebook.com/sanaikaisougoubyouin/posts/%E5%81%A5%E5%BA%B7%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E9%96%8B%E5%82%AC-7%E6%9C%8826%E6%97%A5%E4%B8%89%E6%84%9B%E4%BC%9A%E7%B7%8F%E5%90%88%E7%97%85%E9%99%A2%E3%81%A7%E6%9A%91%E3%81%95%E3%81%AB%E8%B2%A0%E3%81%91%E3%81%AA%E3%81%84%E7%86%B1%E4%B8%AD%E7%97%87%E4%BA%88%E9%98%B2%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%9C%8B%E8%AD%B7%E5%B8%AB%E3%81%8C%E8%AC%9B%E5%B8%AB%E3%81%A8%E3%81%AA%E3%82%8A%E7%86%B1%E4%B8%AD%E7%97%87%E3%81%AE%E6%AD%A3%E3%81%97%E3%81%84%E7%9F%A5%E8%AD%98%E3%82%84%E4%BA%88%E9%98%B2%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E8%A7%A3%E8%AA%AC/1277188070774082/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "三愛テクノロジー note 社長",
+   "results": [
+    "https://sanaitech.co.jp/company/",
+    "https://note.com/newstechpr/n/n294b83a772ab",
+    "https://note.com/sanaikrd",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=815",
+    "https://www.youtube.com/channel/UCKuVvS38pa7pppizD4PemQw",
+    "https://note.com/sanaikrd/n/na5e2dcf3ef30",
+    "https://www.niigata-job.ne.jp/2027/c/free/add1147_free2.html?cmp_id=1147",
+    "https://www.youtube.com/watch?v=02cAP5oJmUY",
+    "https://ja.wikipedia.org/wiki/隼田洋",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三愛テクノロジー X 投稿",
+   "results": [
+    "https://sanaitech.co.jp/index/",
+    "https://www.youtube.com/channel/UCKuVvS38pa7pppizD4PemQw",
+    "https://www.youtube.com/watch?v=T1Id3GwXngU",
+    "https://plastic-mold-maintenance.com/service/",
+    "https://x.com/sanai_coop",
+    "https://sanaitech.co.jp/equipment/",
+    "https://note.com/anliang/n/ne1c1768416e1",
+    "https://plastic-mold-maintenance.com/privacy/",
+    "https://sanai-3377.co.jp/",
+    "https://sanaitech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像10件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像10件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像10件／外部6頁・検索9回）"
+ }
+}

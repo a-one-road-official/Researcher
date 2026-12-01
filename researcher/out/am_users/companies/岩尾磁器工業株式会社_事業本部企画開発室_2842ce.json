@@ -1,0 +1,301 @@
+{
+ "name": "岩尾磁器工業株式会社 事業本部企画開発室",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:24:44.577386+00:00",
+ "official_url": "http://www.iwao.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "こうした当社の姿勢が化工機、タイル、ベセラ、レリーフ等の各製品の分野での独自の確固たる地位を築いてきたと自負しております",
+    "url": "https://www.iwao.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "これから進展した水処理関係、触媒担体関係、ニューセラミックスの事業 も、時代のニーズにマッチして、我が社独特の歴史と技術が生かされる異色の分野を形成しつつあります",
+    "url": "https://www.iwao.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "iwaojiki_iwaotaizangama@iwao.co.jp",
+    "url": "https://www.iwao.co.jp/add/add.html",
+    "pass": 1
+   },
+   {
+    "quote": "iwaojiki_iwaotaizangama@iwao.co.jp",
+    "url": "https://www.iwao.co.jp/add/add2.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iwao.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iwao.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/syokuba/syokubahuudo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/add/add.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/company/company2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/company/company3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/company/company4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwao.co.jp/add/add2.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xeffect.com/small/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/119198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp228487/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uji.saga-job.jp/company/?id=1837",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/119198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ss.saga-job.jp/company/?c=1837",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩尾磁器工業 事業本部企画開発室 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.xeffect.com/small/",
+    "https://www.sumidabyora.co.jp/blog/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AD%E3%81%98%E8%A3%BD%E4%BD%9C%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%A9%A6%E4%BD%9C1%E6%9C%AC%E3%81%8B%E3%82%89%E7%89%B9%E6%B3%A8%E3%81%A7%E3%81%8D%E3%82%8B/",
+    "https://k-shouji.co.jp/minimumlot/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://route7automotive.jp/smalllot/",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.iwao.co.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩尾磁器工業 事業本部企画開発室 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/119198/",
+    "https://job.mynavi.jp/27/pc/search/corp228487/outline.html",
+    "https://uji.saga-job.jp/company/?id=1837",
+    "https://www.workport.co.jp/details/711063996/407425361/",
+    "https://www.iwao.co.jp/company/company3.html",
+    "https://www.bio-cc.jp/main/153.html",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10002006944/",
+    "https://www.jobcafe-saga.info/cms/wp-content/uploads/12_iwao.pdf",
+    "https://www.openwork.jp/a0910000000G0ex/recruit_agent?j=74697eef54fb2bb3bb",
+    "https://www.iwao.co.jp/company/company2.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "岩尾磁器工業 事業本部企画開発室 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/119198/",
+    "https://www.iwao.co.jp/add/add.html",
+    "https://ss.saga-job.jp/company/?c=1837",
+    "https://www.bio-cc.jp/main/153.html",
+    "https://job.mynavi.jp/27/pc/search/corp228487/outline.html",
+    "https://metoree.com/companies/54173/distributors/toyama/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10002006944/",
+    "https://jokaso.jp/contractor/41-0955432111/",
+    "https://www.pref.saga.lg.jp/chiji/kiji00396732/index.html",
+    "https://iwao.co.jp/add/add.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 岩尾磁器工業 事業本部企画開発室",
+   "results": [
+    "https://note.com/hakuuniwao",
+    "https://note.com/uds_bp/n/n5fbe258d4274",
+    "https://note.com/hoboteku/n/ncc1699ee6f90",
+    "https://note.com/tc_adv/n/n131c94441540",
+    "https://note.com/oh1ta/n/n17f3aef203f5",
+    "https://note.com/fit_fairy4977/n/n5e9b663e58ba",
+    "https://note.com/tc_adv/n/n99e2ff501c96"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岩尾磁器工業 事業本部企画開発室",
+   "results": [
+    "https://x.com/hashtag/岩尾磁器工業",
+    "https://x.com/nori7770/status/1514196703074668546",
+    "https://x.com/SGwje0o13629/status/2100679174419882149",
+    "https://x.com/cuval2023/status/2109821077316858067",
+    "https://x.com/iwaoshumpei",
+    "https://x.com/iwao0/status/2118797914181165145",
+    "https://x.com/358_Sugilit_1_3/status/2124872361346543961"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩尾磁器工業 事業本部企画開発室",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 岩尾磁器工業 事業本部企画開発室",
+   "results": [
+    "https://www.facebook.com/p/%E5%B2%A9%E5%B0%BE%E7%A3%81%E5%99%A8%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100063276305185/",
+    "https://www.facebook.com/100063276305185/photos/%E6%96%B0%E3%81%97%E3%81%84%E3%83%99%E3%82%BB%E3%83%A9%E5%82%98%E7%AB%8B%E3%81%A6%E3%81%AE%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88%E3%81%8C%E5%87%BA%E6%9D%A5%E4%B8%8A%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E7%A4%BE%E3%81%AE%E5%82%98%E7%AB%8B%E3%81%A6%E3%81%AF%E5%A4%A7%E5%A1%9A%E5%AE%B6%E5%85%B7%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%A8%E3%81%99%E3%82%8B%E9%AB%98%E7%B4%9A%E5%AE%B6%E5%85%B7%E5%BA%97%E3%81%AB%E6%89%B1%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E8%BF%91%E5%B9%B4%E3%81%AE%E8%B2%A9%E5%A3%B2%E5%82%BE%E5%90%91%E3%82%92%E8%A6%B3%E5%AF%9F%E3%81%97%E3%81%9F%E4%B8%8A%E3%81%A7%E5%8D%B3%E5%8A%B9%E6%9E%9C%E3%82%92%E7%8B%99%E3%81%A3/558937684224447/",
+    "https://www.facebook.com/100063276305185/photos/1768208903297313/",
+    "https://www.facebook.com/100063276305185/photos/d41d8cd9/1768208726630664/",
+    "https://www.facebook.com/100063276305185/photos/d41d8cd9/1869021733216029/",
+    "https://www.facebook.com/岩尾磁器工業-102488768772848/",
+    "https://www.facebook.com/pages/岩尾磁器工業株式会社磁芸部デザイン室/196208697688349/",
+    "https://www.facebook.com/岩尾磁器工業株式会社-197491863762043/",
+    "https://www.facebook.com/岩尾磁器-187205571461716/",
+    "https://www.facebook.com/media/set/?set=a.3348028765375273"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "岩尾磁器工業 事業本部企画開発室 note 社長",
+   "results": [
+    "https://www.iwao.co.jp/company/company3.html",
+    "https://www.pref.saga.lg.jp/chiji/kiji00396732/index.html",
+    "https://kouhou-qdh2.jp/blog/408.html",
+    "https://note.com/tag/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://note.com/seiya_tokuhara/n/n4fbae284aeab",
+    "https://story.nakagawa-masashichi.jp/49670",
+    "https://note.com/mbk_digital/n/n8b76dcce9206",
+    "https://note.aktio.co.jp/tag/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A",
+    "https://note.com/colorfulworks_cw/n/n94b0f834b97f",
+    "https://www.iwao.co.jp/company/company2.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩尾磁器工業 事業本部企画開発室 X 投稿",
+   "results": [
+    "https://x.com/UTokyo_News/photo",
+    "https://www.iwao.co.jp/syokuba/syokubahuudo.html",
+    "https://www.facebook.com/genki.iwao/videos/pr-%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E6%98%8E%E6%97%A5128%E6%B0%B4-1200%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1%E3%81%AB%E3%81%A6%E5%85%88%E8%A1%8C%E8%B2%A9%E5%A3%B2%E9%96%8B%E5%A7%8B-%E7%9F%A5%E4%BA%BA%E5%8F%8B%E4%BA%BA%E3%81%AE%E3%81%BF%E3%81%AA%E3%81%95%E3%81%BE-%E9%87%8D%E3%81%AD%E3%81%A6%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%A4%BE%E5%93%A1%E5%B2%A9%E5%B0%BE%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%99/1417897829712345/",
+    "https://note.com/machipro_town/n/nbd9f44aa256c",
+    "https://www.iwao.co.jp/jigei/",
+    "https://mobile.twitter.com/IWJ_sokuhou?p=s",
+    "https://x.com/AIST_JP/status/1748631485706334482",
+    "https://x.com/sco_official_jp/status/1951191183507534127",
+    "https://www.iwao.co.jp/index.html",
+    "https://mono.ipros.com/company/detail/119198/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

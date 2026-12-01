@@ -1,0 +1,551 @@
+{
+ "name": "ケイ・エフ・ケイ小川",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:19:47.808301+00:00",
+ "official_url": "http://www.kfk.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　榎田 文雄",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　榎田 文雄",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 榎田　文雄",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒869-4611 熊本県八代市岡町小路635番地",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-0612 熊本県宇城市小川町南海東1961番地",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-4611 熊本県八代市岡町小路635番地",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-0612 熊本県宇城市小川町南海東1961番地",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "中国大連市開発区鉄山中路51号",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "静岡県　浜松市",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "熊本県宇城市小川町南海東1961",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "41名(うち女性 5名)",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "74名(うち女性17名)",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "76名",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密治具・金型製品、装置部品製作 各種治具・検具、専用機及び装置の設計・組立 生産設備の自動化・省人化の機械・ソフト改造工事 各種試作関係 各種工作機械・切削工具・産業機器類の販売",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "自動二輪・四輪ミッションギヤ製造 減速機部品製造 半導体製造装置部品製造",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "◆自動二輪・四輪ミッションギアの製造 ◆減速機部品製造 ◆半導体製造装置部品製造",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "九州武蔵精密株式会社 様 本田技研工業株式会社　熊本製作所 様 京セラ株式会社　国分工場 様 冨士ダイス株式会社 様 旭国際テクネイオン株式会社 様 株式会社九州エフ・シー・シー 様 日立Astemo宇城株式会社 様 ヤマハマリン株式会社 様 日本製紙株式会社　八代工場 様 冨士精工株式会社 様 エイティー九州株式会社 様 合志技研工業株式会社 様 株式会社豊通マシナリー　九州営業所 様 豊和工業株式会社 様 (順不同)",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "九州武蔵精密株式会社様 株式会社九州柴田フォージング様 京セラ株式会社　国分工場様 株式会社カネヒロ様 日立Astemo 宇城株式会社様 新興製機株式会社様 (順不同)",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品提供後のケアや改善等にも取り組み、新しいステージへ進み続ける世界技術とともに進み続けていきます",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密治具・金型製品、装置部品製作",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "生産補助・管理業務：生産された製品の検査・運搬",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品がどういった活用、活躍をしているのか”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品はバイクやロボットの一部であり生活には欠かせない物になっている”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社は材質、形状問わず、旋削、切削、研削を駆使し、お客様の声にお応えしています",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※材質、ワークサイズにより多少変動致します",
+    "url": "https://www.kfk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "※材質、ワークサイズにより多少変動致します",
+    "url": "https://www.kfk.co.jp/facility/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ケイ・エフ・ケイ｜自動車部品製造・工作機械・切削工具・産業機器類など",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密治具・金型製品、装置部品製作",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具・検具、専用機及び装置の設計・組立",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ケイ・エフ・ケイ小川｜自動二輪四輪ミッションギヤ製造・減速機部品製造・半導体製造装置部品製造",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車部品加工をはじめ、様々な量産加工に取り組み、お客様の声にお応えしています",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、”治工具・金型・自動車部品の製造” ”工作機械・切削工具・生産機器類の販売”を主とし、「お客様の希望をカタチに」を掲げお客様の声にお応えしてまいりました",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品はバイクやロボットの一部であり生活には欠かせない物になっている”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "Road to Front Runner Vol. 76 「株式会社 ケイ・エフ・ケイ小川」ロボットシステムを活用した自動化のスペシャリスト - YouTube",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "Road to Front Runner Vol. 76 「株式会社 ケイ・エフ・ケイ小川」ロボットシステムを活用した自動化のスペシャリスト",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "GX Flex｜多品種生産に対応する次世代ローダロボット",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "Road to Front Runner Vol.1「株式会社フジメタル」 複合加工機×ロボット活用の達人に聞く",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "工場内の搬送を自動化する自律走行ロボット「AMR 2000」",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、産業機械、半導体製造装置などの部品の加工を手がけ、ターニングセンタ・マシニングセンタにおける高速加工に定評のある業界のフロントランナー企業です",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   },
+   {
+    "quote": "熊本・宇城｜二輪車や半導体部品の【技術営業】◆2023年工場新設",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   },
+   {
+    "quote": "熊本・宇城｜二輪車や半導体部品の【社内SE】◆2023年工場新設",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   },
+   {
+    "quote": "熊本・宇城｜二輪車や半導体部品の【メンテナンス】◆年休115日",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "GX Flex｜多品種生産に対応する次世代ローダロボット",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "工場内の搬送を自動化する自律走行ロボット「AMR 2000」",
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式 会社ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... — 株式 会社ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... kfk.co.jp https://www.kfk.co.jp > ogawa > company",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ケイ ・ エフ ・ ケイ小川 の 会社概要 - マイナビ転職 — 株式会社 ケイ ・ エフ ・ ケイ小川 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ケイ ・ エフ ・ ケイ小川 ｜地域とともに成長するモノ ... — 株式 会社ケイ ・ エフ ・ ケイ小川 ｜地域とともに成長するモノ ... coco-job.jp https://coco-job.jp > company > kfkogawa",
+    "url": "https://coco-job.jp/company/kfkogawa/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... — 株式会社 ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... kfk.co.jp https://www.kfk.co.jp > ogawa",
+    "url": "https://www.kfk.co.jp/ogawa/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... — 株式会社 ケイ ・ エフ ・ ケイ小川 ｜自動二輪四輪ミッションギヤ ... kfk.co.jp https://www.kfk.co.jp > ogawa > company",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ケイ ・ エフ ・ ケイ小川 - NCネットワーク — 株式会社 ケイ ・ エフ ・ ケイ小川 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/79668/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kfk.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/facility/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/368128/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://norimen.com/script/mailform/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイ・エフ・ケイ小川 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kfk.co.jp/ogawa/technology/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://www.xeffect.com/small/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.kfk.co.jp/ogawa/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ケイ・エフ・ケイ小川 会社概要 事業内容",
+   "results": [
+    "https://www.kfk.co.jp/ogawa/company/",
+    "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "https://tenshoku.mynavi.jp/company/368128/",
+    "https://coco-job.jp/company/kfkogawa/",
+    "https://metoree.com/companies/6597/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10056883424/",
+    "https://mono.ipros.com/company/detail/2006480/",
+    "https://www.kfk.co.jp/ogawa/",
+    "https://ja.nc-net.or.jp/company/79668/",
+    "https://compalyze.co.jp/company/5330001012758"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ケイ・エフ・ケイ小川 お問い合わせ メール",
+   "results": [
+    "https://www.kfk.co.jp/contact/",
+    "https://www.kfk.co.jp/ogawa/",
+    "https://norimen.com/script/mailform/otoiawase/",
+    "https://www.kfk.co.jp/ogawa/company/",
+    "https://ja.nc-net.or.jp/company/79668/",
+    "https://kumamoto.onestop-job.jp/new/bright/view/536",
+    "https://tenshoku.mynavi.jp/jobinfo-368128-5-2-1/",
+    "https://coco-job.jp/company/kfkogawa/",
+    "https://biz-maps.com/item/3bZ9PBwJl5",
+    "https://ja.nc-net.or.jp/company/79668/inquiry/input/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com ケイ・エフ・ケイ小川",
+   "results": [
+    "https://note.com/naoyakoike/n/nd07a79f767a2",
+    "https://note.com/dugout/n/ne3cae7baf4e9",
+    "https://note.com/fukuiretu/n/nd6b01071d958",
+    "https://note.com/tag/%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC%E3%83%A9%E3%83%83%E3%83%97",
+    "https://note.com/k_eg/n/n00f6dae400e5",
+    "https://note.com/k_eg/n/nba64618c3740",
+    "https://note.com/kyodai_baseball/n/n50dc400c4598",
+    "https://note.com/k_eg/n/n381ca9dabea2",
+    "https://note.com/biz_leaders/n/nd907019e8db3",
+    "https://note.com/k_eg/n/ne5594c8b4d7e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ケイ・エフ・ケイ小川",
+   "results": [
+    "https://x.com/ukinisum",
+    "https://x.com/fukui_keeekn/status/2126039483305123988",
+    "https://x.com/masaki_kito/status/2086668506427466070",
+    "https://x.com/masaki_kito/status/2106966858184503455",
+    "https://x.com/masaki_kito/status/2099812134356197394",
+    "https://x.com/masaki_kito/status/2086427609643241696",
+    "https://x.com/i/trending/2038258454259724439",
+    "https://x.com/box99fit",
+    "https://x.com/fukui_keeekn/status/2124810379637534982",
+    "https://x.com/adtechjp/status/1714096373279420925"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com ケイ・エフ・ケイ小川",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E5%85%B8%E4%B9%8B/+",
+    "https://www.linkedin.com/pub/dir/%E6%AD%A3%E6%B5%A9/+",
+    "https://jp.linkedin.com/in/k0hei",
+    "https://jp.linkedin.com/in/tom-nolting-578365b9",
+    "https://jp.linkedin.com/directory/companies/more-1",
+    "https://jp.linkedin.com/in/kenichi-suzuki-89204117a"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com ケイ・エフ・ケイ小川",
+   "results": [
+    "https://www.facebook.com/DMGMORI.CO/posts/%E6%96%B0cmdmg-mori-x-front-runner-vol76-%E3%82%B1%E3%82%A4%E3%82%A8%E3%83%95%E3%82%B1%E3%82%A4%E5%B0%8F%E5%B7%9D%E6%A7%98-%E5%BD%93%E7%A4%BE%E3%81%AE%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BCdmg-mori-x-front-runner%E3%81%A7%E3%81%AF%E6%96%B0/1096073175859852/",
+    "https://www.facebook.com/ukiukikankyo/",
+    "https://www.facebook.com/sham.darwisy/videos/blank-maxtrick-torayca-t1100g-4-axis-8-16lb-65-spinning-rod-sdcr-fuji-torayca_bl/417137234724256/",
+    "https://www.facebook.com/tsutomu.ogawa.37/videos/%E3%82%B1%E3%82%A4%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC%E3%81%AEcb1000f-custom%E3%81%AB%E8%A9%A6%E4%B9%97%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9Fwebike-%E3%82%84%E3%83%98%E3%83%AA%E3%83%86%E3%82%A4%E3%82%B8%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%BA%E8%AA%8C%E3%81%A7%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%8C%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%99-hondacb1000f-%E3%82%B1%E3%82%A4/1602765098082745/",
+    "https://www.facebook.com/japan.w.collection/posts/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A6%E3%82%A4%E3%83%A1%E3%83%B3%E3%82%BA%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B32021%E5%AF%A9%E6%9F%BB%E5%93%A1%E6%9D%A5%E8%B3%93%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%81%94%E5%8D%94%E5%8A%9B%E3%81%BE%E3%81%93%E3%81%A8%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E5%A4%A7%E4%BC%9A%E3%82%92%E7%9B%9B%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E9%A0%82%E3%81%84%E3%81%9Fbeauty-noise-tokyo%E3%81%95%E3%81%BEnag/4516759511735185/",
+    "https://www.facebook.com/groups/331449171459183/posts/1457382722199150/",
+    "https://www.facebook.com/groups/archtopguitars/posts/26954415774240611/",
+    "https://www.facebook.com/kajimaya.asako/photos/%E7%A7%8B%E3%81%AE%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E9%96%8B%E5%82%AC%E4%B8%AD-10%E6%9C%881%E6%97%A5%E6%9C%8831%E6%97%A5%E6%B0%B4-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99facebook%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E5%B0%8F%E5%B7%9D%E3%81%A7%E3%81%99-%E5%BD%93%E7%A4%BE%E3%81%8C%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E5%AE%9F%E8%B7%B5%E6%94%AF%E6%8F%B4%E3%83%84%E3%83%BC%E3%83%ABkenco/2206247686113676/",
+    "https://www.facebook.com/groups/1467462933776507/posts/1542497609606372/",
+    "https://www.facebook.com/public/小川-ケイ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ケイ・エフ・ケイ小川 note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=K7N4J76hzFY",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016075298/",
+    "https://www.kfk.co.jp/yatsushiro/technology/",
+    "https://note.com/taimee",
+    "https://kfk-net.co.jp/corporation/greeting/",
+    "https://www.workport.co.jp/details/710487669/407304558/",
+    "https://note.com/knewit/n/nda491bbdfc5c",
+    "https://note.com/exidea_ogawa",
+    "https://www.kfk.co.jp/ogawa/",
+    "https://compalyze.co.jp/company/5330001012758"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ケイ・エフ・ケイ小川 X 投稿",
+   "results": [
+    "https://www.kfk.co.jp/ogawa/company/",
+    "https://en-hyouban.com/company/10056883424/kuchikomi/",
+    "https://www.kfk.co.jp/ogawa/",
+    "https://kfk-net.co.jp/",
+    "https://x.com/KFF/photo",
+    "https://urbangreen.or.jp/info-grant/shakaikouken/social-contribution09",
+    "https://www.kfk.co.jp/",
+    "https://www.city.uki.kumamoto.jp/resource.php?e=55aa59ecc80760e14ec91968f5b33a10f6201f8816f1ea839a13deac224e4815f51c31ac891126c9a5d97ccb36a2ade4",
+    "http://twitter.com/KEK_JP/status/3796331144",
+    "https://www.kfk.co.jp/info/ogawa.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

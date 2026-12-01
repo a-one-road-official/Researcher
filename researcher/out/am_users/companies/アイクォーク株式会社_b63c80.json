@@ -1,0 +1,1258 @@
+{
+ "name": "アイクォーク株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:46:13.892854+00:00",
+ "official_url": "http://www.iquark.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒811-2207　福岡県糟屋郡志免町南里6-6-18",
+    "url": "https://www.iquark.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒822-1405　福岡県田川郡香春町中津原1934-2",
+    "url": "https://www.iquark.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒811-2207 福岡県糟屋郡志免町南里6-6-18 6-6-18 MINAMIZATO SHIME-MACHI\n                                KASUYA-GUN FUKUOKA, 811-2207 JAPAN",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒811-2207 福岡県糟屋郡志免町南里6-6-18",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "立石　憲治",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "デザインから製品の設計、美しい仕上がりまで、すべての工程に対応可能です",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ネットワーク・通信技術を活用し、IoT製品やシステムを具現化し、多様なニーズに応えます",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "実験・研究でのエビデンス確保しながら製品開発を行います",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "経験豊富なデザイナーとエンジニアが連携し、コンセプトから製品化までスピーディーに対応します",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化学メーカー・大学、研究機関向け特注実験装置や製品の設計・製作",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化学と電子機器を組み合わせた試作品や製品開発を実現",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製造・組立・検査を行い、製品としてお届けします",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構想段階から、製品の完成・その後のサポートまで",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "空気浄化装置や揺動ベッドなど、アイクォークが自社で開発・販売している製品です",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品の揺動ベッドと空気浄化装置の展示をしております",
+    "url": "https://www.iquark.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "揺動ベッドの「揺れ」や使い心地を体験したり、製品の大きさや音などを確かめることができますのでお気軽にお越しくださいませ",
+    "url": "https://www.iquark.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡事業所の製造課では電子機器製品の製造や小ロット生産を行なっています",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "組み立てから製品の検査、梱包までお客様のご要望に応じて承ります",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークでは、検査装置など分野を問わず様々な製品の生産を行っています",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "センサー、計測器、インテリア製品、",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "経験に基づいた技術力と自由な発想力で、アイデア段階から市場に出せる製品づくりまで",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "技術の進歩により暮らしはより豊かになっていますが、求められているものは時代とともに変化し、この変化に適応した製品・技術の開発が必要となっています",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークは大手家電メーカで活躍した技術者が多く、その経験を生かして、みなさんが必要とする製品を開発・生産しています",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベンチャー企業であるだけに小回りが利くので開発スピードも大企業の２倍以上の速さでタイムリーに製品の提供ができます",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "安全安心な国産製品を低コストで供給できるように設計改善と工程改善など日々続けているところです",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの最大の特徴は経験に基づいた技術力と自由な発想力でアイデア段階から市場に出せる製品作りまでができることです",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "社会に役立つよう弊社が持つ製品開発力と高度な生産能力をフルに活用させて豊かな暮らしと生活レベルの改善に資する活動を続けていく所存です",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器等の製品製造、基板実装",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の受託開発・設計に特化した技術パートナーとして、アイクォークは多くの製品開発を支えてきました",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "技術・品質・コスト・納期に配慮した最適な開発体制で、量産に適した高品質な製品づくりを実現します",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産後の安定性と品質を見据えた設計で、製品の長期的な動作を実現します",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークは、企画・コンセプト策定から、高度な技術開発、デザイン、そして長期的な品質保証まで、お客様のアイデアを市場価値のある製品として実現するトータルソリューションを提供します",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産した製品の品質チェックや出荷後の修理対応",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークは、多岐にわたる分野で培った確かな技術と柔軟な生産体制を強みとし、お客様の製品開発を強力にサポートいたします",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "コスト競争力や量産時の安定した信頼性が求められる、一般家庭用・コンシューマー製品の開発に強みを持っています",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハードウェア（アナログ/デジタル回路）から組み込みソフトウェア、筐体（機構）設計まで、製品化に必要なすべての工程を一貫して支援できる開発体制を整えています",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "マイコンとバッテリーを搭載した機器で製品デザインを損なわないように小スペースに集積",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "化学メーカー・大学、研究機関向けのペルチェ素子やヒーターを使った実験装置や製品の設計・製作",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "化学と電子機器を組み合わせた試作品や製品開発を実現",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "Raspberry Piなどの組込みボードを活用したプロトタイピング、IoT製品・組込システムの開発",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "Bluetooth・Wi-Fiを使用した製品例",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "BluetoothやWi-Fiを使用した製品（アプリ連携、液晶画面に時刻やアニメーション表示、タイマー機能など）",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "大学や研究機関との共同研究を行い、今までにない役立つ製品を開発しています",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "プロトタイプの迅速な試作から実証実験、将来の製品化・量産化を見据えた設計まで、研究パートナーとして課題解決に取り組みます",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークでは、開発や生産等の委託業務だけでなく、高品質で斬新なオリジナル製品も製造・販売しております",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "技術の進歩により暮らしはより豊かになっていますが、求められているものは時代とともに変化し、この変化に適応した製品・技術の開発が必要となっています",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークは大手家電メーカで活躍した技術者が多く、その経験を生かして、みなさんが必要とする製品を開発・生産しています",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベンチャー企業であるだけに小回りが利くので開発スピードも大企業の２倍以上の速さでタイムリーに製品の提供ができます",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "安全安心な国産製品を低コストで供給できるように設計改善と工程改善など日々続けているところです",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの最大の特徴は経験に基づいた技術力と自由な発想力でアイデア段階から 市場に出せる製品作りまでができることです",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "社会に役立つよう弊社が持つ製品開発力と高度な生産能力をフルに活用させて豊かな暮らしと生活レベルの改善に資する活動を続けていく所存です",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器等の製品製造、基板実装",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "「新製品について考えている」「相談だけでもしてみたい」――そんな方は、ぜひ気軽にご連絡ください",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットの医療機器から大ロットの民生品まで、プロトタイプ開発から量産に至るまで、幅広いニーズにお応えします",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "商品の企画から設計、試作、品質保証まで一貫してプロデュース",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産やファブレス生産もお任せください",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、実験機",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化学メーカー・大学、研究機関向け特注実験装置や製品の設計・製作",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "化学と電子機器を組み合わせた試作品や製品開発を実現",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談から設計・試作・量産、そしてその後の保守まで一貫して対応します",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "実際に動作する試作品を製作し、機能や性能を確認します",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "開発・試作でこんなお困りごとはありませんか？",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは開発や試作内容の構想、ご要望をお聞かせください",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階の小ロット対応から、量産品の安定供給までスムーズに移行できるのが当社の強みです",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産が可能な工場をお探しのお客様や工場をお持ちでない企業様、緊急時の協力工場をお探しの企業様など、ものづくりに関するご相談がございましたら品質管理、生産技術の体制も整った弊社工場を是非ご活用ください",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの生産に対応できるように、柔軟なライン作りを実践しています",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡事業所の製造課では電子機器製品の製造や小ロット生産を行なっています",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "筑豊事業所では小ロットから大ロット生産まで幅広く対応しております",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの手実装では顧客満足に応えるべく、一枚からでも請け負う体制作りを行っております",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産工場も保有しており、小ロットから大量生産まで対応できます",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の委託設計・試作、OEM、ODM",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産｜大ロット、小ロットいずれも対応可能",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作段階から並走することで、仕様変更や課題にも柔軟に対応し、スムーズな量産立ち上げを支援し、量産後の修理やバージョンアップも対応",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "「量産を前提にした設計がしたい」「試作したものを量産化させたい」",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産立ち上げまで、技術者が現場目線で並走し、課題にも柔軟に対応",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産に求められる安定性・再現性・コスト管理・製造効率を熟知しており、試作から量産立ち上げまでの実践的なノウハウを活かした設計提案が可能です",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "フィジビリティスタディ、原理試作、大学との共同研究",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "アタッシュケース、3Dプリンター試作",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "日程やコストなどお客様のご要望に合わせて、試作までや量産からなども対応いたします",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "一点モノや仕様が確定していない試作段階の小ロットのカスタム要求など、柔軟な開発体制で対応します",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作、民生品",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作、実験機",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "化学と電子機器を組み合わせた試作品や製品開発を実現",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "プロトタイプの迅速な試作から実証実験、将来の製品化・量産化を見据えた設計まで、研究パートナーとして課題解決に取り組みます",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産工場も保有しており、小ロットから大量生産まで対応できます",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の委託設計・試作、OEM、ODM",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "生産｜大ロット、小ロットいずれも対応可能",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "回路設計や基板の実装、ソフトウェア開発、機構設計といった技術的な部分から、試作、組み立て、さらには量産や梱包出荷まで",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "試作品を１台だけ作りたい",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットで１０台だけ組み立てたい",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "小ロットの医療機器から大ロットの民生品まで、プロトタイプ開発から量産に至るまで、幅広いニーズにお応えします",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "空気清浄機、介護支援機器、医療機器など開発実績・経験があります",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンに搭載したデジタルカメラやビデオカメラの画像信号をリアルタイムに無線伝送",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アイクォークでは、基板実装から医療機器・電子機器の完成品の組み立て・検査まで、各種様々な質の高いサービスを通してお客様のご要望にお応えいたします",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "厳格な品質管理基準が求められる医療機器製造をはじめ、多種多様な電子機器の製造に対応",
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療、健康・福祉、ロボット、通信制御などの分野も手掛けており、市場の拡大とともにこの分野も注力しているところです",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業登録２拠点体制",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "国立長寿医療研究センター実証拠点に揺動ベッド採用",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ふくおか医療福祉関連機器開発・実証ネットワーク",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型対応、板金設計、プラスチック設計",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療福祉: 高い安全性と信頼性が要求される分野",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンに搭載したデジタルカメラやビデオカメラの画像信号をリアルタイムに無線伝送",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療、健康・福祉、ロボット、通信制御などの分野も手掛けており、市場の拡大とともにこの分野も注力しているところです",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "健康・美容、介護、医療、環境、セキュリティ、情報・通信 等",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●医療機器製造業登録(2016.02)",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●ふくおか医療福祉関連機器開発・実証ネットワーク",
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "6-6-18 MINAMIZATO SHIME-MACHI",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "アタッシュケース、3Dプリンター試作",
+    "url": "https://www.iquark.co.jp/development.html",
+    "pass": 1
+   },
+   {
+    "quote": "We are good at development using electronic circuits and microcomputers, but it doesn't end there. For example,",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I don't know how to do it because I'm not familiar with the technology\"",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※営業・人材派遣等のメールはお断りしております",
+    "url": "https://www.iquark.co.jp/info_saiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "○お客様から頂いた個人情報は、お問い合わせの回答のために使用させていただきます",
+    "url": "https://www.iquark.co.jp/info_saiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "○土曜日・日曜日・祝日・年末年始ほか、当社休業日にいただいたお問い合わせについては翌営業日以降の回答となりますのでご了承ください",
+    "url": "https://www.iquark.co.jp/info_saiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "開発、製造依頼等に関するお問い合わせ",
+    "url": "http://iquark.co.jp/info/",
+    "pass": 3
+   },
+   {
+    "quote": "○お客様から頂いた個人情報は、お問い合わせの回答のために使用させていただきます",
+    "url": "http://iquark.co.jp/info/",
+    "pass": 3
+   },
+   {
+    "quote": "○土曜日・日曜日・祝日・年末年始ほか、当社休業日にいただいたお問い合わせについては翌営業日以降の回答となりますのでご了承ください",
+    "url": "http://iquark.co.jp/info/",
+    "pass": 3
+   },
+   {
+    "quote": "\"I'm thinking about a new product,\" \"I just want to consult with you\"—if you are such a person, please feel free to contact us.",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "電子機器開発はアイクォークへ！| 試作から量産まで一貫対応アイクォーク株式会社|電子機器の開発・設計・製造試作開発・少数ロット – SiliconLABOX シリコン試作開発・小ロットか...製品開発力を誇るものづくりベンチャー 自社工場で試作品や小ロットに...小ロット・サンプル試作｜革製品OEM｜アイライズ工房開発担当者必見！試作から小ロット生産をスムーズに立ち上げる秘訣と...試作・小ロット・模型製作 | イメージ工房 — 小ロット・短納期で他社に断られた 「数が少ないと受けられない」と言われたお悩み。 小ロットの試作から量産まで 、数量に合わせた進め方をご提案します。 最後にお声がけいただきたい解決力があります。 商品の企画から設計、試作、品質保証まで一貫してプロデュース。 どの工程からでも対応でき、柔軟かつ迅速にニーズに応えます。 基板実装から完成品の組み立て・検査まで幅広く対応",
+    "url": "https://www.iquark.co.jp/iq-landing.html",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク株式会社|電子機器の開発・設計・製造 — 商品の企画から設計、試作、品質保証まで一貫してプロデュース。 どの工程からでも対応でき、柔軟かつ迅速にニーズに応えます。 基板実装から完成品の組み立て・検査まで幅広く対応。 小ロット生産やファブレス生産もお任せください。",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - アイクォーク株式会社アイクォーク株式会社|電子機器の開発・設計・製造クオーク株式会社アイクォーク株式会社の会社概要・製品情報 | Metoree会社情報 | AIQ株式会社企業情報｜株式会社イクヨアイクォークについて|エアネックス｜AirNEX — 生産工場も保有しており、小ロットから大量生産まで対応できます。 開発は福岡事業所で、生産は福岡事業所と筑豊事業所の2か所で行っております。 安全安心な国産製品を低コストで供給できるように設計改善と工程改善など日々続けているところです。 アイクォークは福岡を拠点に電子機器の受託設計開発・設計、製造サービスを手掛けています。 OEMなどの委託開発やIoT、大学との共同研究で新分野にも挑戦。 ご相談やお見積り依頼は、お電話やメールにてお気軽に！ 資格ライフサイクル管理（Certification Lifecycle Management",
+    "url": "https://www.iquark.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク株式会社|電子機器の開発・設計・製造 — アイクォークは福岡を拠点に電子機器の受託設計開発・設計、製造サービスを手掛けています。 OEMなどの委託開発やIoT、大学との共同研究で新分野にも挑戦。 ご相談やお見積り依頼は、お電話やメールにてお気軽に！",
+    "url": "https://www.iquark.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク株式会社の会社概要・製品情報 | Metoree会社情報 | AIQ株式会社企業情報｜株式会社イクヨアイクォークについて|エアネックス｜AirNEX — アイクォーク株式会社は2000年に設立された福岡県糟屋郡志免町南里6-6-18に本社が所在する会社です。 浄化装置、高性能空気清浄機等を取り扱っています。 アイクォーク株式会社の基本情報や取り扱い製品などの情報を掲載中です 札幌Lab ： 札幌市北区北10条西3丁目23番地1 THE PEAK SAPPORO 1階 BIZcomfort札幌 Google Mapsで見る 事業内容 独自特許HUMANISE AIなどを活用し、顧客体験価値をDXするAX支援 認定 プライバシーマーク 第25000197 (02)号 ISO/IEC 27001:2013 / JIS Q 27001:2014 株式会社イクヨの企業概況をお伝えします。",
+    "url": "https://metoree.com/companies/21884/",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォークについて|エアネックス｜AirNEX — アイクォークは2000年に設立された電子機器の開発・生産がメインの会社で創業時より取り組んできたのが空気の浄化です。 市場で販売されている空気清浄機は、ほこりやたばこの煙、花粉、PM2.5をターゲットとしたものが ほとんどを占めます。",
+    "url": "https://voc-zero.com/airnex/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - お問合せ|アイクォーク株式会社 — 下記事項にご同意の上、お問い合わせください。 お客様から頂いた個人情報は、お問い合わせの回答のために使用させていただきます。 他の用途で使用することはありません。",
+    "url": "https://www.iquark.co.jp/info.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - アイクォーク株式会社お問い合わせ - IKEAお問い合わせ - アイクォーク・ネットショップお問い合わせ | アイ・ケイ・ケイホールディングス株式会社お問い合わせ - ai-kei.co.jpお問合せ AirNEX 化学物質を分解する空気清浄機| アイクォーク — お問合せ先 ... 下記事項にご同意の上、お問い合わせください。 お客様から頂いた個人情報は、お問い合わせの回答のために使用させていただきます。 他の用途で使用することはありません。 イケアでは、チャットやお電話でお問い合わせを受け付けています。 お困りのことがございましたら、どうぞお気軽にお問い合わせください。 また、お客さまからよくいただく質問と回答もご用意しております。 お問い合わせ前にぜひ一度、ご覧ください。 メールアドレスをお間違えの場合はお返事が届きません。 ご注意ください。 また、弊店からのお返事が迷",
+    "url": "http://iquark.co.jp/info/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - アイクォーク・ネットショップ — メールアドレスをお間違えの場合はお返事が届きません。 ご注意ください。 また、弊店からのお返事が迷惑メールとして処理される場合がございますので、迷惑メールフォルダもご確認ください。",
+    "url": "https://iquark.ocnk.net/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【会社紹介】アイクォークってどんな会社｜アイクォーク Jun 2, 2025 · アイクォークは、福岡県志免町にある電子機器の開発から製造までを一貫して手がける、ものづくり企業です。 回路設計や基板の実装、ソフトウェア開発、機構設計といった技術的な部分から、試作、組み立て、さらには量産や梱包出荷まで。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク｜note アイクォークは、福岡空港からほど近い場所に拠点を構え、電子機器の開発・生産を行っています。 空気浄化装置や電動ベビーベッドなど、暮らしを快適にする製品の企画・販売にも取り組んでいます。",
+    "url": "https://note.com/iquark",
+    "pass": 3
+   },
+   {
+    "quote": "[Company Introduction] What kind of company is iQuark?｜アイクォ... Jun 1, 2025 · アイクォークは、福岡空港からほど近い場所に拠点を構え、電子機器の開発・生産を行っています。 空気浄化装置や電動ベビーベッドなど、暮らしを快適にする製品の企画・販売にも取り組んでいます。 トップ ビジネス ビジネス全般",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォークの記事一覧｜note（ノート） アイクォークは、福岡空港からほど近い場所に拠点を構え、電子機器の開発・生産を行っています。 空気浄化装置や電動ベビーベッドなど、暮らしを快適にする製品の企画・販売にも取り組んでいます。",
+    "url": "https://note.com/iquark/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【会社紹介】アイクォークってどんな会社｜アイクォーク",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "「アイクォークってどんな会社？」というテーマで、私たちのことを少しご紹介したいと思います。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォークは、福岡県志免町にある電子機器の開発から製造までを一貫して手がける、ものづくり企業です。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "回路設計や基板の実装、ソフトウェア開発、機構設計といった技術的な部分から、試作、組み立て、さらには量産や梱包出荷まで。アイディアを「形」にして、世の中に届けるお手伝いをしています。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "「ものづくり」と聞くと、どうしても大きな工場や大量生産を思い浮かべがちですが、アイクォークの強みは“スモールスタート”にあります。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "そんな「ちょっと困った」に対応できる柔軟さとスピード感が、私たちの特徴です。",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "技術だけじゃない、“つくる”のトータルサポート",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "電子回路やマイコンを使った開発が得意ですが、それだけでは終わりません。たとえば、",
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "pass": 3
+   },
+   {
+    "quote": "マイコンのディスコン問題にお困りではありませんか？",
+    "url": "https://note.com/iquark",
+    "pass": 3
+   },
+   {
+    "quote": "文化財保存修復学会（富山）にて機器展示しました",
+    "url": "https://note.com/iquark",
+    "pass": 3
+   },
+   {
+    "quote": "第46回東海消化器内視鏡技師研究会にて「オゾネックス」を展示しました",
+    "url": "https://note.com/iquark",
+    "pass": 3
+   },
+   {
+    "quote": "化学物質過敏症の方の声から学ぶ空気の大切さ",
+    "url": "https://note.com/iquark",
+    "pass": 3
+   },
+   {
+    "quote": "[Company Introduction] What kind of company is iQuark?｜アイクォーク",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Company Introduction] What kind of company is iQuark?",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of company is iQuark?",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Under the theme of \"What kind of company is iQuark?\", I would like to introduce a little bit about us.",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "iQuark is a manufacturing company based in Shime Town, Fukuoka Prefecture, that handles everything from the development to the manufacturing of electronic equipment.",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From technical aspects such as circuit design, board mounting, software development, and mechanical design, to prototyping, assembly, and even mass production and packaging for shipment. We help turn ideas into \"form\" and deliver them to the world.",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An agile \"local factory\" style",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you hear the word \"manufacturing,\" you tend to think of large factories and mass production, but iQuark's strength lies in its \"small start\" approach.",
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "マイコンのディスコン問題にお困りではありませんか？",
+    "url": "https://note.com/iquark/all",
+    "pass": 3
+   },
+   {
+    "quote": "文化財保存修復学会（富山）にて機器展示しました",
+    "url": "https://note.com/iquark/all",
+    "pass": 3
+   },
+   {
+    "quote": "第46回東海消化器内視鏡技師研究会にて「オゾネックス」を展示しました",
+    "url": "https://note.com/iquark/all",
+    "pass": 3
+   },
+   {
+    "quote": "化学物質過敏症の方の声から学ぶ空気の大切さ",
+    "url": "https://note.com/iquark/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【公式】アイクォーク (株) (@Iquark1) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned 【公式】アイクォーク (株) @Iquark1 Feb 2",
+    "url": "https://x.com/Iquark1",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by 【公式】アイクォーク (株) (@Iquark1) / X 3 8 213 【公式】アイクォーク (株) @Iquark1 Jul 25 プレフィルターは 本体購入時や、吸着材を購入時には1枚付いていておりますが 埃が気になる方は交換をおすすめします😊",
+    "url": "https://x.com/Iquark1/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】アイクォーク (株) on X: \"ペンキなどのにおい・化学物質対策... 【公式】アイクォーク (株) on X: \"ペンキなどのにおい・化学物質対策に空気浄化装置を検討しませんか？ https://t.co/O4Mk7Sm8iG #大規模修繕 #外壁塗装 #化学物質過敏症\"",
+    "url": "https://x.com/Iquark1/status/2125873076437168442",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】アイクォーク (株) 【公式】アイクォーク (株) (@Iquark1). 10 likes 216 views. 空気浄化装置はレンタルから「そのまま購入」することができます！ 効果があるか不安な方はまずレンタルで確認しての購入をおすすめしております！ 新品レンタルもしています！",
+    "url": "https://x.com/Iquark1/status/2036665066695913580",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アイクォーク株式会社 - Facebookアイクォーク株式会社 - Facebookアイクォークは電子機器の開発を請け負っています！ 電子機器の開発で...アイクォーク株式会社 - 製品開発で困っていることはありませんか？ ...アイクォーク株式会社 - 電子部品紹介！ においセンサーはいろいろな...アイクォークは電子機器の開発、設計をしています。 まずはお気軽にご...アイクォーク株式会社 - 新しい会社案内が完成しました 弊社では電子... アイクォーク株式会社. 113 followers · 3 talking about this · 20 were here. 電子機器の開発が本業ですが、自社事業として健康に役立つ商品の開発研究もしています アイクォーク株式会社 Aug 9, 2024 · アイクォークは電子機器の開発を請け負っています！ 電子機器の開発でお困りの方はぜひお問",
+    "url": "https://www.facebook.com/IQuark1909/",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク株式会社 - Facebook アイクォーク株式会社",
+    "url": "https://www.facebook.com/アイクォーク株式会社-166079580174218/",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォークは電子機器の開発を請け負っています！ 電子機器の開発で... Aug 9, 2024 · アイクォークは電子機器の開発を請け負っています！ 電子機器の開発でお困りの方はぜひお問い合わせください！ #福岡 #電子機器 #電子機器受託生産サービス #電子機器組み立て #電子機器のことならアイクォークへ",
+    "url": "https://www.facebook.com/IQuark1909/videos/アイクォークは電子機器の開発を請け負っています電子機器の開発でお困りの方はぜひお問い合わせください福岡電子機器-電子機器受託生産サービス-電子機器組み立て-電子/535214018930658/",
+    "pass": 3
+   },
+   {
+    "quote": "アイクォーク株式会社 - 製品開発で困っていることはありませんか？ ... 開発会社を探していませんか？ アイクォークは開発をメインとした 生産も行える「技術の会社」で、 商品開発の実績多数あり！ お気軽にお問合せください！ プロフィールにURLを記載しています。 アイクォーク株式会社...",
+    "url": "https://www.facebook.com/IQuark1909/posts/製品開発で困っていることはありませんか開発会社を探していませんかアイクォークは開発をメインとした生産も行える技術の会社で商品開発の実績多数ありお気軽にお問合せく/5087912814658820/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iquark.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/recrute.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/development.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/massproduction.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iquark.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/recrute-fukuoka.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/recrute-tikuho.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/info_saiyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/nda.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/development.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iquark.co.jp/recrute.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.iquark.co.jp/image/voczerocom_banner.jpg?20210925",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products/image/product_netshop.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products/image/youdou20190118-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products/image/fulful20180712-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/products/image/suima1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/massproduction/1508-image/iq-honsha.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/image/productb.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/image/productc.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/image/productd.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/image/producte.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/massproduction/1508-image/iq-chikuho.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iquark.co.jp/image/producti.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://irise-kobo.com/services/sample-prototyping.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/21884/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://iquark.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikea.com/jp/ja/customer-service/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iquark/n/ndacbf7a42660",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iquark",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iquark/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Iquark1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Iquark1/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Iquark1/status/2125873076437168442",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Iquark1/status/2036665066695913580",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IQuark1909/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/アイクォーク株式会社-166079580174218/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IQuark1909/videos/アイクォークは電子機器の開発を請け負っています電子機器の開発でお困りの方はぜひお問い合わせください福岡電子機器-電子機器受託生産サービス-電子機器組み立て-電子/535214018930658/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IQuark1909/posts/製品開発で困っていることはありませんか開発会社を探していませんかアイクォークは開発をメインとした生産も行える技術の会社で商品開発の実績多数ありお気軽にお問合せく/5087912814658820/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/iquark/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iquark",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Iquark1/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Iquark1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイクォーク 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.iquark.co.jp/iq-landing.html",
+    "https://www.iquark.co.jp/",
+    "https://irise-kobo.com/services/sample-prototyping.html",
+    "https://www.el-okamoto.co.jp/tech20251021/",
+    "https://silicon-labox.com/shisaku/",
+    "https://www.data-max.co.jp/article/48430",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイクォーク 会社概要 事業内容",
+   "results": [
+    "https://www.iquark.co.jp/company.html",
+    "https://www.iquark.co.jp/",
+    "https://metoree.com/companies/21884/",
+    "https://voc-zero.com/airnex/about.html",
+    "https://www.aiqlab.com/about/",
+    "https://www.ikuyo194.co.jp/company/",
+    "https://quarq.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイクォーク お問い合わせ メール",
+   "results": [
+    "https://www.iquark.co.jp/info.html",
+    "http://iquark.co.jp/info/",
+    "https://www.ikea.com/jp/ja/customer-service/contact-us/",
+    "https://iquark.ocnk.net/contact",
+    "https://www.ikk-grp.jp/contact.html",
+    "https://www.ai-kei.co.jp/quotient/contact",
+    "https://voc-zero.com/airnex/toiawase.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイクォーク",
+   "results": [
+    "https://note.com/iquark/n/ndacbf7a42660",
+    "https://note.com/iquark",
+    "https://note.com/iquark/n/ndacbf7a42660?hl=en",
+    "https://note.com/iquark/all",
+    "https://note.com/iquark/n/n5e341b81daf6",
+    "https://note.com/iquark/n/nc2940d4f7f88",
+    "https://note.com/iquark/n/n757e935150a8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイクォーク",
+   "results": [
+    "https://x.com/Iquark1",
+    "https://x.com/Iquark1/with_replies",
+    "https://x.com/Iquark1/status/2125873076437168442",
+    "https://x.com/Iquark1/status/2036665066695913580",
+    "https://x.com/Iquark1/status/1714823998222258680",
+    "https://x.com/Iquark1/status/2049692712245526860",
+    "https://x.com/Iquark1/status/2122535934050840732"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイクォーク",
+   "results": [
+    "https://jp.linkedin.com/company/bit-quark",
+    "https://jp.linkedin.com/in/hyuga-abe-a98714201",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/",
+    "https://uk.linkedin.com/in/alice-manville-9328b3a1",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイクォーク",
+   "results": [
+    "https://www.facebook.com/IQuark1909/",
+    "https://www.facebook.com/アイクォーク株式会社-166079580174218/",
+    "https://www.facebook.com/IQuark1909/videos/アイクォークは電子機器の開発を請け負っています電子機器の開発でお困りの方はぜひお問い合わせください福岡電子機器-電子機器受託生産サービス-電子機器組み立て-電子/535214018930658/",
+    "https://www.facebook.com/IQuark1909/posts/製品開発で困っていることはありませんか開発会社を探していませんかアイクォークは開発をメインとした生産も行える技術の会社で商品開発の実績多数ありお気軽にお問合せく/5087912814658820/",
+    "https://www.facebook.com/IQuark1909/posts/電子部品紹介においセンサーはいろいろな種類のものがありますにおい分子があるとセンサーの抵抗値が変化することで検知をおこないますvoc-電子機器-におい/914908600435949/",
+    "https://www.facebook.com/reel/1887544848364772/",
+    "https://www.facebook.com/IQuark1909/photos/新しい会社案内が完成しました弊社では電子機器の開発製造を請け負っていますがこのカタログは製造部門について詳しく説明しています製造のご依頼お待ちしておりまーす️工/728435029083308/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイクォーク note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://rkb.jp/contents/202602/200470/",
+    "https://note.com/iquark/all",
+    "https://note.com/iquark",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.iquark.co.jp/company.html",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイクォーク X 投稿",
+   "results": [
+    "https://x.com/Iquark1/with_replies",
+    "https://x.com/Iquark1",
+    "https://search.yahoo.co.jp/realtime/search/＃アイクォーク/",
+    "https://www.iquark.co.jp/",
+    "https://voc-zero.com/",
+    "https://iquark.ocnk.net/",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部20頁・検索9回）"
+ }
+}

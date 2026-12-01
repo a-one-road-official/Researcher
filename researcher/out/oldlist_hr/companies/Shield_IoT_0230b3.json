@@ -1,0 +1,889 @@
+{
+ "name": "Shield-IoT",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜返信あり",
+ "researched_at": "2026-12-01T19:29:36.044323+00:00",
+ "official_url": "https://shieldiot.io/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "3. Seed Round",
+    "value": "25-Sep-2019    Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "01-Jul-2017 $1M $1M  Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Blogs & Press Releases",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity Monetization Platform for IoT Connectivity Service Providers",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "From Growing Risk to Immediate Protection",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Organizations face a rapidly expanding threat landscape as the edge becomes increasingly central to enterprise operations. Countless edge devices and applications are now deployed both within the IT perimeter and in exposed, out-of-perimeter environments, creating a broader more vulnerable attack surface.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "This evolution introduces significant challenges: ensuring compliance with data privacy and cybersecurity regulations, safeguarding sensitive data and credentials, and preventing service disruptions or AI model poisoning at the edge. In this environment, the risks, from lateral movement and downtime to data breaches, can severely impact operations and trust.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With ShieldEdge, enterprises and SMBs gain immediate visibility, security, and compliance across their connected edge networks, without disrupting existing operations or requiring any deployment effort.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve performance and reduce costs with real-time asset visibility, operational insights, and anomaly detection.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade AI Security for the Connected Edge",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 1 million connected devices secured, ShieldEdge protects IP-based networks across key sectors such as payments, transportation, energy, healthcare, enterprise IT, office IoT, smart cities, government, and defense.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The multi-tenant software platform is available as a SaaS service or can be deployed on any customer’s public or private cloud. Enterprises and SMBs can effortlessly onboard to the service within 1 day, with no device installation, network changes, integration, or configuration required.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your devices and prevent damage using multiple detection engines, including ML/DL-based network anomaly detection, 100+ threat intelligence feeds, and 30+ threat detection auto-configured rules.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Security & Privacy Compliance",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Comply with data privacy and cybersecurity regulations, such as GDPR, CCPA, NIST 2.0, NIS2, and UN R155, with continuous edge device and network monitoring combined with automated reporting.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Shield-IoT’s innovative approach to anomaly detection enables Akamai to provide accurate analytics at mass-scale to enhance our IoT cybersecurity and operational monitoring services”",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with Shield-IoT enables Datora to protect our customers’ cellular IoT devices, data, and critical services. T",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Shield-IoT offers IoT/OT connectivity service providers (CSPs) a competitive edge, transforming escalating enterprise-edge security threats into revenue-generating opportunities. Partnering with Shield-IoT, connectivity providers can now offer IoT/OT value-added security services to create differentiation, win new business and generate new revenue streams.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With fully automated, zero-touch sales processes, you can eliminate the need for direct sales intervention or expertise, resulting in service margins in excess of 80%.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform provides continuous monitoring and threat management for any SIM-based IoT device or application, regardless of customer type, use case, or scale. CSPs can now win new customers by enabling Enterprises and SMBs to instantly adopt cybersecurity best practices across IoT networks, protecting high-value assets and meeting stringent security regulations.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-go cybersecurity software platform provides value at speed – it is designed to automatically run within days with no need for any customer security expertise or resources.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting Mass-Scale Out-of-Perimeter Edge Networks",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how connectivity service providers can monitor and secure any edge device and application at mass scale.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "CRN.com | April 2025",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "By supplying my contact information, I authorize Shield-IoT to contact me with personalized communications about Shield-IoT products and services.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Blogs & Press Releases",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Shield-IoT Partner Program",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "enables you to expand your business opportunities and explore new lucrative markets. The Shield-IoT security platform improves bottom line performance and increases profitability for you and your customers.",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By supplying my contact information, I authorize Shield-IoT to contact me with personalized communications about Shield-IoT products and services.",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Blogs & Press Releases",
+    "url": "https://shieldiot.io/unauthorized-access/",
+    "pass": 1
+   },
+   {
+    "quote": "By supplying my contact information, I authorize Shield-IoT to contact me with personalized communications about Shield-IoT products and services.",
+    "url": "https://shieldiot.io/unauthorized-access/",
+    "pass": 1
+   },
+   {
+    "quote": "Blogs & Press Releases",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT Partner Programs contact:",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   },
+   {
+    "quote": "By supplying my contact information, I authorize Shield-IoT to contact me with personalized communications about Shield-IoT products and services.",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   },
+   {
+    "quote": "Mastercard ID Theft Protection",
+    "url": "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "pass": 3
+   },
+   {
+    "quote": "Priceless experiencesを楽しむ",
+    "url": "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "pass": 3
+   },
+   {
+    "quote": "Priceless Planet Coalition",
+    "url": "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT protects cellular IoT and industrial IoT networks and transforms escalating enterprise IoT security threats into revenue-generating opportunities for MNO and MVNO connectivity providers. With Shield-IoT, connectivity providers can now offer IoT security to create differentiation, win new business and generate new revenue streams from both existing and new customers.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Monetize your cellular and 5G IoT network with a unique security offering. Gain a competitive advantage and win new business. Easily drive enterprise sales with zero touch same-day customer PoCs.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Protect sensitive customer data, personal information and critical services. Comply with GDPR and security regulations with continuous IoT network monitoring combined with automated compliance reporting.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your devices with Industry-first Coreset-AI network anomaly detection, combined with threat intelligence and rule based detection engines",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy-compliant, multi-tenant platform suitable for any SIM-connected device and seamlessly scalable to millions of devices",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "CRN.com | April 2022.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "“Shield-IoT’s innovative approach to anomaly detection enables Akamai to provide accurate analytics at mass-scale to enhance our IoT cybersecurity and operational monitoring service”",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Prevent Service Impact or Downtime",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Protect any IoT device, application or network with a context-free, future-ready detection solution",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Leverage the world’s first Coreset-AI compression technology to secure millions of connected devices enabling accurate analytics at mass scale",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "We Respect Your Privacy",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "By supplying my contact information, I authorize Shield-IoT to contact me with personalized communications about Shield-IoT products and services.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an Internet of Things cybersecurity software solution designed to protect edge devices from security threats and operational risks.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "7. Secondary Transaction - Private",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an Internet of Things cybersecurity software solution designed to protect edge devices from security threat",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": ", a Private Equity-Backed company based in Reading, United Kingdom.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT’s primary industry is Network Management Software.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Is Shield-IoT a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Drive new revenue with security value-added service on top of cellular connectivity.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Shield-IoT offers IoT/OT connectivity service providers (CSPs) a competitive edge, transforming escalating enterprise-edge security threats into revenue-generating opportunities. Partnering with Shield-IoT, connectivity providers can now offer IoT/OT value-added security services to create differentiation, win new business and generate new revenue streams.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive New Revenue from 5G & Cellular IoT Security",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Shield-IoT protects cellular IoT and industrial IoT networks and transforms escalating enterprise IoT security threats into revenue-generating opportunities for MNO and MVNO connectivity providers. With Shield-IoT, connectivity providers can now offer IoT security to create differentiation, win new business and generate new revenue streams from both existing and new customers.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT has 14 total employees.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "What is Shield-IoT’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Shield-IoT is",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For more information about Shield-IoT solutions, send us an email and a Shield-IoT expert will contact you.",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete the form to contact us",
+    "url": "https://shieldiot.io/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT solutions, send us an email and a Shield-IoT expert will contact you.",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete the form to contact us",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT solutions, send us an email and a Shield-IoT expert will contact you.",
+    "url": "https://shieldiot.io/unauthorized-access/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete the form to contact us",
+    "url": "https://shieldiot.io/unauthorized-access/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT solutions, send us an email and a Shield-IoT expert will contact you.",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete the form to contact us",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT solutions, send us an email and a Shield-IoT expert will contact you.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Shield-IoT Partner Program",
+    "url": "https://shieldiot.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "For more information about Shield-IoT Partner Programs contact:",
+    "url": "https://shieldiot.io/partner-registration/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Travel Moments in Japan with Mastercard®",
+    "url": "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Shield-IoT | Cyber Security - Securing the Connected Edge — Discover how Shield-IoT is making waves in the IoT and OT security landscape. Explore insights from trusted experts and reputable sources on our expanding influence across diverse industries.",
+    "url": "https://shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT | Cyber Security – The Category Leader in Cellular ... — Discover how Shield-IoT is gaining traction across the IoT cybersecurity landscape and explore what trusted experts and reputable sources say about our growing impact across a diverse range of industries.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Platform Overview - Shield-IoT | Cyber Security — The platform enables organizations to seamlessly implement cybersecurity best practices across any IP-based B2B IoT/OT/IT edge network, such as payments, EV charging, transportation, connected cars, smart grids, office IoT, government, and defense networks.",
+    "url": "https://shieldiot.io/platform-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Use Case - Smart Cites - Shield-IoT | Cyber Security — Discover how Shield-IoT enables organizations to monitor and secure any IoT device, application and network. Shield-IoT software solutions are deployed across a wide range of industry use cases and applications.",
+    "url": "https://shieldiot.io/smart-cities/",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT 2026 Company Profile: Valuation, Funding ...Shield-IoT: $11M Funding, 17 Employees & Latest News | MandosShieldIoT - 2025 Company Profile, Team, Funding ... - TracxnShieldIOT - Crunchbase Company Profile & FundingShield AI Revenue 2024: $267M, $725M Raised - getlatka.comShieldIoT — Funding, Investors & Team | SeedtableShield AI company profile: valuation, funding & revenue — Information",
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "pass": 3
+   },
+   {
+    "quote": "Shield-IoT: $11M Funding, 17 Employees & Latest News | Mandos — Nov 18, 2026 · Shield-IoT is a cybersecurity company specializing in Cyber-Physical Security, founded in 2017 and headquartered in Kfar Saba, Israel. It has raised $11M in equity across 2 priced rounds, employs about 17 people, and is privately held.",
+    "url": "https://mandos.io/data/companies/shield-iot",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Shield-IoT protects cellular IoT and industrial IoT networks and transforms escalating enterprise IoT security threats into revenue-generating opportunities for MNO and MVNO connectivity providers. With Shield-IoT, connectivity providers can now offer IoT security to create differentiation, win new business and generate new revenue streams from both existing and new customers.",
+    "url": "https://stage.shieldiot.io/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Shield-IoT: Another Israeli firm in the IoT security space ... AK (@Krypt707). 8 likes 216 views. 🇮🇱 Shield-IoT: Another Israeli firm in the IoT security space, noted as part of Springtide's portfolio of Israeli investments Herzliya Israel, ️Udi Solomon, CEO (Jew) ️Noam Segev, Chief Revenue Officer (Jew) ️Motty Cohen, CTO and VP R&D (Jew) ️Shani Yakobovski, CFO (Jew) Operation: securing the ...",
+    "url": "https://x.com/Krypt707/status/1985589914097107011",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shield-IoT Ltd. - LinkedIn About us Shield-IoT is a cybersecurity software solution provider securing the connected edge across IoT, modern OT, and IT networks.",
+    "url": "https://www.linkedin.com/company/shieldiot",
+    "pass": 3
+   },
+   {
+    "quote": "Udi Solomon - CEO & Founder at Shield-IoT | LinkedInSHIELD - LinkedInMotty Cohen - CTO, VP R&D at Shield IoT | LinkedInShield - LinkedInStartpath Security Solutions | Shield-IoT Ltd. - LinkedIn PerúSales Engineer - LATAM na empresa Shield-IoT Ltd. — São Paulo ... Shield-IoT is a cybersecurity software solution provider securing the connected edge across IoT, modern OT, and IT networks. Stop fraud,",
+    "url": "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "pass": 3
+   },
+   {
+    "quote": "Motty Cohen - CTO, VP R&D at Shield IoT | LinkedInShield - LinkedInStartpath Security Solutions | Shield-IoT Ltd. - LinkedIn PerúSales Engineer - LATAM na empresa Shield-IoT Ltd. — São Paulo ... CTO, VP R&D at Shield IoT · Innovative Technology Leader | 20+ Years of Executive Experience in CTO, VP R&D, and Chief Architect Roles I am a results-driven professional with over two decades... Founded in",
+    "url": "https://il.linkedin.com/in/mottycohen",
+    "pass": 3
+   },
+   {
+    "quote": "Udi Solomon - CEO & Founder at Shield-IoT | LinkedInShield-IoT Ltd. - LinkedIn加藤貞顕 - WikipediaMotty Cohen - CTO, VP R&D at Shield IoT | LinkedInShield IoTとMastercardがセルラーIoTネットワークへの攻撃を阻止する... Shield-IoT is a cybersecurity software solution provider securing the connected edge across IoT, modern OT, and IT networks. Securing the Connected Edge: Frictionless cybersecurity for IoT, Modern OT, and Cyb",
+    "url": "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Shield-IoT - Facebook Shield-IoT - Facebook ... Shield-IoT",
+    "url": "https://www.facebook.com/Shield-IoT-376685532196357/",
+    "pass": 3
+   },
+   {
+    "quote": "Shield | San Diego CA - FacebookShield-IoT, a leader in mass-scale IoT and IIoT network cyber ...Tel Aviv-based cybersecurity firm Shield IoT raises £5.5M ...UKTN - Tel Aviv-based cybersecurity firm Shield-IoT Ltd ... Nov 17, 2026 · This year we brought Aechelon into Shield. Its simulation platform is used across the U.S. and allied militaries, giving human and autonomous pilots one environment to",
+    "url": "https://www.facebook.com/shieldai/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shieldiot.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shieldiot.io/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shieldiot.io/unauthorized-access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shieldiot.io/partner-registration/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-systems.com/secure/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tech.antique-nagomi.com/2026/11/15/shield-ai-nippi-vbat-domestic-mro-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://shieldjapan.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shield.ai/locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stage.shieldiot.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaleidointelligence.com/pf/case-study-shield-iot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shield.ai/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asiagrowthpartners.com/supplier/shield-iot/case-study/v3964",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tnfsolutions.com/blogposts/iot-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tnfsolutions.com/solutions/iot-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://optconnect.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/224105-23",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mandos.io/data/companies/shield-iot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/shieldiot/__EP7q3hrt6qzcBmpzV6s2_q7f6FpWjZDHShNzRoZbVXo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/shieldiot",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Krypt707/status/1985589914097107011",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/shieldiot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/mottycohen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Shield-IoT-376685532196357/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shieldai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Shield-IoT 日本 導入",
+   "results": [
+    "https://shieldiot.io/",
+    "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html",
+    "https://www.hitachi-systems.com/secure/index.html",
+    "https://tech.antique-nagomi.com/2026/11/15/shield-ai-nippi-vbat-domestic-mro-2026/",
+    "http://shieldjapan.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000193640.html",
+    "https://funeco.jp/news/news-37513/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.kelacyber.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT Japan",
+   "results": [
+    "https://shieldiot.io/",
+    "https://shieldjapan.jp/index.html",
+    "https://shield.ai/locations/",
+    "https://stage.shieldiot.io/",
+    "https://shieldiot.io/platform-overview/",
+    "https://www.linkedin.com/company/shieldiot",
+    "https://shieldjapan.jp/products.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT manufacturing customer case study",
+   "results": [
+    "https://kaleidointelligence.com/pf/case-study-shield-iot/",
+    "https://shieldiot.io/",
+    "https://shield.ai/case-studies/",
+    "https://asiagrowthpartners.com/supplier/shield-iot/case-study/v3964",
+    "https://shieldiot.io/smart-cities/",
+    "https://shield.com/customers",
+    "https://www.casestudies.com/company/shield"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT white label OR reseller OR partner program",
+   "results": [
+    "https://tnfsolutions.com/blogposts/iot-partner/",
+    "https://tnfsolutions.com/solutions/iot-reseller/",
+    "https://optconnect.com/reseller-program/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://suitedash.com/reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://powerdmarc.com/partner-with-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/224105-23",
+    "https://mandos.io/data/companies/shield-iot",
+    "https://tracxn.com/d/companies/shieldiot/__EP7q3hrt6qzcBmpzV6s2_q7f6FpWjZDHShNzRoZbVXo",
+    "https://www.crunchbase.com/organization/shieldiot",
+    "https://getlatka.com/companies/shield.ai",
+    "https://seedtable.com/companies/shieldiot",
+    "https://capfinch.com/company-shield-ai.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Shield-IoT",
+   "results": [
+    "https://note.com/shinmr/n/n79f4f042b4f5?hl=en",
+    "https://note.com/susa_lab/n/n210bf26f7e9d",
+    "https://note.com/susa_lab/n/nea44a4d42af4",
+    "https://note.com/susa_lab/n/n7faa9fcbd685",
+    "https://note.com/mydatastock/n/n132bf083399f",
+    "https://note.com/susa_lab/n/nd5b9b8c87908",
+    "https://note.com/zakigrom/n/n11f39cc3cbc7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Shield-IoT",
+   "results": [
+    "https://x.com/shieldaitech",
+    "https://x.com/Krypt707/status/1985589914097107011",
+    "https://jf.x.com/images/media-preview/2122986225200246881",
+    "https://jf.x.com/images/media-preview/2093845093136650545",
+    "https://x.com/SiDa_Industrie/status/1463065214505598977",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Shield-IoT",
+   "results": [
+    "https://www.linkedin.com/company/shieldiot",
+    "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "https://www.linkedin.com/company/shield",
+    "https://il.linkedin.com/in/mottycohen",
+    "https://na.linkedin.com/company/shield-ai",
+    "https://pe.linkedin.com/posts/shieldiot_startpath-security-solutions-activity-7346027361085153280-Px9U",
+    "https://br.linkedin.com/jobs/view/sales-engineer-latam-at-shield-iot-ltd-4478690607"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Shield-IoT",
+   "results": [
+    "https://www.facebook.com/Shield-IoT-109815648262802/",
+    "https://www.facebook.com/Shield-IoT-376685532196357/",
+    "https://www.facebook.com/p/IOT-shield-100064102869253/",
+    "https://www.facebook.com/shieldai/",
+    "https://www.facebook.com/TaraNealRP/posts/shield-iot-a-leader-in-mass-scale-iot-and-iiot-network-cyber-security-and-operat/2108048899359652/",
+    "https://www.facebook.com/ausztriajob/posts/tel-aviv-based-cybersecurity-firm-shield-iot-raises-55m-funding-in-series-a-here/4331521296948772/",
+    "https://www.facebook.com/uktnofficial/posts/tel-aviv-based-cybersecurity-firm-shield-iot-ltd-raises-55m-funding-in-series-a-/4421541274580826/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shieldiot.io/",
+    "https://shieldiot.io/meet-the-team/",
+    "https://il.linkedin.com/in/udi-solomon-452a6812",
+    "https://np.linkedin.com/company/shieldiot",
+    "https://il.linkedin.com/in/mottycohen",
+    "https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shield-IoT X 投稿",
+   "results": [
+    "https://shieldiot.io/",
+    "https://x.com/shieldapp",
+    "https://shieldiot.io/blogs-press-releases/",
+    "https://stage.shieldiot.io/",
+    "https://www.linkedin.com/company/shieldiot",
+    "https://x.com/shieldaitech/status/2117987771931345260",
+    "https://shield.ai/newsroom/?category=blog"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

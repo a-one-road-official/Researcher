@@ -8,179 +8,219 @@
  ],
  "context": "企業",
  "kind": "market",
- "researched_at": "2026-11-10T20:49:57.939388+00:00",
+ "researched_at": "2026-12-01T19:23:13.179768+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順4：出力を一次資料で検証する",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "添付した企業資料と照らして、①事実誤認がないか ②資料の記載と矛盾する箇所がないか、を指摘してください",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出力された数字を、元のPDFで検証",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：プロンプト⑤（中計とのギャップ）とプロンプト③（セグメント）を実行し、同様に検証",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "正しい使い方は、AIの分析を「仮説」として持ち、商談の中で確認する",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの分析を仮説として持ち、自分の言葉で顧客に確認する",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "数百ページの有報の中から必要な情報を正確に拾い上げ、「どこに書いてあったか」を提示しながら答えてくれるため、重要な判断の場面でも回答の信頼性を自分で検証できます",
-    "url": "https://inuiwan.com/archives/3282",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "稼ぎ方から逆算して、求められる人物像を想像します",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本市場でマルチエージェント集約は機能するか【論文検証】",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、売上は伸びているのに利益が減少している場合、コスト管理に課題があるのではないか、といった仮説を立てることができます",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MD&Aは、企業の戦略が単なるお題目でなく、実際のお金の流れとして実行されているかを検証する、決定的な証拠となるのです",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Read each note against last year's: a new policy, a new estimate or a re-sorted line can change a trend without anything changing in the business.",
-    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "accountants’ judgment, particularly where estimates and",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "cross-checked through revenue trends, margin movements,",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "provisioning estimates.",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "where subjective estimates or high uncertainty materially",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "速報！！キオクシア（285A）決算後 検証編 19時までの情報",
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "売上債権や棚卸資産の増減、支払債務の変動など、運転資本の効率性も同時に検証できます",
-    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「この利益率の話、資料のどこに書いてあった？」の裏取りが数秒で終わる",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This step is important because risk factors tell us what can go wrong with the business. Eventually, I’m doing all this analysis to estimate the intrinsic value of the business. And, the intrinsic value depends as much on downside risk as it does on the future growth factors.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(Z) Based on what has already been uploaded and analyzed by AI, I now ask it to estimate the business’s earnings power and possible growth assumptions.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Instead of calculating valuation manually from scratch, AI estimates it based on sustainable earnings, expected growth, and reasonable return expectations (discount rates).",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "I want AI to base its valuation estimates on the company’s actual financial performance rather than market price movements.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Use the financial performance data already analyzed (profitability, return ratios, balance sheet strength, and cash flows) to estimate the company’s intrinsic value.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. Estimate a reasonable long-term growth assumption based on the business and industry context.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "4. Estimate intrinsic value using a simple earnings power or long-term valuation approach.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For me, using AI in annual report analysis is about clarity. I do it to speed up my reading process, but it also about enhanced clarity. This is very important for me because all the perspective is used to eventually estimate the intrinsic value.",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "その経験から、特に力がついたと感じる3つの方法を紹介します",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "好きな商品をつくっている会社や、普段から利用しているサービスの会社など、興味を持てる企業から調べてみるのも一つの方法です",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ぜひ自分にあったやり方を模索してみてください",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. ROE・ROIC・キャッシュフローを使って、会社の「稼ぐ効率」と「お金の使い方」を説明できる",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PART 1 企業研究の手順（11項目）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 7ステップの全体像と所要時間（図2）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "それが、有価証券報告書を使いこなすいちばんのコツです",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "松井証券でNISAを始める方法｜口座開設から積立設定まで解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【日本株】有価証券報告書の読み方｜7つの重要項目とEDINET・TDnetの使い方 - 資産2,000万超の航海図｜端くれ投資家の奮闘記",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EDINETとTDnetの違いと使い方｜どちらで、何が見られるか",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、有価証券報告書・決算短信・半期報告書の違い、EDINETとTDnetの使い方、3分・10分・30分の読み方、有価証券報告書で見る7つの項目、数字を拾うときの計算式、チェックリスト10問まで、順番に解説します",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事は、特定の銘柄を勧めるものではなく、一次情報を読むための、手順の整理です",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Money Lifehack「適時開示情報をTDnetと通知サービスで確認する方法」：",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経理プラス「EDINETとは？使い方や経理担当者の活用シーンなど詳しく解説！」：",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Read Annual Reports Without Wasting Time",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Separate Insight from Spin",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Read Risk Disclosures Efficiently",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step by Step Framework: A 30 Minute Read of Any Annual Report",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You can understand most companies by focusing on a few high-impact sections in a fixed order. This 30-minute framework prioritizes clarity, risk, and decision-making over completeness.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 1: Business Overview (Minute 0 to 5)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 2: MD&A Highlights (Minute 5 to 15)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 3: Cash Flow and Key Financials (Minute 15 to 25)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 4: Risk Scan (Minute 25 to 30)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You don’t need to read every page. With a focused framework, most readers can extract meaningful insight in",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and Loss Statement: Meaning, Example & How to Read It",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and loss statement is a financial report showing revenue, costs, and net income. Learn its components, calculations, and how to interpret results.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "compliance. EMIS wanted to make a step change in",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "dividend policy disclosures as one of the main methods",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You can find out more about the IR Framework at:",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Reporting (IR) Framework.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The UK’s reporting framework allows companies a",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The IIRC’s reporting framework, known as the",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "International <IR> Framework, can be adopted voluntarily",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "松井証券のメリット・デメリットは？特徴や向いている使い方を解説証券会社を比較していると、松井証券が候補に挙がることがあります",
     "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
@@ -1170,1531 +1210,207 @@
     "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
     "pass": 3,
     "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大手メーカーのIR資料はどこを見る？設備投資額以外の営業情報を抽出する5つの手順",
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "サービス型売上「2％」から成長できるか？",
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Copilot で PowerPoint の決算説明会資料を作る手順——決算短信 PDF から17枚の下書きまで",
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、サステナビリティに関する情報はESG（環境・社会・ガバナンス）投資を考える上でも重要で、環境配慮型の取り組みや社会貢献への姿勢が明らかにされています",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "働きながらでも合格可能！簿財合格者の時間管理のコツ",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "投資銀行流 M&A財務モデル作成ガイド｜財務三表の統合手順・シナジー/EPS計算・Excel実践テクニック",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "専門コンサルタントが、公共・官民連携分野でのステップアップをサポートします",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "あいラボでは、NotebookLMをはじめとするAIツールの活用方法を実践的に学べるコミュニティを運営しています",
-    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "事業年度、定時株主総会の開催時期、株主名簿管理人、公告方法など、株式に関する事務的な手続きについて記載されています",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MACDとは？見方・ゴールデンクロス・使い方をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MACDとは？見方・ゴールデンクロス・使い方をわかりやすく解説MACDとは、株価の勢い（モメンタム）とトレンドの転換を視覚的に把握するためのテクニカル指標です",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "楽天証券でS&P500を買う方法｜NISA積立設定までわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "楽天証券でS&P500を買う方法｜NISA積立設定までわかりやすく解説「S&P500ってどこで買えるの？」「楽天証券でNISA積立の設定ってどうやるの？」「難しそうで、なかなか一歩が踏み出せない」——そんな疑問を持っている方は少なくありませ...",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "学校では教えてくれない新NISAの仕組みや運用方法などFPが完全ガイドするブログ",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【2026年最新】新NISAの正しい始め方！詳しい手順を図解と動画で解説",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "EDINETとは？使い方・見られる資料をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "EDINETとは？使い方・見られる資料をわかりやすく解説「EDINETって何？」「有価証券報告書をどこで見ればいい？」「個人投資家でも使える？」という疑問を持つ方は多いです",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大型株・中型株・小型株とは？株初心者向けに特徴・違いをわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "大型株・中型株・小型株とは？株初心者向けに特徴・違いをわかりやすく解説「大型株って何？」「小型株は値動きが大きいって本当？」「これから始める場合はどれを選べばいいの？」個別株を調べると「大型株」「小型株」という言葉をよく目にします",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ネットキャッシュとは？現預金と有利子負債から企業価値を見る方法を解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "オルカンだけでいい？メリット・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "オルカンだけでいい？メリット・注意点をわかりやすく解説「オルカンだけで十分なの？」「S&P500も買った方がいい？」「分散のために他の商品も必要？」という疑問を持っている方は多いはずです",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、投資家目線で見た場合に、キャッシュリッチ企業がなぜダメなのか？などについても書かれております",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "注意点として、企業側が作成しているものなので、自社にとって不利なことは基本的には記載されておりません",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "注意点としては、発刊されたのが2010年度であり、掲載されている情報は当時のものとなっている点です",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "S&P500だけでいい？メリット・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "S&P500だけでいい？メリット・注意点をわかりやすく解説「S&P500だけで十分なの？」「オルカンも買った方がいい？」「米国株だけで大丈夫？」という疑問を持っている方は多いはずです",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "会計をまったく知らない初心者から、株式投資のファンダメンタル分析を極めたい中上級者まで、目的別に厳選した22冊",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "一方で、SNSやYouTubeで流れる「○○銘柄が買い時」みたいな情報を鵜呑みにして、決算書も読まずに飛び乗ってしまう人も急増しています",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "⑩ 株を買うなら最低限知っておきたい ファンダメンタル投資の教科書 改訂版｜足立武志",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "個人投資家向けファンダメンタル分析本の決定版",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "⑪ 世界一やさしいファンダメンタル株投資バイブル｜日根野健（ひねけん）",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Voicy人気パーソナリティ・ひねけん氏による、初心者向けファンダメンタル分析の決定版",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "⑩「ファンダメンタル投資の教科書」 → ⑫「3分速読からの10倍株の探し方」 → ⑭「バフェットの財務諸表を読む力」",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "10%以上なら優良、5%未満は注意",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算書学習でやりがちな3つの失敗",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "最後に、決算書を学び始めた人が陥りがちな失敗を3つだけ紹介します",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗1：簿記から学び始める",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗2：1冊を完璧にしようとする",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗3：本だけで実物の決算書を見ない",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "は⑩「ファンダメンタル投資の教科書」と⑫「10倍株の探し方」と⑭「バフェットの財務諸表を読む力」",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "NISAはやめたほうがいい？メリット・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "NISAはやめたほうがいい？メリット・注意点をわかりやすく解説「NISAって危険なの？」「暴落したらどうなる？」「やめたほうがいいって本当？」という疑問を持っている方は多いはずです",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "｢ある｣と答えても｢ない｣と答えてもダメ…禅の師匠に何度も突き返された修行僧が､最後に差し出した｢答え｣",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "36歳で外資コンサル転職は間違いではなかったが…丸紅･大本社長がたった1年半で｢出戻り｣を決意した深いワケ",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最も多い失敗が、「トヨタ自動車について教えてください」とだけ入力するパターンだ",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "誤りが1つあるだけで、企業研究全体の信頼性が失われる",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成AIの出力には誤りが含まれる可能性があります",
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ゴールデンクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ゴールデンクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説ゴールデンクロスとは、短期移動平均線が長期移動平均線を下から上に突き抜けるタイミングのことで、上昇トレンドへの転換を示す可能性があるサインとして知られています",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "クマに遭遇しても｢車内だから安心｣は大間違い…ドアをこじ開け､侵入してきた｢人喰い熊｣から生き延びる方法",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "高配当株とは？メリット・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "高配当株とは？メリット・注意点をわかりやすく解説「高配当株って人気だけど、実際どういう株なの？」「配当金だけで生活できる？」「利回りが高いほど良いの？」高配当株は個人投資家の間で根強い人気があります",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "楽天ポイント投資は意味ある？メリット・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "楽天ポイント投資は意味ある？メリット・注意点をわかりやすく解説「楽天ポイントで投資できるって聞いたけど、本当に意味あるの？」と疑問を持っている方は多いはずです",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "⇒連結子会社が多いほど、単体とのズレに注意",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "＜チェックポイント＞財務依存型企業に注意",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金利負担に注意！",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "M&A失敗・のれん減損リスク",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初心者が最初にやるべき失敗は、頭から全部読もうとすることです",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの推測をそのまま鵜呑みにするのではなく、どの数字やどの記載から、その推測に至ったのかを確認する習慣をつけることで、自分自身の読解力も同時に鍛えられます",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここまでAIの活用法を紹介してきましたが、一点、注意が必要です",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "探すときの注意",
-    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここで最も重要な注意点がある",
-    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "二次情報は解釈が混じり、時にはバイアスや誤りが含まれることがあります",
-    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "見逃しがちですが、「広告費を減らしたため」「研究開発費を抑えた結果」など、利益の背景や注意点が書かれていることがあります",
-    "url": "https://kabu.com/kabuyomu/money/1191.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "宇野千代は間違いなく惚れていた､では芥川龍之介は…文豪が短編小説に描いた｢一束4銭のネギ｣という\"恋\"",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "語尾を1文字変えるだけ…恥ずかしい失敗をした相手に育ちがいい人が｢大丈夫ですか?｣の代わりにかける言葉",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "純資産が大きくプラスでも多額の繰延税金資産がある場合には注意が必要です",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "正しい位置や注意点を解説",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【例文テンプレートあり】依頼文書の書き方と注意点を解説！",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書を読む際の注意点",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "40%以上あれば優良、20%を下回ると少し注意が必要",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "100%を下回っている状態は、短期的な資金繰りが厳しい可能性を示唆するため注意が必要です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書は、企業分析における非常に強力なツールですが、その情報を活用する上では、いくつかの注意点を理解しておく必要があります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実際に、多くの有価証券報告書には、以下のような趣旨の注意書き（ディスクレーマー）が記載されています",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここに書かれている情報を鵜呑みにするのではなく、あくまで数ある判断材料の一つとして客観的に捉える姿勢が重要です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの注意点を理解した上で向き合うことで、初めてその価値を最大限に引き出すことができるのです",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "専門用語の多さや、内容が将来を保証するものではないといった注意点も理解しつつ、まずは興味のある一社の報告書を実際に手に取って開いてみましょう",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書について、記載すべき内容や開示にあたっての注意点などをわかりやすく解説",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そして提出にあたって、有価証券報告書は金融商品取引法、決算短信は各証券取引所によってルールが細かく定められているため、注意が必要です",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有報を見るときの注意点",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デッドクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デッドクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説デッドクロスとは、短期移動平均線が長期移動平均線を上から下に突き抜けるタイミングのことで、下落トレンドへの転換を示す可能性があるサインとして知られています",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "信用買い残・信用売り残とは？株価の需給を見る方法を解説「信用買い残が積み上がっている銘柄は要注意」——株式投資の解説でこうした話を目にすることがあります",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "配当性向とは？株初心者向けに意味・見方・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "配当性向とは？株初心者向けに意味・見方・注意点をわかりやすく解説「配当性向って何？」「高いほど良いの？」「高配当株を選ぶとき重要なの？」高配当株に興味を持ち始めると、配当利回りと並んで「配当性向」という言葉を目にするようになります",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The Biggest Mistakes People Make When Reading Annual Reports",
-    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "typo mistake- in the example of CRISIL- the loss of company is 300CR which is 1000-700, used + sign instead of – sign",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "✅ やりがちな読み方の失敗と、15分でできる企業分析チェックリスト",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有報を読むときにやりがちな5つの失敗",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最後に、転職者がやりがちな失敗を5つ挙げます",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有報を読み始めたばかりの段階では、いくつかの落とし穴があります",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書を分析する際の3つの注意点",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書の分析手法を身につけても、いくつかの注意点を押さえておかないと、判断を誤る可能性があります",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界全体の動向を確認するためには、以下のような点に注意を払う必要があります",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "有価証券報告書を分析する習慣を身につけることは、こうした失敗を防ぎ、",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本記事では、有価証券報告書の基本的な知識から、見るべき7つのポイント、具体的な分析方法、そして分析する上での注意点まで、幅広く解説しました",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リスクは、戦略リスク（競合、M&Aの失敗）、財務リスク（為替変動、金利）、オペレーショナルリスク（サプライチェーン、情報セキュリティ）、法規制リスクなど、様々な種類に分類されます",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "報告書の中で、特に注意して見るべき「危険なサイン」はありますか？",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "投資判断において注意すべきサインはいくつかあります",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "『どれを選ぶべきか迷う』という方は、ポイント還元で実質的な利回りを底上げできる楽天証券を選んでおけば間違いありません",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（２）新NISAで1800万円を使いこなす正しい方法｜公認会計士が教える失敗しない資産形成のコツ",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（９）「PERが高くて投資に迷う」は間違い？知らないと損する株の割安判断とプロの正しい使い方",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（10）【投資家必見】ROE（自己資本利益率）とは？目安やROAとの違い、注意点をプロが解説",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（15）高配当株投資の「魅力」と「罠」｜本当の安定配当株を見分ける5つの指標",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（19）【完全ガイド】保有株にTOB(株式公開買付)が発表されたら？個人投資家が取るべき3つの対応と税金の注意点",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（23）テクニカル分析とファンダメンタルズ分析はどっちが重要？違いと使い方を投資初心者へ解説",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ベトナム日系企業の会計・税務・監査！実務の落とし穴と完全対策",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【2026】会計士厳選！初心者におすすめの証券口座と失敗しない税金対策",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "保有銘柄や購入予定銘柄では、少なくとも次の開示に注意しましょう",
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、見出しだけで売買すると判断を誤りやすくなります",
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式・投資信託・NISAの注意点【2...",
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "通貨選択型投資信託とは？高金利通貨・分配金・為替リスクの注意点【2026...",
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Visa eギフトの出口・使い道は？残高の使い切り方とWesmo!チャージの注意点",
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common mistakes when reading annual reports",
-    "url": "https://equityanalysislab.com/en/guides/how-to-read-an-annual-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Mistakes Beginners Make",
-    "url": "https://fundamentalinvestinginstitute.com/how-to-read-an-annual-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "無限定適正意見が示されている場合は、財務諸表が適正であると評価され、不適正意見や限定付意見が記載されている場合は、注意が必要です",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【ChatGPT最新事情】ChatGPT有料→無料に戻したら何が変わる？制限と注意点まとめ",
-    "url": "https://inuiwan.com/archives/3282",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Common Mistakes Investors Make When Reading a 10-K",
-    "url": "https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NotebookLMは強力なツールですが、適切な活用のためには注意すべき点もあります",
-    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "｢調べれば何でもわかる｣は大間違い…養老孟司が｢アユの放流｣に見た日本社会の情けない悪癖",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "注意しろ｜NotebookLM投資活用でやってはいけない3つのこと",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新NISAの学校では、学校では教えてくれない『知らないと損をする新NISAのお得な情報』や、『失敗しない新NISAの運用方法』などを発信していきます",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Most importantly, AI helps me avoid two common mistakes investors make when reading annual reports:",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これを食べると大腸がダメージを受ける…認知症専門医が10年前から絶対に口にしない､みんな大好きな食材【認知症予防3選】",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "信用倍率・空売り比率とは？見方・注意点をわかりやすく解説",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "信用倍率・空売り比率とは？見方・注意点をわかりやすく解説信用倍率・空売り比率とは、株価チャートには表れない「市場参加者がどちらのポジションを多く持っているか」を示す需給指標です",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "第3章 生き残る会社と消え去る会社―実例に学ぶ分析枠組み編",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "第4章 生き残る会社の数字のつくり方―ケーススタディーで分析訓練編",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ビジネス会計検定の解答速報の結果を踏まえ取るべき行動は？",
-    "url": "https://kaikei-shop.net/contents108/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最新の上場企業の事例を元に、決算書を「分析する視点」を学べるのがポイント",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "短期的な利益ばかり追う「PL思考」から、企業価値を最大化する「ファイナンス思考」への転換を、Amazon・リクルート・JTなどの事例を交えて解説しています",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1冊を100%理解する必要はなく、複数冊を「7割理解」で次々に読んだ方が、結果的に立体的な理解に到達します",
-    "url": "https://note.com/tasuto11/n/nde45889dccb0",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Mahindra & Mahindra's FY26 annual report as the example: its exact name, the year to 31 Mar 2026, the filing on NSE's archive (4 Jul 2026) and the unit, ₹ crore.",
-    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特別利益・特別損失とは？純利益への影響と決算での見方を解説「今期は最終利益が大幅増益だったのに、本業はそれほど変わっていない」——決算を見ていて、こうしたケースに出会うことがあります",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4-2.実例を見てみよう",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実例：のれん注記（M&A関連）",
-    "url": "https://note.com/yoh2619/n/nab63a136eecc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "顧客の意思決定を前に進める営業の考え方を、具体的な事例・実践手順・AIプロンプトとともに解説します",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの分析結果を、そのまま顧客に話すのは危険です",
-    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "近年の有報では、リスクの重要度(影響度・発生可能性)を会社が自己評価して明記しているケースも増えている",
-    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最後には、レーザーテックなど7社の事例が紹介され、実践的な速読スキルを身につける練習ができます",
-    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "著者の川口宏之さんは、難解に思える決算書を、実践的かつ効率的に読み解く方法を丁寧に解説しており、特に実例を交えた説明が非常にわかりやすいです",
-    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NotebookLMはアップロードした資料の範囲で回答する以上、入れる資料の質がそのまま分析結果の質に直結します",
-    "url": "https://inuiwan.com/archives/3282",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "見逃しがちですが、「広告費を減らしたため」「研究開発費を抑えた結果」など、利益の背景や注意点が書かれていることがあります",
-    "url": "https://kabu.com/kabuyomu/money/1191.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2025年3月期（2024年4月から2025年3月まで）は、増収減益という結果になりました",
-    "url": "https://kabu.com/kabuyomu/money/1191.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一見すると“減益”という結果に不安を感じるかもしれませんが、「添付資料」まで目を通すと営業利益の主な増減要因が記されています",
-    "url": "https://kabu.com/kabuyomu/money/1191.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "GMO熊谷代表の｢コント会見｣は結果的によかった…報道対策のプロが分析するサイバー攻撃犯の\"本当の狙い\"",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、下記の連結経営指標等の※１の箇所では、本業の営業CFがマイナスになっていないか、多額の投資を行っている場合にはどのような内容のものか、資金繰りに窮して資産を売却し、投資CFが大きくプラスとなっていないかなど、企業の資金繰りに関する情報を確認します",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、下記のような分析を行うことが考えられます",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "繰延税金資産を除くと純資産がほとんどなくなるようなケースでは、純資産が一時に大きく減少する恐れがあり、純資産自体も安定性に欠けている可能性があります",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、不動産の含み損益などは会計基準上、純資産に影響させる必要がないため、純資産には反映されていませんが、財務健全性を確認するためには、これらの含み損益を考慮に入れた実質純資産を検討することは非常に有用であると考えます",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、Step１の箇所に記載した",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【例文付き】反省文の書き方完全ガイド｜社会人・学生に分けて様々な事例別に解説",
-    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、事業ごとの詳細な状況、経営者が認識しているリスク、役員の経歴や報酬、設備の投資状況など、企業の姿を立体的に理解するための非財務情報が豊富に含まれています",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「最新の決算結果をいち早く知りたいなら決算短信、その企業の全体像を深く、正確に分析したいなら有価証券報告書」",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、企業の沿革や役員の詳細な情報、大株主の状況といった、頻繁に変動しない情報は、通常、四半期報告書には記載されません",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、子会社が銀行から融資を受けたり、社債を発行したりする際に、親会社がその返済を保証するケースなどがこれに該当します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「事業を成功に導く 市場調査ガイドブック（事例付き）」の無料ダウンロードはこちら",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、売上は伸びているのに利益が減少している場合、コストの増加や価格競争の激化といった問題を抱えている可能性が推測できます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「製造事業」と「サービス事業」の2つのセグメントがある場合、それぞれの売上高や利益の構成比がどうなっているかを知ることで、企業の収益構造を理解できます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、海外売上高比率が高い企業であれば「為替レートの変動」は重要なリスクですし、特定の人気商品に売上の多くを依存している企業であれば「競合商品の出現」が大きなリスクとなります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、数年にわたる大規模な工場建設の計画が記載されていれば、その企業が将来の需要増加を見込んで積極的に生産能力を増強しようとしていることがわかります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「5ステップと事例で学ぶ インタビュー調査実践ガイド（事例付き）」の無料ダウンロードはこちら",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、商品を掛けで販売した場合、売上は計上されても現金はまだ入ってきていません",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果一覧が表示されるので、閲覧したい報告書の行にある「PDF」や「XBRL」といったリンクをクリックすると、書類を閲覧・ダウンロードできます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「経理の状況」には「のれん」「減損損失」「デリバティブ取引」といった会計の専門用語が頻繁に登場しますし、「事業の状況」ではその業界特有の技術用語やビジネス用語が使われていることもあります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実際の業績は、様々な要因により、これらの見通しとは大きく異なる結果となりうることをご承知おきください",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リサーチBPO・活用事例",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "さまざまな業界・テーマに関する、EYの最新の論考、レポートや事例を幅広くご紹介します",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "すべての結果を見る",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果が見つかりません",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本稿では、2019年3月19日に金融庁より公表されました「記述情報の開示に関する原則」（以下、開示原則）及び「記述情報の開示の好事例集」（以下、好事例集）の内容について解説します",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このような背景のもと、有価証券報告書の記述情報の開示の充実を図ることを目的として、金融庁より、19年3月19日に開示原則および好事例集が公表されました",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、開示書類の作成・公表に関与する者（例えば、経営者、作成事務担当者、IR担当者等）には、開示原則に沿った開示が実現しているか、自主的な点検を継続することが期待されており、開示原則は投資家と企業との対話の際にも利用されることが有用と考えられます",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ⅳ 記述情報の開示の好事例集",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金融庁は、投資家・アナリスト及び企業による開示の好事例（ベストプラクティス）収集のための勉強会を開催し、投資家等からの望ましい開示に関する意見や紹介された開示例をもとに、好事例集をとりまとめました",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "好事例集では、開示原則の各論における各原則に対応する形で、企業が充実した開示を行うための参考となる開示例及び好事例として着目したポイントが示されています",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この好事例集は随時更新が行われるとともに、必要に応じて開示原則に反映していくことにより、開示内容全体のレベルの向上を図ることが予定されています",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. 好事例集の主な内容",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "セグメントごとの経営環境の記載や、財務情報におけるセグメント単位より詳細な経営方針・経営戦略等の説明に適した単位で記載している等の好事例が紹介されています",
-    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "お客様導入事例",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、有価証券報告書はそのうちの1つ",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "当社のIRコンサルティング事例一覧",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "IRコンサル事例を見る ＞",
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "表形式で見やすく整理されているケースも多く、PDFダウンロードもできます",
-    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Use cases",
-    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Use Cases",
-    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, if Amara Raja Batteries Limited is a company of interest, I would read through this part of the AR and read through what Exide Batteries Limited has to say in their AR.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "in the example you mentioned in this chapter about the ownership percentage. so my question is how much profit of theMCGRAW-HILL",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example – Google says TCS released its on 15th April but in the annual report it is mentioned as Integrated Annual Report 2022-23. Also TCS have not added there Annual report in pdf format it is in kind of website format which is quite confusing while learning.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "typo mistake- in the example of CRISIL- the loss of company is 300CR which is 1000-700, used + sign instead of – sign",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Should you always look at consolidated financials or are there cases wherein looking at the standalone figures might make more sense. For example, Mahindra owns tech mahindra, m&m and mahindra financials. In such a case where the subsidiaries are in different sectors wont it make more sense to look at the standalone figures",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1. Is there anything you would do to quick check the integrity of the audit itself. Like it failed in the case of Satyam. I\\’m currently focusing on learning account forensics, so this would really help.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2. In case of a broking business contingent liabilities as a % of networth will be higher given the nature of the business due to huge bank guarantees for margins. So should I not look at this criteria for a broking business or is it still relevant?",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Hi, let\\’s assume CRISIL holds a 60% stake in Irevna. So, in that case, the net loss of CRISIL is = (1000) + 60% of 700 = (1000)+ 420 = 560. So in this case net loss in the consolidated statement of CRISIL will be 560 Cr. Am I right in assuming this?",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "全体、ケース、項目別に有報を読む",
-    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "』は、会社全体、子会社買収などのケース、主要項目ごとに有報を読む構成です",
-    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "入門向け、理論を深める本、FXの実例を扱う本の特徴が分かります",
-    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Even in 2022, Karthik Sir\\’s Varsity helping the newcomers in a great way with good examples. Thank you, Sir… நன்றி.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Tejas, the only way to get better is by reading as many MD&A as possible. One specific trick that helped me is to read peer ARs. For example, if I\\’m dealing with BAjaj Auto, I\\’ll also read TVS and Hero\\’s AR to get a perspective.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Great example for the differentiation between standalone and consolidated basis! Thank you so much sir!",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, if I am reading through a manufacturing company annual report, I would be particularly interested in the human resources report to understand if the company has any labor issues. If there are serious signs of labor issues then it could potentially lead to the factory being shut down, which is not good for the company’s shareholders.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The link of AR of the Amara Raja batteries (http://www.amararaja.co.in/annual_reports.asp) is no more available kindly provide some other example.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "They must have changed the URL, I\\’d suggest you look up on their site. The technique remains the same irrespective of the example.",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "example if there is 2000 in 31st march 2016 then in next year it will show 1800 or 2100?",
-    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここからは、見るべき7か所を「どこにあるか→何を読むか→だから転職にどう効くか」の順で、実例とともに解説します",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実例として、任天堂（2025年3月期・連結）は海外売上高比率が76.4％です",
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "連結の営業利益率が10%の企業でも、セグメント別に見ると主力事業が20%、新規事業が赤字というケースは珍しくありません",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "利益の移転が疑われるケースを発見できる主要な開示箇所は、有報の注記です",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本業の利益に見えて実は親会社との有利な取引条件で底上げされていた、というケースを見抜けるのは有報の注記だけ",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MCPサーバーとは｜AIに外部データを使わせる仕組みと、EDINET DB MCPの実例",
-    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、売上は伸びているのに利益が減少している場合、コスト管理に課題があるのではないか、といった仮説を立てることができます",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、度重なるM&Aによって事業を拡大してきた企業であれば、多様な事業ポートフォリオを持つ一方で、組織文化の融合に課題を抱えているかもしれません",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、当期の業績が大幅な増収増益だった場合、MD&Aでは「主力のA事業において、新製品Xの投入が成功し、国内外で販売が好調に推移したことが主な要因です",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MD&Aは、財務諸表という「結果」と、経営戦略という「計画」を結びつける重要な架け橋",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、以下のような情報が得られます",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「事業を成功に導く 市場調査ガイドブック（事例付き）」の無料ダウンロードはこちら",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、製造業は固定資産の割合が高く、商社は流動資産の割合が高くなる傾向があります",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「一会計期間」において、企業がどれだけの収益を上げ、そのためにどれだけの費用を使い、結果としてどれだけ利益（または損失）が出たか",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「5ステップと事例で学ぶ インタビュー調査実践ガイド（事例付き）」の無料ダウンロードはこちら",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「自己資本比率が40%」という数字だけを見ても、それが良い状態なのか悪い状態なのかを判断するのは困難です",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、多額の設備投資が必要な製造業と、比較的少ない設備で事業が可能なITサービス業では、自己資本比率やROAの平均値は全く異なります",
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、任天堂の報告書を見ると、コロナ禍の「巣ごもり需要」で2021年の売上と利益が急増していることがわかります",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、売上は伸びているのに経常利益率が低下している場合、「なぜ利益が伸び悩んでいるのか？」という疑問が生まれます",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "もし財務諸表が結果を示す「何が」だとしたら、MD&A（Management's Discussion & Analysis）は、その理由を説明する「なぜ」の部分です",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば「将来のM&A（企業買収）に備えるため」や「売上高の3ヶ月分を目安に緊急時に備える」など、具体的な理由が説明されているかを見ます",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "少し専門的になりますが、経営陣が財務諸表を作成する上で用いた重要な見積りや仮定（例えば、将来の製品保証費用の見積りなど）が開示されています",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、セクション1で売上高が横ばいだったとします",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業績連動部分の割合が高い（例えば30～40%以上）ほど、株主の利益を追求するインセンティブが強いと考えられます",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その結果は、セクション1の利益率の低下として現れるでしょう",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「うっかり」加害者にならないための規制内容・罰則・事例を徹底解説",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "初めての株式投資（26）会計基準の変更が株価に与える影響の仕組み｜IFRSの重要事例付き",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "こんな方におすすめ 投資先の財務健全性に一抹の不安を感じる個人投資家の方 決算書の数字の裏に隠された企業の危険な兆候を読み取りたい方 不正会計の具体的な手口と見抜き方を有名企業の事例から学びたい方 キ ...",
-    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The small number beside a line on a statement is its note. In IndiGo's standalone balance sheet, the line \"Lease liabilities\" carries note 18.b, which says what the liability holds; note 31 gave chapter 5 its currency and chapter 7 its dates. The first notes, the accounting policies, say how each item is measured: leases, for example, at today's value of the payments still due.",
-    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A possible obligation that depends on an outcome not yet known, such as a tax case. It is disclosed in the notes with its size and reasons, but not booked as a debt.",
-    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "financial metrics. For example, if you do not understand the",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• For example, rising profits accompanied by weak cash flows may",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• Common risk examples include dependence on a limited customer",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• Examples include customer acquisition cost, average revenue",
-    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "さらに、監査法人や監査人が実施した監査の結果が監査報告書として添えられており、企業の財務情報が適正であるかを確認するための重要な参考資料となります",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算書の基礎知識を知ろう 決算書とは何か？基本構成と役割 決算書とは、企業が一定期間の経営活動の結果をまとめ…",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、負債比率の高さやキャッシュフローの悪化などの情報は、企業の財務的な安定性を見極める助けとなります",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、特定のセグメントが他と比べて高い成長率を示している場合、その事業分野に付随する市場全体の成長可能性を予測できます",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、監査法人の監査意見を比較することで、企業ごとのガバナンスの質や透明性の程度を見比べることができます",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "具体的には、温室効果ガスの排出削減目標や再生可能エネルギーの導入状況などが記載されるケースが増えています",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、大学や専門学校を卒業していること、特定の国家資格を保有していること、または一定の実務経 […]",
-    "url": "https://www.kotora.jp/c/54203/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同じC判定でも､危険度はまるで違う…本当の状態がわかる｢健診結果の読み方｣3大原則",
-    "url": "https://president.jp/category/c05577",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIによる分析結果は必ずしも完璧ではありません",
-    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本証券業協会｜「NISA口座の開設・利用状況調査結果（証券会社10社・2026年５月末時点）」の公表について",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば業界の基礎知識はChatGPTに聞き、その業界の特定企業の中身はNotebookLMで資料から確認する",
-    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What I find useful here is that AI can quickly identify patterns that are easy to miss when reading manually. For example, I find it fascinating how AI can do the following for me:",
-    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "ビジネスライターとして力をつけたい、企業や経済についてもっと深く理解できるようになりたいという方におすすめしたいのが、企業の有価証券報告書や決算書、中期経営計画などの開示資料を読むことです",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社勤めの方なら、自社の有価証券報告書を読んでみましょう",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "取引先や競合先の決算書を読んで、どの事業が伸びているのか、どんな分野に投資しようとしているのかを把握しておくと、商談の際にも一歩踏み込んだ話ができるかもしれません",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "僕は経済ライターとして企業を取材していますが、実際に有価証券報告書や決算説明資料などから記事の企画を立てることがよくあります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算発表が近づくと、もう血眼ですw",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そんなふうに祈るような気持ちで決算発表を待つこともあります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もし説明できないなら、あなたはまだ商社の決算を読めていません",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、その状態で書いた志望動機は、どうしても採用ページの言葉をなぞったものになりがちです",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページを読むほど事業の幅広さに圧倒され、「いろいろやっている会社」という理解で止まってしまいます",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "各社の採用メッセージには、似た言葉が並びます",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページだけでは分からない5つのこと",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページは、学生に会社の魅力を伝えるための資料です",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いちばん分厚い有価証券報告書から読み始めないこと",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "最初に開くのは、図表が中心で読みやすい決算説明資料です",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 商社特有の利益構造（持分法投資損益、基礎収益、非資源比率）を理解し、決算を正しく読める",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ ①統合報告書 ②決算短信 ③決算説明資料 ④有価証券報告書の読み方",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "📄『有価証券報告書』をキャリア視点で読んでみる ～会社自身が書いた「いちばん確かな自己紹介」を読んでみよう～🪴｜児玉麗｜キャリアコンサルタント／繊細で深く考える方のキャリアと心の支援",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "📄『有価証券報告書』をキャリア視点で読んでみる ～会社自身が書いた「いちばん確かな自己紹介」を読んでみよう～🪴",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "でも、採用ページや説明会は「会社が見せたい姿」が中心になりやすく、口コミは「一人ひとりの体験」に左右されやすいという特徴があります",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は、上場している会社などが、法律に基づいて毎年作り、国に提出し、誰でも見られるように公開している書類です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事業の中身、業績、抱えているリスク、働いている人の数や平均の給与、役員の顔ぶれ、そして決算書まで、会社の姿が決まった形式で書かれています",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こうした問いに、会社自身の言葉と数字で答えてくれるのが、有価証券報告書です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、はじめて有価証券報告書を開く方でも迷わないように、一つずつ丁寧に見ていきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算書そのものの読み方は、財務諸表の記事で詳しくまとめているので、この記事では「有価証券報告書という書類の全体の地図」と「企業研究で読むべき場所」を中心に整理します",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "🧭 ⑤ 採用ページや口コミを「確かめる目」が持てる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は「答え」ではなく「問いを立てる道具」",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書で分かるのは、会社が公式に示している数字と説明です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書を「難しそうな書類」ではなく、「会社を知るための地図」として開けるようになり、自分が気になる会社を、自分の目で確かめられるようになれば嬉しいです",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書には、普段の生活ではあまり使わない言葉がたくさん出てきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「有価証券報告書」は、有価証券を発行している会社が、投資家に向けて会社の状況を報告する書類という意味",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は、この法律に基づいて作られる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "決算書の読み方がわかる本！おすすめランキング8選 – 会計ショップ",
     "url": "https://kaikei-shop.net/contents108/",
@@ -3662,6 +2378,1842 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "ただ、ひとつ注意点があります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "メーカー向けの読み方をそのまま当てはめると、商社の本当の姿を見誤ります",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⚠️ 10章 読むときの注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⚠️ 連結と単体、平均値、時点、会計の基準という注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PTS取引とは？夜間取引の仕組み・メリット・注意点を解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株主優待クロス取引とは？仕組み・コスト・逆日歩・注意点を解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "15年超の投資歴（2020年から全記録を公開中）からの成功と失敗を、1本で見渡せます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "AIの要約を使うときの注意｜原本で数字を確認する",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "便利ですが、数字の誤りや、読み落としがあり得ます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "オルカンだけでいい？メリット・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "オルカンだけでいい？メリット・注意点をわかりやすく解説「オルカンだけで十分なの？」「S&P500も買った方がいい？」「分散のために他の商品も必要？」という疑問を持っている方は多いはずです",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、投資家目線で見た場合に、キャッシュリッチ企業がなぜダメなのか？などについても書かれております",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "注意点として、企業側が作成しているものなので、自社にとって不利なことは基本的には記載されておりません",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "注意点としては、発刊されたのが2010年度であり、掲載されている情報は当時のものとなっている点です",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "S&P500だけでいい？メリット・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "S&P500だけでいい？メリット・注意点をわかりやすく解説「S&P500だけで十分なの？」「オルカンも買った方がいい？」「米国株だけで大丈夫？」という疑問を持っている方は多いはずです",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "会計をまったく知らない初心者から、株式投資のファンダメンタル分析を極めたい中上級者まで、目的別に厳選した22冊",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "一方で、SNSやYouTubeで流れる「○○銘柄が買い時」みたいな情報を鵜呑みにして、決算書も読まずに飛び乗ってしまう人も急増しています",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "⑩ 株を買うなら最低限知っておきたい ファンダメンタル投資の教科書 改訂版｜足立武志",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "個人投資家向けファンダメンタル分析本の決定版",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "⑪ 世界一やさしいファンダメンタル株投資バイブル｜日根野健（ひねけん）",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Voicy人気パーソナリティ・ひねけん氏による、初心者向けファンダメンタル分析の決定版",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "⑩「ファンダメンタル投資の教科書」 → ⑫「3分速読からの10倍株の探し方」 → ⑭「バフェットの財務諸表を読む力」",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "10%以上なら優良、5%未満は注意",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "決算書学習でやりがちな3つの失敗",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "最後に、決算書を学び始めた人が陥りがちな失敗を3つだけ紹介します",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗1：簿記から学び始める",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗2：1冊を完璧にしようとする",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗3：本だけで実物の決算書を見ない",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "は⑩「ファンダメンタル投資の教科書」と⑫「10倍株の探し方」と⑭「バフェットの財務諸表を読む力」",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "NISAはやめたほうがいい？メリット・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "NISAはやめたほうがいい？メリット・注意点をわかりやすく解説「NISAって危険なの？」「暴落したらどうなる？」「やめたほうがいいって本当？」という疑問を持っている方は多いはずです",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "｢ある｣と答えても｢ない｣と答えてもダメ…禅の師匠に何度も突き返された修行僧が､最後に差し出した｢答え｣",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "36歳で外資コンサル転職は間違いではなかったが…丸紅･大本社長がたった1年半で｢出戻り｣を決意した深いワケ",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "最も多い失敗が、「トヨタ自動車について教えてください」とだけ入力するパターンだ",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "誤りが1つあるだけで、企業研究全体の信頼性が失われる",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生成AIの出力には誤りが含まれる可能性があります",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ゴールデンクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ゴールデンクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説ゴールデンクロスとは、短期移動平均線が長期移動平均線を下から上に突き抜けるタイミングのことで、上昇トレンドへの転換を示す可能性があるサインとして知られています",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "クマに遭遇しても｢車内だから安心｣は大間違い…ドアをこじ開け､侵入してきた｢人喰い熊｣から生き延びる方法",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "高配当株とは？メリット・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "高配当株とは？メリット・注意点をわかりやすく解説「高配当株って人気だけど、実際どういう株なの？」「配当金だけで生活できる？」「利回りが高いほど良いの？」高配当株は個人投資家の間で根強い人気があります",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "楽天ポイント投資は意味ある？メリット・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "楽天ポイント投資は意味ある？メリット・注意点をわかりやすく解説「楽天ポイントで投資できるって聞いたけど、本当に意味あるの？」と疑問を持っている方は多いはずです",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "⇒連結子会社が多いほど、単体とのズレに注意",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "＜チェックポイント＞財務依存型企業に注意",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "金利負担に注意！",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "M&A失敗・のれん減損リスク",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初心者が最初にやるべき失敗は、頭から全部読もうとすることです",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの推測をそのまま鵜呑みにするのではなく、どの数字やどの記載から、その推測に至ったのかを確認する習慣をつけることで、自分自身の読解力も同時に鍛えられます",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここまでAIの活用法を紹介してきましたが、一点、注意が必要です",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "探すときの注意",
+    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここで最も重要な注意点がある",
+    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "二次情報は解釈が混じり、時にはバイアスや誤りが含まれることがあります",
+    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "見逃しがちですが、「広告費を減らしたため」「研究開発費を抑えた結果」など、利益の背景や注意点が書かれていることがあります",
+    "url": "https://kabu.com/kabuyomu/money/1191.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "宇野千代は間違いなく惚れていた､では芥川龍之介は…文豪が短編小説に描いた｢一束4銭のネギ｣という\"恋\"",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "語尾を1文字変えるだけ…恥ずかしい失敗をした相手に育ちがいい人が｢大丈夫ですか?｣の代わりにかける言葉",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "純資産が大きくプラスでも多額の繰延税金資産がある場合には注意が必要です",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "正しい位置や注意点を解説",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【例文テンプレートあり】依頼文書の書き方と注意点を解説！",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書を読む際の注意点",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "40%以上あれば優良、20%を下回ると少し注意が必要",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "100%を下回っている状態は、短期的な資金繰りが厳しい可能性を示唆するため注意が必要です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書は、企業分析における非常に強力なツールですが、その情報を活用する上では、いくつかの注意点を理解しておく必要があります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実際に、多くの有価証券報告書には、以下のような趣旨の注意書き（ディスクレーマー）が記載されています",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここに書かれている情報を鵜呑みにするのではなく、あくまで数ある判断材料の一つとして客観的に捉える姿勢が重要です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの注意点を理解した上で向き合うことで、初めてその価値を最大限に引き出すことができるのです",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "専門用語の多さや、内容が将来を保証するものではないといった注意点も理解しつつ、まずは興味のある一社の報告書を実際に手に取って開いてみましょう",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書について、記載すべき内容や開示にあたっての注意点などをわかりやすく解説",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そして提出にあたって、有価証券報告書は金融商品取引法、決算短信は各証券取引所によってルールが細かく定められているため、注意が必要です",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有報を見るときの注意点",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デッドクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デッドクロスとは？意味・見方・ダマシに注意すべき理由をわかりやすく解説デッドクロスとは、短期移動平均線が長期移動平均線を上から下に突き抜けるタイミングのことで、下落トレンドへの転換を示す可能性があるサインとして知られています",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "信用買い残・信用売り残とは？株価の需給を見る方法を解説「信用買い残が積み上がっている銘柄は要注意」——株式投資の解説でこうした話を目にすることがあります",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "配当性向とは？株初心者向けに意味・見方・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "配当性向とは？株初心者向けに意味・見方・注意点をわかりやすく解説「配当性向って何？」「高いほど良いの？」「高配当株を選ぶとき重要なの？」高配当株に興味を持ち始めると、配当利回りと並んで「配当性向」という言葉を目にするようになります",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The Biggest Mistakes People Make When Reading Annual Reports",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "typo mistake- in the example of CRISIL- the loss of company is 300CR which is 1000-700, used + sign instead of – sign",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "✅ やりがちな読み方の失敗と、15分でできる企業分析チェックリスト",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有報を読むときにやりがちな5つの失敗",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最後に、転職者がやりがちな失敗を5つ挙げます",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有報を読み始めたばかりの段階では、いくつかの落とし穴があります",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書を分析する際の3つの注意点",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書の分析手法を身につけても、いくつかの注意点を押さえておかないと、判断を誤る可能性があります",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業界全体の動向を確認するためには、以下のような点に注意を払う必要があります",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "有価証券報告書を分析する習慣を身につけることは、こうした失敗を防ぎ、",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事では、有価証券報告書の基本的な知識から、見るべき7つのポイント、具体的な分析方法、そして分析する上での注意点まで、幅広く解説しました",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リスクは、戦略リスク（競合、M&Aの失敗）、財務リスク（為替変動、金利）、オペレーショナルリスク（サプライチェーン、情報セキュリティ）、法規制リスクなど、様々な種類に分類されます",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "報告書の中で、特に注意して見るべき「危険なサイン」はありますか？",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "投資判断において注意すべきサインはいくつかあります",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "『どれを選ぶべきか迷う』という方は、ポイント還元で実質的な利回りを底上げできる楽天証券を選んでおけば間違いありません",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（２）新NISAで1800万円を使いこなす正しい方法｜公認会計士が教える失敗しない資産形成のコツ",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（９）「PERが高くて投資に迷う」は間違い？知らないと損する株の割安判断とプロの正しい使い方",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（10）【投資家必見】ROE（自己資本利益率）とは？目安やROAとの違い、注意点をプロが解説",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（15）高配当株投資の「魅力」と「罠」｜本当の安定配当株を見分ける5つの指標",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（19）【完全ガイド】保有株にTOB(株式公開買付)が発表されたら？個人投資家が取るべき3つの対応と税金の注意点",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（23）テクニカル分析とファンダメンタルズ分析はどっちが重要？違いと使い方を投資初心者へ解説",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ベトナム日系企業の会計・税務・監査！実務の落とし穴と完全対策",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【2026】会計士厳選！初心者におすすめの証券口座と失敗しない税金対策",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "保有銘柄や購入予定銘柄では、少なくとも次の開示に注意しましょう",
+    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、見出しだけで売買すると判断を誤りやすくなります",
+    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "株式・投資信託・NISAの注意点【2...",
+    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "通貨選択型投資信託とは？高金利通貨・分配金・為替リスクの注意点【2026...",
+    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Visa eギフトの出口・使い道は？残高の使い切り方とWesmo!チャージの注意点",
+    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common mistakes when reading annual reports",
+    "url": "https://equityanalysislab.com/en/guides/how-to-read-an-annual-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Mistakes Beginners Make",
+    "url": "https://fundamentalinvestinginstitute.com/how-to-read-an-annual-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "無限定適正意見が示されている場合は、財務諸表が適正であると評価され、不適正意見や限定付意見が記載されている場合は、注意が必要です",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【ChatGPT最新事情】ChatGPT有料→無料に戻したら何が変わる？制限と注意点まとめ",
+    "url": "https://inuiwan.com/archives/3282",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Common Mistakes Investors Make When Reading a 10-K",
+    "url": "https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NotebookLMは強力なツールですが、適切な活用のためには注意すべき点もあります",
+    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "｢調べれば何でもわかる｣は大間違い…養老孟司が｢アユの放流｣に見た日本社会の情けない悪癖",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "注意しろ｜NotebookLM投資活用でやってはいけない3つのこと",
+    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新NISAの学校では、学校では教えてくれない『知らないと損をする新NISAのお得な情報』や、『失敗しない新NISAの運用方法』などを発信していきます",
+    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Most importantly, AI helps me avoid two common mistakes investors make when reading annual reports:",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これを食べると大腸がダメージを受ける…認知症専門医が10年前から絶対に口にしない､みんな大好きな食材【認知症予防3選】",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "信用倍率・空売り比率とは？見方・注意点をわかりやすく解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "信用倍率・空売り比率とは？見方・注意点をわかりやすく解説信用倍率・空売り比率とは、株価チャートには表れない「市場参加者がどちらのポジションを多く持っているか」を示す需給指標です",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "4. 競合と同じ物差しで比べ、強み・課題・仮説を自分の言葉で書ける",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 事実・解釈・仮説を分けてまとめる（図10）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社自身の説明を読み、自分なりの仮説を持つ",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その仮説を、説明会や面接、社員の話で確かめる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検証｜気合買い500万円",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3 Vodafone estimates for the quarter ended 31 March 2015.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順4：出力を一次資料で検証する",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "添付した企業資料と照らして、①事実誤認がないか ②資料の記載と矛盾する箇所がないか、を指摘してください",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "出力された数字を、元のPDFで検証",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：プロンプト⑤（中計とのギャップ）とプロンプト③（セグメント）を実行し、同様に検証",
+    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "正しい使い方は、AIの分析を「仮説」として持ち、商談の中で確認する",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの分析を仮説として持ち、自分の言葉で顧客に確認する",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "数百ページの有報の中から必要な情報を正確に拾い上げ、「どこに書いてあったか」を提示しながら答えてくれるため、重要な判断の場面でも回答の信頼性を自分で検証できます",
+    "url": "https://inuiwan.com/archives/3282",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "稼ぎ方から逆算して、求められる人物像を想像します",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本市場でマルチエージェント集約は機能するか【論文検証】",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、売上は伸びているのに利益が減少している場合、コスト管理に課題があるのではないか、といった仮説を立てることができます",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "MD&Aは、企業の戦略が単なるお題目でなく、実際のお金の流れとして実行されているかを検証する、決定的な証拠となるのです",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Read each note against last year's: a new policy, a new estimate or a re-sorted line can change a trend without anything changing in the business.",
+    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "accountants’ judgment, particularly where estimates and",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "cross-checked through revenue trends, margin movements,",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "provisioning estimates.",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "where subjective estimates or high uncertainty materially",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "速報！！キオクシア（285A）決算後 検証編 19時までの情報",
+    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "売上債権や棚卸資産の増減、支払債務の変動など、運転資本の効率性も同時に検証できます",
+    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「この利益率の話、資料のどこに書いてあった？」の裏取りが数秒で終わる",
+    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This step is important because risk factors tell us what can go wrong with the business. Eventually, I’m doing all this analysis to estimate the intrinsic value of the business. And, the intrinsic value depends as much on downside risk as it does on the future growth factors.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(Z) Based on what has already been uploaded and analyzed by AI, I now ask it to estimate the business’s earnings power and possible growth assumptions.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Instead of calculating valuation manually from scratch, AI estimates it based on sustainable earnings, expected growth, and reasonable return expectations (discount rates).",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "I want AI to base its valuation estimates on the company’s actual financial performance rather than market price movements.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Use the financial performance data already analyzed (profitability, return ratios, balance sheet strength, and cash flows) to estimate the company’s intrinsic value.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. Estimate a reasonable long-term growth assumption based on the business and industry context.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "4. Estimate intrinsic value using a simple earnings power or long-term valuation approach.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For me, using AI in annual report analysis is about clarity. I do it to speed up my reading process, but it also about enhanced clarity. This is very important for me because all the perspective is used to eventually estimate the intrinsic value.",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "5. 企業研究の結果を、自分の経験と結びついた志望動機に変換できる",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PART 2 実践ケーススタディ：伊藤忠商事の企業研究を実演",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：監査の結果について、監査人が意見を書いた報告書",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前の年の決算短信に書かれていた予想と、実際の結果を比べてみると、会社の見通しの立て方が見えてきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、前期の売上高が1,000億円、今期が1,050億円なら、売上高成長率は+5.0%です",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：企業の重要な出来事（合併や買収、役員の異動、株主総会の議決権行使結果など）が、起きたときに、提出されます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "SEC Filings API Use Cases for Banks",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Explore SEC filings API use cases for banks, including credit risk, counterparty monitoring, M&A due diligence, filing alerts, and investment research.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Financial Ratio Analysis: Types, Formulas & Examples",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Financial ratio analysis helps you evaluate a company's financial health. Understand different types, key formulas, calculations, and practical examples.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and Loss Statement: Meaning, Example & How to Read It",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Appendix A: Vodafone Group Plc 2015, a good example 25",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "good reporting example.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "and post-change business models in the year of change may be helpful in some cases.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "together with illustrative examples of reporting favoured",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EMIS Group plc (“EMIS”) case study",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A case study illustrating",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "example, it used to be a 40 minute bus ride to the nearest",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Case studies – Secondary",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "for example if they are pregnant, under 24 or diabetic",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "too. “By concentrating the acute services on the serious cases,",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "condition. For example patients on an insulin pump should be",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The following examples demonstrate different",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The Vodafone example, included in Appendix A, identifies",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "responding. Examples provided by these investors",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "which information is the most significant. For example,",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第3章 生き残る会社と消え去る会社―実例に学ぶ分析枠組み編",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第4章 生き残る会社の数字のつくり方―ケーススタディーで分析訓練編",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ビジネス会計検定の解答速報の結果を踏まえ取るべき行動は？",
+    "url": "https://kaikei-shop.net/contents108/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最新の上場企業の事例を元に、決算書を「分析する視点」を学べるのがポイント",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "短期的な利益ばかり追う「PL思考」から、企業価値を最大化する「ファイナンス思考」への転換を、Amazon・リクルート・JTなどの事例を交えて解説しています",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1冊を100%理解する必要はなく、複数冊を「7割理解」で次々に読んだ方が、結果的に立体的な理解に到達します",
+    "url": "https://note.com/tasuto11/n/nde45889dccb0",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Mahindra & Mahindra's FY26 annual report as the example: its exact name, the year to 31 Mar 2026, the filing on NSE's archive (4 Jul 2026) and the unit, ₹ crore.",
+    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特別利益・特別損失とは？純利益への影響と決算での見方を解説「今期は最終利益が大幅増益だったのに、本業はそれほど変わっていない」——決算を見ていて、こうしたケースに出会うことがあります",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4-2.実例を見てみよう",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実例：のれん注記（M&A関連）",
+    "url": "https://note.com/yoh2619/n/nab63a136eecc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "顧客の意思決定を前に進める営業の考え方を、具体的な事例・実践手順・AIプロンプトとともに解説します",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの分析結果を、そのまま顧客に話すのは危険です",
+    "url": "https://note.com/f_bby__shota/n/nee46643ea909",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "近年の有報では、リスクの重要度(影響度・発生可能性)を会社が自己評価して明記しているケースも増えている",
+    "url": "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最後には、レーザーテックなど7社の事例が紹介され、実践的な速読スキルを身につける練習ができます",
+    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "著者の川口宏之さんは、難解に思える決算書を、実践的かつ効率的に読み解く方法を丁寧に解説しており、特に実例を交えた説明が非常にわかりやすいです",
+    "url": "https://note.com/bookreview_lab/n/n5ddefc10af59",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NotebookLMはアップロードした資料の範囲で回答する以上、入れる資料の質がそのまま分析結果の質に直結します",
+    "url": "https://inuiwan.com/archives/3282",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "見逃しがちですが、「広告費を減らしたため」「研究開発費を抑えた結果」など、利益の背景や注意点が書かれていることがあります",
+    "url": "https://kabu.com/kabuyomu/money/1191.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2025年3月期（2024年4月から2025年3月まで）は、増収減益という結果になりました",
+    "url": "https://kabu.com/kabuyomu/money/1191.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一見すると“減益”という結果に不安を感じるかもしれませんが、「添付資料」まで目を通すと営業利益の主な増減要因が記されています",
+    "url": "https://kabu.com/kabuyomu/money/1191.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "GMO熊谷代表の｢コント会見｣は結果的によかった…報道対策のプロが分析するサイバー攻撃犯の\"本当の狙い\"",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、下記の連結経営指標等の※１の箇所では、本業の営業CFがマイナスになっていないか、多額の投資を行っている場合にはどのような内容のものか、資金繰りに窮して資産を売却し、投資CFが大きくプラスとなっていないかなど、企業の資金繰りに関する情報を確認します",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、下記のような分析を行うことが考えられます",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "繰延税金資産を除くと純資産がほとんどなくなるようなケースでは、純資産が一時に大きく減少する恐れがあり、純資産自体も安定性に欠けている可能性があります",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、不動産の含み損益などは会計基準上、純資産に影響させる必要がないため、純資産には反映されていませんが、財務健全性を確認するためには、これらの含み損益を考慮に入れた実質純資産を検討することは非常に有用であると考えます",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、Step１の箇所に記載した",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【例文付き】反省文の書き方完全ガイド｜社会人・学生に分けて様々な事例別に解説",
+    "url": "https://journal.bizocean.jp/corp08/h03/2552/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、事業ごとの詳細な状況、経営者が認識しているリスク、役員の経歴や報酬、設備の投資状況など、企業の姿を立体的に理解するための非財務情報が豊富に含まれています",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「最新の決算結果をいち早く知りたいなら決算短信、その企業の全体像を深く、正確に分析したいなら有価証券報告書」",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、企業の沿革や役員の詳細な情報、大株主の状況といった、頻繁に変動しない情報は、通常、四半期報告書には記載されません",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、子会社が銀行から融資を受けたり、社債を発行したりする際に、親会社がその返済を保証するケースなどがこれに該当します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「事業を成功に導く 市場調査ガイドブック（事例付き）」の無料ダウンロードはこちら",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、売上は伸びているのに利益が減少している場合、コストの増加や価格競争の激化といった問題を抱えている可能性が推測できます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「製造事業」と「サービス事業」の2つのセグメントがある場合、それぞれの売上高や利益の構成比がどうなっているかを知ることで、企業の収益構造を理解できます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、海外売上高比率が高い企業であれば「為替レートの変動」は重要なリスクですし、特定の人気商品に売上の多くを依存している企業であれば「競合商品の出現」が大きなリスクとなります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、数年にわたる大規模な工場建設の計画が記載されていれば、その企業が将来の需要増加を見込んで積極的に生産能力を増強しようとしていることがわかります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「5ステップと事例で学ぶ インタビュー調査実践ガイド（事例付き）」の無料ダウンロードはこちら",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、商品を掛けで販売した場合、売上は計上されても現金はまだ入ってきていません",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果一覧が表示されるので、閲覧したい報告書の行にある「PDF」や「XBRL」といったリンクをクリックすると、書類を閲覧・ダウンロードできます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「経理の状況」には「のれん」「減損損失」「デリバティブ取引」といった会計の専門用語が頻繁に登場しますし、「事業の状況」ではその業界特有の技術用語やビジネス用語が使われていることもあります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実際の業績は、様々な要因により、これらの見通しとは大きく異なる結果となりうることをご承知おきください",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リサーチBPO・活用事例",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "さまざまな業界・テーマに関する、EYの最新の論考、レポートや事例を幅広くご紹介します",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "すべての結果を見る",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果が見つかりません",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本稿では、2019年3月19日に金融庁より公表されました「記述情報の開示に関する原則」（以下、開示原則）及び「記述情報の開示の好事例集」（以下、好事例集）の内容について解説します",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このような背景のもと、有価証券報告書の記述情報の開示の充実を図ることを目的として、金融庁より、19年3月19日に開示原則および好事例集が公表されました",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、開示書類の作成・公表に関与する者（例えば、経営者、作成事務担当者、IR担当者等）には、開示原則に沿った開示が実現しているか、自主的な点検を継続することが期待されており、開示原則は投資家と企業との対話の際にも利用されることが有用と考えられます",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Ⅳ 記述情報の開示の好事例集",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "金融庁は、投資家・アナリスト及び企業による開示の好事例（ベストプラクティス）収集のための勉強会を開催し、投資家等からの望ましい開示に関する意見や紹介された開示例をもとに、好事例集をとりまとめました",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "好事例集では、開示原則の各論における各原則に対応する形で、企業が充実した開示を行うための参考となる開示例及び好事例として着目したポイントが示されています",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この好事例集は随時更新が行われるとともに、必要に応じて開示原則に反映していくことにより、開示内容全体のレベルの向上を図ることが予定されています",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. 好事例集の主な内容",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "セグメントごとの経営環境の記載や、財務情報におけるセグメント単位より詳細な経営方針・経営戦略等の説明に適した単位で記載している等の好事例が紹介されています",
+    "url": "https://www.ey.com/ja_jp/technical/library/info-sensor/2019/info-sensor-2019-06-01",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "お客様導入事例",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、有価証券報告書はそのうちの1つ",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "当社のIRコンサルティング事例一覧",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "IRコンサル事例を見る ＞",
+    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/securities-report/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "表形式で見やすく整理されているケースも多く、PDFダウンロードもできます",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Use cases",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Use Cases",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, if Amara Raja Batteries Limited is a company of interest, I would read through this part of the AR and read through what Exide Batteries Limited has to say in their AR.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "in the example you mentioned in this chapter about the ownership percentage. so my question is how much profit of theMCGRAW-HILL",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example – Google says TCS released its on 15th April but in the annual report it is mentioned as Integrated Annual Report 2022-23. Also TCS have not added there Annual report in pdf format it is in kind of website format which is quite confusing while learning.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "typo mistake- in the example of CRISIL- the loss of company is 300CR which is 1000-700, used + sign instead of – sign",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Should you always look at consolidated financials or are there cases wherein looking at the standalone figures might make more sense. For example, Mahindra owns tech mahindra, m&m and mahindra financials. In such a case where the subsidiaries are in different sectors wont it make more sense to look at the standalone figures",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1. Is there anything you would do to quick check the integrity of the audit itself. Like it failed in the case of Satyam. I\\’m currently focusing on learning account forensics, so this would really help.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2. In case of a broking business contingent liabilities as a % of networth will be higher given the nature of the business due to huge bank guarantees for margins. So should I not look at this criteria for a broking business or is it still relevant?",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Hi, let\\’s assume CRISIL holds a 60% stake in Irevna. So, in that case, the net loss of CRISIL is = (1000) + 60% of 700 = (1000)+ 420 = 560. So in this case net loss in the consolidated statement of CRISIL will be 560 Cr. Am I right in assuming this?",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "全体、ケース、項目別に有報を読む",
+    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "』は、会社全体、子会社買収などのケース、主要項目ごとに有報を読む構成です",
+    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "入門向け、理論を深める本、FXの実例を扱う本の特徴が分かります",
+    "url": "https://sesera-career.com/investment-note/nihon-kabu-yuho-reading-books-beginners-notes/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Even in 2022, Karthik Sir\\’s Varsity helping the newcomers in a great way with good examples. Thank you, Sir… நன்றி.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Tejas, the only way to get better is by reading as many MD&A as possible. One specific trick that helped me is to read peer ARs. For example, if I\\’m dealing with BAjaj Auto, I\\’ll also read TVS and Hero\\’s AR to get a perspective.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Great example for the differentiation between standalone and consolidated basis! Thank you so much sir!",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, if I am reading through a manufacturing company annual report, I would be particularly interested in the human resources report to understand if the company has any labor issues. If there are serious signs of labor issues then it could potentially lead to the factory being shut down, which is not good for the company’s shareholders.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The link of AR of the Amara Raja batteries (http://www.amararaja.co.in/annual_reports.asp) is no more available kindly provide some other example.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "They must have changed the URL, I\\’d suggest you look up on their site. The technique remains the same irrespective of the example.",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "example if there is 2000 in 31st march 2016 then in next year it will show 1800 or 2100?",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここからは、見るべき7か所を「どこにあるか→何を読むか→だから転職にどう効くか」の順で、実例とともに解説します",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実例として、任天堂（2025年3月期・連結）は海外売上高比率が76.4％です",
+    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "連結の営業利益率が10%の企業でも、セグメント別に見ると主力事業が20%、新規事業が赤字というケースは珍しくありません",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "利益の移転が疑われるケースを発見できる主要な開示箇所は、有報の注記です",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本業の利益に見えて実は親会社との有利な取引条件で底上げされていた、というケースを見抜けるのは有報の注記だけ",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "MCPサーバーとは｜AIに外部データを使わせる仕組みと、EDINET DB MCPの実例",
+    "url": "https://edinetdb.jp/blog/how-to-read-yuho",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、売上は伸びているのに利益が減少している場合、コスト管理に課題があるのではないか、といった仮説を立てることができます",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、度重なるM&Aによって事業を拡大してきた企業であれば、多様な事業ポートフォリオを持つ一方で、組織文化の融合に課題を抱えているかもしれません",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、当期の業績が大幅な増収増益だった場合、MD&Aでは「主力のA事業において、新製品Xの投入が成功し、国内外で販売が好調に推移したことが主な要因です",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "MD&Aは、財務諸表という「結果」と、経営戦略という「計画」を結びつける重要な架け橋",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、以下のような情報が得られます",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「事業を成功に導く 市場調査ガイドブック（事例付き）」の無料ダウンロードはこちら",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、製造業は固定資産の割合が高く、商社は流動資産の割合が高くなる傾向があります",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「一会計期間」において、企業がどれだけの収益を上げ、そのためにどれだけの費用を使い、結果としてどれだけ利益（または損失）が出たか",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「5ステップと事例で学ぶ インタビュー調査実践ガイド（事例付き）」の無料ダウンロードはこちら",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「自己資本比率が40%」という数字だけを見ても、それが良い状態なのか悪い状態なのかを判断するのは困難です",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、多額の設備投資が必要な製造業と、比較的少ない設備で事業が可能なITサービス業では、自己資本比率やROAの平均値は全く異なります",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、任天堂の報告書を見ると、コロナ禍の「巣ごもり需要」で2021年の売上と利益が急増していることがわかります",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、売上は伸びているのに経常利益率が低下している場合、「なぜ利益が伸び悩んでいるのか？」という疑問が生まれます",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "もし財務諸表が結果を示す「何が」だとしたら、MD&A（Management's Discussion & Analysis）は、その理由を説明する「なぜ」の部分です",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば「将来のM&A（企業買収）に備えるため」や「売上高の3ヶ月分を目安に緊急時に備える」など、具体的な理由が説明されているかを見ます",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "少し専門的になりますが、経営陣が財務諸表を作成する上で用いた重要な見積りや仮定（例えば、将来の製品保証費用の見積りなど）が開示されています",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、セクション1で売上高が横ばいだったとします",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業績連動部分の割合が高い（例えば30～40%以上）ほど、株主の利益を追求するインセンティブが強いと考えられます",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その結果は、セクション1の利益率の低下として現れるでしょう",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「うっかり」加害者にならないための規制内容・罰則・事例を徹底解説",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "初めての株式投資（26）会計基準の変更が株価に与える影響の仕組み｜IFRSの重要事例付き",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "こんな方におすすめ 投資先の財務健全性に一抹の不安を感じる個人投資家の方 決算書の数字の裏に隠された企業の危険な兆候を読み取りたい方 不正会計の具体的な手口と見抜き方を有名企業の事例から学びたい方 キ ...",
+    "url": "https://kaikeishien.com/yukashoken-hokokusho-yomikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The small number beside a line on a statement is its note. In IndiGo's standalone balance sheet, the line \"Lease liabilities\" carries note 18.b, which says what the liability holds; note 31 gave chapter 5 its currency and chapter 7 its dates. The first notes, the accounting policies, say how each item is measured: leases, for example, at today's value of the payments still due.",
+    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A possible obligation that depends on an outcome not yet known, such as a tax case. It is disclosed in the notes with its size and reasons, but not booked as a debt.",
+    "url": "https://mrchartist.com/learn/start/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "financial metrics. For example, if you do not understand the",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• For example, rising profits accompanied by weak cash flows may",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• Common risk examples include dependence on a limited customer",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• Examples include customer acquisition cost, average revenue",
+    "url": "https://finxl.in/blogs/how-to-analyze-an-annual-report.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "さらに、監査法人や監査人が実施した監査の結果が監査報告書として添えられており、企業の財務情報が適正であるかを確認するための重要な参考資料となります",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決算書の基礎知識を知ろう 決算書とは何か？基本構成と役割 決算書とは、企業が一定期間の経営活動の結果をまとめ…",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、負債比率の高さやキャッシュフローの悪化などの情報は、企業の財務的な安定性を見極める助けとなります",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、特定のセグメントが他と比べて高い成長率を示している場合、その事業分野に付随する市場全体の成長可能性を予測できます",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、監査法人の監査意見を比較することで、企業ごとのガバナンスの質や透明性の程度を見比べることができます",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "具体的には、温室効果ガスの排出削減目標や再生可能エネルギーの導入状況などが記載されるケースが増えています",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、大学や専門学校を卒業していること、特定の国家資格を保有していること、または一定の実務経 […]",
+    "url": "https://www.kotora.jp/c/54203/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同じC判定でも､危険度はまるで違う…本当の状態がわかる｢健診結果の読み方｣3大原則",
+    "url": "https://president.jp/category/c05577",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIによる分析結果は必ずしも完璧ではありません",
+    "url": "https://note.com/re_birth_ai/n/n0806b0d9ebe0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本証券業協会｜「NISA口座の開設・利用状況調査結果（証券会社10社・2026年５月末時点）」の公表について",
+    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば業界の基礎知識はChatGPTに聞き、その業界の特定企業の中身はNotebookLMで資料から確認する",
+    "url": "https://mitena.co.jp/n-nisa/notebooklm-stock-investment/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What I find useful here is that AI can quickly identify patterns that are easy to miss when reading manually. For example, I find it fascinating how AI can do the following for me:",
+    "url": "https://getmoneyrich.com/how-to-us-ai-to-read-annual-reports-faster-and-do-fundamental-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "検索結果の抜粋": [
    {
     "quote": "How to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Beginner Investor GuideMaster the Art of Reading Annual Reports - InvestopediaHow to Read a Company's Annual Report (10-K) as an Investor — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the busi",
@@ -3753,22 +4305,37 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_unilife_hack/n/ndacc8e072483",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/yoh2619/n/nab63a136eecc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/irshukatsu/n/nec2070d76e3c",
+    "url": "https://note.com/good_dill292/n/nf9ddd1965da0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oh_no/n/n66d698e5eb46",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n812e0aaedcab",
     "status": "ok",
     "method": "http"
    },
@@ -3778,17 +4345,67 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kabutaidan/n/n7f55c6162aa1",
+    "url": "https://otemachiprep.com/dt-011-ai-disclosure-reading/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://inuiwan.com/archives/3282",
+    "url": "https://doda.jp/companyinfo/contents/finance/002.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n02621aa2a1fc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shiraberu-note.com/edinet-securities-report-guide/",
+    "url": "https://irnote.com/?gs=97e0c790649a842c94d040071ed44022",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hokiraon.jp/recroots/column/kessansho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu.com/kabuyomu/money/1191.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://disclosure2.edinet-fsa.go.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://waseda-jp.libguides.com/research-navi/find_securities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/accounting/basic/45916/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://worldfinanceedu.com/articles/yuho-reading/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkc.jp/consolidate/webcolumn/014513/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202504.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fsa.go.jp/policy/kaiji/kaiji.html",
     "status": "ok",
     "method": "http"
    },
@@ -3798,17 +4415,7 @@
     "method": "http"
    },
    {
-    "url": "https://worldfinanceedu.com/articles/yuho-reading/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
     "status": "ok",
     "method": "http"
    },
@@ -3818,14 +4425,34 @@
     "method": "http"
    },
    {
-    "url": "https://time2analyze.com/learn/paths/disclosure",
-    "status": "http_522",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://money-magazine.org/ir-disclosure-analysis/",
+    "url": "https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://biz.libretexts.org/Courses/Reedley_College/Operation_of_a_Small_Business_for_College_Students/12%3A_Financial_Statement_Analysis_and_Competitor_Evaluation/12.01%3A_Reading_and_Interpreting_Annual_Reports",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/ValueInvesting/comments/12f33w5/how_do_i_start_understanding_annual_reports/",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -3833,178 +4460,928 @@
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 site:note.com",
    "results": [
-    "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "https://note.com/ai_unilife_hack/n/ndacc8e072483",
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "https://note.com/irshukatsu/n/n426fc7c8c112",
-    "https://note.com/kabutaidan/n/n7f55c6162aa1",
-    "https://note.com/cheeky_stilt7317/n/n0cf742f298ae"
+    "https://note.com/good_dill292/n/nf9ddd1965da0",
+    "https://note.com/shin863/n/n909c2ba898a1",
+    "https://note.com/apeirogon/n/n5906f5516044",
+    "https://note.com/oh_no/n/n66d698e5eb46",
+    "https://note.com/olp2017/n/ne86a3fa45995",
+    "https://note.com/alive_plover8009/n/na470f47d2c63",
+    "https://note.com/aoyamacpa/n/n52e0e965d54e",
+    "https://note.com/calm_yak830/n/ne812d27f2d83",
+    "https://note.com/yuppysan_account/n/n588dbf18f989"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 note",
    "results": [
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://note.com/ai_unilife_hack/n/ndacc8e072483",
-    "https://inuiwan.com/archives/3282",
-    "https://shiraberu-note.com/edinet-securities-report-guide/",
-    "https://growth-insight.net/有価証券報告書（有報）とは？見方・読み方をわ/",
-    "https://worldfinanceedu.com/articles/yuho-reading/",
-    "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/"
+    "https://note.com/shin863/n/n909c2ba898a1",
+    "https://note.com/tatsuya_sabato/n/n812e0aaedcab",
+    "https://www.youtube.com/watch?v=V5J1VOAUMV0",
+    "https://note.com/irshukatsu/n/n426fc7c8c112",
+    "https://otemachiprep.com/dt-011-ai-disclosure-reading/",
+    "https://doda.jp/companyinfo/contents/finance/002.html",
+    "https://note.com/tatsuya_sabato/n/n02621aa2a1fc",
+    "https://irnote.com/",
+    "https://worldfinanceedu.com/articles/yuho-reading/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 やり方",
    "results": [
-    "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
-    "https://growth-insight.net/有価証券報告書（有報）とは？見方・読み方をわ/",
-    "https://inuiwan.com/archives/3282",
-    "https://worldfinanceedu.com/articles/yuho-reading/",
-    "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
+    "https://www.youtube.com/watch?v=V5J1VOAUMV0",
+    "https://doda.jp/companyinfo/contents/finance/002.html",
+    "https://hokiraon.jp/recroots/column/kessansho",
+    "https://kabu.com/kabuyomu/money/1191.html",
+    "https://disclosure2.edinet-fsa.go.jp/",
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://kinmyakucode.com/ja/guide/"
+    "https://waseda-jp.libguides.com/research-navi/find_securities",
+    "https://biz.moneyforward.com/accounting/basic/45916/",
+    "https://otemachiprep.com/dt-011-ai-disclosure-reading/",
+    "https://worldfinanceedu.com/articles/yuho-reading/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 事例",
    "results": [
-    "https://worldfinanceedu.com/articles/yuho-reading/",
-    "https://kinmyakucode.com/ja/guide/",
-    "https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/",
-    "https://time2analyze.com/learn/paths/disclosure",
-    "https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/",
+    "https://www.youtube.com/watch?v=V5J1VOAUMV0",
+    "https://www.tkc.jp/consolidate/webcolumn/014513",
+    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/youhotext_202504.pdf",
+    "https://kabu.com/kabuyomu/money/1191.html",
+    "https://www.fsa.go.jp/policy/kaiji/kaiji.html",
+    "https://doda.jp/companyinfo/contents/finance/002.html",
+    "https://biz.moneyforward.com/accounting/basic/45916/",
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://money-magazine.org/ir-disclosure-analysis/"
+    "https://otemachiprep.com/dt-011-ai-disclosure-reading/",
+    "https://note.com/irshukatsu/n/n426fc7c8c112"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "read annual reports business model analysis",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp",
+    "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "https://site.financialmodelingprep.com/education/financial-analysis/how-to-analyze-an-annual-report-k-like-an-investor",
+    "https://biz.libretexts.org/Courses/Reedley_College/Operation_of_a_Small_Business_for_College_Students/12%3A_Financial_Statement_Analysis_and_Competitor_Evaluation/12.01%3A_Reading_and_Interpreting_Annual_Reports",
+    "https://www.reddit.com/r/ValueInvesting/comments/12f33w5/how_do_i_start_understanding_annual_reports/",
+    "https://online.hbs.edu/blog/post/how-to-read-an-annual-report",
+    "https://www.venasolutions.com/finance-glossary/annual-reports",
+    "https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/",
+    "https://equityanalysislab.com/en/guides/how-to-read-an-annual-report/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
   },
   {
    "query": "site:note.com 有価証券報告書・決算資料から稼ぎ方を読み解く方法",
    "results": [
-    "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "https://note.com/ai_unilife_hack/n/ndacc8e072483",
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://note.com/irshukatsu/n/n426fc7c8c112",
-    "https://note.com/kabutaidan/n/n7f55c6162aa1",
-    "https://note.com/company_jobhunt/n/n9afad672c1f2"
+    "https://note.com/shin863/n/n909c2ba898a1",
+    "https://note.com/apeirogon/n/n5906f5516044",
+    "https://note.com/good_dill292/n/nf9ddd1965da0",
+    "https://note.com/tishow/m/m2c2792914aa0",
+    "https://note.com/tasuto11/n/nde45889dccb0",
+    "https://note.com/oh_no/n/n66d698e5eb46",
+    "https://note.com/aoyamacpa/n/n52e0e965d54e",
+    "https://note.com/shotar/n/n1655856bb299",
+    "https://note.com/yamnor/n/na9db0bc16ce7"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:x.com 有価証券報告書・決算資料から稼ぎ方を読み解く方法",
    "results": [
-    "https://x.com/sanpouyoshikici/status/2076443989562298835",
-    "https://x.com/sanpouyoshikici/status/2072525071034548412",
+    "https://x.com/ybknsk",
+    "https://x.com/luigi_jpn/status/2121787887419290057",
+    "https://x.com/arafatoali822",
     "https://x.com/otemachiprep/status/2106704654826361276",
-    "https://x.com/OdaYasuolaw/status/2033672213560508647",
+    "https://x.com/sanpouyoshikici/status/2076443989562298835",
     "https://x.com/sugu_investment/status/2033420096048410788",
-    "https://x.com/geniussuspender/status/2025561037911838890",
-    "https://x.com/haru_ai_shukatu/status/2042143962639839524"
+    "https://x.com/sanpouyoshikici/status/2072525071034548412",
+    "https://x.com/OdaYasuolaw/status/2033672213560508647",
+    "https://x.com/kabumap/status/1984096740522520895"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com 有価証券報告書・決算資料から稼ぎ方を読み解く方法",
    "results": [
-    "https://jp.linkedin.com/learning/understanding-and-interpreting-corporate-financial-reports",
-    "https://jp.linkedin.com/posts/pwc-japan-グループ_セミナー有価証券報告書から読み解くガバナンスとリスクマネジメントの動向-2022-activity-6990454436569509889-T4Ei",
-    "https://jp.linkedin.com/posts/archetype-corp_5社のfy2025有価証券報告書を金融セグメントの重さと入り方で並べましたイオンセブン-activity-7523595099893551104-H1Rt",
-    "https://jp.linkedin.com/posts/nicholasbenes_2026年度6月16日火全６回対面形式で開講-cfoの頭の中がわかるようになる-activity-7433293884320985088-46Jq",
-    "https://jp.linkedin.com/posts/haruokubo_無印良品の良品計画は売上では国内が過半なのに利益では海外が過半になりました身近-activity-7516991341952712704-HdW3",
-    "https://www.linkedin.com/posts/symmetryjapan_会計セミナー参考本第3回-渋井真帆著新版-あなたを変える稼ぎ力養成講座-決算書読-activity-7253324001609990144-Wgol",
-    "https://www.linkedin.com/posts/寛治-村田-68b702262_強い会社の特徴は数字に隠れています経営の安定を左右する決算書の4つのキーポイント-activity-7118155259209777153-PgCB"
+    "https://www.linkedin.com/showcase/ronbunnews/",
+    "https://jp.linkedin.com/in/%E5%89%9B-%E5%90%89%E7%94%B0-181a81129",
+    "https://jp.linkedin.com/in/masahiro-kuroda-55808816",
+    "https://jp.linkedin.com/in/tkanno",
+    "https://jp.linkedin.com/in/takehiro-watase-338b2154",
+    "https://jp.linkedin.com/in/atsuko-s-2b310b168/ja",
+    "https://jp.linkedin.com/in/senomasahiro",
+    "https://jp.linkedin.com/in/kunio-ugai-6865041a0",
+    "https://jp.linkedin.com/in/masayuki-inosako",
+    "https://jp.linkedin.com/in/jeffery-fj"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 有価証券報告書・決算資料から稼ぎ方を読み解く方法",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/MeijiU.LIBERTY.ACADEMY/posts/%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD-vs-%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E4%BC%81%E6%A5%AD%E8%B2%B7%E5%8F%8E%E5%8A%87%E3%81%AE%E8%A3%8F%E5%81%B4%E5%80%92%E7%94%A3%E3%81%AE%E4%BA%88%E5%85%86%E5%85%A8%E9%83%A8%E6%B1%BA%E7%AE%97%E6%9B%B8%E3%81%AB%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%82%E3%82%8B-%E6%8A%95%E8%B3%87%E3%81%AB%E3%82%82%E8%BB%A2%E8%81%B7%E3%81%AB%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E8%AA%AD%E8%A7%A3%E5%8A%9B%E3%82%925%E5%9B%9E%E3%81%A7%E7%BF%92%E5%BE%97-%E9%9B%A3%E3%81%97%E3%81%84%E8%A8%88%E7%AE%97%E3%81%AF%E4%B8%80%E5%88%87%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E6%B1%BA%E7%AE%97%E7%99%BA%E8%A1%A8/1793191252744538/",
+    "https://www.facebook.com/kawaguchiCPA/",
+    "https://www.facebook.com/MeijiU.LIBERTY.ACADEMY/posts/%E8%B3%87%E7%94%A3%E5%BD%A2%E6%88%90%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E9%87%91%E8%9E%8D%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC%E7%9F%A5%E8%AD%98%E3%82%84%E5%88%A4%E6%96%AD%E5%8A%9B%E3%82%92%E8%BA%AB%E3%81%AB%E3%81%A4%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%B5%8C%E6%B8%88%E3%82%84%E9%87%91%E8%9E%8D%E5%B8%82%E5%A0%B4%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E6%A7%98%E3%80%85%E3%81%AA%E9%87%91%E8%9E%8D%E8%B3%87%E7%94%A3%E3%81%AE%E5%95%86%E5%93%81%E6%80%A7%E3%81%A8%E3%83%AA%E3%82%B9%E3%82%AF%E3%83%AA%E3%82%BF%E3%83%BC%E3%83%B3%E7%89%B9%E6%80%A7%E3%82%84%E8%A9%95%E4%BE%A1%E6%96%B9%E6%B3%95%E3%81%9D%E3%81%97%E3%81%A6%E9%81%8B%E7%94%A8%E8%B3%87%E7%94%A3%E3%81%AE%E9%81%B8%E6%8A%9E%E3%82%84%E9%81%8B%E7%94%A8/1656351636428501/",
+    "https://www.facebook.com/MeijiU.LIBERTY.ACADEMY/photos/%E7%94%B3%E8%BE%BC%E7%B7%A0%E5%88%87%E9%96%93%E8%BF%91-%E6%B0%97%E6%8C%81%E3%81%A1%E3%82%92%E3%81%A4%E3%81%8B%E3%81%BF%E6%BD%9C%E5%9C%A8%E5%8A%9B%E3%82%92%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%99-%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0%E3%81%AF%E4%B8%80%E4%BA%BA%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AE%E5%BC%B7%E3%81%BF%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%99%E3%82%8B%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A8%E3%81%97%E3%81%A6%E6%A7%98%E3%80%85%E3%81%AA%E5%A0%B4%E9%9D%A2%E3%81%A7%E3%81%94%E6%B4%BB%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%99-%E8%81%B7%E6%A5%AD%E7%B5%8C%E9%A8%93%E6%80%A7%E5%88%A5%E7%AD%89%E3%82%92%E5%95%8F%E3%82%8F%E3%81%9A%E3%81%A9%E3%81%AA%E3%81%9F%E3%81%A7%E3%82%82/1416486923748308/",
+    "https://www.facebook.com/MeijiU.LIBERTY.ACADEMY/photos/826335067455665/",
+    "https://www.facebook.com/MeijiU.LIBERTY.ACADEMY/photos/%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E8%AC%9B%E5%BA%A7%E3%81%AF%E3%83%AD%E3%82%B7%E3%82%A2%E3%81%B8%E3%81%AE%E3%81%84%E3%81%96%E3%81%AA%E3%81%84%E3%81%A7%E3%81%99-%E8%AC%9B%E5%B8%AB%E3%81%AE%E6%9D%89%E5%B1%B1%E6%98%A5%E5%AD%90%E5%85%88%E7%94%9F%E3%81%AF%E5%85%83nhk%E5%9B%BD%E9%9A%9B%E5%B1%80%E3%82%A2%E3%83%8A%E3%82%A6%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%A7%E5%8F%97%E8%AC%9B%E7%94%9F%E3%81%A8%E8%BF%91%E3%81%84%E8%B7%9D%E9%9B%A2%E3%81%A7%E4%B8%81%E5%AF%A7%E3%81%AA%E8%AC%9B%E7%BE%A9%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%99-%E3%83%AD%E3%82%B7%E3%82%A2%E3%81%B8%E3%81%AE%E3%81%84%E3%81%96%E3%81%AA%E3%81%84%E3%81%A7%E3%81%AF%E3%83%AD%E3%82%B7%E3%82%A2/470694089686433/",
+    "https://www.facebook.com/pages/It%E3%83%97%E3%83%AD%E3%83%9E%E3%83%83%E3%83%81%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0/987854894580882/",
+    "https://www.facebook.com/PwCJapan/posts/オンデマンド配信中有価証券報告書から読み解くガバナンスとリスクマネジメントの動向-2022pwcアドバイザリーは国内上場企業997社の有価証券報告書を分析したレ/5546943048674634/",
+    "https://www.facebook.com/itabashikigyou/posts/cfoの実践スキルである有価証券報告書の読み方をみっちり学ぶ毎回好評のcfo養成講座オンライン今回は有価証券報告書編を開催しますこれまでの決算書講座を通じて多く/4463804020321000/",
+    "https://www.facebook.com/shukatsucareer/posts/シェアします六本木アカデミーヒルズで有価証券報告書の読み方セミナーがあります有料のようですが上場企業の財務内容を簡単に分析できるようになれば就活生の皆さんが企業/199554023477232/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
   },
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 note 社長",
    "results": [
-    "https://note.com/ai_unilife_hack/n/ndacc8e072483",
     "https://note.com/yoh2619/n/nab63a136eecc",
-    "https://inuiwan.com/archives/3282",
-    "https://shiraberu-note.com/edinet-securities-report-guide/",
-    "https://irshukatsu.com/guide",
-    "https://worldfinanceedu.com/articles/yuho-reading/",
-    "https://growth-insight.net/有価証券報告書（有報）とは？見方・読み方をわ/"
+    "https://note.com/shin863/n/n909c2ba898a1",
+    "https://note.com/kessansho_soto/n/n60643ab896e6",
+    "https://note.com/tasuto11/n/nde45889dccb0",
+    "https://note.com/good_dill292/n/nf9ddd1965da0",
+    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
+    "https://note.com/tatsuya_sabato/n/n02621aa2a1fc",
+    "https://note.com/tag/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8",
+    "https://prtimes.jp/main/html/rd/p/000000431.000017890.html",
+    "https://www.rbbtoday.com/release/prtimes2-today/20261130/1413548.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "有価証券報告書・決算資料から稼ぎ方を読み解く方法 X 投稿",
    "results": [
-    "https://inuiwan.com/archives/3282",
+    "https://x.com/irnote",
+    "https://note.com/shin863/n/n909c2ba898a1",
+    "https://www.youtube.com/watch?v=V5J1VOAUMV0",
+    "https://president.jp/category/c05577",
+    "https://onto-logy.com/column/1855/",
     "https://otemachiprep.com/dt-011-ai-disclosure-reading/",
-    "https://note.com/irshukatsu/n/nec2070d76e3c",
-    "https://note.com/company_jobhunt/n/nfee32d55b15c",
-    "https://worldfinanceedu.com/articles/yuho-reading/",
-    "https://irshukatsu.com/guide",
-    "https://aimatome.hatenablog.com/entry/2026/09/20/103839"
+    "https://qiita.com/Pretzelisa/items/4536cd9ed3fc04a8f35d",
+    "https://note.com/good_dill292/n/nf9ddd1965da0",
+    "https://zenn.dev/toramilab/articles/e9e40034e62d7e",
+    "https://inuiwan.com/archives/3282"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "read annual reports business model analysis site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/how-read-annual-report-10-things-every-equity-researcher-ai-9qdlf",
-    "https://www.linkedin.com/pulse/annual-report-reading-how-identify-companys-business-model-giri-sw4vc",
-    "https://pe.linkedin.com/posts/klema-hau_for-those-that-were-struggling-to-read-annual-activity-7213127346772463616-5E4-",
-    "https://hk.linkedin.com/in/melindahu1",
-    "https://ca.linkedin.com/company/the-business-model-analyst",
-    "https://ug.linkedin.com/in/aneyfetty",
-    "https://in.linkedin.com/in/selvamuthu-thirukumaran-manivannan-b85867126"
+    "https://www.linkedin.com/pulse/how-read-annual-report-30-minutes-andrew-stotz-dwezf",
+    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/financial-statement-analysis-for-investment-strategies/",
+    "https://www.linkedin.com/posts/gautamrastogi1_how-to-read-annual-reports-using-ai-activity-7420638977927479296-Q8F4",
+    "https://www.linkedin.com/posts/peeyushchitlangia_learning-financial-analysis-here-is-my-activity-7322886400972931072-XxHr",
+    "https://www.linkedin.com/pulse/how-understand-any-business-model-aman-mehta-rtslf",
+    "https://www.linkedin.com/pulse/mastering-art-reading-annual-reports-insights-from-warren-amit-rana",
+    "https://www.linkedin.com/posts/aditya-kondawar-63725570_used-to-spend-a-couple-of-hours-reading-through-activity-7367031920787943424-ONIy",
+    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/how-to-use-financial-statements-for-competitive-analysis/",
+    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/understanding-earnings-reports-for-better-insights/",
+    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/analyzing-financial-statements-during-due-diligence/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 26,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "その経験から、特に力がついたと感じる3つの方法を紹介します",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "好きな商品をつくっている会社や、普段から利用しているサービスの会社など、興味を持てる企業から調べてみるのも一つの方法です",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ぜひ自分にあったやり方を模索してみてください",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. ROE・ROIC・キャッシュフローを使って、会社の「稼ぐ効率」と「お金の使い方」を説明できる",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PART 1 企業研究の手順（11項目）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 7ステップの全体像と所要時間（図2）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "それが、有価証券報告書を使いこなすいちばんのコツです",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "松井証券でNISAを始める方法｜口座開設から積立設定まで解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【日本株】有価証券報告書の読み方｜7つの重要項目とEDINET・TDnetの使い方 - 資産2,000万超の航海図｜端くれ投資家の奮闘記",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EDINETとTDnetの違いと使い方｜どちらで、何が見られるか",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、有価証券報告書・決算短信・半期報告書の違い、EDINETとTDnetの使い方、3分・10分・30分の読み方、有価証券報告書で見る7つの項目、数字を拾うときの計算式、チェックリスト10問まで、順番に解説します",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事は、特定の銘柄を勧めるものではなく、一次情報を読むための、手順の整理です",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Money Lifehack「適時開示情報をTDnetと通知サービスで確認する方法」：",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経理プラス「EDINETとは？使い方や経理担当者の活用シーンなど詳しく解説！」：",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Read Annual Reports Without Wasting Time",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Separate Insight from Spin",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Read Risk Disclosures Efficiently",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step by Step Framework: A 30 Minute Read of Any Annual Report",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You can understand most companies by focusing on a few high-impact sections in a fixed order. This 30-minute framework prioritizes clarity, risk, and decision-making over completeness.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 1: Business Overview (Minute 0 to 5)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 2: MD&A Highlights (Minute 5 to 15)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 3: Cash Flow and Key Financials (Minute 15 to 25)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Step 4: Risk Scan (Minute 25 to 30)",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You don’t need to read every page. With a focused framework, most readers can extract meaningful insight in",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and Loss Statement: Meaning, Example & How to Read It",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and loss statement is a financial report showing revenue, costs, and net income. Learn its components, calculations, and how to interpret results.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "compliance. EMIS wanted to make a step change in",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "dividend policy disclosures as one of the main methods",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "You can find out more about the IR Framework at:",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Reporting (IR) Framework.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The UK’s reporting framework allows companies a",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The IIRC’s reporting framework, known as the",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "International <IR> Framework, can be adopted voluntarily",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "ビジネスライターとして力をつけたい、企業や経済についてもっと深く理解できるようになりたいという方におすすめしたいのが、企業の有価証券報告書や決算書、中期経営計画などの開示資料を読むことです",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社勤めの方なら、自社の有価証券報告書を読んでみましょう",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "取引先や競合先の決算書を読んで、どの事業が伸びているのか、どんな分野に投資しようとしているのかを把握しておくと、商談の際にも一歩踏み込んだ話ができるかもしれません",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "僕は経済ライターとして企業を取材していますが、実際に有価証券報告書や決算説明資料などから記事の企画を立てることがよくあります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算発表が近づくと、もう血眼ですw",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そんなふうに祈るような気持ちで決算発表を待つこともあります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もし説明できないなら、あなたはまだ商社の決算を読めていません",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、その状態で書いた志望動機は、どうしても採用ページの言葉をなぞったものになりがちです",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページを読むほど事業の幅広さに圧倒され、「いろいろやっている会社」という理解で止まってしまいます",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "各社の採用メッセージには、似た言葉が並びます",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページだけでは分からない5つのこと",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用ページは、学生に会社の魅力を伝えるための資料です",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "いちばん分厚い有価証券報告書から読み始めないこと",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "最初に開くのは、図表が中心で読みやすい決算説明資料です",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 商社特有の利益構造（持分法投資損益、基礎収益、非資源比率）を理解し、決算を正しく読める",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ ①統合報告書 ②決算短信 ③決算説明資料 ④有価証券報告書の読み方",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "📄『有価証券報告書』をキャリア視点で読んでみる ～会社自身が書いた「いちばん確かな自己紹介」を読んでみよう～🪴｜児玉麗｜キャリアコンサルタント／繊細で深く考える方のキャリアと心の支援",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "📄『有価証券報告書』をキャリア視点で読んでみる ～会社自身が書いた「いちばん確かな自己紹介」を読んでみよう～🪴",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "でも、採用ページや説明会は「会社が見せたい姿」が中心になりやすく、口コミは「一人ひとりの体験」に左右されやすいという特徴があります",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は、上場している会社などが、法律に基づいて毎年作り、国に提出し、誰でも見られるように公開している書類です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事業の中身、業績、抱えているリスク、働いている人の数や平均の給与、役員の顔ぶれ、そして決算書まで、会社の姿が決まった形式で書かれています",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こうした問いに、会社自身の言葉と数字で答えてくれるのが、有価証券報告書です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、はじめて有価証券報告書を開く方でも迷わないように、一つずつ丁寧に見ていきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算書そのものの読み方は、財務諸表の記事で詳しくまとめているので、この記事では「有価証券報告書という書類の全体の地図」と「企業研究で読むべき場所」を中心に整理します",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "🧭 ⑤ 採用ページや口コミを「確かめる目」が持てる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は「答え」ではなく「問いを立てる道具」",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書で分かるのは、会社が公式に示している数字と説明です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書を「難しそうな書類」ではなく、「会社を知るための地図」として開けるようになり、自分が気になる会社を、自分の目で確かめられるようになれば嬉しいです",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書には、普段の生活ではあまり使わない言葉がたくさん出てきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「有価証券報告書」は、有価証券を発行している会社が、投資家に向けて会社の状況を報告する書類という意味",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書は、この法律に基づいて作られる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "ただ、ひとつ注意点があります",
+    "url": "https://note.com/shin863/n/n909c2ba898a1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "メーカー向けの読み方をそのまま当てはめると、商社の本当の姿を見誤ります",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⚠️ 10章 読むときの注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⚠️ 連結と単体、平均値、時点、会計の基準という注意点",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PTS取引とは？夜間取引の仕組み・メリット・注意点を解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株主優待クロス取引とは？仕組み・コスト・逆日歩・注意点を解説",
+    "url": "https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "15年超の投資歴（2020年から全記録を公開中）からの成功と失敗を、1本で見渡せます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "AIの要約を使うときの注意｜原本で数字を確認する",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "便利ですが、数字の誤りや、読み落としがあり得ます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "4. 競合と同じ物差しで比べ、強み・課題・仮説を自分の言葉で書ける",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 事実・解釈・仮説を分けてまとめる（図10）",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社自身の説明を読み、自分なりの仮説を持つ",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その仮説を、説明会や面接、社員の話で確かめる",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検証｜気合買い500万円",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3 Vodafone estimates for the quarter ended 31 March 2015.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "5. 企業研究の結果を、自分の経験と結びついた志望動機に変換できる",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PART 2 実践ケーススタディ：伊藤忠商事の企業研究を実演",
+    "url": "https://note.com/apeirogon/n/n5906f5516044",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：監査の結果について、監査人が意見を書いた報告書",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前の年の決算短信に書かれていた予想と、実際の結果を比べてみると、会社の見通しの立て方が見えてきます",
+    "url": "https://note.com/olp2017/n/ne86a3fa45995",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、前期の売上高が1,000億円、今期が1,050億円なら、売上高成長率は+5.0%です",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：企業の重要な出来事（合併や買収、役員の異動、株主総会の議決権行使結果など）が、起きたときに、提出されます",
+    "url": "https://www.kensinhan.com/entry/2026/10/23/223812",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "SEC Filings API Use Cases for Banks",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Explore SEC filings API use cases for banks, including credit risk, counterparty monitoring, M&A due diligence, filing alerts, and investment research.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Financial Ratio Analysis: Types, Formulas & Examples",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Financial ratio analysis helps you evaluate a company's financial health. Understand different types, key formulas, calculations, and practical examples.",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Profit and Loss Statement: Meaning, Example & How to Read It",
+    "url": "https://www.quantillium.com/blog/how-to-read-an-annual-report",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Appendix A: Vodafone Group Plc 2015, a good example 25",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "good reporting example.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "and post-change business models in the year of change may be helpful in some cases.",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "together with illustrative examples of reporting favoured",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "EMIS Group plc (“EMIS”) case study",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A case study illustrating",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "example, it used to be a 40 minute bus ride to the nearest",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Case studies – Secondary",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "for example if they are pregnant, under 24 or diabetic",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "too. “By concentrating the acute services on the serious cases,",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "condition. For example patients on an insulin pump should be",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The following examples demonstrate different",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The Vodafone example, included in Appendix A, identifies",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "responding. Examples provided by these investors",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "which information is the most significant. For example,",
+    "url": "https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 27,
  "first_researched_at": "2026-11-05T00:00:33.046062+00:00"
 }

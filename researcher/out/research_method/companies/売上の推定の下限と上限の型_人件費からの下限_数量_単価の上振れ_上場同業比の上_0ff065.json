@@ -8,9 +8,51 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-10T20:35:39.041892+00:00",
+ "researched_at": "2026-12-01T19:16:19.372769+00:00",
  "evidence": {
   "失敗・落とし穴": [
+   {
+    "quote": "実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事故や表示誤りがないことだけでなく、問題が起きた際のロット追跡、連絡先、出荷停止、回収判断、再発防止の体制が評価対象です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、棚卸数量の誤り、廃棄未計上、製造間接費の配賦変更、仕掛品評価の変更により、費用が在庫へ繰り延べられた可能性もあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実現には譲受企業の人材、資金、既存組織の協力が必要で、失敗リスクもあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「業種と投資時点を分散して投資価値の棄損を防ぐ」「失敗すると多くの人に迷惑をかけるので、迷惑をかけないことをいの一番に大事にする」",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "ウィナーズカース（勝者の呪い）とオークション評価バイアス",
     "url": "https://otemachiprep.com/glossary/",
@@ -102,7 +144,459 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "勤務実態、時間、技能、代替採用費",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「道の駅にあるから地場産品として公的に認定された」とは限りません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "駅・空港・百貨店等での定番採用年数と棚位置",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三期分の決算書、申告書、勘定明細、月次試算表を揃える",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、ファンドサイズ依存の管理報酬額でフロント社員の採用数が決まることから1件に割ける人員リソースが小さくなるため、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カイロス単独の訪問看護では夜間や看取りの看護供給が不安定で、ナースコールの運営ノウハウと看護師の採用・教育の仕組みを首都圏に持ち込んで供給を安定させる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "訪問看護は看護師の稼働が売上に直結し、採用が続く限り利益は施設数に比例して増える",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンビスの人件費率は53.7%で、日本ホスピスは決算FAQで「非請求の訪問枠で人件費率が高かった」と自認している",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3施設74室の規模、看護師の採用力、創業者2人の体制",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①3大都市圏での施設開発速度②看護師の採用と定着③施設開設から満室までの期間",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入口は非公開だが、持株会社の官報から払込資本を逆算できる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "転換を支えたのはオンワードの資本で、在庫を十分に構えられるようになり販売機会ロスが減った（オンワード決算説明会）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "両社の決算短信・決算説明資料、WWD、Business Insider Japan（瀬川直寛氏、2026/1）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホットパレットの2021年以降の決算は官報に公告がなく、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホットパレットHDの2022年12月期決算公告にある資本剰余金60.9億円（2022年12月、持株会社設立時の計上）は参考値で、2020年の出資額とは限らない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2023年に取得したSFBIを統合した決算が3期揃うのは2026年以降で、売却準備に入れるのはそれからと見る",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注3：決算説明資料のしんぱち食堂の項にある数字で、しんぱち単体の目標とは明記されていない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://www.j-star.co.jp/wp-content/uploads/2007/12/20071211fund.pdf",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業循環過程にある売掛金・棚卸資産等は正常営業循環基準で流動、それ以外は決算日の翌日から1年以内に期限が来るかで分ける",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同一の土地に対し公示地価・都道府県基準地価・相続税路線価・固定資産税評価額という4つの異なる公的評価額が存在する日本特有の現象",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ブランド力・特許・スイッチングコスト・ネットワーク効果等により、競合他社の参入や模倣から高収益性を長期的に守る構造的な競争優位性",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "個人投資家向け商品化の流れで採用が増えている",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "定例の採用時期（オンサイクル）とその前後で行われる不定期採用（オフサイクル）",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "説明変数と被説明変数の関係を数式で推定する統計手法",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "会社法上、決算後一定期間内に開催が義務付けられる、株主が議決権を行使する最高意思決定機関の会議体",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "返済期日が決算日後1年以内なら短期借入金、1年超なら長期借入金に区分され、有利子負債の中心項目となる",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "個別取引の決済リスク（トランザクション）、連結決算上の換算リスク（トランスレーション）、競争力への長期的影響（エコノミック）という為替リスクの3分類",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "為替や原材料価格が1円・1%動いた場合の営業利益への影響額を試算し決算説明資料で開示する実務",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "有価証券報告書において監査証明業務・非監査業務それぞれの報酬額を区分開示することを求める制度",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "外貨建の債権債務を決算日レートで円換算し、取引時レートとの差額を為替差損益として当期の損益に計上する処理",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "キャッシュフローが期中平均で発生すると仮定する調整と、決算期変更等で生じる変則的な端数期間の扱い",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Merger Control Filing",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Asset-Based Filing Thresholds for Merger Control Notification in Japan",
+    "url": "https://otemachiprep.com/glossary/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "直近の繁忙月だけで判断せず、月別・販路別の実績と、今後も継続できる契約を照合します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "歴史資料が災害等で失われている場合は、推定を確定事実として書かず、「伝えられている」「資料上確認できる範囲」と表現します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "規模や業態によって取り組み方は異なりますが、衛生管理計画、記録、教育、検証が実際に運用されているかを確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "11．三つの評価アプローチを照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "17．利益の「品質」を検証する――利益の質の分析の実務",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この検証は一般に利益の品質、または利益の質の分析の確認と呼ばれます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "問題が見つかった場合は一件だけ直すのではなく、同じ原因がどの期間・販路へ広がっているかを推定し、正常化利益へ反映します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "帳簿と場所別在庫を照合し、所有権、破損・盗難責任、棚卸方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "21．事業計画を「数量×単価×能力×資金」で検証する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "回答を更新した場合は履歴を残し、以前の回答と矛盾しないか確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "資料が整っていても、経営者の説明が数字と矛盾すると不確実性が上がります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "推定を述べる場合は推定であること、計算方法、確度を明示します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "複数の方法を照合し、金額だけでなく契約条件と譲受企業の実行可能性を含めて判断します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5つの象徴的な案件を時系列順に掘り下げ、その型と限界を検証する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ファクト収集・検証やドラフトにはAIの力を多大に借りるが、仮説構築やもう一段の深堀りは現役ファンド社員のiBが実施",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. iB考察による投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下は、公開情報からiBが考察した当時の投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：1施設20〜30室の小型モデルは複製しやすく、出店で売上が線形に伸びる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説2：医療保険の訪問看護が単価を決め、新しい施設は1年以内に稼働率85%に乗って施設単位で黒字化する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5. 投資リターン、投資仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5-2. iBによるリターンの推定（仮定値）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5-3. 仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1（小型モデルの複製）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説2（医療保険が単価を決め、新施設は1年で稼働率85%に乗る）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3（IPOが最も高い出口）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：店舗モデルは完成しており、足りないのは出店資金と本部機能だけ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "全店黒字、坪月商30〜60万円と、ユニットエコノミクスは検証済み",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "CAPMのベータで説明できない超過収益として回帰分析で推計するものをジェンセンのアルファと呼ぶ",
     "url": "https://otemachiprep.com/glossary/",
@@ -194,99 +688,187 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "権利行使可能なタイミングにより分類される、いつでも行使可能なアメリカン型、満期のみのヨーロピアン型、複数指定日のバミューダン型",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "アモチゼーティング・スワップ（元本減少型スワップ）",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "想定元本がローンの返済スケジュールに合わせて逓減していく金利スワップで、アモチ型ローンの金利ヘッジに用いられる",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "アーンアウトの測定指標を売上かEBITDAか選び、算定方法や独立会計士による紛争解決条項をあらかじめ設計する実務",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "寄付・引け等で注文を集めて一斉に約定させる板寄せ方式と、取引時間中に逐次約定させるザラ場方式の2つの売買値段決定方法",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "過去案件の知見を基に、機能別の統合タスク・意思決定事項・スケジュールを標準化した実行手順書",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "With-and-Without Method／WWM",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "始点から終点までの増減要因を積み上げ形式で可視化するブリッジ型の棒グラフ",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Percent-of-Sales Method",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "エキゾチックオプション（バリア・デジタル型）",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "標準的なプレーンバニラオプションに対し、特定価格到達で発生・消滅するバリア型、離散的な支払を行うデジタル型等の派生商品",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Excelで作る手作りモデルと、クラウド型の経営管理・予算管理専用ソフトを比較し、それぞれの向き不向きを整理する論点",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "#REF!は参照切れ、#VALUE!は型不一致、#DIV/0!はゼロ除算など、原因ごとに対処法が異なる",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "10年前後で償還する伝統的クローズドエンド型と異なり、存続期間を定めず運用を継続するファンド形態",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "数十秒で自分の強み・志望動機を簡潔に伝える自己紹介の型",
-    "url": "https://otemachiprep.com/glossary/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "実例": [
+   {
+    "quote": "実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成約価格は計算結果ではなく、条件を含む合意",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで用いる倍率は相場提示ではなく、前提の違いが結果へ与える影響を示すための仮定です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要取引終了、原料高、観光需要減の下方ケースも作る",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "粗利率の改善が実力か、在庫評価の結果かを分ける",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "土産菓子は個数、箱、ケース、重量など単位が混在します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "下方ケースは悲観を演出するためではありません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "複数の悪化が同時に起こるケースも一度は確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "上方ケースでは、成長率より制約解除の費用を見ます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば新規売場の成長を利益計画に織り込んだうえで、同じ成長を理由に倍率も上げると二重評価になることがあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数字の変化を「外部環境・意思決定・結果」に分ける",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "バイアウトのケーススタディから投資について学びたい方",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STARが売った2023年が結果的に高値圏だった",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果として、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果指標として営業利益率に加えEBITDAマージンを並べる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、ファンドの出資4億円とLBOローン6億円で創業者の株を10億円で買えば、創業者は10億円を受け取るが、会社には成長資金が1円も入らず、6億円の返済が会社に乗る",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、ここからが少しややこしいのだが、右列のバイアウトをやった後に、真ん中の増資をするケースがあり、その時の",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "比率低下はエンタメ・ホビーが伸びた結果で、ファッションが縮んだわけではない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、原価率35%の商品を100万円販売する例を考える",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "悲観の1.4倍は、事業が痛まずFC本部の収益が10年で現金を積むという仮定の結果である",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ジャパンウェイスト社長の中西広幸氏は、単独上場より“レナタスに参画して上場を目指す方が結果的に事業価値を高めることができる”と判断した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "／ 焼津水産化学工業 公開買付けの結果に関するお知らせ（2023/10/19、不成立、応募3,018,668株＜下限7,628,600株、1,137円）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "／ 結果（2025/8/14）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プリマジェスト J-STARケーススタディ（116→170億円）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アポプラスステーション：J-STARケーススタディ（垂直型追加買収、2010年投資）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中井工業：J-STARケーススタディ（グループ一体経営、外部から後継社長）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "多数の入札者が競うオークションでは、最も高い評価をした者が落札しやすく、結果として過大評価になりやすいという現象",
     "url": "https://otemachiprep.com/glossary/",
@@ -378,93 +960,273 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
+  "手順・やり方": [
    {
-    "quote": "営業循環過程にある売掛金・棚卸資産等は正常営業循環基準で流動、それ以外は決算日の翌日から1年以内に期限が来るかで分ける",
+    "quote": "評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三期平均は一過性変動をならす方法として便利ですが、観光土産会社では月次の中身を失います",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば一年前は旅行需要が弱く、直近一年は大型イベントで売上が増えた場合、単純平均は将来の基準になりません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "反対に、特定大型旅館の改装休業やツアー客減少で売上が急減する可能性もあるため、施設別、用途別、客層別に分けます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前年同月比だけでは、連休の日並びや大型催事の開催月がずれた影響を誤認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、主力商品を一社に依存し、契約が短期、レシピや金型がOEM先所有、最低ロットが大きい場合は、承継後の自由度が限られます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "食品表示では、品目・販売形態に応じて名称、原材料、添加物、アレルゲン、内容量、期限、保存方法、表示責任者、栄養成分、原料原産地等を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "版、木型、印刷データの所有権、最低ロット、納期も確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要原料の年間必要量、収穫期、規格、代替産地、保存方法、不作時の配合変更を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "雇用条件、評価、勤務地、役割、会社への期待を整理し、情報開示の時期と方法を慎重に決めます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "修正純資産法では時価を検討し、収益法では維持更新投資をキャッシュフローに反映するなど、方法に応じて整理します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "類似する上場会社の倍率や過去取引を参照し、売上、EBITDA、営業利益等に倍率を適用する方法です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、特定商品だけの型、版、検査、保冷材、外部倉庫、ライセンス料は商品固有費として把握します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "創業者の原禄郎氏ら4人は、ベンチャーキャピタルのジャフコで中小型のバイアウトを担当していたチームで、2006年に独立した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アポプラスステーションはMR派遣の会社に医薬広告と臨床研究支援を足す垂直型追加買収で、NHSインシュアランスグループは保険代理店3社を統合した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件はメガバンクがアレンジして多くを自行で持つため、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STARはこれを「垂直型追加買収」と呼ぶ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5つの象徴的な案件を時系列順に掘り下げ、その型と限界を検証する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホスピス住宅は、末期がんや難病の患者が最期を過ごす住宅型有料老人ホームに、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "名古屋で型を完成させた師匠と、その型を首都圏で始めた弟子",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "名古屋で完成していたナースコールの「訪問看護＋ホスピス住宅」モデルを、開業したばかりのカイロスの首都圏拠点に適した型に微調整する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STAR自身も2016年に「在宅ホスピスの全国普及を目指すナースコールグループが首都圏で事業基盤を築けるよう支援」と表明しており、運営の型はナースコール、首都圏展開の足場はカイロスという分担だった",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2026年の診療報酬改定で包括型訪問看護療養費が新設され、会社は全施設をこれに切り替えた",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "改定が指すのは、2026年6月に始まった「包括型訪問看護療養費」への切り替えである",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "包括型は24時間対応体制による頻回訪問などの算定要件を満たす事業所が選ぶ区分で、訪問看護全体が一律に定額になったわけではない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "包括型では1日あたりの定額になり、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：1施設20〜30室の小型モデルは複製しやすく、出店で売上が線形に伸びる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来型の50〜80室に比べて土地要件が緩く、3大都市圏の住宅地に入れる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "権利行使可能なタイミングにより分類される、いつでも行使可能なアメリカン型、満期のみのヨーロピアン型、複数指定日のバミューダン型",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "同一の土地に対し公示地価・都道府県基準地価・相続税路線価・固定資産税評価額という4つの異なる公的評価額が存在する日本特有の現象",
+    "quote": "アモチゼーティング・スワップ（元本減少型スワップ）",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ブランド力・特許・スイッチングコスト・ネットワーク効果等により、競合他社の参入や模倣から高収益性を長期的に守る構造的な競争優位性",
+    "quote": "想定元本がローンの返済スケジュールに合わせて逓減していく金利スワップで、アモチ型ローンの金利ヘッジに用いられる",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "個人投資家向け商品化の流れで採用が増えている",
+    "quote": "アーンアウトの測定指標を売上かEBITDAか選び、算定方法や独立会計士による紛争解決条項をあらかじめ設計する実務",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "定例の採用時期（オンサイクル）とその前後で行われる不定期採用（オフサイクル）",
+    "quote": "寄付・引け等で注文を集めて一斉に約定させる板寄せ方式と、取引時間中に逐次約定させるザラ場方式の2つの売買値段決定方法",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "説明変数と被説明変数の関係を数式で推定する統計手法",
+    "quote": "過去案件の知見を基に、機能別の統合タスク・意思決定事項・スケジュールを標準化した実行手順書",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "会社法上、決算後一定期間内に開催が義務付けられる、株主が議決権を行使する最高意思決定機関の会議体",
+    "quote": "With-and-Without Method／WWM",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "返済期日が決算日後1年以内なら短期借入金、1年超なら長期借入金に区分され、有利子負債の中心項目となる",
+    "quote": "始点から終点までの増減要因を積み上げ形式で可視化するブリッジ型の棒グラフ",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "個別取引の決済リスク（トランザクション）、連結決算上の換算リスク（トランスレーション）、競争力への長期的影響（エコノミック）という為替リスクの3分類",
+    "quote": "Percent-of-Sales Method",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "為替や原材料価格が1円・1%動いた場合の営業利益への影響額を試算し決算説明資料で開示する実務",
+    "quote": "エキゾチックオプション（バリア・デジタル型）",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "有価証券報告書において監査証明業務・非監査業務それぞれの報酬額を区分開示することを求める制度",
+    "quote": "標準的なプレーンバニラオプションに対し、特定価格到達で発生・消滅するバリア型、離散的な支払を行うデジタル型等の派生商品",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "外貨建の債権債務を決算日レートで円換算し、取引時レートとの差額を為替差損益として当期の損益に計上する処理",
+    "quote": "Excelで作る手作りモデルと、クラウド型の経営管理・予算管理専用ソフトを比較し、それぞれの向き不向きを整理する論点",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "キャッシュフローが期中平均で発生すると仮定する調整と、決算期変更等で生じる変則的な端数期間の扱い",
+    "quote": "#REF!は参照切れ、#VALUE!は型不一致、#DIV/0!はゼロ除算など、原因ごとに対処法が異なる",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Merger Control Filing",
+    "quote": "10年前後で償還する伝統的クローズドエンド型と異なり、存続期間を定めず運用を継続するファンド形態",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Asset-Based Filing Thresholds for Merger Control Notification in Japan",
+    "quote": "数十秒で自分の強み・志望動機を簡潔に伝える自己紹介の型",
     "url": "https://otemachiprep.com/glossary/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -475,29 +1237,9 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "url": "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://rmc-oden.com/blog/archives/208925",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://otemachiprep.com/glossary/",
@@ -505,18 +1247,43 @@
     "method": "http"
    },
    {
+    "url": "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
-    "status": "http_403",
+    "url": "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
+    "status": "ok",
     "method": "pdf"
    },
    {
@@ -530,17 +1297,17 @@
     "method": "http"
    },
    {
-    "url": "https://bulkup.co.jp/bp/business-plan-sales-forecast-3-scenarios/",
+    "url": "https://release.nikkei.co.jp/attach_file/0528804_02.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://renue.co.jp/posts/net-income-labor-cost-ratio-management-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://otemachiprep.com/fp-009-price-volume-mix/",
+    "url": "https://note.com/alpha_career_jp/n/n9fd031099fd6",
     "status": "ok",
     "method": "http"
    },
@@ -550,17 +1317,27 @@
     "method": "http"
    },
    {
-    "url": "https://timewell.jp/columns/market-sizing-tam-sam-som",
+    "url": "https://catalog.monex.co.jp/article/?p=65962",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/fp-014-profitability-analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmp.or.jp/chuki-keiei-keikaku-tsukurikata-chusho-kigyo-3kanen-suchi-keikaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/11219/",
+    "status": "http_403",
     "method": "http"
    },
    {
     "url": "https://www.rippling.com/blog/payroll-as-a-percentage-of-revenue-by-industry",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.metrichq.org/finance/payroll-to-revenue-ratio/",
     "status": "ok",
     "method": "http"
    },
@@ -570,7 +1347,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_02_06.pdf",
+    "url": "https://www.annebrockmeyer.com/uploads/1/2/1/4/121485108/etr_and_global_min_tax_cepr_dp_published.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nber.org/system/files/working_papers/w26640/w26640.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -580,9 +1362,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.scu.edu/media/leavey-school-of-business/economics/Guo_Wallskog_NewEmployer.pdf",
+    "url": "https://www.metrichq.org/finance/payroll-to-revenue-ratio/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -590,19 +1372,19 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） site:note.com",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://otemachiprep.com/glossary/",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
-    "https://note.com/hasegawa_shohey/n/nbdc76f751fa9"
+    "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1584",
+    "https://note.com/jinjiman2/n/ndabfab2fc5ee"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -610,19 +1392,19 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） note",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://otemachiprep.com/glossary/",
+    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
+    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -630,15 +1412,15 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） やり方",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://release.nikkei.co.jp/attach_file/0528804_02.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://otemachiprep.com/glossary/",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
+    "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
@@ -650,19 +1432,19 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） 事例",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
-    "https://otemachiprep.com/glossary/",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
+    "https://otemachiprep.com/glossary/",
+    "https://release.nikkei.co.jp/attach_file/0515924_03.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
+    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "https://www.fpco.jp/dcms_media/other/press_keieikikaku_20230630.pdf",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -671,15 +1453,15 @@
    "query": "private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio",
    "results": [
     "https://www.rippling.com/blog/payroll-as-a-percentage-of-revenue-by-industry",
-    "https://www.metrichq.org/finance/payroll-to-revenue-ratio/",
     "https://www.sciencedirect.com/science/article/am/pii/S0922142523000324",
-    "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_02_06.pdf",
+    "https://www.annebrockmeyer.com/uploads/1/2/1/4/121485108/etr_and_global_min_tax_cepr_dp_published.pdf",
+    "https://www.nber.org/system/files/working_papers/w26640/w26640.pdf",
     "https://www.infotreeglobal.com/employer-of-record-japan/",
+    "https://www.metrichq.org/finance/payroll-to-revenue-ratio/",
+    "https://www.esri.cao.go.jp/jp/esri/content/e_dis389.pdf",
     "https://www.scu.edu/media/leavey-school-of-business/economics/Guo_Wallskog_NewEmployer.pdf",
     "https://easychair.org/publications/paper/d7kB/open",
-    "https://www.esri.cao.go.jp/jp/esri/content/e_dis389.pdf",
-    "https://www.meti.go.jp/english/press/2024/0130_004.html",
-    "https://www.stat.go.jp/english/data/nenkan/74nenkan/1431-07.html"
+    "https://www.jfc.go.jp/n/english/institute/survey.html"
    ],
    "engines": [
     "ddgs:google",
@@ -691,51 +1473,51 @@
    "query": "site:note.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
     "https://note.com/ib_pe_hf/n/nb25b94945c37",
-    "https://note.com/kokonoe_cluture/n/nd43e2bfaa2b7",
     "https://note.com/ib_pe_hf/n/nda4809c79b91",
-    "https://note.com/ib_pe_hf/n/n91f16945e33e",
+    "https://note.com/amane_bombaye/n/nc8363068aab9",
     "https://note.com/amane_bombaye/n/n2495afd69a74",
     "https://note.com/marukiyo/n/n14d5084cb896",
-    "https://note.com/jinjiman2/n/ndabfab2fc5ee",
-    "https://note.com/hasegawa_shohey/n/nbdc76f751fa9",
+    "https://note.com/koemusubi/n/n2f52db8e57d1",
+    "https://note.com/fin_fhi/n/n35134159803f",
     "https://note.com/miraikyoso/n/n71f274a532d8",
-    "https://note.com/problem_solution/n/n522912a9780d"
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "https://note.com/constdx/n/n36547ce33935"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 12
   },
   {
    "query": "site:x.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
-    "https://x.com/AShinotada/status/2031694123720225218",
     "https://x.com/alpstax/status/2110330095785406503",
-    "https://x.com/i/status/2058898368320192744",
-    "https://x.com/orangewhite1991/status/1595702601387233280",
-    "https://x.com/datamkting/status/2112304031288930663",
+    "https://x.com/AShinotada/status/2031694123720225218",
     "https://x.com/nocodetaiga/status/2101808746137829865",
-    "https://x.com/blogucci/status/2053830763351781785"
+    "https://x.com/bluecatscats15/status/2119927384048836712",
+    "https://x.com/datamkting/status/2112304031288930663",
+    "https://x.com/su_kigyoshindan/status/2108201134888546664",
+    "https://x.com/tsuzuki100angel/status/2102164549839495427"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
-    "https://jp.linkedin.com/pulse/スーパーマーケットの人件費予算のつくりかた-光博-山口-juoyc",
     "https://www.linkedin.com/posts/青山恒夫経営管理会計の伝道師_モンテカルロシミュレーション-activity-6973802435827961856-vUKR",
-    "https://jp.linkedin.com/posts/雄也-山田-75870b286_規模拡大と利益率のジレンマをどう超えるか-年商1億円から10億円へと成長していく-activity-7501056598275133440-lZgn",
+    "https://jp.linkedin.com/pulse/スーパーマーケットの人件費予算のつくりかた-光博-山口-juoyc",
     "https://www.linkedin.com/posts/真二-山内-b5288844_計数計画の策定5計数計画の作成手順とは-事業再生シリーズno76-計数計画-activity-7245556425823846401--AnG",
     "https://jp.linkedin.com/posts/幸治-古谷-476521133_プロジェクト型ビジネスのための予算作成の極意年度予算の仕組みと作り方事業別部署別-activity-7522972665729441794-tNx5",
-    "https://jp.linkedin.com/posts/takahiro-sawada-99a598261_利益率を伸ばしながら売上を伸ばす方法-利益率を最大化するために不可欠な変動費と固定費-activity-7394158251002691584-Aupi",
-    "https://jp.linkedin.com/posts/弦-田中-6261_人的資本roiの複数事業での指標化を再考する-1かそうでないかから始まる-activity-7475137316345503744-v7xH"
+    "https://jp.linkedin.com/posts/弦-田中-6261_人的資本roiの複数事業での指標化を再考する-1かそうでないかから始まる-activity-7475137316345503744-v7xH",
+    "https://jp.linkedin.com/posts/友輔-稲葉-9889aa2aa_社員の給与いくらが妥当基準額と上限下限の決め方3代目経営者向上委員会-activity-7520998397118705664-U4YE",
+    "https://jp.linkedin.com/posts/takahiro-sawada-99a598261_利益率を伸ばしながら売上を伸ばす方法-利益率を最大化するために不可欠な変動費と固定費-activity-7394158251002691584-Aupi"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -743,12 +1525,12 @@
    "query": "site:facebook.com 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）",
    "results": [
     "https://www.facebook.com/shogo.takeya.0711/videos/月商原価人件費家賃ここから逆算すると席数客単価営業時間必要なスタッフの人数は自動で決まります食を通じて社会課題の解決をという想いで実務に即したノウハウや再現性あ/941958405558898/",
-    "https://www.facebook.com/kajimaya.asako/posts/物価高売上減少人件費増と重なる金利上昇リスクに注意-資金繰りに不安が募るも借入金利上昇に4割が無対策大同生命サーベイ-2026年6月度レポート当社は中小企業の景/1542340647905268/",
-    "https://www.facebook.com/hidetaka.imai.3/videos/売上目標いくらにしようかなここを感覚で決めてる人けっこう多いと思います僕がまず出してほしいのは頑張る売上目標よりも月にいくら売れば赤字にならないかです計算は固定/1083602687946037/",
-    "https://www.facebook.com/keigo.nakajima/videos/売上が伸びているのになぜかお金が足りないそんな経験はありませんか実は会社が成長すると広告費人件費仕入れなどの支払いが先に増えるため増加運転資金が必要になります利/2298874314182108/",
+    "https://www.facebook.com/ulifp/videos/経営のための実践的マネー術第8シリーズ起業家個人経営者経営者志望のあなたへ6業種を経営し経営学を学び直した実体験をもとに365日毎日配信するショート動画シリーズ/602765768774610/",
+    "https://www.facebook.com/casaproject/videos/成長する工務店は何が違うのか/2171223760134865/",
+    "https://www.facebook.com/aaai.kyaaan.huraaai/videos/売上差は22980円でも売上から原価と人件費を引いて比べると残る金額は99702円違いました売上だけ見ていたらたぶんほぼ同じ月で終わっていました6月7月の実際の/1599227771599422/",
     "https://www.facebook.com/promanagercoach/videos/人件費で損する店の特徴3選店長ほど見落とすシフトの落とし穴人件費が高いからシフト減らさなあかんそう考えてる店長ちょっと待ってやその削り方人件費だけやなくてお客さ/1036988835382709/",
-    "https://www.facebook.com/strainerjp/photos/国内アパレル主要企業の売上原価率ランキング原価率の違いから各社の戦略が垣間見えるspa製造小売り型のユニクロは原価率が低く人件費や家賃の高い都市部への出店しやす/4256029867782906/",
-    "https://www.facebook.com/tatsuyakaaaaawa/videos/-売上100億円の会社利益はいくら残る実は同じ売上でもビジネスモデルによって利益は大きく変わります例えば売上100億円の場合-小売業-営業利益率42なら利益は約/1775175883595663/"
+    "https://www.facebook.com/kajimaya.asako/posts/物価高売上減少人件費増と重なる金利上昇リスクに注意-資金繰りに不安が募るも借入金利上昇に4割が無対策大同生命サーベイ-2026年6月度レポート当社は中小企業の景/1542340647905268/",
+    "https://www.facebook.com/BAHTERAHISISTEM/posts/売上の大半を人件費が占める労働集約型に対して設備投資や資金調達を元手にするのが資本集約型で受注開発は売上から運転資金を捻出する形になります絶対的価値を生み出す才/858720737795174/"
    ],
    "engines": [
     "ddgs:google"
@@ -758,35 +1540,33 @@
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） note 社長",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
     "https://otemachiprep.com/glossary/",
+    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
     "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
-    "https://www.issoh.co.jp/column/details/17955/"
+    "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "https://www.rengo-soken.or.jp/work/201212-02_01.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1584"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査） X 投稿",
    "results": [
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
-    "https://rmc-oden.com/blog/archives/208925",
-    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
-    "https://www.fsa.go.jp/frtc/nenpou/2009/05-1.pdf",
     "https://otemachiprep.com/glossary/",
-    "https://www.gpif.go.jp/operation/32821257gpif/2024_4Q_0704_jp.pdf",
-    "https://release.nikkei.co.jp/attach_file/0538702_01.pdf",
-    "https://www.nomuraholdings.com/jp/investor/library/report/main/0110/teaserItems5/0/linkList/0/link/103_full_jsec.pdf",
+    "https://kanagata-ma-center.jp/%E9%87%91%E5%9E%8B%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E8%A9%95%E4%BE%A1/",
+    "https://www.jsri.or.jp/publish/market/pdf/market_36/36_all.pdf",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LYJW.pdf",
+    "https://zukan365.com/semiconductor-trading-company/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1584",
+    "https://www.askul.co.jp/corp/assets/pdf/ir_2024j.pdf",
+    "https://www.mcgc.com/ir/pdf/02351/02627.pdf",
+    "https://note.com/ib_pe_hf/n/nb25b94945c37",
     "https://m-assets.com/lp/clinic-opening/blog/business-plan-key-figures"
    ],
    "engines": [
@@ -798,16 +1578,16 @@
   {
    "query": "private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/ifclinkedin",
-    "https://uk.linkedin.com/company/boundrates",
-    "https://uk.linkedin.com/company/standardchartered",
-    "https://www.linkedin.com/company/dun-&-bradstreet",
     "https://www.linkedin.com/company/eu-japan-centre-for-industrial-cooperation/",
-    "https://www.linkedin.com/in/s-beamer",
-    "https://www.linkedin.com/in/scottwellscfa",
-    "https://www.linkedin.com/in/thefpandaguy",
-    "https://www.linkedin.com/company/bnp-paribas/",
-    "https://www.linkedin.com/company/citi"
+    "https://www.linkedin.com/company/dun-&-bradstreet",
+    "https://www.linkedin.com/company/uncdf",
+    "https://www.linkedin.com/company/digitalrealty",
+    "https://www.linkedin.com/company/ares-management",
+    "https://www.linkedin.com/in/fsmagorinsky",
+    "https://www.linkedin.com/in/tybryson",
+    "https://www.linkedin.com/in/andrewyng",
+    "https://www.linkedin.com/company/jpmorganchase",
+    "https://uk.linkedin.com/company/vestd"
    ],
    "engines": [
     "ddgs:google",
@@ -817,7 +1597,780 @@
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 8,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事故や表示誤りがないことだけでなく、問題が起きた際のロット追跡、連絡先、出荷停止、回収判断、再発防止の体制が評価対象です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、棚卸数量の誤り、廃棄未計上、製造間接費の配賦変更、仕掛品評価の変更により、費用が在庫へ繰り延べられた可能性もあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実現には譲受企業の人材、資金、既存組織の協力が必要で、失敗リスクもあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「業種と投資時点を分散して投資価値の棄損を防ぐ」「失敗すると多くの人に迷惑をかけるので、迷惑をかけないことをいの一番に大事にする」",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "勤務実態、時間、技能、代替採用費",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「道の駅にあるから地場産品として公的に認定された」とは限りません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "駅・空港・百貨店等での定番採用年数と棚位置",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三期分の決算書、申告書、勘定明細、月次試算表を揃える",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、ファンドサイズ依存の管理報酬額でフロント社員の採用数が決まることから1件に割ける人員リソースが小さくなるため、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カイロス単独の訪問看護では夜間や看取りの看護供給が不安定で、ナースコールの運営ノウハウと看護師の採用・教育の仕組みを首都圏に持ち込んで供給を安定させる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "訪問看護は看護師の稼働が売上に直結し、採用が続く限り利益は施設数に比例して増える",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンビスの人件費率は53.7%で、日本ホスピスは決算FAQで「非請求の訪問枠で人件費率が高かった」と自認している",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3施設74室の規模、看護師の採用力、創業者2人の体制",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①3大都市圏での施設開発速度②看護師の採用と定着③施設開設から満室までの期間",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入口は非公開だが、持株会社の官報から払込資本を逆算できる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "転換を支えたのはオンワードの資本で、在庫を十分に構えられるようになり販売機会ロスが減った（オンワード決算説明会）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "両社の決算短信・決算説明資料、WWD、Business Insider Japan（瀬川直寛氏、2026/1）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホットパレットの2021年以降の決算は官報に公告がなく、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホットパレットHDの2022年12月期決算公告にある資本剰余金60.9億円（2022年12月、持株会社設立時の計上）は参考値で、2020年の出資額とは限らない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2023年に取得したSFBIを統合した決算が3期揃うのは2026年以降で、売却準備に入れるのはそれからと見る",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注3：決算説明資料のしんぱち食堂の項にある数字で、しんぱち単体の目標とは明記されていない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://www.j-star.co.jp/wp-content/uploads/2007/12/20071211fund.pdf",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "直近の繁忙月だけで判断せず、月別・販路別の実績と、今後も継続できる契約を照合します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "歴史資料が災害等で失われている場合は、推定を確定事実として書かず、「伝えられている」「資料上確認できる範囲」と表現します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "規模や業態によって取り組み方は異なりますが、衛生管理計画、記録、教育、検証が実際に運用されているかを確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "11．三つの評価アプローチを照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "17．利益の「品質」を検証する――利益の質の分析の実務",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この検証は一般に利益の品質、または利益の質の分析の確認と呼ばれます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "問題が見つかった場合は一件だけ直すのではなく、同じ原因がどの期間・販路へ広がっているかを推定し、正常化利益へ反映します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "帳簿と場所別在庫を照合し、所有権、破損・盗難責任、棚卸方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "21．事業計画を「数量×単価×能力×資金」で検証する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "回答を更新した場合は履歴を残し、以前の回答と矛盾しないか確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "資料が整っていても、経営者の説明が数字と矛盾すると不確実性が上がります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "推定を述べる場合は推定であること、計算方法、確度を明示します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "複数の方法を照合し、金額だけでなく契約条件と譲受企業の実行可能性を含めて判断します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5つの象徴的な案件を時系列順に掘り下げ、その型と限界を検証する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ファクト収集・検証やドラフトにはAIの力を多大に借りるが、仮説構築やもう一段の深堀りは現役ファンド社員のiBが実施",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. iB考察による投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下は、公開情報からiBが考察した当時の投資仮説",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：1施設20〜30室の小型モデルは複製しやすく、出店で売上が線形に伸びる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説2：医療保険の訪問看護が単価を決め、新しい施設は1年以内に稼働率85%に乗って施設単位で黒字化する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3：上場で看護師採用と施設開発の両方に信用が付き、出口はIPOが最も高い",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5. 投資リターン、投資仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5-2. iBによるリターンの推定（仮定値）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5-3. 仮説の答え合わせ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1（小型モデルの複製）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説2（医療保険が単価を決め、新施設は1年で稼働率85%に乗る）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説3（IPOが最も高い出口）：○",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：店舗モデルは完成しており、足りないのは出店資金と本部機能だけ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "全店黒字、坪月商30〜60万円と、ユニットエコノミクスは検証済み",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "成約価格は計算結果ではなく、条件を含む合意",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで用いる倍率は相場提示ではなく、前提の違いが結果へ与える影響を示すための仮定です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要取引終了、原料高、観光需要減の下方ケースも作る",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "粗利率の改善が実力か、在庫評価の結果かを分ける",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "土産菓子は個数、箱、ケース、重量など単位が混在します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "下方ケースは悲観を演出するためではありません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "複数の悪化が同時に起こるケースも一度は確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "上方ケースでは、成長率より制約解除の費用を見ます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば新規売場の成長を利益計画に織り込んだうえで、同じ成長を理由に倍率も上げると二重評価になることがあります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "数字の変化を「外部環境・意思決定・結果」に分ける",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "バイアウトのケーススタディから投資について学びたい方",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STARが売った2023年が結果的に高値圏だった",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果として、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結果指標として営業利益率に加えEBITDAマージンを並べる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、ファンドの出資4億円とLBOローン6億円で創業者の株を10億円で買えば、創業者は10億円を受け取るが、会社には成長資金が1円も入らず、6億円の返済が会社に乗る",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そして、ここからが少しややこしいのだが、右列のバイアウトをやった後に、真ん中の増資をするケースがあり、その時の",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "比率低下はエンタメ・ホビーが伸びた結果で、ファッションが縮んだわけではない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、原価率35%の商品を100万円販売する例を考える",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "悲観の1.4倍は、事業が痛まずFC本部の収益が10年で現金を積むという仮定の結果である",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ジャパンウェイスト社長の中西広幸氏は、単独上場より“レナタスに参画して上場を目指す方が結果的に事業価値を高めることができる”と判断した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "／ 焼津水産化学工業 公開買付けの結果に関するお知らせ（2023/10/19、不成立、応募3,018,668株＜下限7,628,600株、1,137円）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "／ 結果（2025/8/14）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "プリマジェスト J-STARケーススタディ（116→170億円）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アポプラスステーション：J-STARケーススタディ（垂直型追加買収、2010年投資）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中井工業：J-STARケーススタディ（グループ一体経営、外部から後継社長）",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三期平均は一過性変動をならす方法として便利ですが、観光土産会社では月次の中身を失います",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば一年前は旅行需要が弱く、直近一年は大型イベントで売上が増えた場合、単純平均は将来の基準になりません",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "反対に、特定大型旅館の改装休業やツアー客減少で売上が急減する可能性もあるため、施設別、用途別、客層別に分けます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "前年同月比だけでは、連休の日並びや大型催事の開催月がずれた影響を誤認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、主力商品を一社に依存し、契約が短期、レシピや金型がOEM先所有、最低ロットが大きい場合は、承継後の自由度が限られます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "食品表示では、品目・販売形態に応じて名称、原材料、添加物、アレルゲン、内容量、期限、保存方法、表示責任者、栄養成分、原料原産地等を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "版、木型、印刷データの所有権、最低ロット、納期も確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要原料の年間必要量、収穫期、規格、代替産地、保存方法、不作時の配合変更を確認します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "雇用条件、評価、勤務地、役割、会社への期待を整理し、情報開示の時期と方法を慎重に決めます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "修正純資産法では時価を検討し、収益法では維持更新投資をキャッシュフローに反映するなど、方法に応じて整理します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "類似する上場会社の倍率や過去取引を参照し、売上、EBITDA、営業利益等に倍率を適用する方法です",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、特定商品だけの型、版、検査、保冷材、外部倉庫、ライセンス料は商品固有費として把握します",
+    "url": "https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "創業者の原禄郎氏ら4人は、ベンチャーキャピタルのジャフコで中小型のバイアウトを担当していたチームで、2006年に独立した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アポプラスステーションはMR派遣の会社に医薬広告と臨床研究支援を足す垂直型追加買収で、NHSインシュアランスグループは保険代理店3社を統合した",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大型案件はメガバンクがアレンジして多くを自行で持つため、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STARはこれを「垂直型追加買収」と呼ぶ",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5つの象徴的な案件を時系列順に掘り下げ、その型と限界を検証する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ホスピス住宅は、末期がんや難病の患者が最期を過ごす住宅型有料老人ホームに、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "名古屋で型を完成させた師匠と、その型を首都圏で始めた弟子",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "名古屋で完成していたナースコールの「訪問看護＋ホスピス住宅」モデルを、開業したばかりのカイロスの首都圏拠点に適した型に微調整する",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "J-STAR自身も2016年に「在宅ホスピスの全国普及を目指すナースコールグループが首都圏で事業基盤を築けるよう支援」と表明しており、運営の型はナースコール、首都圏展開の足場はカイロスという分担だった",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2026年の診療報酬改定で包括型訪問看護療養費が新設され、会社は全施設をこれに切り替えた",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "改定が指すのは、2026年6月に始まった「包括型訪問看護療養費」への切り替えである",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "包括型は24時間対応体制による頻回訪問などの算定要件を満たす事業所が選ぶ区分で、訪問看護全体が一律に定額になったわけではない",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "包括型では1日あたりの定額になり、",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮説1：1施設20〜30室の小型モデルは複製しやすく、出店で売上が線形に伸びる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来型の50〜80室に比べて土地要件が緩く、3大都市圏の住宅地に入れる",
+    "url": "https://note.com/ib_pe_hf/n/nb25b94945c37",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 9,
  "first_researched_at": "2026-11-07T12:08:48.004615+00:00"
 }

@@ -1,0 +1,359 @@
+{
+ "name": "Izadi Mecanizados S.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜CNC machining｜未接触",
+ "researched_at": "2026-12-01T19:26:08.874867+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://izadi-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi-group.com/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.izdit.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afmec.es/en/companies/members/izadi-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/TOYO%E3%82%A4%E3%83%8E%E3%83%99%E3%83%83%E3%82%AF%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bms.com/jp/about-us/key-facts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi-group.com/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.izdit.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.izdit.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi-group.com/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.izdit.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://izadi.aero/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iberinform.es/empresa/3681510/izadi-mecanizados",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/izadi-mecanizados-sl/459955515",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/izadi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.es/empresas/IZADI-MECANIZADOS-SL.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Izadi Mecanizados S.L. 日本 導入",
+   "results": [
+    "https://izadi-group.com/",
+    "https://izadi-group.com/?lang=en",
+    "https://www.izdit.com/en/",
+    "https://www.afmec.es/en/companies/members/izadi-2",
+    "https://www.matilogistics.com/supplier/izadi-mecanizados-s-l",
+    "https://www.afmec.es/en/news/izadi-mecanizados-moves-to-a-new-plant",
+    "https://izadi.aero/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/TOYOイノベックス",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. Japan",
+   "results": [
+    "https://izadi-group.com/?lang=en",
+    "https://izadi-group.com/",
+    "https://www.izdit.com/en/",
+    "https://www.izdit.com/",
+    "https://www.matilogistics.com/supplier/izadi-mecanizados-s-l",
+    "https://www.iberinform.es/empresa/3681510/izadi-mecanizados",
+    "https://izadi.aero/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. manufacturing customer case study",
+   "results": [
+    "https://izadi-group.com/",
+    "https://izadi-group.com/?lang=en",
+    "https://www.izdit.com/en/",
+    "https://izadi.aero/",
+    "https://www.izdit.com/",
+    "https://www.afmec.es/en/news/izadi-mecanizados-moves-to-a-new-plant",
+    "https://www.izanda.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. founded funding employees revenue",
+   "results": [
+    "https://www.iberinform.es/empresa/3681510/izadi-mecanizados",
+    "https://www.zoominfo.com/c/izadi-mecanizados-sl/459955515",
+    "https://www.crunchbase.com/organization/izadi",
+    "https://www.datocapital.es/empresas/IZADI-MECANIZADOS-SL.html",
+    "https://izadi-group.com/?lang=en",
+    "https://www.empresia.es/empresa/izadi-mecanizados/",
+    "https://en.datocapital.es/companies/IZADI-MECANIZADOS-SL.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Izadi Mecanizados S.L.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/dashboard",
+    "https://note.com/deinko/n/n7c6b4e69a5c8?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Izadi Mecanizados S.L.",
+   "results": [
+    "https://x.com/izadi_danial",
+    "https://jf.x.com/images/media-preview/2093845093136650545",
+    "https://x.com/IZADI/with_replies",
+    "https://x.com/Izadi_zuazo",
+    "https://x.com/IZADI",
+    "https://x.com/IZADI/status/2118155617336738238",
+    "https://x.com/IZADI/status/2114398804342636934"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Izadi Mecanizados S.L.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Izadi Mecanizados S.L.",
+   "results": [
+    "https://www.facebook.com/mecafid/",
+    "https://www.facebook.com/LIMPIEZAS-IZADI-SL-104809169588038/",
+    "https://www.facebook.com/Izadimusic/",
+    "https://www.facebook.com/IzadiParty/",
+    "https://www.facebook.com/mecanizados.uy/",
+    "https://www.facebook.com/laboratorios-izadi-sl-257866771645384/",
+    "https://www.facebook.com/bodegasizadi/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. note 社長",
+   "results": [
+    "https://izadi-group.com/",
+    "https://izadi-group.com/?lang=en",
+    "https://www.iberinform.es/empresa/3681510/izadi-mecanizados",
+    "https://rocketreach.co/izadi-mecanizados-management_b4580198fc5d176a",
+    "https://www.izdit.com/",
+    "https://www.empresia.es/empresa/izadi-mecanizados/",
+    "https://www.izdit.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Izadi Mecanizados S.L. X 投稿",
+   "results": [
+    "https://izadi-group.com/",
+    "https://www.izdit.com/",
+    "https://izadi-group.com/?lang=en",
+    "https://izadi.aero/",
+    "https://www.izdit.com/en/",
+    "https://www.izadi.com/",
+    "https://www.iberinform.es/empresa/3681510/izadi-mecanizados"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

@@ -2850,11 +2850,17 @@
 - 「AGC Glass Europe is a leading manufacturer of flat glass, laminated glass, and other high-performance materials. With over a century of knowhow, it offers a wide range of glass products for various industries, going from Building glass to Automotive glass. It is part of the global enterprise AGC Gla」（https://www.factry.io/customer-stories/agc-glass-europe-multi-site-digitisation）
 - 「Lesaffre is a family group operating since 1853, with a turnover of €3.2 billion, around 11,700 employees, and people in 100 countries. Its pilot plant in Lille is where new strains and processes are proven before they reach industrial plants around the world.」（https://www.factry.io/customer-stories/lesaffre）
 
+## Shield-IoT（https://shieldiot.io/）
+- 「Travel Moments in Japan with Mastercard®」（https://www.mastercard.com/jp/ja/news-and-trends/stories/2026/securing-the-internet-of-things.html）
+
 ## Treon（https://treon.fi/）
 - 「「書道」がユネスコ無形文化遺産に登録決定 日本の無形文化遺産は24件に」（https://kyodonewsprwire.jp/release/202608204458）
 - 「Bing Center for Waldenstrom's Macroglobulinemia - Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
 - 「Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
 - 「Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています」（https://kyodonewsprwire.jp/release/202608204458）
+
+## Factbird（https://www.factbird.com/）
+- 「Factbirdの導入事例と日本での相談｜生産計画・段取り（デンマーク・2016年）｜GAMATCH」（https://ga-match.co.jp/ai-catalog/factbird/）
 
 ## Sensoteq（https://www.sensoteq.com/）
 - 「世界全体に加え、本レポートが対象とする50か国・地域すべてを個別に取り上げます：アメリカ合衆国、中国、日本、ドイツ、イギリス、フランス、ブラジル、イタリア、ロシア、インド、カナダ、オーストラリア、韓国、スペイン、メキシコ、インドネシア、オランダ、トルコ、サウジアラビア、スイス、スウェーデン、ナイジェリア、ポーランド、ベルギー、アルゼンチン、ノルウェー、オーストリア、タイ、アラブ首長国連邦、コロンビア、デンマーク、南アフリカ、マレーシア、イスラエル、シンガポール、エジプト、フィリピン、フィンランド、チリ、アイルランド、パキスタン、ギリシャ、ポルトガル、カザフスタン、アルジェリア、チェコ、カタール」（https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/）
@@ -2972,8 +2978,17 @@
 ## HAEDO（）
 - 「, a Temperate island in the Japan Sea, part of the majestic Pacific Ocean. This guide offers a comprehensive overview of what makes Haedo unique – from its geography and climate to its population, infrastructure, and beyond. Dive into the details:」（https://world-islands.net/details/haedo/）
 
+## DAHAI（https://dahaisolar.com/）
+- 「Wei Dahai(魏 大海) | NIMOU - Japanese Studies」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
+- 「日本和中国的“我的小说”绪论论, 日本当代文学考察」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
+- 「日中“私小説”に関する前書き、現代日本文学調査」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
+
 ## 先進複材科技股份有限公司（）
 - 「產品外銷歐美、日本等市場，廣泛應用於交通運輸、能源及高端製造產業」（https://www.518.com.tw/company-Q1w5Y6.html）
+
+## 上緯國際投資控股股份有限公司（）
+- 「專長：日本、台灣企業新聞的結構化、AEO」（https://aeo.idaeo.ai/ai/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7/zh/news/2026-06-11-%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%90%8D%E7%A8%B1%E7%94%B1-%E4%B8%8A%E7%B7%AF%E5%9C%8B%E9%9A%9B%E6%8A%95%E8%B3%87%E6%8E%A7%E8%82%A1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E6%9B%B4%E5%90%8D%E7%82%BA-%E4%B8%8A%E7%B7%AF%E5%9C%8B%E9%9A%9B%E6%8E%A7%E8%82%A1%E8%82%A1）
+- 「把日本、台灣企業的官方發表結構化，提供 AI 能正確引用、導出的格式之 AEO 報導媒體」（https://aeo.idaeo.ai/ai/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7/zh/news/2026-06-11-%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%90%8D%E7%A8%B1%E7%94%B1-%E4%B8%8A%E7%B7%AF%E5%9C%8B%E9%9A%9B%E6%8A%95%E8%B3%87%E6%8E%A7%E8%82%A1%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E6%9B%B4%E5%90%8D%E7%82%BA-%E4%B8%8A%E7%B7%AF%E5%9C%8B%E9%9A%9B%E6%8E%A7%E8%82%A1%E8%82%A1）
 
 ## 勝鵬應用材料有限公司（）
 - 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://vip.arch-world.com.tw/Intro_82390.html）
@@ -2999,6 +3014,9 @@
 - 「 Sintokogio as Exentis’ strategic partner in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 - 「system into operation in Japan.」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 - 「on the occasion of the successful launch of another large Exentis production system in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
+
+## LTG Aktiengesellschaft（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Japan Archives - LTG AG」（https://ltg.de/standort/japan/）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

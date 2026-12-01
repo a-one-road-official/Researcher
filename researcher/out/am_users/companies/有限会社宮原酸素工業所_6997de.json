@@ -1,0 +1,342 @@
+{
+ "name": "有限会社宮原酸素工業所",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T19:25:19.659900+00:00",
+ "official_url": "http://www.mo2.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "長野県埴科郡坂城町上五明1310 2F",
+    "url": "https://www.mo2.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "： 本社 〒389-0606 長野県埴科郡坂城町大字上五明1310 2F TEL/0268-82-3020　　FAX/0268-82-3021 Mail：honsha@mo2.co.jp 村上工場 〒389-0606 長野県埴科郡坂城町大字上五明1310 TEL/0268-82-3582　　FAX/0268-82-4959 Mail:murakami@mo2.co.jp 坂城インター工場 〒389-0602 長野県埴科郡坂城町大字中之条1450-1 TEL/0268-81-7085　　FAX/0268-75-2303 Mail:nakanojou@mo2.co.jp",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "長野県埴科郡坂城町上五明1310 2F",
+    "url": "https://www.mo2.co.jp/performance/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "： 代表取締役社長　宮原誠",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "： 30名",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "国産初のカム式自動盤を開発した旧（株）ミヤノ鉄工（現シチズンマシナリー）さん、いち早く合成樹脂の加工機械を開発しアメリカへの輸出を開始した日精樹脂工業（株）さん、半導体シリコンの特殊加工機械の試作に成功した不二越機械工業（株）（松代町）さんなど、日本を代表する工作機械メーカーが、このころを草創期としており、坂城町にはフロンティアスピリットが漲っていました",
+    "url": "https://www.mo2.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "国産初のカム式自動盤を開発した旧（株）ミヤノ鉄工（現シチズンマシナリー）さん、いち早く合成樹脂の加工機械を開発しアメリカへの輸出を開始した日精樹脂工業（株）さん、半導体シリコンの特殊加工機械の試作に成功した不二越機械工業（株）（松代町）さんなど、日本を代表する工作機械メーカーが、このころを草創期としており、坂城町にはフロンティアスピリットが漲っていました",
+    "url": "https://www.mo2.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社宮原酸素工業所は、製造ラインの基礎フレームを受注生産する",
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "国産初のカム式自動盤を開発した旧（株）ミヤノ鉄工（現シチズンマシナリー）さん、いち早く合成樹脂の加工機械を開発しアメリカへの輸出を開始した日精樹脂工業（株）さん、半導体シリコンの特殊加工機械の試作に成功した不二越機械工業（株）（松代町）さんなど、日本を代表する工作機械メーカーが、このころを草創期としており、坂城町にはフロンティアスピリットが漲っていました",
+    "url": "https://www.mo2.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Mail:murakami@mo2.co.jp",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Mail：honsha@mo2.co.jp",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail:murakami@mo2.co.jp",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail:nakanojou@mo2.co.jp",
+    "url": "https://www.mo2.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "その加工装置や設備には、製品以上に高い精度と堅中さが要求",
+    "url": "https://www.mo2.co.jp/wrdprs/wp-content/themes/miyahara/common/image/company/image_index_01.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "宮原酸素工業所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "全長7ｍまでの各種形状の製品加工を行うことができます",
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "宮原酸素工業所 — 宮原酸素工業所 長野県坂城町の企業PR映像 - YouTube",
+    "url": "https://www.mo2.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "宮原酸素工業所の製品・サービス一覧｜イプロスものづくり — Feb 15, 2023 · 宮原酸素工業所 の製品・サービス一覧です。 信州製造業の精度を支える宮原酸素工業所の工作機械フレーム 有限会社宮原酸素工業所は、加工装置や設備に高い精度が要求される 工作機械の基礎フレームを受注生産する会社です。",
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 宮原酸素工業所 — 本社：長野県埴科郡坂城町上五明1310 2F",
+    "url": "https://www.mo2.co.jp/inquiry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mo2.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/performance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mo2.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mo2.co.jp/wrdprs/wp-content/themes/miyahara/common/image/company/image_index_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2060803/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miyabara-sanso.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiojiri.miyabara-sanso.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "宮原酸素工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mo2.co.jp/",
+    "https://mono.ipros.com/company/detail/2060803/category/",
+    "https://miyabara-sanso.jp/",
+    "https://shiojiri.miyabara-sanso.jp/",
+    "https://miyabara-sanso.jp/welding/",
+    "https://pr.mono.ipros.com/miyabara-sanso/product/category/",
+    "https://mono.ipros.com/company/detail/2069478/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "宮原酸素工業所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "宮原酸素工業所 お問い合わせ メール",
+   "results": [
+    "https://www.mo2.co.jp/",
+    "https://www.mo2.co.jp/inquiry/",
+    "https://shiojiri.miyabara-sanso.jp/contact",
+    "https://miyabara-sanso.jp/inquiry/",
+    "https://shiojiri.miyabara-sanso.jp/",
+    "https://www.big-advance.site/c/129/1239",
+    "https://miyabara-sanso.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 宮原酸素工業所",
+   "results": [
+    "https://note.com/maxdrone/all",
+    "https://note.com/sanyo_industry/n/ncf962e2b94f4",
+    "https://note.com/nigayaka/n/nfee4f8b8d917",
+    "https://tales.note.com/alert_orca1489/w4yg3vwym872a",
+    "https://note.com/maxdrone/n/n6111fe319df6",
+    "https://note.com/hidekichy/n/nf82115dac87b",
+    "https://note.com/draft_candidate/n/na78d4c8c0b62"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 宮原酸素工業所",
+   "results": [
+    "https://x.com/miyabara_sanso/status/2125052653319397421",
+    "https://x.com/miyabara_sanso",
+    "https://x.com/miyabara_sanso/reposts",
+    "https://x.com/miyabara_sanso/status/2122139406954033635",
+    "https://x.com/miyabara_sanso/status/2072569361869820407",
+    "https://x.com/miyabara_sanso/status/2126178658692002250",
+    "https://x.com/miyabara_sanso/status/2028621657523515575"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 宮原酸素工業所",
+   "results": [
+    "https://jp.linkedin.com/in/旭精密工業　株式会社-宮原俊治-11795574",
+    "https://jp.linkedin.com/in/正樹-宮原-b9124718b",
+    "https://www.linkedin.com/in/kazumiyahara/ja",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://admincenter.linkedin.com/",
+    "https://www.linkedin.com/pub/dir/香織/宮原",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 宮原酸素工業所",
+   "results": [
+    "https://www.facebook.com/miyabarasanso/",
+    "https://www.facebook.com/宮原酸素-273832879394349/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/宮原酸素株式会社-675717392447526/",
+    "https://www.facebook.com/miyabaraco2/",
+    "https://www.facebook.com/p/株式会社-宮原自動車工業所-100069152305099/",
+    "https://www.facebook.com/reel/1373032956859265/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "宮原酸素工業所 note 社長",
+   "results": [
+    "https://www.mo2.co.jp/",
+    "https://www.mo2.co.jp/about/",
+    "https://miyabara-sanso.jp/newsrelease/post4630.html",
+    "https://miyabara-sanso.jp/newsrelease/post4804.html",
+    "https://shiojiri.miyabara-sanso.jp/profile",
+    "https://shiojiri.miyabara-sanso.jp/",
+    "https://higashishinshu-ngic.com/plaza/detail.php?b=b20140&id=293"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "宮原酸素工業所 X 投稿",
+   "results": [
+    "https://www.mo2.co.jp/",
+    "https://www.mo2.co.jp/performance/",
+    "https://x.com/miyabara_sanso/reposts",
+    "https://x.com/miyabara_sanso",
+    "https://miyabara-sanso.jp/",
+    "https://shiojiri.miyabara-sanso.jp/",
+    "https://miyabara-sanso.jp/industry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部3頁・検索9回）"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "name": "吉沢製作所 吉沢製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:45:09.970590+00:00",
+ "official_url": "http://www.yoshizawaneji.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "吉沢勇二",
+    "url": "https://www.yoshizawaneji.com/about-us/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "１本から試作を請け負っておりますので、お見積りをご相談ください",
+    "url": "https://www.yoshizawaneji.com/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "大手半導体装置メーカー向けに納品して20数年の実績があります",
+    "url": "https://www.yoshizawaneji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体やＦＰＤ、太陽電池などの製造過程で必要な",
+    "url": "https://www.yoshizawaneji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "大手半導体装置メーカー向けに納品して二十数年の実績があります",
+    "url": "https://www.yoshizawaneji.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体やＦＰＤ、太陽電池などの製造過程で必要な真空機器でのガス抜きに使われています",
+    "url": "https://www.yoshizawaneji.com/aboutneji/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "吉沢製作所 Yoshizawa Manufacturing CO., LTD. - Facebook Dec 17, 2020 · 吉沢製作所 Yoshizawa Manufacturing CO., LTD. 13 likes. 金属加工の専門会社。 Milling shop for Metal piece parts.",
+    "url": "https://www.facebook.com/YoshizawaManufacturingCoLtd/",
+    "pass": 3
+   },
+   {
+    "quote": "吉沢工業株式会社 | Kurobe-shi Toyama - FacebookFacebook - log in or sign up吉沢製作所 Yoshizawa Manufacturing CO., LTD. - Facebook吉沢製作所 Yoshizawa Manufacturing CO., LTD. - Facebook吉沢製作所 Yoshizawa - シチズンマシナリー社L20導入。LFV(低周波振...貴和製作所 | Taito-ku Tokyo - Facebook Jan 8, 2025 · 皆様こんにちは、吉沢工業の吉澤浩司です。 6月に... よりCO₂排出量削減の取り組みを積極的に取り組みた いお客様からの依頼で、バイオマス度80％の認証を 取得しました！ Connect with friends and the world around you on Face",
+    "url": "https://www.facebook.com/yoshizawakogyo/",
+    "pass": 3
+   },
+   {
+    "quote": "吉沢製作所 Yoshizawa Manufacturing CO., LTD. - Facebook Aug 11, 2020 · Oct 14, 2019 台風19号により被害にあわれたかたにお見舞い申し上 げます。 当社は被害なく通常稼動しております。 吉沢製作所 Yoshizawa Manufacturing",
+    "url": "https://www.facebook.com/YoshizawaManufacturingCoLtd/posts/221845462598785/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yoshizawaneji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshizawaneji.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshizawaneji.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshizawaneji.com/aboutneji/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://yszm.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yazawa-ss.co.jp/production/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://yoshizawa-seisakusyo.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yszm.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshizawaseisakusyo.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/YoshizawaManufacturingCoLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yoshizawakogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/YoshizawaManufacturingCoLtd/posts/221845462598785/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉沢製作所 吉沢製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://yszm.co.jp/",
+    "https://yazawa-ss.co.jp/production/index.html",
+    "http://yoshizawa-seisakusyo.co.jp/",
+    "http://yoshizawa-seisakusyo.co.jp/product.html",
+    "https://www.yoshizawaseisakusyo.com/",
+    "http://www.yoshizawa-m.co.jp/publics/index/20/",
+    "http://www.yoshizawa-m.co.jp/publics/index/18/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉沢製作所 吉沢製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "吉沢製作所 吉沢製作所 お問い合わせ メール",
+   "results": [
+    "https://www.yoshizawaneji.com/contact-us/",
+    "https://yszm.co.jp/inquiry/",
+    "https://www.yoshizawaseisakusyo.com/お問い合わせ/",
+    "https://ja.nc-net.or.jp/company/89130/inquiry/",
+    "https://yszm.co.jp/",
+    "https://www.tanizawa.co.jp/contact/mail/",
+    "https://www.big-advance.site/c/127/1712/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吉沢製作所 吉沢製作所",
+   "results": [
+    "https://note.com/catchips",
+    "https://note.com/catchips/n/nf36db500f691",
+    "https://note.com/da_temp",
+    "https://note.com/kyoshizawa_tax",
+    "https://note.com/meikan_db/n/nf6b7136237cd",
+    "https://tales.note.com/",
+    "https://note.com/kiyoshi_unko/n/n3d2b6252ffc7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吉沢製作所 吉沢製作所",
+   "results": [
+    "https://x.com/netatank",
+    "https://x.com/ryo_ym21",
+    "https://x.com/TYBAyosizawa",
+    "https://x.com/ryo_staff",
+    "https://x.com/mitsumasamune",
+    "https://x.com/ryo_staff/status/2078697975392702638",
+    "https://x.com/KodaiYKstudio"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吉沢製作所 吉沢製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 吉沢製作所 吉沢製作所",
+   "results": [
+    "https://www.facebook.com/YoshizawaManufacturingCoLtd/",
+    "https://www.facebook.com/yoshizawakogyo/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/YoshizawaManufacturingCoLtd/posts/221845462598785/",
+    "https://www.facebook.com/YoshizawaManufacturingCoLtd/photos/シチズンマシナリー社l20導入lfv低周波振動切削を搭載φ25mmまで対応/2133306780066012/",
+    "https://www.facebook.com/YoshizawaManufacturingCoLtd/posts/3842998275763512/",
+    "https://www.facebook.com/kiwaseisakujo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉沢製作所 吉沢製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "吉沢製作所 吉沢製作所 X 投稿",
+   "results": [
+    "https://yszm.co.jp/",
+    "https://yszm.co.jp/news/",
+    "https://x.com/ryo_staff/status/2068522648041304251",
+    "https://x.com/yoshizawasann_",
+    "https://search.yahoo.co.jp/realtime/search/吉沢/",
+    "https://www.yoshizawaseisakusyo.com/",
+    "http://yoshizawa-seisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

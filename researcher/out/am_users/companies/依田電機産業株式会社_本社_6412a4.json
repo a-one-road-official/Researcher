@@ -1,0 +1,335 @@
+{
+ "name": "依田電機産業株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T19:17:33.187956+00:00",
+ "official_url": "https://www.yodadenki.net",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "依田 修",
+    "url": "https://www.yodadenki.net/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒384-0414 長野県佐久市下越169-1",
+    "url": "https://www.yodadenki.net/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒384-0414 長野県佐久市下越169-1",
+    "url": "https://www.yodadenki.net/access/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業年度",
+    "value": "毎年10月1日から翌年9月30日まで",
+    "url": "https://www.yodadenki.net/company/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "電源トランス各種、リード線トランス、SW用トランス各種、変成器、カレントトランス（変流器）、直流安定化電源、コイル各種、大型トランス",
+    "url": "https://www.yodadenki.net/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の数ではなく、一つひとつの用途に向き合うこと",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品を、ご指定の場所へお届けします",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の長寿命化を通じ、環境への負荷を抑えるものづくりに取り組んでいます",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量・多品種に向き合う、",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・補修・研究開発など、小ロットのご相談にも柔軟に対応します",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や補修用途など、1個単位からご相談いただけます",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "回路の多いリード線タイプの少量生産を得意としています",
+    "url": "https://www.yodadenki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は「梱包 × AI」をテーマに、バイブコーディングを活用した簡易的な梱包支援ソフトを試作しました",
+    "url": "https://www.yodadenki.net/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yodadenki.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yodadenki.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yodadenki.net/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yodadenki.net/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2027300/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yodapla.co.jp/make/cost.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027300/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/9113/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027300/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.goot.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "依田電機産業 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.yodadenki.net/",
+    "https://mono.ipros.com/company/detail/2027300/catalog/",
+    "https://www.yodapla.co.jp/make/cost.php",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://metoree.com/categories/422/9113/",
+    "https://eht.co.jp/small-lot/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.dne.co.jp/technology/odm/trial/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://mono.ipros.com/company/detail/2027300/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "依田電機産業 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2027300/",
+    "https://www.yodadenki.net/company/",
+    "https://metoree.com/companies/9113/",
+    "https://compalyze.co.jp/company/1100001007900",
+    "https://www.inaba.co.jp/corporate/corpdata/",
+    "https://www.buffett-code.com/company/6v5jf1c9q2/",
+    "https://mono.ipros.com/company/detail/2027300/catalog/",
+    "https://baseconnect.in/companies/79c846c7-d031-41e9-8434-b6b2a4a4ed2d",
+    "https://www.nihondenkisangyo.jp/company/",
+    "https://mono.ipros.com/product/detail/2000081026/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "依田電機産業 本社 お問い合わせ メール",
+   "results": [
+    "https://www.yodadenki.net/privacy/",
+    "https://mono.ipros.com/company/detail/2027300/",
+    "https://www.goot.jp/contact",
+    "https://compalyze.co.jp/company/1100001007900",
+    "https://www.inaba.co.jp/contact/",
+    "https://www.nihondenkisangyo.jp/contact",
+    "https://www.yawatadenki.co.jp/inquiry.php",
+    "https://www.yodadenki.net/consultation/",
+    "https://ornament-yoda.co.jp/smarts/index/5/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 依田電機産業 本社",
+   "results": [
+    "https://note.com/chiikishinbun/n/n12577afcf6c5",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/maskedanl/n/n29301376c4a1",
+    "https://note.com/_____noma/n/n8392a3c7b8c0",
+    "https://note.com/game_archeology/n/n74c46247c091",
+    "https://note.com/biz_leaders/n/nd907019e8db3",
+    "https://note.com/clipcorporation/n/na522faa48a5e",
+    "https://note.com/cogito1961/n/n871615003917",
+    "https://note.com/clipcorporation/n/n2cbddc784d34",
+    "https://note.com/clipcorporation/n/nc0adc23e04cb"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 依田電機産業 本社",
+   "results": [
+    "https://x.com/saninpanasonic",
+    "https://x.com/kotolanvn1030/all",
+    "https://x.com/AndTechCorp",
+    "https://x.com/SvFXB9cfir6phrs/status/1292380459607957504",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Taiyo_goot",
+    "https://x.com/Abaniact",
+    "https://x.com/karenshinjyuku",
+    "https://x.com/otowa_elec/status/1851792163736371298",
+    "https://x.com/yoda_cpa26"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com 依田電機産業 本社",
+   "results": [
+    "https://jp.linkedin.com/in/akiyoshi-kawauchi",
+    "https://jp.linkedin.com/in/mio-ozawa-070056218",
+    "https://jp.linkedin.com/in/ryokokikuchi/en",
+    "https://jp.linkedin.com/in/%E7%AB%B9%E8%99%8E-%E8%97%81%E7%A7%91-7897941ba",
+    "https://jp.linkedin.com/in/康夫-依田-317181318",
+    "https://jp.linkedin.com/in/依田-光広-a7079a44",
+    "https://www.linkedin.com/pub/dir/+/依田",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://kr.linkedin.com/in/myungeun-lee-78a1a118b",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com 依田電機産業 本社",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/ikedasangyo/",
+    "https://www.facebook.com/public/依田-崇/",
+    "https://www.facebook.com/worldbrains/",
+    "https://www.facebook.com/p/太洋電機産業株式会社-100063696323883/",
+    "https://www.facebook.com/p/株式会社-依田商店-100054221541944/",
+    "https://www.facebook.com/yodashouten/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "依田電機産業 本社 note 社長",
+   "results": [
+    "https://www.yodadenki.net/company/",
+    "https://mono.ipros.com/company/detail/2027300/",
+    "https://compalyze.co.jp/company/1100001007900",
+    "https://note.com/ex_senmonshosha/n/n4bcc6e686e8d",
+    "https://baseconnect.in/companies/79c846c7-d031-41e9-8434-b6b2a4a4ed2d",
+    "https://note.com/holy_nerine2106",
+    "https://genda.jp/2026/01/28/human-resources-information-20260128/",
+    "https://www.yodadenki.net/about/",
+    "https://note.com/frepara/n/n8be4b38401a8",
+    "https://houjin.goo.to/corporations/1100001007900"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "依田電機産業 本社 X 投稿",
+   "results": [
+    "https://www.yodadenki.net/company/",
+    "https://mono.ipros.com/company/detail/2027300/",
+    "https://compalyze.co.jp/company/1100001007900",
+    "https://x.com/Taiyo_goot",
+    "https://www.yodadenki.net/",
+    "https://www.goot.jp/news?page=19",
+    "https://x.com/meti_NIPPON/with_replies",
+    "https://www.yamada-denki.jp/service/twitter/",
+    "https://metoree.com/companies/9113/",
+    "https://houjin.goo.to/corporations/1100001007900"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

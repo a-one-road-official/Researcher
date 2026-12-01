@@ -1,0 +1,777 @@
+{
+ "name": "株式会社サンテック",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T19:40:05.430652+00:00",
+ "official_url": "http://www.santec-jp.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　藤田 隆史",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒409-3305 山梨県南巨摩郡身延町下田原2105",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒532-0011 大阪市淀川区西中島3丁目23番15号 セントアーバンビル 603",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "3 Soon Lee Street #05-24 Pioneer Junction Singapore 627606",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "電子部品製造（ハーメチックシール・硝子微細加工）",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "海外顧客営業、輸出入業務",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "株式会社サンテックおよび株式会社Santekのホールディング会社",
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社サンテックは、高信頼性と耐環境性を必要とする電子部品に不可欠な、ハーメチックシール（気密封止）製品の製造をコア技術として、",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・ハーメチックシール（気密封止端子、窓付きリッド、レンズ付きキャップ）製品、",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・コア技術の拡張・応用製品として、ガラスウエハの穴あけ加工、成形によるガラスレンズ、",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品製造ならびに加工を展開しております",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・豊富な経験とノウハウを生かし、優れた製品作りを目指しております",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・お客様のニーズに応えるべく、柔軟な発想と、確かな技術を心掛け、高品質な製品を提供しております",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・お客様での製品化ステージにあわせ、試作や少量の製造に対応します",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・製造には、製品毎に固有の治具を必要とします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・難易度の高い製品や、試行錯誤を要する場合でも、試作に対応いたします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "》製品はお客様専用ですが、長年に渡る製造経験より、流用できる部品・技術・ノウハウが多々ございます",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "》お考えの製品の仕様、図面、ポンチ絵などを教えてください",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、コア技術を応用してガラスを加工・成形した製品を提供しております",
+    "url": "http://www.santec-jp.co.jp/p_glass.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "・試作での少量製造から、量産での数量製造までを、トータルに考えた製造需要に対応しております",
+    "url": "http://www.santec-jp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・お客様での製品化ステージにあわせ、試作や少量の製造に対応します",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作では、使用する治具類を最小限にとどめ、かつ量産でも使用可能という考え方で治具を製作いたします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・難易度の高い製品や、試行錯誤を要する場合でも、試作に対応いたします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作で確認された治具にて、企画数量に応じて最適な種類と数の治具を提案の上、量産対応してまいります",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "》試作から量産までシームレスに対応いたします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "物づくりを考えた実装方法で試作から量産まで幅広く対応します",
+    "url": "http://www.santec-tc.co.jp/72/90.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "・製造には、製品毎に固有の治具を必要とします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作では、使用する治具類を最小限にとどめ、かつ量産でも使用可能という考え方で治具を製作いたします",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作で確認された治具にて、企画数量に応じて最適な種類と数の治具を提案の上、量産対応してまいります",
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "※穴あけ加工の製法上、専用治具の起工が必要となります",
+    "url": "http://www.santec-jp.co.jp/p_glass.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本サンテック株式会社｜半導体・電子部品商社 - 半導体・電子部品に関わるお困り事は、半導体・電子部品のスペシャリストの日本サンテック株式会社にまずご相談ください",
+    "url": "https://www.jsuntech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・無線通信モジュール専門商社 | Fibocom正規取扱 | 日本サンテック",
+    "url": "https://www.jsuntech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1983年の設立以来、半導体・電子部品の専門商社として培ってきた",
+    "url": "https://www.jsuntech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "サンテック株式会社は山口県山口市に製造拠点を置く自動車部品の製造会社です",
+    "url": "https://santech-y.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "マツダ株式会社防府工場向け及び九州地区自動車関連メーカー向け",
+    "url": "https://santech-y.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "サンテック通信10月号 掘削治具",
+    "url": "https://note.com/suntech_official",
+    "pass": 3
+   },
+   {
+    "quote": "サンテック通信10月号 掘削治具",
+    "url": "https://note.com/suntech_official/all",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 サンテックテクノロジ — ㈱サンテックテクノロジは電機・電子産業分野で試作から量産まで幅広く対応し、お客様のニーズに合わせた開発を ...",
+    "url": "http://www.santec-tc.co.jp/72/90.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本サンテック株式会社｜半導体・電子部品商社 - 半導体・電子部品に... — 半導体・電子部品に関わるお困り事は、半導体・電子部品のスペシャリストの日本サンテック株式会社にまずご相談ください。 Fibocom 5G/LTE通信モジュール、IoT無線ソリューションを国内サポート。 技適対応・型番選定・少量試作から量産まで対応。",
+    "url": "https://www.jsuntech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "サンテック｜試作開発等から量産まで〜ダイシング加工のサンテック — イメージが具体的に決まっていなくても大丈夫。 最善の方法を考え、ご提案いたします。 試作対応はもちろん、設備があるので量産になった場合も対応OK。 一貫して生産が可能です。",
+    "url": "https://www.c-suntec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社サンテック — 会社概要 名称 株式会社サンテック 英文社名 Sanyo Engineering & Construction Inc. 会社設立 1948年 (昭和23年)10月28日 資本金 1,190,250,000円 建設業許可 国土交通大臣 許可 (特-4)第 1729号 (土・電・管・通・鋼・塗) 国土交通大臣 許可 (般-4)第 1729号 (消) 上場証券取引所",
+    "url": "https://www.suntec-sec.co.jp/about/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - Santec会社概要 - サンテック株式会社会社概要 - 株式会社サンテックインターナショナル会社概要 | 株式会社サンテック株式会社サンテック | 総合設備工事のリーディングカンパニー会社概要 | サンテック｜試作開発等から量産まで〜ダイシング加工のサ... — santec Holdings株式会社（登記社名：サンテック株式会社） 事業内容 自動車部品の製造及び販売 ・プレス車体部品製造 ・トランスミッション部品製造 主要製品 トランスミッション部品 アウトプットギヤ、リングギヤ、コーンクラッチ 等 プレス車体部品 ダッシュロアパネル、フロントフレーム 等 主要取引先 60年の実績と信頼で社会基盤を支えるサンテックインターナショナル。 事業内容や経営理念、全国拠点情報を詳しく紹介します。 建設コンサルタント業務や補償業務、測量調査で未来を創る企業。 Apr 1, 1992",
+    "url": "https://www.santec.com/jp/about/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - サンテック株式会社 — 事業内容 自動車部品の製造及び販売 ・プレス車体部品製造 ・トランスミッション部品製造 主要製品 トランスミッション部品 アウトプットギヤ、リングギヤ、コーンクラッチ 等 プレス車体部品 ダッシュロアパネル、フロントフレーム 等 主要取引先",
+    "url": "https://santech-y.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社サンテックインターナショナル会社概要 | 株式会社サンテック株式会社サンテック | 総合設備工事のリーディングカンパニー会社概要 | サンテック｜試作開発等から量産まで〜ダイシング加工のサ... — 60年の実績と信頼で社会基盤を支えるサンテックインターナショナル。 事業内容や経営理念、全国拠点情報を詳しく紹介します。 建設コンサルタント業務や補償業務、測量調査で未来を創る企業。 Apr 1, 1992 · サンテックは、製薬・食品・半導体・液晶・ロボット等の各種産業分野において高品質なFA装置を数多く納入してまいりました。 一貫体制を整えておりますので、オーダーメイド装置、OEM・ODM装置、量産装置、単品生産装置の設計・製作もお任せ下さい。 サステナビリティ 私たちサンテックは、サステナビリティ方針「人々の今に『あかり』を吹き込み、より豊かな未来へ」を掲げ、事業を",
+    "url": "https://www.suntech.co.jp/about/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社サンテック — Apr 1, 1992 · サンテックは、製薬・食品・半導体・液晶・ロボット等の各種産業分野において高品質なFA装置を数多く納入してまいりました。 一貫体制を整えておりますので、オーダーメイド装置、OEM・ODM装置、量産装置、単品生産装置の設計・製作もお任せ下さい。",
+    "url": "https://www.sun-tech.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンテック株式会社 — お問い合わせいただいた内容は弊社で管理し、お問い合わせへのご回答・資料送付・メール配信などのフォローアップ、 当社のサービスに関するご案内以外の目的には使用いたしません。 また、ご登録者の許諾なく第3者に開示することはありません。",
+    "url": "https://santec-ltd.info/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社サンテック — 当社へのお問い合わせは、お電話およびメールフォームより承っております。 メールフォームからのお問い合わせの際はフォームの必須項目をご入力の上送信を行ってください。",
+    "url": "https://santec-eco.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜SANTEC CORPORATION（株式会社サンテック） — メールが届かない場合は、迷惑メールフォルダの確認、または別のメールアドレスでのお問い合わせをお試しください。 いただいたお問い合わせにつきましては、担当者より順次ご連絡いたします。",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社サンテックお問い合わせ | サンテック株式会社お問い合わせ | サンテック株式会社お問い合わせ - サンテック株式会社 — サンテックへのご質問や事業のご依頼・ご相談などお気軽にお問い合わせください。 ご記入いただいている個人情報は、当社プライバシーポリシーに則り、個人情報の適切な管理・保護に努めてまいります。 電話・FAX TEL 03-3552-8688（平日 00:00～00:00） FAX 03-3552-8699 お問い合わせフォーム 弊社製品についてのお問い合わせは、下記にて承っております。 営業メールはお断りします。 *は必須項目です。 お問い合わせ メールフォーム Mail form 以下の項目にご記入の上、最下部の [ 確認 ] ボタンを押してください。 ※半角カタカナは利用しないようお願い致します。 * 印は入力必須項目です。 メール受信後に弊",
+    "url": "https://www.suntek.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | サンテック株式会社 — 電話・FAX TEL 03-3552-8688（平日 00:00～00:00） FAX 03-3552-8699 お問い合わせフォーム 弊社製品についてのお問い合わせは、下記にて承っております。 営業メールはお断りします。 *は必須項目です。",
+    "url": "https://santecnet.com/contact",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "246/2 Moo 7,Tambol Bowin,Amphur Sriracha,Chonburi 20230,Thailand",
+    "url": "https://santech-y.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせいただいた内容は弊社で管理し、お問い合わせへのご回答・資料送付・メール配信などのフォローアップ、",
+    "url": "https://santec-ltd.info/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスを確認のため再度入力してください",
+    "url": "https://santec-ltd.info/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・メールアドレス、電話番号、住所等連絡先に関する情報",
+    "url": "https://santec-eco.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "(4) 本サービスに関するご案内、お問い合わせ等への対応のため",
+    "url": "https://santec-eco.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "8.お問い合わせ窓口",
+    "url": "https://santec-eco.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見、ご質問、苦情のお申出その他利用者情報の取扱いに関するお問い合わせは、下記の窓口までお願いいたします",
+    "url": "https://santec-eco.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜SANTEC CORPORATION（株式会社サンテック）",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの自動送信メールが届かない場合は、お手数ですが、迷惑メールフォルダをご確認ください",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスの入力間違いや受信制限の設定により、メールが受信できない場合がございます",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Gmail・iCloudメール・その他のフリーメールをご利用の場合、迷惑メールフィルタにより当社からのメールが自動的に振り分けられる可能性があります",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールが届かない場合は、迷惑メールフォルダの確認、または別のメールアドレスでのお問い合わせをお試しください",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "いただいたお問い合わせにつきましては、担当者より順次ご連絡いたします",
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタル｜note 株式会社サンテック | 基礎工事・建設機械レンタル 昭和42年創業、建設機械レンタルの株式会社サンテックの公式noteです。 幅広い商品展開で、日本の工事現場を支えています。",
+    "url": "https://note.com/suntech_official",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテックの記事一覧｜note（ノート） Jun 6, 2024 · 株式会社サンテック 昭和42年創業以来、幅広い商品展開で日本の工事現場を支える建設機械レンタル会社です。 大阪府松原市に本社を構え、東京・名古屋・広島・仙台・九州・沖縄と全国に7拠点を展開。 更にミャンマー、ベトナムへも展開しています。",
+    "url": "https://note.com/suntech_official/all",
+    "pass": 3
+   },
+   {
+    "quote": "2025年仕事体験｜株式会社サンテック | 基礎工事・建設機械レンタル Sep 18, 2025 · 昭和42年創業、建設機械レンタルの株式会社サンテックの公式noteです。 幅広い商品展開で、日本の工事現場を支えています。 大阪の淀屋橋に本社を構え、国内8拠点、海外2拠点へ展開しています。 HPはこちら： https://www.r-suntech.com/",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタル｜note",
+    "url": "https://note.com/suntech_official",
+    "pass": 3
+   },
+   {
+    "quote": "【会社紹介】建設機械レンタル業界って?基礎工事・建設機械レンタルのサンテック",
+    "url": "https://note.com/suntech_official",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタル",
+    "url": "https://note.com/suntech_official",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタルの記事一覧｜note",
+    "url": "https://note.com/suntech_official/all",
+    "pass": 3
+   },
+   {
+    "quote": "【会社紹介】建設機械レンタル業界って?基礎工事・建設機械レンタルのサンテック",
+    "url": "https://note.com/suntech_official/all",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタル",
+    "url": "https://note.com/suntech_official/all",
+    "pass": 3
+   },
+   {
+    "quote": "2025年仕事体験｜株式会社サンテック | 基礎工事・建設機械レンタル",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック | 基礎工事・建設機械レンタル",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、先日9月11日㈭に本社(松原市)で行われた仕事体験の様子をお届けしたいと思います。",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "今回の仕事体験は、2027年春に卒業予定の現在大学3回生の方々を対象に、弊社がどのような仕事に取り組んでいるのか？どのような職場環境なのか？どのような先輩社員が働いているのか？等々リアルな実情を知っていただくことが最大の目的であり、学生の皆さんにとっても就職先候補の一番気になる部分を事前に体感（確認）できる貴重な機会となっております。",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "今回の仕事体験では、3名の学生さんが参加してくださりましたよ～👌",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "11時にスタートし、まずは座学にて会社説明会が行われました。サンテックとはどのような会社なのか？また、建設機械のレンタルとはどのようなお仕事なのか？を学生の皆さんにも分かりやすいよう、かみ砕いて説明を行います。",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "座学の講師を務めるのは、総務部の採用担当社員で、これまでにマイナビ様主催の合同会社説明会の場でも何十回と学生さんを対象に同様のお話されておりますので、まさに百戦錬磨。",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   },
+   {
+    "quote": "元塾講師ということもあり、その様子はさながら授業を受けているよう。いつも、弊社のことを分かりやすく丁寧に、説明・PRしてくれています!!",
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SANTEC サンテック (@santec_k) / X 🗓️10月10日 (土) ～ 販売開始予定 販売場所 📍岩美町観光会館 📍有限会社サンテック 📍浦富海岸島めぐり遊覧船 📍道の駅きなんせ岩美 ほか 🔻詳細 iwamikanko.org/free-iwami2026/ #TV_Free #Free岩美町イベント #ハイスピード #岩美",
+    "url": "https://x.com/santec_k",
+    "pass": 3
+   },
+   {
+    "quote": "サンテックショップ【公式】 (@santek_shop) / X みなさんお疲れ様です！ サンテックショップの公式Xは下記アカウントへ随時移行しております💓 @santekjp このアカウントで相互フォローの企業様、ぽちぽちフォローして参りますので、よろしくお願いいたします #企業公式相互フォロー",
+    "url": "https://x.com/santek_shop",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック【公式】JINBEI/VSGO取扱 (@suntech_light) / X #サンテック機材 / #JINBEI / #VSGO 取扱中のサンテック公式アカウント。 LEDライト、ストロボ、ライトスタンド、レフ板、メンテナンス用品、カメラバッグなど。 機材やイベントに関してポスト中。",
+    "url": "https://x.com/suntech_light",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテックス【公式】 FA機器販売 自動化コンサルティング (@... 製造現場のお悩みを解決するヒントを見つけませんか？ 最新の装置・機器を実際に見て技術者に直接相談できる2日間！ 日時：11/12 (木) 10:00～17:00・11/13 (金) 10:00～16:00 場所： (株)サンテックス（埼玉県川越市問屋町9-1）",
+    "url": "https://x.com/suntex_saitama",
+    "pass": 3
+   },
+   {
+    "quote": "SANTEC サンテック on X: \" 感謝 サンテック【#京アニ・アニメ絵・展... Sep 14, 2025 · SANTEC サンテック @santec_k Sep 14, 2025 感謝 サンテック【#京アニ・アニメ絵・展】 2:27 PM · Sep 14, 2025 · 42.3K Views",
+    "url": "https://x.com/santec_k/status/1967233700967669940",
+    "pass": 3
+   },
+   {
+    "quote": "SANTEC サンテック on X: \"⤴️⤴️⤴️ #京アニ・アニメ絵・展 ⤴️⤴️⤴️\" / X ⤴️⤴️⤴️ #京アニ・アニメ絵・展 ⤴️⤴️⤴️ 28 Nov 2026 11:29:20",
+    "url": "https://x.com/santec_k/status/2126639576764797311",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社サンテック - Facebook サンテックでは、バリ取り、タップ加工、鏡面研磨、 シール面磨きなどを熟練スタッフが手作業で実施して います。 特に真空部品に欠かせないシール面加工では、長年培 ったノウハウを活かし、高い品質基準を実現。",
+    "url": "https://www.facebook.com/people/株式会社サンテック/61583626935297/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック - Facebook Sep 2, 2026 · だからこそ、サンテックは少しでも「伝わる職場」に したい。 小さな工夫かもしれないけど、安心して働ける環境づ くりを大切にしています☺️ Moving to a new workplace is already stressful enough, especially when it’s abroad.",
+    "url": "https://www.facebook.com/people/株式会社サンテック/100064210981490/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンテック - Facebookサンテック株式会社 | Yokohama Kanagawa - Facebook株式会社サンテックス | Kawagoe-shi Saitama - Facebook株式会社サンテック | Sano-shi Tochigi - Facebook Jul 23, 2026 · 株式会社サンテック. 17 followers. 写真・映像用品、撮影機材のサンテックの公式ページです。 LEDライト、ライトスタンド、レフ板などのオリジナル商品と中国ストロボメーカー「JINBEI」の製品を取り扱っています。 Nov 12, 2026 · SANTECでは、複数メーカーの豊富なフィルムラインナ ップから、お客様の理想の一色をご提案いたします。 カーラッピング・カラーPPF・フルボディ施工のご相談 は、横浜のSANTEC / Studio-Sまで！ お気軽にDMに",
+    "url": "https://www.facebook.com/suntechlight.sp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.santec-jp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.santec-jp.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.santec-jp.co.jp/annai.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.santec-jp.co.jp/p_glass.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.santec-tc.co.jp/72/90.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jsuntech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suntec-sec.co.jp/about/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec.com/jp/about/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://santech-y.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://santec-ltd.info/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://santec-eco.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.santec-corp.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suntech_official",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suntech_official/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suntech_official/n/ndde29aba29b8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/santec_k",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/santek_shop",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suntech_light",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suntex_saitama",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社サンテック/61583626935297/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社サンテック/100064210981490/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/suntechlight.sp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/santec_k/status/1967233700967669940",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/santec_k/status/2126639576764797311",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "http://www.santec-tc.co.jp/72/90.html",
+    "https://www.jsuntech.co.jp/",
+    "https://www.c-suntec.co.jp/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://polishinghub.jp/archives/51",
+    "https://www.santec.com/jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンテック 会社概要 事業内容",
+   "results": [
+    "https://www.suntec-sec.co.jp/about/outline/",
+    "https://www.santec.com/jp/about/company/index.html",
+    "https://santech-y.co.jp/company/",
+    "https://www.suntech.co.jp/about/outline/",
+    "https://www.sun-tech.co.jp/company/about/",
+    "https://www.suntec-sec.co.jp/",
+    "https://www.c-suntec.co.jp/company-about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンテック お問い合わせ メール",
+   "results": [
+    "https://santec-ltd.info/contact/",
+    "https://santec-eco.com/contact",
+    "https://www.santec-corp.co.jp/contact/",
+    "https://www.suntek.co.jp/contact/",
+    "https://santecnet.com/contact",
+    "https://www.suntecnet.co.jp/contact.html",
+    "https://santech-y.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンテック",
+   "results": [
+    "https://note.com/suntech_official",
+    "https://note.com/suntech_official/all",
+    "https://money.note.com/companies/6777",
+    "https://note.com/suntech_official/n/ndde29aba29b8",
+    "https://note.com/tomo644/n/n700b8d76683e",
+    "https://note.com/suntech_official/n/nbada863c9196",
+    "https://note.com/suntech_official/n/nb12ec4bac31c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンテック",
+   "results": [
+    "https://x.com/santec_k",
+    "https://x.com/santek_shop",
+    "https://x.com/suntech_light",
+    "https://x.com/suntex_saitama",
+    "https://x.com/santekshop",
+    "https://x.com/santec_japan",
+    "https://x.com/santec_corp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンテック",
+   "results": [
+    "https://www.linkedin.com/company/santec-corporation",
+    "https://jp.linkedin.com/company/santec-corporation",
+    "https://www.linkedin.com/company/santeccorporation",
+    "https://ca.linkedin.com/company/santec-corporation",
+    "https://jp.linkedin.com/company/（株）サンテックインターナショナル",
+    "https://uk.linkedin.com/company/santec-corporation",
+    "https://cn.linkedin.com/company/santec-corporation"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンテック",
+   "results": [
+    "https://www.facebook.com/people/株式会社サンテック/61583626935297/",
+    "https://www.facebook.com/people/株式会社サンテック/100064210981490/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/suntechlight.sp/",
+    "https://www.facebook.com/santec.glass/",
+    "https://www.facebook.com/suntex.101774774664779/",
+    "https://www.facebook.com/osiborijp/about_contact_and_basic_info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンテック note 社長",
+   "results": [
+    "https://kigyo-scope.jp/company/1960/ceo/",
+    "https://shachomeikan.jp/industry_article/5686",
+    "https://the-shashi.com/tse/1960/ceo/",
+    "https://www.suntec-sec.co.jp/about/message/",
+    "https://www.suntech.co.jp/about/message/",
+    "https://www.suntech.co.jp/about/",
+    "https://the-shashi.com/tse/1960/executives/",
+    "https://www.suntec-sec.co.jp/ir/message/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "サンテック X 投稿",
+   "results": [
+    "https://x.com/santec_k/status/1967233700967669940",
+    "https://search.yahoo.co.jp/realtime/search/サンテック/",
+    "https://finance.yahoo.co.jp/quote/1960.T/forum",
+    "https://x.com/santec_k/status/2126639576764797311",
+    "https://www.santec.com/jp/index.html",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://help.x.com/ja/using-x/how-to-post"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部21頁・検索9回）"
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "name": "株式会社ATRヤマト",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T19:34:35.423974+00:00",
+ "official_url": "https://lsa-airplane.jimdofree.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒959-0112 新潟県燕市熊森793",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 吉田宗玄",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "〇生活用品や各種工業製品の、企画/デザイン/設計/生産計画といっ た一連の開発業務を受託します",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇輸入品や各種製品の組立・検品作業と、それらの倉庫保管や",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇工業デザイン 〇工業製品/電気製品設計開発技術",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "という基本理念に基づき、工業製品の設計開発受託を生業としながら、",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "① クライアント様向け、各種工業製品の企画・デザイン・開発（図面作成）・",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "② 日用家庭用品、建築/住宅用金物木工製品、工場設備品や機械類、",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "電気/電子制御機器などの機能製品等の、設計・開発・生産受託",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "③ 小型航空機および航空関連製品の企画・開発・設計・生産受託と",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "⑤ 金属/樹脂/木工加工と、製品組立出荷の請負",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇オリジナル商品・機能製品・工業製品の開発、設計、デザイン引き受けます",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇工業製品の輸入・倉庫保管の業務を行っています",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇工業製品向け縫製製品の開発・生産、ご相談下さい",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各種工業製品の開発業務を通して鍛えた“開発技術”を基盤に",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "開発業務だけではなく、国内製品はもとより輸入製品の組立や検品、修繕業務の受託、改良改善提案なども行っています",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品不具合時のイレギュラー対応・技術的検証などにも対応可能",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発受託 Product development contract - 飛行機開発ページ",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発受託 Product development contract",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "・ＬＥＤライト組込み製品、電動機能品",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "製品や、空港業務に関連した、",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "キッチン用品、ＬＥＤライト組込み製品",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "布を用いた、バッグ･雑貨･服飾製品",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "航空･空港関連製品に関連した、製造･",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "ATRヤマトの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工業製品の企画・デザイン・設計・試作などは当社におまかせください！",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、様々な業態のクライアント様から、多様な工業製品の開発サポートや",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "させて頂く事で、より良い品、売れる商品や製品の実現を目指します",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、各種工業製品の設計開発・デザイン・製造受託を行なう、開発系メーカーです",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "私達の大きな目標は、燕三条製の小型航空機の開発と量産化で、航空機を開発する技術をみがきながら、航空関連製品や空にかかわるモノづくりに挑戦し続け、より多くの人々にモノづくりの夢や楽しさを伝えると共に、子供達が目を輝かせる様な、“感動的なモノづくり産業”を構築する事を目指しています",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、航空関連製品や各種民生用工業製品の企画、デザイン、設計などの開発業務を中心に受託する開発・設計会社です",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "また、各種工業製品や輸入製品などの検品・組立・出荷配送業務の請負受託も行っています",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "電気、電子、IoT関連製品",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "⑤ 金属/樹脂/木工加工と、製品組立出荷の請負",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、例えば複合材を使った機体やハイブリッドモーターを搭載した機体など、革新的なテストが容易に行えます",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、電動モーターとか100%複合材で作った機体とかは、型式認定が必要ないからこそ出来ることだろう",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "日用家庭用品や建築・住設機器、特注金物等の開発や、",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "企画デザイン提案、試作、生産受託、コンサルティング業務を行いながら、",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "の企画・研究開発・設計・試作・量産・出荷までの、商品開発製造の一貫業務",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の主翼と胴体を連結し、エンジンを載せ、操縦かんのリンクをつなぎ、尾翼フレームを取付中です",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の中央翼桁を組み立てている様子です",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の主翼と胴体を連結し、エンジンを載せ、操縦かんのリンクをつなぎ、尾翼フレームを取付中です",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の中央翼桁を組み立てている様子です",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "の企画･デザイン･設計開発･試作･製造を行う",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の主翼と胴体を連結し、エンジンを載せ、操縦かんのリンクをつなぎ、尾翼フレームを取付中です",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の中央翼桁を組み立てている様子です",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の主翼と胴体を連結し、エンジンを載せ、操縦かんのリンクをつなぎ、尾翼フレームを取付中です",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "試作一号機の中央翼桁を組み立てている様子です",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "工業製品の企画・デザイン・設計・試作などは当社におまかせください！",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "次世代産業として小型航空機関連産業の構築をめざし、",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自家用小型航空機の研究開発にも取り組んでおります",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "③ 小型航空機および航空関連製品の企画・開発・設計・生産受託と",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2026/10/9 新潟空港で、航空業界への進路についての講演会を開催しました！",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空トークショー さぁ、おお空へ」",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜・各務ヶ原航空宇宙科学博物館で元航空機メーカーＯＢの方と勉強会を行いました",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "東京国際航空宇宙産業展２００９に1/3スケールモデルを出展しました",
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2026/10/9 新潟空港で、航空業界への進路についての講演会を開催しました！",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空トークショー さぁ、おお空へ」",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜・各務ヶ原航空宇宙科学博物館で元航空機メーカーＯＢの方と勉強会を行いました",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "東京国際航空宇宙産業展２００９に1/3スケールモデルを出展しました",
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "pass": 1
+   },
+   {
+    "quote": "航空･空港関連製品に関連した、製造･",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "2026/10/9 新潟空港で、航空業界への進路についての講演会を開催しました！",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空トークショー さぁ、おお空へ」",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜・各務ヶ原航空宇宙科学博物館で元航空機メーカーＯＢの方と勉強会を行いました",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "東京国際航空宇宙産業展２００９に1/3スケールモデルを出展しました",
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "pass": 1
+   },
+   {
+    "quote": "2026/10/9 新潟空港で、航空業界への進路についての講演会を開催しました！",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空トークショー さぁ、おお空へ」",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜・各務ヶ原航空宇宙科学博物館で元航空機メーカーＯＢの方と勉強会を行いました",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "東京国際航空宇宙産業展２００９に1/3スケールモデルを出展しました",
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私達の大きな目標は、燕三条製の小型航空機の開発と量産化で、航空機を開発する技術をみがきながら、航空関連製品や空にかかわるモノづくりに挑戦し続け、より多くの人々にモノづくりの夢や楽しさを伝えると共に、子供達が目を輝かせる様な、“感動的なモノづくり産業”を構築する事を目指しています",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、航空関連製品や各種民生用工業製品の企画、デザイン、設計などの開発業務を中心に受託する開発・設計会社です",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "#123 日本の航空業界における新たな可能性｜ZATSUDAN",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "#123 日本の航空業界における新たな可能性",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "1.日本の航空業界における新たな可能性",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "LSAの導入が進めば、航空機操縦士の予備軍が増え、パイロット不足の解決策となり得ます",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "この柔軟性は、航空業界の総合力を向上させる上で非常に有益です",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカやヨーロッパ、ブラジルなどでは、この種の航空機が普及していますが、日本はまだ遅れています",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "私はLSAカテゴリーに関わる会社に出資し、NSAカテゴリーとして新しい航空産業の裾野を広げることに興味があります",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "LSAカテゴリの新設は航空機開発の裾野を拡げることだ",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "ibis-atryamato@mbr.nifty.com",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ATRヤマトの製品・サービス一覧｜イプロスものづくり — Jun 3, 2021 · ATRヤマト の製品・サービス一覧です。 各種民生用工業製品の一貫業務受託を承っております！ 当社は、工業製品の設計開発受託を生業としながら、次世代産業として 小型航空機関連産業の構築をめざし、2007年燕市で創業致しました。",
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ATRヤマト | 協同組合 三条工業会試作・マーケティング／小ロット生産 | アトラス化成株式会社試作・小ロット・補給品 - kanto-seisakusyo.jp樹脂（プラスチックス）試作特集 | ヤマトマテリアル株式会社株式会社ATRヤマト – 燕三条ものづくりメッセ 2026 — 設計用3D-CAD Solid works 1台 デザイン用Adobeイラストレーター/フォトレタッチ ai/JPEG 1台 その他 汎用工具、加工機 取り扱い商品 日用雑貨、キッチン用品 各種家電製品 民生用機械機器 ノベルティ、記念品グッズ等 各種航空関連製品 電気、電子、IoT関連製品 自動車内装部材や産業用機材のパーツ等の小さな製品から、 業務用のゲーム機カバー、医療用機器、自動車外装パーツなどの大きな製品まで、 試作時での製品仕様の確認や新開発品のサンプルなどとしてご利用いただけます。 ",
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "pass": 3
+   },
+   {
+    "quote": "ATRヤマトのカタログ一覧 | イプロスものづくり — Jun 3, 2021 · 現在、グループ企業をはじめ開発連携企業や地元工場と協力・連携し、日用家庭用品や建築・住設機器、特注金物等の開発や、企画デザイン提案、試作、生産受託、コンサルティング業務を行いながら、自家用小型航空機の研究開発にも取り組んでおります。",
+    "url": "https://mono.ipros.com/company/detail/2093665/catalog/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "#123 日本の航空業界における新たな可能性｜ZATSUDAN Jun 26, 2024 · ATRヤマトは、シンプルでコスト効率の良い機体を開発中で、目標は約8万ドルで市場に出すことです。 この価格なら多くの人が手が届く範囲であり、幅広い層に飛行機を提供できる可能性があります。",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "日本の空を強くするLSA革命｜堀江貴文 (ホリエモン) Jun 16, 2024 · 今日は朝から、モノづくりで有名な町、新潟県の燕三条へ。 実は初訪問だったりするのだが、今回の訪問の目的は『ATRヤマト』社。 同社は日本では珍しく「LSA」という小型飛行機の一種のカテゴリを作ろうとしている会社だ。",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "#123 日本の航空業界における新たな可能性｜ZATSUDAN",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "#123 日本の航空業界における新たな可能性",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "今回は新潟県燕市にあるATRヤマトという会社を訪れた際に感じたことについてお話しします。ATRヤマトはライトスポーツプレーン（LSA）を製造しています。LSAは日本ではまだ制度化されていないカテゴリの飛行機で、アメリカでは既に正式にレギュレーション化されています。LSAの最大の特徴は、免許取得が比較的簡単であることです。例えば、20時間の講習を受けるだけで誰でも操縦できるようになります。",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "LSAの導入が進めば、航空機操縦士の予備軍が増え、パイロット不足の解決策となり得ます。さらに、型式証明（TC）が不要なため、設計や機能追加において高い自由度があります。これにより、例えば複合材を使った機体やハイブリッドモーターを搭載した機体など、革新的なテストが容易に行えます。この柔軟性は、航空業界の総合力を向上させる上で非常に有益です。アメリカやヨーロッパ、ブラジルなどでは、この種の航空機が普及していますが、日本はまだ遅れています。ATRヤマトは、シンプルでコスト効率の良い機体を開発中で、目標は約8万ドルで市場に出すことです。この価格なら多くの人が手が届く範囲であり、幅広い層に飛行機を提供できる可能性があります。日本の国土交通省によると、アメリカやヨーロッパで製造されたLSAを日本に輸入した場合、特定の小さな滑走路以外では離着陸できず、実験機扱いとなるため、正式な飛行機としては認められて",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "日本はテロ対策などの厳しい規制が原因でなく、単に行政の不作為が原因で遅れています。行政は仕事が増えることを嫌がり、保守的な対応をとっていますが、政治的な動きがあればすぐに認可されると考えています。アメリカではすでに制度化されているため、日本用に翻訳してアレンジするだけで導入可能です。私はLSAカテゴリーに関わる会社に出資し、NSAカテゴリーとして新しい航空産業の裾野を広げることに興味があります。日本の企業にとっては非常に得意な分野であり、規制緩和を進めることで新たな機会を生み出すことができると信じています。私は引き続きこの課題に取り組んでいくつもりです。",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "先日、浜松と豊橋を訪れました。今回の訪問の目的は、JR東海の新幹線整備工場と車両工場の見学です。朝一番に浜松工場を訪れ、東海道新幹線の整備を行う施設を見学しました。今回はここで私が感じたことをお話します。",
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "pass": 3
+   },
+   {
+    "quote": "日本の空を強くするLSA革命｜堀江貴文(ホリエモン)",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "今日は朝から、モノづくりで有名な町、新潟県の燕三条へ。実は初訪問だったりするのだが、今回の訪問の目的は『ATRヤマト』社。同社は日本では珍しく「LSA」という小型飛行機の一種のカテゴリを作ろうとしている会社だ。LSAは「Light Sport Aircraft」の略称でTC(型式認定)が必要なく、ライセンスも簡易な試験で取れる画期的なカテゴリとしてアメリカなどで法制化されている。",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "LSAカテゴリの新設は航空機開発の裾野を拡げることだ。クラフトビールなどもそうだが、アマチュアが気軽に新技術やアイディアを試せるからこそ、そこで得たものを商用の大型機体に反映することができる。例えば、電動モーターとか100%複合材で作った機体とかは、型式認定が必要ないからこそ出来ることだろう。また、こういったジャンルがあることでパイロットの育成にも役立つ。",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "※この続きや日々更新される記事の全文は、個別購入以外にnoteにて月額864円の『堀江貴文のブログでは言えない話』への加入でも読むことができます。",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "★note版『堀江貴文のブログでは言えない話』",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "https://note.com/takapon/m/m6f25f310b0e9",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   },
+   {
+    "quote": "堀江貴文のブログでは言えない話【定期購読】",
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "イデスケちゃん on X: \"レジャー用航空機で零戦を再現 ATRヤマトが米... イデスケちゃん @ide_suke Show translation レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ - 日本経済新聞 レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ From nikkei.com 2:14 PM · Apr 7, 2026 ·",
+    "url": "https://x.com/ide_suke/status/2041519913471488487",
+    "pass": 3
+   },
+   {
+    "quote": "小型航空機で零戦再現 ATRヤマト、レジャー用：日本経済新聞 新潟県燕... 小型航空機で零戦再現 ATRヤマト、レジャー用：日本経済新聞 新潟県燕市のATRヤマトが零戦デザインの小型機を開発中。 サイズはなるべくオリジナルに近づける。 最高速度は250km/h、140馬力。 値段は3,200〜4,000万円程度。 アメリカでの販売を目指す。",
+    "url": "https://x.com/BizTripper/status/2041647695425892469",
+    "pass": 3
+   },
+   {
+    "quote": "レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ - 日本経済新聞... WOLKE🛩️ ️🚀 ️🔥 (@AztWolke). 4 likes 171 views. レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ - 日本経済新聞 おー 国産の零戦型LSAか 完成させて販売するのはかなり大変だと思うけど、見てみたい",
+    "url": "https://x.com/AztWolke/status/2041685381469642766",
+    "pass": 3
+   },
+   {
+    "quote": "レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ：日本経済新聞 Ling-mu (@Ling_mu). 131 views. レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ：日本経済新聞",
+    "url": "https://x.com/Ling_mu/status/2041344640021152106",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "燕三条の研究開発型企業 A T Rヤマト | Tsubame-shi Niigata燕三条の研究開発型企業 A T Rヤマト | Facebook私たちの会社 『 株式会社 ATRヤマト 』... - 燕三条の研究開発型企業...燕三条の研究開発型企業 A T Rヤマト | Facebook株式会社ATRヤマト | Tsubame-shi Niigata - Facebook燕三条の研究開発型企業 - 私達の会社の製品である 『 IH専用鍋 KI・R...3月14日AM10時～ 燕三条地場産業振興センターで、... - 燕三条の研究... Aug 7, 2026 · 燕三条の研究開発型企業 A T Rヤマト, Tsubame-shi. 180 followers · 8 were here. 日用雑貨や住設機器類と航空関連製品の研究開発受託会社です。 モノ造りや製品開発がわからない企業様の",
+    "url": "https://www.facebook.com/ATRyamato/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの会社 『 株式会社 ATRヤマト 』... - 燕三条の研究開発型企業... Oct 8, 2017 · 私たちの会社 『 株式会社 ATRヤマト 』 が、この9月20日で、創業10周年を迎える事ができました。 ひとえに、 弊社の仕事にご協力、応援、ｻﾎﾟｰﾄして下さった、多くの皆様、会社さまのおかげでございます。 ...",
+    "url": "https://www.facebook.com/ATRyamato/posts/私たちの会社-株式会社-ａｔｒヤマト-がこの９月２０日で創業１０周年を迎える事ができましたひとえに-弊社の仕事にご協力応援ｻﾎﾟｰﾄして下さった多くの皆様会社さ/850170508473832/",
+    "pass": 3
+   },
+   {
+    "quote": "燕三条の研究開発型企業 A T Rヤマト | Facebook Apr 7, 2026 · レジャー用航空機で零戦を再現 ATRヤマトが米国販売へ - 日本経済新聞",
+    "url": "https://www.facebook.com/ATRyamato/posts/1458834095935155/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ATRヤマト | Tsubame-shi Niigata - Facebook Jun 9, 2023 · 株式会社ATRヤマト, Tsubame, Niigata. 5 likes. Local business",
+    "url": "https://www.facebook.com/people/株式会社ATRヤマト/100066327888405/",
+    "pass": 3
+   },
+   {
+    "quote": "燕三条の研究開発型企業 A T Rヤマト | Tsubame-shi Niigata【堀江貴文×ATRヤマト代表吉田宗玄】日本の航空産業界の未来はどうな...株式会社ATRヤマト | 企業詳細情報 | 燕三条ものづくり企業ナビ Aug 7, 2026 · ！ 私達の会社（株）ATRヤマト も、開発技術と技術検品を中心に『試作品や不具合品 をその場で無料クイック診断します！ 』という展示会 限定のサービスも付け加えながら出展致します。 Sep 12, 2024 · 堀江貴文氏が新潟県燕市を訪れ、株式会社ATRヤマト代表取締役の吉田宗玄氏に話を聞いた。 同社は低コストでシンプルなLSA（軽量スポーツ航空機）の開発製造を推進する。 会社概要 設備一覧 企業名 株式会社ATRヤマト （エーティーアールヤマト） 企業概要・PR 一般民生用工業製品で多くのヒット商品を生み出してきた商品企画力と人間工学",
+    "url": "https://www.facebook.com/ATRyamato/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://lsa-airplane.jimdofree.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lsa-airplane.jimdofree.com/%E6%A4%9C%E5%93%81%E8%AB%8B%E8%B2%A0-inspect-the-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lsa-airplane.jimdofree.com/%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E5%8F%97%E8%A8%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lsa-airplane.jimdofree.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://lsa-airplane.jimdofree.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2093665/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.kuronekoyamato.co.jp/contact/form/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.kuronekoyamato.co.jp/contact/form_rakuuru/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuronekoyamato.co.jp/ytc/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takapon/n/nf9c80df0f559",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ide_suke/status/2041519913471488487",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BizTripper/status/2041647695425892469",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AztWolke/status/2041685381469642766",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Ling_mu/status/2041344640021152106",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATRyamato/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATRyamato/posts/私たちの会社-株式会社-ａｔｒヤマト-がこの９月２０日で創業１０周年を迎える事ができましたひとえに-弊社の仕事にご協力応援ｻﾎﾟｰﾄして下さった多くの皆様会社さ/850170508473832/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATRyamato/posts/1458834095935155/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社ATRヤマト/100066327888405/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATRyamato/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ATRヤマト 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2093665/category/",
+    "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2093665/catalog/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://tsm.tsjiba.or.jp/2026/exhibitors-list/03-307/",
+    "https://www.yamato-material.co.jp/electronics/column/detail/40"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ATRヤマト 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ATRヤマト お問い合わせ メール",
+   "results": [
+    "https://business.kuronekoyamato.co.jp/contact/form/index.html",
+    "https://business.kuronekoyamato.co.jp/contact/form_rakuuru/index.html",
+    "https://www.kuronekoyamato.co.jp/ytc/contact/",
+    "https://customer.kuronekoyamato.co.jp/",
+    "https://www.yamato.co.jp/contact/contact-others/",
+    "https://customer.kuronekoyamato.co.jp/confirmpage",
+    "https://www.yamato.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ATRヤマト",
+   "results": [
+    "https://note.com/yamatotransport",
+    "https://note.com/zatsudan_2020/n/n7186c5a6384f",
+    "https://note.com/takapon/n/nf9c80df0f559",
+    "https://note.com/takapon/n/nf9c80df0f559?hl=en",
+    "https://tales.note.com/",
+    "https://note.com/aygjuw5269/n/n0553103b6830",
+    "https://note.com/bonote01/n/ndf2502340eb5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ATRヤマト",
+   "results": [
+    "https://x.com/ide_suke/status/2041519913471488487",
+    "https://x.com/BizTripper/status/2041647695425892469",
+    "https://x.com/AztWolke/status/2041685381469642766",
+    "https://x.com/Ling_mu/status/2041344640021152106",
+    "https://x.com/amu_yugo/status/2041633263954096525",
+    "https://x.com/VokabreRobotics/status/2061630068154097999",
+    "https://x.com/kamiya_gameover/status/2041355528476164150"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ATRヤマト",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ATRヤマト",
+   "results": [
+    "https://www.facebook.com/ATRyamato/",
+    "https://www.facebook.com/ATRyamato/posts/私たちの会社-株式会社-ａｔｒヤマト-がこの９月２０日で創業１０周年を迎える事ができましたひとえに-弊社の仕事にご協力応援ｻﾎﾟｰﾄして下さった多くの皆様会社さ/850170508473832/",
+    "https://www.facebook.com/ATRyamato/posts/1458834095935155/",
+    "https://www.facebook.com/people/株式会社ATRヤマト/100066327888405/",
+    "https://www.facebook.com/ATRyamato/posts/1455607846257780/",
+    "https://www.facebook.com/ATRyamato/photos/私達の会社の製品である-ih専用鍋-kirari-シリーズ-専用ネットショップがオープンしました-只今オープン特価キャンペーン実施中-新しいサイトe-mono-/221826167974939/",
+    "https://www.facebook.com/ATRyamato/posts/３月１４日am１０時-燕三条地場産業振興センターで燕三条での小型航空機開発と世界の民生航空機市場の説明会をａｔｒヤマト主催で行います/1437036038114961/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ATRヤマト note 社長",
+   "results": [
+    "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "https://webdb.tsjiba.or.jp/main/company/00001334/show",
+    "https://the-shashi.com/tse/1967/ceo/",
+    "https://shachojp.com/p/yamato",
+    "https://kigyo-scope.jp/company/1967/ceo/",
+    "https://the-shashi.com/tse/1967/executives/",
+    "https://www.yamato.co.jp/company/message/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ATRヤマト X 投稿",
+   "results": [
+    "https://www.sanjo-kogyokai.or.jp/member/kikai/atryamato",
+    "https://www.facebook.com/ATRyamato/",
+    "https://zeroichi.media/with/27932",
+    "https://webdb.tsjiba.or.jp/main/company/00001334/show",
+    "https://x.com/AOIH30/status/2127801712161550693",
+    "https://x.com/yamato1240/status/2113582235022737773",
+    "https://search.yahoo.co.jp/realtime/search/ヤマト運輸/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）"
+ }
+}

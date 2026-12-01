@@ -1,0 +1,707 @@
+{
+ "name": "株式会社侑秀システムサービス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:30:50.094388+00:00",
+ "official_url": "http://www.y-s-s.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒861-0561 熊本県山鹿市鹿央町岩原2130-1",
+    "url": "https://www.y-s-s.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "【本社】 〒861-0561 熊本県山鹿市鹿央町岩原2130-1 TEL: 0968-42-2112 0968-42-2112 、FAX: 0968-42-2113 IP: 050-3515-9409",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "熊本県山鹿市鹿央町岩原2130-1",
+    "url": "https://eggplant-kumamoto.com/organization/5656/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種自動装置の設計・製作 試作用治具の設計・製作およびサンプル試作 生産工程改善のプランニング、工程改善治具の設計・製作 Ｔ／Ｆの設計・製作",
+    "url": "https://www.y-s-s.jp/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "・各種自動装置の設計・製作 ・試作用治具の設計・製作およびサンプル試作 ・当社製サーボプレスを搭載した各種自動機の設計・製作 ・各種図面の作図およびCADデータベースの作成 ・生産工程改善プランニング、生産工程改善治具の設計・製作 ・T/F装置の設計・製作",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "松村 雅明",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "松村雅明",
+    "url": "https://eggplant-kumamoto.com/organization/5656/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "30名（パート含）2023年3月末現在",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・パナソニック株式会社およびグループ会社 ・ソニー株式会社およびグループ会社 ・ルネサスエレクトロニクス株式会社およびグループ会社 ・三菱電機株式会社およびグループ会社 ・オムロン株式会社およびグループ会社 ・株式会社東芝およびグループ会社 （順不同敬称略）",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "りそな銀行 熊本支店 三井住友銀行 熊本 支店 熊本銀行 山鹿支店 熊本第一信用金庫 山鹿支店",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の製品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追及した「装置」で、高品質・低コストでのご提供が可能です",
+    "url": "https://www.y-s-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに合わせた製品づくりが可能です",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "製品搬送用台車その1です",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "製品搬送用台車その2です",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "侑秀システムサービスの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型は、製造業において製品などのスタイルの良否や製品の品質を決定する重要な資産であるため、その製作に当たっては通常多くの時間とコストがかけられています",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "生産工程改善のプランニング、工程改善治具の設計・製作",
+    "url": "https://www.y-s-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・試作用治具の設計・製作およびサンプル試作",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "・生産工程改善プランニング、生産工程改善治具の設計・製作",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "半導体用装置および精密装置、部品などの販売を開始",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "また半導体・液晶・デジタル家電・携帯電話などの精密さを要する部品加工や組付用途でサーボプレス需要が急拡大しています",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "また半導体・液晶・デジタル家電・携帯電話などの精密を要する部品加工や組付用途でサーボプレス需要が急拡大しています",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "生産工程の歩留まり向上や、作業者の負担軽減のための改善治具・改善工具のご提案から設計・製作・据付までお客様の御要望に合わせて行っております",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "金型は、製造業において製品などのスタイルの良否や製品の品質を決定する重要な資産であるため、その製作に当たっては通常多くの時間とコストがかけられています",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社侑秀システムサービスの商品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追求した「エコ金型＆装置」で高品質で低コストでのご提供が可能です",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社侑秀システムサービスでは精密金型やパーツ、プレス金型、モールド金型の設計から製作まで一貫して行なっております",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また試作金型による試作部品の製作も行なっております",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "特に精密部品などの金型については、ミクロン単位の正確さが求められ製作が困難ですが、株式会社侑秀システムサービスではお客様のニーズに合わせてプランニングも行なっております",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また金型だけではなく、製作品の金型を利用して精密曲げサーボプレス、関連自動機やレーザートリミング装置等の構想設計から製作、これらの機械を駆使し精密部品の加工も行なっております",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用自動装置の設計・製作／各種金型部品および生産工程改善治具等の設計・製作",
+    "url": "https://eggplant-kumamoto.com/organization/5656/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・フラットパネルディスプレイ製造装置製造業",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "・試作用治具の設計・製作およびサンプル試作",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社のサーボプレス機は、ディンプル曲げの精度を高品質で実現し、多品種に対応するためクイックダイチェンジャーを備えております",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "さらに低騒音や低振動など環境面、また、多品種に対応するフレキシブルな生産性、高張力鋼板やマグネシウム合金など難加工材を含めた加工精度向上などの諸要求からサーボプレス導入機運が高まっています",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "さらに低騒音や低振動など環境面、また、多品種に対応するフレキシブルな生産性、高張力鋼板やマグネ合金など難加工材を含めた加工精度向上などの諸要求からサーボプレス導入機運が高まっています",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "※試作部品の製作あらゆる部品の加工対応を行っております",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "またサーボプレス機は多品種に対応できるようクイックダイチェンジャー機能を備えております",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "また試作金型による試作部品の製作も行なっております",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD・CAMシステムを増強し、設計部門を強化",
+    "url": "https://www.y-s-s.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "CAM（2D/3D）",
+    "url": "https://www.y-s-s.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "Excess-Hybrid（W/C CAM）",
+    "url": "https://www.y-s-s.jp/facility",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "さらに低騒音や低振動など環境面、また、多品種に対応するフレキシブルな生産性、高張力鋼板やマグネシウム合金など難加工材を含めた加工精度向上などの諸要求からサーボプレス導入機運が高まっています",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "サーボプレスは各種シート材のハーフカットおよび樹脂シートの精密プレス装置に最適です",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "この装置は、レーザーを使用して樹脂カットを行います",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 侑秀システムサービス 熊本県 山鹿市",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 侑秀システムサービスへのお問い合わせ",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熊本県山鹿市の侑秀システムサービス｜装置の設計から製作まで — 熊本県山鹿市にある侑秀システムサービスの製品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追及した「エコ装置」で高品質、低コストでのご提供が可能です。",
+    "url": "https://www.y-s-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "熊本県山鹿市の侑秀システムサービス｜精密装置・プレス装置なら当社...侑秀システムサービスの製品・サービス一覧｜イプロスものづくり侑秀システムサービスのカタログ一覧 | イプロスものづくり精密切削加工の依頼を1個から | 短納期対応の切削加工サービス | YUMO...部品実装・表面実装（SMT）｜特殊形状から微細部品まで小ロット対応｜...株式会社侑秀システムサービス（熊本県）の会社概要・役員 | Compalyz... — 熊本県山鹿市にある侑秀システムサービスです。 超精密装置やパーツ、プレス装置、モールド装置の設計から製作、プランニングをユーザー様の開発商品に対する試作装置から部品の加工まで行なっております。 Mar 27, 2015 · 株式会社侑秀システムサービスでは精密金型やパーツ、プレス金型、モールド金型の設計から製作まで一貫して行なっております。 また試作金型による試作部",
+    "url": "https://www.y-s-s.jp/product",
+    "pass": 3
+   },
+   {
+    "quote": "侑秀システムサービスの製品・サービス一覧｜イプロスものづくり — Mar 27, 2015 · 株式会社侑秀システムサービスでは精密金型やパーツ、プレス金型、モールド金型の設計から製作まで一貫して行なっております。 また試作金型による試作部品の製作も行なっております。",
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "侑秀システムサービスのカタログ一覧 | イプロスものづくり — Mar 27, 2015 · 株式会社侑秀システムサービスでは精密金型やパーツ、プレス金型、モールド金型の設計から製作まで一貫して行なっております。 また試作金型による試作部品の製作も行なっております。",
+    "url": "https://mono.ipros.com/company/detail/2035704/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 株式会社侑秀システムサービス株式会社侑秀システムサービス | Egg plant株式会社侑秀システムサービス（熊本県）の会社概要・役員 | Compalyz...株式会社侑秀システムサービス 事業紹介 | イプロスものづくり株式会社侑秀システムサービスの会社概要とプレスリリース株式会社侑秀システムサービスの会社概要・求人情報【2026年時点】| S... — 熊本県山鹿市にある侑秀システムサービスです。 当社では独自の制御技術を搭載し、極めて高い生産性と高精度加工が実現可能な、サーボプレス機の設計・製作、関連する自動機の設計・製作を行なっております。 TOP 企業一覧 株式会社侑秀システムサービス かぶしきがいしゃゆうしゅうしすてむさーびす 株式会社侑秀システムサービス ... 【事業内容】 産業用自動装置の設計・製作／各種金型部品および生産工程改善治具等の設計・製作 同社は",
+    "url": "https://www.y-s-s.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社侑秀システムサービス | Egg plant — TOP 企業一覧 株式会社侑秀システムサービス かぶしきがいしゃゆうしゅうしすてむさーびす 株式会社侑秀システムサービス ... 【事業内容】 産業用自動装置の設計・製作／各種金型部品および生産工程改善治具等の設計・製作",
+    "url": "https://eggplant-kumamoto.com/organization/5656/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社侑秀システムサービス 事業紹介 | イプロスものづくり — 株式会社侑秀システムサービスの商品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追求した「エコ金型＆装置」で高品質で低コストでのご提供が可能です。",
+    "url": "https://mono.ipros.com/product/detail/2000150831/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社侑秀システムサービスの会社概要とプレスリリース — 法人概要 株式会社侑秀システムサービス（ユウシュウシステムサービス）は、2015年設立の熊本県山鹿市鹿央町岩原2130番地1に所在する法人です（法人番号: 1330001010360）。 最終登記更新は2021/12/07で、新規を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/1330001010360/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜熊本県山鹿市の侑秀システムサービス｜精密装置やパー...熊本県山鹿市の侑秀システムサービス｜装置の設計から製作までお問い合わせ - 株式会社 侑秀システムサービス 熊本県 山鹿市お問い合わせ｜システムサービス株式会社お問い合わせ – 行政システム株式会社侑秀システムサービス | 企業情報 | イプロスものづくりお問い合わせ - JustSystems — 熊本県山鹿市にある侑秀システムサービスの製品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追及した「装置」で高品質、低コストでのご提供が可能です。 熊本県山鹿市にある侑秀システムサービスの製品は、部品標準化や共有化、再製による再利用などを考慮した設計であり、かつ材料効率の向上や加工数の低減などを追及した「エコ装置」で高品質、低コストでのご提供が可能です。 Aug 10",
+    "url": "https://www.y-s-s.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 侑秀システムサービス 熊本県 山鹿市 — Aug 10, 2012 · メールマガジンの購読 月曜メルマガ （発注情報を紹介してます） 木曜メルマガ （「挑戦する製造業会員」を紹介しています） 注意事項 本サービスは、案件相談や見積依頼のためのものです。 自社PRや商材の売り込みなどの営業活動は禁止致します。",
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "熊本県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ Aug 1, 2025 · 株式会社侑秀システムサービス | 熊本県山鹿市鹿央町岩原2130番地1 株式会社セイブ | 熊本県熊本市中央区世安町121番地1 株式会社セイブ | 熊本県阿蘇郡西原村大字布田679番地24 株式会社吉村技研 | 熊本県熊本市中央区萩原町10番28号",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "熊本県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "熊本県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "平田機工株式会社 | 熊本県熊本市北区植木町一木１１１番地",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社松尾エンジニアリング | 熊本県菊池市七城町砂田２５７番地６",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社エム・エス・アール | 熊本県菊池市泗水町吉富４０番地１",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイ・エヌ・テック | 熊本県熊本市東区長嶺西１丁目４番１２号",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社プレシード | 熊本県上益城郡嘉島町大字井寺２５０番地９",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富田鉄工 | 熊本県上益城郡嘉島町大字井寺７６番地５",
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ハローワーク菊池（菊池公共職業安定所）【公式】 on X: \"「製造・飲... 「製造・飲食・宿泊業 就職フェアin山鹿市」 10月23日（金）13：00～15：30 山鹿市民交流センター 参加企業（50音順） アースアテンド㈱ ㈱地の塩社 フジクラプレシジョン㈱ ㈱メイソウ やまうちフード㈱ ㈱山清工業九州 ㈱侑秀システムサービス ㈱清流荘 ㈲ ...",
+    "url": "https://x.com/hwkikuchi/status/2108416413727645916",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社侑秀システムサービス - Facebook 株式会社侑秀システムサービス",
+    "url": "https://www.facebook.com/株式会社侑秀システムサービス-469007476502539/",
+    "pass": 3
+   },
+   {
+    "quote": "Masaaki Matsumura (@masaaki.matsumura.90) - Facebook Masaaki Matsumura Yamaga-shi, Kumamoto · 株式会社侑秀システムサービス · 八代工業高等専門学校 Lives in Yamaga, Kumamoto",
+    "url": "https://www.facebook.com/masaaki.matsumura.90/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.y-s-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-s-s.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-s-s.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-s-s.jp/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-s-s.jp/facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-s-s.jp/access",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img007.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img008.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img019.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img020.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img021.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-s-s.jp/wp-content/uploads/product_img022.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2035704/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eggplant-kumamoto.com/organization/5656/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hwkikuchi/status/2108416413727645916",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社侑秀システムサービス-469007476502539/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/masaaki.matsumura.90/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "侑秀システムサービス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.y-s-s.jp/",
+    "https://www.y-s-s.jp/product",
+    "https://mono.ipros.com/company/detail/2035704/category/",
+    "https://mono.ipros.com/company/detail/2035704/catalog/",
+    "https://www.idea-gr.co.jp/assembly/",
+    "https://compalyze.co.jp/company/1330001010360",
+    "https://yumoparts.com/services/machining"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "侑秀システムサービス 会社概要 事業内容",
+   "results": [
+    "https://www.y-s-s.jp/",
+    "https://www.y-s-s.jp/business",
+    "https://eggplant-kumamoto.com/organization/5656/",
+    "https://mono.ipros.com/product/detail/2000150831/",
+    "https://companydata.tsujigawa.com/company2/1330001010360/",
+    "https://compalyze.co.jp/company/1330001010360",
+    "https://salesnow.jp/db/companies/jcbtvgv8mxc3aaaa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "侑秀システムサービス お問い合わせ メール",
+   "results": [
+    "https://www.y-s-s.jp/contact",
+    "https://www.y-s-s.jp/",
+    "https://ja.nc-net.or.jp/company/80149/inquiry/input/",
+    "https://www.sys-service.co.jp/contact/",
+    "https://www.gyosei-system.co.jp/inquiry",
+    "https://mono.ipros.com/company/detail/2035704/",
+    "https://www.justsystems.com/jp/srv/eps/dl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 侑秀システムサービス",
+   "results": [
+    "https://note.com/kunishige_yuki",
+    "https://note.com/shuwasystem/n/n333a84de37e1",
+    "https://note.com/clipcorporation/n/nd114c7838b4d",
+    "https://note.com/takeuchi_posts/n/n636b321c9fe0",
+    "https://note.com/lilysoma0813/n/n491f7af76a45",
+    "https://note.com/lilysoma0813/n/nf60545df896a",
+    "https://note.com/apt_carp9906/n/n372bb60ea12a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 侑秀システムサービス",
+   "results": [
+    "https://x.com/hwkikuchi/status/2108416413727645916",
+    "https://x.com/nuumerauumera",
+    "https://x.com/FANSCLUB_SS",
+    "https://x.com/NhbzT/status/2093858619691565488",
+    "https://x.com/yuuuhka_k1/status/2122102423884058815",
+    "https://x.com/ss_maniac",
+    "https://x.com/NhbzT/status/2117852819659366536"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 侑秀システムサービス",
+   "results": [
+    "https://jp.linkedin.com/in/侑輝-吉川-17018826b",
+    "https://jp.linkedin.com/in/侑輝-吉川-624267243",
+    "https://www.linkedin.com/pub/dir/侑輝/吉川",
+    "https://www.linkedin.com/pub/dir/侑/林",
+    "https://tw.linkedin.com/company/prositek-tech",
+    "https://tw.linkedin.com/in/侑薰-謝-6580541b0",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 侑秀システムサービス",
+   "results": [
+    "https://www.facebook.com/株式会社侑秀システムサービス-469007476502539/",
+    "https://www.facebook.com/masaaki.matsumura.90/",
+    "https://www.facebook.com/p/林侑秀-100063633032191/",
+    "https://www.facebook.com/yao.you.xiu.2025/photos/",
+    "https://www.facebook.com/yukihide.akechi/",
+    "https://www.facebook.com/profile.php/?id=100022589762737",
+    "https://www.facebook.com/100077713205938/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "侑秀システムサービス note 社長",
+   "results": [
+    "https://www.y-s-s.jp/",
+    "https://www.y-s-s.jp/company",
+    "https://houjin.jp/c/1330001010360",
+    "https://fitdb.jp/static/kumamoto/A694751H43.html",
+    "https://compalyze.co.jp/company/1330001010360",
+    "https://www.bizreach.jp/companies/49809/",
+    "https://works.aqsh.co.jp/companies/1330001010360"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "侑秀システムサービス X 投稿",
+   "results": [
+    "https://www.y-s-s.jp/",
+    "https://www.y-s-s.jp/company",
+    "https://en-hyouban.com/company/10056811038/",
+    "https://eggplant-kumamoto.com/organization/5656/",
+    "https://www.facebook.com/株式会社侑秀システムサービス-469007476502539/",
+    "https://compalyze.co.jp/company/1330001010360",
+    "https://x.com/FANSCLUB_SS"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部7頁・検索9回）"
+ }
+}

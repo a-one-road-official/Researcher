@@ -1,0 +1,854 @@
+{
+ "name": "株式会社ケイティーエス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:34:07.286967+00:00",
+ "official_url": "http://www.kts-web.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "http://kts-web.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "・映像・ＩＴ、エンターティメントシステムの開発・製造・販売 ・電子機器応用製品の開発・設計、製造、販売 ・監視カメラシステムの開発、販売 ・メカトロ機器・装置の設計、製造",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/service/iot/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/service/substrate/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/history/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/info/%E4%BC%9A%E7%A4%BE%E5%88%86%E5%89%B2%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "IoT事業",
+    "url": "https://kts-web.jp/info/%E3%82%B1%E3%82%A4%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%B9%E3%81%8C%E3%80%8C%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E4%BA%8B%E6%A5%AD%E6%89%80%E3%80%8D%E3%81%AB/",
+    "pass": 1
+   },
+   {
+    "label": "事業所名",
+    "value": "株式会社ケイティーエス",
+    "url": "https://kts-web.jp/info/%E3%82%B1%E3%82%A4%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%B9%E3%81%8C%E3%80%8C%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E4%BA%8B%E6%A5%AD%E6%89%80%E3%80%8D%E3%81%AB/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 水呉 公明",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "136名　※令和6年4月 時点",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "■ 本社 〒879-1314 大分県杵築市山香町大字南畑5004番地100 TEL:0977-44-6100/FAX:0977-44-6110 ■ 東京事務所 〒140-0001 東京都品川区北品川四丁目7番35号 御殿山トラストタワー9階　FIG東京オフィス TEL:03-6277-2933/FAX:03-6277-0536 ■ 大阪事務所 〒532-0003 大阪府大阪市淀川区宮原5丁目1番28号新大阪八千代ビル別館2階 TEL:06-4807-3920/FAX:06-4807-3923 ■ 日出工場 〒879-1502 大分県速見郡日出町藤原2553-1 TEL:0977-75-8900/FAX:0977-75-8804 ■ 大分事務所 〒870-0823 大分県大分市東大道2丁目5-60 REALIZEビル8階 TEL:097-547-8211/FAX:097-547-8212",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "令和５年　27億2千万円 令和４年　28億5千万円 令和３年　22億5千万円",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "FIG株式会社 〒870-0823 大分県大分市東大道2丁目5番60号 TEL：097-576-8730 モバイルクリエイト株式会社 本社\n                        〒870-0823\n                        大分県大分市東大道2丁目5番60号\n                        TEL：097-576-8181 REALIZE株式会社（旧株式会社石井工作研究所） 〒870-0823\n                        大分県大分市東大道2丁目5番60号\n                        TEL：097-544-1001 ciRobotics株式会社 本社（管理部） 〒870-0823 大分県大分市東大道2丁目5番60号 TEL：097-576-8181 賀来事業所（営業部・技術部） 〒870-0848 大分県大分市賀来北2丁目20番8号 TEL：097-585-5630 株式会社プライムキャスト 〒140-0001 東京都品川区北品川四丁目7番35号 御殿山トラストタワー9階　FIG東京オフィス TE",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "品質を第一に、最新鋭の設備と熟練の作業者により、多品種に対応したフレキシブルな生産体制を整え、多様なニーズに対応したモノづくりを展開しています",
+    "url": "http://kts-web.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "品質を第一に、最新鋭の設備と熟練の作業者により、多品種に対応したフレキシブルな生産体制を整え、多様なニーズに対応したモノづくりを展開しています",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、顧客に満足される製品を提供いたします",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "品質を第一に、最新鋭の設備と熟練の作業者により、多品種に対応したフレキシブルな生産体制を整え、多様なニーズに対応したモノづくりを展開しています",
+    "url": "https://kts-web.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "注文、配膳、下げ膳などを行うサービスロボットの運用提案と設置指導を行い、大分県内をはじめ日本各地で展開しています",
+    "url": "http://kts-web.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "注文、配膳、下げ膳などを行うサービスロボットの運用提案と設置指導を行い、大分県内をはじめ日本各地で展開しています",
+    "url": "https://kts-web.jp/service/iot/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、可愛いデザインとAI音声機能、複数のコミュニケーションを図るマルチモードインタラクションなど、多くの機能を備えた猫型ロボットは多くのホテルやレストランで活躍しています",
+    "url": "https://kts-web.jp/service/iot/",
+    "pass": 1
+   },
+   {
+    "quote": "多様な顧客ニーズに応え、国内生産の高品質な電子機器及び装置、ハードウェア開発、ソフトウェア開発、アートワーク設計など、半導体装置、通信機器、産業機器の製造など、お客さまが満足できる高品質な製品を製造しています",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "20年を超える長年の経験と実績をもとに、FPD(フラットパネルディスプレイ)関連装置や搬送ロボット、制御盤など幅広い業種に関わる装置の設計・組立・部材調達から一貫して対応いたします",
+    "url": "https://kts-web.jp/service/substrate/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガテックを設立（株式会社トッキ半導体事業を分社）",
+    "url": "https://kts-web.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "搬送ロボット、",
+    "url": "https://makerzukan.jp/m/kts-web/",
+    "pass": 3
+   },
+   {
+    "quote": "注文、配膳、下げ膳などを行うサービスロボットの運用提案と設置指導を行い、大分県内をはじめ日本各地で展開しています",
+    "url": "https://kts-web.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当初はタクシーやバスなどの移動体通信に特化していましたが、2015年に半導体・自動車装置製造の「REALIZE(旧:石井工作研究所)」をグループ化したことで、企業としての性格が一変します",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "多くのIT企業がソフトウェアに特化する中、FIGは自社でハードウェア(無線機、ロボット、金型)を製造できる点が最大の差別化要因です",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "また、製造業の視点から見ると、半導体製造装置の精密加工技術を応用した「純国産」の搬送ロボット(AGV/AMR)を製造できる点が強みです",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "経済安全保障の観点や、保守メンテナンスの即応性から、海外製ロボットに対する差別化要因となっています",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": ": 半導体市況の影響で足元の業績では苦戦が続いているものの、受注は拡大見込みです",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・自動車関連装置、搬送ロボット(AGV/AMR)、金型を手がけ、「純国産」の搬送ロボットを製造できる点が強みです",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "また、搬送ロボット市場では、競合に「ダイフク」「オムロン」「中国系メーカー」などがありますが、FIGは「純国産×カスタマイズ」を強みとしています",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "「物流2024年問題」への解(ロボット×IP無線)",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "FIGのソリューションは、REALIZEの搬送ロボット(AGV)が工場・倉庫内の搬送を自動化します",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "匠(Takumi)社との提携により、GTP(棚搬送)型ロボットなどラインナップを拡充しています",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "FIG決算を読み解く｜ロボット・オートメーションが牽引して営業利益48.5％増、営業CFは約3倍",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "主力のIoT・ペイメントが安定して成長したことに加え、ロボット・オートメーションが売上高23.9％増、営業利益54.1％増と高い成長を見せました",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "「IoT・ペイメントの安定成長に加えてロボット・オートメーションが大きく伸び、営業利益は48.5％増",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "特にロボット・オートメーションは、先端半導体工程向けの自動化ソリューションなどを背景に高成長となっています",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット・オートメーションのセグメント利益が",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "現在は先端半導体工程向けの取り組みを進めており、台湾企業との連携による自動化ソリューションの開発や、その技術を他案件へ横展開しています",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "安定したIoT・ペイメントを収益基盤としながら、ロボット・オートメーションを成長分野として伸ばしている構造",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "先端半導体工程への取り組みとして台湾企業と連携した自動化ソリューションを推進しており、その技術やノウハウを他案件へ横展開しています",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "FIGは2025年12月、ドローン及びロボット制御システムを手掛けるciRoboticsの株式をREALIZEへ譲渡しました",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "これに伴い、従来「IoT」に含まれていたドローン・ロボット制御システム事業を「マシーン」へ移し、「ロボット・オートメーション」へ名称変更しています",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット・オートメーションは売上高23.9％増、営業利益54.1％増でした",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "1．ロボット・オートメーションの高成長が続くか",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "最も注目したいのがロボット・オートメーションです",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "先端半導体工程向けの自動化ソリューションをどこまで拡大できるか、さらにそこで培った技術を他案件へ横展開できるかが今後の成長を左右します",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "下半期もロボット・オートメーションの成長が続き、通期計画をどこまで上回れるか",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "・電子機器応用製品の開発・設計、製造、販売",
+    "url": "https://kts-web.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多様な顧客ニーズに応え、国内生産の高品質な電子機器及び装置、ハードウェア開発、ソフトウェア開発、アートワーク設計など、半導体装置、通信機器、産業機器の製造など、お客さまが満足できる高品質な製品を製造しています",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、顧客に満足される製品を提供いたします",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "自社商品を応用した製品やサービスの開発販売",
+    "url": "https://kts-web.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "大手のような画一的な製品ではなく、日本の複雑な工場・倉庫事情に合わせたきめ細かなカスタム対応と、国内サポート体制が差別化要因です",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "匠(Takumi)社との提携により、GTP(棚搬送)型ロボットなどラインナップを拡充しています",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、LIXIL上野緑工場では、浴槽の入庫・一時保管、床材の入庫・一時保管、出庫エリアの製品搬送にAGVを活用しています",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ケイティーエス（大分県速見郡日出町）の受託製造・OEM・組立... — 株式会社ケイティーエスが受託している受託製造・OEM・組立・ユニット組立・EMS・基板実装・ワイヤーハーネスの処理の種類・材質・大きさ・設備。 各社の公式サイトで確認。",
+    "url": "https://makerzukan.jp/m/kts-web/",
+    "pass": 3
+   },
+   {
+    "quote": "KTS | 株式会社ケイティーエス | 未来をつくる、技術力と想像力。 — ホテル業界向けのシステムの導入支援から開発、製造、メンテナンス、プリント基板関係、産業用装置向けの機器の組立及び自社製品の開発等を行っています。 独自の付加価値商品を創造し、地域の発展に寄与します。",
+    "url": "https://kts-web.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "基板事業 | KTS | 株式会社ケイティーエス — ホテル業界向けのシステムの導入支援から開発、製造、メンテナンス、プリント基板関係、産業用装置向けの機器の組立及び自社製品の開発等を行っています。 独自の付加価値商品を創造し、地域の発展に寄与します。",
+    "url": "https://kts-web.jp/service/assembly/",
+    "pass": 3
+   },
+   {
+    "quote": "水処理装置、環境装置の総合技術商社 – 株式会社KTS【ケイティーエス... — 45年以上に亘る水処理装置、環境装置の販売経験を社会に還元すること。 高品質・高性能・低価格の最適メーカーを提案できる唯一無二の総合技術商社です。",
+    "url": "https://kts-inc.net/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | KTS | 株式会社ケイティーエス — COMPANY PROFILE 会社概要 社名 株式会社ケイティーエス（英語表記 ：KTS Co., Ltd.） 設立 1981年2月27日 代表者 代表取締役社長 水呉 公明 資本金 9,800万円 従業員数 136名 ※令和6年4月 時点 事業案内 ・映像・IT、エンターティメントシステムの開発・製造・販売",
+    "url": "https://kts-web.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "水処理装置、環境装置の総合技術商社 – 株式会社KTS【ケイティーエス... — HOME 弊社の特徴 事業内容 会社案内 お問合わせ プライバシーポリシー Copyright © 水処理装置、環境装置の総合技術商社 All Rights Reserved.",
+    "url": "https://kts-inc.net/",
+    "pass": 3
+   },
+   {
+    "quote": "KTS | 株式会社ケイティーエス | 未来をつくる、技術力と想像力。 — IoT事業 多様な設計力でお客様の 細かな要求にも全力で対応します 3D設計図面 3DCADソフト（iCAD）を用いて、機械設計・機構設計・筐体設計、回路設計などを行なっており、専用機から量産機まであらゆるニーズに対応しています。",
+    "url": "https://kts-web.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | KTS | 株式会社ケイティーエス — 各種お問い合せは下記のフォームよりお願い致します。 必要事項をご記入の上、「入力内容の確認画面へ」を押してください。 後日、担当者よりメールでご連絡致します。 こちらからのメールが届かない場合には、お問い合わせ下さい。 Please fill out the form ...",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | ケイティーエス — お問合せ HOME お問合せ Copyright © ケイティーエス All Rights Reserved. Powered by WordPresswith Lightning Theme& VK All in One Expansion Unit MENU 事業案内",
+    "url": "https://kts-j.com/お問合せ/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "When you use the KTS's website, you may be asked for personal information such as your name, email address, phone number, and address. By providing KTS with your information, you consent to the use of your personal information in accordance with KTS's Privacy Policy. If you do not agree, please do not provide any personal information.",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "KTS assumes no responsibility or liability for any damages resulting from the use of information obtained from this website or external links.",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "また、製造業の視点から見ると、半導体製造装置の精密加工技術を応用した「純国産」の搬送ロボット(AGV/AMR)を製造できる点が強みです",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・自動車関連装置、搬送ロボット(AGV/AMR)、金型を手がけ、「純国産」の搬送ロボットを製造できる点が強みです",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | KTS | 株式会社ケイティーエス",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "後日、担当者よりメールでご連絡致します",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "A representative will contact you soon.",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様が当サイトをご利用される場合に、お客様のお名前、メールアドレス、電話番号、住所等の個人情報をお伺いする場合があります",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "When you use the KTS's website, you may be asked for personal information such as your name, email address, phone number, and address. By providing KTS with your information, you consent to the use of your personal information in accordance with KTS's Privacy Policy. If you do not agree, please do not provide any personal information.",
+    "url": "https://kts-web.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "FIG株式会社:地方発、異色の成長ストーリー「通信」と「製造」を束ね... Jan 16, 2026 · ケイティーエス (IoT・スマートホテル): コロナ禍の影響から回復基調にあるものの、想定より遅れています。 客室向けVOD/TVシステム、Wi-Fi構築を手がけ、客室テレビとスマホを連携させた内線機能「Smart-Call」など、ホテルの省人化DXを推進しています。",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "FIG決算を読み解く｜ロボット・オートメーションが牽引して営業利益48... Aug 17, 2026 · 一方、ケイティーエスのホテルマルチメディアシステムは、引き続き厳しい状況です。 営業体制やサービス基盤の整備を進めていますが、ここは改善余地として残っています。 ロボット・オートメーション 売上高：28.61億円（前年同期比23.9％増）",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ＦＩＧ株式会社:地方発、異色の成長ストーリー「通信」と「製造」を束ねた独自性:大分から始まった「現場OS型」企業の誕生｜セオドア アカデミー",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "ＦＩＧ株式会社:地方発、異色の成長ストーリー「通信」と「製造」を束ねた独自性:大分から始まった「現場OS型」企業の誕生",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "「地方発のベンチャー企業が、日本の労働力不足を解決する切り札になる」そう聞いて、どんな会社を想像しますか?",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "派手なIT企業? それとも、AI技術を駆使したスタートアップ? 実は今回ご紹介する",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "大分県から始まった、IoTとモノづくりを融合させた「現場起点のDX企業」です。多くの企業がソフトウェアに特化する中、FIGは自社でハードウェアまで製造できる「現場力」を持ち、タクシー・バス業界や工場・倉庫の省人化に実働するソリューションを提供しています。",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "今回のNOTEでは、2025年第3四半期の決算資料をもとに、なぜFIGが今、日本経済最大の課題である「人手不足」と「DX」の交差点で注目されているのか深掘りします。",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "地方発、異色の成長ストーリー―：「通信」と「製造」を束ねた独自性",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "FIGの前身は、2002年に大分県で設立された「モバイルクリエイト株式会社」です。当初はタクシーやバスなどの移動体通信に特化していましたが、2015年に半導体・自動車装置製造の「REALIZE(旧:石井工作研究所)」をグループ化したことで、企業としての性格が一変します。",
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "pass": 3
+   },
+   {
+    "quote": "FIG決算を読み解く｜ロボット・オートメーションが牽引して営業利益48.5％増、営業CFは約3倍。次の焦点は高成長の持続性｜タイスケ｜決算から学ぶ日本株",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "FIG決算を読み解く｜ロボット・オートメーションが牽引して営業利益48.5％増、営業CFは約3倍。次の焦点は高成長の持続性",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "FIG株式会社（4392）の2026年12月期第2四半期（中間期）決算を見ていきます。",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "売上高75.16億円、営業利益5.82億円となり、売上高は前年同期比13.7％増、営業利益は48.5％増",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "でした。経常利益も50.8％増と大きく伸びています。",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "主力のIoT・ペイメントが安定して成長したことに加え、ロボット・オートメーションが売上高23.9％増、営業利益54.1％増と高い成長を見せました。",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "最終利益は10.6％増にとどまっており、営業利益ほど伸びていません。",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   },
+   {
+    "quote": "営業利益は中間期時点で通期計画の58.2％まで進捗",
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "官報決算データベース on X: \"株式会社ケイティーエス 2025年12月期 ... 株式会社ケイティーエス 2025年12月期 決算 売上高: 24億2000万円 営業利益: 4600万円 経常利益: 5600万円 純利益: 6300万円 総資産: 20億600万円 https://t.co/G8vBY2AE4U 15 Nov 2026 07:24:59",
+    "url": "https://x.com/kessan_db/status/2121867042227892281",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社kts（ケイティーエス） | Kyoto-shi Kyoto 株式会社kts（ケイティーエス） Jul 19 五・一五事件（ごいちごじけん）は、1932年（昭和7 年）5月15日に日本で起きたクーデター事件です。 軍青年将校らが中心となり、内閣総理大臣官邸や立憲 政友会本部などを襲撃し、犬養毅首相を暗殺しました 。",
+    "url": "https://www.facebook.com/株式会社ｋｔｓケイティーエス-109866454675650/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイティーエス - Facebook 株式会社ケイティーエス",
+    "url": "https://www.facebook.com/株式会社ケイティーエス-1435365483342727/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kts-web.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/iot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/substrate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/substrate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/service/iot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/info/%E4%BC%9A%E7%A4%BE%E5%88%86%E5%89%B2%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/info/%E3%82%B1%E3%82%A4%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%B9%E3%81%8C%E3%80%8C%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E4%BA%8B%E6%A5%AD%E6%89%80%E3%80%8D%E3%81%AB/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://kts-web.jp/wp/wp-content/themes/kts_themes/assets/img/top/img_about-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makerzukan.jp/m/kts-web/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-inc.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kts-web.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kts-staff.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kts-corp.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2121867042227892281",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社ｋｔｓケイティーエス-109866454675650/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社ケイティーエス-1435365483342727/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2121867042227892281",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイティーエス 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://makerzukan.jp/m/kts-web/",
+    "https://kts-web.jp/",
+    "https://kts-web.jp/service/assembly/",
+    "https://kts-inc.net/",
+    "https://denken-inverter.com/trial/",
+    "http://k-tech-art.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイティーエス 会社概要 事業内容",
+   "results": [
+    "https://kts-web.jp/company/",
+    "https://kts-inc.net/",
+    "https://kts-web.jp/",
+    "https://kts1985.com/company/",
+    "https://kts-tokyo.com/company/",
+    "https://www.kts-staff.co.jp/company/",
+    "https://kts-tokyo.com/service/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイティーエス お問い合わせ メール",
+   "results": [
+    "https://kts-web.jp/contact/",
+    "https://www.kts-staff.co.jp/contact/",
+    "https://www.kts-corp.com/contact",
+    "https://kts-tokyo.com/contact/",
+    "https://kts-j.com/お問合せ/",
+    "https://kts-inc.net/お問合わせ/",
+    "https://k-t-s.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ケイティーエス",
+   "results": [
+    "https://note.com/katy",
+    "https://note.com/seodoa_academy/n/n33f5a687f14c",
+    "https://note.com/taisuke_invest/n/nf9fad40e6575",
+    "https://note.com/kaisyakachitrend/n/nfe186b0e7136",
+    "https://tales.note.com/",
+    "https://note.com/gunma_tax/n/n916de6eb5031",
+    "https://note.com/akitobase/n/nc2f6862ca370"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ケイティーエス",
+   "results": [
+    "https://x.com/kessan_db/status/2121867042227892281",
+    "https://x.com/9keity78597",
+    "https://x.com/KTS_lockon",
+    "https://x.com/keichan0110",
+    "https://x.com/kazeotokeze",
+    "https://x.com/kei_tii",
+    "https://x.com/kttakatakanet"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ケイティーエス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ケイティーエス",
+   "results": [
+    "https://www.facebook.com/株式会社ｋｔｓケイティーエス-109866454675650/",
+    "https://www.facebook.com/株式会社ケイティーエス-1435365483342727/",
+    "https://www.facebook.com/kk.skt/",
+    "https://www.facebook.com/p/株式会社ケイテイエス-100070445893604/",
+    "https://www.facebook.com/ケイティエス-大分-287388261384785/",
+    "https://www.facebook.com/p/株式会社ケイティー-100063489733128/",
+    "https://www.facebook.com/kthomesinc/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイティーエス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kts-web.jp/company/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://kts-web.jp/message/",
+    "https://www.kts-staff.co.jp/greeting/",
+    "https://kts1985.com/company/",
+    "https://www.cts-h.co.jp/company/management/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイティーエス X 投稿",
+   "results": [
+    "https://x.com/kessan_db/status/2121867042227892281",
+    "https://x.com/catiesanime",
+    "https://x.com/KTS_lockon",
+    "https://x.com/nitron_kt/status/2127387486011990413",
+    "https://x.com/katydesignworks/status/2092980818876743832",
+    "https://x.com/keity_GR/status/2081879276073472210",
+    "https://x.com/wnvb0/status/2127709589391253823"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部15頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部15頁・検索9回）"
+ }
+}

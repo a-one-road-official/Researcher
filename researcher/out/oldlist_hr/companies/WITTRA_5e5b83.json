@@ -1,0 +1,1025 @@
+{
+ "name": "WITTRA",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜AI送信済み",
+ "researched_at": "2026-12-01T19:16:03.337744+00:00",
+ "official_url": "https://www.wittra.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "At airports and heavy process industry, the bottleneck is not intelligence — it is the infrastructure.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "In industrial environments, unplanned downtime alone can represent double-digit revenue impact.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Developed and produced by Europe.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "• Cloud or on-prem data control.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "(list price €790)",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Localization with UWB",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision tracking should not require new cabling, new infrastructure or production shutdowns.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "No production interruption.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Wireless precision where it creates measurable value.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our innovative Hybrid Real-Time Location System for asset tracking and sensor data unlocks previously impossible use cases with the market’s quickest Return on Investment.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Wittra turns the physical world into real-time data using hybrid connectivity, precise positioning and intelligent network governance.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Hybrid Real-Time Location System (RTLS), powered by Ultra-Wideband (UWB) and 6LoWPAN mesh technology, is winning deals weekly because of its unparalleled performance and value. We want to partner with innovative companies who can add value with end-user software applications and professional services.",
+    "url": "https://www.wittra.io/partnership-2/",
+    "pass": 1
+   },
+   {
+    "quote": "WiTTRA´s Hybrid Network vastly outperforms other RTLS solutions when it comes to RoI and cost-effectiveness, with scalable precision versus cost. The installation requires zero data cabling, delivering unmatched installation simplicity and effortless scalability.",
+    "url": "https://www.wittra.io/partnership-2/",
+    "pass": 1
+   },
+   {
+    "quote": "WiTTRA provides the sensor hardware, network infrastructure and APIs for value-added resellers to build great end-user experiences.",
+    "url": "https://www.wittra.io/partnership-2/",
+    "pass": 1
+   },
+   {
+    "quote": "We promote an honest, open and fair working environment. We encourage respect for individuals from both inside and outside the organisation.",
+    "url": "https://www.wittra.io/about/wittra-values/",
+    "pass": 1
+   },
+   {
+    "quote": "Through ingenuity, persistence and with a passion for solving the impossible, WiTTRA continues to drive innovation, amply demonstrated by a large and growing number of Patents. WiTTRA Patented Technology, with 16 Patent Families and in excess of 68 Patents approved or pending, WiTTRA continues to redefine positioning technology previously considered unimaginable.",
+    "url": "https://www.wittra.io/about/wittra-patented-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "A tangible outcome of this continual effort has been a literal game-changer for IoT – the ability to implement quick, low-cost Proof of Concept installations (we call it Proof of Value because it takes the customer directly to the business value).",
+    "url": "https://www.wittra.io/about/wittra-patented-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Compared to a standard PoC cost of $100k upwards and 6+ months to implement, we are providing PoV’s for $10k and doing it within one week! Furthermore, the Total Cost of Ownership for WiTTRA technology in the full site implementation is landing between 70 – 80% less than competing technologies that provide both sensor and positioning data!",
+    "url": "https://www.wittra.io/about/wittra-patented-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "In the spring of 2011, Håkan Dackefjord was out on his routine run when he spotted a brand-new bicycle leaning against a tree. Every day for the next week he passed by the same bicycle, leaning against the tree untouched. Seeing the bicycle in this way made him wonder if it had been stolen or misplaced. Either way, it was a terrible waste of such a brilliant piece of equipment.",
+    "url": "https://www.wittra.io/about/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance and Data Protection",
+    "url": "https://www.wittra.io/about/our-team/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance and Data Protection",
+    "url": "https://www.wittra.io/about/join-our-team/",
+    "pass": 1
+   },
+   {
+    "quote": "WiTTRA offers a unique hybrid Real-Time Location System (RTLS) solution that combines multiple tracking technologies to optimize airport operations. With our proven technology, we can create an efficient and seamless system for asset management, passenger service and security.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring of baggage handling flows to identify bottlenecks and improve efficiency.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved service for special baggage (e.g. strollers and skis) through automated positioning.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated route improvements to reduce waiting times and queuing in the airport area",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Tracking of ground personnel to improve resource allocation and ensure rapid response when needed.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital presence systems for efficient scheduling and a better working environment.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring of passenger movements to improve queue management at security checks and boarding.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated VIP service and assistance for priority passengers with special needs.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "WiTTRA deployed an RTLS network in all public spaces (100,000 m2) at Stockholm Arlanda Airport (4 terminals over 4 levels, approximately 70 gates), and tags were installed on wheelchairs to track their location.",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "For modern airports, reliable PRM service is essential, especially as demand increases due to an aging population. Manual wheelchair handling is error-prone, resulting in inefficient operations and unnecessary stress for staff and passengers. Digitalized wheelchair tracking is enabling airports to transform their PRM management.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing PRM services",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplifies and improves the delivery of PRM services.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Improves workflow for airport staff.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports predictive maintenance.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Informs procurement and capacity planning.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "18M passengers (130 000 PRM) / year.",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and Scalability",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "GPS & private 5G —",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven where autonomy",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Every figure below is pre-robot ROI",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "proven and everyone wants the same floor.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Ladle tracking and pre-heating in furnace zones beyond 150°C — where competing technologies proved ineffective.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "225,000 m² of steel works — ±0.5 m precision in 18 zones, ±5 m across 95% of the site, at 90–95% lower network cost than cabled alternatives.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "ROI figures customer-reported per deployment — all earned pre-robot; reference sites are robot-ready.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "A compact product family — Sense360 tags, positioning beacons, sub-metre",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Sub-metre precision RTLS for industrial IoT.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "site-wide ±5 m coverage to ±0.5 m 3D precision by deployment. TPM-secured. Cloud or on-premises.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Developed and produced in Europe, operated at a",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "programs are open: reserve a slot and build with us.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Every world model reads the layer natively — zero integration per robot.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "warehouse aisle, from the mine face to the airport apron, to the perimeter fence — where",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "construction, agriculture, commercial prop-tech and smart-city operations run on the",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In industrial environments, unplanned downtime alone can represent double-digit revenue impact.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Most industrial and airport networks grow into fragmentation — multiple radios, gateways, consoles operating in silos and a legacy of sensors.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "senses they need to understand and automate industrial operations.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Stay updated and subscribe to our monthly newsletter where you can read, listen, learn and find out more about developments in industrial digitalization, Physical AI and WiTTRA.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine-level energy intelligence across manufacturing — ~60% lower upfront investment than alternatives.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "third-party industrial sensors",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Sub-metre precision RTLS for industrial IoT.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrates with existing industrial software and digital twin environments.",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the factory floor",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "physical AI is no longer restricted to factory floors. From the manufacturing line to the",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "warehouse aisle, from the mine face to the airport apron, to the perimeter fence — where",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouses & logistics",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "A range of Click-On sensors and sensor interfaces are available, providing the capability to add an unlimited range of industrial grade sensors from either WiTTRA or off-the-shelf sensor vendors.",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "built for demanding outdoor and industrial conditions.",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision positioning for industrial IoT, RTLS and real-time asset tracking —",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "Extends the network with industrial-grade climate sensing — part of a growing range",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "third-party industrial sensors into the Wittra network.",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware & Mechanics - Design for manufacturing",
+    "url": "https://updal.se/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We also designed the mechanics based on the customer's industrial design (ID). The product was optimized for high-volume manufacturing while keeping the original look and design.",
+    "url": "https://updal.se/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Updal is working together with Wittra Sweden AB to develop a smart and compact hardware solution for industrial asset tracking.",
+    "url": "https://updal.se/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The product uses sub-GHz wireless technology, giving long communication range even in difficult environments. By combining Updal's hardware and mechanical design expertise with Wittra's software platform, we are creating a reliable and innovative IoT solution for the industrial market",
+    "url": "https://updal.se/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "End-to-end embedded development, from schematics and firmware to CE certification and pilot manufacturing.",
+    "url": "https://updal.se/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "In industrial environments, unplanned downtime alone can represent double-digit revenue impact.",
+    "url": "https://www.wittra.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We recognize success comes by being open to different strengths, ideas and through the empowerment of individuals. We remain committed to ensuring a diverse and inclusive culture throughout the organisation. We place great importance on establishing a workplace where employees can demonstrate their potential to the fullest, and an environment which is truly inclusive.",
+    "url": "https://www.wittra.io/about/wittra-values/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhanced Time of Arrival Positioning System",
+    "url": "https://www.wittra.io/about/wittra-patented-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-positioning sensor mesh carrying real-time positioning, environmental awareness and",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "walls when the fleet arrives. That is the reason to invest now — not when robots are",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "UWB click-ons and hybrid gateways — deployed without wired infrastructure, carrying",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "A small wireless beacon that forms part of the 6LoWPAN mesh — the anchor of",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "Extends the network with industrial-grade climate sensing — part of a growing range",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "WiTTRA provides the sensor hardware, network infrastructure and APIs for value-added resellers to build great end-user experiences.",
+    "url": "https://www.wittra.io/partnership-2/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM licensing of the patented positioning technology:",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "To find out more, contact us at info@wittra.io",
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "pass": 1
+   },
+   {
+    "quote": "To find out more, contact us at info@wittra.io",
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Wittra IoT solution — Wittra IoT solution Wittra https://www.wittra.io",
+    "url": "https://www.wittra.io/",
+    "pass": 3
+   },
+   {
+    "quote": "WiTTRA's Unified Gateway for a hybrid IoT network | Siemens — WiTTRA's Unified Gateway for a hybrid IoT network | Siemens Siemens https://www.siemens.com > Home > 製品",
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Wittra — Spatial Intelligence for the Autonomous World · 3D ... — Wittra — Spatial Intelligence for the Autonomous World · 3D ... wittra.ai https://wittra.ai",
+    "url": "https://wittra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruggedized Hybrid Gateway - Wittra — Ruggedized Hybrid Gateway - Wittra Wittra https://www.wittra.io > products > rug...",
+    "url": "https://www.wittra.io/products/ruggedized-hybrid-gateway/",
+    "pass": 3
+   },
+   {
+    "quote": "WiTTRA Networks AB – Offering a range of technologies to ... — WiTTRA Networks AB – Offering a range of technologies to ... CIO Bulletin https://ciobulletin.com > profile > witt...",
+    "url": "https://ciobulletin.com/magazine/profile/wittra-networks-ab-iot-sensors",
+    "pass": 3
+   },
+   {
+    "quote": "Partnership - Wittra — Partnership - Wittra Wittra https://www.wittra.io > partnership-2",
+    "url": "https://www.wittra.io/partnership-2/",
+    "pass": 3
+   },
+   {
+    "quote": "1000345 Wittra | Mouser 日本 — 1000345 Wittra | Mouser 日本 mouser.jp https://www.mouser.jp > ProductDetail > Wittra",
+    "url": "https://www.mouser.jp/ProductDetail/Wittra/1000345?qs=eP2BKZSCXI7wK6lxUzTjmg%3D%3D&srsltid=AY6E963Dn5c0jXyji3E0x8y5dinvQeAARM_K-k9Hm4AAUuJpoILvC3cu",
+    "pass": 3
+   },
+   {
+    "quote": "Wittra Spatial Intelligence | LinkedIn — Wittra Spatial Intelligence | LinkedIn LinkedIn Sverige https://se.linkedin.com > wittra",
+    "url": "https://se.linkedin.com/company/wittra",
+    "pass": 3
+   },
+   {
+    "quote": "Wittra Networks AB - Siemens — Wittra Networks AB - Siemens Siemens https://www.siemens.com > Home > Ecosystem",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "Products — Wittra · The Hardware of Physical AI: Sense Mesh ... — Products — Wittra · The Hardware of Physical AI: Sense Mesh ... wittra.ai https://wittra.ai > products",
+    "url": "https://wittra.ai/products",
+    "pass": 3
+   },
+   {
+    "quote": "Case : Wittra — Case : Wittra Wittra https://www.wittra.io > case-wittra",
+    "url": "https://www.wittra.io/case-wittra/",
+    "pass": 3
+   },
+   {
+    "quote": "Case : Silver Weibull - Wittra — Case : Silver Weibull - Wittra Wittra https://www.wittra.io > case-silver-wei...",
+    "url": "https://www.wittra.io/case-silver-weibull/",
+    "pass": 3
+   },
+   {
+    "quote": "WiTTRA | Platforms — WiTTRA | Platforms Wittra https://www.wittra.io > platforms",
+    "url": "https://www.wittra.io/platforms/",
+    "pass": 3
+   },
+   {
+    "quote": "WiTTRA Values — WiTTRA Values Wittra https://www.wittra.io > wittra-values",
+    "url": "https://www.wittra.io/about/wittra-values/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Martin Witt (@martin_dewitt) / Posts / X ”Ett liv tillsammans” Det ringer på dörrklockan. Helvete, tänker du, vem är det som ringer på så här dags på julafton. Du kisar ut genom gardinen, det är en sån där lagom vinter. Lagom varm för att betyda regn istället … wittra.wordpress.com 💬 0 🔄 0 🤍 0",
+    "url": "https://x.com/martin_dewitt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wittra Spatial Intelligence | LinkedIn Wittra Spatial Intelligence | LinkedIn LinkedIn Sverige https://se.linkedin.com > wittra",
+    "url": "https://se.linkedin.com/company/wittra",
+    "pass": 3
+   },
+   {
+    "quote": "Wittra Spatial Intelligence's Post - LinkedIn Wittra Spatial Intelligence's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > w...",
+    "url": "https://www.linkedin.com/posts/wittra_6g-iot-vinnova-activity-7401545749550759937-A5yS",
+    "pass": 3
+   },
+   {
+    "quote": "Warwick Taws – CTO at Wittra Networks AB | LinkedIn Warwick Taws – CTO at Wittra Networks AB | LinkedIn LinkedIn Sverige https://se.linkedin.com > ...",
+    "url": "https://se.linkedin.com/in/warwick-taws-93a2301",
+    "pass": 3
+   },
+   {
+    "quote": "Wittra Spatial Intelligence | 10 comments - LinkedIn Wittra Spatial Intelligence | 10 comments - LinkedIn LinkedIn https://www.linkedin.com > posts > w...",
+    "url": "https://www.linkedin.com/posts/wittra_physicalai-spatialintelligence-autonomoussystems-activity-7496253797300826112-Lh8o",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wittra.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/partnership-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/about/wittra-values/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/about/wittra-patented-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/about/our-history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/about/our-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/about/join-our-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/solutions-for-airports/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wittra.io/digitalized-wheelchair-tracking/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.wittra.io/wp-content/uploads/2023/12/Logos-Footer.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wittra.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se.linkedin.com/company/wittra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wittra.ai/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://updal.se/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories?utm_medium=reseller&utm_source=partners&utm_campaign=202101-glo-PartnershipAlwaysOn-en_OP63985&utm_term=PIDSIT00004058",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyperionpartners.net/service/white-label-iot-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wirediq.com/partners/white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bflexion.com/news/vcita-secures-15m-growth-funding-round-led-forestay-capital",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaps.com/hr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/martin_dewitt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/company/wittra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/wittra_6g-iot-vinnova-activity-7401545749550759937-A5yS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/in/warwick-taws-93a2301",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/wittra_physicalai-spatialintelligence-autonomoussystems-activity-7496253797300826112-Lh8o",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WITTRA 日本 導入",
+   "results": [
+    "https://www.wittra.io/",
+    "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "https://wittra.ai/",
+    "https://www.wittra.io/products/ruggedized-hybrid-gateway/",
+    "https://ciobulletin.com/magazine/profile/wittra-networks-ab-iot-sensors",
+    "https://jp.linkedin.com/pulse/future-proof-your-business-long-term-benefits-wittras-asset-tracking?tl=ja",
+    "https://www.siemens.com/fi-fi/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "https://www.wittra.se/wp-content/uploads/2021/10/wittra-brochure-add-ons.pdf",
+    "https://www.soumu.go.jp/main_content/001050453.pdf",
+    "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-asset-tracking-rtls-and-sensor-data/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WITTRA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.wittra.io/",
+    "https://www.siemens.com/ja-jp/products/wittra-networks-ab-wittra-s-unified-gateway-for-a-hybrid-iot-network/",
+    "https://www.wittra.io/partnership-2/",
+    "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner",
+    "https://www.mouser.jp/ProductDetail/Wittra/1000345?qs=eP2BKZSCXI7wK6lxUzTjmg%3D%3D&srsltid=AY6E963Dn5c0jXyji3E0x8y5dinvQeAARM_K-k9Hm4AAUuJpoILvC3cu",
+    "https://dairiten-system.com/",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.wvision.co.jp/company/agency/",
+    "https://www.ubibot.co.jp/pages/partners?srsltid=AY6E963gh1WEx7_8gd739SGNgAL4GSmU_HoQS50o9Mvd0BmlwaNmo3To",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WITTRA Japan",
+   "results": [
+    "https://www.wittra.io/",
+    "https://se.linkedin.com/company/wittra",
+    "https://www.siemens.com/ja-jp/ecosystem/wittra-networks-ab/",
+    "https://wittra.ai/products",
+    "https://www.vistra.com/locations/asia-pacific/japan",
+    "https://www.wittra.io/products/",
+    "https://wistainternational.com/association/wista-japan/",
+    "https://www.wipro.com/en-JP/",
+    "https://www.morsemicro.com/news/wireless-broadband-alliance-proves-wi-fi-halow-readiness-with-successful-real-world-iot-field-trials-in-japan",
+    "https://wittra.ai/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "WITTRA manufacturing customer case study",
+   "results": [
+    "https://www.wittra.io/case-wittra/",
+    "https://www.wittra.io/case-silver-weibull/",
+    "https://updal.se/case-studies",
+    "https://www.3ds.com/insights/customer-stories/wittur/?utm_medium=reseller&utm_source=partners&utm_campaign=202101-glo-PartnershipAlwaysOn-en_OP63985&utm_term=PIDSIT00004058",
+    "https://www.revenera.com/resources/case-studies/vitria-enhances-the-user-experience-starting-with-the-installation-process",
+    "https://www.siemens.com/en-us/products/wittra-networks-ab-wittra-asset-tracking-rtls-and-sensor-data/",
+    "https://www.linkedin.com/posts/wittra_wittra-physicalai-decide-activity-7468602949225566208-jDhR",
+    "https://mobilarisindustrialsolutions.se/news/mobilaris-industrial-solutions-and-wittra-networks-in-unique-collaboration-to-transform-asset-and-material-tracking/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.wittra.io/case-arcelormittal/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WITTRA white label OR reseller OR partner program",
+   "results": [
+    "https://hyperionpartners.net/service/white-label-iot-program/",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.wittra.io/platforms/",
+    "https://viirtue.com/partner-program/white-label/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.intermedia.com/resellers",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://webinone.com/reseller-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WITTRA founded funding employees revenue",
+   "results": [
+    "https://www.wittra.io/about/wittra-values/",
+    "https://www.bflexion.com/news/vcita-secures-15m-growth-funding-round-led-forestay-capital",
+    "https://gaps.com/hr/",
+    "https://bullfincher.io/",
+    "https://www.linkedin.com/posts/dmartell_2-employees-ai-and-1-billion-in-revenue-activity-7446327602937479168-l9rC",
+    "https://getlatka.com/companies/weka.io",
+    "https://www.accel-kkr.com/wistia-raises-17-million-to-buyout-investors/",
+    "https://www.pmf.show/blog/weka-liran-zvibel-100m-arr-1-6b-valuation-strategic-investors-deep-tech",
+    "https://advertisingweek.com/aw360/news/the-ai-native-startup-why-your-next-10m-round-wont-triple-your-headcount/10416",
+    "https://www.crunchbase.com/organization/wittra"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com WITTRA",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WITTRA",
+   "results": [
+    "https://x.com/mikaelnygren",
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/martin_dewitt",
+    "https://help.x.com/en",
+    "https://docs.x.com/x-api/migrate/x-api-endpoint-map",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://about.x.com/content/dam/about-twitter/en/brand-toolkit/downloads/twitter-external-brand-guidelines-01272021.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com WITTRA",
+   "results": [
+    "https://se.linkedin.com/company/wittra",
+    "https://www.linkedin.com/posts/wittra_6g-iot-vinnova-activity-7401545749550759937-A5yS",
+    "https://se.linkedin.com/in/warwick-taws-93a2301",
+    "https://www.linkedin.com/posts/wittra_physicalai-spatialintelligence-autonomoussystems-activity-7496253797300826112-Lh8o",
+    "https://www.linkedin.com/posts/wittra_wittras-unified-gateway-and-mioty-transforming-activity-7099658279433179136-QF0A?trk=public_profile_like_view",
+    "https://se.linkedin.com/in/h%C3%A5kan-dackefjord-65365547",
+    "https://se.linkedin.com/in/magnus-%C3%B6lund-09518618",
+    "https://www.linkedin.com/posts/wittra_wittra-physicalai-decide-activity-7468602949225566208-jDhR",
+    "https://se.linkedin.com/in/mrezaurrahman",
+    "https://www.linkedin.com/company/wittra"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com WITTRA",
+   "results": [
+    "https://www.facebook.com/groups/420597021966724/posts/2034902090536201/",
+    "https://www.facebook.com/rezaur.rahman.sajol/",
+    "https://www.facebook.com/EmbassyofIndiaSweden/posts/dr-revathi-mannepalli-indias-candidate-for-director-of-the-itu-radiocommunicatio/1482900703873764/",
+    "https://www.facebook.com/groups/322989082429902/posts/1637906660938131/",
+    "https://www.facebook.com/groups/2561349470625598/posts/29219270824406767/",
+    "https://www.facebook.com/groups/NationalOpenUniversityOfNigeriaReports/posts/4694253594152676/",
+    "https://www.facebook.com/weareconverge/videos/notable-miracle-20-an-important-update-from-our-pastor-regarding-our-home-at-161/2012047726200290/",
+    "https://www.facebook.com/groups/1627084564213052/posts/4221635864757896/",
+    "https://www.facebook.com/groups/743965915997852/posts/2864201240640965/",
+    "https://www.facebook.com/wittra/posts/håkan-dackefjord-ceo-of-wittra-networks-ab-talks-about-wittras-achievements-over/664592805456446/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WITTRA note 社長",
+   "results": [
+    "https://note.com/wits_jp/n/na2da4484bbe6",
+    "https://www.wits.com/jp/about-us/global/",
+    "https://note.com/wits_jp/n/n1fa2759e8597",
+    "https://note.com/wits_jp/n/n88d8a3dc1200",
+    "https://www.wits.com/jp/about-us/wits-japan/information/",
+    "https://www.wits.com/jp/about-us/",
+    "https://www.wits.com/jp/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.wittra.io/news/letter-from-the-ceo/",
+    "https://www.wittra.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WITTRA X 投稿",
+   "results": [
+    "https://help.x.com/ja/using-x/mentions-and-replies",
+    "https://x.com/?lang=ja",
+    "https://koneta.nifty.com/koneta_detail/1141008024346_1.htm",
+    "https://contents.digitallab.jp/twitter-for-beginner.html",
+    "https://twdesk.com/help/basic/h230/",
+    "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00643/",
+    "https://note.com/socialselling/n/n80449faef8e2",
+    "https://publish.x.com/",
+    "https://www.wittra.io/",
+    "https://x.com/hashtag/Wittra"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

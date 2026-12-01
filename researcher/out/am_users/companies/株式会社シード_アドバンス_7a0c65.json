@@ -1,0 +1,424 @@
+{
+ "name": "株式会社シード・アドバンス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:44:52.732578+00:00",
+ "official_url": "http://www.seed-advance.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "百瀬　功一",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-0033長野県松本市笹賀6010番地1 TEL：0263-27-4474　　FAX：0263-27-2815",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "・精密部品特殊表面処理 ・塗装 ・光学製品部品 ・機械製品部品 ・電気製品部品 ・通信機器部品等",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場建物",
+    "value": "鉄骨二階建941.25m²(284.72坪)",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "10×10の小さな製品×アクリルウレタン",
+    "url": "https://www.seed-advance.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からお預かりした製品に塗装をすることにより、",
+    "url": "https://www.seed-advance.jp/corp.html",
+    "pass": 1
+   },
+   {
+    "quote": "10×10の小さな製品×アクリルウレタン | 精密塗装のシードアドバンス",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "10mm×10mmの小さな製品",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "小さい製品（10㎜×10㎜）",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "課題：10㎜×10㎜の小さな製品を全数検査",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "機密の高い製品の為、製品は掲載できません",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "一つ一つ丁寧に検査し、ご満足いただける製品を納入致しました",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では目視検査、外観検査はもちろん、このような小さな製品も取り扱い実績が豊富にあります",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "全7部品から構成される製品をシードアドバンスが受注窓口となり、",
+    "url": "https://www.seed-advance.jp/solution/ikkan.html",
+    "pass": 1
+   },
+   {
+    "quote": "において、お客様にご満足頂ける製品を納入致しました",
+    "url": "https://www.seed-advance.jp/solution/ikkan.html",
+    "pass": 1
+   },
+   {
+    "quote": "塗装だけでなく、製品の",
+    "url": "https://www.seed-advance.jp/solution/ikkan.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療用手術器具は人体に直接影響を及ぼす、非常に重要に製品です",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "10mm×10mmの小さな製品",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "10×10の小さな製品×アクリルウレタン",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "10X10の小さな製品",
+    "url": "https://www.seed-advance.jp/img/jirei_03_off.jpg",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "医療機器試作×３Dプリンター",
+    "url": "https://www.seed-advance.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据えた試作案件なので、",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作～量産（3万個/月）",
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作×３Dプリンター | 精密塗装のシードアドバンス",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作では1個",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作品×３Dプリンター",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作×３Dプリンター",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療×SUS630×剥れない塗装",
+    "url": "https://www.seed-advance.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作×３Dプリンター",
+    "url": "https://www.seed-advance.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作×３Dプリンター | 精密塗装のシードアドバンス",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療部品×SUS６３０×剥れない塗装",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "シードアドバンスは、医療工具充填塗料の細胞毒性試験（コロニー形成阻害試験）をクリアした専門の塗装技術を持っており、人体適正のある塗装を行っています",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "厚生労働省令第３７号、厚生労働省令第１１５号「医療機器の安全性に関する非臨床試験の実施の基準に関する省令」に従い、２０２３年１１月２４日に実施し、試験データが有効であることを認定機関にて確認",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療用手術器具は人体に直接影響を及ぼす、非常に重要に製品です",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療分野における、高品質、難易度の高い塗装にも積極的に挑戦致します",
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療部品×SUS630×剥れない塗装",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作品×３Dプリンター",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療×SUS630×剥れない塗装",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器試作×３Dプリンター",
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.seed-advance.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seed-advance.jp/corp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seed-advance.jp/solution/chiisana.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seed-advance.jp/solution/ikkan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seed-advance.jp/solution/hagarenai.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seed-advance.jp/solution/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.seed-advance.jp/img/bt_products_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.seed-advance.jp/img/sub/sbt_c_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.seed-advance.jp/img/sub/m_03_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.seed-advance.jp/img/jirei_03_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ca-adv.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ca-adv.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シード・アドバンス 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "シード・アドバンス 会社概要 事業内容",
+   "results": [
+    "https://www.seed-advance.jp/corp.html",
+    "https://www.ca-adv.co.jp/company/overview/",
+    "https://www.ca-adv.co.jp/",
+    "https://advance-jp.co.jp/company/",
+    "https://www.seedinc.jp/company/",
+    "http://www.seed-advance.jp/",
+    "https://www.advance.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シード・アドバンス お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com シード・アドバンス",
+   "results": [
+    "https://note.com/seedhousejapan/n/nb54307c50983",
+    "https://note.com/mireu/n/n743bb627a13d",
+    "https://note.com/kaisindon_/n/n7dd17788115b",
+    "https://note.com/mana_dm8/n/nd34cf29df465",
+    "https://note.com/tikuwa0214/n/n707397a7216b",
+    "https://note.com/shioya408/n/n2b3128d2c654",
+    "https://note.com/textdump/n/n4fd1bc4b8843"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シード・アドバンス",
+   "results": [
+    "https://x.com/caadvance_pr",
+    "https://x.com/mabumabu29/status/2122657327790870838",
+    "https://x.com/dol57227332/status/2122856777033425096",
+    "https://x.com/ADVANCELINK1/status/2117746143207510337",
+    "https://x.com/nishinanajou/status/2105997177340448851",
+    "https://x.com/genkikkosan/status/2090428853974073482",
+    "https://x.com/cb_kawaguchi/status/2009149323792265240"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シード・アドバンス",
+   "results": [
+    "https://th.linkedin.com/in/advance-seeds-advance-seeds-for-advance-life-9aab4812b",
+    "https://jp.linkedin.com/company/senko-advance-co-ltd",
+    "https://za.linkedin.com/in/brian-lever-864485a",
+    "https://www.linkedin.com/company/advantaseeds",
+    "https://jp.linkedin.com/company/advance-seed-doo",
+    "https://www.linkedin.com/company/arunseed",
+    "https://au.linkedin.com/company/advanced-seed"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シード・アドバンス",
+   "results": [
+    "https://www.facebook.com/advancedseed/",
+    "https://www.facebook.com/advanceseedsinter/",
+    "https://www.facebook.com/advancetheseed/",
+    "https://www.facebook.com/CAADvance.Inc/",
+    "https://www.facebook.com/advance.seed/",
+    "https://business.facebook.com/groups/organicjersey/",
+    "https://www.facebook.com/advanceseeds.fp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シード・アドバンス note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "シード・アドバンス X 投稿",
+   "results": [
+    "https://x.com/seed_kamo",
+    "http://www.seed-advance.jp/",
+    "https://www.seed-advance.jp/corp.html",
+    "https://x.com/seed_hdrp/status/2126964387693088772",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://help.x.com/ja/business-and-advertising/scheduled-tweets"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部2頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部2頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部2頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部2頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部2頁・検索9回）"
+ }
+}

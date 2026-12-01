@@ -1,0 +1,405 @@
+{
+ "name": "Office NOBU株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:27:27.105057+00:00",
+ "official_url": "https://www.nobuoffice.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "​代表取締役",
+    "value": "信田 浩",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "業界（産業機械・医療器具）ビジネスの双方向ソリューションにお応えすべく、長年培った専門技術に加え幅広い専門分野に詳しいスタッフにより顧客重視の視点で運営されている会社です",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "第3種医療機器製造販売業 15B3X10013",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業 15BZ200075",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "高度管理医療機器等販売業 新市第1227号",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "UP Medical（蘇州昱昇医療科技有限公司）",
+    "url": "https://www.nobuoffice.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "ビジネスの未来をつくる、総合コンサルティング！産業機械・医療器具のコンサルタント",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "pass": 3
+   },
+   {
+    "quote": "Office NOBU株式会社は、産業機械の設計製作や、医療器具の開発設計・",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "pass": 3
+   },
+   {
+    "quote": "業界(産業機械・医療器具)ビジネスの双方向ソリューションに",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.nobuoffice.com/equipments",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.nobuoffice.com/recruit",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス一覧 (64)",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OfficeNOBU株式会社 | 設計開発 — Office NOBU株式会社 ビジネスの未来をつくる、総合コンサルティング 新着情報 金属製3DプリンターUHP120Mパンフレット増刷のお知らせと発送対応について",
+    "url": "https://www.nobuoffice.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機械、医療器具、コンサルティング | OfficeNOBU株式会社 | 日本 — One Team with Unique Abilities Individuals gathered together create Office NOBU to pave the way to innovations, which enables us to suggest solutions for each customer's needs.",
+    "url": "https://www.nobuoffice.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Office NOBU株式会社 | 公益財団法人にいがた産業創造機構（NICO） - ... — Office NOBU株式会社 ビジネスの未来をつくる、総合コンサルティング！ 産業機械・医療器具のコンサルタント Office NOBU株式会社は、産業機械の設計製作や、医療器具の開発設計・ 試作・量産などを行っている会社です。",
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "pass": 3
+   },
+   {
+    "quote": "Office NOBU株式会社 公益財団法人にいがた産業創造機構（NICO） | イ... — Oct 14, 2025 · ビジネスの未来をつくる、総合コンサルティング！ 産業機械・医療器具のコンサルタント Office NOBU株式会社は、産業機械の設計製作や、医療器具の開発設計・ 試作・量産などを行っている会社です。",
+    "url": "https://mono.ipros.com/product/detail/2001547754/",
+    "pass": 3
+   },
+   {
+    "quote": "サービス - Office NOBU — 医療器具の開発設計・試作・量産 機能・機構・デザイン・パッケージ・コストダウン・改善など何なりとリクエストしてください。 材料の選定～製造方法・3Dプリンター製作品提案～量産金型製作など。",
+    "url": "https://r.goope.jp/info736/menu",
+    "pass": 3
+   },
+   {
+    "quote": "Office NOBU株式会社 — OfficeNOBU株式会社では、産業機械、医療器具、治工具、加工品、コンサルティング、品質向上、コストダウン、納期短縮、ブレークスルー、貴社の問題解決に最適提案させていただきます。",
+    "url": "https://www.nobuoffice.com/zh",
+    "pass": 3
+   },
+   {
+    "quote": "OFFICE nobu業務内容 | OFFICE nobu — Apr 4, 2021 · OFFICE nobuでは、旅行や観光とLGBTQ+の分野を中心に、ご縁を頂いたジャンルにて以下4事業を行っています。 ①動画・記事編集制作、取材撮影・執筆②PR戦略立案・広報支援③各種出演・講演・講師・ファシリテーター④トラベルクリエイター活動",
+    "url": "https://office-nobu-no1.com/business-content/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - Office NOBU - グーペ — 会社情報 | ©2026 Office NOBU株式会社. All Rights Reserved. 会社情報 |",
+    "url": "https://r.goope.jp/info736/about",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - Office NOBU - グーペ — 個人情報の保護について インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、 お客様の個人情報を、お客様の同意なしに第三者に開示することはありません。",
+    "url": "https://r.goope.jp/info736/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – office NOBU — Contact お問い合わせ office NOBUへのお仕事の依頼やご相談は、下記フォームに必要事項をご記入の上、お気軽にお問い合わせください。 当方からご返答いたします。",
+    "url": "https://myoga.info/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせ - OFFICE nobu — Apr 2, 2021 · OFFICE nobu 代表 nobuka（川島信広・川島暢華）へのお仕事の依頼やご相談など、ご連絡やお問い合わせはこのページからお願いします。 各種営業案内をはじめ、営業代行の依頼はご遠慮ください。 お返事しかねます。",
+    "url": "https://office-nobu-no1.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "OfficeNOBU株式会社 | 設計開発 — お問い合わせ お願いです、お問い合わせで、営業しないでください！ ご記入いただいた個人情報につきましては、管理責任者を定め、紛失や漏洩が発生しないように努め、問い合わせに関することのみに使用し、第三者に提供することはございません。",
+    "url": "https://www.nobuoffice.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "インターネットを通じて当ウェブサイトの「お問い合わせ」をご利用いただいた際に、必要な情報の元となるお客様の個人情報の取扱いを行いますが、",
+    "url": "https://r.goope.jp/info736/contact",
+    "pass": 3
+   },
+   {
+    "quote": "OFFICE nobu 代表 nobuka（川島信広・川島暢華）へのお仕事の依頼やご相談など、ご連絡やお問い合わせはこのページからお願いします",
+    "url": "https://office-nobu-no1.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "その他のご依頼・ご相談、各種お問い合わせ・ご質問など",
+    "url": "https://office-nobu-no1.com/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Office nobu - FacebookChEf OfFice NobU BisTrO - FacebookOffice Nobu株式会社 - FacebookOffice nobu - 新たにOFFICEnobuのホームページを作りました。... | F...Nobu Tokyo | Minato-ku Tokyo - Facebook信田浩 - FacebookNobu Toronto | Toronto ON - Facebook Apr 18, 2021 · また、世の中のwebコンテンツの多くが動画にシフト していることもあり、OFFICE nobuにおいても動画・映像の編集制作業務を行います 。 今後は事例や作品なども順次公開していく予定です 。 ChEf OfFice NobU BisTrO Office Nobu株式会社 「OFFICE nobu」のオフィシャルサイトで",
+    "url": "https://www.facebook.com/officenobu/",
+    "pass": 3
+   },
+   {
+    "quote": "ChEf OfFice NobU BisTrO - Facebook ChEf OfFice NobU BisTrO",
+    "url": "https://www.facebook.com/ChEf-OfFice-NobU-BisTrO-153607598154884/",
+    "pass": 3
+   },
+   {
+    "quote": "Office Nobu株式会社 - Facebook Office Nobu株式会社",
+    "url": "https://www.facebook.com/Office-Nobu株式会社-108668838624586/",
+    "pass": 3
+   },
+   {
+    "quote": "Office nobu - 新たにOFFICEnobuのホームページを作りました。... | F... 「OFFICE nobu」のオフィシャルサイトです。 このサイトでは「OFFICE nobu」で取り組む以下3つの事業について紹介します。 1つ目の事業は、動画や記事の編集と制作、取材撮影と執筆です。 2つ目の事業は、イベントやツアーの企...",
+    "url": "https://www.facebook.com/officenobu/posts/新たにofficenobuのホームページを作りました昨今の社会情勢や環境変化に伴いオンライン上でのやり取りが主流になることもあり業務内容の紹介と申し込みについて/309937127412352/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nobuoffice.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nobuoffice.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nobuoffice.com/equipments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nobuoffice.com/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://r.goope.jp/info736/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myoga.info/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://office-nobu-no1.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/officenobu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChEf-OfFice-NobU-BisTrO-153607598154884/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Office-Nobu株式会社-108668838624586/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/officenobu/posts/新たにofficenobuのホームページを作りました昨今の社会情勢や環境変化に伴いオンライン上でのやり取りが主流になることもあり業務内容の紹介と申し込みについて/309937127412352/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Office NOBU 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nobuoffice.com/",
+    "https://www.nobuoffice.com/en",
+    "https://pr.mono.ipros.com/nico/product/detail/2001547754/",
+    "https://mono.ipros.com/product/detail/2001547754/",
+    "https://r.goope.jp/info736/menu",
+    "https://r.goope.jp/info736/menu/898290",
+    "https://mono.ipros.com/company/detail/2102075/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Office NOBU 会社概要 事業内容",
+   "results": [
+    "https://www.nobuoffice.com/",
+    "https://www.nobuoffice.com/en",
+    "https://www.nobuoffice.com/zh",
+    "https://office-nobu-no1.com/business-content/",
+    "https://r.goope.jp/info736/about",
+    "https://www.nobuoffice.com/en/about",
+    "https://www.nobuoffice.com/about"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Office NOBU お問い合わせ メール",
+   "results": [
+    "https://r.goope.jp/info736/contact",
+    "https://myoga.info/contact/",
+    "https://office-nobu-no1.com/inquiry/",
+    "https://office-nob.biz/contact",
+    "https://www.nobuoffice.com/",
+    "https://nobu-office.com/contact/",
+    "https://www.nobuoffice.com/en/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Office NOBU",
+   "results": [
+    "https://note.com/nobu_coach/n/n02e4c8d15d21?hl=en",
+    "https://note.com/nobu_50_afp/n/n7c988dfa1e67?hl=en",
+    "https://note.com/nobu_jimu_i/n/n74b6a3ee3eff?hl=en",
+    "https://note.com/booster_nobu/n/n0b16703e38a8?hl=en",
+    "https://note.com/nobu_se/n/n40e818fe936e?hl=en",
+    "https://note.com/nobu_50_afp/n/n31ca844410f5?hl=en",
+    "https://note.com/nobu_no_omise/n/n2a10ad15ad55?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Office NOBU",
+   "results": [
+    "https://x.com/pro_Nobusaya",
+    "https://x.com/office_Nobu",
+    "https://x.com/nbykos/status/2027903610064109810",
+    "https://x.com/Nobu__11_/status/2120970056104645044",
+    "https://x.com/wr3162/status/2126304990159642868",
+    "https://x.com/wr3162/status/2125948226776052206",
+    "https://x.com/office_Nobu/status/1570955703522664448"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Office NOBU",
+   "results": [
+    "https://www.linkedin.com/company/nobu-hospitality",
+    "https://www.linkedin.com/in/natalie-ordonez-161a0785",
+    "https://ca.linkedin.com/in/dasun-jp-2050b5442",
+    "https://ca.linkedin.com/company/nobu-london-limited",
+    "https://es.linkedin.com/in/joana-araújo-bab1ba72",
+    "https://id.linkedin.com/in/hita-dewanti-b490b838",
+    "https://mx.linkedin.com/company/nobu-hotel-los-cabos"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Office NOBU",
+   "results": [
+    "https://www.facebook.com/officenobu/",
+    "https://www.facebook.com/ChEf-OfFice-NobU-BisTrO-153607598154884/",
+    "https://www.facebook.com/Office-Nobu株式会社-108668838624586/",
+    "https://www.facebook.com/officenobu/posts/新たにofficenobuのホームページを作りました昨今の社会情勢や環境変化に伴いオンライン上でのやり取りが主流になることもあり業務内容の紹介と申し込みについて/309937127412352/",
+    "https://www.facebook.com/NOBUTokyo/",
+    "https://www.facebook.com/p/信田浩-100009865815271/",
+    "https://www.facebook.com/NobuToronto/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Office NOBU note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nobuoffice.com/",
+    "https://www.nobuoffice.com/en",
+    "https://office-nob.biz/free/business_summary",
+    "https://office-nob.biz/",
+    "https://note.com/booster_nobu",
+    "https://note.com/nobu29"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Office NOBU X 投稿",
+   "results": [
+    "https://x.com/office_Nobu",
+    "https://www.nobuoffice.com/",
+    "https://office-nobu-no1.com/",
+    "https://office-nobu-no1.com/feed/",
+    "https://www.facebook.com/officenobu/",
+    "https://www.nobuoffice.com/en",
+    "https://x.com/nbykos"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

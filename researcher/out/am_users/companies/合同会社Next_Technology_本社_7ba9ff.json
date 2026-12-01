@@ -1,0 +1,325 @@
+{
+ "name": "合同会社Next Technology 本社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T19:36:59.943780+00:00",
+ "official_url": "https://next-tech.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒802-0001 福岡県北九州市小倉北区浅野1丁目1-1 ビエラ小倉1階DISCOVERY",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒802-0001 福岡県北九州市小倉北区浅野1丁目1-1 ビエラ小倉1階DISCOVERY",
+    "url": "https://next-tech.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "ロボット装置開発 IoTデバイス開発",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "ロボット装置開発 IoTデバイス開発",
+    "url": "https://next-tech.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "KiQ Robotics株式会社 一般社団法人IT＆診断支援技術センター・北九州 株式会社グラウンドデザイン研究所 小国町森林組合 長岡技術科学大学 長岡工業高等専門学校 北九州工業高等専門学校 北九州市",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "KiQ Robotics株式会社 一般社団法人IT＆診断支援技術センター・北九州 株式会社グラウンドデザイン研究所 小国町森林組合 長岡技術科学大学 長岡工業高等専門学校 北九州工業高等専門学校 北九州市",
+    "url": "https://next-tech.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "農業の担い手不足と高齢化という課題解決のためにAIを活用した農産物の自動収穫ロボットを開発",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スマート農業ベンチャー「AGRIST」、農産物のAI自動収穫ロボットを開発 | 農業とITの未来メディア「SMART A…",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ビーチに落ちている海ゴミを拾い集めるロボット",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "カメラでゴミを認識し、クローラーで移動、そしてロボットアームで拾う",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Maker Faire Tokyo 2022でペットボトルをピックアップするデモをしていた「ビーチクリーニング・ロボット」 ゴミをひとつひとつ拾っていくロボットがいる世界 Maker Faire …",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「触ってみたい！組み立てたい！動かしてみたい！」そんなワクワクを大切にした本格的なロボットプログラミング教材",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡県の児童生徒開発くふう展で「安川電機賞」として採用されたり、エフコープのロボットプログラミング教室や門司海青小学校での授業でFab-Roboが活用された",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "触ってみたい！組み立てたい！動かしてみたい！ そんな“ワクワク”を大切にした本格的なロボットプログラミング教材です． 工具の使用方法から組立，回路配線，プログラミ…",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一人暮らしの高齢者の日々の健康維持と生活管理を行うネコ型会話見守りロボット",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "予め鉄蓋の鍵穴にバール治具をセットすれば、自動で開閉が可能",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローンを囲うフレームと、4隅に取り付けたローラーで構造物に張り付き、移動することで打音検査を効率的に行うドローン",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローン上部に取り付けたローラーで構造物に張り付き、移動することで橋梁の打音検査を効率的に行うドローン",
+    "url": "https://next-tech.co.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://next-tech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-tech.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nexttechnology.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-technology.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexttechnology.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-technology.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-technology.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-technology.co.jp/cgi-bin/captmail/captmail.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-co.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Next Technology 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://nexttechnology.jp/",
+    "http://next-tech.co.jp/",
+    "https://next-technology.co.jp/",
+    "http://www.zen.co.jp/",
+    "https://mono.ipros.com/company/detail/2068294/catalog/",
+    "https://mono.ipros.com/company/detail/2068294/",
+    "https://n-techchem.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Next Technology 本社 会社概要 事業内容",
+   "results": [
+    "https://nexttechnology.jp/",
+    "https://next-technology.co.jp/",
+    "https://next-technology.co.jp/company.html",
+    "http://next-tech.co.jp/",
+    "https://www.next.inc/about/",
+    "https://compalyze.co.jp/company/9011001127376",
+    "https://nxtech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Next Technology 本社 お問い合わせ メール",
+   "results": [
+    "https://next-technology.co.jp/cgi-bin/captmail/captmail.cgi",
+    "https://next-co.com/contact/",
+    "https://next-tech.co.jp/contact/",
+    "https://next-inc.info/contact/",
+    "https://next-corporate.com/contact.php",
+    "https://nexttechnology.jp/contact/",
+    "https://corp-nextgroup.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Next Technology 本社",
+   "results": [
+    "https://note.com/nexttech",
+    "https://note.com/nexttech/n/n6d89aa75ee9e",
+    "https://note.com/nexttech/all",
+    "https://note.com/nexttech/n/ndcd7697e28b8",
+    "https://note.com/wadant/n/nfd3bb2ef363d",
+    "https://note.com/nexttech/m/m1a78ec3d702d",
+    "https://note.com/nexttech/m/m80689b91d3d5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Next Technology 本社",
+   "results": [
+    "https://x.com/NextTechPR",
+    "https://x.com/NextTech8",
+    "https://x.com/rhyskhyma",
+    "https://x.com/NextTechPR/status/2103628114500989221",
+    "https://help.x.com/en/using-x",
+    "https://x.com/wadagaku",
+    "https://x.com/nessu_official"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Next Technology 本社",
+   "results": [
+    "https://www.linkedin.com/company/next-technologyfzco",
+    "https://jp.linkedin.com/company/next-technology",
+    "https://www.linkedin.com/company/flexdevgroup",
+    "https://hk.linkedin.com/company/next-technology-co-ltd",
+    "https://mr.linkedin.com/company/next-mr",
+    "https://ca.linkedin.com/company/next-technology-systems",
+    "https://ke.linkedin.com/company/next-technologies-limited"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Next Technology 本社",
+   "results": [
+    "https://www.facebook.com/nexttechnologyph/",
+    "https://www.facebook.com/nextthingtech.official/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/NextTechnologyLLC/",
+    "https://www.facebook.com/nexttechnology.inc/",
+    "https://www.facebook.com/nexttechnologyltd/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Next Technology 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/nexttech",
+    "https://note.com/nexttech/all",
+    "https://nexttechnology.jp/",
+    "https://next-technology.co.jp/company.html",
+    "https://nexttechnology.jp/recruit-news/代表インタビュー、会社の制度紹介ページを公開/",
+    "https://www.nextcore.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Next Technology 本社 X 投稿",
+   "results": [
+    "https://x.com/NextTechPR",
+    "https://nexttechnology.jp/",
+    "https://note.com/nexttech",
+    "https://note.com/nexttech/all",
+    "https://x.com/NextTechPR/status/2103628114500989221",
+    "https://nexttechnology.jp/recruit-news/x（旧-twitter）を開設しました/",
+    "https://www.next-tec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

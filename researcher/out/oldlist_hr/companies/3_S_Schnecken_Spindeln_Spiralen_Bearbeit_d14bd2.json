@@ -1,0 +1,222 @@
+{
+ "name": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜industrial_data｜AI送信済み",
+ "researched_at": "2026-12-01T19:45:36.877086+00:00",
+ "official_url": "https://www.3s-gmbh.at/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Leidenschaft für Präzision und Produktivität.",
+    "url": "https://www.3s-gmbh.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Spezifische Branchen haben spezifische Anforderungen. Aber 3S hat etwas, das in allen Branchen Standards setzt: Individuell gefertigte, präzise angepasste Kernkomponenten für die Extrusion, Filtration und Kunststoffverarbeitung.",
+    "url": "https://www.3s-gmbh.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Ein hochmoderner Maschinenpark ermöglicht es uns, mit außergewöhnlicher Präzision zu fertigen. Unsere Leidenschaft für Exaktheit und Produktivität treibt uns an, kontinuierlich innovative und maßgefertigte Kernkomponenten herzustellen, die sich durch Langlebigkeit und Leistungsfähigkeit auszeichnen.",
+    "url": "https://www.3s-gmbh.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Kontakt & Ansprechpartner",
+    "url": "https://www.3s-gmbh.at/de/kontakt/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3s-gmbh.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3s-gmbh.at/de/kontakt/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.3_s_schnecken__spindeln__spiralen_bearbeitungsgesellschaft_mbh.184e8a6718165cc94b0e68409ea1b276.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmenabc.at/s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-m-b_GrjL",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://assetcensus.com/company/3-s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-m-b-h-5299008PJ8QRWXPJ3117",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3cx.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.snapmaker.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lyme.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH Japan",
+   "results": [
+    "https://www.3s-gmbh.at/en/company/",
+    "https://www.dnb.com/business-directory/company-profiles.3_s_schnecken__spindeln__spiralen_bearbeitungsgesellschaft_mbh.184e8a6718165cc94b0e68409ea1b276.html",
+    "https://www.firmenabc.at/s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-m-b_GrjL",
+    "https://assetcensus.com/company/3-s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-m-b-h-5299008PJ8QRWXPJ3117",
+    "https://www.3s-gmbh.at/en/home/",
+    "https://www.europages.co.uk/en/company/3s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-mbh-181151",
+    "https://www.metalltechnischeindustrie.at/en/firms-products/details/3-s-schnecken-spindeln-spiralen-bearbeitungsgesellschaft-mbh/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.3cx.com/partners/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.snapmaker.com/distributors",
+    "https://lyme.com/",
+    "https://annualmeeting.mefs.org/",
+    "https://mail.google.com/mail",
+    "https://stopandshop.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH",
+   "results": [
+    "https://note.com/ddsatouattak/n/n0ed86909799f?hl=en",
+    "https://note.com/umalog_keiba/n/nb3b757bc8b74",
+    "https://note.com/toyoshi_y1126",
+    "https://note.com/ddsatouattak/n/n07cd87dab9ad?hl=en",
+    "https://note.com/kondomasaru77/n/n10309988b7b1",
+    "https://note.com/motomoto_kz/n/n8d0fe6bc3bdc",
+    "https://note.com/news_knowledge/n/n91a96ae30a3d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH",
+   "results": [
+    "https://x.com/w_h_group",
+    "https://jf.x.com/images/media-preview/2124005277624385658",
+    "https://jf.x.com/images/media-preview/2098537393418633570",
+    "https://about.x.com/en",
+    "https://x.com/BSnache/status/2103956795764928996",
+    "https://x.com/manniefabian/status/2120792797024289145",
+    "https://x.com/HMDatMI/status/2117276735280402482"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH",
+   "results": [
+    "https://www.facebook.com/3S-Schnecken-Spindeln-Spiralen-227320530756026/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/christoph.wiesenberger/",
+    "https://www.facebook.com/bergerpersonal/posts/dürfen-wir-vorstellen-unser-mitarbeiter-des-monats-daniel-kremsmair-daniel-ist-2/3474939759262800/",
+    "https://www.facebook.com/eremagroup/",
+    "https://www.facebook.com/regionaljobs/posts/du-suchst-eine-job-im-büro-dann-bewirb-dich-jetzt-bei-3s-schnecken-spindeln-spir/2961217843888913/",
+    "https://www.facebook.com/st.barbara.gv.at/posts/𝗘𝗶𝗻-𝗕𝗹𝗶𝗰𝗸-𝗵𝗶𝗻𝘁𝗲𝗿-𝗱𝗶𝗲-𝗞𝘂𝗹𝗶𝘀𝘀𝗲𝗻-𝗯𝗲𝗶-𝗱𝗲𝗿-𝗙𝗶𝗿𝗺𝗮-𝟯𝗦letzte-woche-hatte-ich-das-vergnüg/954026773421620/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3 S Schnecken + Spindeln + Spiralen Bearbeitungsges. m.b.H. member of EREMA group GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）"
+ }
+}

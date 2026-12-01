@@ -1,0 +1,527 @@
+{
+ "name": "株式会社アロン 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:16:03.442443+00:00",
+ "official_url": "http://www.alon.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "上田市古里1995-1",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　中塚　亮平",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック金型製造、プラスチック製品の製造及び組立て",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "モータメーカー各社 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "アロンは、製品の内部で機能や性能を支える",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アロンは、一人ひとりの気づきを大切にしながら、より良い製品と仕事につなげていく職場です",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アロンは、プラスチック金型製造、プラスチック製品の製造及び組立てを行う会社です",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "主な製品分野として、インシュレータ、ボビン、ステータ関連部品など、モーター内部で絶縁機能を担うプラスチック部品を扱っています",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "アロンでは、品質管理部門を設け、製品検査、出荷検査、品質データの管理、異常時対応、改善活動を行っており、UL認定工場としての製造管理、ISO9001に基づく品質管理、エコアクション21に基づく環境経営を運用し、品質と環境の両面で管理体制を整えています",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "※守秘義務の観点から、掲載可能な過去製品の一例をご紹介しています",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "モーター内部で電気と鉄心を隔てる、アロンの主力製品です",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型製造、プラスチック製品の製造及び組立て",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "UL認定材料を使用する対象製品について、UL要求事項に基づく製造管理、識別管理、記録管理を行っています",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "しかし国産製品が無くならないのは「どうしても真似できない技術」があるからで、日本のモータ技術は世界一の水準です",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッド自動車や電気自動車に始まり、工作機械等の加工機や風力・水力発電機や非常用発電機、レゾルバやセンサー等モータの構造を基本とした製品の需要は非常に多岐にわたります",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッド自動車や電気自動車に始まり、工作機械等の加工機や風力・水力発電機や非常用発電機、レゾルバやセンサー等モータの構造を基本とした製品の需要は非常に多岐にわたります",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   },
+   {
+    "quote": "○プラスチック金型製造、プラスチック製品の製造及び組立て",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型設計・製作から射出成形までを一貫して行い、",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アロンで作った部品は、主に、空調機器・ロボット・次世代モビリティなどの",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度・高応答性・長寿命が求められるロボット用モーター",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小型・軽量・高出力が求められるドローン用モーター",
+    "url": "https://www.alon.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アロンは、プラスチック金型製造、プラスチック製品の製造及び組立てを行う会社です",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂の射出成形を中心に、金型設計・製作、成形、検査までを社内で行い、精密プラスチック部品、薄肉絶縁部品、インサート成形品等を製造しています",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型製造、プラスチック製品の製造及び組立て",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アロンは高効率モーターのプラスチック絶縁部品の生産及びその金型の製造を通じて、省エネルギー社会の実現に協力し、排出するものも資源と考え、可能な限り価値を維持した利用方法を学び、進めていきます",
+    "url": "https://www.alon.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作して1個のみ成形も対応しております",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッド自動車や電気自動車に始まり、工作機械等の加工機や風力・水力発電機や非常用発電機、レゾルバやセンサー等モータの構造を基本とした製品の需要は非常に多岐にわたります",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アロンは、モーター等に使用する絶縁部品を30年以上製造しており、インシュレータやボビンといった薄肉成形を得意とする成形メーカーで、金型設計から射出成型までを社内で一貫生産しております",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "【技術紹介】精度測定、搬入、据付、ロボットティーチング",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッド自動車や電気自動車に始まり、工作機械等の加工機や風力・水力発電機や非常用発電機、レゾルバやセンサー等モータの構造を基本とした製品の需要は非常に多岐にわたります",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アロンは、モーター等に使用する絶縁部品を30年以上製造しており、インシュレータやボビンといった薄肉成形を得意とする成形メーカーで、金型設計から射出成型までを社内で一貫生産しております",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   },
+   {
+    "quote": "○プラスチック金型製造、プラスチック製品の製造及び組立て",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "熱可塑性樹脂の射出成形を中心に、金型設計・製作、成形、検査までを社内で行い、精密プラスチック部品、薄肉絶縁部品、インサート成形品等を製造しています",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂の成形に加え、熱硬化性成形に対応する設備も保有しており、用途に応じた成形方法の検討が可能です",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：PA66",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：PPS スロット先端肉厚：0.2mm",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属部品を樹脂で一体成形し、組付け性や位置決め精度の安定に貢献します",
+    "url": "https://www.alon.co.jp/products.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "採用に関するご不明点がある場合は、採用関連のお問い合わせフォームからご連絡ください",
+    "url": "https://www.alon.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "こんなのできる？のお問い合わせお待ちしております",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "現在、量産モータの多くが海外生産となり、国内では小ロットの製造が多くなっているように思います",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、少量生産、量産、インサート成形でPA（ナイロン）,PBT,PET,LCP,PPS等UL認定工場として絶縁システムも考慮したご提案や対応も可能です",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "また、試作・量産、積層コア等のインサート成形も行っております",
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "pass": 3
+   },
+   {
+    "quote": "また、試作・量産、積層コア等のインサート成形も行っております",
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alon.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alon.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alon.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alon.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alon.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000216549/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aronkasei.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aronkasei.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp64207/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046552/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kenzai.aronkasei.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grinable.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アロン 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000216549/",
+    "https://www.aronkasei.co.jp/company/outline/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.alon.co.jp/company.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://koutoku-pla.com/erastomer-ar-860c/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.alon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アロン 本社 会社概要 事業内容",
+   "results": [
+    "https://www.aronkasei.co.jp/company/outline/",
+    "https://job.mynavi.jp/28/pc/search/corp64207/outline.html",
+    "https://mono.ipros.com/company/detail/2046552/",
+    "https://arone.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "https://metoree.com/companies/17993/",
+    "https://genki.yomiuri.co.jp/company/353_com.html",
+    "https://www.aronkasei.co.jp/about/workplace/",
+    "https://tenshoku.mynavi.jp/company/357555/",
+    "https://doda.jp/DodaFront/View/Company/j_id__00001117093/",
+    "https://www.alone.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アロン 本社 お問い合わせ メール",
+   "results": [
+    "https://kenzai.aronkasei.co.jp/contact/",
+    "https://www.grinable.jp/contact/",
+    "https://www.alon.co.jp/contact/",
+    "https://www.aron.co.jp/form.html",
+    "https://arone.jp/contact/",
+    "https://www.aronkasei.co.jp/contact/form/",
+    "https://www.tokanki.or.jp/members/supporting/aronkasei/",
+    "https://www.ageless.gr.jp/boothlist/aronkaseiindex/",
+    "https://www.alone.co.jp/contact/index.php"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com アロン 本社",
+   "results": [
+    "https://note.com/raditz21/n/n818e2dfaf639",
+    "https://note.com/harpercollins_jp/n/n2b480cc2c024",
+    "https://note.com/harpercollins_jp/n/nd9081ad420f4",
+    "https://note.com/harpercollins_jp/n/nb51943b4592a",
+    "https://note.com/h_takahashi1110/n/n482fba6bb5a3",
+    "https://note.com/better_equation/n/n6637832b4a25",
+    "https://note.com/ryuzoujibunko/m/m0601577cbdc9/hashtag/F1",
+    "https://note.com/kabuya66/n/n4b96bdfb4a29",
+    "https://note.com/jissenkeiei2023/n/n49872ac5b89a",
+    "https://note.com/iokazakim/n/n3fc21f7fbf92"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com アロン 本社",
+   "results": [
+    "https://x.com/1048055tokyo/status/1937281997153710418",
+    "https://x.com/1048055tokyo/status/2007974952688140378",
+    "https://x.com/tv_asahi_fes/status/2089188491045515485",
+    "https://x.com/tv_asahi_fes/all",
+    "https://x.com/firis_garutaka/status/1810434995057762548",
+    "https://x.com/sbigroup",
+    "https://x.com/hitsuji_mapp/reposts",
+    "https://x.com/sanshiro828",
+    "https://x.com/kingkankou0120/status/2126816679250559405",
+    "https://x.com/sho0701x/status/2123711447469363296"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com アロン 本社",
+   "results": [
+    "https://jp.linkedin.com/company/aron-universal-ltd",
+    "https://jp.linkedin.com/company/harmonic",
+    "https://jp.linkedin.com/company/aurora-energy-research-limited",
+    "https://jp.linkedin.com/company/rekor",
+    "https://jp.linkedin.com/company/orca-ai",
+    "https://jp.linkedin.com/company/intelliatx",
+    "https://jp.linkedin.com/company/thredup",
+    "https://jp.linkedin.com/company/impossible-objects-inc",
+    "https://jp.linkedin.com/company/nova-ltd.",
+    "https://jp.linkedin.com/company/アロン電機（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com アロン 本社",
+   "results": [
+    "https://www.facebook.com/AronTajimi/",
+    "https://www.facebook.com/iwanichi.mm/posts/%E3%82%A2%E3%83%AD%E3%83%B3%E7%A4%BE-%E4%B8%80%E9%96%A2%E3%81%AB%E6%96%B0%E5%B7%A5%E5%A0%B4-%E6%96%BD%E8%A8%AD%E9%9B%86%E7%B4%84%E3%81%A7%E7%94%9F%E7%94%A3%E6%80%A7%E5%90%91%E4%B8%8A-2026%E5%B9%B4%E5%AE%8C%E6%88%90%E6%9C%AC%E6%A0%BC%E7%A8%BC%E5%83%8D%E3%81%B8%E5%B2%A9%E6%89%8B%E5%B2%A9%E6%89%8B%E6%97%A5%E6%97%A5%E6%96%B0%E8%81%9E%E7%A4%BEyahoo%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/1203074888492547/",
+    "https://www.facebook.com/groups/863375674530868/posts/2121815972020159/",
+    "https://www.facebook.com/100036275086835/videos/%EF%B8%8F%EF%B8%8F%E6%97%A5%E6%9C%ACnorthern-truck-%E6%96%B0%E6%AC%BE%E8%A8%82%E8%B2%A8%E4%B8%AD%E6%9C%89%E5%84%AA%E6%83%A0%E5%83%B9%E5%93%A6%EF%B8%8F%EF%B8%8F%EF%B8%8F-%E9%AB%98%E5%9C%B0%E7%83%8F%E8%A1%9776-78%E8%99%9F%E5%9C%B0%E4%B8%8Bb%E9%8B%AA%E6%AB%BB%E4%B9%8B%E8%8A%B1%E6%99%82%E8%A3%9D%E5%BA%97%E8%88%8A%E4%B8%80%E6%9B%B8%E9%BD%8B%E6%96%9C%E5%B0%8D%E9%9D%A2%E8%90%BD%E5%8D%95%E6%88%96%E6%9F%A5%E8%A9%A2%E8%AB%8B%E5%8A%A0%E5%BE%AE%E4%BF%A1gloria58916/1268664345122572/",
+    "https://www.facebook.com/kyonan.alonalon/posts/npo%E6%B3%95%E4%BA%BAalonalon%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E5%8B%9F%E9%9B%86%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%A9%E3%82%93%E3%81%AA%E8%81%B7%E5%A0%B4%E3%81%94%E8%88%88%E5%91%B3%E3%81%AE%E3%81%82%E3%82%8B%E6%96%B9%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%AE%E5%8B%95%E7%94%BB%E3%82%92%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E3%82%82%E3%81%A3%E3%81%A8%E8%A9%B3%E3%81%97%E3%81%8F%E8%81%9E%E3%81%8D%E3%81%9F%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E6%96%B9%E3%81%AF%EF%BC%90%EF%BC%94%EF%BC%97%EF%BC%90%EF%BC%96%EF%BC%92%EF%BC%96%EF%BC%92/1133747338125085/",
+    "https://www.facebook.com/kyonan.alonalon/photos/1802216701278142/",
+    "https://www.facebook.com/nabe.satoshi/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E9%9B%BB%E5%A0%B1e-denpo%E3%81%A8%E3%81%AE%E5%8D%94%E6%A5%AD%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-e-denpo%E3%81%AE17%E4%B8%87%E4%BB%B6%E8%B6%85%E3%81%AE%E6%B3%95%E4%BA%BA%E4%BC%9A%E5%93%A1%E3%81%8C%E6%97%A5%E5%B8%B8%E3%81%AE%E6%85%B6%E5%BC%94%E6%A5%AD%E5%8B%99%E3%82%92%E9%80%9A%E3%81%98%E3%81%A6%E9%9B%BB%E5%A0%B1%E3%81%A8%E8%83%A1%E8%9D%B6%E8%98%AD%E3%82%92%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%81%A7%E6%89%8B%E9%85%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E6%B4%BB/28787052177611924/",
+    "https://www.facebook.com/kyonan.alonalon/photos/1065164794983340/",
+    "https://www.facebook.com/kyonan.alonalon/posts/alonalon-%E3%81%AE%E6%96%B0%E3%81%97%E3%81%84%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%9E%E3%83%B3%E3%82%B4%E3%83%BC%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E5%8F%8E%E7%A9%AB%E3%81%99%E3%82%8B%E5%85%A8%E3%81%A6%E3%81%AE%E8%BE%B2%E4%BD%9C%E7%89%A9%E3%81%AE-6%E6%AC%A1%E7%94%A3%E6%A5%AD%E5%8C%96-%E5%AE%9F%E7%8F%BE%E3%82%92%E7%9B%AE%E7%9A%84%E3%81%AB%E4%BA%8B%E6%A5%AD%E5%86%8D%E6%A7%8B%E7%AF%89%E8%A3%9C%E5%8A%A9%E9%87%91%E3%82%92%E4%BD%BF%E3%81%84%E5%AE%8C%E6%88%90%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%AA%93%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E3%81%AF%E7%86%B1/1147054363461049/",
+    "https://www.facebook.com/arron.jp/posts/会社概要とホームページ更新のお知らせアロン株式会社本社東京都武蔵野市代表取締役千葉直人は本日会社概要を更新致しました合わせて弊社ホームページにて詳細とパンフレッ/1044997862211001/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アロン 本社 note 社長",
+   "results": [
+    "https://note.com/raditz21/n/n818e2dfaf639",
+    "https://www.aronkasei.co.jp/about/workplace/",
+    "https://exawizards.com/archives/8035/",
+    "https://www.nikkei.com/article/DGXZQODZ00002_V21C25A1000000/",
+    "https://note.com/glad_walrus6151/n/ne779f498af80",
+    "https://note.com/jgc_parallel/n/n1cfaef6858bd",
+    "https://www.takumi-no-kakou.com/alone/obsession.html",
+    "https://note.com/shs2/n/n3af35c39436d",
+    "https://x.com/mf_workstyling/status/2077302191040442381",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アロン 本社 X 投稿",
+   "results": [
+    "https://x.com/Aron_fgo/status/2124713878659780665",
+    "https://www.facebook.com/AronTajimi/",
+    "https://www.youtube.com/watch?v=yOo4XKNJPi8",
+    "https://www.youtube.com/watch?v=8hT5EKK-7EE",
+    "https://alon-official.com/recruit.html",
+    "https://www.alon.co.jp/",
+    "https://www.alone.co.jp/company/",
+    "https://www.takumi-no-kakou.com/alone/obsession.html",
+    "https://x.com/aron_harunohi",
+    "https://x.com/aron_harunohi/with_replies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

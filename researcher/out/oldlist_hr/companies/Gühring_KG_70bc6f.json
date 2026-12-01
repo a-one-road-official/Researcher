@@ -1,0 +1,842 @@
+{
+ "name": "Gühring KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Cutting tools｜未接触",
+ "researched_at": "2026-12-01T19:30:48.102987+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Pushing the boundaries of manufacturing",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Tool manufacturer with service guarantee",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Cutting knowledge directly from the manufacturer",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision in machining – that’s what Gühring tools stand for. But as one of the world’s leading tool manufacturer, we not only supply high-quality products, but also a wealth of knowledge in the field of metal machining. Because only those who know the basics can get the most out of their manufacturing.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing processes",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "In manufacturing technology, all processes for the production of workpieces are referred to as manufacturing processes. They are referred to as manufacturing processes according to DIN 8580, which categorises the various techniques into six main groups of metal working, as shown in the following table.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing process main group",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "During machining, the machinist can work on the workpiece with great precision. Machining tools from Gühring are therefore primarily used where perfect surfaces are required: in the automotive industry, aerospace or mechanical engineering.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring is one of the world’s leading manufacturers of rotating tools for metal processing. We produce over 5,000 different types of tools and more than 100,000 different items.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "In unserem Team ist noch Platz: Egal ob Berufserfahrener oder Absolvent – starten Sie Ihre Karriere bei Gühring.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "RT 100 InoxPro",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Unser Portfolio bietet Ihnen alles, was nötig ist, um Ihre Produktion auf ein neues Level zu heben.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Unsere Performance-Produkte",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bei höchsten Ansprüchen sind diese Werkzeuge die Experten: Perfekt abgestimmt in Geometrie, Beschichtung und Substrat, ermöglichen unsere Performance-Produkte Schnittwerte und Standzeiten weit über dem Standard.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", wie unsere Hochleistungsreibahle für Präzision auf höchstem Niveau sorgt.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Jetzt anmelden und profitieren",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Der Gühring Tool Circle wurde mit dem Zukunftspreis Nachhaltigkeit 2026 von NORDWEST ausgezeichnet. Das Recyclingkonzept ermöglicht die Rückgewinnung und Wiederverwertung von Hartmetallrohstoffen und unterstützt einen ressourcenschonenden Materialkreislauf.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "So sieht erfolgreiche Partnerschaft aus dem Schwabenland aus: Die Malping GmbH steigert ihre Produktivität und Prozesssicherheit beim 3D-Druck von PEEK mit der Diamant-Düse DIANOZ Pro von Gühring.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Präzision in der Zerspanung – dafür stehen Werkzeuge von Gühring. Doch als einer der weltweit führenden Werkzeughersteller liefern wir nicht nur hochwertige Produkte, sondern auch jede Menge Wissen im Bereich der Zerspanung von Metall. Denn nur wer die Grundlagen kennt, kann das Maximum aus seiner Fertigung herausholen.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Als Fertigungsverfahren werden in der Fertigungstechnik alle Verfahren zur Herstellung von Werkstücken bezeichnet. Man spricht dabei von Fertigungsverfahren nach DIN 8580. Diese Norm ordnet die verschiedenen Techniken in sechs Hauptgruppen der Metallbearbeitung ein, wie die folgende Tabelle zeigt.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bei der spanenden Bearbeitung kann der Zerspaner das Werkstück sehr präzise bearbeiten. Zerspanungswerkzeuge von Gühring kommen deshalb vor allem dort zum Einsatz, wo es auf perfekte Oberflächen ankommt: in der Automobilbranche, der Luft- und Raumfahrt oder im Maschinenbau.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "RT 100 InoxPro",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Extraction programmes",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Optics & precision engineering",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our depth of production",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Experienced professionals & graduates",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our portfolio offers you everything you need to take your production to the next level.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "There is still room in our team: Whether you are an experienced professional or a graduate – start your career at Gühring.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you want to simulate your machining processes or manage your tools using drawings and technical data? With our new portal, you can download data directly in your preferred CAM, CAD or tool management software format – no conversion required, just download and get started.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our performance products",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "For the highest demands, these tools are the experts: Perfectly matched in geometry, coating and substrate, our performance products enable cutting data and tool lives far above the standard.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "how our high-performance reamer ensures precision at the highest level.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "sales representatives",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing of High-Performance Plastics",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "This is what a successful partnership from Swabia looks like: Malping GmbH is boosting its productivity and process reliability in 3D printing of PEEK with the DIANOZ Pro diamond nozzle from Gühring.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Stable processes despite abrasive filaments",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Abrasive filaments place high demands on print nozzles. With the DIANOZ diamond nozzle, Mach-3D achieves stable printing processes, reduces wear, and increases process reliability. In the future, the solution will be integrated as a standard component in the company’s own 3D printing systems.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision in machining – that’s what Gühring tools stand for. But as one of the world’s leading tool manufacturer, we not only supply high-quality products, but also a wealth of knowledge in the field of metal machining. Because only those who know the basics can get the most out of their manufacturing.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "The angles between the workpiece and the cutting edge influence the cutting process and vary depending on the material to be machined.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing processes",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "In manufacturing technology, all processes for the production of workpieces are referred to as manufacturing processes. They are referred to as manufacturing processes according to DIN 8580, which categorises the various techniques into six main groups of metal working, as shown in the following table.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing process main group",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Moulding production process",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Casting, 3D printing",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Production process cutting",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Production process joining",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring is one of the world’s leading manufacturers of rotating tools for metal processing. We produce over 5,000 different types of tools and more than 100,000 different items.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "■ Production site: Aichi (Nagoya)",
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "RT 100 InoxPro",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Extraction programmes",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Optics & precision engineering",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Our depth of production",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Experienced professionals & graduates",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing of High-Performance Plastics",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "This is what a successful partnership from Swabia looks like: Malping GmbH is boosting its productivity and process reliability in 3D printing of PEEK with the DIANOZ Pro diamond nozzle from Gühring.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "An innovation – the new modular fluteless tap from Gühring – has made it possible to solve deep-seated challenges in the production of blind hole threads at Karl Georg and to raise process reliability to a new level.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "A highly heat-resistant steel was pushing the universal drills at Recker Technik to their limits. But with the RT 100 InoxPro stainless steel specialist from Gühring, the company found the solution – and is now achieving twice the tool lives with the same precision.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Do milling yourself instead of buying it at a high price",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "A 130 % price increase for a blank presents economic problems for a customer. The solution? Do-it-yourself – with a brand-new machining strategy and tools from Gühring. The result: 50 % savings per component.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Bringing together the three best products makes the perfect process. Gühring and Blaser have combined an MQL oil with a solid carbide corner radii milling cutter and a tool holder. And showcase the advantages that collaborative engineering can yield.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "RT 100 InoxPro",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "So sieht erfolgreiche Partnerschaft aus dem Schwabenland aus: Die Malping GmbH steigert ihre Produktivität und Prozesssicherheit beim 3D-Druck von PEEK mit der Diamant-Düse DIANOZ Pro von Gühring.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Eine Innovation – der neue modulare Gewindeformer von Gühring – hat es ermöglicht, tief liegende Herausforderungen in der Herstellung von Sacklochgewinden bei Karl Georg zu lösen und die Prozesssicherheit auf ein neues Niveau zu heben.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Ein hochwarmfester Stahl brachte die Universalbohrer bei Recker Technik an ihre Grenzen. Doch mit dem Inox-Spezialisten RT 100 InoxPro von Gühring fand das Unternehmen die Lösung – und erzielt nun doppelte Standzeiten bei gleichbleibender Präzision.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "KIPP steht vor einer Herausforderung: In ihre Produkte aus Guss sollen µ-genaue Durchgangsbohrungen eingebraucht werden. Mit der Hochleistungsreibahle HR 500 muss sich KIPP keine Sorgen mehr um mangelnde Maßhaltigkeit oder schlechte Standzeiten machen.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Eine 130-prozentige Preissteigerung für ein Rohteil stellt einen Kunden vor wirtschaftliche Probleme. Die Lösung: Selber machen – mit einer völlig neuen Bearbeitungsstrategie und Werkzeugen von Gühring. Das Ergebnis: 50 % Einsparung pro Bauteil.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Wenn die besten Produkte zusammenkommen, entsteht ein perfekter Prozess. So haben Gühring und Blaser ein MQL-Öl mit einem VHM-Eckradienfräser und einer Werkzeugaufnahme kombiniert. Das Ergebnis zeigt, welche Vorteile gemeinsames Engineering bringt.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "グーリンググループ | グーリングジャパン株式会社Gühring KGTools for - Gühring KGGuhring, Inc. - World-class Cutting Tools and Services - GUHRINGGühring KG - LinkedIn 日本Guhring Japan Co., Ltd. — See full list on guhring.co.jp See full list on guhring.co.jp See full list on guhring.co.jp See full list on guhring.co.jp Nov 23, 2026 · Zerspanungswerkzeuge von Gühring kommen deshalb vor allem dort zum Einsatz, wo es auf perf",
+    "url": "https://www.guhring.co.jp/profile/group/",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring KG — Nov 23, 2026 · Zerspanungswerkzeuge von Gühring kommen deshalb vor allem dort zum Einsatz, wo es auf perfekte Oberflächen ankommt: in der Automobilbranche, der Luft- und Raumfahrt oder im Maschinenbau.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tools for - Gühring KG — Precision in machining – that’s what Gühring tools stand for. But as one of the world’s leading tool manufacturer, we not only supply high-quality products, but also a wealth of knowledge in the field of metal machining.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring KG - LinkedIn 日本 — Gühring ist auf allen wichtigen Märkten präsent: Kunden aus der Automobilindustrie, der Luft- und Raumfahrt oder dem Maschinenbau setzen auf die richtungsweisenden Werkzeuge, die weltweit nach...",
+    "url": "https://jp.linkedin.com/company/gühring-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring KG — Nov 23, 2026 · Gühring ist einer der weltweit führenden Hersteller von rotierenden Präzisionswerkzeugen für die Metallzerspanung.",
+    "url": "https://guehring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tools for - Gühring KG — Gühring is one of the world’s leading manufacturer of rotary tools for metal working. We produce over 5,000 different types of tools and more than 100,000 different articles.",
+    "url": "https://guehring.com/de-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Story Archive - Gühring KG — Mar 13, 2023 · A 130 % price increase for a blank presents economic problems for a customer. The solution? Do-it-yourself – with a brand-new machining strategy and tools from Gühring. The result: 50 % savings per component.",
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Story Archive - Gühring KG — Jun 12, 2023 · Eine 130-prozentige Preissteigerung für ein Rohteil stellt einen Kunden vor wirtschaftliche Probleme. Die Lösung: Selber machen – mit einer völlig neuen Bearbeitungsstrategie und Werkzeugen von Gühring. Das Ergebnis: 50 % Einsparung pro Bauteil.",
+    "url": "https://guehring.com/category/success-story/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Guhring Japan Co., Ltd.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "■ Branch offices: Shizuoka (Hamamatsu), Aichi (Nagoya), Osaka, Hiroshima",
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gühring KG - LinkedIn Die Gühring KG mit Stammsitz in Albstadt-Ebingen ist einer der weltweit führenden Hersteller von rotierenden Präzisionswerkzeugen für die Metallzerspanung.",
+    "url": "https://www.linkedin.com/company/gühring-kg/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Gühring KG - LinkedIn About us Die Dr. Gühring KG mit Sitz in Chemnitz und Treuen ist Hersteller von Präzisionswerkzeugen für die Metallzerspanung.",
+    "url": "https://www.linkedin.com/company/dr-gühring-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Guhring South Africa - LinkedIn Owner-managed, innovative, international: Gühring KG with headquarters in Albstadt-Ebingen is one of the world-wide leading manufacturers of rotary precision tools for metal machining.",
+    "url": "https://za.linkedin.com/company/gühring-south-africa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gühring | Albstadt - FacebookDr. Gühring KG - FacebookDr Gühring KG Treuen - FacebookGühring men & women | Balingen - FacebookGuhring Singapore | City West Singapore - FacebookGühring Heiz- und Sanitärtechnik | Rottenburg - FacebookGuhring Mexicana - Facebook The four award winners were recently honoured in a festive atmosphere at the new logistics centre in Alsfeld. 🏆 The idea behind the Gühring ",
+    "url": "https://www.facebook.com/GuehringKG/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Gühring KG - FacebookDr Gühring KG Treuen - FacebookGühring men & women | Balingen - FacebookGuhring Singapore | City West Singapore - FacebookGühring Heiz- und Sanitärtechnik | Rottenburg - FacebookGuhring Mexicana - Facebook Nov 6, 2026 · Herzlich willkommen bei Dr. Gühring! 🐝 In den Sommerferien freuen wir uns, insgesamt 13 Ferienschülerinnen und Ferienschüler bei uns begrüßen zu dürfen – v",
+    "url": "https://www.facebook.com/Dr.GuehringKG/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr Gühring KG Treuen - Facebook Dr Gühring KG Treuen",
+    "url": "https://www.facebook.com/Dr-Gühring-KG-Treuen-108293791719507/",
+    "pass": 3
+   },
+   {
+    "quote": "Gühring men & women | Balingen - FacebookGuhring Singapore | City West Singapore - FacebookGühring Heiz- und Sanitärtechnik | Rottenburg - FacebookGuhring Mexicana - Facebook Oct 19, 2026 · Gühring men & women, Balingen. 783 followers · 13 talking about this · 12 were here. Wie der Standort so auch er Standpunkt von Gühring men & women: Mode... Jun 4, 2026 · Discover the new interchangeable head #",
+    "url": "https://www.facebook.com/guehring.fashion/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.guhring.co.jp/profile/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/de-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/gühring-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/de-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guhring.co.jp/profile/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guehring.com/de-en/category/success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/guhring",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://guehring.com/category/success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tensor-plc/case-study/guhring-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/gühring/___T7KqelF7gcqmixmCHG8Ancgxh-mbxcQh1S4MSMJoPQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.helgilibrary.com/companies/guhring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/gu%CC%88hring-kg/429634393",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/guhring-brookfield-wi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gühring-kg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dr-gühring-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://za.linkedin.com/company/gühring-south-africa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GuehringKG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Dr.GuehringKG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Dr-Gühring-KG-Treuen-108293791719507/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/guehring.fashion/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Gühring KG 日本 導入",
+   "results": [
+    "https://www.guhring.co.jp/profile/group/",
+    "https://guehring.com/",
+    "https://guehring.com/de-en/",
+    "https://jp.linkedin.com/company/gühring-kg",
+    "https://www.guhring.com/",
+    "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "https://www.guhring.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://guehring.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.guhring.co.jp/catalog/",
+    "https://www.guhring.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG Japan",
+   "results": [
+    "https://guehring.com/",
+    "https://guehring.com/de-en/",
+    "https://japan.ahk.de/en/membership/member-directory/guhring-japan-co.-ltd",
+    "https://www.guhring.co.jp/profile/about/",
+    "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/guhring-japan-co.-ltd",
+    "https://www.guhring.co.jp/",
+    "https://www.guhring.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG manufacturing customer case study",
+   "results": [
+    "https://guehring.com/de-en/category/success-story/",
+    "https://www.casestudies.com/customer/guhring",
+    "https://guehring.com/category/success-story/",
+    "https://www.casestudies.com/company/tensor-plc/case-study/guhring-customer-case-study",
+    "https://www.ecoplan.com/en/references/guehring.php",
+    "https://www.scribd.com/document/1059932472/Guhring-India-Case-Analysis",
+    "https://visualfactories.com/wp-content/uploads/2025/04/Download.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/gühring/___T7KqelF7gcqmixmCHG8Ancgxh-mbxcQh1S4MSMJoPQ",
+    "https://www.helgilibrary.com/companies/guhring",
+    "https://www.zoominfo.com/c/gühring-kg/429634393",
+    "https://incfact.com/company/guhring-brookfield-wi/",
+    "https://pitchbook.com/profiles/company/572383-63",
+    "https://pitchbook.com/profiles/company/525055-69",
+    "https://www.emis.com/php/company-profile/CZ/Guhring_SRO_en_1421733.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Gühring KG",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Gühring KG",
+   "results": [
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://x.com/FishOnFirstPod/status/2126018146314424478",
+    "https://x.com/guehringjapan",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en",
+    "https://x.com/Feinsand/status/2126422436446867485",
+    "https://x.com/lilyslynch/status/2114460317845422573"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Gühring KG",
+   "results": [
+    "https://www.linkedin.com/company/gühring-kg/",
+    "https://www.linkedin.com/company/dr-gühring-kg",
+    "https://de.linkedin.com/company/guehring-carbide",
+    "https://za.linkedin.com/company/gühring-south-africa",
+    "https://de.linkedin.com/in/joachim-gühring-a3883015b",
+    "https://mx.linkedin.com/company/guhring-mexicana-s-a-de-c-v-",
+    "https://sg.linkedin.com/company/guhring-singapore"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Gühring KG",
+   "results": [
+    "https://www.facebook.com/GuehringKG/",
+    "https://www.facebook.com/Dr.GuehringKG/",
+    "https://www.facebook.com/Dr-Gühring-KG-Treuen-108293791719507/",
+    "https://www.facebook.com/guehring.fashion/",
+    "https://www.facebook.com/GuhringSG/",
+    "https://www.facebook.com/guehring.heizungsanitaer/",
+    "https://www.facebook.com/GuhringMexicana/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG note 社長",
+   "results": [
+    "https://rocketreach.co/guhring-kg-management_b6a5145dc87f8507",
+    "https://guehring.com/",
+    "https://www.theofficialboard.com/org-chart/guhring",
+    "https://guehring.com/impressum/",
+    "https://www.linkedin.com/company/gühring-kg/",
+    "https://www.theofficialboard.de/organigramm/guhring",
+    "https://www.linkedin.com/in/dr-peter-haenle-8b6999a7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gühring KG X 投稿",
+   "results": [
+    "https://guehring.com/",
+    "https://guehring.com/de-en/",
+    "https://www.instagram.com/guhring_kg/",
+    "https://guehring.com/cn/",
+    "https://x.com/kai_kg_marduk/status/2127645626632647101",
+    "https://x.com/Kikurin_X/status/2127745813514502240",
+    "https://x.com/guehringjapan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}

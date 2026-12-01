@@ -1,0 +1,667 @@
+{
+ "name": "CSプロデュース株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:19:01.368124+00:00",
+ "official_url": "https://csproduce.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "新潟県 燕市小池5239-3 takakuwakinzoku倉庫内",
+    "url": "https://csproduce.com/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "新潟県 燕市小池5239-3 takakuwakinzoku倉庫内",
+    "url": "https://csproduce.com/about",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1276 新潟県燕市小池5239-3",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "住所 〒959-1276 燕市小池5239-3 TEL 080-6009-2994",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1276 燕市小池5239-3",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "2名",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t小瀧和彦\n\t\t\t\t\t\t\t\t\t（コダキカズヒコ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　\n\t\t\t\t\t\t\t\t\t\t\t\t小瀧和彦\n\t\t\t\t\t\t\t\t\t\t\t\t（コダキカズヒコ）",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "データの作成モデリングから製品完成の造形まで3Dプリンタにて製作可能です",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/free/uchinoko_service",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/photo",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/info/6369755",
+    "pass": 1
+   },
+   {
+    "quote": "法人、個人とのコラボレーションにより新たなサービスと製品を創造します",
+    "url": "https://csproduce.com/info/5752446",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (12)",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属・木材・樹脂などあらゆる素材への加飾を実現します",
+    "url": "https://csproduce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金属/樹脂/皮革(レザー)/木材/珪藻土等へのマーキングが可能です",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス及びチタンにはカラーマーキングもできます",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "加工範囲26cmまで対応しており、ABS樹脂とPLA樹脂を主に対応しております",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属･木材･樹脂などさまざまな材質への印刷が可能です",
+    "url": "https://csproduce.com/free/uchinoko_service",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン/ゴム素材、ガラス、樹脂やプラスチック",
+    "url": "https://csproduce.com/info/6369755",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dレーザーマーキングによる金属及び樹脂への名入れ加工",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "※ステンレス・チタンはカラーマーキングも可能",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "・各種金属及び樹脂への3次元のレーザーマーキング",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "quote": "・ステンレスとチタンについてはカラーマーキング可能",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "quote": "・樹脂をメインとした3Dプリント 1H 1000円～",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタと3DCADを利用しモデリングから造形まで対応します",
+    "url": "https://csproduce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ・3Dレーザーマーカー・CO2レーザーマーカー・CO2レーザーカッター・ロータリー彫刻機・小型旋盤・UVインクジェットプリンタ",
+    "url": "https://csproduce.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【3Dプリンタについて】",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "データの作成モデリングから製品完成の造形まで3Dプリンタにて製作可能です",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキング/レーザー彫刻/3Dプリンタ/UVインクジェットプリント/レーザーカッター",
+    "url": "https://csproduce.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ・3Dレーザーマーカー・CO2レーザーマーカー・CO2レーザーカッター・ロータリー彫刻機・小型旋盤・UVインクジェットプリンタ",
+    "url": "https://csproduce.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキング/レーザー彫刻/3Dプリンタ/UVインクジェットプリント/レーザーカッター",
+    "url": "https://csproduce.com/photo",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキング/レーザー彫刻/3Dプリンタ/UVインクジェットプリント/レーザーカッター",
+    "url": "https://csproduce.com/info/6369755",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキング/レーザー彫刻/3Dプリンタ/UVインクジェットプリント/レーザーカッター",
+    "url": "https://csproduce.com/info/5752446",
+    "pass": 1
+   },
+   {
+    "quote": "主要設備（3Dレーザーマーカー2台・UVインクジェットプリンタ1台・3Dプリンタ1台・彫刻機1台・小型旋盤1台･レーザーカッター1台）",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "・三次元CADによるモデリング/3Dプリンタによる試作サンプル造形サービス",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンタについてはデータの作成モデリングから試作加工（造形サービス）まで対応します",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずはお問い合わせからお見積りのご依頼をお願い致します",
+    "url": "https://csproduce.com/free/service",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "法人・個人問わず試作などの少ロットから短納期まで対応！",
+    "url": "https://csproduce.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "【写真印刷】オーダーメイド/オリジナルうちの子ペットグッズ",
+    "url": "https://csproduce.com/free/uchinoko_service",
+    "pass": 1
+   },
+   {
+    "quote": "法人・個人問わず試作などの少ロットから短納期まで対応！",
+    "url": "https://csproduce.com/photo",
+    "pass": 1
+   },
+   {
+    "quote": "法人・個人問わず試作などの少ロットから短納期まで対応！",
+    "url": "https://csproduce.com/info/6369755",
+    "pass": 1
+   },
+   {
+    "quote": "法人・個人問わず試作などの少ロットから短納期まで対応！",
+    "url": "https://csproduce.com/info/5752446",
+    "pass": 1
+   },
+   {
+    "quote": "法人・個人問わず試作などの少ロットから短納期まで対応します！",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "・三次元CADによるモデリング/3Dプリンタによる試作サンプル造形サービス",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "法人・個人問わず試作などの少ロット(1個)やオリジナルグッズ製作、ノベルティアイテム製作や短納期等対応します！",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンタについてはデータの作成モデリングから試作加工（造形サービス）まで対応します",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CSプロデュース 株式会社 — CSプロデュース 株式会社 csproduce.com https://csproduce.com",
+    "url": "https://csproduce.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース | 企業情報 | イプロスものづくり — CSプロデュース | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース | 企業 情報 | イプロスものづくり — CSプロデュース | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式 会社 | 企業詳細 情報 — CSプロデュース 株式 会社 | 企業詳細 情報 燕三条ものづくり企業ナビ https://webdb.tsjiba.or.jp > main > company > show",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式会社（新潟県）の 会社概要 ・役員 — CSプロデュース 株式会社（新潟県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/6110001034518",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式 会社 — CSプロデュース 株式 会社 csproduce.com https://csproduce.com",
+    "url": "https://csproduce.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式 会社 - 燕工場リンク — CSプロデュース 株式 会社 - 燕工場リンク 燕工場リンク https://tsubame-koba.link > csプロデュース株式会社",
+    "url": "https://tsubame-koba.link/company/surface/cs%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - CSプロデュース株式会社 — お問い合わせ - CSプロデュース株式会社 csproduce.com https://csproduce.com > contact",
+    "url": "https://csproduce.com/contact",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "・スライド治具の使用により500mmX150mm",
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CSプロデュース 株式会社【公式】 (@CS55592382) / X CSプロデュース 株式会社【公式】 (@CS55592382) / X X https://x.com > ...",
+    "url": "https://x.com/CS55592382",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式会社【公式】 on X CSプロデュース 株式会社【公式】 on X X https://x.com > @CS55592382",
+    "url": "https://x.com/CS55592382/status/2105074779619508269",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式会社【公式】 - X CSプロデュース 株式会社【公式】 - X X https://x.com > @CS55592382",
+    "url": "https://x.com/CS55592382/status/2119570319723950564",
+    "pass": 3
+   },
+   {
+    "quote": "CSプロデュース 株式会社【公式】 - X CSプロデュース 株式会社【公式】 - X X https://x.com > @CS55592382",
+    "url": "https://x.com/CS55592382/status/2126093393973633518",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://csproduce.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/free/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/free/uchinoko_service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/photo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/info/6369755",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://csproduce.com/info/5752446",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6110001034518",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2085296/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.csmarketing.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CS55592382",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CS55592382/status/2105074779619508269",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CS55592382/status/2119570319723950564",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CS55592382/status/2126093393973633518",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CS55592382",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CS55592382",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CSプロデュース 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://csproduce.com/",
+    "https://mono.ipros.com/company/detail/2085296/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.design-kd.com/3d-printer-ryosan-shohinka",
+    "https://tsubame-koba.link/company/surface/cs%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://csproduce.com/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CSプロデュース 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2085296/",
+    "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "https://compalyze.co.jp/company/6110001034518",
+    "https://csproduce.com/",
+    "https://tsubame-koba.link/company/surface/cs%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://lit.link/csproduce",
+    "https://baseconnect.in/companies/8e0deb22-466f-4f7e-a0d8-6dbfd9ce1211",
+    "https://x.com/CS55592382",
+    "https://www.youtube.com/channel/UCGOASc_rUjO2bUb84v1p64g",
+    "https://ja.wikipedia.org/wiki/Cプロデュース"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "CSプロデュース お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2085296/",
+    "https://csproduce.com/contact",
+    "https://www.csmarketing.jp/contact/",
+    "https://www.csfactory.biz/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://www.cs-front.co.jp/contact.html",
+    "https://www.carbon3d.co.jp/contacts/",
+    "https://www.seaforce.co.jp/contact.html",
+    "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "https://krs.bz/pcj/m/ap-contact-request",
+    "https://www.c-produce.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com CSプロデュース",
+   "results": [
+    "https://note.com/reiwatravel/n/n3f9762c0f058",
+    "https://note.com/eventhub/n/nd99ffcfdb405",
+    "https://note.com/wonders_inc/n/n4c8bb3242840",
+    "https://note.com/cs_marketing/n/n783278cc06c5",
+    "https://note.com/sparkplugtokyo/n/na80563240ef7?hl=en",
+    "https://note.com/eventhub/n/n7c0d5502ccb1",
+    "https://note.com/1_box/n/n84ac9baf10e6",
+    "https://note.com/wonders_inc/n/nf0760dfb1533",
+    "https://note.com/tailorworks/n/n3c2d3e4630a0",
+    "https://note.com/spicebox/n/n762553609a7a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com CSプロデュース",
+   "results": [
+    "https://x.com/CS55592382",
+    "https://x.com/CS55592382/status/2105074779619508269",
+    "https://x.com/CS55592382/status/2119570319723950564",
+    "https://x.com/CS55592382/status/2126093393973633518",
+    "https://x.com/CS55592382/status/2123556570177196532",
+    "https://x.com/CS55592382/status/2113410075012583755",
+    "https://x.com/CS55592382/status/2109786399029485717",
+    "https://x.com/CS55592382/status/2122469405330485393",
+    "https://x.com/CS55592382/status/2121075873302589842",
+    "https://x.com/CS55592382/status/2064488299931242513"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com CSプロデュース",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%A1%83%E5%AD%90-%E5%B7%9D%E5%8C%97-b8092735b",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E6%A1%88%E4%BB%B6no-988%EF%BC%9E%E3%80%90%E6%AD%A3%E7%A4%BE%E5%93%A1%E3%80%91%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%9E%E3%83%BC%E3%82%B1%E3%82%BF%E3%83%BC%EF%BC%88%E5%B8%B8%E6%99%8210%E4%BB%B6%E4%B8%A6%E8%A1%8C%E3%83%AA%E3%83%BC%E3%83%89%EF%BC%89%EF%BD%9C%E5%BA%83%E5%91%8A%E4%BB%A3%E7%90%86%E5%BA%97%E3%83%BB%E5%88%B6%E4%BD%9C%E3%83%BBsaas-cs%E5%87%BA%E8%BA%AB%E6%AD%93%E8%BF%8E%E3%80%82%E6%88%A6%E7%95%A5%C3%97%E6%B3%A5%E8%87%AD%E3%81%84%E7%8F%BE%E5%A0%B4%E5%AE%9F%E8%A1%8C%E3%81%AE%E8%A6%81-at-linkard-inc-4467440749",
+    "https://jp.linkedin.com/in/mina-masuno-10020b268",
+    "https://jp.linkedin.com/in/riki-matsui-70b695233",
+    "https://jp.linkedin.com/posts/%E5%AE%87%E9%83%BD%E5%AE%AE-%E8%8B%B1-ei-utsunomiya-40b6302b1_cs%E3%82%92%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%A9%E7%9C%9F%E3%82%93%E4%B8%AD%E3%81%B8-cssonic-%E7%94%9F%E6%88%90ai-activity-7527335607392620546-11eG",
+    "https://jp.linkedin.com/in/%E6%B3%B0%E4%B9%8B-%E9%AB%98%E7%94%B0-87b90b7b",
+    "https://jp.linkedin.com/in/%E5%8D%93%E5%BF%97-%E6%9E%B3%E7%A9%80-213926291",
+    "https://www.linkedin.com/pub/dir/Masahiro/Ito",
+    "https://jp.linkedin.com/in/%E6%9C%B1%E9%9F%B3-%E9%A6%AC%E5%A0%B4-572251364",
+    "https://jp.linkedin.com/in/智治-松久-932634a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com CSプロデュース",
+   "results": [
+    "https://www.facebook.com/meitelenext/posts/cs%E5%88%9D%E6%94%BE%E9%80%81-white-scorpion%E3%81%AEscorpism-%E7%A7%8B%E5%85%83%E5%BA%B7%E6%B0%8F%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97white-scorpion%E3%81%AE%E5%86%A0%E7%95%AA%E7%B5%84-7-1028%E7%81%AB2430/1380359027431090/",
+    "https://www.facebook.com/media/set/?set=a.454892501265442&type=3",
+    "https://www.facebook.com/kanako.okabe.961/posts/%E4%BB%8A%E6%99%A921%E6%99%82%EF%B8%8F-cs%E3%83%95%E3%82%B8%E3%81%AB%E3%81%A6%E6%94%BE%E6%98%A0%E6%B0%A3%E5%BF%97%E5%9C%98%E3%81%AE%E7%B6%BE%E5%B0%8F%E8%B7%AF%E7%BF%94%E3%81%95%E3%82%93%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E5%A4%9C%E3%81%AE%E3%82%B9%E3%82%B8%E3%82%AC%E3%83%8D%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA2026%E6%B0%91%E8%AC%A1%E3%82%AF%E3%83%AB%E3%82%BB%E3%82%A4%E3%83%80%E3%83%BC%E3%82%BA%E3%81%95%E3%82%93%E3%81%A7%E5%87%BA%E6%BC%94%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E8%B1%AA%E8%8F%AF%E3%81%AA%E6%AD%8C%E7%95%AA%E7%B5%84-%E8%B2%B4%E9%87%8D%E3%81%AA%E4%BD%93%E9%A8%93%E3%82%92%E3%81%95%E3%81%9B/28872532422369138/",
+    "https://www.facebook.com/inryokuproduce/",
+    "https://www.facebook.com/seibulions.official/videos/%E5%85%88%E7%99%BA%E3%81%AE-%E9%AB%98%E6%A9%8B%E5%85%89%E6%88%90-%E6%8A%95%E6%89%8B%E3%81%AF7%E5%9B%9E1%E5%A4%B1%E7%82%B9%E3%81%AE%E5%8A%9B%E6%8A%95-%E3%81%93%E3%81%AE%E3%81%82%E3%81%A8%E3%81%AF%E4%B8%AD%E7%B6%99%E3%81%8E%E9%99%A3%E3%81%AB%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%89%E3%82%92%E8%A8%97%E3%81%97%E3%81%BE%E3%81%99-seibulions-%E5%9C%A7%E5%80%92%E7%9A%84%E8%87%B3%E8%BF%91%E8%B7%9D%E9%9B%A2-%E3%83%91%E3%83%BC%E3%82%BD%E3%83%ABcs%E3%83%91/1645670813569542/",
+    "https://www.facebook.com/levangahokkaido/posts/%E5%AF%8C%E6%B0%B8%E5%95%93%E7%94%9F%E9%81%B8%E6%89%8B%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9-%E3%82%B4%E3%83%AB%E3%83%95%E3%82%B0%E3%83%83%E3%82%BA%E7%AA%81%E7%84%B6%E3%81%A7%E3%81%99%E3%81%8C%E5%AF%8C%E6%B0%B8%E5%95%93%E7%94%9F-%E9%81%B8%E6%89%8B%E3%81%AF%E3%83%90%E3%82%B9%E3%82%B1%E4%BB%A5%E5%A4%96%E3%81%A7%E3%81%99%E3%81%A8%E3%82%B4%E3%83%AB%E3%83%95%E3%81%8C%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A7%E3%82%B0%E3%83%83%E3%82%BA%E3%82%92%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%99%E3%82%8B%E3%81%A8%E3%81%97%E3%81%9F%E3%82%89%E3%82%B4%E3%83%AB%E3%83%95%E3%82%B0%E3%83%83%E3%82%BA%E3%81%8C%E3%81%84%E3%81%84%E3%81%A8%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A7%E3%81%93%E3%81%AE/1508549520636864/",
+    "https://www.facebook.com/groups/790362604385683/posts/28882462884748945/",
+    "https://sq-al.facebook.com/inryokuproduce",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEHayashida-CS%E7%B7%8F%E7%A0%94%E6%9F%BF%E5%8E%9F%E3%81%BE%E3%82%86%E3%81%BF-100063702452157/",
+    "https://www.facebook.com/miedoux/posts/debut-50th-solo-45th-anniversary-new-single-anti-limit-2026%E5%B9%B49%E6%9C%8819%E6%97%A5%E5%9C%9F%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%83%9B%E3%83%BC%E3%83%ABc%E3%81%A7/1933549654566293/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "CSプロデュース note 社長",
+   "results": [
+    "https://mono.ipros.com/company/detail/2085296/",
+    "https://x.com/CS55592382",
+    "https://csproduce.com/",
+    "https://tsubame-koba.link/company/surface/cs%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "https://lit.link/csproduce",
+    "https://www.youtube.com/channel/UCGOASc_rUjO2bUb84v1p64g",
+    "https://note.com/rentiojp/n/nf79cbc3e836d",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.produce-note.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CSプロデュース X 投稿",
+   "results": [
+    "https://x.com/CS55592382",
+    "https://lit.link/csproduce",
+    "https://csproduce.com/free/sns",
+    "https://tsubame-koba.link/company/surface/cs%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://webdb.tsjiba.or.jp/main/company/00001953/show",
+    "https://www.youtube.com/watch?v=mvhKy_X46-4",
+    "https://www.instagram.com/p/DgYkiP4E8x3/",
+    "https://www.youtube.com/channel/UCGOASc_rUjO2bUb84v1p64g",
+    "https://csproduce.com/",
+    "https://csproduce.com/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

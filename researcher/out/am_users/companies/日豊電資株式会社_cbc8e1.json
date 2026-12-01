@@ -1,0 +1,702 @@
+{
+ "name": "日豊電資株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:18:29.782348+00:00",
+ "official_url": "https://www.nippo-denshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　古澤 英貴",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "■本社 MAP 〒940-0861 新潟県長岡市川崎町1934-4 TEL 0258-36-3800 FAX 0258-35-3321 ■第一製造 MAP 〒953-0025 新潟県新潟市西蒲区松郷屋318 TEL 0256-73-2120 FAX 0256-73-2215 ■第二製造 MAP 〒959-0501 新潟県新潟市西蒲区井随1752 TEL 0256-70-5101 FAX 0256-70-5102 ■香港事務所 香港九龍廣東道535號 The Lodge 1樓 1室 TEL 852-2179-3301 FAX 852-2179-3401",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒940-0861 新潟県長岡市川崎町1934-4",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒953-0025 新潟県新潟市西蒲区松郷屋318",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒959-0501 新潟県新潟市西蒲区井随1752",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "香港九龍廣東道535號 The Lodge 1樓 1室",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "国内従業員数",
+    "value": "53名",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "プリント基板製造（片面～多層板）、プリント基板設計",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "多くのお客様から安心して製品を使用していただいています",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで⼀貫して⽣産対応可能な為、最後までお客様と⼀緒に取り組み納得のいく製品が出来ることがメリットです",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "抵抗、コンデンサといった各種電子部品、トランジスタ、ダイオードといった半導体をプリント基板上で電気的に接続し、製品の目的とする動作をさせるためのベースとなる重要な電子部品です",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "⽇豊電資は、国内外に幅広いネットワークを持ち、お客様に最適な製品を迅速かつ柔軟に提供する体制を整えています",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一、良い製品の提供",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "３．製品・サービスによる貢献",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "環境負荷の少ない製品及び環境保全に有益な製品・製造を推進し環境保全に貢献します",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "検査により出荷できない製品（NG品）においては、品質基準に満たない原因を追究し各製造工程へフィードバックすることで、品質の改善へと繋げております",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "ご発注いただいた製品の生産・納入の日程管理をしており、お客様要求の緊急対応にも柔軟に対処できる体制となっています",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・電気回路を片面だけで構成しているので比較的単純で低コストの製品で使用されます",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "片面の導電層（銅箔）だけで構成されるため複雑な回路や電子部品の多い回路では製品へ組み込む部品としては実現が難しいです",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "また製品の使用環境が厳しい（例えば温度変化が激しい、湿度が高い、製品が高温になるなど）条件下では製品耐久性の面からも適用が困難となります",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "日豊電資では片面プリント基板であっても製品の要求精度により印刷法、写真法と製造方法を柔軟に選択し製品を実現することができます",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "また日豊電資では片面プリント基板専用の印刷ラインもあり比較的製品ライフの長い片面プリント基板の生産・供給を少量であっても対応しています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では片面であっても写真法により要求精度に応え製品を実現することができます",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではそういった要求を満足できている製品をお客様と試作から一緒に開発し、量産立ち上げまでお手伝いいたします",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に対しては安定した寸法精度、外観状態、耐久性、電気的特性(絶縁性など)が求められます",
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/",
+    "pass": 1
+   },
+   {
+    "quote": "片面プリント基板、両面プリント基板に比較し製造工程も複雑となりコスト的にはデメリットとなりますが現在の高性能製品を実現するには必要なプリント基板の種類となります",
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "pass": 1
+   },
+   {
+    "quote": "多層プリント基板はサーバー、通信機器、医療機器、自動車制御ユニット高性能デバイス、スマートフォンなど高度な電子回路を必要とする製品で使用され信頼性と性能を向上させるために重要な役割を果たしています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "pass": 1
+   },
+   {
+    "quote": "最近では身近で使用する製品が小さくなっていることもありプリント基板化できる面積が小さくなってきたこと、また家電においても通信機能を有する製品が多くなってきたこともあり高機能・高性能化できる多層板のニーズが増えてきています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "pass": 1
+   },
+   {
+    "quote": "３．製品・サービスによる貢献",
+    "url": "https://www.nippo-denshi.co.jp/upload/2/file_6_5_1.pdf?1680064803",
+    "pass": 2
+   },
+   {
+    "quote": "環境負荷の少ない製品および環境保全に有益な製品・製造を推進し、環境保全に貢献します",
+    "url": "https://www.nippo-denshi.co.jp/upload/2/file_6_5_1.pdf?1680064803",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス一覧 (29)",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント基板設計・製造・試作｜日豊電資(株)｜新潟県長岡市",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本及び香港を拠点として小ロットから大ロットまでお客様のニーズに合わせて",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板の設計・試作から量産まで一貫対応が可能です",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで⼀貫して⽣産対応可能な為、最後までお客様と⼀緒に取り組み納得のいく製品が出来ることがメリットです",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新潟県長岡市川崎町移転 (プリント基板試作製造開始)",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また日豊電資では片面プリント基板専用の印刷ラインもあり比較的製品ライフの長い片面プリント基板の生産・供給を少量であっても対応しています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではそういった要求を満足できている製品をお客様と試作から一緒に開発し、量産立ち上げまでお手伝いいたします",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "片面プリント基板の少量量産の場合、経済的な仕様であるが故に継続安定供給対応が困難な場合があります",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし弊社では少量であっても継続的安定供給をお約束いたします",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "このように日豊電資では少量、多品種、大量生産といった様々なニーズに適したライン構成及び生産体制で様々なユーザー様のご要望に応えられるよう柔軟な対応をしています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/",
+    "pass": 1
+   },
+   {
+    "quote": "日豊電資では国内では少量多品種、中国拠点では大ロット生産とユーザー様の様々な供給ニーズにも応えられるよう生産拠点の整備をしています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板設計・試作サービス | 日豊電資 - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板の設計・試作・量産（小ロット～大ロット）なら当社にお任せください！",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "当社のプリント基板の設計・試作では、パターン設計(アートワーク)から",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "片面・両面・多層プリント基板の試作・量産製造を行っている総合メーカーです",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "生産ボリュームにおいても小ロットから量産供給対応が可能です",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "量産プリント基板では小ロットも喜んで供給対応いたします",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "片面・両面・多層プリント基板の試作・量産製造を行っている総合メーカーです",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "pass": 3
+   },
+   {
+    "quote": "生産ボリュームにおいても小ロットから量産供給対応が可能です",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "pass": 3
+   },
+   {
+    "quote": "量産プリント基板では小ロットも喜んで供給対応いたします",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "抵抗、コンデンサといった各種電子部品、トランジスタ、ダイオードといった半導体をプリント基板上で電気的に接続し、製品の目的とする動作をさせるためのベースとなる重要な電子部品です",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第一製造部では金型外形加工及び、通電・目視検査など仕上げ加工をメインに行っております",
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "CEM-3材の片面銅箔金メッキ基板（検査治具用）",
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば自動車、バイクなどのメーターパネル、テールランプ、ターンランプ、車内照明や制御装置のセンサー部分などで使用されます",
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/",
+    "pass": 1
+   },
+   {
+    "quote": "多層プリント基板はサーバー、通信機器、医療機器、自動車制御ユニット高性能デバイス、スマートフォンなど高度な電子回路を必要とする製品で使用され信頼性と性能を向上させるために重要な役割を果たしています",
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "BUSINESS AND CONTACTS OF GROUP",
+    "url": "https://www.nippo-denshi.co.jp/upload/2/file_6_5_1.pdf?1680064803",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "プリント基板設計・製造・ 試作 ｜ 日豊電資 (株)｜新潟県長岡市 — プリント基板設計・製造・ 試作 ｜ 日豊電資 (株)｜新潟県長岡市 日豊電資 https://www.nippo-denshi.co.jp",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板設計・ 試作 サービス | 日豊電資 — プリント基板設計・ 試作 サービス | 日豊電資 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > ... > プリント基板設計製造",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 日豊電資 - Powered by イプロスものづくり — 企業情報 | 日豊電資 - Powered by イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > nippo-denshi > information",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "pass": 3
+   },
+   {
+    "quote": "日豊電資 株式会社の会社概要・ 製品 情報 | Metoree — 日豊電資 株式会社の会社概要・ 製品 情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/8409/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜ 日豊電資 (株)｜新潟県長岡市 — 会社 案内｜ 日豊電資 (株)｜新潟県長岡市 日豊電資 https://www.nippo-denshi.co.jp > company",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日豊電資 株式会社の 会社概要 ・製品情報 | Metoree — 日豊電資 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/8409/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 | 日豊電資 - Powered by イプロスものづくり — 企業 情報 | 日豊電資 - Powered by イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > nippo-denshi > information",
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板設計・製造・試作｜ 日豊電資 (株)｜新潟県長岡市 — プリント基板設計・製造・試作｜ 日豊電資 (株)｜新潟県長岡市 日豊電資 https://www.nippo-denshi.co.jp",
+    "url": "https://www.nippo-denshi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日豊電資 | 企業 情報 - イプロス ものづくり — 日豊電資 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/2081606/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜ 日豊電資 (株)｜新潟県長岡市 — 会社案内｜ 日豊電資 (株)｜新潟県長岡市 日豊電資 https://www.nippo-denshi.co.jp > company",
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日豊電資 株式会社の会社概要・製品情報 | Metoree — 日豊電資 株式会社の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/8409/",
+    "pass": 3
+   },
+   {
+    "quote": "見積もりから納品までの流れ - 日豊電資(株) — 見積もりから納品までの流れ - 日豊電資(株) 日豊電資 https://www.nippo-denshi.co.jp > flow",
+    "url": "https://www.nippo-denshi.co.jp/flow/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日豊電資 - Home | Facebook 日豊電資 - Home | Facebook Facebook https://www.facebook.com > pages > 日豊電資",
+    "url": "https://www.facebook.com/pages/%E6%97%A5%E8%B1%8A%E9%9B%BB%E8%B3%87/211089265707716",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nippo-denshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nippo-denshi.co.jp/upload/2/file_5_5_1.pdf?v=1772062185",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/upload/2/file_6_5_1.pdf?1680064803",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/img/product1.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/img/product2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/singleside/img/product3.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/img/product1.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/img/product2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/doubleside/img/product3.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/img/product1.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/img/product2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippo-denshi.co.jp/pcb/multilayer/img/product3.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8409/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8409/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E6%97%A5%E8%B1%8A%E9%9B%BB%E8%B3%87/211089265707716",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日豊電資 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nippo-denshi.co.jp/",
+    "https://pr.mono.ipros.com/nippo-denshi/product/detail/2000462929/",
+    "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "https://metoree.com/companies/8409/",
+    "https://arrow-sg.co.jp/prototype/",
+    "https://www.nippo-denshi.co.jp/factory/",
+    "https://lefixea.jp/mfg/articles/manufacturing-ota-buyer-fabrication-companies-084",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://revot.jp/kiban-shisaku.html",
+    "https://mono.ipros.com/product/detail/2000462929/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "日豊電資 会社概要 事業内容",
+   "results": [
+    "https://www.nippo-denshi.co.jp/company/",
+    "https://metoree.com/companies/8409/",
+    "https://pr.mono.ipros.com/nippo-denshi/information/",
+    "https://www.nippo-denshi.co.jp/",
+    "https://mono.ipros.com/company/detail/2081606/",
+    "https://www.buffett-code.com/company/avazqiigoc/",
+    "https://www.nagaokacci.or.jp/member/detail/id/4616",
+    "https://www.nippo-denshi.co.jp/factory/",
+    "http://www.chiyoda-d.co.jp/about/corporate.htm",
+    "https://mktroots.com/c/5110001023240.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "日豊電資 お問い合わせ メール",
+   "results": [
+    "https://www.nippo-denshi.co.jp/",
+    "https://www.nippo-denshi.co.jp/company/",
+    "https://metoree.com/companies/8409/",
+    "https://www.npks.co.jp/pages/110/",
+    "https://www.nippo-denshi.co.jp/flow/",
+    "https://mono.ipros.com/cg1/%E5%9F%BA%E6%9D%BF/%E9%85%8D%E7%B7%9A/?p=12",
+    "https://www.ytk-e.com/contactform/",
+    "https://www.nippo-syoji.co.jp/contact",
+    "https://www.jrkyushu.co.jp/railway/lost/",
+    "https://www.npks.co.jp/pages/4/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 日豊電資",
+   "results": [
+    "https://note.com/china_case/n/n745658aa954f",
+    "https://note.com/bb_bebrain/n/nb4dafd3018b9",
+    "https://note.com/better_equation/n/n45ff90e09760",
+    "https://note.com/sankituushin/n/n781078bdb1ee",
+    "https://note.com/your_my_star/n/n7c1a9f26edc0?hl=en",
+    "https://note.com/china_case/n/nde73a6214f0e",
+    "https://note.com/china_case/n/na6e215e3dc26",
+    "https://note.com/kitera_inc/n/n8d5dbfc1a111",
+    "https://note.com/china_case/n/n822c25959b03",
+    "https://note.com/kuradashi/n/n81ff94cf442f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 日豊電資",
+   "results": [
+    "https://x.com/trademark_bot_6/status/1914750891942437352",
+    "https://x.com/NNAASIA/status/2073904761070301411",
+    "https://x.com/ohmura_jimusho_/status/2065720215745511685",
+    "https://x.com/amusement_expo/status/1859465454827471097",
+    "https://x.com/Nikola_pn2501/status/2124274165633224981",
+    "https://x.com/KANDEN_souhai/all",
+    "https://x.com/arnaudmercier/status/2125185967120109580",
+    "https://x.com/nishinippon_dsg",
+    "https://x.com/yamatatsu3635",
+    "https://x.com/onemorningsat"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 日豊電資",
+   "results": [
+    "https://jp.linkedin.com/posts/dassaultsystemes_irex2023-%E8%B1%8A%E9%9B%BB%E5%AD%90%E5%B7%A5%E6%A5%AD-%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8B%E3%83%B3%E3%82%B0-activity-7136513525471948800-riQO",
+    "https://www.linkedin.com/pub/dir/+/%E6%B1%A0%E6%88%B8",
+    "https://jp.linkedin.com/in/yakushiji-kenho",
+    "https://jp.linkedin.com/in/koshiro-yamaguchi-a00866290",
+    "https://jp.linkedin.com/in/ayako-sara-kato-5831b8160",
+    "https://in.linkedin.com/in/kenyoungyomcha755",
+    "https://jp.linkedin.com/in/akira-kanzaki-790bb955",
+    "https://mo.linkedin.com/in/chio-kuan-tang-675a0624",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E5%B9%B8-%E7%B4%B0%E5%B7%9D-04316a184",
+    "https://jp.linkedin.com/in/toshikausuzuki"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 日豊電資",
+   "results": [
+    "https://www.facebook.com/pages/%E6%97%A5%E8%B1%8A%E9%9B%BB%E8%B3%87/211089265707716",
+    "https://www.facebook.com/p/%E8%B1%8A%E9%9B%BB%E5%AD%90%E5%B7%A5%E6%A5%AD-100063593799257/",
+    "https://www.facebook.com/100063593799257/posts/%E8%B1%8A%E9%9B%BB%E5%AD%90%E5%B7%A5%E6%A5%AD%E3%81%AF%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E3%83%97%E3%83%AD%E3%82%B4%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%81%AE%E7%A5%9E%E8%B0%B7%E6%A1%83%E6%AD%8C%E9%81%B8%E6%89%8B-%E3%81%A8%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%85%88%E6%97%A5%E7%A5%9E%E8%B0%B7%E9%81%B8%E6%89%8B%E3%81%8C%E5%BD%93%E7%A4%BE%E3%81%B8%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%82%8A%E7%A4%BE%E5%93%A1%E3%81%B8%E6%B8%A9%E3%81%8B%E3%81%84%E3%81%94%E6%8C%A8%E6%8B%B6%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%BE%E3%81%9F%E7%A4%BE%E5%86%85/1448940183902428/",
+    "https://www.facebook.com/shonainippo/posts/%E9%9B%BB%E5%AD%90%E7%89%88%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/1182560162164350/",
+    "https://www.facebook.com/seiwadenshi1101/",
+    "https://www.facebook.com/100063593799257/posts/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1%E5%85%A5%E7%A4%BE%E5%BC%8F2025%E5%B9%B44%E6%9C%881%E6%97%A5%E7%81%AB%E5%AE%9A%E6%9C%9F%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A18%E5%90%8D%E3%81%AE%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%81%8C%E7%A4%BE%E9%95%B7%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E5%BD%B9%E5%93%A1%E9%83%A8%E9%96%80%E9%95%B7%E3%81%8C%E5%88%97%E5%B8%AD%E3%81%97%E3%81%A6%E5%9F%B7%E3%82%8A%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%A7%8B%E3%82%81%E3%81%AB%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1%E4%BB%A3%E8%A1%A8%E8%80%85%E3%81%8C%E8%AA%93%E3%81%84%E3%81%AE%E8%A8%80%E8%91%89%E3%82%92%E5%8A%9B%E5%BC%B7%E3%81%8F%E8%AA%AD/1268277228635392/",
+    "https://www.facebook.com/100063593799257/posts/2025%E5%B9%B4%E5%BA%A6-%E9%81%BF%E9%9B%A3%E8%A8%93%E7%B7%B42025%E5%B9%B411%E6%9C%8827%E6%97%A5%E6%9C%A82025%E5%B9%B4%E5%BA%A6%E9%81%BF%E9%9B%A3%E8%A8%93%E7%B7%B4%E3%81%8C%E5%85%A8%E5%BE%93%E6%A5%AD%E5%93%A1%E5%8F%82%E5%8A%A0%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%BF%AB%E6%99%B4%E3%81%AE%E4%B8%AD%E8%A8%93%E7%B7%B4%E3%81%AF%E5%A4%A7%E8%A6%8F%E6%A8%A1%E5%9C%B0%E9%9C%87%E3%81%8C%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E6%83%B3%E5%AE%9A%E3%81%A7%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%A8%A1%E6%93%AC%E3%81%AE%E7%B7%8A%E6%80%A5%E5%9C%B0/1448202800642833/",
+    "https://www.facebook.com/100063593799257/photos/%E5%B8%8C%E6%9C%9B%E3%82%92%E8%83%B8%E3%81%AB%E3%82%AC%E3%83%83%E3%83%84%E3%83%9D%E3%83%BC%E3%82%BA/983613155136787/",
+    "https://www.facebook.com/TakumiRobo/",
+    "https://www.facebook.com/100063593799257/posts/%E7%AC%AC63%E5%9B%9E%E5%88%88%E8%B0%B7%E5%B8%82%E5%95%86%E5%B7%A5%E4%BC%9A%E8%A6%AA%E5%96%84%E3%82%BD%E3%83%95%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A-2025%E5%B9%B45%E6%9C%8812%E6%97%A5%E6%9C%88-6%E6%9C%882%E6%97%A5%E6%9C%88-2025%E5%B9%B4%E5%BA%A6%E5%88%88%E8%B0%B7%E5%B8%82%E5%95%86%E5%B7%A5%E4%BC%9A%E3%82%BD%E3%83%95%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A%E4%BA%88%E9%81%B8%E3%81%8C5%E6%9C%8812%E6%97%A5%E6%9C%88%E3%81%AB%E5%88%88%E8%B0%B7%E5%B8%82%E5%8F%8C%E8%91%89%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AB%E3%81%A6/1359203302876117/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "日豊電資 note 社長",
+   "results": [
+    "https://note.com/sumisys/n/nc1d8c12a51e4",
+    "https://note.com/sumisys/n/n2def3817db85",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.com/mystar_group/n/n3654c756a1dc",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://plus-note.jp/blog-vol-0/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/conextivo_tomo",
+    "https://www.nippo-denshi.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "日豊電資 X 投稿",
+   "results": [
+    "https://x.com/datachain_jp/media",
+    "https://www.nst.nipponsteel.com/news/2025/250402_1421.html",
+    "https://japan.cnet.com/article/35247987/",
+    "https://twitter.com/nichitokukisen/status/1590856836793569282",
+    "https://x.com/nippon_steel_",
+    "https://www.nikkan.co.jp/articles/view/749746",
+    "https://metoree.com/companies/18477/",
+    "https://www.uec.ac.jp/",
+    "https://www.fanuc.co.jp/ja/product/robot/article/np202510-01.html",
+    "https://www.nippo-denshi.co.jp/develop/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像11件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像11件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像11件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像11件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像11件／外部6頁・検索9回）"
+ }
+}

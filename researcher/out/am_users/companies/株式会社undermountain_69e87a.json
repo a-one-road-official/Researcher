@@ -1,0 +1,606 @@
+{
+ "name": "株式会社undermountain",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:21:10.108622+00:00",
+ "official_url": "http://undermountain.co.uk",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "山下 一仁",
+    "url": "https://undermountain.co.uk/about",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "福岡県北九州市小倉南区下曽根新町5-5-207",
+    "url": "https://undermountain.co.uk/about",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "筐体設計・製造、FA装置開発、fuiigo音響機器の企画・開発・販売、イベント企画・運営",
+    "url": "https://undermountain.co.uk/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "通信機器・医療機器・産業機器向けの精密筐体を、設計から量産まで一貫対応",
+    "url": "https://undermountain.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器・医療機器・産業機器向けの精密筐体を、設計から量産まで一貫対応",
+    "url": "https://undermountain.co.uk/service",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器・医療機器・産業機器向けの精密筐体を、設計から量産まで一貫対応",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器から医療機器まで、幅広い分野の要求精度を満たします",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "量産時に必要となる金型の構成を考慮した形状設計を行い、手戻りの少ない筐体部品を提供いたします",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "筐体に関しては、弊社でデザイン、設計・開発を行い、海外で金型製作、量産は海外又は国内の協力工場にて行っています",
+    "url": "https://www.wantedly.com/companies/company_8575109/about",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "筐体設計・FA装置・fuiigoに関するお見積もり・ご相談は、お問い合わせフォームからどうぞ",
+    "url": "https://undermountain.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "筐体設計・FA装置・fuiigoに関するお見積もり・ご相談は、お問い合わせフォームからどうぞ",
+    "url": "https://undermountain.co.uk/service",
+    "pass": 1
+   },
+   {
+    "quote": "fuiigoイベントサービスに関するお見積もり・ご相談は、お問い合わせフォームからどうぞ",
+    "url": "https://undermountain.co.uk/service/event",
+    "pass": 1
+   },
+   {
+    "quote": "筐体設計・製造に関するお見積もり・ご相談は、お問い合わせフォームからどうぞ",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "FA装置開発に関するお見積もり・ご相談は、お問い合わせフォームからどうぞ",
+    "url": "https://undermountain.co.uk/service/fa-machine",
+    "pass": 1
+   },
+   {
+    "quote": "fuiigo音響機器に関するお問い合わせ・法人様向けご相談はこちらからどうぞ",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | UNDERMOUNTAIN",
+    "url": "https://www.undermountain.biz/contact",
+    "pass": 3
+   },
+   {
+    "quote": "法人IT顧問のご相談、個人・店舗様のPC保守やAIレッスン、メディア・取材に関するお問い合わせなど、お気軽にご連絡ください",
+    "url": "https://www.undermountain.biz/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力いただいたメールアドレス宛に迅速にご連絡いたします",
+    "url": "https://www.undermountain.biz/contact",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "fuiigo販売開始、EC・Amazon展開",
+    "url": "https://undermountain.co.uk/about",
+    "pass": 1
+   },
+   {
+    "quote": "Amazonでもfuiigo製品をお買い求めいただけます",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   },
+   {
+    "quote": "最新情報・イベント情報をInstagramで発信中",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3DCADによる設計から試作、量産、品質検査まで自社管理体制で実施します",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "コンシューマーに受け入れやすいプロダクトデザインを提案し、弊社が開発した自動見積もりアプリにより、試作見積もりをスピーディーに算出",
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "pass": 1
+   },
+   {
+    "quote": "・プラスチック及び板金筐体のデザイン・設計・試作・量産",
+    "url": "https://www.wantedly.com/companies/company_8575109/about",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "fuiigo製品のご購入・最新情報はこちらから",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   },
+   {
+    "quote": "fuiigo.store にて製品をご購入いただけます",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   },
+   {
+    "quote": "Amazonでもfuiigo製品をお買い求めいただけます",
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品などのデザイン・設計から量産までのお手伝いをしています",
+    "url": "https://www.wantedly.com/companies/company_8575109/about",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "about | 株式 会社 undermountain — about | 株式 会社 undermountain 株式会社 undermountain https://undermountain.co.uk > about",
+    "url": "https://undermountain.co.uk/about",
+    "pass": 3
+   },
+   {
+    "quote": "undermountain の 事業 とカルチャー - Wantedly — undermountain の 事業 とカルチャー - Wantedly Wantedly https://www.wantedly.com > Wantedly > ㈱undermountain",
+    "url": "https://www.wantedly.com/companies/company_8575109/about",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 undermountain （福岡県）の 会社概要 ... — 株式会社 undermountain （福岡県）の 会社概要 ... Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/1290801019556",
+    "pass": 3
+   },
+   {
+    "quote": "(株) undermountain | ものづくり北九州企業 ... — (株) undermountain | ものづくり北九州企業 ... 北九州商工会議所 https://net.kitakyushucci.or.jp > companys > index",
+    "url": "https://net.kitakyushucci.or.jp/mono-db/companys/index/314218",
+    "pass": 3
+   },
+   {
+    "quote": "筐体設計・板金/プラスチック製造 | 株式 会社undermountain — 筐体設計・板金/プラスチック製造 | 株式 会社undermountain 株式会社 undermountain https://undermountain.co.uk",
+    "url": "https://undermountain.co.uk/",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談・ お問い合わせ - UNDERMOUNTAIN — ご相談・ お問い合わせ - UNDERMOUNTAIN undermountain.biz https://www.undermountain.biz > contact",
+    "url": "https://www.undermountain.biz/contact",
+    "pass": 3
+   },
+   {
+    "quote": "undermountain .org — undermountain .org undermountain.org https://undermountain.org",
+    "url": "https://undermountain.org/",
+    "pass": 3
+   },
+   {
+    "quote": "筐体設計・板金/プラスチック製造 | 株式会社 undermountain — 筐体設計・板金/プラスチック製造 | 株式会社 undermountain 株式会社 undermountain https://undermountain.co.uk",
+    "url": "https://undermountain.co.uk/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact - Undermountain Partners — Contact - Undermountain Partners Undermountain Partners https://undermountainpartners.com > ...",
+    "url": "https://undermountainpartners.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Expedition to Undermountain キャンペーン（D&D3.5版 ... Expedition to Undermountain キャンペーン（D&D3.5版 ... note https://note.com > ゲーム > アナログゲーム",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "特殊材質/＋5 /＋5日",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Expedition to Undermountainキャンペーン（D&D3.5版）プレイレポート｜ハイランス",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "Expedition to Undermountainキャンペーン（D&D3.5版）プレイレポート",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "a Paladin in Hellが終わった後、心機一転1レベルからやり直すキャンペーンを開始した。",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "各自がネタに走った結果、クレリック（ディヴァイン枠）やファイター（前線枠）もローグ（探査枠）もいない、アーケインキャスターの比重が極めて高い冒険者パーティ「アーケイン戦隊アルカナム」が結成された。",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "低レベル向けの層であっても、えげつない敵も多い。しかし、エンカウンタとして設定されている以上、躊躇することは許されない。心を鬼にしてマスタリングを行ったものだ。",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "本レポートは最初の階層：ダンジョンレベルのネタバレとなっているのでご注意頂きたい。",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "1375DR 勃興するエルフ族の年 エイレント月（9月）30日目",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   },
+   {
+    "quote": "日の出の直後、街を襲った長く激しい地震で俺は目を覚ました。壁にはヒビが入り、棚の陶器は割れてしまったが、家の倒壊までは至らなかったようだ。地震が収まったと思いきや、街は騒乱に包まれた。ありとあらゆるところで「大災害の前触れじゃぁ！」という噂が広がったのだ。",
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kathryn Boersma - Copy-Editor at Undermountain Books, LLC Kathryn Boersma - Copy-Editor at Undermountain Books, LLC LinkedIn https://www.linkedin.com > kathryn-...",
+    "url": "https://www.linkedin.com/in/kathryn-boersma-62611997",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Exploring the vast halls of Undermountain - Facebook Exploring the vast halls of Undermountain - Facebook Facebook https://www.facebook.com > NeverwinterGame > posts > t...",
+    "url": "https://www.facebook.com/NeverwinterGame/posts/the-halls-of-undermountain-are-known-for-their-vast-size-their-curious-creatures/2798873050153203/",
+    "pass": 3
+   },
+   {
+    "quote": "Undermountain Golf Course Inc. | Copake NY - Facebook Undermountain Golf Course Inc. | Copake NY - Facebook Facebook https://www.facebook.com > undermountaingolfcourse",
+    "url": "https://www.facebook.com/undermountaingolfcourse/",
+    "pass": 3
+   },
+   {
+    "quote": "Why are level 5 characters exploring Undermountain in ... Why are level 5 characters exploring Undermountain in ... Facebook https://www.facebook.com > CriticalRoleFanClub > posts",
+    "url": "https://www.facebook.com/groups/CriticalRoleFanClub/posts/1027452170789891/",
+    "pass": 3
+   },
+   {
+    "quote": "Lords of Waterdeep with Undermountain module game setup Lords of Waterdeep with Undermountain module game setup Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/132851767828/posts/10164745735157829/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://undermountain.co.uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service/event",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service/enclosure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service/fa-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service/fuiigo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.co.uk/service",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/1924/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_8575109/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/1290801019556",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.undermountain.biz/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://undermountain.org/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/kathryn-boersma-62611997",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NeverwinterGame/posts/the-halls-of-undermountain-are-known-for-their-vast-size-their-curious-creatures/2798873050153203/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/undermountaingolfcourse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/CriticalRoleFanClub/posts/1027452170789891/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/132851767828/posts/10164745735157829/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "undermountain 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://www.xeffect.com/small/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://a-giken.co.jp/casting"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "undermountain 会社概要 事業内容",
+   "results": [
+    "https://undermountain.co.uk/about",
+    "https://www.wantedly.com/companies/company_8575109/about",
+    "https://compalyze.co.jp/company/1290801019556",
+    "https://net.kitakyushucci.or.jp/mono-db/companys/index/314218",
+    "https://undermountain.co.uk/",
+    "https://www.wantedly.com/companies/company_8575109",
+    "https://ja.nc-net.or.jp/company/89107/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1290801019556",
+    "https://under-mnt.co.jp/company/",
+    "https://www.undermountain.biz/about"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "undermountain お問い合わせ メール",
+   "results": [
+    "https://www.undermountain.biz/contact",
+    "https://undermountain.org/",
+    "https://undermountain.co.uk/",
+    "https://undermountainpartners.com/contact",
+    "https://www.mdu.com/ja/Rescale-Support/",
+    "https://net.kitakyushucci.or.jp/mono-db/companys/index/314218",
+    "https://about.goldwin.co.jp/contact/inquiry-customer/input",
+    "https://fuiigo.store/pages/contact",
+    "https://www.support.unicharm.co.jp/mailcustomer/s/",
+    "https://undermountain.co.uk/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com undermountain",
+   "results": [
+    "https://note.com/paladin_hilance/n/n56b9c54daa35",
+    "https://note.com/paladin_hilance/m/m236a7f0f82fa",
+    "https://note.com/balan_sushi/n/neb5792c3d5b9?hl=en",
+    "https://note.com/hasuya/n/n25a7ffc1a8db?hl=en",
+    "https://note.com/sakamata1123/n/na9479c2c36dd?hl=en",
+    "https://note.com/gen_kobayakawa/n/n20965fc4b408?hl=en",
+    "https://note.com/hasuya/n/n4a07ee4beb0e",
+    "https://note.com/kashiwagi_hinoki/n/nf43537a37d1b",
+    "https://note.com/pepo_mtg/n/n5ec401a3ea6f",
+    "https://note.com/dashboard"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com undermountain",
+   "results": [
+    "https://x.com/hexcrawl/status/1065052665036587011",
+    "https://x.com/DoodlePoodle_X/status/2100688165589876745",
+    "https://x.com/ShopofMagic/status/1991303865875182045",
+    "https://x.com/Wizards_DnD/status/1062419831427948544",
+    "https://x.com/DoodlePoodle_X/status/2010801885825954230",
+    "https://x.com/Game_Kastle_Aus/status/2124310074688454999",
+    "https://x.com/DoodlePoodle_X/status/2024823109618999722",
+    "https://x.com/DoodlePoodle_X/status/1998594284614832576",
+    "https://x.com/DoodlePoodle_X/status/2042949610348347884",
+    "https://x.com/Waynes_Books/status/2091944308614344895"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com undermountain",
+   "results": [
+    "https://www.linkedin.com/in/flynntracy1",
+    "https://www.linkedin.com/in/lori-pestana-50aa5011",
+    "https://www.linkedin.com/in/kathryn-boersma-62611997",
+    "https://www.linkedin.com/in/tracy-hayhurst-11105950",
+    "https://www.linkedin.com/in/trish-macarthur-698a1038",
+    "https://www.linkedin.com/in/macarsarah",
+    "https://www.linkedin.com/in/emitanji",
+    "https://www.linkedin.com/in/debra-goddeau-611b271b",
+    "https://www.linkedin.com/in/andrew-jalbert-74581421",
+    "https://www.linkedin.com/company/undermountain-partners/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com undermountain",
+   "results": [
+    "https://www.facebook.com/NeverwinterGame/posts/the-halls-of-undermountain-are-known-for-their-vast-size-their-curious-creatures/2798873050153203/",
+    "https://www.facebook.com/undermountaingolfcourse/",
+    "https://www.facebook.com/groups/CriticalRoleFanClub/posts/1027452170789891/",
+    "https://www.facebook.com/groups/132851767828/posts/10164745735157829/",
+    "https://www.facebook.com/groups/392678574938393/posts/2099592074247026/",
+    "https://www.facebook.com/siriusdice/posts/-63-exclusive-dice-sets-await-in-undermountain-the-latest-dungeons-dragons-under/1339603791194922/",
+    "https://www.facebook.com/groups/293974777651067/posts/2076226119425915/",
+    "https://www.facebook.com/groups/392678574938393/posts/1682694179270153/",
+    "https://www.facebook.com/p/HomeFarm-at-Undermountain-Inc-100089010416673/",
+    "https://www.facebook.com/undermountain.farm/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "undermountain note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/notion_dx",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://undermountain.co.uk/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "undermountain X 投稿",
+   "results": [
+    "https://www.reddit.com/r/Neverwinter/comments/10jsbrn/undermountain_master_expeditions_inquiry_what_am/",
+    "https://x.com/UnderArmour/photo",
+    "https://undermountain.co.uk/",
+    "https://www.wantedly.com/companies/company_8575109/stories",
+    "https://undermountain.co.uk/tag/%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3",
+    "https://x.com/UnderArmour",
+    "https://publish.twitter.com/oembed",
+    "https://www.reddit.com/r/osr/comments/1i6vrb1/anyone_played_5es_dungeon_of_the_mad_mage_with_an/?tl=ja",
+    "https://x.com/hashtag/劇団undermountain",
+    "https://undermountain.org/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

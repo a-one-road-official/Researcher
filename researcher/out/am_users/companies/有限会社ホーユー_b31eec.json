@@ -1,0 +1,887 @@
+{
+ "name": "有限会社ホーユー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:31:39.764620+00:00",
+ "official_url": "http://www.sw-hoyu.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ブリッジ，ルーバー，異形絞り、接点出しなどの特殊型が必要な成型を含んだ製品でも自社内で可能な限り作るため低マージン、短納期で制作が可能です",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ホーユーの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自社のヘアカラー製品の歴史と文化を次世代に伝えていく目的ですが、ヘアカラー業界全体の流れを知ることができる国内初のヘアカラー特化型ミュージアムでもあります",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "4N銀 , 純ニッケル , プラチナ , MIRO SILVER , チタン , マグネシウム , インコネル",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1個～1000個程度の小ロット多品種生産を得意としております",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス量産前の試作部品製造では，曲型のみでなく簡易プレス抜き型の作成も可能です",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ハンダのぬれ性を含めた実装実験向けの試作部品もご相談ください",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の為，鮮明にご覧に入れられませんが一例です",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県岡谷市の試作屋として1992年にパナソニックCo2レーザー加工機を導入して以来、レーザーブランキングを元にプリンタおよびバンクマシン向けフレーム・ガイドなど同軸度，寸法公差の厳しい精密板金部品を製造してまいりました",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密レーザー加工機・精密ワイヤ放電加工機を導入後は携帯電話・自動車の安全装備向けセンサー基板用シールドカバー・シールドフレームや装置向けバスバー，ハーネス用ターミナルなどの非鉄金属加工や接点バネなど精密板金部品のプレス前試作に力を入れております",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型廃棄などでプレス部品が入手できないなど単発で必要な場合には簡易金型による少量生産にも対応いたします",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県岡谷市の試作屋として1992年にパナソニックCo2レーザー加工機を導入して以来、レーザーブランキングを元にプリンタおよびバンクマシン向けフレーム・ガイドなど同軸度，寸法公差の厳しい精密板金部品を製造してまいりました",
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "精密レーザー加工機・精密ワイヤ放電加工機を導入後は携帯電話・自動車の安全装備向けセンサー基板用シールドカバー・シールドフレームや装置向けバスバー，ハーネス用ターミナルなどの非鉄金属加工や接点バネなど精密板金部品のプレス前試作に力を入れております",
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "金型廃棄などでプレス部品が入手できないなど単発で必要な場合には簡易金型による少量生産にも対応いたします",
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "精密レーザー加工・ワイヤ放電加工・精密板金試作 ー 長野県岡谷市",
+    "url": "https://sw-hoyu.co.jp/2025/12/15/%E9%9B%BB%E6%B0%97%E8%A8%AD%E5%82%99%E3%81%AE%E5%B9%B4%E6%AC%A1%E7%82%B9%E6%A4%9C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "組み込みモーター用フレーム・インサート金具部品試作",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金部品の試作なら弊社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密レーザー加工とワイヤー加工機を駆使し、プレス前試作部品と精密板金部品を製作しております",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス量産前の試作部品製造では、曲型のみでなく簡易ワンパンチ抜き型の作成でも承っておりますので、ハンダのぬれ性を含めた実装実験向けの試作にご活用ください",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "絞り・部分冷間鍛造・半抜け・球出しなどは簡易金型を自社で設計製造するためラグがなく，ブランク・曲げ工程が綿密に連携することで厳しい同軸度なども細かな調整を施し解決し，特急納期にお応えします",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装時のワーク保持や量産時の効率改善など「治具」のご提案と製作も承ります",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密レーザー加工機・精密ワイヤ放電加工機を導入後は携帯電話・自動車の安全装備向けセンサー基板用シールドカバー・シールドフレームや装置向けバスバー，ハーネス用ターミナルなどの非鉄金属加工や接点バネなど精密板金部品のプレス前試作に力を入れております",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型廃棄などでプレス部品が入手できないなど単発で必要な場合には簡易金型による少量生産にも対応いたします",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密レーザー加工機・精密ワイヤ放電加工機を導入後は携帯電話・自動車の安全装備向けセンサー基板用シールドカバー・シールドフレームや装置向けバスバー，ハーネス用ターミナルなどの非鉄金属加工や接点バネなど精密板金部品のプレス前試作に力を入れております",
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "金型廃棄などでプレス部品が入手できないなど単発で必要な場合には簡易金型による少量生産にも対応いたします",
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ホーユー｜自動車データ提供・システム開発",
+    "url": "http://www.hoyusys.co.jp:80/",
+    "pass": 3
+   },
+   {
+    "quote": "日々増え続ける自動車のモデルやグレード、諸元、装備データを管理し、電子データとしてご提供しています",
+    "url": "http://www.hoyusys.co.jp:80/",
+    "pass": 3
+   },
+   {
+    "quote": "日々増え続ける自動車のモデルやグレード、諸元、装備データなどを電子データで提供します",
+    "url": "http://www.hoyusys.co.jp:80/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の自動車情報をもとに、ユーザーの業務に合ったアプリケーションの提案とシステム構築を行います",
+    "url": "http://www.hoyusys.co.jp:80/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車車両販売情報の提供、自動車車両データ検索、システム・ ウ",
+    "url": "http://www.hoyusys.co.jp:80/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "08/10 （月曜日）通常営業 08/11 （火曜日）15時まで営業 08/12ー16（水曜日～日曜日）休業 08/17～ （月曜日）通常営業 メール・FAXでのお問い合わ …",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "平素より大変お世話になっております さて、2006年頃からお問い合わせに使ってまいりました faq@sw-hoyu.co.jp について、’26年3月末をもちまして運用を終了することとなりました",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※メールの送受信への影響はありません 日時： （R8) 2026年2月5日（木曜日） 12:00から …",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スパムメールの増加に伴い、高精度迷惑メールフィルタを設定しました",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "恐れ入りますが、2営業日経っても折り返しがない場合には、お電話にてお問い合わせ頂きますよう、お願いいたします",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スパムメールの増加に伴い、高精度迷惑メールフィルタを設定しました",
+    "url": "https://sw-hoyu.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "恐れ入りますが、2営業日経っても折り返しがない場合には、お電話にてお問い合わせ頂きますよう、お願いいたします",
+    "url": "https://sw-hoyu.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの内容をご入力いただき、「次へ」ボタンをクリックしてください",
+    "url": "https://www.hoyusys.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください",
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "下記メールフォームに必要事項を入力し、送信してください",
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームの「お問い合わせ内容」の項目に、ご要望などをご入力ください",
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、担当者より折り返しご連絡いたします",
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "数日経過しても折り返しがない場合、システムの不具合によりお問い合わせメールが正常に届いていない可能性がございます",
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "月〜金: 8:20 AM – 5:20 PM",
+    "url": "https://sw-hoyu.co.jp/2025/12/15/%E9%9B%BB%E6%B0%97%E8%A8%AD%E5%82%99%E3%81%AE%E5%B9%B4%E6%AC%A1%E7%82%B9%E6%A4%9C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 1
+   },
+   {
+    "quote": "例) username@userdomain.co.jp",
+    "url": "https://www.hoyusys.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社ホーユー — 1個～1000個程度の小ロット多品種生産を得意としております。 ブリッジ，ルーバー，異形絞り、接点出しなどの特殊型が必要な成型を含んだ製品でも自社内で可能な限り作るため低マージン、短納期で制作が可能です。",
+    "url": "https://www.sw-hoyu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "商品情報 | ホーユー株式会社 - hoyu — ホーユー株式会社 (hoyu) の商品一覧ページです。ヘアカラー・白髪染め・カラーリング商品の情報をご紹介しています。",
+    "url": "https://www.hoyu.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユーの製品・サービス一覧｜イプロスものづくり — Nov 17, 2021 · ホーユー の製品・サービス一覧です。 板金部品の様々な”ちょっと・色々・早く\"作りたい、にお応えします。 プリンタ・プロジェクタ・携帯電話部品などの薄物精密板金分野での豊富な試作経験を生かし 短納期・高精度での部品提供に自信があります。",
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユーテック株式会社 – 共に考え、スピードと提案で応える研究開発... — ホーユーテックは、仕様書どおりに作るだけのメーカーではありません。 「何が本当の課題なのか」を構想段階から一緒に整理し、構造・制御・光学・流体などを横断した最適な方法を提案します。 課題がまだ言語化されていない段階でも構いません。",
+    "url": "https://hoyutec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "生産物流 | 事業紹介 | 会社情報 | ホーユー株式会社 — 製造工程の自動化と物流システム活用により効率的・スピーディーに商品をお届け。 「安全で高品質な製品を、必要とされる場所に確実にお届けする」―私たちは、この「メーカーとしての原点」にこだわり、ものづくりを行っています。",
+    "url": "https://www.hoyu.co.jp/about/business/production/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社情報 | ホーユー株式会社 - hoyu事業紹介 | 会社情報 | ホーユー株式会社 - hoyu株式会社ホーユー｜自動車データ提供・システム開発企業情報 - 寶結株式会社寶結株式会社 | 人々の営みを、デザインする。会社概要 | 株式会社ホーユウ - hoyu-healthcare.co.jp事業内容 – ホーユーテック株式会社 — 総資産 ※ 当社は会計監査人設置会社ではありませんが、任意で連結計算書類を作成し、監査法人による確認を受けております。 尚、連結の対象範囲は、ホーユー株式会社が直接支配する子会社（規模等の観点を満たしていない子会社を除く）であります。 ABOUT 会社情報 hoyuの想い ごあいさつ 会社概要 拠点案内 hoyuの歴史 ホーユー創立100周年記念 事業紹介 コーポレート・ガバナンス イキイキ・ワクワクビジョン2030 新価値創出のための取り",
+    "url": "https://www.hoyu.co.jp/about/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 | 会社情報 | ホーユー株式会社 - hoyu — ABOUT 会社情報 hoyuの想い ごあいさつ 会社概要 拠点案内 hoyuの歴史 ホーユー創立100周年記念 事業紹介 コーポレート・ガバナンス イキイキ・ワクワクビジョン2030 新価値創出のための取り組み",
+    "url": "https://www.hoyu.co.jp/about/business/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ホーユー｜自動車データ提供・システム開発企業情報 - 寶結株式会社寶結株式会社 | 人々の営みを、デザインする。会社概要 | 株式会社ホーユウ - hoyu-healthcare.co.jp事業内容 – ホーユーテック株式会社 — 会社概要 ... ＜認証範囲＞ 自動車車両販売情報の提供、自動車車両データ検索、システム・ ウ ェブアプリケーション等の受託開発、ウェブコンテンツの制作 都営新宿線「曙橋」駅 A1出口より徒歩5分 東京メトロ丸ノ内線「四谷三丁目」駅 2番出口より徒歩15分 企業情報 Company Message 代表メッセージ Philosophy 経営理念 Organization 組織体制 Overview 会社概要 History 沿革 19 hours ago · 事業紹介 2026.12.01 お知らせ 創立12周年のご挨拶 2026.11.05 お知らせ ",
+    "url": "http://hoyusys.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 – ホーユーテック株式会社 — 研究や開発の現場では、「既製品では足りない」「時間がない」「どこに相談すればいいか分からない」 そんな声が少なくありません。 ホーユーテックでは、構想段階から一緒に考え、課題に合わせた柔軟な技術支援メニューを用意しています。",
+    "url": "https://hoyutec.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ホーユー — 御社・団体名 ご所属部署・部門名 お名前 姓 名 ふりがな せい めい メールアドレス 例) username@userdomain.co.jp メールアドレス確認用 ※誤入力防止のため、お手数ですが再度ご入力ください。 ご住所 郵便番号 例) 123-4567 1234567 都道府県",
+    "url": "https://www.hoyusys.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社ホーユー — スパムメールの増加に伴い、高精度迷惑メールフィルタを設定しました。 恐れ入りますが、2営業日経っても折り返しがない場合には、お電話にてお問い合わせ頂きますよう、お願いいたします。 電話番号 0266 (24)0867 FAX番号 0266 (24)0878",
+    "url": "https://www.sw-hoyu.co.jp/お問い合わせ/",
+    "pass": 3
+   },
+   {
+    "quote": "【お問い合わせ】｜ホーユーホーム（Houyu Home） — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。",
+    "url": "https://www.k-houyu.jp/pages/5/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ホーユー｜note Lycee バーン雪のすすめ どうもホーユーと申します。 先日のlyceeフェスタ名古屋と大阪にて無事バーン雪で入賞することが出来ました。 今回はそのレシピを元にバーン雪を使う上での回し方を紹介します。",
+    "url": "https://note.com/hoyu456/",
+    "pass": 3
+   },
+   {
+    "quote": "【新発売】ブリーチなしで「透明感×極上の質感」を叶える！ホーユー『... Jan 15, 2026 · ホーユー『インフィニアル』徹底解説！ 4剤式システムカラーの実力とは？ 近年、ブリーチブームが落ち着きを見せる一方で、「ブリーチなしダブルカラー」や「透明感カラー」へのニーズはますます高まっています。",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "初めて白髪染めを購入して使ってみました。「TAKUMI hoyu ホーユー」... Jun 1, 2025 · 実際に「「TAKUMI hoyu ホーユー」」を使ってみた感想なんですが、髪が本来の黒さを取り戻すことができました。 白髪があると老けたって印象がでてしまうんですよね。 実際のスプレーからでるクリーム臭いも強くなく髪に馴染みました (*´ω`)",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "国内初のヘアカラーミュージアム～ホーユーの歴史を一覧 May 25, 2023 · 名古屋市東区の徳川美術館界隈は静かな住宅地です。 この場所にヘアカラー大手のホーユー（名古屋市東区）は、創立100周年を記念して「ホーユーヘアカラーミュージアム」を開設しました。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "美容メーカー、ホーユー（株）が役員人事を発表｜女性モード社／美容... Jan 29, 2021 · 頭髪化粧品メーカーのホーユー（株）は、1月25日（月）に開催した同社第98回定時株主総会および取締役会において、下記の通り役員が選任され、それぞれ就任した（敬称略）。",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "LyceeGP2023 2ndで使用した日単について",
+    "url": "https://note.com/hoyu456",
+    "pass": 3
+   },
+   {
+    "quote": "【新発売】ブリーチなしで「透明感×極上の質感」を叶える！ホーユー『インフィニアル』の全貌｜REVO+ 美容のコンシェルジュ",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "【新発売】ブリーチなしで「透明感×極上の質感」を叶える！ホーユー『インフィニアル』の全貌",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユー『インフィニアル』徹底解説！４剤式システムカラーの実力とは？",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "近年、ブリーチブームが落ち着きを見せる一方で、",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "へのニーズはますます高まっています。特に20〜30代の層では、8〜12レベルの明るさをキープしながら、ダメージを抑えてツヤを楽しみたいという方が増えています。",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "そんな市場の声を形にしたのが、今回発売された4剤式のシステムカラー",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "インフィニアルの最大の武器は、ワンプロセスで",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "「ブリーチなしダブルカラー同等の透明感」と「トリートメント級の質感」",
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "pass": 3
+   },
+   {
+    "quote": "初めて白髪染めを購入して使ってみました。「TAKUMI hoyu ホーユー」レビュー。こんなに染まるんだ｜抹茶フラペチーノ",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "初めて白髪染めを購入して使ってみました。「TAKUMI hoyu ホーユー」レビュー。こんなに染まるんだ",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "最近、ストレスが加算でいるのか白髪が一気に出てきました。",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "若々しさというとやっぱり白髪がない方がいいと結論づけました(>_<)",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "色々悩んで物色してましたが決め手はナチュラルブラック。本来の黒髪を取り戻せるところとまだ白髪になっていない髪にできるだけダメージを残したくなかったという理由です。",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "実際に髪の写真を撮影するとちょこちょこ白髪がでてしまっているんですよね。",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "」」を使ってみた感想なんですが、髪が本来の黒さを取り戻すことができました。",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "白髪があると老けたって印象がでてしまうんですよね。",
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "pass": 3
+   },
+   {
+    "quote": "国内初のヘアカラーミュージアム～ホーユーの歴史を一覧｜荒玉にしむら公秀",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "国内初のヘアカラーミュージアム～ホーユーの歴史を一覧",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋市東区の徳川美術館界隈は静かな住宅地です。この場所にヘアカラー大手のホーユー（名古屋市東区）は、創立100周年を記念して「ホーユーヘアカラーミュージアム」を開設しました。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "自社のヘアカラー製品の歴史と文化を次世代に伝えていく目的ですが、ヘアカラー業界全体の流れを知ることができる国内初のヘアカラー特化型ミュージアムでもあります。2023年5月9日の一般公開に先立ち、8日の内覧会で見学しました。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "揺れる髪をイメージした波のような白いデザインの外観が目をひきます。鉄筋3階建て850平方㍍。1階は企画展示室で、8月まで創業者の水野増次郎（1879～1959年）が刻んできたことばを懸垂幕にして展示。「昨日と同じということは退歩である」など企業理念が読み取れます。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "2階は常設展示室で、ホーユーに限らず業界全体の歴史を写真パネルや年表などで紹介。日本のヘアカラーの歴史は四つの時代に分けて新たな解釈を交えてヘアカラーの歴史をわかりやすく見せています。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "ＡＩが六つの髪型や色を提案してくれる「フォトウォール」は楽しくて参考になる",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "自分の顔を撮影すると、人工知能（ＡＩ）が200パターンの髪型の中からその人にあったパターンを紹介する「フォトウォール」は、女性だけでなく、男性や年配の方にも参考になりそうです。ちなみに私はミドルヘアのシルバーまたはレッドの「ご提案」が気に入りました。年齢を感じさせず新鮮でした。",
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "pass": 3
+   },
+   {
+    "quote": "美容メーカー、ホーユー（株）が役員人事を発表｜女性モード社／美容師向け専門出版社",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "美容メーカー、ホーユー（株）が役員人事を発表",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "頭髪化粧品メーカーのホーユー（株）は、1月25日（月）に開催した同社第98回定時株主総会および取締役会において、下記の通り役員が選任され、それぞれ就任した（敬称略）。",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "▷代表取締役社長執行役員（内部監査室担当、新規事業企画室担当）",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "▷取締役常務執行役員（コンシューマービジネスカンパニープレジデント、",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "コンシューマー事業本部長）／林 洋行（昇任）",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "▷取締役常務執行役員（プロフェッショナルカンパニープレジデント）",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   },
+   {
+    "quote": "▷常務執行役員（総合研究所長）／山本敏彦（昇任）",
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【公式】ホーユープロフェッショナル (@hoyu_pro) / X ヘアカラーに特化したミュージアム \"hoyu hair color museum\"の魅力を紹介 \\ 🏢 ホーユー創業100周年を記念し、ヘアカラーの歴史と文化を次世代に伝えていくために、創業の地に近い名古屋市に開館。 🎟️ 予約不要で誰でも無料で楽しむことができます！",
+    "url": "https://x.com/hoyu_pro",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユーサービスセンター【公式】 (@hoyuservice) / X ホーユーサービスセンター【公式】 @hoyuservice Nov 3 今年もこの時期が来ました～ご予約はお早めに～♪ #年越し #苫小牧 #鮮魚 #野菜 #刺し身 #船舶 #弁当 #仕出し #勇払 #ホーユー",
+    "url": "https://x.com/hoyuservice",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユーエックス (@cB2VG3DQKmXuUje) / X ホーユーエックス（くろさき・ゆうと）です。 令和8年2026年12月1日（火）本日から12月の始まりで、まだまだ、ある、この約1か月で目標を立てて頑張りたい事に、ついて！ ！ なんですけれども・・・ 本日から12月の始まりの1日目ですね。",
+    "url": "https://x.com/cB2VG3DQKmXuUje",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユー on X: \"ちなみにlyceeは難しすぎて1日4戦が限界らしい (非常... ちなみにlyceeは難しすぎて1日4戦が限界らしい(非常によく分かる",
+    "url": "https://x.com/hoyu456/status/2127247341329760765",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by ホーユー (@hoyu456) / X lycee・ハースストーン:Hoyu#1416・ウマ娘:699253934・雀魂:116281738・クラロワ :PRPP8QCRL ・シャドバ : 433662084 あたりやってます",
+    "url": "https://x.com/hoyu456/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユー on X: \"ちなみにlyceeは難しすぎて1日4戦が限界らしい (非常... 1 day ago · ちなみにlyceeは難しすぎて1日4戦が限界らしい(非常によく分かる",
+    "url": "https://x.com/hoyu456/status/2127247341329760765",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ホーユー（株） - LinkedIn ホーユー（株） Chemical Manufacturing 名古屋市東区, 愛知県 23 followers About us Website http://www.siragazome.jp External link for ホーユー（株）",
+    "url": "https://www.linkedin.com/company/ホーユー（株）",
+    "pass": 3
+   },
+   {
+    "quote": "福本 雄 - ホーユー 株式会社 - 経営企画室 | LinkedInPen Lee - Hoyu Design Architect 禾聿建築師事務所負責人 | LinkedIn朱文湛 - FOSHAN HOYU PIPELINE TECHNOLOGY CO.,LTD - 全国销售经理 |... ホーユー 株式会社 - 経営企画室 · 入社4年目で米国現地法人に駐在し、中南米市場における不採算事業の改革をリード。 帰任後は、社内選抜による新規事業開発プロジェクトに参画し、デザイン思考を活用した事業創出に挑戦。 Hoyu Design Architect 禾聿建築師事務所負責人 · 工作經歷：禾聿建築師事務所Hoyu Design · 教育背景：Washington University in St. Louis · 地點：臺北市 · 79 位 LinkedIn 聯絡人。 上 LinkedI",
+    "url": "https://jp.linkedin.com/in/雄-福本-6b7307193",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ホーユー プロフェッショナル／hoyu professionalホーユーヘアカラーミュージアム - Facebook世界俚諺俗語格言名句鑑賞 | FacebookHoyu Professional USA | Cypress CA - FacebookFacebookドラッグストアホーユー - Facebook株式会社ホーユー - 新しくホーユーオフィシャルページを立ち上げまし... Oct 28, 2024 · ホーユー プロフェッショナル／hoyu professional. 1,604 followers. ホーユープロフェッショナルの公式Facebookページです。 プロモーションやエデュケーション、商品の最新情報など、 サロンワークに役立つ情報をお届けします。 ホーユーヘアカラーミュージアム. 13 followers · 3 talking about this · 120 w",
+    "url": "https://www.facebook.com/hoyu.pro/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーユーヘアカラーミュージアム - Facebook ホーユーヘアカラーミュージアム. 13 followers · 3 talking about this · 120 were here. 当館はヘアカラーメーカーのホーユーが名古屋市にオープンした日本初のヘアカラーミュージアムです。 展示やイベント等の情報を発信して行きます。",
+    "url": "https://www.facebook.com/p/ホーユーヘアカラーミュージアム-61552130619383/",
+    "pass": 3
+   },
+   {
+    "quote": "Hoyu Professional USA | Cypress CA - FacebookFacebookドラッグストアホーユー - Facebook株式会社ホーユー - 新しくホーユーオフィシャルページを立ち上げまし... Aug 21, 2026 · She showed us how she goes beyond the usual, pushing the boundaries of hair color creativity. What is “My Hoyu Series” “My Hoyu” is the content series in which we have hair professionals across the U.S. share their favorite Hoyu Professional products with us. When this ha",
+    "url": "https://www.facebook.com/hoyu.professional/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebookドラッグストアホーユー - Facebook株式会社ホーユー - 新しくホーユーオフィシャルページを立ち上げまし... When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. Jan 1, 2024 · みなさんいつもドラッグストアホーユー をご利用いただき誠にありがとうございます！ 11月の下旬に入りましたが、 日中はまだまだ喜界島も暑いですね。 気温の変化で体調を崩さないように ご自愛ください。 Feb 13, 2017 · この2月に、千代田区東神田から新宿区曙橋に引越し いたします。 グループ会社2社と共に2週にわたる大移動となりま すが、新社屋",
+    "url": "https://www.facebook.com/hoyuprofessionalmy/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sw-hoyu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-hoyu.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-hoyu.co.jp/%E8%A8%AD%E5%82%99%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-hoyu.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sw-hoyu.co.jp/2025/12/15/%E9%9B%BB%E6%B0%97%E8%A8%AD%E5%82%99%E3%81%AE%E5%B9%B4%E6%AC%A1%E7%82%B9%E6%A4%9C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hoyu.co.jp/product/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027234/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoyu.co.jp/about/profile/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoyu.co.jp/about/business/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hoyusys.co.jp:80/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoyusys.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://h-o-y-u.ltd/form/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.hoyu.co.jp/Form/Inquiry/InquiryInput.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hoyu456",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/revoplus/n/n6210ec02809b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masax_12/n/n2511e7276686",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hoyu_pro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hoyuservice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cB2VG3DQKmXuUje",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hoyu456/status/2127247341329760765",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ホーユー（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/雄-福本-6b7307193",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hoyu.pro/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ホーユーヘアカラーミュージアム-61552130619383/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hoyu.professional/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hoyuprofessionalmy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/joseimode/n/nc1719220f7ba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hoyu456/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hoyu456/status/2127247341329760765",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ホーユー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sw-hoyu.co.jp/",
+    "https://www.hoyu.co.jp/product/",
+    "https://mono.ipros.com/company/detail/2027234/category/",
+    "https://hoyutec.co.jp/",
+    "https://www.hoyu.co.jp/about/business/production/",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホーユー 会社概要 事業内容",
+   "results": [
+    "https://www.hoyu.co.jp/about/profile/",
+    "https://www.hoyu.co.jp/about/business/",
+    "http://hoyusys.co.jp/",
+    "https://hoyutec.co.jp/business",
+    "https://www.hoyu-healthcare.co.jp/company",
+    "https://houyou.co.jp/company/",
+    "https://houyou.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホーユー お問い合わせ メール",
+   "results": [
+    "https://www.hoyusys.co.jp/contact/",
+    "https://h-o-y-u.ltd/form/inquiry",
+    "https://shop.hoyu.co.jp/Form/Inquiry/InquiryInput.aspx",
+    "https://www.sw-hoyu.co.jp/お問い合わせ/",
+    "https://www.k-houyu.jp/pages/5/",
+    "https://www.hoyu.co.jp/customer/",
+    "https://www.hoyu-resource.com/お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ホーユー",
+   "results": [
+    "https://note.com/hoyu456/",
+    "https://note.com/revoplus/n/n6210ec02809b",
+    "https://note.com/masax_12/n/n2511e7276686",
+    "https://note.com/aratamakimihide/n/n92cc9348e32d",
+    "https://note.com/yoshiokuroyanagi/n/ndffc0d2ea24a",
+    "https://note.com/kino9988/n/ne574e75e2654",
+    "https://note.com/kino9988/n/n18a2836530eb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ホーユー",
+   "results": [
+    "https://x.com/hoyu_pro",
+    "https://x.com/hoyuservice",
+    "https://x.com/cB2VG3DQKmXuUje",
+    "https://x.com/hoyu456/status/2127247341329760765",
+    "https://x.com/hoyu_hidozo",
+    "https://x.com/hoyu_project",
+    "https://x.com/Hoyu_PanadaLove"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ホーユー",
+   "results": [
+    "https://www.linkedin.com/company/ホーユー（株）",
+    "https://www.linkedin.com/company/hoyu-usa-inc",
+    "https://tw.linkedin.com/company/hoyutex",
+    "https://jp.linkedin.com/in/雄-福本-6b7307193",
+    "https://tw.linkedin.com/in/pen-lee-39395085",
+    "https://jp.linkedin.com/company/hoyu-cosmetics-nederland-b-v-",
+    "https://cn.linkedin.com/in/文湛-朱-52aa79254"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ホーユー",
+   "results": [
+    "https://www.facebook.com/hoyu.pro/",
+    "https://www.facebook.com/p/ホーユーヘアカラーミュージアム-61552130619383/",
+    "https://www.facebook.com/hoyu.professional/",
+    "https://www.facebook.com/hoyuprofessionalmy/",
+    "https://www.facebook.com/dshoyu888/",
+    "https://www.facebook.com/100071085906015/posts/新しくホーユーオフィシャルページを立ち上げましたどうぞよろしくお願いいたしますこの２月に千代田区東神田から新宿区曙橋に引越しいたしますグループ会社2社と共に２週/1748263092170162/",
+    "https://business.facebook.com/groups/606568471059316/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホーユー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/joseimode/n/nc1719220f7ba",
+    "https://www.hoyu.co.jp/news/1820.html",
+    "https://www.hoyu.co.jp/about/message/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ホーユー X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/#ホーユー/",
+    "https://x.com/hoyu456/reposts",
+    "https://x.com/hoyu456/status/2127247341329760765",
+    "https://www.youtube.com/shorts/EiMT_sSaKC0",
+    "https://www.hoyu.co.jp/",
+    "https://xdrank.com/",
+    "https://www.pixiv.net/artworks/152680508"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

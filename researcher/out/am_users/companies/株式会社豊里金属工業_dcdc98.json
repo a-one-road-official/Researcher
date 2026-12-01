@@ -1,0 +1,885 @@
+{
+ "name": "株式会社豊里金属工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:20:38.379238+00:00",
+ "official_url": "http://www.toyosatokinzoku.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/archives/1828",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/case",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/archives/1818",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒533-0013",
+    "url": "https://toyosatokinzoku.com/archives/1809",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 大阪府 大阪市東淀川区 [地図を見る] 担当者 岩水建二",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "14,000 万円 エミダス会員番号 79739",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "1,000㌧油圧プレスにより2,500ミリサイズまでの製品製作が可能",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "豊里金属工業は、お客様の新製品開発段階でのプロトタイプ製作に携わる試作屋です",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・提案・型製作・製品製作を社内一貫で行うことでお客様の「欲しい！」を即日形にします",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "家電や自動車部品を中心にあらゆる製品の試作に携わってまいりました",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "豊里金属工業はお客様の新製品開発段階でのプロトタイプ製作に携わる試作屋です",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "1,000㌧油圧プレスにより2,500ミリサイズまでの製品製作が可能",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "家庭製品部品 ： 冷蔵庫・洗濯機・電子レンジ・ガスストーブ・石油ストーブ・エアコン・その他",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "これから世に出ていく製品の開発段階で「形にしてみる」のが私たちの仕事",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期・高精度を心がけ良い製品作りを目指しています",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社豊里金属工業 | 精密試作板金加工といえば大阪のトヨキン！1,000㌧油圧プレスを用いた加工が得意",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "絞り加工、三次元レーザー加工を含む精密試作板金加工・小ロット量産加工",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "豊里金属工業は、お客様の新製品開発段階でのプロトタイプ製作に携わる試作屋です",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "他の試作会社で加工できないと言われた…とにかく特急で作って欲しい…いただくご相談に簡単なものはほとんどありません",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "豊里金属工業では様々な試作開発経験で培ったノウハウと充実した設備の掛け合わせでお客様にとってのベスト な工法を考案し社内で速攻カタチにします",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "家電や自動車部品を中心にあらゆる製品の試作に携わってまいりました",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "豊里金属工業はお客様の新製品開発段階でのプロトタイプ製作に携わる試作屋です",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "他の試作会社で加工できないと言われた…とにかく特急で作って欲しい…いただくご相談に簡単なものはほとんどありません",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作屋として、ものづくりのプロとしてこんなに悲しいことはありません",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "どこよりも頼もしい試作屋として、新しいチャレンジの心強いパートナーとして頼っていただけるよう豊里金属工業も進化し続けます",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "各種板金試作加工/多品種少量生産加工/レーザ加工/生産組立治具加工",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "多品種電子部品 ：自動車部品/農業用機械部品/自動販売機部品/医療機器",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/archives/1828",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/case",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "その中で私たち豊里金属工業は『試作板金加工』という分野のプロ",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "” 試作 “はこの業界では “量産”の対義語",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "「試作板金加工」少しイメージできましたか？",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "そんな私たち「試作屋」は日々たくさんのご依頼をカタチにします",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "1,000㌧プレス機を持つ試作屋は多くはありません",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・小ロットのご依頼が多い試作会社ですので、流れ作業はなく、毎日異なるものづくりに挑戦しています",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "・金属板を切削、曲げ等をして試作部品を作成",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "主に既存の顧客の家電メーカーから新商品の部品等の試作板金部品の受注をし、作成された品物を納品します",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/archives/1818",
+    "pass": 1
+   },
+   {
+    "quote": "ヒートシンク、コルゲートフィンの試作",
+    "url": "https://toyosatokinzoku.com/archives/1809",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社豊里金属工業は、昭和40年以来、試作精密板金のスペシャリストとして、確かな技術力で多種多様なニーズに応えてまいりました",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "○各種板金試作加工/多品種少量生産加工/レーザ加工/生産組立治具加工",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "板金・金属部品の試作加工 ※最新技術の導入",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "板金・金属部品の試作加工 ※短納期＆低価格",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金の試作に40年以上携わっており、試作品、少量量産品に対応いたしております",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   },
+   {
+    "quote": "レーザー加工機３台、1000トンの油圧プレス機を所有し、絞り加工を得意としており、金型も試作対応の、簡易金型（積層金型）を社内にて製作し低コスト化に対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "従来の手法が通用しない難しい加工であれば社内で専用の金型を製作することも可能\b",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば通常は曲げられない形状も、特殊な金型から製作することで解決します",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "切削金型、積層金型、その２つを組み合わせたハイブリッド金型を加工品の目的に応じて社内で製作いたします",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "社内で常備している数千種類の曲げ型や、その加工に特化した金型の製作で解決します",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の手法が通用しない難しい加工であれば社内で専用の金型を製作することも可能\b",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば通常は曲げられない形状も、特殊な金型から製作することで解決します",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "家電や自動車部品を中心にあらゆる製品の試作に携わってまいりました",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "切削金型、積層金型、その２つを組み合わせたハイブリッド金型を加工品の目的に応じて社内で製作いたします",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "社内で常備している数千種類の曲げ型や、その加工に特化した金型の製作で解決します",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "各種板金試作加工/多品種少量生産加工/レーザ加工/生産組立治具加工",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "各種絞り加工/各種パイプ加工/各種ヘラ絞り加工/各種曲げ加工開発設計製作/精密板金簡易金型製作/その他加工",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "多品種電子部品 ：自動車部品/農業用機械部品/自動販売機部品/医療機器",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "その他：検査治具/溶接治具/塗装用治具/各種ゲージ/研究、試験用部材",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "社内で常備している数千種類の治具や、その加工に特化した金型の製作で解決します",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "切ったり、曲げたり、くっつけたり、金型という道具で圧をかけたり…手法は様々です",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "○各種板金試作加工/多品種少量生産加工/レーザ加工/生産組立治具加工",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "○開発設計製作/精密板金簡易金型製作/その他加工",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "レーザー加工機３台、1000トンの油圧プレス機を所有し、絞り加工を得意としており、金型も試作対応の、簡易金型（積層金型）を社内にて製作し低コスト化に対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/service",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/archives/1828",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/case",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "pass": 1
+   },
+   {
+    "quote": "メール、電話、インスタのDMなど何でも結構ですよ",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/archives/1818",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：toyosato@pearl.ocn.ne.jp",
+    "url": "https://toyosatokinzoku.com/archives/1809",
+    "pass": 1
+   },
+   {
+    "quote": "図面データは2次元3次元とも一般対応しておりますのでTEL・FAX及びメール等にての連絡お問い合わせをお待ちしております",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "放電加工機、CAD/CAM",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤 YAMAZAKI 6尺",
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "pass": 1
+   },
+   {
+    "quote": "▲instagramのDMからでもOKです！",
+    "url": "https://toyosatokinzoku.com/recruit",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "豊里金属工業 | 企業 情報 | イプロスものづくり — 豊里金属工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 豊里金属工業 （大阪府）の 会社概要 ・役員 | Compalyze — 株式会社 豊里金属工業 （大阪府）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/2120001052497",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社豊里金属工業 — 会社概要 - 株式会社豊里金属工業 株式会社豊里金属工業 https://toyosatokinzoku.com > company",
+    "url": "https://toyosatokinzoku.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社豊里金属工業 | 加工 会社 ナビ - 営業製作所 — 株式 会社豊里金属工業 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 大阪府の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/Cqus8rUJwkgL",
+    "pass": 3
+   },
+   {
+    "quote": "豊里金属工業 (@toyosatokinzoku4649) - Instagram — 豊里金属工業 (@toyosatokinzoku4649) - Instagram Instagram https://www.instagram.com > toyosatokinzoku4649",
+    "url": "https://www.instagram.com/toyosatokinzoku4649/",
+    "pass": 3
+   },
+   {
+    "quote": "豊里金属工業 | 企業情報 | イプロスものづくり — 豊里金属工業 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 豊里金属工業 - NCネットワーク — 株式会社 豊里金属工業 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 豊里金属工業 (@toyosatokinzoku) - Facebook — 株式会社 豊里金属工業 (@toyosatokinzoku) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/toyosatokinzoku/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "MACHICOCOコラム「面白いものづくり」 - note MACHICOCOコラム「面白いものづくり」 - note note https://note.com > hashtag > 豊里金属工業",
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "MACHICOCOコラム「面白いものづくり」",
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの取り組みや面白いモノづくりとは？を書いてます。",
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "モノづくりのミカタ MACHICOCO通信",
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【人材育成コラム】足りないのは経験からの学び",
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "#machicoco #豊里金属工業 #ものづくり好きと繋がりたい #商品開発 #... #MACHICOCO #豊里金属工業 #ものづくり好きと繋がりたい #商品開発 #商品企画 #プロマネ #プロジェクトマネージャー #ワークショップ #ものづくり体験 #クラフターズ #舞いあがれ #プロダクトデザイン #リトルマイスター #ものづくりマイスター #モノづくりの ...",
+    "url": "https://jp.linkedin.com/posts/mcc-kayo_machicoco-豊里金属工業-ものづくり好きと繋がりたい-activity-7172851576187838465-M71b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 豊里金属工業 (@toyosatokinzoku) - Facebook 株式会社 豊里金属工業 (@toyosatokinzoku) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/toyosatokinzoku/",
+    "pass": 3
+   },
+   {
+    "quote": "豊里金属工業 - Home | Facebook 豊里金属工業 - Home | Facebook Facebook https://www.facebook.com > ...",
+    "url": "https://www.facebook.com/147426489121914",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://toyosatokinzoku.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/archives/1828",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/archives/1818",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/archives/1809",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/setsubi",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/2120001052497",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://toyosatokinzoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2049159/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79739/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houei-kinzoku.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/mcc-kayo_machicoco-豊里金属工業-ものづくり好きと繋がりたい-activity-7172851576187838465-M71b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toyosatokinzoku/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/147426489121914",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toyosatokinzoku/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "豊里金属工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.zen.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/product/detail/2000433450/",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.h-k-k.co.jp/prototype/",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://eigyo-mfg.com/service/navi/company/Cqus8rUJwkgL"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "豊里金属工業 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2049159/",
+    "https://compalyze.co.jp/company/2120001052497",
+    "https://toyosatokinzoku.com/company",
+    "https://eigyo-mfg.com/service/navi/company/Cqus8rUJwkgL",
+    "https://www.instagram.com/toyosatokinzoku4649/",
+    "https://osaka-takumi-monodzukuri.com/company/107033/",
+    "https://www.facebook.com/toyosatokinzoku/",
+    "https://www.machicoco.co.jp/archives/blog/7923",
+    "https://portal.monodukuri-hojo.jp/pdf/2527212744.pdf",
+    "https://toyosatokinzoku.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "豊里金属工業 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2049159/",
+    "https://ja.nc-net.or.jp/company/79739/",
+    "https://www.houei-kinzoku.jp/contact",
+    "https://toei-metal.com/contact/",
+    "https://www.facebook.com/toyosatokinzoku/",
+    "https://www.instagram.com/toyosatokinzoku4649/",
+    "https://www.torikogyo.co.jp/pages/3/",
+    "https://www.tohkin.co.jp/inquiry/",
+    "https://hayashi-kinzoku.com/contact/",
+    "https://ja.nc-net.or.jp/company/79739/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 豊里金属工業",
+   "results": [
+    "https://note.com/tomoyasu_machi/n/nf1a0f208fbea",
+    "https://note.com/machicoco_fields/m/m768142ba81f4/hashtag/%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "https://note.com/toya_machico/n/n3f871e6fb5b1",
+    "https://note.com/toya_machico/n/n634fb0de561f",
+    "https://note.com/castem/n/n26f9a701f4b8",
+    "https://note.com/kobe_wonders/n/n19b5df592884",
+    "https://note.com/toya_machico/n/n6bf4d15d3dca",
+    "https://note.com/toya_machico/n/nc1663c9bc5d9",
+    "https://note.com/toya_machico/n/n5407b7530c17"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 豊里金属工業",
+   "results": [
+    "https://x.com/mcckayo/status/2119322269399048569",
+    "https://x.com/machicoco72/status/1998630916521095261",
+    "https://x.com/machicoco72/status/2120661293573267842",
+    "https://x.com/machicoco72/status/1954351578938577389",
+    "https://x.com/mcckayo",
+    "https://x.com/machicoco72",
+    "https://x.com/machicoco72/status/1974529765962072159",
+    "https://x.com/mcckayo/status/2119322269399048569/video/1",
+    "https://x.com/driftcart_PJ?utm_source=yjrealtime&utm_medium=search",
+    "https://x.com/AMEdtechVenture/status/2115549172438831446"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 豊里金属工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%9C%9F%E7%90%86%E5%AD%90-%E6%B7%B1%E6%B1%9F-0aa110281",
+    "https://jp.linkedin.com/posts/mcc-kayo_machicoco-豊里金属工業-ものづくり好きと繋がりたい-activity-7172851576187838465-M71b",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://www.linkedin.com/posts/mcc-kayo_machicoco-豊里金属工業-ものづくり好きと繋がりたい-activity-7167992629341642752-r4bH",
+    "https://jp.linkedin.com/posts/mcc-kayo_クラフターズミーティング-板金加工工場で体験交流会-株式会社machicoco-activity-7038353383224725504-BLpk",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172",
+    "https://www.linkedin.com/posts/mcc-kayo_製造業対抗ミニ四駆大会-ザクラフターズ-面白いモノづくりやりましょう-activity-7167666162355331072-M1UH"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 豊里金属工業",
+   "results": [
+    "https://www.facebook.com/toyosatokinzoku/",
+    "https://www.facebook.com/iwamizukenzi/",
+    "https://www.facebook.com/toyosatokinzoku/videos/%E5%A4%A7%E9%98%AA%E7%99%BA%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E4%B8%80%E5%BC%8F%E8%A9%A6%E4%BD%9C%E6%9D%BF%E9%87%91%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E7%8F%BE%E5%A0%B4%E7%94%B7%E5%AD%90%E9%A2%A8%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD/557902484357896/",
+    "https://www.facebook.com/147426489121914",
+    "https://www.facebook.com/yamasei21/posts/%E4%BC%91%E3%81%BF%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%A6machicoco%E3%81%95%E3%82%93%E4%B8%BB%E5%82%AC%E3%81%AE%E5%B7%A5%E5%A0%B4%E4%BD%93%E9%A8%93%E3%81%A7%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD%E3%81%95%E3%82%93%E3%81%B8%E4%BC%9A%E7%A4%BE%E3%81%AE%E7%9A%86%E3%82%93%E3%81%AA%E3%81%A7%E3%81%8A%E9%82%AA%E9%AD%94%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%83%97%E3%83%AC%E3%82%B9%E6%A9%9F%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%81%AE%E3%82%AB%E3%83%88%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%81%E3%81%A1%E3%82%83/3487259368021553/",
+    "https://www.facebook.com/100083551121165/posts/%E6%9C%AC%E6%97%A5%E3%82%A4%E3%83%AF%E3%82%B1%E3%83%B3%E3%81%8C%E3%81%A4%E3%81%84%E3%81%AB%E5%8F%82%E6%88%A6-%E7%A7%98%E5%AF%86%E3%81%AE%E5%A4%9C%E4%BC%9A%E9%AD%94%E6%94%B9%E9%80%A0%E3%81%AE%E5%A4%9C%E3%81%AB%E6%8C%91%E3%81%BF%E3%81%BE%E3%81%99%E3%81%8A%E9%A1%8C%E3%81%AF%E3%83%88%E3%82%A4%E3%83%AC%E3%83%83%E3%83%88%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E6%8A%95%E3%81%92%EF%B8%8F%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4%E3%81%AE%E9%AD%94%E6%94%B9%E9%80%A0%E3%82%92%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E6%9E%9C%E3%81%9F%E3%81%97%E3%81%A6%E3%81%9D%E3%81%AE%E5%AE%9F%E5%8A%9B%E3%81%AF%E5%A4%B1%E6%95%97%E3%81%97%E3%81%A6%E3%82%82%E3%81%8B%E3%81%BE%E3%82%8F%E3%81%AA%E3%81%84/608062898655409/",
+    "https://www.facebook.com/61593152490256/videos/seego-to%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC-20261128%E5%9C%9F%E9%96%8B%E5%82%ACkids-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC%E5%A4%A7%E9%98%AA%E5%B8%82%E3%81%AE%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E4%BC%81%E6%A5%AD%EF%BC%93%E7%A4%BE%E3%81%8C%E9%9B%86%E7%B5%90%E5%AD%90%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1%E3%81%8C%E3%81%93%E3%82%93%E3%81%AA%E3%82%82%E3%81%AE%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E3%82%89%E3%81%84%E3%81%84/1623752116193973/",
+    "https://www.facebook.com/mcckayo/?locale=ja_JP",
+    "https://www.facebook.com/MACHICOCO72/posts/%E3%83%9E%E3%82%B0%E3%83%AD%E3%81%AE%E3%83%95%E3%82%A3%E3%83%8A%E3%83%B3%E3%82%B7%E3%82%A7%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%81%A8%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E7%84%BC%E3%81%8F%E3%81%9F%E3%82%81%E3%81%AE%E5%9E%8B%E3%81%AE%E4%BC%81%E7%94%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E8%A8%AD%E8%A8%88%E8%A9%A6%E4%BD%9C%E8%A3%BD%E9%80%A0%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E9%96%8B%E7%99%BA%E4%B8%AD%E3%81%AB%E3%81%8A%E4%BC%BA%E3%81%84%E3%81%99%E3%82%8B%E3%81%9F%E3%81%B3%E3%81%AB%E8%A9%A6%E9%A3%9F%E3%81%95%E3%81%9B%E3%81%A6%E3%82%82%E3%82%89%E3%81%A3%E3%81%9F%E5%A4%AA%E9%99%BD%E9%A3%9F%E5%93%81%E3%81%95/1016824113818662/",
+    "https://www.facebook.com/豊里金属工業-147426489121914/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "豊里金属工業 note 社長",
+   "results": [
+    "https://note.com/tomoyasu_machi/n/nf1a0f208fbea",
+    "https://note.com/monovate/m/ma3a154c406f5",
+    "https://www.instagram.com/toyosatokinzoku4649/",
+    "https://www.nikkei.com/article/DGXMZO59468420S0A520C2AA1P00/",
+    "https://www.facebook.com/iwamizukenzi/",
+    "https://portal.monodukuri-hojo.jp/pdf/2527212744.pdf",
+    "https://www.youtube.com/watch?v=Khfxm1p5SSM",
+    "https://www.facebook.com/toyosatokinzoku/videos/%E5%A4%A7%E9%98%AA%E7%99%BA%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E4%B8%80%E5%BC%8F%E8%A9%A6%E4%BD%9C%E6%9D%BF%E9%87%91%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E7%8F%BE%E5%A0%B4%E7%94%B7%E5%AD%90%E9%A2%A8%E8%B1%8A%E9%87%8C%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD/557902484357896/",
+    "https://toyosatokinzoku.com/company",
+    "https://toyosatokinzoku.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "豊里金属工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/toyosatokinzoku4649/",
+    "https://www.facebook.com/toyosatokinzoku/",
+    "https://toyosatokinzoku.com/",
+    "https://x.com/mcckayo",
+    "https://www.instagram.com/reel/DOFV7-RiYUA/",
+    "https://www.instagram.com/p/DfYt7HWk-uz/",
+    "https://monoque.jp/contents/7aeaac86d6c3aa262ecac1108d6d2f0bad6134ea/",
+    "https://mainichi.jp/graphs/20230728/mpj/00m/040/118000f/20230726k0000m040107000p",
+    "https://www.instagram.com/p/DFEuBBpJWF5/",
+    "https://toyosatokinzoku.com/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

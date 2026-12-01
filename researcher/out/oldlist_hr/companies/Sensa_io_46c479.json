@@ -1,0 +1,1126 @@
+{
+ "name": "Sensa.io",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜返信あり",
+ "researched_at": "2026-12-01T19:39:59.712006+00:00",
+ "official_url": "https://sensa.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Real-time field data straight to your cloud dashboard improving safety, compliance, and efficiency across oil & gas, manufacturing, and other high-risk industries",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Pressure Monitoring for Critical Industrial Systems",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor gas and liquid pressure continuously with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Pressure Sensor delivers accurate real-time pressure data, early anomaly detection, and up to 10-year autonomous operation — engineered for hazardous and remote industrial environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Temperature Monitoring for Critical Industrial Processes",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor process, equipment, and environmental temperatures with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Temperature Sensor delivers continuous, high-accuracy temperature data, early anomaly detection, and up to 10-year autonomous operation — engineered for harsh and hazardous environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Differential Pressure (ΔP) Sensor",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Differential Pressure Monitoring for Filtration & Flow Control",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor pressure differences across filters, separators, ventilation systems, and pipelines with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Differential Pressure Sensor delivers precise, continuous ΔP measurements, early clogging detection, and optimized process visibility in hazardous and remote environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Vibration Monitoring for Predictive Maintenance",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor rotating and structural assets to detect early mechanical faults with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Vibration Sensor delivers continuous, high-resolution vibration data, enabling early failure detection, asset protection, and reduced unplanned downtime in hazardous environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Acoustic Monitoring for Leak Detection & Process Safety",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect leaks, abnormal flow, venting events, and mechanical anomalies with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Acoustic Sensor captures ultrasonic and audible acoustic signatures, enabling early leak detection, improved safety, and predictive maintenance in harsh and hazardous environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s leading oil & gas producers, chemical manufacturers, and energy companies.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“SENSAiO sensors have transformed our offshore operations by eliminating cables and reducing installation costs by 70%. We can monitor everything remotely now, which dramatically improves safety for our crew.”",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Offshore Oil & Gas Producer",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Oil & Gas – Production",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX-Certified Remote Monitoring for Oil and Gas Production Assets and Field Operations",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX-Certified Remote Monitoring for Chemical and Petrochemical Processing Facilities",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX-Certified Remote Monitoring for Hydrogen Production, Storage, and Transfer Infrastructure",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Oil & Gas – Production | Sensa.io Smart Monitoring",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX-Certified Remote Monitoring for Oil and Gas Production Assets and Field Operations",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Upstream oil and gas production (onshore well pads and offshore facilities) combines high-pressure wells, gas lift and injection systems, separation trains, artificial lift equipment, and flare/vent networks—often across remote or access-constrained sites. Many measurement points are in hazardous areas where adding signal cabling and I/O is slow and disruptive.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Upstream teams manage assets where degradation is progressive and unevenly visible: restriction, vibration growth, erosion, and intermittent venting can evolve between inspection rounds. When visibility is low, technicians are dispatched to “confirm,” troubleshooting starts late, and post-event reconstruction lacks aligned evidence.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Key gaps include verifying manual valve lineup, trending tubing/casing pressure drift, detecting separator restriction early, and extending condition monitoring on artificial lift—especially where offshore access or dispersed onshore pads make routine checks costly.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Upstream production frequently includes hazardous areas due to flammable gases and vapors. Equipment selection must align with",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Oil & Gas – Production",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Separator Differential Pressure Monitoring (Fouling)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Differential Pressure (ΔP)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Tracks restriction progression; improves timing of cleaning/element changeout",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Injection Well Pressure & Temperature Monitoring",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Gas Lift Line Pressure Monitoring",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Tubing & Casing Pressure Monitoring (Well Integrity)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Earlier visibility of sustained drift/variability; supports integrity follow-up prioritization",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Wellhead Valve Position Verification (ESD & Production)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "1) Wellhead Valve Position Verification (ESD & Production)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "2) Tubing & Casing Pressure Monitoring (Well Integrity)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "3) Gas Lift Line Pressure Monitoring",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "4) Injection Well Pressure & Temperature Monitoring",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "5) Separator Differential Pressure Monitoring (Fouling)",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Upstream production environments frequently include hazardous areas classified due to the presence of flammable gases and vapors. Equipment installed in these zones must comply with applicable explosion protection regulations.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Certification applies to the equipment category and protection concept as defined in the product documentation. Final zone classification (Zone 0, Zone 1, Zone 2) and equipment selection remain entirely the responsibility of the operator and must follow site-specific hazardous area studies.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Proven ROI and Field Results",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "In upstream production environments, ROI is primarily driven by",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "improved timing of operational decisions",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring challenges differ from upstream production: assets are geographically dispersed, access is often limited, and many nodes are located in classified hazardous areas. While SCADA systems provide core pressure and flow supervision, distributed condition visibility at secondary points is frequently limited by cabling constraints and I/O expansion cost.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline operators must balance hydraulic stability, environmental protection, asset integrity, and regulatory compliance across extended networks. Failures are rarely instantaneous; they are often preceded by subtle changes such as:",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Progressive filter or strainer restriction",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Repeated minor pressure transients",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Because pipeline sections are widely spaced, minor anomalies can go undetected between inspection cycles. When deviations are only observed after alarms escalate, response becomes reactive, and root cause reconstruction may lack precise timing.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Earlier identification of abnormal pressure behavior",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline block valve stations, pump stations, storage terminals, and loading facilities frequently operate in hazardous areas due to the presence of flammable hydrocarbons.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pressure transients may be short-lived but mechanically significant",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Restriction builds progressively in filters and strainers",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration growth precedes pump failure",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Monitoring does not replace engineered safeguards. It provides time-aligned data to support investigation, maintenance scheduling, and integrity review processes.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pneumatic Fender Pressure Monitoring (ISO 17357)",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Loading Arm Pressure Monitoring",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Improved visibility during transfer operations",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline Leak Monitoring (Pressure & Acoustic)",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline Filter / Strainer Differential Pressure Monitoring",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ATEX Wireless Sensors for Industrial IoT | Sensa.io",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "ATEX-Certified Wireless Sensors for Safer, Smarter Industrial IoT",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time field data straight to your cloud dashboard improving safety, compliance, and efficiency across oil & gas, manufacturing, and other high-risk industries",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor valve open/close states with zero wiring, zero downtime, and long-range LoRaWAN connectivity. The SENSAiO Valve Position Sensor delivers instant status visibility, tamper detection, and 10-year autonomous operation — engineered for the harshest industrial environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Pressure Monitoring for Critical Industrial Systems",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor gas and liquid pressure continuously with zero wiring, zero downtime, and long-range LoRaWAN®️ connectivity. The SENSAiO Pressure Sensor delivers accurate real-time pressure data, early anomaly detection, and up to 10-year autonomous operation — engineered for hazardous and remote industrial environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time, ATEX-Certified Temperature Monitoring for Critical Industrial Processes",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Industry Leaders Worldwide",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial IoT deployment experience in hazardous environments",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s leading oil & gas producers, chemical manufacturers, and energy companies.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Thanks to SENSAiO, we reduced manual inspections in our chemical plant by 80% and avoided unplanned shutdowns. The LoRaWAN sensors deliver reliable data straight to our cloud dashboard, making our maintenance much more efficient.”",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered for reliability, safety, and effortless deployment in the harshest industrial environments.",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Ruggedness",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Upstream teams manage assets where degradation is progressive and unevenly visible: restriction, vibration growth, erosion, and intermittent venting can evolve between inspection rounds. When visibility is low, technicians are dispatched to “confirm,” troubleshooting starts late, and post-event reconstruction lacks aligned evidence.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "While results vary by asset criticality and deployment density, operators may observe:",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators monitor acoustic trends to identify unexpected activity and investigate potential causes.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators track trends and investigate deviations to decide whether maintenance or inspection is required.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators track ΔP trends and correlate them with operating conditions to decide when inspection or maintenance is required.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators use it to confirm valve status, detect unexpected changes, and improve coordination between field operations and control systems.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators can compare pressure trends across wells, identify deviations, and correlate with production data to adjust operating strategies.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Fluctuations may be caused by compressor instability, line restrictions, valve behavior, or changes in well conditions.",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "How is the data used by operations teams?",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Pipeline operators must balance hydraulic stability, environmental protection, asset integrity, and regulatory compliance across extended networks. Failures are rarely instantaneous; they are often preceded by subtle changes such as:",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Restriction across strainers develops gradually. Differential pressure trending allows operators to monitor rate-of-change and schedule cleaning before throughput is affected. It reduces unplanned intervention and supports maintenance window alignment. Differential pressure is an indicator and must be interpreted alongside operating conditions. It does not provide certified flow measurement.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Sensors are battery-powered industrial field devices designed for deployment in outdoor and hazardous environments. The portfolio addresses valve position, pressure, differential pressure, vibration, acoustic, and temperature monitoring. Devices measure physical phenomena and transmit data; they do not execute control logic or safety actions.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "A short-duration variation in pressure caused by rapid changes in flow conditions.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators use pressure trends to understand transfer behavior and investigate abnormal events.",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/downstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "It reflects the resistance to flow caused by the filter media and accumulated particles.",
+    "url": "https://sensa.io/industries/downstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/downstream-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "LNG and cryogenic infrastructure includes liquefaction plants, regasification terminals, cryogenic storage tanks, transfer lines, boil-off gas (BOG) systems, cryogenic pumps, and vent stacks. These assets operate under extreme temperature conditions (down to –162°C for LNG), high internal pressure regimes, and significant thermal cycling.",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Cryogenic filtration protects pumps and downstream equipment from particulates. Restriction increases differential pressure gradually. Continuous DP trending enables operators to monitor restriction rate-of-change and align maintenance scheduling accordingly. Differential pressure monitoring does not measure flow rate or identify contaminant type. It provides resistance trend visibility.",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Sensors are industrial, battery-powered devices designed for deployment in hazardous and low-temperature environments. They measure valve position, pressure, temperature, differential pressure, vibration, and acoustic behavior. They do not execute control actions.",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "It reflects the resistance to flow caused by filter media and accumulated contaminants.",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "pass": 1
+   },
+   {
+    "quote": "Relief valves in chemical plants may experience intermittent chatter or minor discharge events under unstable process conditions.",
+    "url": "https://sensa.io/industries/chemical-process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial battery-powered sensors measure valve position, pressure, temperature, differential pressure, vibration, and acoustic behavior. Devices transmit data only and do not execute control logic.",
+    "url": "https://sensa.io/industries/chemical-process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/chemical-process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/chemical-process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Material routing in processing plants depends on correct positioning of gates and diverter valves. Misalignment can result in material misdirection, blockage, or equipment overload.",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial battery-powered sensors measure valve position, pressure, temperature, differential pressure, vibration, and acoustic behavior. Devices transmit measurement data only and do not execute control logic.",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy industrial wireless monitoring across crushers, conveyors, and processing systems to reduce unplanned downtime.",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial battery-powered sensors measure valve position, pressure, differential pressure, vibration, acoustic behavior, and temperature where required. Devices transmit measurement data only and do not execute control logic.",
+    "url": "https://sensa.io/industries/agriculture-agritech",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/agriculture-agritech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/agriculture-agritech",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial battery-powered sensors measure valve position, pressure, temperature, differential pressure, vibration, and acoustic behavior. Devices provide measurement data only and do not execute control actions.",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "Can monitoring alone improve methane yield or plant efficiency?",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "Does SENSAiO replace methane gas detection systems in biogas plants?",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by a Worldwide Network",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "Battery-powered industrial sensors measure valve position, pressure, differential pressure, vibration, acoustic behavior, and temperature where required. Devices transmit measurement data only.",
+    "url": "https://sensa.io/industries/marine-ports-transport",
+    "pass": 1
+   },
+   {
+    "quote": "Operators may observe:",
+    "url": "https://sensa.io/industries/marine-ports-transport",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "SENSAiO integrates alongside PLC, SCADA, and reliability systems without modifying control architecture. It is not part of machine protection systems or Safety Instrumented Systems.",
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "pass": 1
+   },
+   {
+    "quote": "SENSAiO integrates alongside SCADA and maintenance systems without modifying control architecture. It is not part of Safety Instrumented Systems.",
+    "url": "https://sensa.io/industries/energy-renewables",
+    "pass": 1
+   },
+   {
+    "quote": "SENSAiO integrates alongside SCADA and terminal management systems without modifying control architecture. It is not part of ESD or marine protection systems.",
+    "url": "https://sensa.io/industries/marine-ports-transport",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pressure Sensor | SENSA.iO Wireless Monitoring — Can it integrate with our SCADA or existing systems? Yes. Sensa.io provides APIs and integration options for SCADA, DCS, and cloud dashboards.",
+    "url": "https://sensa.io/sensors/pressure",
+    "pass": 3
+   },
+   {
+    "quote": "About Sensa.io | Industrial IoT Sensors by Edge Tech — SENSAiO is an industrial IoT sensor brand created by Edge Technologies SAS, a French company at the forefront of Industry 4.0 innovation. We specialize in developing intelligent wireless sensors that make industrial operations safer, more efficient, and more sustainable.",
+    "url": "https://sensa.io/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa. IO - i-pdp.com — With a focus on efficiency, reliability, and long-term performance, Sensa.iO designs wireless sensors that deliver accurate data, long battery life, and seamless integration with industrial systems.",
+    "url": "https://i-pdp.com/sensa-io/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa.io - 2026 Company Profile, Competitors | The Company Check — Sensa.io offers products and services including LoRaWAN ATEX Pressure Sensor, LoRaWAN ATEX Temperature Sensor, and LoRaWAN ATEX Valve Position Sensor. Its focus areas include High Tech, Augmented Reality, Applications and Industrial.",
+    "url": "https://www.thecompanycheck.com/company/b/sensaio/80lfcytyuil6540b7",
+    "pass": 3
+   },
+   {
+    "quote": "ATEX Wireless Sensors for Industrial IoT | Sensa.io — Real-time field data straight to your cloud dashboard improving safety, compliance, and efficiency across oil & gas, manufacturing, and other high-risk industries. Monitor valve open/close states with zero wiring, zero downtime, and long-range LoRaWAN connectivity.",
+    "url": "https://sensa.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa.io - 2026 Company Profile, Funding & Competitors - Tracxn — Jul 8, 2026 · Explore Sensa.io's in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/sensaio/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa.io - Crunchbase Company Profile & FundingSensa.io - 2025 Company Profile, Funding & Competitors - TracxnSensa Revenue, Funding & Valuation - prospeo.ioSensa.io Funding History, Valuation and Investors - aVentureSensa Group Revenue, Funding & Valuation - prospeo.io — Sensa offers its users with a robotic fermentation system that produces personalized probiotics, including beverages, medicines",
+    "url": "https://www.crunchbase.com/organization/sensa-io",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa.io - 2025 Company Profile, Funding & Competitors - Tracxn — Sep 8, 2025 · Sensa.io - About the company Sensa.io is a funded company based in Sebastopol (United States), founded in 2012. It operates as a Developer of industrial process monitoring sensors. The company has 189 active competitors, including 17 funded and 17 that have exited.",
+    "url": "https://tracxn.com/d/companies/sensa.io/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please Contact Us,",
+    "url": "https://i-pdp.com/sensa-io/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SENSAiO - LinkedIn About us Sensa.io is a leading engineering and manufacturing company specialized in safe measurement Lorawan (IIOT) devices for any hazardous industries.",
+    "url": "https://www.linkedin.com/company/sensaio",
+    "pass": 3
+   },
+   {
+    "quote": "SENSAiO - LinkedIn Industrial IoT Sensors for Hazardous Locations ATEX/IECEx | Sensa.io is a leading engineering and manufacturing company specialized in safe measurement Lorawan (IIOT) devices for any hazardous...",
+    "url": "https://sg.linkedin.com/company/sensaio",
+    "pass": 3
+   },
+   {
+    "quote": "SENSAiO | LinkedIn Industrial IoT Sensors for Hazardous Locations ATEX/IECEx | Sensa.io is a leading engineering and manufacturing company specialized in safe measurement Lorawan (IIOT) devices for any hazardous...",
+    "url": "https://my.linkedin.com/company/sensaio",
+    "pass": 3
+   },
+   {
+    "quote": "SENSA.IO, INTELLIGENT CONNECTED SENSORS | SENSAiO - LinkedIn With SENSA.iO, you can gain greater visibility into your operations, increase efficiency, and optimize your processes for maximum performance and security.",
+    "url": "https://www.linkedin.com/posts/edge-technologies-sas_sensaio-intelligent-connected-sensors-activity-7041753233026863106--L6R",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sensa Products - FacebookSensa Bikes - FacebookIo Sto Con Verdoliva - FacebookIssohadores e Mamuthones Pro loco Mamoiada.Tel 3345940764Sensa Educational Systems - FacebookGetting to play with new toys always makes my day. Shout out ...Spectransys - #ThrowbackThursday 𝐒𝐭𝐫𝐨𝐧𝐠 𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡... Sep 29, 2014 · Sensa Products. 250,972 followers. Call Us (866) 514-2554 Mon-Fri 7:00 AM to 4:00 PM PST The Sens",
+    "url": "https://www.facebook.com/Sensa/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa Bikes - FacebookIo Sto Con Verdoliva - FacebookIssohadores e Mamuthones Pro loco Mamoiada.Tel 3345940764Sensa Educational Systems - FacebookGetting to play with new toys always makes my day. Shout out ...Spectransys - #ThrowbackThursday 𝐒𝐭𝐫𝐨𝐧𝐠 𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡... The Sensa Cintura Evo Elite is designed for cyclists who want to combine comfort, performance and style. With its sporty character and ve",
+    "url": "https://www.facebook.com/sensabikesnl/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensa Educational Systems - FacebookGetting to play with new toys always makes my day. Shout out ...Spectransys - #ThrowbackThursday 𝐒𝐭𝐫𝐨𝐧𝐠 𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡... Nov 13, 2018 · Sensa Educational Systems. 78 followers. Sensa Educational Sysytems offers upper-level developmental courses to grades 6-12, in Advanced Reading, Success... Mar 31, 2026 · Shout out to Alliedstar for letting me evaluate the Sensa IO",
+    "url": "https://www.facebook.com/SensaEdu/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sensa.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/upstream-oil-gas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/midstream-oil-gas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/downstream-oil-gas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/offshore-oil-gas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/chemical-process-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/mining-quarrying",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/agriculture-agritech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/energy-renewables",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries/marine-ports-transport",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.io/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.sensa.co.jp/eng/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sensa.co.jp/eng/profile.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000128133.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%95%86%E6%B9%AF%E7%A7%91%E6%8A%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensing-icg.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/48729/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sensa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-pdp.com/sensa-io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/sensaio/80lfcytyuil6540b7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/storyblok/case-study/sensa-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.storyblok.com/cs/sensa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systeme.io/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/sensa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sensaio/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sensa-io",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sensa.io/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sensaio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/sensaio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/company/sensaio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/edge-technologies-sas_sensaio-intelligent-connected-sensors-activity-7041753233026863106--L6R",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Sensa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sensabikesnl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SensaEdu/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sensa.io 日本 導入",
+   "results": [
+    "http://www.sensa.co.jp/eng/index.htm",
+    "https://sensa.io/sensors/pressure",
+    "http://www.sensa.co.jp/eng/profile.htm",
+    "https://prtimes.jp/main/html/rd/p/000000003.000128133.html",
+    "https://japan.cnet.com/release/30920967/",
+    "https://sensa.io/",
+    "https://sensa.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/商湯科技",
+    "https://www.sensing-icg.co.jp/corporate/",
+    "https://mono.ipros.com/company/detail/48729/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.sensing-icg.co.jp/corporate/about.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.supermicro.com/ja-jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io Japan",
+   "results": [
+    "https://sensa.jp/",
+    "https://sensa.io/about-us",
+    "https://i-pdp.com/sensa-io/",
+    "https://www.thecompanycheck.com/company/b/sensaio/80lfcytyuil6540b7",
+    "http://www.sensa.co.jp/eng/profile.htm",
+    "https://sensa.io/",
+    "http://www.sensa.co.jp/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/storyblok/case-study/sensa-customer-case-study",
+    "https://sensa.io/",
+    "https://sensa.io/how-it-works",
+    "https://www.storyblok.com/cs/sensa",
+    "https://www.casestudies.com/customer/sensa-h",
+    "https://chapering.github.io/projects/sensa/casestudies/",
+    "https://www.senselive.io/case-studies/smart-industrial-iot-monitoring-system"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io white label OR reseller OR partner program",
+   "results": [
+    "https://systeme.io/white-label",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://suitedash.com/reseller-program/",
+    "https://www.seoreseller.com/",
+    "https://respond.io/reseller",
+    "https://www.loopexdigital.com/blog/best-seo-reseller-companies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/sensa",
+    "https://tracxn.com/d/companies/sensaio/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "https://www.crunchbase.com/organization/sensa-io",
+    "https://tracxn.com/d/companies/sensa.io/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "https://prospeo.io/c/sensa-revenue",
+    "https://aventure.vc/companies/sensa-io/fundraising",
+    "https://prospeo.io/c/sensa-group-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sensa.io",
+   "results": [
+    "https://note.com/brave_raven4464",
+    "https://note.com/dashboard",
+    "https://note.com/you0810jmsdf/n/n4cddc534f80e?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sensa.io",
+   "results": [
+    "https://x.com/SenSa",
+    "https://x.com/Sensa_Agency_",
+    "https://x.com/Sensaok",
+    "https://x.com/Sensa_Market",
+    "https://x.com/sensajp",
+    "https://x.com/sensaspa_",
+    "https://x.com/oftherebvellion/status/2127716268287369619"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sensa.io",
+   "results": [
+    "https://www.linkedin.com/company/sensaio",
+    "https://sg.linkedin.com/company/sensaio",
+    "https://my.linkedin.com/company/sensaio",
+    "https://www.linkedin.com/posts/edge-technologies-sas_sensaio-intelligent-connected-sensors-activity-7041753233026863106--L6R",
+    "https://fr.linkedin.com/in/thomasguillet",
+    "https://is.linkedin.com/company/sensa-ehf",
+    "https://mx.linkedin.com/company/sensa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sensa.io",
+   "results": [
+    "https://www.facebook.com/Sensa/",
+    "https://www.facebook.com/sensabikesnl/",
+    "https://business.facebook.com/groups/271888660675028/",
+    "https://www.facebook.com/SensaEdu/",
+    "https://www.facebook.com/reel/946811201169695/",
+    "https://www.facebook.com/Spectransys/posts/throwbackthursday𝐒𝐭𝐫𝐨𝐧𝐠-𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡𝐢𝐩𝐬-𝐭𝐮𝐫𝐧-𝐠𝐫𝐞𝐚𝐭-𝐢𝐝𝐞𝐚𝐬-𝐢𝐧𝐭𝐨-𝐥𝐚𝐬𝐭𝐢𝐧𝐠-𝐢𝐦𝐩𝐚𝐜𝐭looking/1076937658189435/",
+    "https://business.facebook.com/groups/57453547774/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://sensa.io/about-us",
+    "https://www.thecompanycheck.com/company/b/sensaio/80lfcytyuil6540b7",
+    "https://www.cbinsights.com/company/sensaio/people",
+    "https://rocketreach.co/sensaio-management_b7989b56c544dd0f",
+    "https://tracxn.com/d/companies/sensaio/__oNcU8SyrowEbaV6jalcAxYh4p3OnLAYSduxRdcsLBOI",
+    "https://sensa.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensa.io X 投稿",
+   "results": [
+    "https://sensa.io/",
+    "https://x.com/sensajp",
+    "https://x.com/sensa+",
+    "https://x.com/Sensa_Agency_",
+    "https://sensa.io/sensors/pressure",
+    "https://x.com/sensajp/status/2123772702540652652",
+    "https://x.com/sensaixoxo29/status/2127464090662846976"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

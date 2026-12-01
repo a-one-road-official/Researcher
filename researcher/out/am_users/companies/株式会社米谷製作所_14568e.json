@@ -1,0 +1,803 @@
+{
+ "name": "株式会社米谷製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:29:27.358766+00:00",
+ "official_url": "http://www.yonetani-manufacturing.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒945-0032　柏崎市田塚三丁目3番90号",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社工場 〒945-0032 新潟県柏崎市田塚3丁目3番90号 TEL 0257-23-5171　　FAX 0257-23-4183 中部営業所 〒470-0225 愛知県みよし市福田町屋敷浦76-9 TEL 0561-34-5177　FAX 0561-34-1168 サテライトオフィス 〒205-0011 東京都羽村市五ノ神1-3-4 河合ビル202号",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒945-0032 新潟県柏崎市田塚3丁目3番90号",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "新潟・柏崎",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "伊井 雅博（Ii Masahiro）代表取締役社長",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "1.　自動車エンジン、トランスミッション、構造部品の鋳造金型設計製作 （DC型、GDC型、LP型、シェル型） 2.　試作、中ロット部品製作 （ダイカスト試作、大型部品加工、電極加工、放電加工、ワイヤーカット）",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "登録事業所",
+    "value": "株式会社 米谷製作所（Yonetani Die & Mold Co.,Ltd.） 本社工場／新潟県柏崎市田塚3丁目3番90号",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "90名(2026年)",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "90名（2026年。公式サイト）",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "拠点",
+    "value": "本社工場（新潟県柏崎市田塚）・中部営業所（愛知県みよし市）・サテライトオフィス（東京都羽村市）",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "試作や量産を見据えた「製品開発」のお手伝いを行います",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・加工・お取引について：営業部 小林 まで",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自社内に鋳造設備を有し金型の製作のみに留まらず、試作・製品の鋳造・製品加工といった一貫したものづくりができます",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1.当社の事業活動（鋳造用金型の設計・開発・製造）、製品（金型）及びサービスが環境に与える影響を的確に捉え、技術的、経済的に可能な範囲で環境目的・目標を定め、実施し、定期的に見直すと共に環境改善活動のシステムとパフォーマンスの継続的な向上を図ります",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富なデータベースやCAEで生産条件を最適化することにより、製品品質や開発スピード向上に貢献しています",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型だけでなく製品開発能力を有することから、取引先の良き開発パートナーという立場を確立しています",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計の段階において、型製作や造形時の問題をフロントローディングし、金型の完成度向上を図る目的で、流動・凝固・熱伝導・熱応力・強度・粒子流動といった各種解析に積極的に取り組んでいます",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (6)",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車エンジン・トランスミッション・構造部品の鋳造金型（DC型・GDC型・LP型・シェル型）の設計製作、放電加工・ワイヤーカット・電極加工の受託、大物部品加工・鋳造品加工などの各種部品加工、自社鋳造設備によるダイカスト試作・製品の鋳造と製品加工",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作や量産を見据えた「製品開発」のお手伝いを行います",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作型から量産型まで幅広いニーズの設計に柔軟に対応致します",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自社内に鋳造設備を有し金型の製作のみに留まらず、試作・製品の鋳造・製品加工といった一貫したものづくりができます",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 試作、中ロット部品製作",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "（ダイカスト試作、大型部品加工、電極加工、放電加工、ワイヤーカット）",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作のみに留まらず、試作品の加工といった一貫したものづくりができます",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車エンジン・トランスミッション・構造部品の鋳造金型（DC型・GDC型・LP型・シェル型）の設計製作、放電加工・ワイヤーカット・電極加工の受託、大物部品加工・鋳造品加工などの各種部品加工、自社鋳造設備によるダイカスト試作・製品の鋳造と製品加工",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "設計・加工・検査・組付け等、単独工程の受託も受け付け、金型に限らず幅広い業種から依頼を受ける（公式サイト）、事業内容: 試作、中ロット部品製作、2000t超の大型ダイカスト型の製作能力、流動・凝固・熱伝導・熱応力・強度・粒子流動の各種解析で成形性を診断",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "試作、中ロット",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "設計から対応、試作対応、一貫生産、短納期対応",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.） | 金型をコアとした、モノ作りのソリューションを提供しています",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "11月7日（土）に開催される「かしわざき親子オープンファクトリー2026」に当社も参加します！ 当日は金型の組み立て体験ができる「わくわく体験コース」、 工場見学をしながら「金型」に詳しくなれちゃう？！「金型博士コース」...",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はトヨタ自動車のものづくりを支えるサプライヤー企業です",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "世界トップクラスの品質を誇る自動車産業で活躍する当社は、技術力だけでなく、働く人を大切にする企業文化としてトヨタからの紹介されました",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "今後ますます進展が見込まれる自動車業界のハイブリッド化・EV化において、 欠かせない存在となる「...",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型内部の溶湯の挙動を「見える化」する事で、成形不良対策に繋げます",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の仕様やニーズを的確に金型設計に反映します",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "量産立ち上げまでのリードタイムを握るのは金型製作の品質と速度です",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "いち早く「儲かる」金型をお客様にお届けする為に、",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で培った経験により、設計・加工・検査・組付け等、工程単独での受託も受け付けております",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に限らず、幅広い業種からのご依頼をお待ちしております",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMといったIT技術を４０年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社内に鋳造設備を有し金型の製作のみに留まらず、試作・製品の鋳造・製品加工といった一貫したものづくりができます",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型だけでなく、大物部品加工、鋳造品加工、電極加工、放電加工、ワイヤーカット等、金型だけでなく各種部品加工も承っております",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "欧州が先行する自動車のアルミ構造部品の製造ノウハウの供与を受け、電動車等の車体軽量化や高付加価値化の高度なニーズに対応する金型の設計・製作が可能です",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1. 自動車エンジン、トランスミッション、構造部品の鋳造金型設計製作",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1.当社の事業活動（鋳造用金型の設計・開発・製造）、製品（金型）及びサービスが環境に与える影響を的確に捉え、技術的、経済的に可能な範囲で環境目的・目標を定め、実施し、定期的に見直すと共に環境改善活動のシステムとパフォーマンスの継続的な向上を図ります",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタをはじめ、自動車メーカー向けの鋳造・ダイキャスト金型の製作を行っており、全国的にもその技術水準の高さが評価されている企業です",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型だけでなく製品開発能力を有することから、取引先の良き開発パートナーという立場を確立しています",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はトヨタ自動車のものづくりを支えるサプライヤー企業です",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "世界トップクラスの品質を誇る自動車産業で活躍する当社は、技術力だけでなく、",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作には、営業、解析、設計、CAM、加工、仕上、検査等、様々な工程があります",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計技術者：CADシステムを使って金型設計を行います",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械オペレーター：NC加工機を操作して金型部品を加工します",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理者：金型の検査や三次元測定機を使って精密測定を行います",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "仕上技術者：金型の仕上げ組付けを行い、金型を完成させます",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計の段階において、型製作や造形時の問題をフロントローディングし、金型の完成度向上を図る目的で、流動・凝固・熱伝導・熱応力・強度・粒子流動といった各種解析に積極的に取り組んでいます",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "完全３D設計手法を取り入れ、３Dデータ基準でのスピーディで確実な金型設計を行います",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で培った技術力によって、設計・加工・検査・組付け等、単独工程の受託も受け付けております",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に限らず、幅広い業種からのご依頼をお待ちしております",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "金型をコアとした、モノ作りのソリューションを提供する会社です",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "圧倒的な経験と知識によって効率的な金型生産を実現しております",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMといったIT技術を40年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の製作のみに留まらず、試作品の加工といった一貫したものづくりができます",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "各種CAE解析の受託も行なっており、圧倒的な経験と知識によって、使って喜ばれる金型を全てのお客様にお届けしています",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "2000t超の大型ダイカスト型の製作能力有！大型も安心！金型製造",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "鋳造金型と放電加工・部品加工の受託 / 新潟・柏崎",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社米谷製作所は、新潟県柏崎市の鋳造金型の会社",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "自動車エンジン・トランスミッション・構造部品の鋳造金型（DC型・GDC型・LP型・シェル型）を設計製作し、2000t超の大型ダイカスト型の製作能力を持ちます",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "自動車エンジン・トランスミッション・構造部品の鋳造金型（DC型・GDC型・LP型・シェル型）の設計製作、放電加工・ワイヤーカット・電極加工の受託、大物部品加工・鋳造品加工などの各種部品加工、自社鋳造設備によるダイカスト試作・製品の鋳造と製品加工",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "設計・加工・検査・組付け等、単独工程の受託も受け付け、金型に限らず幅広い業種から依頼を受ける（公式サイト）、事業内容: 試作、中ロット部品製作、2000t超の大型ダイカスト型の製作能力、流動・凝固・熱伝導・熱応力・強度・粒子流動の各種解析で成形性を診断",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、金型",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトによれば、金型だけでなく、大物部品加工、鋳造品加工、電極加工、放電加工、ワイヤーカット等、各種部品加工も承っています",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトによれば、金型製作で培った技術力によって、設計・加工・検査・組付け等、単独工程の受託も受け付けており、金型に限らず幅広い業種からの依頼を受けています",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "「ギガキャスト」向け金型 米谷製作所が開発へ",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "金型は用途に応じて、「ダイ（Die）」や「モールド（Mold）」と呼ばれることがあるそうです",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMといったIT技術を４０年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作には、営業、解析、設計、CAM、加工、仕上、検査等、様々な工程があります",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM技術者：CAMシステムを使って加工データを作成します",
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計の段階において、型製作や造形時の問題をフロントローディングし、金型の完成度向上を図る目的で、流動・凝固・熱伝導・熱応力・強度・粒子流動といった各種解析に積極的に取り組んでいます",
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMといったIT技術を40年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "https://yonetani-manufacturing.com/contact/",
+    "url": "https://yonetani-manufacturing.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせは、この会社の公式サイトからお願いします",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.）",
+    "url": "https://yonetani-manufacturing.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "担当者がメール、電話等によりご返答させていただきます",
+    "url": "https://yonetani-manufacturing.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは下記フォームより、必要事項を入力の上、「確認」ボタンを押して下さい",
+    "url": "https://yonetani-manufacturing.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.） | 金型をコアと... — 我々は金型をコアとした、モノ作りのソリューションを提供する会社です。金型の解析、設計、製造から、1000mm超の大物部品の加工を得意としています。",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計 | 株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.） — 金型設計のご提案 完全3D設計手法を取り入れ、3Dデータ基準でのスピーディで確実な金型設計を行います。 過去の豊富な経験に基づくデータベースを保有し、様々なニーズに的確に対応できます。 提 案 01 製品立ち上げの早い段階で、金型での試作品を製作することができます。",
+    "url": "https://yonetani-manufacturing.com/activities/mold-design/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 梅谷製作所米谷製作所 | 企業情報 | イプロスものづくり株式会社米谷製作所｜FactoryMatch株式会社米谷製作所（新潟県柏崎市） 概要 - 企業情報 — 会社概要 会社沿革 アクセスマップ 会社概要 会社名 株式会社 梅谷製作所 代表者名 代表取締役 村川 市郎 電話番号 0737-52-8221（代表） FAX番号 0737-52-8222 住所 〒 Sep 28, 2022 · 金型をコアとした、モノ作りのソリューションを提供する会社です。 圧倒的な経験と知識によって効率的な金型生産を実現しております。 CAD/CAMといったIT技術を40年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています。 金型の製作のみに ... 2 days ago · 株式会社米谷製作所（新潟県柏崎市）の企業プロフィール。自動車部品の鋳造金型",
+    "url": "https://www.umetani.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "米谷製作所 | 企業情報 | イプロスものづくり株式会社米谷製作所｜FactoryMatch株式会社米谷製作所（新潟県柏崎市） 概要 - 企業情報 — Sep 28, 2022 · 金型をコアとした、モノ作りのソリューションを提供する会社です。 圧倒的な経験と知識によって効率的な金型生産を実現しております。 CAD/CAMといったIT技術を40年以上前から積極的に取り入れ、ユーザーの厳しい要求に応えられる金型を高品質・短納期で製作しています。 金型の製作のみに ... 2 days ago · 株式会社米谷製作所（新潟県柏崎市）の企業プロフィール。自動車部品の鋳造金型（DC型・GDC型・LP型・シェル型）設計製作、2000t超の大型ダイカスト型、放電加工・ワイヤーカット・電極加工・大物部品加工の受託、単独工程の受託、ダイカスト試作、ISO9001・ISO14001、はばたく中小企業・小規模",
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社米谷製作所｜FactoryMatch — 2 days ago · 株式会社米谷製作所（新潟県柏崎市）の企業プロフィール。自動車部品の鋳造金型（DC型・GDC型・LP型・シェル型）設計製作、2000t超の大型ダイカスト型、放電加工・ワイヤーカット・電極加工・大物部品加工の受託、単独工程の受託、ダイカスト試作、ISO9001・ISO14001、はばたく中小企業・小規模 ...",
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社米谷製作所（新潟県柏崎市） 概要 - 企業情報 — 株式会社米谷製作所 HOME 概要 所在地 〒945-0032 新潟県柏崎市田塚3丁目3番90号 アクセス (Map) TEL FAX 米谷 強 事業内容 従業員数 0257-23-5171 0257-23-4183",
+    "url": "https://data-link-plus.com/jp/corporation/6110001017670",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.） — こんなことを頼めるだろうか・・・など まずはお気軽にご相談ください。 ものづくりに関することでしたら なんでもお問い合せください。 担当者がメール、電話等によりご返答させていただきます。 注）営業目的の書き込みはお断りします。 お問い合わせは下記フォームより、必要事項を ...",
+    "url": "https://yonetani-manufacturing.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社米谷製作所（Yonetani Die & Mold Co.,Ltd.） | 金型をコアと...お問い合わせ | 株式会社米谷（印刷・封筒印刷／大阪）お問い合わせ - 株式会社 明治製作所お問い合わせ|米山製作所お問い合わせ | 米谷建設株式会社 — 採用情報 株式会社 米谷製作所（Yonetani Die & Mold Co.,Ltd.）では、新しいメンバーを募集しています 採用情報 募集要項 先輩社員 インタビュー お問い合わせ 株式会社 米谷 〒532-0034 大阪市淀川区野中北2丁目1-22 Tel：06-6150-1328 (代表) Fax：06-6150-1329 大阪 印刷 米谷印刷 トップ 米谷を知る 新着情報 社員ブログ 設備紹介 会社案内 社長挨拶 会社概要 会社施設紹介 アクセス 社員紹介 社員旅行・行事 FSC 認証取得 採用情報 Apr 1, 2021 ·",
+    "url": "https://yonetani-manufacturing.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "2024/8/7今日の日経新聞 読めない漢字・わからない言葉 ☆中薗 英助氏☆... Aug 7, 2024 · 2024/8/7今日の日経新聞 読めない漢字・わからない言葉 ☆中薗 英助氏☆クライエンテリズム☆短期筋☆米谷製作所☆投機筋「植田総裁①②」「アンコンシャスバイアス①②」「ダイスのDie」「植田総裁の功績」",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "2024/8/7今日の日経新聞 読めない漢字・わからない言葉 ☆中薗 英助氏☆クライエンテリズム☆短期筋☆米谷製作所☆投機筋「植田総裁①②」「アンコンシャスバイアス①②」「ダイスのDie」「植田総裁の功｜日経音読派",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "2024/8/7今日の日経新聞 読めない漢字・わからない言葉 ☆中薗 英助氏☆クライエンテリズム☆短期筋☆米谷製作所☆投機筋「植田総裁①②」「アンコンシャスバイアス①②」「ダイスのDie」「植田総裁の功績」",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "読むヒント。円相場に何が起きているのか。という記事。",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "☆中薗 英助氏。なかぞの えいすけ。1920年～2002年。日本の小説家。",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "読めなかった訳ではなく、老眼で「薗」の字がわからなかった、「蘭？」",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "だから、中蘭英助で検索して、正しいお名前を調べたのです。",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "☆小説円投機。中薗 英助氏著。1ドル360円から200円へと乱高下する中の、国内外の外為銀行ディーラーを描いたものらしい。",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   },
+   {
+    "quote": "円相場に関する、書籍をこれだけあげれるなんて凄い、と、",
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "米谷製作所 本社 - Facebook 米谷製作所 本社",
+    "url": "https://www.facebook.com/米谷製作所-本社-248529658526395/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社米谷製作所 株式会社米谷製作所",
+    "url": "https://www.facebook.com/株式会社米谷製作所-178046752230400/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 米谷 & WEB-YoNet | Osaka Osaka - Facebook株式会社 牧野フライス製作所 - 記事掲載情報 ♀️ 弊社5軸制御立形マ...株式会社 牧野フライス製作所 - 記事掲載情報 ♀️ 『「ギガキャスト」... 株式会社 米谷 & WEB-YoNet, Osaka. 509 followers · 12 talking about this · 254 were here. 広告 印刷 インターネットコンサルティング 企業のブランド作り ※お問い合わせは電話またはお問い合わせの方からよろしくお願いいたします。 May 12, 2024 · 株式会社 牧野フライス製作所 May 12, 2024 📰記事掲載情報💁♀️ 弊社5軸制御立形マシニングセンタ #D2を導入いただいた #米谷製作所様（新潟県柏崎市）が「はばたく中小企業・小規模事 Aug 6, 2024",
+    "url": "https://www.facebook.com/yonetaniweb/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yonetani-manufacturing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yonetani-manufacturing.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yonetani-manufacturing.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yonetani-manufacturing.com/activities/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umetani.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2086506/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yonetani-manufacturing.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yonetani-manufacturing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji-df.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/米谷製作所-本社-248529658526395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社米谷製作所-178046752230400/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yonetaniweb/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "米谷製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://yonetani-manufacturing.com/",
+    "https://yonetani-manufacturing.com/activities/mold-design/",
+    "https://mono.ipros.com/company/detail/2086506/catalog/",
+    "https://www.yoneyama.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "米谷製作所 会社概要 事業内容",
+   "results": [
+    "https://www.umetani.co.jp/profile/",
+    "https://mono.ipros.com/company/detail/2086506/",
+    "https://factorymatch.jp/companies/yonetani-manufacturing",
+    "https://data-link-plus.com/jp/corporation/6110001017670",
+    "https://yonetani-manufacturing.com/",
+    "https://yonetani-manufacturing.com/activities/",
+    "https://www.p-yonetani.com/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "米谷製作所 お問い合わせ メール",
+   "results": [
+    "https://yonetani-manufacturing.com/contact/",
+    "https://yonetani-manufacturing.com/",
+    "https://www.meiji-df.co.jp/contact/",
+    "https://www.yoneyama.co.jp/inquiry/",
+    "https://www.yonetani-k.jp/form.html",
+    "https://www.umetani.co.jp/contact/",
+    "https://www.p-yonetani.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 米谷製作所",
+   "results": [
+    "https://note.com/yoneya_ryo/all",
+    "https://note.com/ietsugu",
+    "https://note.com/sibakeny",
+    "https://note.com/royal_boar4731/n/n2027f11981d5",
+    "https://note.com/komesalt_sousaku/n/n4d95b62383c8",
+    "https://tales.note.com/",
+    "https://note.com/okashi_np/n/na29a7bd31206"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 米谷製作所",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/yoneya1014/status/2127566032185541098",
+    "https://x.com/illust_yonetani",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/wataya_ss",
+    "https://x.com/IETSUGU",
+    "https://x.com/i/trending/2033499477315879120"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 米谷製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 米谷製作所",
+   "results": [
+    "https://www.facebook.com/米谷製作所-本社-248529658526395/",
+    "https://www.facebook.com/株式会社米谷製作所-178046752230400/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/yonetaniweb/",
+    "https://www.facebook.com/yonetaniinsatsu/",
+    "https://www.facebook.com/MAKINO.QualityFirst/posts/記事掲載情報️弊社5軸制御立形マシニングセンタ-d2-を導入いただいた-米谷製作所-様新潟県柏崎市がはばたく中小企業小規模事業者３００社に選出されましたhttp/966982668761028/",
+    "https://www.facebook.com/MAKINO.QualityFirst/posts/記事掲載情報️ギガキャスト向け金型-米谷製作所ev車体一体成型日本経済新聞httpswwwnikkeicomarticledgxzqofd19bms0z10c2/1027815399344421/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "米谷製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "米谷製作所 X 投稿",
+   "results": [
+    "https://yonetani-manufacturing.com/",
+    "https://jobcatalog.yahoo.co.jp/company/1100025919/review/",
+    "https://kanagata-shimbun.com/yonetani-innovation11/",
+    "https://www.moldino.com/cases/detail/?nid=20250725130933",
+    "https://x.com/komekoyama0000",
+    "https://x.com/komekoyama0000/status/2106709612171059227",
+    "https://yonetani-manufacturing.com/news/1582/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "name": "アトラス化成株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:19:33.225477+00:00",
+ "official_url": "http://www.plus-atlas.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "穂坂 昌之",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 穂坂 昌之",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒811-3134 福岡県古賀市青柳184",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "福岡県古賀市青柳184",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "■プラスチック成形品 ■プラスチック射出成形用金型設計・製作 ■試作品の設計・製作 ■OEM商品の製作・アッセンブリー",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "■プラスチック成形品 ■プラスチック射出成形用金型設計・製作 ■試作品の設計・製作 ■OEM商品の製作・アッセンブリー",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "30名",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社アトライズヨドガワ・岩下エンジニアリング株式会社・ソーダニッカ株式会社・日新興業株式会社・株式会社日本サンガリアベバレッジカンパニー・日本食材加工株式会社・株式会社日本水質研究所・福岡丸本株式会社・三菱重工機械システム株式会社　等（五十音順、敬称略）",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "西日本シティ銀行 古賀支店／日本政策金融公庫／商工中金　他",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "アトラス化成は、永年つちかってきた技術により、プラスチック成形、プラスチック試作から量産まで、厳密で高レベルな品質管理体制を整えております",
+    "url": "http://www.plus-atlas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計や製品試作まで一貫した製造・販売体制を構築し、",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作・プロダクトマーケティング・小ロット生産も行っております",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの成形・金型・試作なら当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック試作から量産まで、手がけております",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プラスチック金型、射出成形型は、もちろんのことお客様のご要望にあった「企画－量産－販売」まで一貫生産が可能です",
+    "url": "http://www.plus-atlas.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品（家庭用品、自動車部品、ＯＡ機器部品、",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック材料（ペレット）を加熱、溶融し、圧力をかけて金型に流し込みます",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型内に流し込まれたプラスチックが固まるまで、数秒から数分、圧力をかけたまま冷却します",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "アトラス化成では、プラスチック金型や成型の他にも、",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックの成形・金型・試作なら当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "プラスチック製品（家庭用品、自動車部品、ＯＡ機器部品、",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計や製品試作まで一貫した製造・販売体制を構築し、",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品はいろいろな色に着色されていますが、ペレットの原色はほとんど写真のように、透明、乳白色をしています",
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "電子精密機器から、食品用プラスチック製品、生活品全般にわたって",
+    "url": "http://www.plus-atlas.co.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 ・マーケティング／ 小ロット 生産 | アトラス化成 株式会社 — 試作 ・マーケティング／ 小ロット 生産 | アトラス化成 株式会社 アトラス化成株式会社 http://www.plus-atlas.co.jp > trial",
+    "url": "http://www.plus-atlas.co.jp/trial.php",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 株式会社 — アトラス化成 株式会社 アトラス化成株式会社 http://www.plus-atlas.co.jp",
+    "url": "http://www.plus-atlas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 | アトラス化成 株式 会社 — 会社 案内 | アトラス化成 株式 会社 アトラス化成株式会社 http://www.plus-atlas.co.jp > company",
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 株式会社の 会社概要 - マイナビ転職 — アトラス化成 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 | 企業 情報 - イプロス ものづくり — アトラス化成 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 株式 会社 — アトラス化成 株式 会社 アトラス化成株式会社 http://www.plus-atlas.co.jp",
+    "url": "http://www.plus-atlas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 株式 会社 福岡県 古賀市 - NCネットワーク — アトラス化成 株式 会社 福岡県 古賀市 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/78670/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | アトラス化成 株式会社 — プライバシーポリシー | アトラス化成 株式会社 アトラス化成株式会社 http://www.plus-atlas.co.jp > privacy",
+    "url": "http://www.plus-atlas.co.jp/privacy.php",
+    "pass": 3
+   },
+   {
+    "quote": "アトラス化成 | 企業情報 - イプロス ものづくり — アトラス化成 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 樹脂・プラスチック",
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "さらに アトラス化成 株式会社 穂坂昌之社長 ... - Facebook さらに アトラス化成 株式会社 穂坂昌之社長 ... - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに アトラス化成 株式会社 穂坂昌之 社長 ... - Facebook さらに アトラス化成 株式会社 穂坂昌之 社長 ... - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.plus-atlas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.plus-atlas.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.plus-atlas.co.jp/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.plus-atlas.co.jp/facility.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.plus-atlas.co.jp/product.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.plus-atlas.co.jp/images/product/p_img.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/367004/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067826/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlas2007.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アトラス化成 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.skill-shift.com/jobs/11650",
+    "http://www.plus-atlas.co.jp/",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://interiorlifestyle-tokyo.jp.messefrankfurt.com/tokyo/ja/exhibitor-search.detail.html/atlas-kasei-coltd.html",
+    "https://mfg-hack.com/plastic/10134/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "アトラス化成 会社概要 事業内容",
+   "results": [
+    "http://www.plus-atlas.co.jp/company.php",
+    "https://tenshoku.mynavi.jp/company/367004/",
+    "https://mono.ipros.com/company/detail/2067826/",
+    "http://www.plus-atlas.co.jp/",
+    "https://ja.nc-net.or.jp/company/78670/",
+    "https://compalyze.co.jp/company/5290001036299",
+    "https://www.instagram.com/__atlas__official__/",
+    "https://www.buffett-code.com/company/d42s9mcj4d/",
+    "http://www.plus-atlas.co.jp/business.php",
+    "https://tindustry.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "アトラス化成 お問い合わせ メール",
+   "results": [
+    "http://www.plus-atlas.co.jp/privacy.php",
+    "https://mono.ipros.com/company/detail/2067826/",
+    "https://www.atlas2007.com/contact",
+    "https://atlas-11.com/contact/",
+    "https://www.atlas-mts.com/ja/Contact-Us",
+    "https://interiorlifestyle-tokyo.jp.messefrankfurt.com/tokyo/ja/exhibitor-search.detail.html/atlas-kasei-coltd.html",
+    "https://atlas-ark.co.jp/contact/",
+    "https://www.atlas0215.com/contact",
+    "https://www.atengineer.com/pr/atlastec/inquiry",
+    "https://ja.nc-net.or.jp/company/78670/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com アトラス化成",
+   "results": [
+    "https://note.com/company_scope/n/n23eb38baf9b9",
+    "https://note.com/nekota_toure/n/n2291a0e3d626",
+    "https://note.com/semiconnavi/n/n18809f13d9db",
+    "https://note.com/nekota_toure/n/nbc135fab1c2c",
+    "https://note.com/nekota_toure/n/nb33bae8958d2",
+    "https://note.com/open_azalea2045/n/n1dda0d998f27",
+    "https://note.com/kabutabi2000/n/nf6cd9260b22b?hl=ko",
+    "https://note.com/patentranger/n/n1820eabba84c",
+    "https://note.com/limit_rabbit/n/nadcf6d935376",
+    "https://note.com/kabutabi2000/n/n80ab62be46e0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com アトラス化成",
+   "results": [
+    "https://x.com/luigi_jpn/article/2096394600240066712",
+    "https://x.com/SmilesColtd",
+    "https://x.com/luigi_jpn/status/2122834388111196468",
+    "https://x.com/sunagimomoe",
+    "https://x.com/YMCB_KANSAI",
+    "https://x.com/AkihabaraInc",
+    "https://x.com/jim_official01",
+    "https://x.com/KmorisakiC",
+    "https://x.com/TOKYOVERDYBS/status/2030651179634720870",
+    "https://x.com/TOKYOVERDYBS/status/1976914736408412591"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com アトラス化成",
+   "results": [
+    "https://jp.linkedin.com/in/tatsuya-fukuda-1242a215",
+    "https://id.linkedin.com/in/valentinohk",
+    "https://id.linkedin.com/in/kevinsamara",
+    "https://id.linkedin.com/in/brandon-christopher-rusli-3495b2181",
+    "https://jp.linkedin.com/in/seitaro-obayashi",
+    "https://www.linkedin.com/pub/dir/+/Maruki",
+    "https://id.linkedin.com/pub/dir/Randy/+/id-8638-Bandung-dan-Sekitarnya",
+    "https://www.linkedin.com/pub/dir/+/Herdian",
+    "https://www.linkedin.com/in/haojing-rong-4661bb4",
+    "https://www.linkedin.com/jobs/アトラス化成株式会社-jobs-worldwide"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com アトラス化成",
+   "results": [
+    "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "https://www.facebook.com/skillshift/posts/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E6%88%90%E5%BD%A2%E6%8A%80%E8%A1%93-%E9%8C%AB%E3%81%AE%E6%84%8F%E5%A4%96%E3%81%AA%E5%87%BA%E4%BC%9A%E3%81%84%E3%81%8B%E3%82%89%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%9F%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89tindustry%E3%82%92%E5%85%A8%E5%9B%BD%E3%81%AE%E3%82%BB%E3%83%AC%E3%82%AF%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%81%B8%E5%8D%B8%E8%B2%A9%E8%B7%AF%E9%96%8B%E6%8B%93%E3%83%97%E3%83%AD%E5%8B%9F%E9%9B%86-%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8F%A4%E8%B3%80%E5%B8%82%E3%81%A7%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%81%AE%E9%96%8B%E7%99%BA/1551488123454218/",
+    "https://www.facebook.com/groups/1157094022010623/posts/1413917479661608/",
+    "https://www.facebook.com/groups/1157094022010623/",
+    "https://www.facebook.com/skillshift/posts/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%89%E6%B2%96%E7%B8%84%E3%81%9D%E3%81%97%E3%81%A6%E9%AB%98%E7%9F%A5%E3%81%B8%E6%97%85%E3%81%A8%E6%89%8B%E4%BB%95%E4%BA%8B%E3%81%AE%E8%A8%98%E6%86%B6%E3%82%92%E4%B8%80%E3%81%A4%E3%81%AE%E8%A8%80%E8%91%89%E3%81%AB%E7%B4%A1%E3%81%90%E7%89%A7%E5%B7%A5%E6%88%BF%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E4%BC%B4%E8%B5%B0%E5%8B%9F%E9%9B%86-%E9%AB%98%E7%9F%A5%E7%9C%8C%E9%A6%99%E5%8D%97%E5%B8%82%E3%81%AE%E8%B1%8A%E3%81%8B%E3%81%AA%E8%87%AA%E7%84%B6%E3%81%AE%E4%B8%AD%E3%81%A7%E5%9C%9F%E6%A4%8D%E7%89%A9%E9%A6%99%E3%82%8A%E3%82%92%E9%80%9A%E3%81%97%E3%81%A6%E4%BA%BA%E3%81%A8%E8%87%AA%E7%84%B6%E3%82%92%E3%81%A4/1552189263384104/",
+    "https://www.facebook.com/skillshift/posts/%E5%8B%98%E3%81%A8%E6%84%9F%E8%A6%9A%E3%81%AEec%E3%82%92%E5%8D%92%E6%A5%AD%E3%81%97%E5%BA%97%E8%88%97%E5%9C%A8%E5%BA%AB-%E6%A5%BD%E5%A4%A9%E3%81%A7%E6%9C%88%E5%95%861000%E4%B8%87%E5%86%86%E3%81%AE%E5%A4%A7%E5%A4%89%E9%9D%A9%E3%81%B812%E3%83%B6%E6%9C%88%E3%81%A7%E4%BB%95%E7%B5%84%E3%81%BF%E3%81%A8%E4%BA%BA%E3%82%92%E8%82%B2%E3%81%A6%E3%82%8Bec%E3%83%97%E3%83%AD%E5%8B%9F%E9%9B%86-%E6%9D%B1%E6%B5%B7%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AE%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%B0%E3%83%83/1553490489920648/",
+    "https://www.facebook.com/skillshift/",
+    "https://www.facebook.com/61567655720200/posts/%E4%B9%9D%E5%B7%9E%E7%94%A3%E6%A5%AD%E5%A4%A7%E5%AD%A6%E6%A7%98%E3%81%A7%E3%81%AE%E6%96%87%E7%90%86%E8%8A%B8%E5%B1%95vision-day-%E5%A0%B1%E5%91%8A-vol3%E6%B8%85%E6%B0%B4%E6%95%99%E6%8E%88%E4%B9%9D%E5%B7%9E%E7%94%A3%E6%A5%AD%E5%A4%A7%E5%AD%A6%E3%81%AE%E9%96%A2%E4%BF%82%E8%80%85%E6%A7%98%E4%BB%8A%E5%B9%B4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E5%AD%A6%E7%94%9F%E3%81%95%E3%82%93%E9%81%94%E3%81%AE%E8%87%AA%E7%94%B1%E3%81%AA%E7%99%BA%E6%83%B3%E5%8A%9B%E3%81%9D%E3%81%97%E3%81%A6%E3%81%9D%E3%82%8C%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88/122112348308588524/",
+    "https://www.facebook.com/skillshift/posts/%E5%BE%85%E3%81%A3%E3%81%9F%E3%81%AA%E3%81%97%E3%81%AE%E8%8B%A5%E6%89%8B%E6%8E%A1%E7%94%A8%E5%89%B5%E6%A5%AD70%E5%B9%B4%E8%B6%85%E3%81%AE%E8%80%81%E8%88%97%E5%B7%A6%E5%AE%98%E4%BC%81%E6%A5%AD%E3%81%8C%E5%89%AF%E6%A5%AD%E3%83%97%E3%83%AD%E3%81%A8%E6%8C%91%E3%82%93%E3%81%A03%E3%83%B6%E6%9C%88%E3%81%AEweb%E5%88%B7%E6%96%B0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88-%E5%B2%90%E9%98%9C%E7%9C%8C%E5%BE%A1%E5%B5%A9%E7%94%BA%E3%81%A7%E6%84%9B%E7%9F%A5%E7%9C%8C%E3%81%AE%E9%87%8D%E8%A6%81%E6%96%87%E5%8C%96%E8%B2%A1%E3%81%AA%E3%81%A9%E6%95%B0%E3%80%85%E3%81%AE%E5%BB%BA%E7%AF%89%E3%82%92%E6%89%8B%E6%8E%9B%E3%81%91%E3%81%A6%E3%81%8D%E3%81%9F%E6%A0%AA%E5%BC%8F/1537270468209317/",
+    "https://www.facebook.com/アトラス化成-215497395316517/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アトラス化成 note 社長",
+   "results": [
+    "https://note.com/atlas_1986",
+    "https://www.facebook.com/groups/1157094022010623/posts/1607436883642999/",
+    "https://note.com/taka_atlas",
+    "https://note.com/jimotocareer/n/ndc1c24e49044",
+    "https://note.com/atlas_1986/n/n201568929398",
+    "https://cnavi.g-search.or.jp/detail/5290001036299.html",
+    "https://note.com/jinsei_buchiage/n/n1584fd78830c",
+    "https://www.instagram.com/p/DXs05XmEqGG/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アトラス化成 X 投稿",
+   "results": [
+    "http://www.plus-atlas.co.jp/facility.php",
+    "https://tindustry.net/",
+    "https://x.com/i/broadcasts/1mrGmmwXbggGy",
+    "https://www.atlasx.info/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.ssocj.jp/information/2026/080615290713296/",
+    "https://www.instagram.com/reel/C6ulk3Bof54/",
+    "http://www.plus-atlas.co.jp/",
+    "http://www.plus-atlas.co.jp/company.php",
+    "https://www.instagram.com/__atlas__official__/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部8頁・検索9回）"
+ }
+}

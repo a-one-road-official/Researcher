@@ -1,0 +1,1198 @@
+{
+ "name": "株式会社サイベックコーポレーション",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:16:21.946412+00:00",
+ "official_url": "http://www.syvec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　　白井 靖信 代表取締役副社長　平林 正貴",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "代表的な出展製品",
+    "value": "冷間鍛造順送プレス部品",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "[本社・工場] 〒399-0704 長野県塩尻市広丘郷原南原1000-15 電　話：0263-51-1800(代表) ＦＡＸ：0263-51-1808(代表)",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒399-0704 長野県 塩尻市広丘郷原南原1000-15",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "83名",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "募集人員",
+    "value": "各1名",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "募集人員",
+    "value": "①：2名　②：1名　③：１名　④：1名",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "超精密部品の金型開発及びプレス加工",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "自動車用機能部品・自動車用超精密部品・環境部品・医療部品・コンピュータ周辺機器・光学機器・電動工具部品",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T4-1000-0101-5611",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社アイシン、株式会社デンソー、Astemo株式会社、YAMAKIN株式会社、村田機械株式会社、Multimatic、株式会社シマノ、株式会社アドヴィックス、アイシンシロキ株式会社、トヨタ紡織株式会社、株式会社クボタ、マルヤス工業株式会社、カスヤ精工株式会社、ブラザー工業株式会社、株式会社シージェーピーテクノロジー、福寿工業株式会社、株式会社ミクニ、株式会社本田技術研究所、三菱重工業株式会社、日本特殊陶業株式会社、NTN株式会社、富士フィルム株式会社 など",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "初期試作を終えた金属構造部品を、量産でどう作るか",
+    "url": "https://www.syvec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "初期試作は成立したものの、量産コストが合わない",
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "pass": 1
+   },
+   {
+    "quote": "ここでは、初期試作完了後から量産検討にかけてご相談いただいた中から、他工法からプレス加工へ工法転換し、コストダウンにつながった事例をご紹介します",
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "pass": 1
+   },
+   {
+    "quote": "試作は切削加工で成立したが、",
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "pass": 1
+   },
+   {
+    "quote": "初期試作が完了し、量産工法を見据えた工法の精査を始めた段階",
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックでは、試作・量産ともに",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "初期試作後の量産検討にあたり「焼結では精度が足りず、機械加工では時間がかかりすぎる」という相反する課題に対し、当社から「板鍛造による成形工法」をご提案しました",
+    "url": "https://www.syvec.co.jp/company/awards/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作までを担当し、自分が設計した製品がどのように仕上がっているのかまで携わります",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "形状提案～金型設計～金型製作～試作～量産加工まで対応いたします",
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "「VE/VA提案」→「金型設計」→「金型製作」→「試作」→「量産加工」",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精度を追求した内製金型、徹底した品質管理体制により高精度部品を安定的に再現します",
+    "url": "https://www.syvec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車│エンジン│可変バルブタイミング機構",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車│シート│マニュアルリクライナー機構",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型の製造技術を応用し、燃料電池用金属セパレータのプレス成形技術を開発",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ材を使用し、プレス機の縦方向の動きを利用し、側面から穴あけ加工を行う特殊な金型構造を採用",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用機能部品・自動車用超精密部品・環境部品・医療部品・コンピュータ周辺機器・光学機器・電動工具部品",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 9001：2015（登録番号：QC20J0015）医療関連は除外",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の場合：長野自動車道「塩尻I.C.」より約15分",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "米国大手金型メーカー Oberg社と技術供与契約",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックは、形状・工程・金型の最適化によって、安定量産を維持しています",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工品には金型精度がダイレクトに“転写”されます",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の超精密な寸法精度や高サイクルな量産における安定性を担保するためには、極限まで高められた金型精度が不可欠です",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計のノウハウを社内に蓄積し、サブミクロン単位の超精密加工と厳格な品質管理を徹底することで、難易度の高い形状や加工であっても、常に安定した最高品質の製品をお届けします",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社サイベックコーポレーションは、1973年の創業以来、独自の金型設計技術、高精度な加工技術と板鍛造技術を通じて、お客様の課題解決と新たな価値創造に挑み続けてまいりました",
+    "url": "https://www.syvec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "苦しい中でも、最高の「モノづくりを」をするために、最高の機械(当時最新ワイヤー放電機)を手に入れ、金型を夢中になって作り込んだ",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "新たな最新金型加工設備を導入し、温度管理に徹底してこだわりの高精度順送金型のレベルを上げていく",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "エントランスから工場の隅々までデザインにこだわり、プレス機は防音ボックスで囲まれ、振動や騒音を吸収するための特殊な仕組みを用い、また金型工場は恒温・恒湿に徹底的にこだわり、平林が未来を描いた工場となった",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "米国最大精密金型メーカーOberg社から技術提供の依頼を受け、海外へ初めて技術を分け与えることになる",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "東南アジアNo1の金型プレスメーカーAmtek社からの依頼を受けて、技術供与契約を結ぶ",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "この時代、全国でも珍しい金型業界の認証",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "国内大手自動車部品メーカーAISINから、高精度冷間鍛造順送型が評価され、技術供与契約を結ぶ",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "新たな大胆な発想、地下空間という場所を選択し、夢に抱いていた異次元の金型づくりをスタートさせる",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "経営基盤の強化を図り、高精度金型技術で医療業界、次世代エネルギー業界、ロボット業界に対して新しい開発を進めていく",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "金型ショット数に基づく傾向管理でメンテナンスタイミングを定量化",
+    "url": "https://www.syvec.co.jp/company/awards/",
+    "pass": 1
+   },
+   {
+    "quote": "地下工場│サブミクロン精度の金型を生み出す加工環境│株式会社サイベックコーポレーション",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "その金型品質を極限まで追求すると、必ず行き着くのが",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "わずかな温度変動や振動が、ミクロン単位の誤差となって金型に現れる",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造の中核工程を地下11mの地下工場",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "金型づくりは、様々な技術要素が複合的にかかわる精密な工程です",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックはこの特性を活かし、金型製造の中核工程を地下工場に集約し、金型部品の精度と再現性を高めています",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、金型加工機自体の振動低減のため、機械の基礎部分に特殊なゴム材を採用し、地上に比べ10分の1まで振動抑制を実現",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "地下工場に金型部品用の測定室があり、そこで測定しています",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品に求めるスペックに応じ、適宜測定を実施します",
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密部品の金型設計開発及び金型製作、プレス加工等の生産活動において、環境負荷の低減や地球温暖化防止のために「環境に配慮した開発」「エネルギー利用の効率化」「不良の削減」の仕組みをつくり、持続可能な社会の実現に貢献します",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密プレス部品（コンピューター周辺機器・光学機器・音響映像機器・医療機器・空調機器・電動工具・自動車用機能部品）用プレス金型の設計、開発及び製造",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックコーポレーションは、金型事業に係わる重要な情報資産を特定し、事故・災害・ 犯罪などの脅威から守り、お客様ならびに社会の信頼に応えるべく、以下の情報セキュリティ基本 方針を定め、全社で適切な情報管理に取り組みます",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックコーポレーションは、日本金型工業会より情報管理認証を取得し、お客様に安心いただける情報管理体制を構築します",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "①プレス金型の工法開発および設計技術者（VT研究所）②金型部品加工技術者（VT加工）③製造オペレーター（製造部） ④生産管理（品証・生管部）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型図面や製品図面を2D/3D-CADを用いて設計し、シミュレーターを使って画像解析もします",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "映画の世界に入り込んだような部屋で、一流の機械を使って、金型部品を加工します",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計者からのデータを基に、超精密な金型部品を造り上げます",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "材料（コイル材）の取り付け、プレス機の操作、金型の取り付け、生産、金型のメンテナンスという一貫した工程を学び、高精度な部品づくりをします",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "①製造オペレーター（製造部）②生産管理（品証・生管部）③金型部品加工技術者（加工技術部）④部品検査・生産補助パート（品証・生管部）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計⇒金型部品加工⇒生産⇒品質保証の流れに沿って体験をすることにより、ものづくり企業がどのように部品づくりをしているのかが分かります",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2日目・3日目：地下工場にて金型部品加工体験（自分で設計した製品の金型部品を加工します）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "サブミクロン金型の製造技術│ 高精度プレスを支える金型品質 │ 株式会社サイベックコーポレーション",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックは、「金型精度＝プレス品質」と考え、",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "金型づくりを企業の核として磨き続けています",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "金型品質の追求こそが、プレスの限界を引き上げる",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックが追求する金型精度は、一般的なプレス金型の領域を超えたサブミクロンメートル（μm）オーダーの「超精密加工」を実現しています",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "高次元の形状精度と優れた仕上げ面粗度は、複雑形状や難加工材における寸法安定性を飛躍的に高め、プレス量産時の品質バラツキ低減と金型寿命の延長に直結します",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "この極限の金型精度があるからこそ、切削からの工法転換を可能にする、高品質・高付加価値な板鍛造ソリューションの提供が可能となります",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "サブミクロン金型を実現する3つの強み",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造を地下11mの地下工場に集約",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "環境 × 設備 × 技術者の三位一体で、一般的なプレス金型では到達しえない精度領域を実現しています",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "以下に、当社の金型加工を支える主要設備の一部をご紹介します",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "いいえ、金型の外販は行っておりません",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "あくまで社内プレス加工するための金型を内製するという位置づけです",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、金型部品の委託加工は承っておりますので、ご希望がございましたら",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社サイベックコーポレーションは、金型事業に係わる重要な情報資産を特定し、事故・災害・",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%96%B9%E9%87%9D.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "板鍛造・順送プレスの対応製品と事例│サイベックで作れる金属部品│サイベック",
+    "url": "https://www.syvec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "板鍛造・順送プレス加工の製品事例│対応可能な金属部品を探す│株式会社サイベックコーポレーション",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "板鍛造・順送プレス加工の製品事例│対応可能な金属部品を探す",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "製品幅：±0.015mm, 平行度 0.05",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "サイベックのコストダウンは製品図から始まります",
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "pass": 1
+   },
+   {
+    "quote": "第24回中小企業優秀新技術・新製品「優秀賞」受賞",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の超精密な寸法精度や高サイクルな量産における安定性を担保するためには、極限まで高められた金型精度が不可欠です",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計のノウハウを社内に蓄積し、サブミクロン単位の超精密加工と厳格な品質管理を徹底することで、難易度の高い形状や加工であっても、常に安定した最高品質の製品をお届けします",
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計にまで携わる立場から、全く新たなアイデアと加工法を提案する",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "板鍛造で成形しやすく、かつ製品本来の機能を損なわない最適な形状変更をご提案",
+    "url": "https://www.syvec.co.jp/company/awards/",
+    "pass": 1
+   },
+   {
+    "quote": "第24回中小企業優秀新技術・新製品賞「優秀賞」",
+    "url": "https://www.syvec.co.jp/company/awards/",
+    "pass": 1
+   },
+   {
+    "quote": "事業活動に伴う環境側面を認識し、活動、製品及びサービスの性質、規模及び環境影響を含む組織の状況に応じて、環境汚染予防を適切に活動させ、持続的改善に努めます",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "以下の適用事業所において、全従業員及び当社のために働くすべての人が実施する活動・製品・サービスに適用します",
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "pass": 1
+   },
+   {
+    "quote": "ここでは、お客様のご要望を的確にとらえて、お客様の描く製品像を形にしていきます",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型図面や製品図面を2D/3D-CADを用いて設計し、シミュレーターを使って画像解析もします",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作までを担当し、自分が設計した製品がどのように仕上がっているのかまで携わります",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、お客様へ当社の製品を届けるため、梱包や出荷の手配も担当します",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2日目・3日目：地下工場にて金型部品加工体験（自分で設計した製品の金型部品を加工します）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "4日目：製造部にてプレス加工体験（自分で設計した製品のプレス加工をします）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "5日目：午前…品証・生管部にて測定体験（自分でプレス加工した製品を、測定器を使って測定します）",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "※ご自分で設計した製品は、完成後にお持ち帰りいただきます",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "環境保全、地球温暖化防止、省資源、省エネルギー、環境製品の技術開発、生物多様性の",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "生する金属を使用した材料・製品などを購入しません",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "6.品質及び製品安全",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品を提供するために、当社の製品実現性プロセス及び支援プロセスにおいて安全性を継",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "クを把握し、顧客への製品供給に問題が生じないように準備します",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、当社の技術、製品が、社会の発展に貢献するよう努めます",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1）お客様のニーズを把握して、社会的に有用な製品を開発、提供している",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BB%95%E5%85%A5%E5%85%88%E6%A7%98CSR-%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2）製品・サービスに関する適切な情報をお客様に提供している",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BB%95%E5%85%A5%E5%85%88%E6%A7%98CSR-%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3）地域ごとに定められた安全法規等を満たした製品・サービスを生産・提供している",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BB%95%E5%85%A5%E5%85%88%E6%A7%98CSR-%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1） すべての製品に対して、法令等で指定された化学物質を管理している",
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BB%95%E5%85%A5%E5%85%88%E6%A7%98CSR-%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[1]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[1]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[2]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[2]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[3]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[3]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[4]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[4]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "製品機能を理解した上で部品形状や材質をご提案させていただきプレス加工へ工法転換した事例です",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[5]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[5]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[6]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[6]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品[7]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品詳細[7]",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "塑性流動性が非常に高い1000番系のアルミは、一方でダレやすく変形しやすい懸念が大きい材質であるが、サイベックの精密板鍛造技術により、差厚部分のダレを極小に抑え、平坦面も良好な平面度を実現した",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "以前は樹脂材料を使用していたが、耐摩耗性に課題があるとのことで、金属への転換を提案",
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：鉄・ステンレス・アルミ・銅＆真鍮など",
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "・材質：鉄・ステンレス・アルミ・銅＆真鍮など",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "製品機能を理解した上で部品形状や材質をご提案させていただきプレス加工へ工法転換した事例です",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "株式会社アイシン、株式会社デンソー、Astemo株式会社、YAMAKIN株式会社、村田機械株式会社、Multimatic、株式会社シマノ、株式会社アドヴィックス、アイシンシロキ株式会社、トヨタ紡織株式会社、株式会社クボタ、マルヤス工業株式会社、カスヤ精工株式会社、ブラザー工業株式会社、株式会社シージェーピーテクノロジー、福寿工業株式会社、株式会社ミクニ、株式会社本田技術研究所、三菱重工業株式会社、日本特殊陶業株式会社、NTN株式会社、富士フィルム株式会社 など",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAMシステム ”Excess Hybrid CAM”",
+    "url": "https://www.syvec.co.jp/company/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAMシステム",
+    "url": "https://www.syvec.co.jp/company/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAM ”CAM TOOLS”",
+    "url": "https://www.syvec.co.jp/company/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "東南アジアNo1の金型プレスメーカーAmtek社からの依頼を受けて、技術供与契約を結ぶ",
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アイシン、株式会社デンソー、Astemo株式会社、YAMAKIN株式会社、村田機械株式会社、Multimatic、株式会社シマノ、株式会社アドヴィックス、アイシンシロキ株式会社、トヨタ紡織株式会社、株式会社クボタ、NTN株式会社、マルヤス工業株式会社、カスヤ精工株式会社、ブラザー工業株式会社 など （敬称略）",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "1000-15 Minamihara Goubara Hirooka Shiojiri Nagano 399-0704, JAPAN",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ・ご応募は、当社HPより",
+    "url": "https://www.syvec.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 情報 - 株式 会社サイベックコーポレーション — 会社 情報 - 株式 会社サイベックコーポレーション 株式会社サイベックコーポレーション https://www.syvec.co.jp > company",
+    "url": "https://www.syvec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社 サイベックコーポレーション — 会社概要 - 株式会社 サイベックコーポレーション 株式会社サイベックコーポレーション https://www.syvec.co.jp > 会社情報",
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "サイベックコーポレーション | 企業情報 - イプロス ものづくり — サイベックコーポレーション | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "（株） サイベックコーポレーション – 企業詳細 - 塩尻商工会議所 — （株） サイベックコーポレーション – 企業詳細 - 塩尻商工会議所 塩尻商工会議所 https://www.shiojiri.or.jp > company-detail",
+    "url": "https://www.shiojiri.or.jp/company-detail/?cid=601",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社サイベックコーポレーション - Compalyze — 株式 会社サイベックコーポレーション - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/4100001015611",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT お問い合わせ - 株式会社サイベックコーポレーション — CONTACT お問い合わせ - 株式会社サイベックコーポレーション 株式会社サイベックコーポレーション https://www.syvec.co.jp > contact",
+    "url": "https://www.syvec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "サイベックコーポレーション | 企業情報 | イプロスものづくり — サイベックコーポレーション | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サイベックコーポレーション — 株式会社 サイベックコーポレーション intermold.jp https://www.intermold.jp > 展示情報 > 出展者一覧",
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サイベックコーポレーション - 株式会社アダコテック — 株式会社 サイベックコーポレーション - 株式会社アダコテック 株式会社アダコテック https://adacotech.co.jp > 導入事例インタビュー",
+    "url": "https://adacotech.co.jp/case_interview/syvec-corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "エントリー - 株式会社 サイベックコーポレーション — エントリー - 株式会社 サイベックコーポレーション 株式会社サイベックコーポレーション https://www.syvec.co.jp > 採用情報",
+    "url": "https://www.syvec.co.jp/recruit/entry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "長野県 就職 採用 サイベックコーポレーション (@syvec.recruit) 長野県 就職 採用 サイベックコーポレーション (@syvec.recruit) Facebook https://www.facebook.com > syvec.recruit",
+    "url": "https://www.facebook.com/syvec.recruit/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.syvec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/products/stamping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/products/cost-reduction-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/awards/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/underground-factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/company/certifications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syvec.co.jp/strengths/high-precision-production/tooling/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%96%B9%E9%87%9D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BC%81%E6%A5%AD%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2023/12/%E4%BB%95%E5%85%A5%E5%85%88%E6%A7%98CSR-%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/index/titlebg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2026/09/stamping_titlebg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon01.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon02.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon03.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon01.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon02.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/themes/syvec/assets/img/products/products_icon03.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2026/09/high-precision-production_titilebg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2026/08/hinshitsu_11-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2026/08/hinshitsu_09-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.syvec.co.jp/syvec-cms/wp-content/uploads/2026/08/hinshitsu_10-1024x683.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2045860/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045860/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/syvec.recruit/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サイベックコーポレーション 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.xeffect.com/small/",
+    "https://www.syvec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サイベックコーポレーション 会社概要 事業内容",
+   "results": [
+    "https://www.syvec.co.jp/company/",
+    "https://www.syvec.co.jp/company/overview/",
+    "https://www.ipros.com/company/detail/2045860/",
+    "https://www.shiojiri.or.jp/company-detail/?cid=601",
+    "https://compalyze.co.jp/company/4100001015611",
+    "https://www.shukatsu-nagano.jp/company_info/1614.html",
+    "https://job.career-tasu.jp/corp/00051195/detail-uc/",
+    "https://shukatsu.shinmai.co.jp/company/49185/",
+    "https://adacotech.co.jp/case_interview/syvec-corporation/",
+    "https://companydata.tsujigawa.com/company2/4100001015611/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "サイベックコーポレーション お問い合わせ メール",
+   "results": [
+    "https://www.syvec.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2045860/",
+    "https://www.intermold.jp/2025/outline/search_2025_detail/137/",
+    "https://adacotech.co.jp/case_interview/syvec-corporation/",
+    "https://www.syvec.co.jp/recruit/entry/",
+    "https://www.amp.amada.co.jp/ja/whoweare/cases/syveccorporation/",
+    "https://www.sealex.com/contact/contact_form/",
+    "https://tokimeguri.jp/guide/syvec/",
+    "https://www.cybnet.co.jp/contact/",
+    "https://www.svx-jp.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com サイベックコーポレーション",
+   "results": [
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://note.com/kotobuki157/n/n9504b725ae88",
+    "https://note.com/coretube666/n/n49f03cbb280b",
+    "https://note.com/k_eg/n/n7d9727d338ff",
+    "https://note.com/swifty1234567/n/n141206f7fc72",
+    "https://note.com/nn1112/n/n0feaebfb9c18",
+    "https://note.com/modern_lotus226/n/n10ce2cef1b2f",
+    "https://note.com/mmww/n/nab680260c3c4",
+    "https://note.com/clipcorporation/n/n5b2a79f3d6ba",
+    "https://note.com/saimofusaimo285/n/n2ee59bfe1406"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com サイベックコーポレーション",
+   "results": [
+    "https://x.com/tsunezo_works/status/2067563655961752053",
+    "https://x.com/JSDMT_JP",
+    "https://x.com/uniontool_sales",
+    "https://x.com/sankodenshi",
+    "https://x.com/karpathy",
+    "https://x.com/tamoumasanori",
+    "https://x.com/sekharbargela",
+    "https://x.com/RabbitSoldier20/status/1816622455026340086?ref_src=twsrc%5Etfw",
+    "https://x.com/shiojiritter/status/2067112515226743114",
+    "https://x.com/hashtag/サイベックコーポレーション"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com サイベックコーポレーション",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/%E3%81%BE%E3%81%95%E3%81%B2%E3%82%8D/%E5%A4%A7%E4%B9%85%E4%BF%9D",
+    "https://in.linkedin.com/in/sri-vikash-24ab019a",
+    "https://www.linkedin.com/company/saicinc",
+    "https://www.linkedin.com/in/nityasaireddysatyavolu",
+    "https://www.linkedin.com/in/sainadella",
+    "https://jp.linkedin.com/in/takeyasu-takasaki-69906b88",
+    "https://www.linkedin.com/posts/carey-smith-7545a613_it-was-an-honor-and-a-privilege-to-meet-president-activity-7384777203181473792-U_fq",
+    "https://www.linkedin.com/in/sai-meruva-575a09186",
+    "https://www.linkedin.com/in/saikish",
+    "https://www.linkedin.com/company/sai-business-solutions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com サイベックコーポレーション",
+   "results": [
+    "https://www.facebook.com/syvec.recruit/",
+    "https://www.facebook.com/syvec.recruit/posts/%E6%9C%AC%E6%97%A5%E3%81%AE%E6%98%BC%E9%A3%9F-%E3%82%B2%E3%82%B9%E3%83%88%E3%82%B7%E3%82%A7%E3%83%95%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%9C%AC%E6%97%A5%E3%81%AF%E5%BD%93%E7%A4%BE%E7%A4%BE%E5%93%A1%E9%A3%9F%E5%A0%82%E3%81%A7%E6%98%BC%E9%A3%9F%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%A6%E4%B8%8B%E3%81%95%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%83%A1%E3%83%95%E3%82%A9%E3%82%B9%E6%A7%98%E3%82%88%E3%82%8A%E7%B7%8F%E6%96%99%E7%90%86%E9%95%B7%E3%81%AE%E8%8D%98%E6%9D%91%E3%82%B7%E3%82%A7%E3%83%95%E3%81%8C%E6%98%BC%E9%A3%9F%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E4%B8%8B%E3%81%95%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E6%99%AE%E6%AE%B5%E3%81%A8%E3%81%AF%E9%81%95%E3%81%A3/1120765161366961/",
+    "https://www.facebook.com/syvec.recruit/posts/%E5%A1%A9%E5%B0%BB%E5%B8%82%E7%AB%8B%E5%BA%83%E9%99%B5%E4%B8%AD%E5%AD%A6%E6%A0%A12%E5%AD%A6%E5%B9%B4%E8%81%B7%E5%A0%B4%E4%BD%93%E9%A8%93%E5%AD%A6%E7%BF%92%E7%9A%86%E3%81%95%E3%82%93%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%82%B5%E3%82%A4%E3%83%99%E3%83%83%E3%82%AF%E7%B5%8C%E5%96%B6%E5%93%81%E8%B3%AA%E9%83%A8%E3%81%A7%E3%81%99%E6%9C%9D%E3%81%8B%E3%82%89%E7%9C%9F%E5%A4%8F%E6%97%A5%E3%81%AE%E5%A1%A9%E5%B0%BB%E5%B8%82%E4%BB%8A%E5%B9%B4%E3%81%AF%E6%A2%85%E9%9B%A8%E3%82%89%E3%81%97%E3%81%84%E6%A2%85%E9%9B%A8%E3%82%82%E3%81%AA%E3%81%8F%E9%95%B7%E3%81%84%E5%A4%8F%E3%81%8C%E7%B6%9A%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E6%84%9F%E3%81%98%E3%81%A7%E3%81%99%E3%81%A8%E3%81%AF%E3%81%84%E3%81%88%E4%B9%9D%E5%B7%9E/1227919757318167/?locale=ja_JP",
+    "https://www.facebook.com/sacratech.challenge/posts/%E4%BB%8A%E5%B9%B4%E3%82%82%E3%81%97%E3%81%8B%E3%82%8B%E3%81%B9%E3%81%8D%E6%96%B9%E3%80%85%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D-%E6%81%92%E4%BE%8B%E3%81%AE%E8%A1%80%E6%8A%9C%E3%81%8D%E7%8C%AE%E8%A1%80%E3%81%8C%E3%81%8A%E3%81%93%E3%81%AA%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E8%A1%80%E3%82%92%E6%8A%9C%E3%81%8B%E3%82%8C%E3%81%A6%E4%B8%81%E5%BA%A6%E8%89%AF%E3%81%84%E5%8A%A0%E6%B8%9B%E3%81%AE%E7%A4%BE%E5%93%A1%E3%81%8C%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9%E3%81%A7%E3%81%97%E3%81%9F-%E7%A6%8F%E5%B3%B6%E7%9C%8C%E8%B5%A4%E5%8D%81%E5%AD%97%E8%A1%80%E6%B6%B2%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E6%A7%98%E6%AF%8E%E5%B9%B4%E5%BC%8A%E7%A4%BE%E3%81%BE%E3%81%A7/951887173294494/",
+    "https://www.facebook.com/espucurio/posts/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/1210553597542690/",
+    "https://www.facebook.com/100065618014421/posts/%E5%90%89%E5%B2%A1%E5%B9%B8%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%95%E3%82%A7%E3%82%A2%E6%9C%AC%E6%97%A5%E6%9C%80%E7%B5%82%E6%97%A5%E3%81%A7%E3%81%99%E5%BE%93%E6%9D%A5%E3%81%AE%E3%82%BC%E3%83%AD%E3%83%90%E3%83%AA%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%8B%E3%82%89%E6%96%B0%E5%95%86%E5%93%81cfrp%E7%94%A8%E3%82%BC%E3%83%AD%E3%83%90%E3%83%AAcfrtp%E7%94%A8%E3%82%BC%E3%83%AD%E3%83%90%E3%83%AA%E3%82%82%E7%99%BA%E5%A3%B2%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%98%AF%E9%9D%9E%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%94%E8%A6%A7%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E4%B8%8B%E3%81%95%E3%81%84/1900804816625961/",
+    "https://www.facebook.com/tagawa.dsk/posts/%E5%89%B5%E7%AB%8B40%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%BC%8F%E5%85%B8%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E9%95%B7%E9%87%8E%E7%9C%8C%E7%94%B0%E5%B7%9D%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1-%E7%94%B0%E5%B7%9D%E9%AB%98%E6%A0%A1-%E5%A1%A9%E5%B0%BB%E5%B8%82-tgw40th/216214407410769/",
+    "https://www.facebook.com/100065618014421/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E4%BB%99%E7%94%B0%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E8%B6%85%E7%A1%AC%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E5%86%8D%E7%A0%94%E7%A3%A8%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%B8%BB%E3%81%AA%E4%BB%95%E6%A7%98%E5%88%83%E5%BE%84%CF%8625%E7%A9%B4%E5%BE%84%CF%8615%E5%88%83%E9%95%B720mm%E5%88%83%E6%95%B036%E6%9E%9A%E5%9E%8B%E5%BC%8Fjc-2536%E3%81%8A%E4%BD%BF%E3%81%84%E3%81%AE%E5%B7%A5%E5%85%B7%E3%82%84/1241826459190470/",
+    "https://www.facebook.com/sacratech.challenge/posts/%E6%98%A8%E6%97%A5%E5%BC%8A%E7%A4%BE%E7%99%BD%E6%B2%B3%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%A6%E6%96%B0%E5%85%A5%E7%A4%BE%E5%93%A1%E3%81%AE%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%81%8C%E3%81%8A%E3%81%93%E3%81%AA%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%B9%B4%E5%BA%A6%E3%81%AF%E6%96%B0%E3%81%9F%E3%81%AB5%E4%BA%BA%E3%81%AE%E4%BB%B2%E9%96%93%E3%81%8C%E5%8A%A0%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%83%81%E3%82%AB%E3%83%A9%E3%82%92%E5%AD%98%E5%88%86%E3%81%AB%E7%99%BA%E6%8F%AE%E3%81%97%E3%81%A6%E6%AC%B2%E3%81%97%E3%81%84%E3%81%A8%E9%A1%98%E3%81%86%E3%81%A8%E5%85%B1%E3%81%AB%E5%85%88%E8%BC%A9%E3%81%A8%E3%81%97%E3%81%A6/751700973313116/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サイベックコーポレーション note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://www.syvec.co.jp/company/",
+    "https://keiei-note.wizbiz.jp/",
+    "https://mirasapo-plus.go.jp/resource/pdf/61.pdf",
+    "https://www.nikkan.co.jp/articles/view/784307",
+    "https://x.com/sadaaki",
+    "https://note.com/sintech",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.syvec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サイベックコーポレーション X 投稿",
+   "results": [
+    "https://www.syvec.co.jp/",
+    "https://www.instagram.com/syvec_corporation/",
+    "https://www.attax.co.jp/e-kaisha/keiei/nishiura201411/",
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://www.youtube.com/@syvec-mov",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000teHKH",
+    "https://www.ninesigma.com/jp/keisoku-kakou/images/lp/syvec.pdf",
+    "https://syukatsu-kaigi.jp/companies/26414/match",
+    "https://vimeo.com/1070992249",
+    "https://x.com/hashtag/サイベックコーポレーション"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像15件／外部7頁・検索9回）"
+ }
+}

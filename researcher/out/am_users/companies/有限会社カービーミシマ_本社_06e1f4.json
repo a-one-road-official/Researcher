@@ -1,0 +1,282 @@
+{
+ "name": "有限会社カービーミシマ 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:16:13.374523+00:00",
+ "official_url": "https://www.carveemishima.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2064285/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2064285/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "常に低コスト・短納期につとめ、試作品対応もさせて頂きます",
+    "url": "https://mono.ipros.com/company/detail/2064285/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プレス(医療、自動車各パーツ)・抜き型(紙、ゴム、ビニール)・",
+    "url": "https://mono.ipros.com/company/detail/2064285/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carveemishima.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.marketplace.meviy.misumi-ec.com/info/ja/tips/prototyping-bn-digitalcast/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komine.ac/product/item_free_html.php?prsku=05-113",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://creator.holoearth.com/shop/products/1020133",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2064285/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/companies/38237feb-8be4-455e-980f-ec26d7e0ee29",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishimachoukoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mi-shi-ma.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishimakosan.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuboshi.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "カービーミシマ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://jp.marketplace.meviy.misumi-ec.com/info/ja/tips/prototyping-bn-digitalcast/",
+    "https://www.komine.ac/product/item_free_html.php?prsku=05-113",
+    "https://creator.holoearth.com/shop/products/1020133",
+    "https://www.youtube.com/watch?v=375bC4J-H40",
+    "https://www.koide-woodtoys.jp/smp/freepage_detail.php?cid=768&fid=17",
+    "https://www.tajimaya-oroshi.net/product.php?id=1451",
+    "https://tokyoclass.com/Mobile/Product/Detail/detail/pid/1657",
+    "https://ccp.paintory.com/products/pac006-25950-00015",
+    "https://www.rakuseimodel.co.jp/onlineshop/product_list.php?bid=59&seriesId=2744&pcpos=2&order=2",
+    "https://mixercoltd.com/production-system/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "カービーミシマ 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2064285/",
+    "https://baseconnect.in/companies/38237feb-8be4-455e-980f-ec26d7e0ee29",
+    "https://www.mishimachoukoku.com/company",
+    "https://kanagata-shimbun.com/%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8C%EF%BC%81%E6%97%A5%E6%9C%AC%E3%81%AE%E9%87%91%E5%9E%8B%E7%94%A3%E6%A5%AD%E7%89%B9%E9%9B%86%EF%BC%88%E4%B8%89%E5%B6%8B%E5%BD%AB%E5%88%BB%EF%BC%8F%E3%82%AB%E3%83%BC/",
+    "https://www.mi-shi-ma.co.jp/company.html",
+    "https://mono.ipros.com/product/detail/2000350472/",
+    "https://www.mishimakosan.com/company/profile/history/",
+    "https://cnavi.g-search.or.jp/detail/8120002043416.html",
+    "http://www.mikasas.jp/company/outline/",
+    "https://companydata.tsujigawa.com/company2/8120002043416/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "カービーミシマ 本社 お問い合わせ メール",
+   "results": [
+    "https://www.mi-shi-ma.co.jp/contact.html",
+    "https://www.mishimakosan.com/inquiry/",
+    "https://www.mitsuboshi.com/inquiry/",
+    "https://kajima-corp-inquiry.spiral-site.com/universal_design_contact/",
+    "https://www.mitsuike-kogyo.com/contact",
+    "https://www.mitsuba.co.jp/jp/contact.html",
+    "http://www.mikasas.jp/support/contact/inquiry/",
+    "https://meldia.co.jp/inquiry/",
+    "https://megumi-sr.form.kintoneapp.com/public/lp-contact-dc",
+    "https://www.kamisima.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com カービーミシマ 本社",
+   "results": [
+    "https://note.com/padograph/n/nbce3b523cc6d",
+    "https://note.com/",
+    "https://note.com/mishimasha",
+    "https://note.com/sim/n/n2d79ecaa3ebe",
+    "https://note.com/dashboard",
+    "https://note.com/kawata_note/n/n4fc3068d4f34",
+    "https://note.com/joseimode/n/n95c9f3b61af7",
+    "https://note.com/bostoncareer/n/n623cc0171ff2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com カービーミシマ 本社",
+   "results": [
+    "https://x.com/kan_kore",
+    "https://x.com/chunichi_tokai",
+    "https://x.com/ats_event",
+    "https://x.com/2shirogoma",
+    "https://x.com/",
+    "https://x.com/sakuradorikirby/status/2078667568530014343",
+    "https://x.com/mishimasha",
+    "https://x.com/msm340",
+    "https://x.com/rapid_acty_231/status/2126952561827807455",
+    "https://x.com/KatieMiller/status/2118879997683478801"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com カービーミシマ 本社",
+   "results": [
+    "https://jp.linkedin.com/in/jun-aizawa-a0b87436",
+    "https://www.linkedin.com/in/adamrobinsonatx",
+    "https://br.linkedin.com/learning-login/",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/company/三島光産（株）",
+    "https://au.linkedin.com/company/login-nl",
+    "https://uk.linkedin.com/in/rebekahcprice",
+    "https://www.linkedin.com/in/stevenbriggs1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com カービーミシマ 本社",
+   "results": [
+    "https://www.facebook.com/groups/434750964227850/",
+    "https://www.facebook.com/カービーミシマ-101827335203876/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/people/カービーミシマ-三嶋豊/100015012932540/",
+    "https://www.facebook.com/100024207401760/posts/プレスリリース-加和太建設株式会社の2024年6月に竣工した本社屋三島のオフィス設計西沢立衛建築設計事務所が2026年度グッドデザイン賞を受賞しました-あわせて/2330458897771001/",
+    "https://www.facebook.com/ミシマ株式会社-福山本社-254006264670317/",
+    "https://www.facebook.com/HillbillyRamblin/",
+    "https://www.facebook.com/100024207401760/posts/80周年記念-加和太建設の創業80周年記念ロゴが完成しました-コーポレートサイト名刺各種資料オフィス建設現場などに順次掲示する予定ですので見つけていただければ嬉/2279625486187676/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "カービーミシマ 本社 note 社長",
+   "results": [
+    "https://kanagata-shimbun.com/%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8C%EF%BC%81%E6%97%A5%E6%9C%AC%E3%81%AE%E9%87%91%E5%9E%8B%E7%94%A3%E6%A5%AD%E7%89%B9%E9%9B%86%EF%BC%88%E4%B8%89%E5%B6%8B%E5%BD%AB%E5%88%BB%EF%BC%8F%E3%82%AB%E3%83%BC/",
+    "https://note.com/takamatsu_house/n/n577782f66b3c",
+    "https://note.com/moovy/n/n23078fac945e",
+    "https://note.com/papenreport/n/n01f8a4bc815f",
+    "https://www.8brandingdesign.com/school/contents/etc/design-note01/",
+    "https://note.com/sono_tokiwadaira/n/nbfcb78e6c7b2",
+    "https://note.jp/n/n56b48da27f29",
+    "https://dimension-note.jp/articles/interview/6293/",
+    "https://blog.sanyou-ind.co.jp/sanyo-matter/41828/",
+    "https://www.instagram.com/jymishima/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "カービーミシマ 本社 X 投稿",
+   "results": [
+    "https://x.com/Kirby_JP",
+    "https://x.com/Kirby_JP/status/2052222004930261232",
+    "https://x.com/Kirby_JP/all",
+    "https://x.com/Kirby_JP/status/1507160340634632235",
+    "https://www.youtube.com/watch?v=t9w9nplShw8",
+    "https://btim7.crayonsite.net/",
+    "https://x.com/NarushisuKBBG/status/1321478411055812608/video/1",
+    "https://www.instagram.com/jymishima/",
+    "https://www.facebook.com/people/カービーミシマ-三嶋豊/100015012932540/",
+    "https://x.com/Kirby_JP/status/2097699207591436458"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

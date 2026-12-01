@@ -1,0 +1,538 @@
+{
+ "name": "有限会社山口工業所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T19:22:06.299812+00:00",
+ "official_url": "http://www.yamaguchi-ind.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒679-1323　兵庫県多可郡多可町加美区清水369",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒679-1323　兵庫県多可郡多可町加美区清水369",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役　山口 伊宏",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "代表取締役　山口 伊宏",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "28名",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "28名",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "- 精密加工 - アルミ・アルミダイカスト・アルミ鋳物・グラビティを中心とした異型物の精密加工を得意とし、単品物から量産品まで対応しています。 - 三次元加工 - 三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています。 冷間鍛造・熱間鍛造・鍛造金型製作・量産 アルミダイカスト金型製作・鋳造生産 試作削り出し、光造型等 SUS・チタン等の加工 協力工場も10社以上あり大量生産が可能です。 鋳造・鋳物から仕上げ・加工・各表面処理・組み立てまで手配できます。 完成部品でのご注文にも対応いたします。 自社便の大型トラック完備しております。",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "- 精密加工 - アルミ・アルミダイカスト・アルミ鋳物・グラビティを中心とした異型物の精密加工を得意とし、単品物から量産品まで対応しています。 - 三次元加工 - 三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています。 冷間鍛造・熱間鍛造・鍛造金型製作・量産 アルミダイカスト金型製作・鋳造生産 試作削り出し、光造型等 SUS・チタン等の加工 協力工場も10社以上あり大量生産が可能です。 鋳造・鋳物から仕上げ・加工・各表面処理・組み立てまで手配できます。 完成部品でのご注文にも対応いたします。 自社便の大型トラック完備しております。",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先(敬称略)",
+    "value": "株式会社　テクニカ 光軽金属工業株式会社 ジャノメダイカスト株式会社 関西工場 東伸金属工業株式会社 株式会社 藤岡エンジニアリング 株式会社 堀内機械 株式会社 ベッセル福知山 株式会社 ウオズミテクノ 株式会社中山合金鋳造所 株式会社 商喜産業   等",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "label": "主な取引先(敬称略)",
+    "value": "株式会社　テクニカ 光軽金属工業株式会社 ジャノメダイカスト株式会社 関西工場 東伸金属工業株式会社 株式会社 藤岡エンジニアリング 株式会社 堀内機械 株式会社 ベッセル福知山 株式会社 ウオズミテクノ 株式会社中山合金鋳造所 株式会社 商喜産業   等",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "アルミ・アルミダイカスト・アルミ鋳物・グラビティを中心とした異型物の精密加工を得意とし、単品物から量産品まで対応しています",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作削り出し、光造型等",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社山口工業所は､平成8年に設立以来｢製品が営業｣を信条として小ロット､高品質､短納期に特化した事業を展開してまいりました｡",
+    "url": "https://yamaguchi-kogyosho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ・アルミダイカスト・アルミ鋳物・グラビティを中心とした異型物の精密加工を得意とし、単品物から量産品まで対応しています",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "試作削り出し、光造型等",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社山口工業所は、アルミ・アルミダイカストを中心とした異型物の精密加工を得意とし、単品物から量産品まで対応しています",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "また、三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "○試作削り出し、光造型等",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "yamaguchi-kougyo@zeus.eonet.ne.jp",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "yamaguchi-kougyo@zeus.eonet.ne.jp",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また、三次元CADCAMを用いて単品・小ロットを中心とした精密三次元加工（削り出し）も行っています",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "https://yamaguchikougyousyo.yk5288.co.jp/",
+    "url": "https://tenshoku.mynavi.jp/company/319168/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "担当責任者の下、各工程に指示を出すためお客様の製品にいち早くお答えできる環境をがあります",
+    "url": "https://yamaguchi-kogyosho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社山口工業所は､平成8年に設立以来｢製品が営業｣を信条として小ロット､高品質､短納期に特化した事業を展開してまいりました｡",
+    "url": "https://yamaguchi-kogyosho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "簡易別体型真空装置を主力製品とし、アルミの削り出し看板も人気です",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "自分の担当現場以外からの貴重な情報収集の機会であり、時には工具や、材料のメーカーなどによる新製品のデモンストレーションなども行います",
+    "url": "https://www.k-yamaguchikogyo.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社 山口工業所 : HOME — 有限会社 山口工業所 : HOME 有限会社山口工業所 https://yamaguchi-kogyosho.jp",
+    "url": "https://yamaguchi-kogyosho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 【 山口工業所 】 — 会社概要 - 【 山口工業所 】 yamaguchi-ind.net https://yamaguchi-ind.net > company",
+    "url": "https://yamaguchi-ind.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "山口工業所 | 企業情報 | イプロスものづくり — 山口工業所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 山口工業所 ｜苫小牧市 — 会社概要 | 株式会社 山口工業所 ｜苫小牧市 株式会社 山口工業所 https://yamaguchikougyousyo.yk5288.co.jp > company",
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 山口工業所 の 会社概要 - マイナビ転職 — 株式会社 山口工業所 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/319168/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社山口工業所 | 4010801012081 | Gビズインフォ — 株式 会社山口工業所 | 4010801012081 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4010801012081",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 山口工業所 - 若者雇用促進総合サイト - 厚生労働省 — 株式 会社 山口工業所 - 若者雇用促進総合サイト - 厚生労働省 若者雇用促進総合サイト https://wakamono-koyou-sokushin.mhlw.go.jp > service",
+    "url": "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/portalkigyodetail.action?action=showDetail&kigyo_id=26997",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 山口工業所 ｜苫小牧市 — お問い合わせ | 株式会社 山口工業所 ｜苫小牧市 株式会社 山口工業所 https://yamaguchikougyousyo.yk5288.co.jp > contact",
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 山口工業所 — お問い合わせ - 有限会社 山口工業所 有限会社山口工業所 https://yamaguchi-kogyosho.jp > contact",
+    "url": "https://yamaguchi-kogyosho.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/319168/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/319168/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 山口工業所｜苫小牧市",
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 山口工業所 - Facebook 有限会社 山口工業所 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E5%B1%B1%E5%8F%A3%E5%B7%A5%E6%A5%AD%E6%89%80--100054283609570/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yamaguchi-ind.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamaguchi-ind.net/company/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.yamaguchi-ind.net/image/gmenu02_of.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.yamaguchi-ind.net/company/image/title_pict.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://yamaguchi-kogyosho.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaguchi-ind.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2043880/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-yamaguchikogyo.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/319168/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaguchikougyousyo.yk5288.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://y-kougyo.jp/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yamaguchi1118.com/contact-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E5%B1%B1%E5%8F%A3%E5%B7%A5%E6%A5%AD%E6%89%80--100054283609570/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "山口工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://yamaguchi-kogyosho.jp/",
+    "https://yamaguchi-ind.net/company/",
+    "https://mono.ipros.com/company/detail/2043880/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yamaguchi-ind.co.jp/customorder/2-processing-method.html",
+    "https://compalyze.co.jp/company/1140002062131",
+    "https://www.zen.co.jp/area/chugoku/",
+    "https://ymsh.co.jp/",
+    "https://mono.ipros.com/company/detail/2043880/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "山口工業所 会社概要 事業内容",
+   "results": [
+    "https://www.k-yamaguchikogyo.co.jp/about/",
+    "https://yamaguchikougyousyo.yk5288.co.jp/company/",
+    "https://tenshoku.mynavi.jp/company/319168/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4010801012081",
+    "https://wakamono-koyou-sokushin.mhlw.go.jp/search/service/portalkigyodetail.action?action=showDetail&kigyo_id=26997",
+    "https://tsukulink.net/niigata/city_151033/284263",
+    "https://yamaguchi-ind.net/company/",
+    "https://www.yamaguchikogyo.co.jp/about-company/",
+    "https://www.yamaguchi-gr.jp/",
+    "https://www.yamaguchikogyo.co.jp/about-business/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "山口工業所 お問い合わせ メール",
+   "results": [
+    "https://yamaguchikougyousyo.yk5288.co.jp/contact/",
+    "https://y-kougyo.jp/contact",
+    "https://yamaguchi1118.com/contact-form/",
+    "https://yamaguchi-kogyosho.jp/contact/",
+    "https://www.yamaguchikogyo.co.jp/contact/",
+    "https://www.yamaguchikogyo35.com/contact",
+    "https://www.yamaguchi-gr.jp/contact/",
+    "https://yamaguchi-ind.co.jp/inquiry/faq-form.html",
+    "https://yamaguchi-kougyou.jp/news/",
+    "https://sansei-kk.jimdofree.com/お問い合わせ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 山口工業所",
+   "results": [
+    "https://note.com/yamaguchi_numazu/n/n53fadd1ee6ed",
+    "https://note.com/yamaguchi_numazu/n/n2a6917fe1e0a",
+    "https://note.com/eccl/n/n2d4e8f397003",
+    "https://note.com/yamaguchi_numazu/n/n33818bbd734d",
+    "https://note.com/haribako/n/nd73910dabbf5",
+    "https://note.com/arcmasters/n/n86c567a5dc02",
+    "https://note.com/hisatune/n/n0ff996d647eb",
+    "https://note.com/lovely_donkey395/n/na8d8a8fa4137",
+    "https://note.com/tag/%E8%AA%AD%E3%81%BF%E6%9B%BF%E3%81%88",
+    "https://note.com/tak6280/n/n8e1e269d4a6d"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 山口工業所",
+   "results": [
+    "https://x.com/fukithukesakan",
+    "https://x.com/yugetoru/status/2009812437835657492",
+    "https://x.com/CFRsyusyai/status/1992444883290996860",
+    "https://x.com/murata_kyonkyon/status/2037114678779011384",
+    "https://x.com/17th_yamaguchi/status/1347135896471146498",
+    "https://x.com/shigeruishiba/status/1451440906528178177",
+    "https://x.com/fresh_jobhunt/status/1963410451641045123",
+    "https://x.com/NTTDIOMC/status/2125061146294272415",
+    "https://x.com/N9ZPmqOVslcDrYJ",
+    "https://x.com/mlit_yamaguchi/status/2115295601911079120"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 山口工業所",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/%E9%AB%98%E5%BF%97/%E5%B1%B1%E5%8F%A3/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/%E9%AB%98%E5%BF%97/%E5%B1%B1%E5%8F%A3",
+    "https://www.linkedin.com/pub/dir/%E3%81%9F%E3%81%8B%E3%81%97/%E5%B1%B1%E5%8F%A3",
+    "https://jp.linkedin.com/pub/dir/%E6%B5%A9%E8%BC%9D/%E5%B1%B1%E5%8F%A3/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/%E3%81%97%E3%82%87%E3%81%86/%E3%82%84%E3%81%BE%E3%81%90%E3%81%A1",
+    "https://www.linkedin.com/pub/dir/Masao/Yamaguchi",
+    "https://www.linkedin.com/pub/dir/Noriko/Yamaguchi/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Wataru/Inoue",
+    "https://www.linkedin.com/pub/dir/Hiromi/Yamaguchi"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 山口工業所",
+   "results": [
+    "https://www.facebook.com/p/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-%E5%B1%B1%E5%8F%A3%E5%B7%A5%E6%A5%AD%E6%89%80--100054283609570/",
+    "https://www.facebook.com/koganezawa1944/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%B0%8F%E9%87%91%E6%BE%A4%E7%B5%84%E3%81%A7%E3%81%99%E5%BD%93%E7%A4%BE%E3%82%82%E6%89%80%E5%B1%9E%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%82%A6%E3%83%88%E3%83%8A%E3%82%A4%E5%BB%BA%E8%A6%AA%E4%BC%9A%E3%81%AE%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC%E6%9D%A5%E9%80%B128%E6%97%A5%E3%81%8B%E3%82%8931%E6%97%A5%E3%81%BE%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E4%BC%9A%E5%93%A1%E4%BC%81%E6%A5%AD%E3%81%AE%E5%B1%B1%E5%8F%A3%E5%B7%A5%E6%A5%AD%E6%89%80%E6%B1%A0%E7%94%B0%E5%BB%BA%E8%A8%AD%E8%B1%8A%E6%B5%A6%E5%BB%BA%E8%A8%AD%E5%B7%A5%E6%A5%AD%E5%B0%8F/527347850052326/",
+    "https://www.facebook.com/oasis.at.the.heart/posts/%E6%89%80%E6%A5%AD%E3%82%A8%E3%83%AD%E5%B1%B1%E6%A0%AA%E3%81%A7%E3%81%AF%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93/522095166787517/",
+    "https://ja-jp.facebook.com/public/%E5%B1%B1%E5%8F%A3-%E5%81%A5%E5%BF%97%E9%83%8E",
+    "https://www.facebook.com/yamaguchi.kougyo/",
+    "https://www.facebook.com/public/%E5%B1%B1%E5%8F%A3-%E4%BD%B3%E5%A4%AE/",
+    "https://www.facebook.com/public/%E5%B1%B1%E5%8F%A3%E9%BA%97%E5%A4%AE/?locale=ja_JP",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%98%AD%E5%92%8C%E5%86%99%E7%9C%9F%E5%B7%A5%E6%A5%AD%E6%89%80-100063594181654/",
+    "https://www.facebook.com/suetake.works/posts/8020%E9%81%8B%E5%8B%95%E7%B6%99%E7%B6%9A%E6%8E%A8%E9%80%B2%E4%B8%AD-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E6%AD%AF%E5%8C%BB%E8%80%85%E3%81%95%E3%82%93-%E5%BF%85%E3%81%9A%E5%81%A5%E5%8F%A3%E3%81%AB%E3%81%AA%E3%82%8B%E8%A9%B1-20261119%E6%9C%A8%E7%AC%AC7%E5%BC%BE%E7%9D%A1%E7%9C%A0-%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%E7%9D%A1%E7%9C%A0%E6%99%82%E7%84%A1%E5%91%BC%E5%90%B8%E3%81%A8%E3%81%8A%E5%8F%A3%E3%81%AB%E6%B7%B1%E3%81%84%E9%96%A2%E4%BF%82-%E3%83%A1%E3%82%BF%E3%83%9C%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B7%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%A0/1669394124971513/",
+    "https://www.facebook.com/山口工業所-300178797566652/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "山口工業所 note 社長",
+   "results": [
+    "https://note.com/yamaguchi_numazu/n/n18f766678bc0",
+    "https://note.com/yamaguchi_numazu/m/m077ba12f179a",
+    "https://note.com/yamaguchi_take",
+    "https://yamaguchikougyousyo.yk5288.co.jp/company/",
+    "https://note.com/yamaguchi_numazu/m/mb1eeed650148",
+    "https://www.gramco.co.jp/news/rz9os9rlb94/",
+    "https://note.com/yamaguchi_numazu/n/n2a6917fe1e0a",
+    "https://e-kensin.net/n/n8f2b3a938595",
+    "https://yamaguchikougyousyo.yk5288.co.jp/",
+    "https://yamaguchi-ind.net/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "山口工業所 X 投稿",
+   "results": [
+    "https://yamaguchikougyousyo.yk5288.co.jp/",
+    "https://x.com/fukithukesakan",
+    "https://www.instagram.com/p/DNNYeLCxDXB/",
+    "https://www.tiktok.com/@yamaguchi_kougyou_group/video/7436731228503510290",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/21/267228.html",
+    "https://www.tiktok.com/@yamaguchi_kougyou_group",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C2x00000YCmFz",
+    "https://x.com/hashtag/山口工業所",
+    "https://www.yamaguchi-ind.net/",
+    "https://yamaguchi-kogyosho.jp/author/yamaguchikogyosho/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部10頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部10頁・検索9回）"
+ }
+}

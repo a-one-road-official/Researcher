@@ -1,0 +1,890 @@
+{
+ "name": "占部大観堂製薬株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:23:58.647132+00:00",
+ "official_url": "http://corporate.urabe-taikando.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　永岡　訓二",
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　永岡　訓二",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒822-0022　福岡県直方市大字知古1761-74 TEL (0949)22-0299　FAX (0949)22-0310 通販事業部(健康食品) 〒813-0062　福岡県福岡市東区松島3-27-15 TEL (092)623-0593　FAX (092)623-0594",
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "福岡県直方市大字知古1761-74",
+    "url": "https://corporate.urabe-taikando.co.jp/company/recruitment/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒822-0022 福岡県直方市大字知古1761-74 TEL：0949-22-0299 FAX：0949-22-0310",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "本社・工場 （有機JAS認定工場・HACCP認定・健康食品GMP認定） ●健康食品やお茶などのOEM・PBなど、小ロットから対応しております ご検討の際は、ぜひ本社へお気軽にご相談ください ホームページ： https://corporate.urabe-taikando.co.jp/ 〒822-0022　福岡県直方市大字知古1761-74 通販事業部 ● 通販チームからお届けしている「ウキウキ定期便」についてはこちらへお電話ください TEL 0120-844-300  (平日9-17時まで　土日祝休） 〒813-0062　福岡県福岡市東区松島3-27-15",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "健康食品、医薬部外品、化粧品、一般食品の企画、製造、卸、販売",
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "サプリメント、健康食品のOEM（受託製造）",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "医薬品、医薬部外品、化粧品、健康食品、一般食品の企画、製造、卸、販売",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "label": "取扱品目",
+    "value": "医薬品 ・即効丸・赤玉止鴻薬など 健康食品 ・田七人参・ルテベリーA・千年老醋・はとむぎ五穀湯 ・黒胡麻にんにくα・にんにく卵黄油・など",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "素材や製品概要のご希望について、具体的にヒアリング",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "適正価格厳守で商品のターゲット層やコンセプトに基づき、原料選定・製品設計を行い、処方を決定します",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "試作を行い、形状・風味など、お客様のご納得いただける製品づくりをお手伝いします",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "厳しい品質管理のもとに製造を行い、規格に適合した安心安全な製品を納品します",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の開発に、占部大観堂製薬が選ばれています",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "専門的な知識がなく商品企画や製品化までのプロセスが見えない",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "機能性表示食品についても、商品企画から届出資料の作成、届出手続き、製品化まで全てサポートさせて頂きます",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "製品案内｜会社案内｜占部大観堂製薬株式会社",
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/",
+    "pass": 1
+   },
+   {
+    "quote": "GMPとは原材料の受け入れから製造から出荷まで全ての過程で製品が安全に作られ一定の品質が保たれるようにするための製造工程管理基準のことです",
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/",
+    "pass": 1
+   },
+   {
+    "quote": "HACCPは原材料の受入れから製造、出荷までの各工程で微生物や異物、化学的危害などの危害要因を管理し安全な製品製造を保証する国際基準です",
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品や魚介類に多く含まれており、骨粗しょう症の予防や、ストレス・イライラの抑制に効果的",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品やパーム油などに多く含まれる飽和脂肪酸の一種",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品や大豆製品、ナッツ類などの様々な食品中のたんぱく質に含まれている必須アミノ酸の一種",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の製造・検品、梱包、原料受入、出荷に係る業務",
+    "url": "https://corporate.urabe-taikando.co.jp/company/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "専用の見学コースを備えておりますので、製品の製造風景を間近に見学いただけます",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "化粧箱詰めや小分け包装を行い、最終製品の状態で納品いたします",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "各工程後（顆粒・打錠・製品出荷）に、微生物、製剤検査等必要な検査を検査員が厳しく実施しております",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "品質規格、出荷判定に合格した製品をお客様にお届けします",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "『医薬品製造で培った製造・品質管理体制』のもとで、多種多様なお客様のニーズに合わせた企画や製品化をご提案します",
+    "url": "https://corporate.urabe-taikando.co.jp/btob/",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品や魚介類に多く含まれており、骨粗しょう症の予防や、ストレス・イライラの抑制に効果的",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品やパーム油などに多く含まれる飽和脂肪酸の一種",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "乳製品や大豆製品、ナッツ類などの様々な食品中のたんぱく質に含まれている必須アミノ酸の一種",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "水なしで服用できるため、錠剤を飲み込むのが苦手なお子様や高齢者、おやつ感覚で摂取したい方向けの製品や、口腔内で作用・吸収させたい素材の製品の開発に適しています",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/dosage-form/tablet/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・安全性の高い製品の開発、製造を提案",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "試作を行い、形状・風味など、お客様のご納得いただける製品づくりをお手伝いします",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "お見積り・試作の内容でご承認いただけましたら、ご契約とさせていただきます",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "「低コスト」＆「短納期」が弊社の強みです！受託製造（OEM・ODM）、PB商品の小ロット製造、原材料調達、短納期製造など、各種ご要望に対応します",
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/company/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "混合機は、少量～大容量の様々なサイズを導入・対応しております",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/btob/",
+    "pass": 1
+   },
+   {
+    "quote": "受託製造（OEM）、PB商品の小ロット製造、原材料調達、短納期製造など、各種ご要望に対応します",
+    "url": "https://corporate.urabe-taikando.co.jp/btob/",
+    "pass": 1
+   },
+   {
+    "quote": "テストマーケティングや新規事業立ち上げ等の理由で極力リスクを抑えて小ロットで製造をしたい場合など、お客様の事業戦略に合わせて商品開発のお手伝いをさせて頂きます",
+    "url": "https://corporate.urabe-taikando.co.jp/btob/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "サプリメント・栄養補助食品・健康食品のOEM （受託製造小ロットも大ロットも短納期)",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/dosage-form/tablet/",
+    "pass": 1
+   },
+   {
+    "quote": "自社オリジナルで商品を開発したいけど、人件費の問題や試作の時間が",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   },
+   {
+    "quote": "■医薬品の原料素材選びや商品の処方などのご提案及び試作",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   },
+   {
+    "quote": "OEM・PB（プライベートブランド）などをご検討でしたら、ぜひ一度、小ロットからでもお気軽にご相談ください",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから始める焼売OEM～ポイントや流れを徹底解説～",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "quote": "受託製造（OEM）、PB商品の小ロット製造、原材料調達、短納期製造など、各種ご要望に対応します",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "quote": "・原料から包装、出荷など一貫生産できる設備で「低コスト」・「短納期」で、小ロットから受注可能です",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "quote": "●健康食品やお茶などのOEM・PBなど、小ロットから対応しております",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "カリウムやマグネシウムを細胞内に運び、疲労物質である乳酸をエネルギーに変える手助けをするため、疲労回復にも効果的",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "ミツバチが樹木から集めた樹脂に、ミツロウや唾液などの自らの分泌物を混合して生成する物質",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "カリウムやマグネシウムを細胞内に運び、疲労物質である乳酸をエネルギーに変える手助けをするため、疲労回復にも効果的",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミツバチが樹木から集めた樹脂に、ミツロウや唾液などの自らの分泌物を混合して生成する物質",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "素錠に天然樹脂（シェラック）などの皮膜をコーティングしたり、糖衣加工をした錠剤です",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/dosage-form/tablet/",
+    "pass": 1
+   },
+   {
+    "quote": "混合加工・造粒加工・打錠加工・セラックコーティング・ハードカプセル・ソフトカプセル・ドリンク袋詰・瓶詰・樹脂ボトル詰・シュリンク包装など 包装全般",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "インドの伝統医療アーユルヴェーダで利用される、樹木の樹皮から抽出されるボスウェリア酸は抗炎症作用を持ち、関節痛に効果的です",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "インドの伝統医療アーユルヴェーダで利用される、樹木の樹皮から抽出されるボスウェリア酸は抗炎症作用を持ち、関節痛に効果的です",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "1971年NASAが、宇宙飛行士の安全を守るため、宇宙食の高度な衛生管理法として考案したのが始まり",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "主に根を乾燥させ、そのまま煮出して甘草湯にしたり、粉末を甘味料として使用する",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末原料を型に流し、上下からプレスし成型します",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "主に粉末や顆粒状の健康食品（サプリメント）原料を充填します",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末・顆粒・錠剤・カプセルなどを1回使用分に個包装いたします",
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "主に根を乾燥させ、そのまま煮出して甘草湯にしたり、粉末を甘味料として使用する",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "打錠とは、粉末等を圧縮成形したもので、不溶性原料に適しています",
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/dosage-form/tablet/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末と打錠：50kg",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "quote": "・剤形（打錠、顆粒、粉末、ハードカプセル、ソフトカプセル、ドリンク、ゼリー）",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご応募・ご質問は、メールまたは電話にて受け付けております",
+    "url": "https://corporate.urabe-taikando.co.jp/company/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "占部大観堂製薬へのお問い合わせは下記より承っております",
+    "url": "https://www.urabe-taikando.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "健康食品・サプリメントのOEM（受託製造）なら占部大観堂製薬株式会社 — 「自社でオリジナルでサプリメント開発したいけど、人件費の問題が…」「試作の時間が無い…」 「加工場などの設備の投資が難しい…」 そんな悩みを持つ企業様のために、弊社では健康食品、サプリメントの OEM・ODM（受託製造）を小ロットからご対応。",
+    "url": "https://corporate.urabe-taikando.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社 OEM・PBのご案内 | イプロスものづくり — 自社オリジナルで商品を開発したいけど、人件費の問題や試作の時間が ない、加工場などの設備投資が難しいお客様のためにPB・OEM商品を 小ロットからお作りしています。 原料素材選びやロット、価格など、どんなことでもお気軽にご相談 ください。",
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社｜OEM（受託製造）のご案内｜食品開発.jp — 機能性表示食品の製造も対応可能で、原料調達から包装・出荷まで一貫生産。 打錠、顆粒、粉末、ハード・ソフトカプセル、ドリンク、ゼリーなど多様な剤形に対応し、小ロット・短納期・低コストでの受注が可能です。",
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬の製品・サービス一覧｜イプロスものづくり — Jul 17, 2018 · 自社オリジナルで商品を開発したいけど、人件費の問題や試作の時間が ない、加工場などの設備投資が難しいお客様のためにPB・OEM商品を 小ロットからお作りしています。 原料素材選びやロット、価格など、どんなことでもお気軽にご相談 ください。",
+    "url": "https://mono.ipros.com/company/detail/2054835/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社案内｜占部大観堂製薬株式会社 — ホーム 会社案内 会社概要 会社案内 会社概要 ご挨拶 私どもは寛政二年（1790年）、前身である山名家が製薬業を創業して以来二百有余年の歴史をもつ、漢方の老舗でございます。",
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 占部大観堂製薬健康食品・サプリメントのOEM（受託製造）なら占部大観堂製薬株式会社占部大観堂製薬 - 漢方の老舗うらべのサプリメントが買える健康通販サ...占部大観堂製薬 - 百科事典 - ja.wikid.org健康食品の製造、受託製造、OEM 健康食品OEM・受託製造の占部大観堂製...福岡県発の有機JAS認証の機能性表示食品のOEMを手がける占部大観堂製... — 漢方の老舗うらべ 占部大観堂製薬（株）が100年優良企業表彰をいただきました。 占部大観堂製薬株式会社 （漢方の老舗うらべ） は、福岡県にて長年にわたり地域の健康づくりと医薬品業界の発展に寄与してきた功績が認められ、20 … 続きを読む 健康食品・サプリメントのOEM（受託製造）なら占部大観堂製薬株式会社にお任せください。 福岡のGMP工場で厳格な品質・衛生管理のもと信頼できる商品開発・製造を実施。 占部大観",
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "健康食品・サプリメントのOEM（受託製造）なら占部大観堂製薬株式会社 — 健康食品・サプリメントのOEM（受託製造）なら占部大観堂製薬株式会社にお任せください。 福岡のGMP工場で厳格な品質・衛生管理のもと信頼できる商品開発・製造を実施。",
+    "url": "https://corporate.urabe-taikando.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬 - 漢方の老舗うらべのサプリメントが買える健康通販サ... — 占部大観堂製薬株式会社とは？ 江戸時代より、230年以上の歴史がある漢方の老舗です。 私たちは漢方の老舗として、長年信頼している原料メーカーと、強いパートナーシップを築いています。",
+    "url": "https://www.urabe-taikando.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬 - 百科事典 - ja.wikid.org — 占部大観堂製薬株式会社（うらべたいかんどうせいやく、URABE-TAIKANDO.Co.LTD.）は、福岡県直方市に本社を置く健康食品・サプリメントの受託製造加工（OEM・PB）、および医薬品等の製造販売業者である。",
+    "url": "https://ja.wikid.org/占部大観堂製薬",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 占部大観堂製薬 — お問合せについて 占部大観堂製薬へのお問い合わせは下記より承っております。 下記フォームにご記入頂き、 [確認画面へ] ボタンを押してください。 法人の方でOEMやPBなどお問合せはこちらへ ＜本社公式ホームページが開きます＞ お客様情報をご記入 ...",
+    "url": "https://www.urabe-taikando.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 占部大観堂製薬 — お問合せについて 占部大観堂製薬へのお問い合わせは下記より承っております。 下記フォームにご記入頂き、 [確認画面へ] ボタンを押してください。 お客様情報をご記入ください ※お名前（必須項目） ※フリガナ（必須項目） ※メールアドレス（必須 ...",
+    "url": "https://www.urabe-taikando.co.jp/contact/confirm/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬のサプリメントOEMの強みや素材紹介お問い合わせ - 薬王堂商品に関するお問い合わせ - フラメル — 寛政二年（1790年）創業、江戸時代から漢方薬を提供してきた占部大観堂製薬。 そのサプリメントOEMメーカーとしての特長や機能性表示対応素材、生産体制などを紹介します。 こちらの窓口の対応は、平日9：00 - 17：00（土日・年末年始を除く）とさせていただきます。 お問い合わせ日から営業日3日（土日・年末年始を除く）経過しても、当方からの返事がない場合は、 お手数ですが、TEL： 019-621-5021 までご一報下さい。 商品に関するお問い合わせ 弊社からのご返信が必要な方は下記フォームよりお問い合わせください。 当ページ下部に よくあるご質問 がございますので、お問合せの前にご確認賜れますと幸いでございます。",
+    "url": "https://www.supp-rise.com/maker/urabe-taikando.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "尿酸ヘルケアHの口コミ・効果｜Tossy（とっしー） Jun 28, 2024 · 法人番号 7290801014064 届出者名 u01 占部大観堂製薬株式会社 届出者住所 福岡県直方市大字知古1761番地の74 商品名 尿酸ヘルケアH 食品の区分 加工食品 (サプリメント形状) 機能性関与成分名 ルテオリン 表示しようとする機能性 本品にはルテオリンが含まれます。",
+    "url": "https://note.com/xyz10423/n/n62ce9cdfe1c5",
+    "pass": 3
+   },
+   {
+    "quote": "私が「蜂の子サプリ」をネットで買って失敗した話。そして気づいた“後... Oct 25, 2025 · 【薬膳アドバイザー監修】占部大観堂製薬 蜂の子のめぐみ 蜂の子 サプリ はちのこ サプリメント 和漢素材 サンシュユ 国内製造（1ヶ月分） amzn.to 2,300 円 (2025年10月25日 13:27時点 詳しくはこちら) Amazon.co.jpで購入する",
+    "url": "https://note.com/kaimononavi/n/nfa94c3ec7b6c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "尿酸ヘルケアＨの口コミ・効果｜Tossy（とっしー）",
+    "url": "https://note.com/xyz10423/n/n62ce9cdfe1c5",
+    "pass": 3
+   },
+   {
+    "quote": "ルテオリンは、尿酸値が高め(5.5㎎/dL 超～7.0㎎/dL未満)な男性の尿酸値を下げる機能が報告されています。",
+    "url": "https://note.com/xyz10423/n/n62ce9cdfe1c5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "占部大観堂製薬株式会社【公式】 (@URABE_TAIKANDO1) / X 福岡県直方市に工場を持つ創業1790年“漢方の老舗” 占部大観堂製薬 (株)の公式アカウントです。 3人の社員が週替わりで更新🆙！ ご質問等はDMまでお願いいたします。 うらべの通販担当→@URABE_TAIKANDO インスタグラム→https://t.co/gvzedl3Os3",
+    "url": "https://x.com/URABE_TAIKANDO1",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社【公式】 on X: \"@j0eaCBfBKh85806 株式会社鳴... 過ごしやすい季節になりましたが、少し暑い日もありますね！ 直方の曇り空の下、今週も頑張りましょう😊！ 1 17 占部大観堂製薬株式会社【公式】 @URABE_TAIKANDO1 Show translation",
+    "url": "https://x.com/URABE_TAIKANDO1/status/2110184252352647494",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社【公式】 占部大観堂製薬株式会社【公式】 (@URABE_TAIKANDO1). 8 likes 61 views. 皆様こんにちは！ 本日の直方市は晴れです☀️ GWあけてすっかり暑くなってきました… 日差しが厳しい💦 日焼け止めは数時間おきにこまめに塗らないと効果がないそうです…",
+    "url": "https://x.com/URABE_TAIKANDO1/status/2053687523784933717",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社【公式】 URABE_TAIKANDO1 (占部大観堂製薬株式会社【公式】). 10 likes 1 replies. 皆様おはようございます！ 本日の直方市は晴れです⛅ 先日会食で素敵なご飯をいただきました♪ 「TABLE9TOKYO」というお店です🗼 ご飯ももちろんですが、空間もとってもおしゃれで贅沢な時間でした♪ 今日も一日頑張りましょう♪ ...",
+    "url": "https://x.com/URABE_TAIKANDO1/status/2112341928847298763",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社【公式】 on X: \"皆様おはようございます！ 本... 19 hours ago · 占部大観堂製薬株式会社【公式】 on X: \"皆様おはようございます！ 本日の直方市は快晴です☀️ 先日、大分で唐揚げを食べました♪ とり天のイメージが強いですが、唐揚げも有名なようです！！ 醤油ベースで味付けされた鶏肉に、衣も味付きでザクザクジューシー🤤 今日も一日頑張り ...",
+    "url": "https://x.com/URABE_TAIKANDO1/status/2127576002952130800",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "漢方の老舗うらべ - Facebook占部大観堂製薬株式会社 - Facebook占部大観堂製薬株式会社 通販部門 - Facebook漢方の老舗うらべ - #占部大観堂製薬 #漢方の老舗うらべ #薬膳 #薬膳...漢方の老舗うらべ - #占部大観堂製薬 #漢方の老舗うらべ #薬膳 #薬膳...占部大観堂製薬株式会社 通販部門 - Facebook漢方の老舗うらべ - #占部大観堂製薬 #漢方の老舗うらべ #薬膳 #薬膳... 漢方の老舗うらべ. 180 likes · 3 talking about this. 江戸時代から230年以上の歴史がございます。 「漢方の老舗うらべ」通販部門です。 占部大観堂は江戸時代から続く漢方の老舗で、優良100年企業を受賞いたしました。 ... 占部大観堂製薬株式会社 最近、嵐さんが出演されてる飛行機会社のCMで注目を集めている宮地嶽神社… さっき気づき",
+    "url": "https://www.facebook.com/kanpourabe/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社 - Facebook 占部大観堂製薬株式会社",
+    "url": "https://www.facebook.com/占部大観堂製薬株式会社-376950838997268/",
+    "pass": 3
+   },
+   {
+    "quote": "占部大観堂製薬株式会社 通販部門 - Facebook 最近、嵐さんが出演されてる飛行機会社のCMで注目を集めている宮地嶽神社… さっき気づきました！ 占部大観堂製薬に縁のある石碑が建っているところじゃないですか～ (笑) …",
+    "url": "https://www.facebook.com/people/占部大観堂製薬株式会社-通販部門/100067467790940/",
+    "pass": 3
+   },
+   {
+    "quote": "漢方の老舗うらべ - #占部大観堂製薬 #漢方の老舗うらべ #薬膳 #薬膳... May 5, 2025 · #占部大観堂製薬#漢方の老舗うらべ#薬膳#薬膳図鑑#とうもろこし#トウモロコシ#むくみ対策 村田龍二 1 漢方の老舗うらべ May 25 #占部大観堂製薬#漢方の老舗うらべ#薬膳#薬膳図鑑#田七人参#にんじんの王様#サポニン +3 村田龍二 1 ...",
+    "url": "https://www.facebook.com/kanpourabe/photos/占部大観堂製薬漢方の老舗うらべ薬膳薬膳図鑑あさり疲労緩和ストレス解消/1208458377637450/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corporate.urabe-taikando.co.jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/btob/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/ingredient/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/service/item/dosage-form/tablet/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/item_tablet.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/item_plastic-bottle.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/mark_gmp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/mark_hacpp2024.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/mark_organic-jas.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corporate.urabe-taikando.co.jp/company/products/img/item_urara.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000281140/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.urabe-taikando.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.urabe-taikando.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.urabe-taikando.co.jp/contact/confirm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/xyz10423/n/n62ce9cdfe1c5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kaimononavi/n/nfa94c3ec7b6c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/URABE_TAIKANDO1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/URABE_TAIKANDO1/status/2110184252352647494",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/URABE_TAIKANDO1/status/2053687523784933717",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/URABE_TAIKANDO1/status/2112341928847298763",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kanpourabe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/占部大観堂製薬株式会社-376950838997268/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/占部大観堂製薬株式会社-通販部門/100067467790940/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kanpourabe/photos/占部大観堂製薬漢方の老舗うらべ薬膳薬膳図鑑あさり疲労緩和ストレス解消/1208458377637450/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/URABE_TAIKANDO1/status/2127576002952130800",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "占部大観堂製薬 取扱製品 試作 小ロット",
+   "results": [
+    "https://corporate.urabe-taikando.co.jp/",
+    "https://mono.ipros.com/product/detail/2000281140/",
+    "https://shokuhin-oem.jp/maker/urabe-taikando/",
+    "https://mono.ipros.com/company/detail/2054835/category/",
+    "https://corporate.urabe-taikando.co.jp/btob/faq/",
+    "https://www.bizloop.jp/f180996/s1/",
+    "https://www.e-expo.net/materials/011056/0001/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "占部大観堂製薬 会社概要 事業内容",
+   "results": [
+    "https://corporate.urabe-taikando.co.jp/company/",
+    "https://www.urabe-taikando.co.jp/company/",
+    "https://corporate.urabe-taikando.co.jp/",
+    "https://www.urabe-taikando.co.jp/",
+    "https://ja.wikid.org/占部大観堂製薬",
+    "https://www.e-expo.net/materials/011056/0001/",
+    "https://foodoem.jp/company/urabe-taikan-dou-seiyaku/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "占部大観堂製薬 お問い合わせ メール",
+   "results": [
+    "https://www.urabe-taikando.co.jp/contact/",
+    "https://www.urabe-taikando.co.jp/contact/confirm/",
+    "https://corporate.urabe-taikando.co.jp/",
+    "https://www.supp-rise.com/maker/urabe-taikando.html",
+    "https://www.yakuodo.co.jp/contact/",
+    "https://flamel-jp.com/contact/",
+    "https://corporate.urabe-taikando.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 占部大観堂製薬",
+   "results": [
+    "https://note.com/mariurabe",
+    "https://note.com/mayado/all",
+    "https://note.com/xyz10423/n/n62ce9cdfe1c5",
+    "https://note.com/kaimononavi/n/nfa94c3ec7b6c",
+    "https://note.com/nohack_nohealth/n/n5a1cf2dc5f76",
+    "https://note.com/xyz10423/n/ndf188865e131",
+    "https://tales.note.com/noble_dog98/whqbk3y2m74ta"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 占部大観堂製薬",
+   "results": [
+    "https://x.com/URABE_TAIKANDO1",
+    "https://x.com/URABE_TAIKANDO1/status/2110184252352647494",
+    "https://x.com/URABE_TAIKANDO1/status/2053687523784933717",
+    "https://x.com/URABE_TAIKANDO1/status/2112341928847298763",
+    "https://x.com/URABE_TAIKANDO1/status/2110181931275182294",
+    "https://x.com/URABE_TAIKANDO1/status/2095364145927635395",
+    "https://x.com/URABE_TAIKANDO"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 占部大観堂製薬",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 占部大観堂製薬",
+   "results": [
+    "https://www.facebook.com/kanpourabe/",
+    "https://www.facebook.com/占部大観堂製薬株式会社-376950838997268/",
+    "https://www.facebook.com/people/占部大観堂製薬株式会社-通販部門/100067467790940/",
+    "https://www.facebook.com/kanpourabe/photos/占部大観堂製薬漢方の老舗うらべ薬膳薬膳図鑑あさり疲労緩和ストレス解消/1208458377637450/",
+    "https://www.facebook.com/kanpourabe/photos/占部大観堂製薬漢方の老舗うらべ薬膳薬膳図鑑バナナ-火照り解消-便秘解消/1186285109854777/",
+    "https://www.facebook.com/占部大観堂製薬株式会社-通販部門-266704340087013/",
+    "https://www.facebook.com/kanpourabe/photos/占部大観堂製薬漢方の老舗うらべ薬膳薬膳図鑑紹興酒-血行促進温活/1140932757723346/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "占部大観堂製薬 note 社長",
+   "results": [
+    "https://www.urabe-taikando.co.jp/company/",
+    "https://corporate.urabe-taikando.co.jp/company/",
+    "https://compalyze.co.jp/company/7290801014064",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://corporate.urabe-taikando.co.jp/",
+    "https://companydata.tsujigawa.com/company2/7290801014064/",
+    "https://www.urabe-taikando.co.jp/2026/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "占部大観堂製薬 X 投稿",
+   "results": [
+    "https://x.com/URABE_TAIKANDO1/status/2127576002952130800",
+    "https://www.urabe-taikando.co.jp/",
+    "https://corporate.urabe-taikando.co.jp/company/",
+    "https://www.instagram.com/urabetaikandou111/",
+    "https://x.com/URABE_TAIKANDO1/status/2095364145927635395",
+    "https://www.urabe-taikando.co.jp/category/voice/",
+    "https://www.instagram.com/kanpo.urabe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像6件／外部16頁・検索9回）"
+ }
+}

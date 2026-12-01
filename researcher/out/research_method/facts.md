@@ -513,22 +513,29 @@
 ## 有価証券報告書・決算資料から稼ぎ方を読み解く方法（read annual reports business model analysis）
 - 文脈：企業
 - 手順・やり方：
-  - 「松井証券のメリット・デメリットは？特徴や向いている使い方を解説証券会社を比較していると、松井証券が候補に挙がることがあります」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「ただし、比較記事だけでは「自分の使い方に合うかどうか」まで細かく判断しづらいこともあります」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「セグメント情報とは？見方・分析方法をわかりやすく解説「セグメント情報って何？」「決算書の売上や利益だけ見れば十分では？」「投資家がセグメントを気にするのはなぜ？」という疑問を持つ方は多いです」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「本記事では決算書分析の1つの勉強方法として、決算書分析に関する本を読むことをおすすめします」（https://kaikei-shop.net/contents108/）
-  - 「数多くの決算書を分析してきた先人たちの英知を1冊で得ることができるので、非常におすすめの方法です」（https://kaikei-shop.net/contents108/）
-  - 「楽天の経営企画室で決算分析について実践しながら学び、その後シリコンバレーにて起業する傍ら、note(webマガジン)にて決算が読めるようになるための方法を公開している著者の1冊」（https://kaikei-shop.net/contents108/）
-  - 「インターネット・ソフトウェア業界の分析に範囲は絞られていますが、業界ごとに独自の方程式や決算を読むコツを紹介しております」（https://kaikei-shop.net/contents108/）
-  - 「さらに、方程式とコツをもとに、具体的な企業を取り上げて、決算読解の実演も業界ごとに解説されております」（https://kaikei-shop.net/contents108/）
-  - 「最終章ではより実践的に、日常生活において会計センスを磨く方法がいくつか紹介されておりますので、ビジネスに関わるあらゆるビジネスパーソンに読んでほしい1冊となります」（https://kaikei-shop.net/contents108/）
-  - 「第2章 リアル経営分析の進め方」（https://kaikei-shop.net/contents108/）
-  - 「ただ、分析方法としては今でも十分使用できる内容となっておりますので、その点はご安心ください」（https://kaikei-shop.net/contents108/）
-  - 「PBRとは？意味・見方・使い方をわかりやすく解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「PBRとは？意味・見方・使い方をわかりやすく解説「PBRって何？」「1倍割れってどういう意味？」「低いと割安なの？」株を調べていると、PERと並んでよく目にするのがPBRという指標です」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「moomoo証券の使い方｜基本操作から米国株の探し方までわかりやすく解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「moomoo証券の使い方｜基本操作から米国株の探し方までわかりやすく解説「moomoo証券を始めたけど、画面の情報が多すぎて何を見ればいいかわからない…」という方は少なくないはずです」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「その経験から、特に力がついたと感じる3つの方法を紹介します」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「好きな商品をつくっている会社や、普段から利用しているサービスの会社など、興味を持てる企業から調べてみるのも一つの方法です」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「ぜひ自分にあったやり方を模索してみてください」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「3. ROE・ROIC・キャッシュフローを使って、会社の「稼ぐ効率」と「お金の使い方」を説明できる」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「PART 1 企業研究の手順（11項目）」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「・ 7ステップの全体像と所要時間（図2）」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「それが、有価証券報告書を使いこなすいちばんのコツです」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「松井証券でNISAを始める方法｜口座開設から積立設定まで解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「【日本株】有価証券報告書の読み方｜7つの重要項目とEDINET・TDnetの使い方 - 資産2,000万超の航海図｜端くれ投資家の奮闘記」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「EDINETとTDnetの違いと使い方｜どちらで、何が見られるか」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「この記事では、有価証券報告書・決算短信・半期報告書の違い、EDINETとTDnetの使い方、3分・10分・30分の読み方、有価証券報告書で見る7つの項目、数字を拾うときの計算式、チェックリスト10問まで、順番に解説します」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「この記事は、特定の銘柄を勧めるものではなく、一次情報を読むための、手順の整理です」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「Money Lifehack「適時開示情報をTDnetと通知サービスで確認する方法」：」（https://www.kensinhan.com/entry/2026/10/23/223812）
 - 突き合わせ・推定：
+  - 「4. 競合と同じ物差しで比べ、強み・課題・仮説を自分の言葉で書ける」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「・ 事実・解釈・仮説を分けてまとめる（図10）」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「会社自身の説明を読み、自分なりの仮説を持つ」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「その仮説を、説明会や面接、社員の話で確かめる」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「検証｜気合買い500万円」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「3 Vodafone estimates for the quarter ended 31 March 2015.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
   - 「生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください」（https://note.com/irshukatsu/n/nec2070d76e3c）
   - 「手順4：出力を一次資料で検証する」（https://note.com/irshukatsu/n/nec2070d76e3c）
   - 「添付した企業資料と照らして、①事実誤認がないか ②資料の記載と矛盾する箇所がないか、を指摘してください」（https://note.com/irshukatsu/n/nec2070d76e3c）
@@ -537,61 +544,54 @@
   - 「正しい使い方は、AIの分析を「仮説」として持ち、商談の中で確認する」（https://note.com/f_bby__shota/n/nee46643ea909）
   - 「AIの分析を仮説として持ち、自分の言葉で顧客に確認する」（https://note.com/f_bby__shota/n/nee46643ea909）
   - 「数百ページの有報の中から必要な情報を正確に拾い上げ、「どこに書いてあったか」を提示しながら答えてくれるため、重要な判断の場面でも回答の信頼性を自分で検証できます」（https://inuiwan.com/archives/3282）
-  - 「稼ぎ方から逆算して、求められる人物像を想像します」（https://note.com/company_jobhunt/n/nfee32d55b15c）
-  - 「日本市場でマルチエージェント集約は機能するか【論文検証】」（https://edinetdb.jp/blog/how-to-read-yuho）
-  - 「例えば、売上は伸びているのに利益が減少している場合、コスト管理に課題があるのではないか、といった仮説を立てることができます」（https://crexgroup.com/ja/data/column/data-ops/financial-report-analysis-points/）
-  - 「MD&Aは、企業の戦略が単なるお題目でなく、実際のお金の流れとして実行されているかを検証する、決定的な証拠となるのです」（https://kaikeishien.com/yukashoken-hokokusho-yomikata/）
-  - 「Read each note against last year's: a new policy, a new estimate or a re-sorted line can change a trend without anything changing in the business.」（https://mrchartist.com/learn/start/how-to-read-an-annual-report）
-  - 「accountants’ judgment, particularly where estimates and」（https://finxl.in/blogs/how-to-analyze-an-annual-report.html）
-  - 「cross-checked through revenue trends, margin movements,」（https://finxl.in/blogs/how-to-analyze-an-annual-report.html）
 - 一次情報の探し方：
-  - 「決算書の読み方がわかる本！おすすめランキング8選 – 会計ショップ」（https://kaikei-shop.net/contents108/）
-  - 「決算書の読み方の勉強をしようと考えたはいいけど、何からすればいいのだろう、、、」（https://kaikei-shop.net/contents108/）
-  - 「本記事では決算書分析の1つの勉強方法として、決算書分析に関する本を読むことをおすすめします」（https://kaikei-shop.net/contents108/）
-  - 「数多くの決算書を分析してきた先人たちの英知を1冊で得ることができるので、非常におすすめの方法です」（https://kaikei-shop.net/contents108/）
-  - 「１位. MBAより簡単で英語より大切な決算を読む習慣」（https://kaikei-shop.net/contents108/）
-  - 「３位. 決算説明会資料」（https://kaikei-shop.net/contents108/）
-  - 「４位. 有価証券報告書を使った決算書速読術」（https://kaikei-shop.net/contents108/）
-  - 「６位. 決算書を楽しもう！」（https://kaikei-shop.net/contents108/）
-  - 「第1章:決算が読めるようになると何が変わるのか?」（https://kaikei-shop.net/contents108/）
-  - 「第2章:ECビジネスの決算」（https://kaikei-shop.net/contents108/）
-  - 「第3章:FinTechビジネスの決算」（https://kaikei-shop.net/contents108/）
-  - 「第4章:広告ビジネスの決算」（https://kaikei-shop.net/contents108/）
-  - 「第5章:個人課金ビジネスの決算」（https://kaikei-shop.net/contents108/）
-  - 「第6章:携帯キャリアの決算」（https://kaikei-shop.net/contents108/）
-  - 「第7章:企業買収(M&A)と決算」（https://kaikei-shop.net/contents108/）
+  - 「ビジネスライターとして力をつけたい、企業や経済についてもっと深く理解できるようになりたいという方におすすめしたいのが、企業の有価証券報告書や決算書、中期経営計画などの開示資料を読むことです」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「会社勤めの方なら、自社の有価証券報告書を読んでみましょう」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「取引先や競合先の決算書を読んで、どの事業が伸びているのか、どんな分野に投資しようとしているのかを把握しておくと、商談の際にも一歩踏み込んだ話ができるかもしれません」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「僕は経済ライターとして企業を取材していますが、実際に有価証券報告書や決算説明資料などから記事の企画を立てることがよくあります」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「決算発表が近づくと、もう血眼ですw」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「そんなふうに祈るような気持ちで決算発表を待つこともあります」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「もし説明できないなら、あなたはまだ商社の決算を読めていません」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「そして、その状態で書いた志望動機は、どうしても採用ページの言葉をなぞったものになりがちです」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「採用ページを読むほど事業の幅広さに圧倒され、「いろいろやっている会社」という理解で止まってしまいます」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「各社の採用メッセージには、似た言葉が並びます」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「採用ページだけでは分からない5つのこと」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「採用ページは、学生に会社の魅力を伝えるための資料です」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「いちばん分厚い有価証券報告書から読み始めないこと」（https://note.com/apeirogon/n/n5906f5516044）
 - 失敗・落とし穴：
+  - 「ただ、ひとつ注意点があります」（https://note.com/shin863/n/n909c2ba898a1）
+  - 「メーカー向けの読み方をそのまま当てはめると、商社の本当の姿を見誤ります」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「⚠️ 10章 読むときの注意点」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「⚠️ 連結と単体、平均値、時点、会計の基準という注意点」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「PTS取引とは？夜間取引の仕組み・メリット・注意点を解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「株主優待クロス取引とは？仕組み・コスト・逆日歩・注意点を解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「15年超の投資歴（2020年から全記録を公開中）からの成功と失敗を、1本で見渡せます」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「AIの要約を使うときの注意｜原本で数字を確認する」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「便利ですが、数字の誤りや、読み落としがあり得ます」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「オルカンだけでいい？メリット・注意点をわかりやすく解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
   - 「オルカンだけでいい？メリット・注意点をわかりやすく解説「オルカンだけで十分なの？」「S&P500も買った方がいい？」「分散のために他の商品も必要？」という疑問を持っている方は多いはずです」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
   - 「また、投資家目線で見た場合に、キャッシュリッチ企業がなぜダメなのか？などについても書かれております」（https://kaikei-shop.net/contents108/）
   - 「注意点として、企業側が作成しているものなので、自社にとって不利なことは基本的には記載されておりません」（https://kaikei-shop.net/contents108/）
-  - 「注意点としては、発刊されたのが2010年度であり、掲載されている情報は当時のものとなっている点です」（https://kaikei-shop.net/contents108/）
-  - 「S&P500だけでいい？メリット・注意点をわかりやすく解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「S&P500だけでいい？メリット・注意点をわかりやすく解説「S&P500だけで十分なの？」「オルカンも買った方がいい？」「米国株だけで大丈夫？」という疑問を持っている方は多いはずです」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「会計をまったく知らない初心者から、株式投資のファンダメンタル分析を極めたい中上級者まで、目的別に厳選した22冊」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「一方で、SNSやYouTubeで流れる「○○銘柄が買い時」みたいな情報を鵜呑みにして、決算書も読まずに飛び乗ってしまう人も急増しています」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「⑩ 株を買うなら最低限知っておきたい ファンダメンタル投資の教科書 改訂版｜足立武志」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「個人投資家向けファンダメンタル分析本の決定版」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「⑪ 世界一やさしいファンダメンタル株投資バイブル｜日根野健（ひねけん）」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「Voicy人気パーソナリティ・ひねけん氏による、初心者向けファンダメンタル分析の決定版」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「⑩「ファンダメンタル投資の教科書」 → ⑫「3分速読からの10倍株の探し方」 → ⑭「バフェットの財務諸表を読む力」」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「10%以上なら優良、5%未満は注意」（https://note.com/tasuto11/n/nde45889dccb0）
 - 実例：
-  - 「第3章 生き残る会社と消え去る会社―実例に学ぶ分析枠組み編」（https://kaikei-shop.net/contents108/）
-  - 「第4章 生き残る会社の数字のつくり方―ケーススタディーで分析訓練編」（https://kaikei-shop.net/contents108/）
-  - 「ビジネス会計検定の解答速報の結果を踏まえ取るべき行動は？」（https://kaikei-shop.net/contents108/）
-  - 「最新の上場企業の事例を元に、決算書を「分析する視点」を学べるのがポイント」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「短期的な利益ばかり追う「PL思考」から、企業価値を最大化する「ファイナンス思考」への転換を、Amazon・リクルート・JTなどの事例を交えて解説しています」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「1冊を100%理解する必要はなく、複数冊を「7割理解」で次々に読んだ方が、結果的に立体的な理解に到達します」（https://note.com/tasuto11/n/nde45889dccb0）
-  - 「Mahindra & Mahindra's FY26 annual report as the example: its exact name, the year to 31 Mar 2026, the filing on NSE's archive (4 Jul 2026) and the unit, ₹ crore.」（https://mrchartist.com/learn/start/how-to-read-an-annual-report）
-  - 「特別利益・特別損失とは？純利益への影響と決算での見方を解説「今期は最終利益が大幅増益だったのに、本業はそれほど変わっていない」——決算を見ていて、こうしたケースに出会うことがあります」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「4-2.実例を見てみよう」（https://note.com/yoh2619/n/nab63a136eecc）
-  - 「実例：のれん注記（M&A関連）」（https://note.com/yoh2619/n/nab63a136eecc）
-  - 「顧客の意思決定を前に進める営業の考え方を、具体的な事例・実践手順・AIプロンプトとともに解説します」（https://note.com/f_bby__shota/n/nee46643ea909）
-  - 「AIの分析結果を、そのまま顧客に話すのは危険です」（https://note.com/f_bby__shota/n/nee46643ea909）
-  - 「近年の有報では、リスクの重要度(影響度・発生可能性)を会社が自己評価して明記しているケースも増えている」（https://note.com/irshukatsu/n/n426fc7c8c112）
-  - 「最後には、レーザーテックなど7社の事例が紹介され、実践的な速読スキルを身につける練習ができます」（https://note.com/bookreview_lab/n/n5ddefc10af59）
-  - 「著者の川口宏之さんは、難解に思える決算書を、実践的かつ効率的に読み解く方法を丁寧に解説しており、特に実例を交えた説明が非常にわかりやすいです」（https://note.com/bookreview_lab/n/n5ddefc10af59）
+  - 「5. 企業研究の結果を、自分の経験と結びついた志望動機に変換できる」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「PART 2 実践ケーススタディ：伊藤忠商事の企業研究を実演」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「：監査の結果について、監査人が意見を書いた報告書」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「前の年の決算短信に書かれていた予想と、実際の結果を比べてみると、会社の見通しの立て方が見えてきます」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「例えば、前期の売上高が1,000億円、今期が1,050億円なら、売上高成長率は+5.0%です」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「：企業の重要な出来事（合併や買収、役員の異動、株主総会の議決権行使結果など）が、起きたときに、提出されます」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「SEC Filings API Use Cases for Banks」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
+  - 「Explore SEC filings API use cases for banks, including credit risk, counterparty monitoring, M&A due diligence, filing alerts, and investment research.」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
+  - 「Financial Ratio Analysis: Types, Formulas & Examples」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
+  - 「Financial ratio analysis helps you evaluate a company's financial health. Understand different types, key formulas, calculations, and practical examples.」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
+  - 「Profit and Loss Statement: Meaning, Example & How to Read It」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
+  - 「Appendix A: Vodafone Group Plc 2015, a good example 25」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
+  - 「good reporting example.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
+  - 「and post-change business models in the year of change may be helpful in some cases.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
+  - 「together with illustrative examples of reporting favoured」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
 - 検索結果の抜粋：
   - 「How to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Beginner Investor GuideMaster the Art of Reading Annual Reports - InvestopediaHow to Read a Company's Annual Report (10-K) as an Investor — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the busi」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
   - 「How to Read Financial Statements: A Beginner’s GuideAnnual report - WikipediaMcDonald’s Business Model (2026) | How McDonald’s Makes Money2025 ANNUAL REPORT - Marriott InternationalOur Annual Reports | Diageo — A balance sheetconveys the “book value” of a company. It allows you to see what resources it has available and how they were financed as of a specific date. It shows its assets, liabilities」（https://online.hbs.edu/blog/post/how-to-read-financial-statements）
@@ -611,6 +611,9 @@
 ## 1人あたり売上・労働生産性で会社の能力を比べる方法（revenue per employee benchmark analysis）
 - 文脈：能力
 - 手順・やり方：
+  - 「Quality assurance (QA) is a proactive set of processes that prevents defects by standardizing operations. Learn QA methods, metrics, and how equipment reliability connects to product quality.」（https://tractian.com/en/glossary/revenue-per-employee）
+  - 「Range is the span of values a sensor or instrument can measure or operate within. Learn measurement range, operating range, resolution trade-offs, and how to select the right sensor range.」（https://tractian.com/en/glossary/revenue-per-employee）
+  - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「「付加価値生産性」（１人当たり付加価値額）を高めるための方策は、「設備集約型企業」であるか「知識集約型企業」であるかによって着眼点が異なります」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「設備集約型企業は省力化投資で付加価値生産性を高めることを考えます」（https://note.com/tama_salon/n/nffe68cf5979c）
@@ -623,9 +626,6 @@
   - 「Process reliability is the probability that a production process performs its intended function consistently without interruption. Learn key metrics, improvement methods, and how it differs from asset reliability.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「平均付加価値率は、業種によって大きく異なり、付加価値率は必ずしも企業の収益性と比例しませんが、付加価値率を高めることは収益性を向上させる方法の一つになります」（https://note.com/yajirushi_works/n/nacbfd931b027）
   - 「付加価値の計算方法」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「便宜的な方法」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「給与や賞与が定期的に上昇し、付加価値とは関係なく決まる年功型給与・賞与は、企業の成長に大きな障害となっています」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「〇企業内講師｜伴走型セミナー」（https://note.com/yajirushi_works/n/nacbfd931b027）
 - 突き合わせ・推定：
   - 「経営効率を飛躍的に向上させる一人当たり売上高を向上させるには、ヒト×テクノロジー×経営戦略の掛け算の上に成り立つということになると思います」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「その為に必要なものが、ヒト×テクノロジー×経営戦略の掛け算であると、ディ・ポップスグループは考えます」（https://d-pops-group.co.jp/column/revenue-per-employee/）
@@ -665,6 +665,7 @@
   - 「登山でもビジネスでも、重要なのは失敗しないことではなく、失敗から何を学び、それを次にどう活かすかです」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「経験を振り返り、失敗の原因を言語化し、次の行動を変えて初めて、その経験は「学び」に変わるのです」（https://d-pops-group.co.jp/column/revenue-per-employee/）
 - 実例：
+  - 「Give your people a confidential way to raise concerns anonymously, with tools to manage cases through to resolution.」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
   - 「Common Size Analysis: Formulas, Examples and How to Read Results」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「この計算結果が大きいほど、設備投資の効率が良いことを意味します」（https://note.com/tama_salon/n/nffe68cf5979c）
   - 「「仕入れて売る！」という卸小売業では売上原価が外部購入価値なので、付加価値額は売上総利益と近い数字になり、結果として、付加価値率は売上総利益率（粗利益率）と近い数字となります」（https://note.com/tama_salon/n/nffe68cf5979c）
@@ -679,7 +680,6 @@
   - 「For example, if a company generates $1 million in total revenue during 2022 and has 100 full-time people, the」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
   - 「For example:」（https://www.hibob.com/financial-metrics/revenue-per-employee/）
   - 「Worked Example」（https://www.hrbench.com/resource/learn/revenue-per-employee）
-  - 「When RPE is falling, two root causes explain most cases. Headcount grew faster than revenue, meaning the organization hired ahead of actual demand. Or revenue declined while headcount held steady, meaning a retention or hiring freeze decision is already overdue. Each cause calls for a different response.」（https://www.hrbench.com/resource/learn/revenue-per-employee）
 
 ## OSINT（公開情報調査）の手法（OSINT open source intelligence business research）
 - 文脈：探し方
@@ -9643,75 +9643,85 @@
 ## 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）（statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook）
 - 文脈：推定
 - 手順・やり方：
-  - 「performed in a second step.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Producers use revision studies to identify particul ar methods that could be improved or」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「because of the introduction of new methodologies, concepts, classifications, etc.;」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「This general policy will also describe reasons for data revisions, how to manage scheduled」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「acts, new definitions, adoption of new sources, new methods of estimation, innovation, etc), they」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「simultaneously in a single revision (current revision policy). This method tries to avoid unsettling」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「accounts. A consistent and coherent framework for a ll statistics, which produces data always in」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「methodological improvements. This should be conside red as good practice as it avoids revisions」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「on the total revisions of the time series and infor m the users. However, a change in the method」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「elements: the pre-announcing strategy, how to commu nicate in advance information on causes」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「methodological change is of major relevance for a c ountry, leading to more accurate figures, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「country could introduce the methodological change a s soon as possible provided that the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「announced and synchronised. Methodological revisions, which foster accuracy of important」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「coordinated. Methodological revisions, which foster accuracy of important indicators mentioned」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「between different domains. Methodological revisions at a country level, which foster accuracy of」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
+  - 「System (ESS) is an essential step towards a better harmonisation and comparability of infra -annual」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「implementation issues in a friendly and easy to read framework, thereby addressing both experts and non -」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「experts in seasonal adjustment. They meet the requirement of principle 7 (Sound Methodology) of the」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「documentation of all seasonal adjustment steps and the dissemination of seasonal adjustment practices by」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「better describes the different steps in seasonal adjustment. Finally the spe cification of alternatives has」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Methodology, Corporate statistical and IT services National accounts, prices and key indicators」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「1.6. Quality framework for seasonal adjustment .............................................................................. 13」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「3.1. Choice of seasonal adjustment method ...................................................................................... 26」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「The guidelines provide a consistent framework for seasonal adjustment, taking advantage of similarities」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「others, the framework for seasonal adjustment remains the same: only the level of detail in the ana lysis」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「(B) The acceptable alternative should be used as an intermediate step towards the achievement of」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「11. The recommended seasonal adjustment methods are parametric methods based on signal」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「extraction like Seats (Gomez and Maravall, 1996) and semi -parametric methods based on a set」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「policies, when and on the basis of which methods to perform seasonal adjustment, the need for」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「including at least when and on the base of which methods to perform seasonal adju stment, the need」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
 - 突き合わせ・推定：
-  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Estimates that are not subject to revision could wr ongly be considered more accurate and」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• If estimates are affected by sampling or non sampli ng errors, revision analysis can not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「definitively demonstrate the accuracy of initial estimates.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「process (e.g. estimated values for missing response s are replaced by reported figures). Normally,」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Hence, missing values have to be estimated. Since t he estimated values normally do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「assess the new time series. The documentation shall detail the reasons for the revisions, estimate」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「estimated it is important to include information of these methods changes as it has direct impact」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「impact of revisions on their estimates and models ( e.g. business cycle analysis and forecasts).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「between the first release (a flash estimate) and th e second release (a first estimate). This」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「quality of provisional estimates or flash estimates has to be assessed」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「values are estimated. Since it is generally the case that the estimated values do not correspond precisely to」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「⎯ Estimates that are not subject to revision could wrongly be cons idered more accurate and reliable」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「⎯ If estimates are affected by sampling or non-samp ling errors, revision analysis cannot definitively」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「demonstrate the accuracy of initial estimates.」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
+  - 「calendar effects can be properly explained, identified and estimated. Where none of these effects」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「can be identified and estimated, unadjusted and calendar/seasonally adjusted series are identical.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「5. The use of regARIMA models is recommended to estimate and remove outliers before」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Most seasonal adjustment methods and software estimate the seasonal component using linear procedures」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「adjustment should include good estimates of the calendar effects, as these also will improve forecasts of」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「the unadjusted data and lead to more stable estimates of the seasonal component.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「seasonal part of the effect. This partial effect can be estimated by centring the calendar regressor, i.e.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「available, if it does, it is an indication that the method’s estimates are not reliable.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「 Proportional working day adjustment - in this case, the effects of working days are estimated by」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「 Regression-based adjustment - in this case, the effect of the calendar is estimated in a regression」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「framework. Within the regression approach, the effect can be estimated by using a correction for the」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「national and religious holiday effects, check of plausibility of effects (sign and size of estimated」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「be estimated in two different ways: either directly by estimating the calendar effects using the quarterly」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「daily. In monthly or quarterly time series calendar day influences can only be estimated.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
 - 一次情報の探し方：
-  - 「inflow of new data extracted from primary sources w ith vintages identification procedures. It」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「databases usually cover only subsets of variables available in primary sources (key indicators), on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「(http://www.oecd.org/dataoecd/44/37/40309451.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「http://www.statistics.gov.uk/about/national_statistics/cop/downloads/revisions.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「new data extracted from primary sources with vintages identification procedures. It assures convenient」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「usually cover only subsets of variables available in primary sources (key indicators), on the base of lists」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「(http://www.oecd.org/dataoecd/44/39/40309491.pdf).」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「(http://www.oecd.org/dataoecd/44/37/40309451.pdf).」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「http://www.statistics.gov.uk/about/national_statistics/cop/dow nloads/revisions.pdf」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「ESS Code of Practice; http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/EN.pdf」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「PDF ISBN 978-92-76-09154-7 ISSN 2363-197X doi: 10.2785/666412 KS-GQ-19-006-EN-N」（https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf）
+  - 「344 予算．決算」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「350 統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「351 日本の統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「352 アジアの統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「353 ヨーロッパの統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「354 アフリカの統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「355 北アメリカの統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「357 オセアニア．両極地方の統計」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「358 人口統計．国勢調査」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「417 確率論．数理統計学」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"1883(明治16)年7月2日から1952(昭和27)年4月30日までの官報を収録しています」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「目次: 図書館(名簿、統計、特別コレクション、レファレンス事例・パスファインダー)、図書館情報学(書誌・索引、分類・件名、図書館関係用語・情報)」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"(meta name="description"); 内容: EU（欧州連合）-統計、海外に関する統計、国際連合-主要統計、人口に関する統計ほか」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"J-GLOBAL 科学技術総合リンクセンターは、国立研究開発法人科学技術振興機構（JST）が運営する、無料で研究者、文献、特許などの科学技術・医学薬学等の二次情報を閲覧できる検索サービスです」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「検索結果からJST内外の良質な一次情報等へ案内します」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
 - 失敗・落とし穴：
-  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「communication of the mistake should be frank and th e revised data should be published at the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「I found mistake(s) in the text」（https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-21-021）
-  - 「important errors. When significant mistakes occur, the communication of the mistake should」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems in the」（https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF）
-  - 「bias in price indexes is entirely based on economic theory.」（https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf）
+  - 「components in order to avoid a distorted or biased estimation of them. However, outliers should remain」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「 Bias in the seasonally adjusted data, especially where calendar and other non -linear effects are」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「I found mistake(s) in the text」（https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001）
+  - 「最新のものとは異なる場合がありますのでご注意ください」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「【検索のご注意】 会場での検索の際は，ギャラリー，ギャルリー等の文字は省略してください」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"日本製薬団体連合会安全対策情報部会に参加している製薬企業が製造販売または輸入している医療用医薬品の、注意事項等情報改訂に関する情報（改訂内容及び参考文献等）です」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「一般用医薬品や要指導医薬品の販売名などから、添付文書（使用上の注意）などを検索できます」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「医療用医薬品の販売名や成分名などから、添付文書（使用上の注意）や患者向医薬品ガイド、インタビューフォーム、リスク管理計画などを検索できます」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「医療機器の販売名や一般的名称などから、添付文書（使用上の注意）などを検索できます」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「副作用、服用量、特別な注意事項などが含まれます」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"We work to provide platforms for engaging and balanced discourse. Our editorial voice is unbiased and to the point, representing the voice of the nation. We're the country's trusted guide to what matters most."(About us->[USA TODAY])」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「ペットフードとして、ペットフード関係法令、各種申請・届出・報告手続き、Ｑ＆Ａ・注意喚起等、ほかを掲載」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"消費者保護、安全の確保、消費者啓発を目的として、消費者行政に関する施策や、消費者問題に関する注意喚起等の情報を発信しています」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"Articles, interviews and data trends that provide an unbiased understanding of public opinion and human behavior to leaders and those who advise them."(meta name="description")」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
+  - 「"不完全で誤りも含んでいるだろうことを承知のうえで、まず国公立大学の個人文庫一覧として閲覧できる本ページを手始めに、これからも引き続き私立大学そのほかの文庫情報を加えたりしながら、どこまでアップデートできるだろうか、というのがとりあえずのご挨拶」（https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.）
 - 実例：
-  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「and "practice to be avoided", following the success ful example of the ESS guidelines on seasonal」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「for users. More details, practical examples and ref erences are included in the ESS handbook on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「in line with relevant improvements in the productio n process. This could be the case when」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Some examples are the adoption of a new classificat ion or changes in international」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「In case of an update of the weights of an index series, the new index using updated weights is」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「be removed whenever necessary. In this case, the re ason for the removal should be posted. When」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「example, the magnitude of the correction could be c ompared to the magnitude of expected」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「In the case of significant errors detected with del ay (referring to past or sometimes even far past」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「relevant figures, released as soon as possible with a pre-announcement. In the case of past errors」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「possible. In case of significant errors affecting past data a decision is taken based upon the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「should be mentioned. A draft example of a harmonised template is presented in annex.」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「similar economic conditions – for example for compa rable phases of business cycle, seasonal and」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「• Finally, it is possible to focus on the diagonals l ooking for example to the differences」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
+  - 「alternative A. It could also be seen as th e target for a limited number of cases when specific data」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「adjustment can generate misleading results, for example over -smoothing or residual seasonality,」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Movements due to exceptionally strong or weak seasonal influences, for example extreme weather」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「random disruptions and unusual movem ents with real -world interpretations, for example strikes or large」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「“news” in the time series, for example turning points in the trend, the business cycle or the irregular」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「comparability at ESS level. For example, in National Accounts a domain spec ific seasonal adjustment」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「example for base statistics and derived ones, in order to assess the degree of com parability between them;」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「process. This could be the case when changes could enhance accuracy and/or reduce the statistical burden」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「cases should be combined as far as possible.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Relevance is measurable qualitatively through consultation with users, for example the perc eption of」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「software choice. For example, if they are not embedded in the seasonal adjustment software, they should」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Timeliness and punctuality are measurable quantitatively relative to publication timetables. For example,」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「,in the case of mass production of seasonally adjusted time series, run -times of processes may limit the」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「systems, for example in the case of concurrent adjustment where settings are reviewed annually by」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
+  - 「Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.」（https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf）
 
 ## 検索の記録の書き方（検索先・検索式・絞り込み・件数・表示上限での打ち切り・灰色文献）と再現できる検索（search reporting PRISMA-S literature search documentation grey literature result limits reproducible search）
 - 文脈：裏取り
@@ -10244,22 +10254,27 @@
 ## 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）（diagnosing empty search results retrieval vs extraction failure data journalism data diary）
 - 文脈：手法
 - 手順・やり方：
-  - 「2026年最新のおすすめ拡張機能10選と料金、仕事を効率化する使い方を解説します」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「Claude Codeの使い方｜始め方からつまずき対処・料金の選び方まで」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「Claude Codeの使い方を初心者向けに解説」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「Windsurf IDEの使い方｜Cursorとの違いと日本語設定のポイント」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「RAG導入でよくある失敗7選｜社内文書検索AIが答えられない原因と改善方法｜AIよろず室」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「RAG導入でよくある失敗7選｜社内文書検索AIが答えられない原因と改善方法」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「※RAG製品の検索方法、分割方法、権限、同期、評価機能は異なり、仕様も変わります」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「本記事は特定製品の障害対応手順ではなく、中小企業が原因を整理するための一般的な実務手順です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「AIよろず室では、この順序で調べる方法を「RAG故障診断・5層」と呼んでいます」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「この記事では、RAG導入で起きやすい7つの失敗、原因の切り分け方、コピペできる失敗記録と再試験の方法を解説します」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「この場合は、回答指示、渡す文脈の量、モデル、出力形式、人の確認方法を見直します」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「例えば「領収書を紛失した場合の申請方法」を社員が質問しても、規程には通常時の提出方法しか書かれていないことがあります」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「AIへ登録する文書の選び方は、RAG導入判断記事からつながる文書整理手順で確認できます」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「製品ごとに確認方法は異なりますが、検索結果だけを観察できるなら、原因を切り分けやすくなります」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
+  - 「RAGは、生成AIが回答を作る前に社内文書などを検索し、見つけた情報を基に回答する方法です」（https://www.kotora.jp/c/221706/）
+  - 「本記事では、RAGの基本的な仕組み、ほかの生成AI活用方法との違い、社内活用の進め方を解説します」（https://www.kotora.jp/c/221706/）
+  - 「社内規程、手順書、商品資料、技術文書、議事録など、組織内で保有する情報を回答に活用できる点が特徴です」（https://www.kotora.jp/c/221706/）
+  - 「RAGという考え方は2020年に提案され、その後、最新情報や専門性の高い情報を扱うための方法として広く利用されるようになりました」（https://www.kotora.jp/c/221706/）
+  - 「たとえば「出張申請はいつまでに提出する必要がありますか」と質問された場合、RAGは社内規程や申請手順書から該当部分を探します」（https://www.kotora.jp/c/221706/）
+  - 「たとえば、申請手順、提出期限、必要な添付書類が別々の文書にある場合でも、RAGはそれぞれの内容を参照しながら、必要な手順を順番に説明できます」（https://www.kotora.jp/c/221706/）
+  - 「RAGの品質はAIの性能だけでなく、参照する文書の品質と管理方法に大きく左右されます」（https://www.kotora.jp/c/221706/）
+  - 「規程であれば条項単位、手順書であれば作業単位、仕様書であれば機能や条件ごとに分ける方法が考えられます」（https://www.kotora.jp/c/221706/）
+  - 「分割した箇所の前後を一部重ねることで、文脈が途切れにくくする方法もあります」（https://www.kotora.jp/c/221706/）
+  - 「RAGでは、文章を数値の並びに変換し、意味の近さを比較する検索方法がよく使われます」（https://www.kotora.jp/c/221706/）
+  - 「たとえば、質問に「休暇の申請方法」と書かれていて、文書側に「休業日の届出手順」と書かれている場合でも、意味が近いと判断されれば関連文書として見つかる可能性があります」（https://www.kotora.jp/c/221706/）
+  - 「そのため、質問の種類に応じて別の検索方法と組み合わせることが有効です」（https://www.kotora.jp/c/221706/）
+  - 「キーワード検索は、質問に含まれる単語と同じ単語を含む文書を探す方法です」（https://www.kotora.jp/c/221706/）
+  - 「意味検索は、文章全体の内容が近い文書を探す方法です」（https://www.kotora.jp/c/221706/）
+  - 「キーワード検索と意味検索を組み合わせる方法は、ハイブリッド検索と呼ばれます」（https://www.kotora.jp/c/221706/）
 - 突き合わせ・推定：
+  - 「また、出典に古い文書が含まれていないか、改定版と矛盾していないかも確認しなければなりません」（https://www.kotora.jp/c/221706/）
+  - 「技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します」（https://www.kotora.jp/c/221706/）
+  - 「RAGは登録された文書を基に回答するため、古い規程、重複した資料、内容が矛盾する文書が残っていると、誤った回答につながる可能性があります」（https://www.kotora.jp/c/221706/）
+  - 「まずは対象部門や対象業務を絞り、小さな範囲で検証することが有効です」（https://www.kotora.jp/c/221706/）
+  - 「検証では、回答の自然さだけで評価するのではなく、正しい文書を検索できたか、回答に根拠があるか、誤った案内をしていないかを分けて確認することが重要です」（https://www.kotora.jp/c/221706/）
   - 「本記事では具体的な使い方・料金プラン・つまずきやすいポイントと対処法を実際に検証した視点でまとめました」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
   - 「ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
   - 「前回までの検証で、少し困った状態になっていました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
@@ -10270,12 +10285,14 @@
   - 「検索結果、出典表示、回答後の検証、人の承認を組み合わせます」（https://note.com/ai__worker/n/n139e4f11e738）
   - 「回答範囲、根拠表示、答えがない場合、矛盾時の処理に絞ります」（https://note.com/ai__worker/n/n139e4f11e738）
   - 「検索だけで解決しようとせず、計算や照合は専用の処理へ任せるほうが安定することがあります」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「古い文書と新しい文書が矛盾する場合は、更新日を優先する」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
-  - 「というモデルは、「質問とチャンクを1個ずつ突き合わせて、これは本当に関係あるか？」を丁寧に採点するのが得意」（https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f）
-  - 「まず5〜8件に増やして回答の変化を見るのが手早い検証です」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「その RAG、社内規程に「忠実」に答えていますか？ ― 回答を遅くする後追い検証に頼らず、構造で正す」（https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/）
-  - 「重い検証ステップを足すのではなく、そもそも出典からはみ出せない構造に組み替えた」（https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/）
 - 一次情報の探し方：
+  - 「プリンシパルエンジニア/企業の採用活動を自動化・効率化するIT企業/年収：1600万円～/東京都」（https://www.kotora.jp/c/221706/）
+  - 「簡単無料登録で、各業界を熟知したキャリアコンサルタントが非公開求人など多数のハイクラス求人からあなたの最新のポジションを紹介します」（https://www.kotora.jp/c/221706/）
+  - 「人事部門では、採用、育成、評価、労務、社内コミュニケーションなど、幅広い業務を限られた人数で担うケースが少なくありません」（https://www.kotora.jp/c/221706/）
+  - 「キャリア相談（無料）を受ける、経験にマッチした求人案件を受信する」（https://www.kotora.jp/c/221706/）
+  - 「求人企業とコトラのコンサルタントによるインタビュー記事を読む」（https://www.kotora.jp/c/221706/）
+  - 「専門コンサルタントが、開発・ファンド・売買等の非公開求人をご案内します」（https://www.kotora.jp/c/221706/）
+  - 「プロフェッショナルのための求人情報/業界情報を配信」（https://www.kotora.jp/c/221706/）
   - 「ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
   - 「人間がPDFを見れば、迷うような質問ではありません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
   - 「最初に就業規則を読ませたときは、PDFに書いてある始業時刻すらまともに答えてくれませんでした」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
@@ -10284,14 +10301,9 @@
   - 「PDFの見た目では隣にある表や注記が、抽出後のテキストでは離れていることもあります」（https://note.com/ai__worker/n/n139e4f11e738）
   - 「PDFの表、注記、画像が正しく抽出されている」（https://note.com/ai__worker/n/n139e4f11e738）
   - 「：古い文書、重複、表、PDF、権限、版数は整理されているか」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
-  - 「PDFや規程文書では、ページ番号・章番号をメタデータ化する」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
-  - 「一次情報から言えるのは、RAG評価と運用の実務化が急速に進んでいるということです」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
-  - 「一方で、これらの一次情報が示しているのは「すべてのRAGを高度化せよ」という話ではありません」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
-  - 「（例：PDF100ページ → 500文字ずつのブロックに切り分け）」（https://note.com/rally_ai/n/n91367ab099aa）
-  - 「PDFから抽出したテキストには、ゴミが混じっていることが多い」（https://note.com/rally_ai/n/n91367ab099aa）
-  - 「PDFからのテキスト抽出には、精度の高いライブラリ（pymupdf、pdfplumber）を使う」（https://note.com/rally_ai/n/n91367ab099aa）
-  - 「XR-200_manual.pdf」（https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f）
 - 失敗・落とし穴：
+  - 「一方で、正解となる文書が存在しない課題、正確な計算や厳密な判定が必要な課題、最終的な意思決定を任せる課題には注意が必要です」（https://www.kotora.jp/c/221706/）
+  - 「RAG導入で失敗しないための注意点と進め方」（https://www.kotora.jp/c/221706/）
   - 「プロンプトのコツ・無料プランの制限（50クレジット/日・商用不可）・Proプラン料金比較・よくある失敗まで、実際に試してわかったことをまとめた」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
   - 「すると、失敗したケースでは肝心の第11条第2項がSourceに入っていません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
   - 「この一連の処理の中で、どこが失敗しているのかを切り分けないと、本当の原因にはなかなかたどり着けません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
@@ -10305,24 +10317,22 @@
   - 「そのため、回答が間違っていても、失敗地点は一つではありません」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
   - 「回答内容が正しくても、見せてはいけない情報を返したら失敗です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
   - 「一度の精度テストではなく、改定・失敗・製品変更後に再試験する仕組みが必要です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「RAG導入でよくある失敗7選」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「失敗1：答えが文書にないのに、AIへ答えさせる」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
 - 実例：
-  - 「結果から言うと、原因の一つは意外なところにありました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「そして、その機能をOFFにすると検索結果が安定しました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「すると、失敗したケースでは肝心の第11条第2項がSourceに入っていません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「そこでTop Kを増やしてみましたが、それでも正解が入らないケースがありました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「ただ、今回のケースでは逆効果になっていました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「ChromaDBを直接検索したときに正解チャンクが3位だった結果ともつながります」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「それなのに必要以上にThinkingさせると、今回の環境では30秒前後考えた末に、最終回答まで到達しないケースがありました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「それぞれを切り分けて設定を変えた結果、同じ質問を3回繰り返したテストでは、3回とも正しい最終回答まで返るようになりました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「今回確認できたのは、この就業規則と同じ質問を使った範囲での結果です」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「検索結果として取得された文書名と該当箇所を確認します」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「例えば「領収書を紛失した場合の申請方法」を社員が質問しても、規程には通常時の提出方法しか書かれていないことがあります」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「失敗3：正しい文書があるのに、検索結果へ出ない」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「検索結果には正しい条件と例外が含まれているのに、回答で一部が抜ける場合です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「Amazon Bedrock Knowledge Basesの公式資料では、関連する文書断片を返す処理と、検索結果から自然文を生成する処理を分けて利用できることが説明されています［3］」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「製品ごとに確認方法は異なりますが、検索結果だけを観察できるなら、原因を切り分けやすくなります」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
+  - 「生成AIを社内で活用する際、「就業規程の該当箇所を教えてほしい」「過去の提案資料から似た事例を探したい」といった質問に、根拠を示しながら答えられる仕組みが求められます」（https://www.kotora.jp/c/221706/）
+  - 「検索結果から、質問への回答に役立ちそうな文章の一部を取り出します」（https://www.kotora.jp/c/221706/）
+  - 「検索結果に不要な情報が多すぎると、AIが重要な記載を見落とすことがあります」（https://www.kotora.jp/c/221706/）
+  - 「生成AIは、質問と検索結果を受け取り、自然な文章として回答を作成します」（https://www.kotora.jp/c/221706/）
+  - 「ただし、生成AIは検索結果を誤って解釈したり、資料にない情報を補ってしまったりする可能性があります」（https://www.kotora.jp/c/221706/）
+  - 「両方の検索結果を統合し、より関連度の高い文書を選びます」（https://www.kotora.jp/c/221706/）
+  - 「たとえば、特定の製品型番を指定した質問ではキーワード検索を重視し、利用方法やトラブルの相談では意味検索の結果も活用するといった設計ができます」（https://www.kotora.jp/c/221706/）
+  - 「実際の質問を使って、どの方法で必要な文書を見つけられているかを確認し、結果の順位付けや文書の分け方を調整する必要があります」（https://www.kotora.jp/c/221706/）
+  - 「利用者は検索結果を開き、自分で必要な情報を読み取ります」（https://www.kotora.jp/c/221706/）
+  - 「RAGは、検索結果を基に生成AIが回答をまとめます」（https://www.kotora.jp/c/221706/）
+  - 「検索結果を読み込んで答えを組み立てる作業を減らせるため、情報収集にかかる時間の短縮が期待できます」（https://www.kotora.jp/c/221706/）
+  - 「また、誤った回答が発生した場合も、検索結果に問題があったのか、文書内容が古かったのか、AIの解釈に問題があったのかを切り分けやすくなります」（https://www.kotora.jp/c/221706/）
+  - 「技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します」（https://www.kotora.jp/c/221706/）
+  - 「検索結果に旧版と新版が混在すれば、生成AIが古い情報を参照するおそれがあります」（https://www.kotora.jp/c/221706/）
+  - 「文書ごとに作成日、更新日、版数、管理部門、公開範囲などの情報を付与すると、検索結果の制御や運用管理に役立ちます」（https://www.kotora.jp/c/221706/）
 
 ## 法人番号を主キーにした名寄せの実務（検査用の数字・個人事業主と外資の欠け・社名変更と移転の追い方・gBizINFO との突き合わせ）（corporate number master key entity resolution Japan check digit gBizINFO）
 - 文脈：手法
@@ -11560,54 +11570,61 @@
 ## 売上の推定の下限と上限の型（人件費からの下限・数量×単価の上振れ・上場同業比の上限）を日本の中小企業で使う実務（人件費率の業種の表・中小企業実態基本調査）（private company revenue estimate lower bound payroll upper bound proxy Japan SME labor cost ratio）
 - 文脈：推定
 - 手順・やり方：
-  - 「権利行使可能なタイミングにより分類される、いつでも行使可能なアメリカン型、満期のみのヨーロピアン型、複数指定日のバミューダン型」（https://otemachiprep.com/glossary/）
-  - 「アモチゼーティング・スワップ（元本減少型スワップ）」（https://otemachiprep.com/glossary/）
-  - 「想定元本がローンの返済スケジュールに合わせて逓減していく金利スワップで、アモチ型ローンの金利ヘッジに用いられる」（https://otemachiprep.com/glossary/）
-  - 「アーンアウトの測定指標を売上かEBITDAか選び、算定方法や独立会計士による紛争解決条項をあらかじめ設計する実務」（https://otemachiprep.com/glossary/）
-  - 「寄付・引け等で注文を集めて一斉に約定させる板寄せ方式と、取引時間中に逐次約定させるザラ場方式の2つの売買値段決定方法」（https://otemachiprep.com/glossary/）
-  - 「過去案件の知見を基に、機能別の統合タスク・意思決定事項・スケジュールを標準化した実行手順書」（https://otemachiprep.com/glossary/）
-  - 「With-and-Without Method／WWM」（https://otemachiprep.com/glossary/）
-  - 「始点から終点までの増減要因を積み上げ形式で可視化するブリッジ型の棒グラフ」（https://otemachiprep.com/glossary/）
-  - 「Percent-of-Sales Method」（https://otemachiprep.com/glossary/）
-  - 「エキゾチックオプション（バリア・デジタル型）」（https://otemachiprep.com/glossary/）
-  - 「標準的なプレーンバニラオプションに対し、特定価格到達で発生・消滅するバリア型、離散的な支払を行うデジタル型等の派生商品」（https://otemachiprep.com/glossary/）
-  - 「Excelで作る手作りモデルと、クラウド型の経営管理・予算管理専用ソフトを比較し、それぞれの向き不向きを整理する論点」（https://otemachiprep.com/glossary/）
-  - 「#REF!は参照切れ、#VALUE!は型不一致、#DIV/0!はゼロ除算など、原因ごとに対処法が異なる」（https://otemachiprep.com/glossary/）
-  - 「10年前後で償還する伝統的クローズドエンド型と異なり、存続期間を定めず運用を継続するファンド形態」（https://otemachiprep.com/glossary/）
-  - 「数十秒で自分の強み・志望動機を簡潔に伝える自己紹介の型」（https://otemachiprep.com/glossary/）
+  - 「評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「三期平均は一過性変動をならす方法として便利ですが、観光土産会社では月次の中身を失います」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「たとえば一年前は旅行需要が弱く、直近一年は大型イベントで売上が増えた場合、単純平均は将来の基準になりません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「反対に、特定大型旅館の改装休業やツアー客減少で売上が急減する可能性もあるため、施設別、用途別、客層別に分けます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「前年同月比だけでは、連休の日並びや大型催事の開催月がずれた影響を誤認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「しかし、主力商品を一社に依存し、契約が短期、レシピや金型がOEM先所有、最低ロットが大きい場合は、承継後の自由度が限られます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「食品表示では、品目・販売形態に応じて名称、原材料、添加物、アレルゲン、内容量、期限、保存方法、表示責任者、栄養成分、原料原産地等を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「版、木型、印刷データの所有権、最低ロット、納期も確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「主要原料の年間必要量、収穫期、規格、代替産地、保存方法、不作時の配合変更を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「雇用条件、評価、勤務地、役割、会社への期待を整理し、情報開示の時期と方法を慎重に決めます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「修正純資産法では時価を検討し、収益法では維持更新投資をキャッシュフローに反映するなど、方法に応じて整理します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「類似する上場会社の倍率や過去取引を参照し、売上、EBITDA、営業利益等に倍率を適用する方法です」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「一方、特定商品だけの型、版、検査、保冷材、外部倉庫、ライセンス料は商品固有費として把握します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 突き合わせ・推定：
-  - 「CAPMのベータで説明できない超過収益として回帰分析で推計するものをジェンセンのアルファと呼ぶ」（https://otemachiprep.com/glossary/）
-  - 「途中で式が変わるモデルは壊れやすく検証も難しくなる」（https://otemachiprep.com/glossary/）
-  - 「配当割引モデル（DDM）の式を変形し、現在の株価・配当利回り・要求利回りから逆算した、市場が織り込んでいる配当成長率」（https://otemachiprep.com/glossary/）
-  - 「オプション価格から逆算する将来の予想変動率と、過去の値動きから計算する実績変動率で、オプション取引の割高・割安判断に使われる」（https://otemachiprep.com/glossary/）
-  - 「LBO Analysis as a Valuation Cross-Check」（https://otemachiprep.com/glossary/）
-  - 「目標IRR・MOICを満たす価格を借入前提から逆算し、財務的買い手が支払える価格の上限をDCF・Compsと並べて示す手法」（https://otemachiprep.com/glossary/）
-  - 「最終的な数値検証は引き続き人が行う必要がある」（https://otemachiprep.com/glossary/）
-  - 「製造拠点の設備状況・生産能力・サプライチェーンを技術専門家が検証する事業運営面のDD」（https://otemachiprep.com/glossary/）
-  - 「説明変数と被説明変数の関係を数式で推定する統計手法」（https://otemachiprep.com/glossary/）
-  - 「ベータの推定、売上やコストのドライバー分析、予測モデルの構築などに用いられる」（https://otemachiprep.com/glossary/）
-  - 「Changes in Accounting Policies and Accounting Estimates」（https://otemachiprep.com/glossary/）
-  - 「竣工後の想定価値から工事費と利益を差し引いて土地取得可能額を逆算する投資」（https://otemachiprep.com/glossary/）
-  - 「試行回数に対してデータが少ないときに起きやすく、訓練と検証の分離で検出すること」（https://otemachiprep.com/glossary/）
-  - 「LOI締結・独占交渉権付与の後に実施される、価格前提を検証するための本格的なDD」（https://otemachiprep.com/glossary/）
-  - 「CAPMで株主資本コストを推計する主要パラメータとなる」（https://otemachiprep.com/glossary/）
+  - 「直近の繁忙月だけで判断せず、月別・販路別の実績と、今後も継続できる契約を照合します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「評価方法は一つに固定せず、修正純資産、収益力、将来キャッシュフローを相互に照合する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「歴史資料が災害等で失われている場合は、推定を確定事実として書かず、「伝えられている」「資料上確認できる範囲」と表現します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「規模や業態によって取り組み方は異なりますが、衛生管理計画、記録、教育、検証が実際に運用されているかを確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「11．三つの評価アプローチを照合する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「ただし、二つの方法が示す水準と差の理由を調べることで、在庫、設備、収益の前提を検証できます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「17．利益の「品質」を検証する――利益の質の分析の実務」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「この検証は一般に利益の品質、または利益の質の分析の確認と呼ばれます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「問題が見つかった場合は一件だけ直すのではなく、同じ原因がどの期間・販路へ広がっているかを推定し、正常化利益へ反映します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「帳簿と場所別在庫を照合し、所有権、破損・盗難責任、棚卸方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「21．事業計画を「数量×単価×能力×資金」で検証する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「回答を更新した場合は履歴を残し、以前の回答と矛盾しないか確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「資料が整っていても、経営者の説明が数字と矛盾すると不確実性が上がります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「推定を述べる場合は推定であること、計算方法、確度を明示します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「複数の方法を照合し、金額だけでなく契約条件と譲受企業の実行可能性を含めて判断します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 一次情報の探し方：
-  - 「営業循環過程にある売掛金・棚卸資産等は正常営業循環基準で流動、それ以外は決算日の翌日から1年以内に期限が来るかで分ける」（https://otemachiprep.com/glossary/）
-  - 「同一の土地に対し公示地価・都道府県基準地価・相続税路線価・固定資産税評価額という4つの異なる公的評価額が存在する日本特有の現象」（https://otemachiprep.com/glossary/）
-  - 「ブランド力・特許・スイッチングコスト・ネットワーク効果等により、競合他社の参入や模倣から高収益性を長期的に守る構造的な競争優位性」（https://otemachiprep.com/glossary/）
-  - 「個人投資家向け商品化の流れで採用が増えている」（https://otemachiprep.com/glossary/）
-  - 「定例の採用時期（オンサイクル）とその前後で行われる不定期採用（オフサイクル）」（https://otemachiprep.com/glossary/）
-  - 「説明変数と被説明変数の関係を数式で推定する統計手法」（https://otemachiprep.com/glossary/）
-  - 「会社法上、決算後一定期間内に開催が義務付けられる、株主が議決権を行使する最高意思決定機関の会議体」（https://otemachiprep.com/glossary/）
-  - 「返済期日が決算日後1年以内なら短期借入金、1年超なら長期借入金に区分され、有利子負債の中心項目となる」（https://otemachiprep.com/glossary/）
-  - 「個別取引の決済リスク（トランザクション）、連結決算上の換算リスク（トランスレーション）、競争力への長期的影響（エコノミック）という為替リスクの3分類」（https://otemachiprep.com/glossary/）
-  - 「為替や原材料価格が1円・1%動いた場合の営業利益への影響額を試算し決算説明資料で開示する実務」（https://otemachiprep.com/glossary/）
-  - 「有価証券報告書において監査証明業務・非監査業務それぞれの報酬額を区分開示することを求める制度」（https://otemachiprep.com/glossary/）
-  - 「外貨建の債権債務を決算日レートで円換算し、取引時レートとの差額を為替差損益として当期の損益に計上する処理」（https://otemachiprep.com/glossary/）
-  - 「キャッシュフローが期中平均で発生すると仮定する調整と、決算期変更等で生じる変則的な端数期間の扱い」（https://otemachiprep.com/glossary/）
-  - 「Merger Control Filing」（https://otemachiprep.com/glossary/）
-  - 「Asset-Based Filing Thresholds for Merger Control Notification in Japan」（https://otemachiprep.com/glossary/）
+  - 「ブランドは歴史の長さだけではなく、商標の権利、指名検索、定番採用、リピート、価格維持力などの証拠で評価する」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「中小企業の決算書は税務申告、金融機関対応、日常の管理を主目的に作られていることが多く、M&A後の経営実態をそのまま示すとは限りません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「社有車や保険の一部に事業外の要素がある一方、設備修繕や採用、商品撮影、システム更新が長く先送りされ、見かけ上の利益が高くなっていることもあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「そこで、譲受企業は決算利益から一過性・属人的・事業外の項目を分け、承継後も継続すると考えられる収益力に直します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「勤務実態、時間、技能、代替採用費」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「駅・空港は観光客との接点が分かりやすく、定番採用されればブランド認知にも寄与します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「地域性を重視する施設で採用されている場合は、その施設独自の選定条件や表示方法を確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「「道の駅にあるから地場産品として公的に認定された」とは限りません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「催事は新規顧客獲得や卸先開拓に役立つ場合もあるため、単回利益だけで否定せず、その後のEC購入や定番採用につながったかを確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「一方、小規模でも指名検索が増え、定番採用が続き、値引きせずリピートされる商品は、再現可能なブランド資産を持つと説明しやすくなります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「駅・空港・百貨店等での定番採用年数と棚位置」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「土産会社の経営者は、商品開発、餡や生地の最終判断、バイヤー営業、催事販売、資金繰り、採用、クレーム対応、地域団体との関係まで担っていることがあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「譲渡企業計画をそのまま採用せず、既存取引の継続、新規商談の確度、製造能力、人員、広告費、値上げ、原材料、設備投資と整合させます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「三期分の決算書、申告書、勘定明細、月次試算表を揃える」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「三～五期分の決算書、法人税申告書、勘定科目明細、総勘定元帳」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 - 失敗・落とし穴：
+  - 「実務では「企業価値」という言葉が株式価値や譲渡希望額の意味で使われることもありますが、計算の入口を曖昧にすると、現預金や借入金を二重に足し引きする誤りが起きます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「一方、売場運営会社、実際のバイヤー、帳合先、物流センターが別であることがあり、請求先だけを顧客と見なすと商流を誤ります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「社長と一人のバイヤーの関係だけで維持されている場合は、承継後の再現性に注意します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「事故や表示誤りがないことだけでなく、問題が起きた際のロット追跡、連絡先、出荷停止、回収判断、再発防止の体制が評価対象です」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「一方、棚卸数量の誤り、廃棄未計上、製造間接費の配賦変更、仕掛品評価の変更により、費用が在庫へ繰り延べられた可能性もあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「実現には譲受企業の人材、資金、既存組織の協力が必要で、失敗リスクもあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「「業種と投資時点を分散して投資価値の棄損を防ぐ」「失敗すると多くの人に迷惑をかけるので、迷惑をかけないことをいの一番に大事にする」」（https://note.com/ib_pe_hf/n/nb25b94945c37）
   - 「ウィナーズカース（勝者の呪い）とオークション評価バイアス」（https://otemachiprep.com/glossary/）
   - 「Winner&#x27;s Curse and Valuation Bias in Auctions」（https://otemachiprep.com/glossary/）
   - 「監査の失敗により生じた損害について監査人が負う民事・行政上の責任の範囲と、その限定を巡る制度的論点」（https://otemachiprep.com/glossary/）
@@ -11616,29 +11633,22 @@
   - 「数式の誤りによる桁違いの誤答を素早く発見できる」（https://otemachiprep.com/glossary/）
   - 「上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること」（https://otemachiprep.com/glossary/）
   - 「上場廃止・統合・清算で途中で消えた対象がデータから抜け落ち、残った対象だけを見るため成績が過大に見える誤り」（https://otemachiprep.com/glossary/）
-  - 「監査人が経営者の説明や証憑を鵜呑みにせず、虚偽表示の可能性を常に問い直しながら監査証拠を評価すべきとする、監査業務の基本姿勢を定めた概念」（https://otemachiprep.com/glossary/）
-  - 「単位が混在すると計算自体は動くため発見が遅れやすい重大な誤りにつながる」（https://otemachiprep.com/glossary/）
-  - 「評価額を引き下げて新株を発行するダウンラウンドを取締役会が承認するにあたり、算定根拠の合理性や既存株主との公平性について求められる善管注意義務」（https://otemachiprep.com/glossary/）
-  - 「次に来る語を確率的に選ぶ仕組みに由来し、財務数値では連鎖的な誤りにつながること」（https://otemachiprep.com/glossary/）
-  - 「戦略評価やVaRの超過回数の検定に用い、過剰適合に注意する」（https://otemachiprep.com/glossary/）
-  - 「どの位置に挟むかによって、誤りの検出率と作業工数が大きく変わること」（https://otemachiprep.com/glossary/）
-  - 「成功・現状維持・失敗など複数シナリオごとに評価額を算定し、それぞれの実現確率で加重平均して企業価値を求める評価手法」（https://otemachiprep.com/glossary/）
 - 実例：
-  - 「多数の入札者が競うオークションでは、最も高い評価をした者が落札しやすく、結果として過大評価になりやすいという現象」（https://otemachiprep.com/glossary/）
-  - 「ブックビルディング方式のIPO・POで、ロードショー等の需要調査結果を踏まえて仮条件（価格レンジ）を設定する実務プロセス」（https://otemachiprep.com/glossary/）
-  - 「監査人が財務諸表監査の結果として表明する意見の区分」（https://otemachiprep.com/glossary/）
-  - 「母集団の一部を抽出して検証し、その結果から母集団全体に関する結論を推定する監査手続上の技法」（https://otemachiprep.com/glossary/）
-  - 「AIは処理内容と引数を判断するだけで実行は外部に委ね、同じ入力なら同じ結果が返る再現性を確保できること」（https://otemachiprep.com/glossary/）
-  - 「主要な前提条件を段階的に変化させ、結果指標がどう変動するかをデータテーブル等で検証する分析」（https://otemachiprep.com/glossary/）
-  - 「起こりうる各結果の値にその発生確率を掛けて合計した確率加重平均」（https://otemachiprep.com/glossary/）
-  - 「数式ではなく計算結果の数値だけをコピー先に貼り付ける操作」（https://otemachiprep.com/glossary/）
-  - 「詳細な計算結果を提出する前に、概算値と比べて桁数や規模感が妥当かをざっくり確認する検証手法」（https://otemachiprep.com/glossary/）
-  - 「S&P CoreLogic Case-Shiller Home Price Index」（https://otemachiprep.com/glossary/）
-  - 「上限内に収めても、長い文脈の中ほどの情報は結果に反映されにくく、「入れれば安心」ではない点が実務上の注意点であること」（https://otemachiprep.com/glossary/）
-  - 「社債・株式の引受人に対し、監査人が財務情報の正確性等について一定の手続的確認結果を報告する書面」（https://otemachiprep.com/glossary/）
-  - 「シナリオのスナップショット保存（結果アーカイブ設計）」（https://otemachiprep.com/glossary/）
-  - 「シナリオやケースを切り替えるたびに変わる出力結果を、後から比較できるようスナップショットとして保存・記録する設計手法」（https://otemachiprep.com/glossary/）
-  - 「強気・基準・弱気など複数の前提の組み合わせで結果を比較検討する分析手法」（https://otemachiprep.com/glossary/）
+  - 「実際の価格は、対象範囲、財務状況、譲受候補企業、契約条件、調査結果、交渉によって異なります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「成約価格は計算結果ではなく、条件を含む合意」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「一方、計画と割引率、最終年度以降の価値の置き方で結果が大きく変わります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「ここで用いる倍率は相場提示ではなく、前提の違いが結果へ与える影響を示すための仮定です」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「主要取引終了、原料高、観光需要減の下方ケースも作る」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「粗利率の改善が実力か、在庫評価の結果かを分ける」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「土産菓子は個数、箱、ケース、重量など単位が混在します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「下方ケースは悲観を演出するためではありません」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「複数の悪化が同時に起こるケースも一度は確認します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「上方ケースでは、成長率より制約解除の費用を見ます」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「例えば新規売場の成長を利益計画に織り込んだうえで、同じ成長を理由に倍率も上げると二重評価になることがあります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「例えば販路別売上に店舗レジ売上だけを入れ、本部一括請求や送料を除いているなら、その差を説明します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「最大額ではなく、各達成水準の確率、支払時期、譲渡企業が結果へ影響できる範囲、未払いリスクを検討します」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「例えば価格四〇点、確実性二〇点、雇用一五点、ブランド・地域一五点、統合能力一〇点とする方法があります」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
+  - 「数字の変化を「外部環境・意思決定・結果」に分ける」（https://souvenir-ma-center.jp/2026/07/30/souvenir-business-valuation-ma-20260730/）
 
 ## 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）（investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records）
 - 文脈：同一性
@@ -11691,6 +11701,14 @@
 ## 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）（how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive）
 - 文脈：裏取り
 - 手順・やり方：
+  - 「統計調査の方法にはどのようなものがありますか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：標本調査の場合の抽出方法には、無作為抽出法と有意抽出法の二つがあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「無作為抽出法は、選択者の意志が入らないように全くの偶然に任せて、つまり、くじ引きの原理で、標本を抽出する方法です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「一方、有意抽出法は、標本を選ぶ際に、「典型的」あるいは「代表的」と思われるものを作為的に抽出する方法です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「消費支出は、いわゆる生活費のことで、日常の生活をする上で必要な商品やサ－ビスを購入して、実際に支払った金額であり、支出の内訳は「用途分類」と「品目分類」の二つの方法により分類されます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「なお、用途分類とは、世帯で購入した商品及びサービスをその世帯で使うか、それとも他の世帯に贈るかという使用目的によって分類する方法をいい、品目分類とは、世帯で購入した商品及びサービスを使用目的にかかわらず、同じ商品は同じ項目に分類する方法をいいます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
   - 「統計表における機械判読可能なデータ作成に関する表記方法について」（https://www.soumu.go.jp/main_content/000723697.pdf）
   - 「ただし、 各府省において、 必要に応じ、 本表示方法によらない表記方法のも」（https://www.soumu.go.jp/main_content/000723697.pdf）
   - 「また、Python 等でデータを読み込む際は、１つの列は単⼀のデータの型（整数、⼩数、⽂字列と」（https://www.soumu.go.jp/main_content/000723697.pdf）
@@ -11698,15 +11716,9 @@
   - 「国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応」（https://data-viz-lab.com/census-data）
   - 「本記事では、国勢調査データを分析可能な状態へ整える6つのSTEPを実務目線で解説します」（https://data-viz-lab.com/census-data）
   - 「国勢調査データのクレンジングを進める6つのSTEP」（https://data-viz-lab.com/census-data）
-  - 「STEP1 利用目的と必要な集計単位の確定」（https://data-viz-lab.com/census-data）
-  - 「STEP2 元データの構造把握とヘッダー・階層の整形」（https://data-viz-lab.com/census-data）
-  - 「STEP3 表記の標準化：全角半角・数値型・文字コード」（https://data-viz-lab.com/census-data）
-  - 「STEP4 欠測・秘匿値・不詳の処理方針の決定」（https://data-viz-lab.com/census-data）
-  - 「STEP5 地域コードによる名寄せと他データとの結合」（https://data-viz-lab.com/census-data）
-  - 「STEP6 総数との突合による検証と加工履歴の記録」（https://data-viz-lab.com/census-data）
-  - 「統計表をExcelやCSVでダウンロードする方法、データベース形式の統計表から必要な項目だけを絞り込んで出力する方法、そしてAPIで直接取得する方法に分かれます」（https://data-viz-lab.com/census-data）
-  - 「更新のたびに取り込む仕組みを作るならAPI、一度きりの分析ならCSVというように、運用の継続期間を基準に選ぶ方法が確実です」（https://data-viz-lab.com/census-data）
 - 突き合わせ・推定：
+  - 「」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：国立社会保障・人口問題研究所で、最新の国勢調査による男女・年齢別人口を基準人口として、県や市町村の「将来推計人口」を推計、公表しています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
   - 「計算したい場合、修正前の場合、「（）」内の数字を分離してから、割り算を⾏う必要が⽣じる」（https://www.soumu.go.jp/main_content/000723697.pdf）
   - 「国勢調査のデータは無償で公開されており、商圏分析や需要推計、行政計画の立案まで幅広い用途に使えます」（https://data-viz-lab.com/census-data）
   - 「STEP6 総数との突合による検証と加工履歴の記録」（https://data-viz-lab.com/census-data）
@@ -11720,24 +11732,22 @@
   - 「細かい側を粗い側へ合わせる方向であれば情報の欠落は起きませんが、逆方向の按分は推計値を作る行為になります」（https://data-viz-lab.com/census-data）
   - 「按分を行う場合は、按分の根拠と手法を記録し、推計値であることを明示してください」（https://data-viz-lab.com/census-data）
   - 「経年で比較する際は、公表資料の区分定義を調査年ごとに突き合わせ、一致する範囲でのみ比較する方針を立てます」（https://data-viz-lab.com/census-data）
-  - 「公表されている市町村合併の履歴や都道府県別の変更一覧を突き合わせ、旧コードと新コードの対応表を作る流れになります」（https://data-viz-lab.com/census-data）
-  - 「残差で埋めた値には推計であることを示すフラグを立て、元の値と区別できる状態を維持します」（https://data-viz-lab.com/census-data）
 - 一次情報の探し方：
-  - 「統計表における機械判読可能なデータ作成に関する表記方法について」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「本申合せは、 統計利用者の利便性を一層高める観点から、 各府省がインターネッ」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「ト上に公表する統計表における機械判読可能なデータの表記について、 標準的な方」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「本申合せは、 各府省が政府統計の総合窓口（e-Stat）に掲載している統計表（既」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「にデータベース形式として対応している統計表を除く」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「本申合せは、 令和３年１月１日以降に公表する統計表について適用するものとす」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「括官（統計基準担当）を中心に関係府省の協力を得て、適切に見直しを実施する」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「第１章 機械判読可能なデータの作成 〜 Excel 形式による統計表の作成〜 .................................... - 2 -」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「E x c e lファイルによる統計表のレイアウト ........................................................................ - 2 -」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「□チェック項⽬１-11 e-Stat の時間軸コードの表記、⻄暦表記⼜は和暦に⻄暦の併記が」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「第１章 機械判読可能なデータの作成 〜Excel 形式による統計表の作成〜」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「統計データのファイル形式は、仕様が公開 ・ 標準化されているもの⼜は国際的に標準化されているフ」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「また、統計表の解説や注釈、図が⼊った報道発表資料や報告書ベースのファイル（PDF や印刷する」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「本節では、 ファイル形式による統計表における留意点を以下に⽰す」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「統計データを作成する際に、 本節」（https://www.soumu.go.jp/main_content/000723697.pdf）
+  - 「統計調査の方法にはどのようなものがありますか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「統計調査の対象者は、どのようにして決めるのですか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「統計資料に記載されている記号の意味を知りたい」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：統計調査には、全数調査と標本調査があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：地域メッシュ統計は、地域開発や防災計画などのために必要とされる、市区町村の区域よりも小さい小地域別統計の一つです」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「地形、自然環境、行政地域、道路・鉄道、公共施設、文化財などの位置・範囲を数値化して統計データと併せて表示すると、より効果的です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「このことは、統計法第14条にも規定されています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：分野別に山口県の統計データを調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「」で、発行周期別に統計データを調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「」で統計分析課が所管している統計データを月報、年報、周期別に検索することができます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「また、統計白書ともいうべき「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「」で資料名を入力して検索すると、統計分析課の「統計資料室」に所蔵されている統計書が検索できますし、新しい統計書が「統計資料室」に所蔵されているか調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
 - 失敗・落とし穴：
   - 「少人数の地域で値が「X」と秘匿されていたり、市区町村合併で地域コードが年次ごとに変わっていたりと、統計制度そのものに由来する落とし穴が随所にあります」（https://data-viz-lab.com/census-data）
   - 「国勢調査データのクレンジングでよくある失敗パターン」（https://data-viz-lab.com/census-data）
@@ -11755,21 +11765,21 @@
   - 「最も頻度が高い失敗が、伏せられた値を0として集計してしまうケースです」（https://data-viz-lab.com/census-data）
   - 「順序を守るだけで、失敗パターンの大半は回避できます」（https://data-viz-lab.com/census-data）
 - 実例：
+  - 「全数調査は調査対象全体をもれなく調査するものですが、標本調査は調査対象の一部を選んで調査を行って、その結果から全体の様子を知ろうとするものです」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「全数調査は、人口を調査する国勢調査のように誤差のあることを許されない数字が要求される場合や、詳細で精確な調査結果が要求される場合などに用いられます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「一方、標本調査は、全数調査と比べて、調査経費が少なくて済み、集計に要する時間が短くて済むことなどから、調査結果が早期に利用できる利点を持っています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「地域メッシュは、市町村合併等による行政区画の影響を受けないため、結果についての時系列比較も可能です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「調査結果を公表する際に、集計対象が1つまたは2つになった時など、結果表から個々の値が推測されるような場合に、「秘匿数」として「ｘ」で表します」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「なお、集計結果は「産業別統計表」、「品目別統計表」、「地域別統計表」として、公表されています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
   - 「売上⾦額と費⽤総額が１セルに⼊⼒されているため、例えば、売上⾦額に占める費⽤総額の割合を」（https://www.soumu.go.jp/main_content/000723697.pdf）
   - 「集計した結果がゼロ、表章桁未満 0」（https://www.soumu.go.jp/main_content/000723697.pdf）
   - 「国勢調査の集計結果は、総務省統計局が」（https://data-viz-lab.com/census-data）
   - 「ダウンロードしたCSVは、文字コードがShift_JISになっているケースが多数です」（https://data-viz-lab.com/census-data）
   - 「を、単なる空欄や0と同一視すると、集計結果は静かに壊れます」（https://data-viz-lab.com/census-data）
-  - 「業務データであれば平均値や中央値で埋める判断も許容されますが、公的統計では原データに存在しない値を分析者が作り出す行為そのものが、結果の解釈を難しくします」（https://data-viz-lab.com/census-data）
-  - 「Power Queryの「列のピボット解除」、pandasのmelt関数、Tableau Prepの「ピボット」ステップのいずれでも同じ結果を得られます」（https://data-viz-lab.com/census-data）
-  - 「点検結果はスプレッドシートへ調査年別で記録し、比較可能と判断した根拠まで残しておくと、レビュー時の説明が容易です」（https://data-viz-lab.com/census-data）
-  - 「担当者が異動した時点で、分析そのものが止まってしまう事例も少なくありません」（https://data-viz-lab.com/census-data）
-  - 「初回の実装には市区町村単位で3人日から5人日程度かかりますが、2回目以降の更新は1時間以内に短縮できるケースが大半です」（https://data-viz-lab.com/census-data）
-  - 「世帯数が少ない区分では該当する値が公表されないため、詳細な属性ほど空白が目立つ結果になるのです」（https://data-viz-lab.com/census-data）
-  - 「確認結果は表ごとにメモへ残し、読み込み処理の引数として外出ししておくと保守が楽になります」（https://data-viz-lab.com/census-data）
-  - 「分類の結果は符号ごとの件数として集計し、全体に占める割合を把握してから方針を決めてください」（https://data-viz-lab.com/census-data）
-  - 「記録の粒度は、担当者以外が同じ結果を再現できるかどうかを基準に決めてください」（https://data-viz-lab.com/census-data）
-  - 「再現できない加工は分析結果の信頼性を担保できないため、成果物としては未完成の状態です」（https://data-viz-lab.com/census-data）
 - 検索結果の抜粋：
   - 「統計局ホームページ/日本の統計－利用上の注意統計データの利用上の注意 | 政府統計の総合窓口令和3年経済センサス-活動調査 統計表利用上の注意統計表の利用上の注意 - 総務省e-Statや公的統計を使う前に:調査の定義・対象・時期を確認する読み方...統計表を見る上での注意 - 政府統計の総合窓口 — 表番号 統計表の表番号は、各章ごとの通し番号とし「章番号-統計表番号」となっています。 年次 注記のない限り、年次は暦年、年度は会計年度を示しています。 説明・注釈 統計表に関する説明及び注釈については、数字又はアルファベットを付して脚注に示しています。 See full list on stat.go.jp 数値 原則として単位未満で四捨五入しています。このため、合計と内訳の計は必ずしも一致しません。 統計表の記号 - 皆無又は定義上該当数値がないもの … 数値が得られないもの x 数値が」（https://www.stat.go.jp/data/nihon/index2-1.html）
   - 「統計局ホームページ/日本の統計－利用上の注意統計データの利用上の注意 | 政府統計の総合窓口令和3年経済センサス-活動調査 統計表利用上の注意e-Statや公的統計を使う前に:調査の定義・対象・時期を確認する読み方...統計表の利用上の注意 - 総務省統計表を見る上での注意 - 政府統計の総合窓口 — 表番号 統計表の表番号は、各章ごとの通し番号とし「章番号-統計表番号」となっています。 年次 注記のない限り、年次は暦年、年度は会計年度を示しています。 説明・注釈 統計表に関する説明及び注釈については、数字又はアルファベットを付して脚注に示しています。 See full list on stat.go.jp 数値 原則として単位未満で四捨五入しています。このため、合計と内訳の計は必ずしも一致しません。 統計表の記号 - 皆無又は定義上該当数値がないもの … 数値が得られないもの x 数値が」（https://www.stat.go.jp/data/nihon/index2-1.html）
@@ -13291,8 +13301,8 @@
   - 「Journalists, human rights workers and others are constantly making use of open data, user-generated content and other open source information to produce critically important investigations of everything from conflict zones to human rights abuse cases and international corruption.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「It’s all thanks to open source information and user-generated content. As chapters and case studies in this Handbook detail, this same material is being used by investigative journalists in Africa and by groups such as Amnesty International and WITNESS to expose fraud, document war crimes and to help the wrongly accused defend themselves in court.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「This companion to the original Verification Handbook offers detailed guidance and illustrative case studies to help journalists, human rights workers and others verify and use open source information and user-generated content in service of investigative projects.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
-- 突き合わせ・推定：記載なし（読んだ6頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ6頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
 
 ## AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）（how to identify AI-generated research reports and handle sources without corrections policy）
 - 文脈：突き合わせ
@@ -14358,11 +14368,11 @@
 
 ## 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）（verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide）
 - 文脈：突き合わせ
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：記載なし（読んだ18頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 実例：記載なし（読んだ18頁・検索12回）
 
 ## 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）（practitioner columns re-analysing manufacturing statistics index base year survivorship）
 - 文脈：統計の読み方
@@ -15349,11 +15359,12 @@
 
 ## 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）（Getstats number hygiene rules explained in full Royal Statistical Society journalists）
 - 文脈：検証
+- 実例：
+  - 「. Many of the programmes may no longer be active and it may be beneficial to gain further information about these in particular. For example, insight into why these programmes ended, and aspects of them that were successful or unsuccessful could increase the efficacy of future action. Furthermore,」（https://osr.statisticsauthority.gov.uk/publications/statistical-literacy-research/pages/6/）
 - 手順・やり方：記載なし（読んだ30頁・検索12回）
 - 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 - 一次情報の探し方：記載なし（読んだ30頁・検索12回）
 - 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）（industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification）
 - 文脈：探し先
@@ -16456,11 +16467,28 @@
 
 ## 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）（survivorship bias detection correction point-in-time universe delisted firms）
 - 文脈：突き合わせ
-- 手順・やり方：記載なし（読んだ24頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
-- 実例：記載なし（読んだ24頁・検索12回）
+- 手順・やり方：
+  - 「A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+- 失敗・落とし穴：
+  - 「Survivorship Bias in Backtesting: Definition & Mitigation | Inference Systems」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「What Is Survivorship Bias?」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Core Characteristics of Survivorship Bias」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Index Composition Bias」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「survivorship-biased sample」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Survivorship bias is particularly pernicious in」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Quantifying the Bias Magnitude」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Academic research demonstrates that survivorship bias adds approximately」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「to backtested US equity returns, with larger effects in small-cap universes and emerging markets where delisting rates are higher. The bias is」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Addressing the most common questions about how survivorship bias distorts backtesting results and the engineering practices required to eliminate this silent portfolio killer from quantitative research pipelines.」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「What is survivorship bias in backtesting?」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「Survivorship bias is a」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「upwardly biased performance picture」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「, often by 20-40% in equity strategies and even more dramatically in credit or distressed asset universes. The bias is particularly pernicious because it compounds over longer backtesting horizons, as the cumulative probability of failure increases with time.」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+  - 「How does survivorship bias affect Sharpe ratio calculations?」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
+- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 実例：記載なし（読んだ22頁・検索12回）
 
 ## 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）（bilateral trade asymmetry analysis guidelines UN Comtrade mirror statistics）
 - 文脈：突き合わせ

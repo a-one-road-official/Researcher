@@ -1,0 +1,527 @@
+{
+ "name": "株式会社市川精機",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T19:28:21.138408+00:00",
+ "official_url": "https://www.ichikawaseiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒381-0025 長野県長野市大字北長池2018番地1",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密部品加工　一般機械加工 ロー付加工　レーザー溶接加工 工業用ダイヤモンド　工具加工全般",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "鈴木 徹",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "取締役副社長",
+    "value": "市川 一紘",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "57名",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "上信越自動車道 須坂長野東ICより10分",
+    "url": "https://ichikawaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "クイックターン スムース 300MY ガントリーロボット付き",
+    "url": "https://ichikawaseiki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "クイックターン スマート 350 ガントリーロボット付",
+    "url": "https://ichikawaseiki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "クイックターンネクサス300-ⅡMY ガントリーロボット付 ※",
+    "url": "https://ichikawaseiki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "デュアルターン20 ロボット付き",
+    "url": "https://ichikawaseiki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道 須坂長野東ICより10分",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造や工作機械製造に欠かせない、レイアウトマシン用定盤や",
+    "url": "https://ichikawa-seiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車や工作機械の主要構造物であるベッドやテーブルなどの",
+    "url": "https://ichikawa-seiki.com/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品情報 ｜精密加工部品・ダイヤモンド工具｜市川精機",
+    "url": "https://ichikawaseiki.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定、表面粗さ測定など様々な検査を経て高品質な製品をお届けします",
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工で製品を仕上げることが基本となりますが、ワークによっては研削で仕上げ加工をします",
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定機による検査で寸法・精度を保証し、安心してお使いいただける製品をお届けします",
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "製品温度管理などの測定ルールのもと検査することで",
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "最適な設備環境の中で最高の製品を提供し、",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客要望を120％満足している製品の事",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "愛情が詰まり、自信を持って提供できる製品の事",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の利益アップ・企業発展に役立つ製品の事",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社に関わる全ての人々が幸せになる製品の事",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は良い製品作りの為、技術を磨き邁進します",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "をレーザー溶接で製品化させるというものです",
+    "url": "https://ichikawaseiki.co.jp/laser/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちと一緒に、お客様に安心して信頼できる製品をお届けしましょう",
+    "url": "https://ichikawa-seiki.com/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単品から量産までどのような要求にも対応致します",
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "（金属粉末にダイヤモンドの砥粒を混ぜた焼結体＝",
+    "url": "https://ichikawaseiki.co.jp/laser/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品情報 ｜精密加工部品・ダイヤモンド工具｜市川精機 — 市川精機の製品をご紹介。 電着ホイール、アルミホイール、精密フランジなどの精密加工部品から、レーザーブレード、レーザービット、コアビットなど土木・建築関連製品まで対応しています。",
+    "url": "https://ichikawaseiki.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "大型プレーナー加工なら市川精機株式会社・最大14500㎜対応・長尺物加... — Dec 5, 2023 · 高品質な製品をお届けしてまいりました。 これまでに培ってきた技術力とノウハウを活かし、 これからもお客様の課題解決に貢献してまいります。 また、SDGs の取り組みにも積極的に取り組んでおり、 環境に配慮した事業活動を進めています。",
+    "url": "https://ichikawa-seiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "大型プレーナー加工なら市川精機株式会社・最大14500㎜対応・長尺物加... — Dec 5, 2023 · 市川精機は富士宮に根ざす老舗企業として、創業71年の信頼と実績があります。 産業機械加工の専門家として、高品質な平削りと横中ぐり加工を提供し、最新技術と伝統技法の融合で、顧客のニーズに応じたカスタマイズサービスも実現します。",
+    "url": "https://ichikawa-seiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 大型プレーナー加工なら市川精機株式会社・最大14500㎜対...株式会社市川精機 ｜精密金属加工・レーザー溶接・ダイヤモンド工具｜...会社情報 ｜株式会社市川精機 ｜長野県長野市の精密加工会社会社概要 - 株式会社市川精機概要・沿革・事業内容 | 市橋精機株式会社 | 錠剤機・打錠金型杵・臼...株式会社市川精機の会社概要・製品情報 | Metoree — 市川精機株式会社は1952年設立の精密機械製造企業です。 長年の実績と技術力を誇り、地域社会への深い貢献を続けています。 私たちは環境への配慮を重視し、高品質な製品を通じて顧客の信頼を築いてきました。 Jan 29, 2026 · COMPANY 会社案内 社長あいさつ・企業ビジョン・ 会社概要・沿革はこちら VIEW MORE 精密金属加工 精密金属加工について 精密金属 製造工程 精密金属加工製品紹介 レーザー溶接 ",
+    "url": "https://ichikawa-seiki.com/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社市川精機 ｜精密金属加工・レーザー溶接・ダイヤモンド工具｜... — Jan 29, 2026 · COMPANY 会社案内 社長あいさつ・企業ビジョン・ 会社概要・沿革はこちら VIEW MORE 精密金属加工 精密金属加工について 精密金属 製造工程 精密金属加工製品紹介 レーザー溶接 レーザー溶接について 土木関連製品 製品情報 精密部品加工 土木・建築・石材関連 ...",
+    "url": "https://ichikawaseiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 ｜株式会社市川精機 ｜長野県長野市の精密加工会社会社概要 - 株式会社市川精機概要・沿革・事業内容 | 市橋精機株式会社 | 錠剤機・打錠金型杵・臼...株式会社市川精機の会社概要・製品情報 | Metoree — 株式会社市川精機の会社概要、企業理念、代表挨拶、沿革、アクセスをご紹介します。 人財・技術・設備の力を結集し、精密金属加工とダイヤモンド工具の技術で産業を支えています。 1999年 長渕事業所内に電子事業部を開設し、電子部品の製造検査を開始するとともに、本社内に精機事業部を開設。 2000年 資本金を1,000万円に増資し、株式会社市川精機に社名を変更。 2001年 東京都青梅市藤橋3-9-15に工場を取得。 概要・沿革・事業内容 | 他社では真似できない製品と技術力。耐久性、安全性の向上・納期の短縮、長年培ってきた優れた技術とノウハウで対応します。 株式会社市川精機",
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社市川精機 — 1999年 長渕事業所内に電子事業部を開設し、電子部品の製造検査を開始するとともに、本社内に精機事業部を開設。 2000年 資本金を1,000万円に増資し、株式会社市川精機に社名を変更。 2001年 東京都青梅市藤橋3-9-15に工場を取得。",
+    "url": "https://www.i-tex.co.jp/ichikawaseiki.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ ｜ 精密金属加工・レーザー溶接のご相談｜市川精機 — 精密金属加工、レーザー溶接、ダイヤモンド工具などに関するお問い合わせはこちら。 「こんな加工はできる？ 」「この形状を製作したい」など、難しい加工や製品開発のご相談もお気軽にお問い合わせください。",
+    "url": "https://ichikawaseiki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 大型プレーナー加工なら市川精機株式会社・最大14500... — 市川精機は富士宮に根ざす老舗企業として、創業71年の信頼と実績があります。 産業機械加工の専門家として、高品質な平削りと横中ぐり加工を提供し、最新技術と伝統技法の融合で、顧客のニーズに応じたカスタマイズサービスも実現します。",
+    "url": "https://ichikawa-seiki.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メール：ichikawa@ichikawaseiki.co.jp",
+    "url": "https://ichikawaseiki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 大型プレーナー加工なら市川精機株式会社・最大14500㎜対応・長尺物加工",
+    "url": "https://ichikawa-seiki.com/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ichikawaseiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/laser/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/pdf/2026calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/pdf/2027calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/product_fv_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img01_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img02_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img03_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img04_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img05_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img07_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img08_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img09_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img10_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img12_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/wp/wp-content/themes/ichikawa/assets/images/product/seimitsu_img13_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ichikawaseiki.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/106142/product/detail/273790/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawa-seiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawa-seiki.com/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawaseiki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ichikawa-seiki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishikawa-seiki.co.jp/wp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "市川精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://ichikawaseiki.co.jp/product/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/106142/product/detail/273790/",
+    "https://ichikawa-tekko.co.jp/category/小ロット・試作について",
+    "https://ichikawa-seiki.com/",
+    "https://ichikawaseiki.co.jp/",
+    "https://ichikawa-tekko.co.jp/prototype"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "市川精機 会社概要 事業内容",
+   "results": [
+    "https://ichikawa-seiki.com/",
+    "https://ichikawa-seiki.com/profile/",
+    "https://ichikawaseiki.co.jp/",
+    "https://ichikawaseiki.co.jp/company/",
+    "https://www.i-tex.co.jp/ichikawaseiki.html",
+    "https://www.ichihashiseiki.co.jp/company/outline",
+    "https://metoree.com/companies/5808/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "市川精機 お問い合わせ メール",
+   "results": [
+    "https://ichikawaseiki.co.jp/contact/",
+    "https://ichikawa-seiki.com/contact/",
+    "https://nishikawa-seiki.co.jp/wp/contact/",
+    "https://www.tamagawa-seiki.co.jp/contact/email/",
+    "https://www.os-engines.co.jp/form/support/index.html",
+    "https://ichikawaseiki.co.jp/",
+    "https://mitukawa.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 市川精機",
+   "results": [
+    "https://note.com/mieneko",
+    "https://note.com/jun_ichikawa",
+    "https://note.com/h_ichikawa",
+    "https://note.com/uq0820",
+    "https://note.com/joyful_eagle4357/n/n69621b8136e5",
+    "https://note.com/sh_sakamoto_note/n/n7290d108e870",
+    "https://note.com/tatsuya_sabato/n/n43c84c98b28e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 市川精機",
+   "results": [
+    "https://jf.x.com/images/media-preview/2120801973675168030",
+    "https://jf.x.com/images/media-preview/2121951248966668377",
+    "https://x.com/HowaSeiki",
+    "https://x.com/NakagawaSeiki",
+    "https://x.com/jamesichikawa",
+    "https://x.com/serra2020",
+    "https://x.com/saga_ichikawa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 市川精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 市川精機",
+   "results": [
+    "https://www.facebook.com/NSS.LASER/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/O.S.Engines.mfg/",
+    "https://www.facebook.com/mugenseikijapan/",
+    "https://www.facebook.com/profile.php/?id=100003180645676",
+    "https://www.facebook.com/100067509173600/",
+    "https://www.facebook.com/seimai.taiwa/posts/山口県防府市で170年の歴史をもつ老舗精米店市川精米店様に弊社の精米ラインを導入いただきました地元山口県のおコメにこだわり生産者の協力を得ながらブランド化に成功/600767111856171/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "市川精機 note 社長",
+   "results": [
+    "https://ichikawaseiki.co.jp/",
+    "https://ichikawaseiki.co.jp/company/",
+    "https://ichikawa-seiki.com/profile/",
+    "https://ichikawa-seiki.com/",
+    "https://compalyze.co.jp/company/1100001000260",
+    "https://note.com/uq0820",
+    "https://note.com/masato_i777sh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "市川精機 X 投稿",
+   "results": [
+    "https://ichikawaseiki.co.jp/author/ichikawa/",
+    "https://ichikawa-seiki.com/",
+    "https://ichikawaseiki.co.jp/",
+    "https://ichikawa-seiki.com/profile/",
+    "https://x.com/hashtag/西川精機製作所",
+    "https://x.com/ichikawa_shi",
+    "https://search.yahoo.co.jp/realtime/search/#市川まさみ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像14件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,622 @@
+{
+ "name": "九州三永金属工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:27:29.146778+00:00",
+ "official_url": "https://kyusyusanei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒865-0023 熊本県玉名市大倉478",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商",
+    "value": "6億円",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "40名",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "村上　孝博",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "お取引先",
+    "value": "住設機器、自動車関連、家電、 建材、 商社",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自社内に金型製作部門を持ち、",
+    "url": "https://kyusyusanei.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "磨き上げてきた技を活かし、トライ1発OKの金型を目指します",
+    "url": "https://kyusyusanei.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "住設機器、自動車関連、家電、",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を生産するための金型を自社で製作してます",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品開発段階からお手伝いするためには、独自の技術を活用したり、磨きあげたり、新たな技術を開発したりということで、どうしても自社で金型を作らなければなりません",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には金型の作業を行う予定のため、",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型グループで、生産技術、機械の設計や回路設計、",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には金型の作業を行う予定のため、",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "金型グループで、生産技術、機械の設計や回路設計、",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、精密金型の設計・製作や精密プレス加工、試作製作を",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "高品質で価値ある製品・サービスをご提供し続けます",
+    "url": "https://kyusyusanei.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、事業活動、製品およびサービスに",
+    "url": "https://kyusyusanei.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を提供することで、",
+    "url": "https://kyusyusanei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を生産するための金型を自社で製作してます",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品開発段階からお手伝いするためには、独自の技術を活用したり、磨きあげたり、新たな技術を開発したりということで、どうしても自社で金型を作らなければなりません",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスグループのオペレータとして、金属製品の加工をするために",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスグループで、プレス機を使って金属製品を作成、",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の洗浄、",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスグループのオペレータとして、金属製品の加工をするために",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスグループで、プレス機を使って金属製品を作成、",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の洗浄、",
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2115272/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に求められる機能や品質を好適な工法によってカタチにします",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「機械」と「人」、お互いの長所を引き出し、心を込めた製品づくりを",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "取引先から、打合せやメール／ＦＡＸなどで依頼される 製作案件（図面）について、",
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "決済画面でご入力いただいたメールアドレス宛にPDFダウンロード案内をお送りいたします",
+    "url": "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスにお間違いがある場合、PDFをお届けできない可能性がございます",
+    "url": "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "pass": 3
+   },
+   {
+    "quote": "誠に恐れ入りますが、決済リンク先でのメールアドレスのご入力に十分ご注意くださいますようお願い申し上げます",
+    "url": "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社では、精密金型の設計・製作や精密プレス加工、試作製作を",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "九州三永金属工業のカタログ一覧 | イプロスものづくり — Sep 12, 2024 · 九州三永金属工業のカタログ一覧です。 無料でダウンロードできます。 九州三永金属工業は、できたらいいなぁ、をカタチに。 先進のプレス加工への挑戦当社は、精密金型の設計・製作をはじめ、精密プレス加工、試作製作を行っている会社です。",
+    "url": "https://mono.ipros.com/company/detail/2115272/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業の製品・サービス一覧｜イプロスものづくり — Sep 12, 2024 · 九州三永金属工業 の製品・サービス一覧です。 できたらいいなぁ、をカタチに。 先進のプレス加工への挑戦 当社は、精密金型の設計・製作をはじめ、精密プレス加工、試作製作を 行っている会社です。",
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 | 九州三永金属工業株式会社 | イプロスものづく... — Sep 17, 2024 · 九州三永金属工業株式会社の製品・サービス一覧です。 できたらいいなぁ、をカタチに。 先進のプレス加工への挑戦当社は、精密金型の設計・製作をはじめ、精密プレス加工、試作製作を 行っている会社です。",
+    "url": "https://www.ipros.jp/company/detail/2115272/category/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社（熊本県玉名市）の設計から量産まで一貫・... — 九州三永金属工業株式会社が受託している設計から量産まで一貫・受託製造・OEM・プレス加工・ワイヤー放電・放電加工・金型・バレル研磨・バリ取りの処理の種類・材質・大きさ・設備。 各社の公式サイトで確認。",
+    "url": "https://makerzukan.jp/m/kyusyusanei/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社｜熊本｜パンチング - プレス加工｜金型製作 — 金属製品のプレス加工や小径孔のパンチング加工および金型の設計・製作を行っている会社です。 熊本県玉名市に誘致企業第一号として昭和45年（1970）設立。 奈良県生駒市に親会社として、株式会社エスケイケイがあります。",
+    "url": "https://kyusyusanei.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社 | 加工会社ナビ — 九州三永金属工業株式会社の 概要 同社は金属プレス加工を主力事業とし、長年にわたり培った技術力で多様なニーズに対応しています。 住設機器、自動車関連、家電、建材業界向けに、高品質な製品を提供しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/hK4Bgw6gm1hy",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社（熊本県）の会社概要・役員 | Compalyze — 〒865-0023 熊本県玉名市に本社を置く九州三永金属工業株式会社の企業情報。 九州三永金属工業株式会社は、精密金型の設計・製作、精密プレス加工、試作製作を主力事業とする金属加工会社である。 製造業 (鉄鋼・金属)、社会保険被保険者数28名。",
+    "url": "https://compalyze.co.jp/company/4330001011414",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社の会社概要とプレスリリース九州三永金属工業株式会社（熊本県玉名市）の設計から量産まで一貫・...九州三永金属工業株式会社（熊本県玉名市） 概要 - 企業情報 — Apr 24, 2026 · 法人概要 九州三永金属工業株式会社（キュウシュウサンエイキンゾクコウギョウ）は、2015年設立の熊本県玉名市大倉478番地に所在する法人です（法人番号: 4330001011414）。 最終登記更新は2026/06/10で、新規を実施しました。 九州三永金属工業株式会社が受託している設計から量産まで一貫・受託製造・OEM・プレス加工・ワイヤー放電・放電加工・金型・バレル研磨・バリ取りの処理の種類・材質・大きさ・設備。 各社の公式サイトで確認。 Oct 5, 2015 · 九州三永金属工業株式会社 is a joint-stock company (kabushiki gaish",
+    "url": "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "pass": 3
+   },
+   {
+    "quote": "九州三永金属工業株式会社（熊本県玉名市） 概要 - 企業情報 — Oct 5, 2015 · 九州三永金属工業株式会社 is a joint-stock company (kabushiki gaisha) with its head office in Tamana, Kumamoto Prefecture, Japan. The Invoice Registration Number (インボイス登録番号) can be verified on the Qualified Invoice Issuer Public Database (www.invoice-kohyo.nta.go.jp).",
+    "url": "https://data-link-plus.com/jp/corporation/4330001011414",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kyusyusanei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/recruit/operator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/mv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/product/product-09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/toppage/slider/slider01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyusyusanei.co.jp/wordpress/wp-content/themes/kyusyusanei-theme/image/toppage/slider/slider02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2115272/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2115272/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/hK4Bgw6gm1hy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4330001011414",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankometal.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyo-sanei.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "九州三永金属工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2115272/catalog/",
+    "https://mono.ipros.com/company/detail/2115272/category/",
+    "https://www.ipros.jp/company/detail/2115272/category/",
+    "https://makerzukan.jp/m/kyusyusanei/",
+    "https://kyusyusanei.co.jp/",
+    "https://mono.ipros.com/product/detail/2001442953/",
+    "https://mono.ipros.com/company/detail/2115272/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州三永金属工業 会社概要 事業内容",
+   "results": [
+    "https://eigyo-mfg.com/service/navi/company/hK4Bgw6gm1hy",
+    "https://compalyze.co.jp/company/4330001011414",
+    "https://companydata.tsujigawa.com/company2/4330001011414/",
+    "https://makerzukan.jp/m/kyusyusanei/",
+    "https://data-link-plus.com/jp/corporation/4330001011414",
+    "https://kyusyusanei.co.jp/",
+    "https://mono.ipros.com/company/detail/2115272/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州三永金属工業 お問い合わせ メール",
+   "results": [
+    "https://www.sankometal.co.jp/contact/",
+    "https://san-kk.co.jp/contact/",
+    "http://www.kyo-sanei.co.jp/contact/",
+    "https://www.sanyo-mt.co.jp/contact/",
+    "http://sanko-kinzoku.com/contact/index.html",
+    "https://saneigkn.jp/pages/3/",
+    "https://kyusyusanei.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 九州三永金属工業",
+   "results": [
+    "https://note.com/monovate",
+    "https://note.com/clipcorporation/n/nbbd0cbb636df",
+    "https://note.com/clipcorporation/n/nb9b58bfdf1fb",
+    "https://note.com/interview_0901/n/nde754c5d8759",
+    "https://note.com/thats_zatugaku/n/nf0f771257512",
+    "https://note.com/shin_tigerjet/n/n56eab322fbf5",
+    "https://note.com/tensonkourin/n/n2f79fadf2608"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 九州三永金属工業",
+   "results": [
+    "https://x.com/sangyo_web/status/2031182306334093335",
+    "https://x.com/sanei_easygo",
+    "https://x.com/catallaxy_inc/status/1664118771085361155",
+    "https://x.com/TEKKOSHIMBUN/status/2023521757240652103",
+    "https://x.com/doyoda86/status/2022451541073105329",
+    "https://x.com/nikkei/status/2022390251574947961",
+    "https://x.com/D_ELfanning/status/2033339794961633285"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 九州三永金属工業",
+   "results": [
+    "https://jp.linkedin.com/in/miyoshiakiko",
+    "https://in.linkedin.com/company/ustglobal",
+    "https://tw.linkedin.com/company/永三企業股份有限公司",
+    "https://jp.linkedin.com/company/三機工業（株）",
+    "https://www.linkedin.com/",
+    "https://cn.linkedin.com/in/qiuyang-gao-200240358",
+    "https://www.linkedin.com/in/marilee-fiebig-08795977"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 九州三永金属工業",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100005742942662",
+    "https://www.facebook.com/sankoukinzokukaidann/",
+    "https://www.facebook.com/people/九州金属株式会社/100063469600067/",
+    "https://www.facebook.com/kenichi.yamamoto.545/",
+    "https://www.facebook.com/people/株式会社-三永/100057319695393/",
+    "https://www.facebook.com/橋永金属株式会社-137483586324854/",
+    "https://www.facebook.com/kyoeimetal/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州三永金属工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "九州三永金属工業 X 投稿",
+   "results": [
+    "https://shokubalog.com/c?h=4330001011414",
+    "https://jp.indeed.com/cmp/九州三永金属工業株式会社",
+    "https://makerzukan.jp/m/kyusyusanei/",
+    "https://jobtalk.jp/companies/7261785/jobs",
+    "https://kyusyusanei.co.jp/",
+    "https://www.instagram.com/p/C92N9F3BybM/",
+    "https://www.san-ei-metal.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

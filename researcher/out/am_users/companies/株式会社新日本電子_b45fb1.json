@@ -1,0 +1,408 @@
+{
+ "name": "株式会社新日本電子",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:22:29.724654+00:00",
+ "official_url": "http://www.snd-inc.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "新潟県長岡市関原町1丁目1046 TEL(0258)46-3047 FAX(0258)46-3287",
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役  小熊　要",
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "18名",
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属プレス・プラスチック成形・組立・梱包",
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "販売先",
+    "value": "東芝ホームテクノ 株式会社 株式会社佐文工業所 株式会社新潟成型 ハリオグラス株式会社 ＡＧＣテクノグラス株式会社 清水工業株式会社 エヌエスアドバンテック株式会社",
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "金型手配⇒金属加工⇒ﾌﾟﾗｽﾁｯｸ ｲﾝｻｰﾄ射出成形⇒組立の一括生産を確立",
+    "url": "http://www.snd-inc.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "福島・栃木・宮城を拠点に、大手電機メーカー等からの多彩な電子機器製品の製造を受託しています",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新日本電子株式会社は、製品開発・製造や人材育成を通して、ステークホルダーの皆さまとともに豊かな社会づくりに取り組んでいます",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービスのお問い合わせ、",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービスのお問い合わせ、",
+    "url": "https://www.sndk.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様、価格のお問い合わせ、",
+    "url": "https://www.sndk.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品・サービスのお問い合わせ、",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "その他当社へのお問い合わせは、",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【重要なお知らせ】当社代表を装ったなりすましメールに関する注意喚起",
+    "url": "https://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービスのお問い合わせ、",
+    "url": "https://www.sndk.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "その他当社へのお問い合わせは、",
+    "url": "https://www.sndk.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様、価格のお問い合わせ、",
+    "url": "https://www.sndk.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "一般・その他お問い合わせ｜お問い合わせ｜新日本電子株式会社",
+    "url": "https://www.sndk.co.jp/contact/others/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "新日本電子株式会社 | 無線通信・電子機器の開発・製造・保守サービス — 福島・栃木・宮城を拠点に、大手電機メーカー等からの多彩な電子機器製品の製造を受託しています。 私たち新日本電子株式会社は、お客様から期待されるパートナーとして、お客様とともに喜びと感動を共有できる活力ある企業を目指しています。",
+    "url": "http://www.sndk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新日本電子について | 新日本電子株式会社 — 会社概要 沿革 組織体制 拠点・アクセス 社会に対する取り組み 品質方針 環境方針 情報セキュリティ方針 個人情報保護方針 事業案内 テクノロジー 開発・設計・製造事業 フィールドサービス事業 製造請負事業 お問い合わせ ビジネスパートナー企業募集 ...",
+    "url": "https://www.sndk.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - snd-inc.jp会社概要 | 新電子株式会社株式会社新日本電子ホームページ会社概要 | 会社情報 | JEOL 日本電子株式会社企業情報 | 新日本電子 本社 - Powered by イプロスものづくり — 会社概要 主要設備 射出成形 金属プレス 組立 お問合せ TOP お問い合わせはこちら 新電子株式会社 〒181-0014 東京都三鷹市野崎3-22-20 0422-31-2987 (代表) KES･環境マネジメントシステム･スタンダード認証取得 登録番号:KES2-7-0049 私たちが創りだします！ 可能性と活力ある未来! 金型手配⇒金属加工⇒ﾌﾟﾗｽﾁｯｸ ｲﾝｻｰﾄ射出成形⇒組立の一括生産を確立 会社概要 主要設備 射出成形 金属プレス 組立 お問合せ TOP 日本電子 (JEOL) の企業情報をご紹介。 電子顕微鏡 (TEM,SEM) 、核磁気共鳴装置 (",
+    "url": "https://www.snd-inc.jp/gaiyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 新電子株式会社株式会社新日本電子ホームページ会社概要 | 会社情報 | JEOL 日本電子株式会社企業情報 | 新日本電子 本社 - Powered by イプロスものづくり — お問い合わせはこちら 新電子株式会社 〒181-0014 東京都三鷹市野崎3-22-20 0422-31-2987 (代表) KES･環境マネジメントシステム･スタンダード認証取得 登録番号:KES2-7-0049 私たちが創りだします！ 可能性と活力ある未来! 金型手配⇒金属加工⇒ﾌﾟﾗｽﾁｯｸ ｲﾝｻｰﾄ射出成形⇒組立の一括生産を確立 会社概要 主要設備 射出成形 金属プレス 組立 お問合せ TOP 日本電子 (JEOL) の企業情報をご紹介。 電子顕微鏡 (TEM,SEM) 、核磁気共鳴装置 (NMR) や質量分析装置 (MS) などの理科学計測機器・半導体関連機器・産業機器をグローバルに展開",
+    "url": "https://www.shindenshi.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新日本電子ホームページ — 私たちが創りだします！ 可能性と活力ある未来! 金型手配⇒金属加工⇒ﾌﾟﾗｽﾁｯｸ ｲﾝｻｰﾄ射出成形⇒組立の一括生産を確立 会社概要 主要設備 射出成形 金属プレス 組立 お問合せ TOP",
+    "url": "https://www.snd-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 新日本電子 本社 - Powered by イプロスものづくり — 新日本電子 本社の企業情報や製品・サービス、関連カタログをご紹介。 創業40年の移動・固定無線通信市場で蓄積したテクノロジーを活用し、開発・設計から製造・保守・修理全てに対しお客様貢献を致します。",
+    "url": "https://pr.mono.ipros.com/sndk/information/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 新日本電子株式会社 — 新日本電子株式会社へのお問い合わせはこちらのフォームをご利用ください。 製品・サービス（仕様・価格・見積もり）のご相談、ビジネスパートナーへのご応募など、内容に応じて窓口をご案内します。",
+    "url": "https://www.sndk.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "一般・その他お問い合わせ｜お問い合わせ｜新日本電子株式会社 — 社会に対する取り組み 品質方針 環境方針 情報セキュリティ方針 個人情報保護方針 事業案内 テクノロジー 開発・設計・製造事業 フィールドサービス事業 製造請負事業 お問い合わせ ビジネスパートナー企業募集 採用情報 会社案内 PDFダウンロード （7.78MB）",
+    "url": "https://www.sndk.co.jp/contact/others/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日本電子株式会社 / JEOL Ltd. | Akishima-shi Tokyo新日本電子 - Facebook株式会社新日本電子 - Facebook日本電子株式会社 / JEOL Ltd. added a new photo. - 日本電子株式会...日本電子サービス株式会社 - FacebookSEMICON JAPAN 2026... - 日本電子株式会社 / JEOL Ltd. | Facebook【新製品のご案内】 msFineAnalysis AI... - 日本電子株式会社 / JEOL... Nov 11, 2026 · 日本電子株式会社 / JEOL Ltd., Akishima. 677 followers · 86 talking about this · 81 were here. 電子顕微鏡、核磁気共鳴装置や質量分析計などの理科学機器および半導体関連・産業機器",
+    "url": "https://www.facebook.com/jeol.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新日本電子 - Facebook 新日本電子",
+    "url": "https://www.facebook.com/新日本電子-105333538305640/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新日本電子 - Facebook 株式会社新日本電子",
+    "url": "https://www.facebook.com/pages/株式会社新日本電子/1558331881109841/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.snd-inc.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.snd-inc.jp/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.snd-inc.jp/setubi.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.snd-inc.jp/gaiyou.bmp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sndk.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sndk.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shindenshi.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sndk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sndk.co.jp/contact/others/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jeol.co.jp/contacts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/jeol.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/新日本電子-105333538305640/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社新日本電子/1558331881109841/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新日本電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://eht.co.jp/small-lot/",
+    "http://www.sndk.co.jp/",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://denken-ec.com/trial/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://pr.mono.ipros.com/sndk/product/detail/2000808306/",
+    "https://www.ipros.com/product/detail/2000808306/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新日本電子 会社概要 事業内容",
+   "results": [
+    "https://www.sndk.co.jp/about/",
+    "https://www.snd-inc.jp/gaiyo.html",
+    "https://www.shindenshi.co.jp/company/about.html",
+    "https://www.snd-inc.jp/",
+    "https://pr.mono.ipros.com/sndk/information/",
+    "https://www.sndk.co.jp/about/profile/",
+    "https://www.jeol.co.jp/corporate/outline/about.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新日本電子 お問い合わせ メール",
+   "results": [
+    "https://www.sndk.co.jp/contact/",
+    "https://www.sndk.co.jp/contact/others/",
+    "https://www.jeol.co.jp/contacts/",
+    "https://www.jeol.co.jp/contacts/service_support.html",
+    "https://www.shinnihon-group.co.jp/inquiry/",
+    "http://www.njd.co.jp/menu/a6.html",
+    "https://www.nissin-elc.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新日本電子",
+   "results": [
+    "https://note.com/sankituushin/n/n081d133f35a6",
+    "https://note.com/sankituushin/n/nc6407e3b4215",
+    "https://note.com/natty_toucan386/n/n2136ff15698c",
+    "https://note.com/kakuka0904/n/n37bd084cb47d",
+    "https://note.com/sankituushin/n/nc9d90c82cf65",
+    "https://note.com/dopodomani/n/n3790ee028ea6",
+    "https://note.com/wanta473/n/ne383691dfb71"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新日本電子",
+   "results": [
+    "https://x.com/jeol_japan",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://x.com/JEOL_Japan/status/2108488436826980398",
+    "https://x.com/JEOL_Japan/status/2099634353336656120",
+    "https://x.com/JEOL_Japan/status/2064901975817261150",
+    "https://x.com/JEOL_Japan/status/2055196494136041594"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新日本電子",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 新日本電子",
+   "results": [
+    "https://www.facebook.com/jeol.jp/",
+    "https://www.facebook.com/新日本電子-105333538305640/",
+    "https://www.facebook.com/pages/株式会社新日本電子/1558331881109841/",
+    "https://www.facebook.com/nihondenshi.jp/",
+    "https://www.facebook.com/jeol.jp/posts/semicon-japan-2026日程2026年12月9日水-11日金-10001700会場東京ビッグサイト-東展示棟1階2ホール-ブースnoe2636日本電/1634012432076197/",
+    "https://www.facebook.com/jeol.jp/photos/3696769123686280/",
+    "https://www.facebook.com/jeol.jp/posts/新製品のご案内msfineanalysis-ai-未知物質構造解析ソフトウェア質量分析計-ms-ソフトウェア-先進のaiテクノロジーが実現する未知物質-構造解析/558885546255563/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新日本電子 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.sndk.co.jp/about/profile/",
+    "https://www.sndk.co.jp/about/",
+    "https://the-shashi.com/tse/6951/executives/",
+    "https://kigyo-scope.jp/company/6951/ceo/",
+    "https://www.nippondenko.co.jp/company/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新日本電子 X 投稿",
+   "results": [
+    "http://www.sndk.co.jp/",
+    "https://x.com/webkanpr",
+    "https://x.com/njpw1972",
+    "https://japan.cnet.com/article/35245803/",
+    "https://note.com/pocketstudio/n/n7afabea20243",
+    "https://help.x.com/ja/resources/new-user-faq",
+    "https://esf.nikkei.co.jp/shikentakken/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部11頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部11頁・検索9回）"
+ }
+}

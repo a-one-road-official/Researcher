@@ -1,0 +1,1243 @@
+{
+ "name": "株式会社キョウデン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:20:15.805684+00:00",
+ "official_url": "https://www.kyoden.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "電子機器の開発･設計･部品調達・製造･実装･製品組立",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "label": "東北事業所",
+    "value": "東北 〒970-1144　福島県いわき市好間工業団地22-5 TEL.0246-36-4333　FAX.0246-36-3353 Google MAP プレマルチセンター 〒319-1556　茨城県北茨城市中郷町日棚字宝壺644-12 TEL. 0293-30-1771　FAX. 0293-30-1772 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "大阪事業所",
+    "value": "大阪 〒595-0075　大阪府泉大津市臨海町1-4-2 TEL. 0725-20-0015　FAX. 0725-20-6015 Google MAP めっきセンター 〒597-0093　大阪府貝塚市二色中町6-7 TEL. 072-430-5840　FAX. 072-430-5955 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "静岡事業所",
+    "value": "三福 〒410-2321　静岡県伊豆の国市三福80-2 TEL. 0558-76-0670　FAX. 0558-76-9814 Google MAP 狩野川 〒410-2318　静岡県伊豆の国市白山堂302-1 TEL. 0558-76-0670　FAX. 0558-76-9814 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プリント配線板の製造及び販売",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プリント配線板の調達･実装･品質管理･部品調達などのサポート",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プリント配線板の調達及び販売､検査",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "長野県上伊那郡箕輪町大字三日町482番地1 TEL. 0265-79-0012",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本部所在地",
+    "value": "東京都品川区西五反田8-1-5　五反田光和ビル2階 TEL. 03-5747-9622",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社(長野事業所)",
+    "value": "〒399-4603　長野県上伊那郡箕輪町大字三日町482番地1 TEL. 0265-79-0012　FAX. 0265-79-0081 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "34/4 Moo4, Yutthasat (331) Road, Bo-Win , Sriracha, Chonburi, 20230 Thailand Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "広東省東莞市長安鎮長安体育路18号 智慧大厦 1101室 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "香港铜锣湾希慎道33号利园一期19楼 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　宮永 圭一郎",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　　上山　晃",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "萩原　智弘",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "宮永　圭一郎",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "1,021名(2025年3月31日現在)",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "札幌営業所",
+    "value": "〒060-0807　北海道札幌市北区北7条西4-8-3 北口ヨシヤビル4階 TEL.011-700-5009 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "仙台営業所",
+    "value": "〒980-0014　宮城県仙台市青葉区本町1-5-31 シエロ仙台ビル4階 TEL.022-215-2681 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所",
+    "value": "〒141-0031　東京都品川区西五反田8-1-5 五反田光和ビル2階 TEL.050-5211-4850 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "横浜営業所",
+    "value": "〒222-0033　神奈川県横浜市港北区新横浜2-14-2 新横浜214ビル3階 TEL.045-393-9263 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "静岡営業所(エレキ)",
+    "value": "〒420-0853　静岡県静岡市葵区追手町9-22 読売静岡ビル2階 TEL.054-252-2461 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "長野営業所",
+    "value": "〒399-4603　長野県上伊那郡箕輪町大字三日町482-1 TEL.0265-79-0556 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "名古屋営業所",
+    "value": "〒450-0002　愛知県名古屋市中村区名駅4-4-10 名古屋クロスコートタワー14階 TEL.052-586-3733 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "大阪営業所",
+    "value": "〒541-0047　大阪府大阪市中央区淡路町3-1-5 淡路町ビル21　9階 TEL.06-6206-1200 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "label": "静岡営業所(メカ)",
+    "value": "〒410-2321　静岡県伊豆の国市三福80-2 TEL.0558-76-9452 Google MAP",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "基板･筐体･機構部品等の製品を構成するカスタム部品においても",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の開発･設計･部品調達・製造･実装･製品組立",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "多様なワークサイズ、豊富な基材ラインナップを保有し、圧倒的な提案力でお客様のニーズに対応",
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンやパソコン、テレビ、LED照明など身近なものや、自動車関連、医療関連、インフラ関連機器、産業機器などのあらゆる電子機器の製品企画・開発から、プリント配線板の設計、電子部品の調達、製造、実装と、メカ分野の設計から製造、最終製品組立、各種公的認証取得のサポートまでご提供しています",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年7月に電子機器､工業用ロボットの設計及び一般電化製品の販売を目的に設立｡翌年よりプリント基板の一部製造と検査業務を開始しました｡",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年､私たちは､電子機器､工業用ロボット､一般電化製品を扱う",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立まで、完成品をお届け",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画から完成まで、全てを一貫して自社工場で対応いたします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "たった1枚からの短納期製造や小･中ロット製品基板の製造をビルドアップ･多層プリント配線板を中心とした多様な製品ラインナップでお客様のご要望にお応えします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "自社にて製品の組立を行い、完成品の形にします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に接続するケーブル類、コネクタの用意やハーネス加工、専用の治工具の製作もいたします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発期間短縮、",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は､放熱部品の直下が高速厚銅めっきで充填されており､熱伝導の高い銅でダイレクトに基板下部に接続され放熱される構造となっています｡",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品の場合､厚銅めっきを用いるため形状､大きさが自由に設定でき､アルミ基板、銅ベース基板では困難であったビルドアップ層構成にも対応可能（図3・図4）かつ銅インレイでは対応困難な0.4mm以下の薄板部品基板にも対応でき、高放熱部品の放熱対策に寄与し、5G/6G基地局用パワーアンプ、パワー半導体部品の高周波対応と高放熱対策への対応も可能となります",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "図4： 開発製品 基板断面図",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに応える製品を提供しています",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "業種、製品サイズ問わず幅広く対応可能",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "開発から製造、実装組立まで、“ものづくり”におけるすべての工程を自社で保有しているため、工数の削減と試作時から量産を見据えたものづくりを行うことで、高品質な製品をお届けすることが可能です",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "経験豊富な営業担当がお客様の専任コンシェルジュとして製品実現のお手伝いをいたします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューション・製品 | 株式会社キョウデン",
+    "url": "https://www.kyoden.co.jp/onestop-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/onestop-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/onestop-solution/ems/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の開発が加速する5G／6G情報端末、IoT端末、先端医療機器、非接触型サービスロボット、高速センシング…",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/message/",
+    "pass": 1
+   },
+   {
+    "quote": "出来うる限りの供給継続、早期の復旧に努め、製品供給責任を果たします",
+    "url": "https://www.kyoden.co.jp/corporate/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/corporate/financial-results/",
+    "pass": 1
+   },
+   {
+    "quote": "良い製品づくりは、良いチームワークから",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した品質管理、自社製造の誇りをかけて、一枚から信頼される製品をつくり続けています",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の企画・設計開発、製造を国内から海外まで",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年7月に電子機器、工業用ロボットの設計及び一般電化製品の販売を目的に設立",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "本社以外の工場でもお弁当のラインナップを増やすなど、従業員の健康と元気を支えています",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "指定したパネルサイズに対して、単面データの製品サイズやマージン距離を考慮し自動配置します",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "過去の編集内容、確認内容の履歴を残すことで情報共有ができる為、編集がルール化され、製品の品質向上、短納期対応に繋がります",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の企画開発から設計・調達・製造・実装・組立・完成品のお届けまで",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "５．製品のライフサイクルを考慮し、環境に配慮した製品開発を推進します",
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "みなさんの家にある電化製品の中にも、キョウデンが作った",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "構想段階の試作開発から基板製造・実装まで、",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一部の工程だけでも、1枚の試作基板のみでも、",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで短納期･低価格･高品質でフルサポートします",
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、同じ工場・ラインで製造し、安定品質を保証",
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の段階から配慮し、",
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から製造までの一貫メーカーとして､多品種少量プリント配線基板の製造･販売を開始",
+    "url": "https://www.kyoden.co.jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "一部の工程だけでも、​​​​​どんな工程からでも、1枚の試作基板からでも、国内外の量産も",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "いち早く市場へと導くキョウデンの試作短納期製造",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "試作短納期製造サービスで、",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階から並行してスタート！ 少量から量産まで調達可能",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "開発から製造、実装組立まで、“ものづくり”におけるすべての工程を自社で保有しているため、工数の削減と試作時から量産を見据えたものづくりを行うことで、高品質な製品をお届けすることが可能です",
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、試作から量産まで",
+    "url": "https://www.kyoden.co.jp/onestop-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで同一ライン・同一工場のため、イニシャルを最低限に抑えることができます",
+    "url": "https://www.kyoden.co.jp/onestop-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産の製造から組立までを社内で一貫対応している当社だからこそ、",
+    "url": "https://www.kyoden.co.jp/onestop-solution/ems/",
+    "pass": 1
+   },
+   {
+    "quote": "実装時に起こる可能性のある不具合を基板製造の段階から発見・修正を行うことで、お客様の試作に掛かるコスト・リードタイムを削減に貢献します",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "FPGA需要の増加 IoTとAIの台頭やカスタマイズ可能なソリューションに対する要求の増加により、FPGA市場価値は上がっており、日本では産業オートメーションやロボット工学の成長により需要が高まっていることは周知の事実であります",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンやパソコン、テレビ、LED照明など身近なものや、自動車関連、医療関連、インフラ関連機器、産業機器などのあらゆる電子機器の製品企画・開発から、プリント配線板の設計、電子部品の調達、製造、実装と、メカ分野の設計から製造、最終製品組立、各種公的認証取得のサポートまでご提供しています",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年7月に電子機器､工業用ロボットの設計及び一般電化製品の販売を目的に設立｡翌年よりプリント基板の一部製造と検査業務を開始しました｡",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年､私たちは､電子機器､工業用ロボット､一般電化製品を扱う",
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "pass": 1
+   },
+   {
+    "quote": "培った技術と最新鋭の設備により、プレス・板金加工・射出成形・金型・塗装・切削・溶接等、最適な製造手段をご提案",
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品の場合､厚銅めっきを用いるため形状､大きさが自由に設定でき､アルミ基板、銅ベース基板では困難であったビルドアップ層構成にも対応可能（図3・図4）かつ銅インレイでは対応困難な0.4mm以下の薄板部品基板にも対応でき、高放熱部品の放熱対策に寄与し、5G/6G基地局用パワーアンプ、パワー半導体部品の高周波対応と高放熱対策への対応も可能となります",
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の内製化や生産効率の改善等、",
+    "url": "https://www.kyoden.co.jp/onestop-solution/ems/",
+    "pass": 1
+   },
+   {
+    "quote": "FPGA需要の増加 IoTとAIの台頭やカスタマイズ可能なソリューションに対する要求の増加により、FPGA市場価値は上がっており、日本では産業オートメーションやロボット工学の成長により需要が高まっていることは周知の事実であります",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "キョウデンは、電子機器の高機能及び小型化が進み高密度・高集積半導体の採用に直面する様々な課題解決に向け狭隣接実装技術を確立しました",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の開発が加速する5G／6G情報端末、IoT端末、先端医療機器、非接触型サービスロボット、高速センシング…",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年7月に電子機器、工業用ロボットの設計及び一般電化製品の販売を目的に設立",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "5G、IoT、AI、データマイニング、自動運転、医療ロボット、IT農業、次世代防災、環境エネルギー、超高速公共交通、高度社会インフラなど、これから立ちあがっていく市場には、キョウデンの技術が欠かせません",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "オートメーション化された生産現場、通年で温湿度環境が一定なクリーンルーム、ロボット化による身体負荷軽減、DX化やIT化による効率化などが進み、クリーンな職場が多い製造業です",
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲームから自動車まで、あらゆる機械に必要な 「プリント",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "キョウデン短納期・高品質の秘密はCAMセンター",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その秘密の一つとして、データ受入体制の確立で生産工場を支えるCAMセンターの存在があります",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "60名以上のCAM編集者が、お客様から支給されたガーバーデータを即時に製造可能なデータに編集を行います",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "キョウデン短納期・高品質の秘密はCAMセンター",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "その秘密の一つとして、データ受入体制の確立で生産工場を支えるCAMセンターの存在があります",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "60名以上のCAM編集者が、お客様から支給されたガーバーデータを即時に製造可能なデータに編集を行います",
+    "url": "https://www.kyoden.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "キョウデン短納期・高品質の秘密はCAMセンター | 株式会社キョウデン",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "キョウデン短納期・高品質の秘密はCAMセンター",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "その秘密の一つとして、データ受入体制の確立で生産工場を支えるCAMセンターの存在があります",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "60名以上のCAM編集者が、お客様から支給されたガーバーデータを即時に製造可能なデータに編集を行います",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMプロセスの多くが自動化されたことで、製造への移行がスムーズになり手動作業による不具合の発生防止と編集時間を短縮し生産効率が向上しました",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "◎自動面付けシステム（CAMPAS＝CAM Panel Auto System）",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   },
+   {
+    "quote": "CAMセンターにはお客様に関する情報を纏めたドキュメントが存在します",
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "筐体・板  ・射出成形 | 株式会社 キョウデン — 筐体・板  ・射出成形 | 株式会社 キョウデン 株式会社キョウデン https://www.kyoden.co.jp > ソリューション・製品",
+    "url": "https://www.kyoden.co.jp/onestop-solution/processing/",
+    "pass": 3
+   },
+   {
+    "quote": "部品実装 | 株式会社 キョウデン — 部品実装 | 株式会社 キョウデン 株式会社キョウデン https://www.kyoden.co.jp > ソリューション・製品",
+    "url": "https://www.kyoden.co.jp/onestop-solution/implementation/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 キョウデン — 会社概要 | 株式会社 キョウデン 株式会社キョウデン https://www.kyoden.co.jp > 企業情報",
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 | 株式 会社キョウデン — 企業 情報 | 株式 会社キョウデン 株式会社キョウデン https://www.kyoden.co.jp > corporate",
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "事業 所・グループ 会社 | 株式 会社キョウデン — 事業 所・グループ 会社 | 株式 会社キョウデン 株式会社キョウデン https://www.kyoden.co.jp > 企業情報",
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) キョウデン の 会社概要 | マイナビ2028 — (株) キョウデン の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp91370 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91370/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "キョウデン - Wikipedia — キョウデン - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > キョウデン",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "ソリューション・製品についての お問い合わせ - キョウデン — ソリューション・製品についての お問い合わせ - キョウデン 株式会社キョウデン https://www.kyoden.co.jp > contact-us",
+    "url": "https://www.kyoden.co.jp/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 キョウデン | プリント基板の総合メーカー — 株式会社 キョウデン | プリント基板の総合メーカー 株式会社キョウデン https://www.kyoden.co.jp",
+    "url": "https://www.kyoden.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | 株式会社 キョウデン — プライバシーポリシー | 株式会社 キョウデン 株式会社キョウデン https://www.kyoden.co.jp > privacy-policy",
+    "url": "https://www.kyoden.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 キョウデン - 電気設備工事なら ... — お問い合わせ | 株式会社 キョウデン - 電気設備工事なら ... kyou-den.jp https://www.kyou-den.jp > contact",
+    "url": "https://www.kyou-den.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ノイズに関する課題解決実績ブック | 株式会社 キョウデン — ノイズに関する課題解決実績ブック | 株式会社 キョウデン 株式会社キョウデン https://www.kyoden.co.jp > download-files > noizubook",
+    "url": "https://www.kyoden.co.jp/download-files/noizubook/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 キョウデン 東北工場｜【いわきアカデミア ... - note 株式会社 キョウデン 東北工場｜【いわきアカデミア ... - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "株式会社キョウデン 東北工場｜【いわきアカデミア】いわきの会社発見ガイドブック",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   },
+   {
+    "quote": "【いわきアカデミア】いわきの会社発見ガイドブック",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   },
+   {
+    "quote": "ゲームから自動車まで、あらゆる機械に必要な 「プリント",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   },
+   {
+    "quote": "みなさんの家にある電化製品の中にも、キョウデンが作った",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   },
+   {
+    "quote": "の色や形・大きさがどんどん変わっていくことを一緒に学びましょう。",
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "設計・基板・EMSをつなぐ キョウデン です【公式】 - X 設計・基板・EMSをつなぐ キョウデン です【公式】 - X X https://x.com > kyoden_official",
+    "url": "https://x.com/kyoden_official",
+    "pass": 3
+   },
+   {
+    "quote": "Hallo.artwork on X: \"#活俠傳 #활협전 #カッ キョウデン ... Hallo.artwork on X: \"#活俠傳 #활협전 #カッ キョウデン ... X https://x.com > @Hallo_artwork",
+    "url": "https://x.com/Hallo_artwork/status/2094406757326147644",
+    "pass": 3
+   },
+   {
+    "quote": "Shadow sensei(雪豆先生) on X: \"#活俠傳 #カッ キョウデン ... Shadow sensei(雪豆先生) on X: \"#活俠傳 #カッ キョウデン ... X https://x.com > @the29657036",
+    "url": "https://x.com/the29657036/status/2122993733205717146",
+    "pass": 3
+   },
+   {
+    "quote": "設計・基板・EMSをつなぐ キョウデン です【公式】 on X ... 設計・基板・EMSをつなぐ キョウデン です【公式】 on X ... X https://x.com > @kyoden_official",
+    "url": "https://x.com/kyoden_official/status/2112101296899858503",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株） キョウデン - LinkedIn （株） キョウデン - LinkedIn LinkedIn https://jp.linkedin.com > company > （株）キョウデン",
+    "url": "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroshi Nagata - 株式会社 キョウデン - 人事部長 - LinkedIn Hiroshi Nagata - 株式会社 キョウデン - 人事部長 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/hiroshi-nagata-8610a6187",
+    "pass": 3
+   },
+   {
+    "quote": "Tsuneto Okuno - 株式会社 キョウデン - CHRO タレント ... Tsuneto Okuno - 株式会社 キョウデン - CHRO タレント ... LinkedIn https://jp.linkedin.com > tsuneto-okuno-78010434",
+    "url": "https://jp.linkedin.com/in/tsuneto-okuno-78010434",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "カブシキカイシャ キョウデン - Facebook カブシキカイシャ キョウデン - Facebook Facebook https://www.facebook.com > kyou.den.den.den",
+    "url": "https://www.facebook.com/kyou.den.den.den/",
+    "pass": 3
+   },
+   {
+    "quote": "キョウデン - Home | Facebook キョウデン - Home | Facebook Facebook https://www.facebook.com > pages > キョウデン",
+    "url": "https://www.facebook.com/pages/%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3/186754021841808",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル投資会社カーライル、 キョウデン の株式を取得 グローバル投資会社カーライル、 キョウデン の株式を取得 Facebook https://www.facebook.com > emsjp > posts > グローバル...",
+    "url": "https://www.facebook.com/emsjp/posts/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E6%8A%95%E8%B3%87%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3%E3%81%AE%E6%A0%AA%E5%BC%8F%E3%82%92%E5%8F%96%E5%BE%97/1074067978099581/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 キョウデン | Yokohama Kanagawa - Facebook 株式会社 キョウデン | Yokohama Kanagawa - Facebook Facebook https://www.facebook.com > 株式会社キョウデン-100054...",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3-100054371073544/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyoden.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/about-kyoden/mass-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/about-kyoden/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/about-kyoden/total-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/about-kyoden/advanced-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/about-kyoden/quick-delivery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/onestop-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/onestop-solution/ems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/corporate/financial-results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/case/case20241217-01-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/recruit/recruitment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/catalogue-washer.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/%E7%92%B0%E5%A2%83%E3%83%87%E3%83%BC%E3%82%BF2025%E5%B9%B4%E5%BA%A6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/financial-results/ir_20250630.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/pdf/financial-results/ir_20240331.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-bg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-icon1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-icon2.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-icon3.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-img01.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/system-img02.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/network-map_.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/office-img01.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/office-img02.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/office-img03.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/office-img04.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyoden.co.jp/content2/wp-content/themes/kyoden-theme/dist/img/about-kyoden/mass-production/office-img05.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kyoden_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Hallo_artwork/status/2094406757326147644",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/the29657036/status/2122993733205717146",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyoden_official/status/2112101296899858503",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroshi-nagata-8610a6187",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tsuneto-okuno-78010434",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyou.den.den.den/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3/186754021841808",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/emsjp/posts/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E6%8A%95%E8%B3%87%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3%E3%81%AE%E6%A0%AA%E5%BC%8F%E3%82%92%E5%8F%96%E5%BE%97/1074067978099581/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3-100054371073544/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyoden_official",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "キョウデン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kyoden.co.jp/onestop-solution/processing/",
+    "https://www.kyoden.co.jp/onestop-solution/implementation/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://mono.ipros.com/company/detail/316571/category/",
+    "https://shinko56.com/plastic.html",
+    "https://service.indexpro.co.jp/article/AdArticle/89"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "キョウデン 会社概要 事業内容",
+   "results": [
+    "https://www.kyoden.co.jp/corporate/profile/",
+    "https://www.kyoden.co.jp/corporate/",
+    "https://www.kyoden.co.jp/corporate/office/",
+    "https://job.mynavi.jp/28/pc/search/corp91370/outline.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3",
+    "https://herp.careers/careers/companies/kyoden",
+    "https://www.kyoden.co.jp/recruit/",
+    "https://www.cognavi.jp/catalog/003437/000002/",
+    "https://compalyze.co.jp/company/5010001248525",
+    "https://ja.wikipedia.org/wiki/キョウデン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "キョウデン お問い合わせ メール",
+   "results": [
+    "https://www.kyoden.co.jp/contact-us/",
+    "https://www.kyoden.co.jp/",
+    "https://www.kyoden.co.jp/privacy-policy/",
+    "https://www.kyou-den.jp/contact/",
+    "https://www.kyoden.co.jp/download-files/noizubook/",
+    "https://www.kyoden.co.jp/corporate/profile/",
+    "https://kyouden.info/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B/",
+    "https://mono.ipros.com/company/detail/316571/",
+    "https://www.kyoden.co.jp/download-files/buildup/",
+    "https://kyouden.info/お問合せ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com キョウデン",
+   "results": [
+    "https://note.com/iwaki_academia02/n/n51d975201b2b",
+    "https://note.com/iwaki_academia/n/n70527b32f3fe",
+    "https://note.com/kotouda/n/n9d01e8509d6e",
+    "https://note.com/digitalmice/n/n86e3823a9365",
+    "https://note.com/kando00/n/ne79ac8c96790?hl=en",
+    "https://note.com/springfield_1903/n/nccba55f90f0b",
+    "https://note.com/mtca_osaka/n/n9cd9f9b8dc46",
+    "https://note.com/cosmcorp/n/n5c1ba8c583a4",
+    "https://note.com/alen/n/nbc7ea1e8cb88",
+    "https://note.com/akizukibocchi/n/nfe1efb0b2cc0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com キョウデン",
+   "results": [
+    "https://x.com/kyoden_official",
+    "https://x.com/Hallo_artwork/status/2094406757326147644",
+    "https://x.com/the29657036/status/2122993733205717146",
+    "https://x.com/kyoden_official/status/2112101296899858503",
+    "https://x.com/kyoden_official/status/2115708132676759751?utm_source=yjrealtime&utm_medium=search",
+    "https://x.com/kyoden_official/status/2112816618279719025",
+    "https://x.com/Mortal_jp/status/2076592697918550490",
+    "https://x.com/the29657036/status/2122993733205717146/photo/1",
+    "https://x.com/kessan_db/status/1973230160846659719",
+    "https://x.com/kyoden_official/status/2090292085236899979"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com キョウデン",
+   "results": [
+    "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3",
+    "https://jp.linkedin.com/company/kyoden-limited",
+    "https://jp.linkedin.com/in/hiroshi-nagata-8610a6187",
+    "https://jp.linkedin.com/in/tsuneto-okuno-78010434",
+    "https://jp.linkedin.com/in/kota-hirayama-92191013",
+    "https://www.linkedin.com/posts/keiichiro-miyanaga-284a12b0_%E7%A4%BE%E9%95%B7%E3%81%82%E3%81%84%E3%81%95%E3%81%A4-activity-7312060882719514624-PMTU",
+    "https://www.linkedin.com/company/kyoden",
+    "https://jp.linkedin.com/in/naofumi-hori-32a8b8b4",
+    "https://jp.linkedin.com/in/%E8%8D%89%E7%BE%8E-%E6%9E%97%E7%94%B0-1417b2190"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com キョウデン",
+   "results": [
+    "https://www.facebook.com/kyou.den.den.den/",
+    "https://www.facebook.com/pages/%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3/186754021841808",
+    "https://www.facebook.com/emsjp/posts/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E6%8A%95%E8%B3%87%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3%E3%81%AE%E6%A0%AA%E5%BC%8F%E3%82%92%E5%8F%96%E5%BE%97/1074067978099581/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3-100054371073544/",
+    "https://www.facebook.com/100044972020033/posts/%E4%BB%8A%E4%BC%8A%E8%B1%86%E3%81%AE%E5%9B%BD%E5%B8%82%E3%81%AFlovot%E6%8E%A8%E3%81%97%E3%81%A7%E3%81%99-%E6%9C%AC%E5%B8%82%E3%81%AE%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B7%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%95%E3%82%93%E3%81%A7%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%83%A9%E3%83%9C%E3%83%83%E3%83%88%E3%81%93%E3%82%8C%E3%81%8C%E4%BB%8A%E5%A4%A7%E4%BA%BA%E6%B0%97%E3%81%A7%E3%83%A9%E3%83%9C%E3%83%83%E3%83%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%8C%E5%A2%97%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%82%82%E3%81%AF%E3%82%84%E3%83%A9%E3%83%9C%E3%83%83%E3%83%88%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%A7/1719019429607108/",
+    "https://www.facebook.com/HarvardYenchingInstitute/posts/a-recent-addition-to-our-library-highlights-series-looks-at-a-handwritten-draft-/1869067551889373/",
+    "https://www.facebook.com/HonkaiStarRail/posts/myriad-celestia-trailer-kyoden-a-cleave-across-the-transient-world-honkai-star-r/463042282732623/",
+    "https://www.facebook.com/LOVOT.official/posts/lovot-infolovot%E3%81%A8%E8%A1%8C%E3%81%8F%E4%BC%8A%E8%B1%86%E3%81%AE%E5%9B%BD%E5%B8%82%E3%82%92%E5%B7%A1%E3%82%8B1%E6%B3%8A2%E6%97%A5%E3%83%90%E3%82%B9%E3%83%84%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%A7%E3%82%A6%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B7%E3%82%B8%E3%83%A7%E3%83%B3%E7%B7%A8%E3%81%AE%E9%96%8B%E5%82%AC%E3%81%8C%E6%B1%BA%E5%AE%9A-%E9%96%8B%E5%82%AC%E6%97%A52026%E5%B9%B41%E6%9C%8818%E6%97%A5%E6%97%A5-1%E6%9C%8819%E6%97%A5%E6%9C%88%E7%94%B3%E8%BE%BC%E6%9C%9F%E9%96%932/1416921233770030/",
+    "https://www.facebook.com/hardrock0114/?locale=ja_JP",
+    "https://www.facebook.com/p/キョウデン-100084216690036/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "キョウデン note 社長",
+   "results": [
+    "https://www.kyoden.co.jp/corporate/profile/",
+    "https://www.kyoden.co.jp/corporate/message/",
+    "https://note.com/cosmcorp/n/n5c1ba8c583a4",
+    "https://prtimes.jp/main/html/rd/p/000000006.000088689.html",
+    "https://www.openwork.jp/a0910000000FrS6/analysis/",
+    "https://www.nikkei.com/article/DGKKZO27621990S8A300C1TJ1000/",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.kyoden.co.jp/",
+    "https://ja.wikipedia.org/wiki/キョウデン",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "キョウデン X 投稿",
+   "results": [
+    "https://x.com/kyoden_official",
+    "https://syukatsu-kaigi.jp/companies/22894/post_items/6/word_mouths",
+    "https://www.openwork.jp/company_answer.php?m_id=a0910000000FrS6",
+    "https://careerconnection.jp/review/13336/whiteblack/",
+    "https://www.reddit.com/r/HonkaiStarRail_leaks/comments/1bkqfwh/myriad_celestia_trailer_kyoden_a_cleave_across/?tl=ja",
+    "https://www.nikkei.com/article/DGXZQOUC20CRX0Q1A021C2000000/",
+    "https://jpcb.jp/factory/?m=index&shid=287",
+    "https://minkabu.jp/stock/6881",
+    "https://ja.wikipedia.org/wiki/キョウデン",
+    "https://x.com/kyoden_official/status/2117164816955847016"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像17件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式19頁／PDF・画像17件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式19頁／PDF・画像17件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式19頁／PDF・画像17件／外部14頁・検索9回）"
+ }
+}

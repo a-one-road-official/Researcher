@@ -1,0 +1,950 @@
+{
+ "name": "有限会社熊倉製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:36:57.960867+00:00",
+ "official_url": "http://www.kumakura-s.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "縦型マシニングセンタ キタムラ機械 Mycenter-4Xi 920ｘ510ｘ510 2軸ﾛｰﾀﾘｰﾃｰﾌﾞﾙ付5軸制御 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "縦型マシニングセンタ 大阪機工 MCV350 650ｘ350ｘ400 ﾛｰﾀﾘｰﾃｰﾌﾞﾙ付4軸制御 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "横型マシニングセンタ 新潟鉄工所 HN50C 800ｘ700ｘ580 □500 任意割り出し2APC －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "横型マシニングセンタ キタムラ機械 Mycenter-HX400iF 735ｘ610ｘ610 □400 任意割り出し2APC －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "横型マシニングセンタ マキノ A55 560ｘ560ｘ560 □400 任意割り出し2APC －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "横型マシニングセンタ ニイガタマシンテクノ SPN40 600ｘ580ｘ560 □400 任意割り出し2APC 2005年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-25B/500 φ260ｘ530 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-25MC/500 φ230ｘ550　4つ爪兼用 回転工具付 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-25MC/500 φ230ｘ550　回転工具付 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-35B/750 φ420ｘ780 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 CL-25A φ450ｘ450 フォーカートチャック付 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 CL2000BM φ217ｘ313　4つ爪兼用 回転工具付 2005年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "三次元座標測定機 東京精密 VF600A 600ｘ500ｘ300 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "表面粗さ測定機 東京精密 SURFCOM FLEX-50A X軸 50㎜(駆動部) 速度0.15～1.5㎜/s 2013年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "輪郭形状測定機 東京精密 1600D-13 50ｘ100 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "縦型マシニングセンタ アキラセイキ SV1050 1,050ｘ540ｘ560 2016年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "ハンディプローブ三次元測定器 キーエンス ＸＭ - 2,017年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河丙239番地9",
+    "url": "https://www.kumakura-s.co.jp/stainless.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "川船団地工場",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "label": "工場敷地面積",
+    "value": "965平方メートル",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場建物延面積",
+    "value": "798平方メートル",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場敷地面積",
+    "value": "7,260平方メートル",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場建物延面積",
+    "value": "825平方メートル",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型マシニングセンタ キタムラ機械 Mycenter-2Xif 510ｘ355ｘ460　2APC 2006年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型マシニングセンタ キタムラ機械 Mycenter-3X 760ｘ455ｘ460　2APC －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型マシニングセンタ 大阪機工 VP400 2APC 2008年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型マシニングセンタ アキラセイキ RMV700APC 2APC 2010年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型マシニングセンタ アキラセイキ SR3 762X410X460 2011年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "横型マシニングセンタ 牧野フライス製作所 a51n 560ｘ640ｘ640 □400任意割り出し2APC 2015年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "横型マシニングセンタ 牧野フライス製作所 a51nXC2 560ｘ640ｘ640 □400任意割り出し2APC 2017年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "横型マシニングセンタ キタムラ機械 Mycenter-300iG/400 460ｘ510ｘ560 □400任意割り出し8APC 2019年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "縦型NCフライス盤 笠原鉄工所 ファルコンK-1 610ｘ360ｘ450 北川ﾛｰﾀﾘｰﾃｰﾌﾞﾙ付簡易4軸制御 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 日立精機 NR20 φ210ｘ380 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 日立精機 CS20 φ150ｘ150 24テーブルローダー付 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 日立精機 TF-25 φ420ｘ600 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 オークマ LB15 φ250ｘ500 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 CL-20B φ310ｘ330 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-20 φ210ｘ520 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 ＤＭＧ森精機 SL-45B1500 φ490ｘ1530 －",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 オークマ LCS250 φ270ｘ280 2006年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 オークマ LB300 φ370ｘ500 2006年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 滝澤鉄工所 TCN-2100 VEL3GC φ160×100 ｶﾞﾝﾄﾘｰﾛｰﾀﾞｰ付 2018年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "CNC旋盤 オークマ LB3000EXⅡ φ340×500　4つ爪専用 回転工具付 2018年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "精密複合旋盤 中村留精密 WT-150Ⅱ φ190×515 2016年",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "label": "川船団地工場",
+    "value": "住所: 959-1513 新潟県南蒲原郡田上町大字川船河1692番地1",
+    "url": "https://www.kumakura-s.co.jp/stainless.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "熊倉 勝昌",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "15名",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "13名",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "品質向上を中心とした改善活動を継続し続け、大手建設機械メーカーの品質基準も満たす高品質の製品を提供しています",
+    "url": "https://www.kumakura-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大手建設機械メーカーの品質基準も満たす高品質の製品を提供しています",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンター、CNC旋盤などの工作機械で複雑な形状製品の切削加工を高精度に行い、",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "より満足いただける製品を提供できるようになってきました",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "１．当社は、建設機械、農機具、作業工具、原動機等の重要 製品の切削、溶接、組立において、安心して製品を提供し、",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "２．当社は、要求事項（顧客、法的、製品、規格、組織）への適合及び品質マネジメントシステムの有効性の継続的な改善に努めます",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "どうやって測定したらいいの？という製品まで全て測定",
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "最初は製品の着脱（加工する部品を工作機械に取り付け・取り外し）など簡単な作業から少しずつレベルアップして行っていってもらいます",
+    "url": "https://www.kumakura-s.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検査、出荷、受発注、外注管理",
+    "url": "https://www.kumakura-s.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "熊倉製作所のある新潟県の県央地区（三条市、燕市周辺）はステンレス製品を扱う会社が多い地域です",
+    "url": "http://www.kumakura-s.co.jp/kumakatsu/archives/101",
+    "pass": 1
+   },
+   {
+    "quote": "熊倉製作所のある新潟県の県央地区（三条市、燕市周辺）はステンレス製品を扱う会社が多い地域です",
+    "url": "https://www.kumakura-s.co.jp/kumakatsu/archives/category/stainless",
+    "pass": 1
+   },
+   {
+    "quote": "熊倉製作所のある新潟県の県央地区（三条市、燕市周辺）はステンレス製品を扱う会社が多い地域です",
+    "url": "https://www.kumakura-s.co.jp/kumakatsu/archives/101",
+    "pass": 1
+   },
+   {
+    "quote": "形状測定機 1 どうやって測定したらいいの？という製品まで全て測定",
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2044312/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "熊倉製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "品質向上を中心とした改善活動を継続し続け、大手建設機械メーカーの品質基準も満たす高品質の製品を提供しています",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "品質向上を中心とした改善活動を継続し続け、大手建設機械メーカーの品質基準も満たす高品質の製品を提供しています",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "品質向上を中心とした改善活動を継続し続け、大手建設機械メーカーの品質基準も満たす高品質の製品を提供しています",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "建設機械、医療機器などの部品の金属切削加工を行っています",
+    "url": "https://www.kumakura-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度の治具を短納期で制作することができるため、ごく短納期で量産化を実現することができます",
+    "url": "https://www.kumakura-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "建設機械、医療機器などの部品の金属切削加工を行っています",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や金型部品も対応できますので、切削加工のことならお任せください",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法・治具を工夫し、１サイクルの工程にて加工を完了させています",
+    "url": "https://www.kumakura-s.co.jp/stainless.html",
+    "pass": 1
+   },
+   {
+    "quote": "建設機械、食品機械、印刷機械、医療機器、ｴﾝｼﾞﾝ、作業工具、ﾊﾞﾙﾌﾞ、ｺﾚｯﾄ、ﾎﾟﾝﾌﾟ、ﾌﾟﾗﾝﾄなどの部品",
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "○建設機械、食品機械、印刷機械、医療機器、エンジン、作業工具、",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、 ２輪部品、産業機械部品、その他部品",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品や金型部品も対応できますので、切削加工のことならお任せください",
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "縦型マシニングセンター 7 5軸加工機でどんな形の単品も、量産品はﾃｰﾌﾞﾙ自動交換でﾉﾝｽﾄｯﾌﾟ生産",
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ＮＣフライス 1 360°任意角度設定可能 、回転ﾃｰﾌﾞﾙ付きで単品の細工に最適",
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その他各種工作機械 多数 汎用工作機械で単品加工品も対応",
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作から量産まで、金属切削加工のことならお任せください",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、金属切削加工のことならお任せください",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、金属切削加工のことならお任せください",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2014年6月10日 9:03 AM",
+    "url": "https://www.kumakura-s.co.jp/kumakatsu/archives/category/stainless",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熊倉製作所のカタログ一覧 | イプロスものづくり — Aug 18, 2014 · 熊倉製作所のカタログ一覧です。無料でダウンロードできます。熊倉製作所は、超短期間で高品質の量産化！切削加工のエキスパート有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています。 試作から量産まで、金属切削加工のことならお任せください。 横型 ...",
+    "url": "https://mono.ipros.com/company/detail/2044312/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "熊倉製作所の製品・サービス一覧｜イプロスものづくり — Aug 18, 2014 · 熊倉製作所 の製品・サービス一覧です。 超短期間で高品質の量産化！切削加工のエキスパート 有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています。 試作から量産まで、金属切削加工のことならお任せください。 横型マシニングセンター6台から、CNC旋盤まで ...",
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県の熊倉製作所 金属切削加工部品を超短納期で量産化 — 高精度の治具を制作するにあたり、信頼のおけるパートナー工場3社に依頼しています。 パートナー工場の技術力の高さはもちろんのこと、高品質の治具の制作依頼するために、 弊社のベテラン技術者を中心として、 治具発注（制作指示）のノウハウがあるため、 精度の高い治具を短納期で ...",
+    "url": "https://www.kumakura-s.co.jp/speed.html",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県の熊倉製作所 会社概要 - kumakura-s.co.jp株式会社 熊倉製作所 - 会社概要会社案内 - 株式会社 熊倉会社概要 | 株式会社 鎌倉製作所熊倉製作所 | 企業情報 | イプロスものづくり有限会社熊倉製作所 事業紹介 熊倉製作所 | イプロスものづくり — 新潟県加茂市に、熊倉貢之介により、各種機械器具及びその部品の加工及び販売修理に附帯する一切の業務を行うとして創業 昭和38年11月（1963） 資本金50万円で有限会社熊倉製作所設立 昭和49年8月（1974） 新潟県田上町に工場用地購入 昭和51年4月（1976） 金属プレス・精密板金 ＠engineer ＠engineerトップ ＠engineerとは メンバーについて サポーターについて 製造業関連ニュース一覧 製造業・ものづくりコラム一覧 メールマガジンバックナンバー ＠engineerより 文字サイズの変",
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "熊倉製作所 | 企業情報 | イプロスものづくり — Aug 18, 2014 · 超短期間で高品質の量産化！切削加工のエキスパート 有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています。 試作から量産まで、金属切削加工のことならお任せください。 横型マシニングセンター6台から、CNC旋盤まで多数の設備と熟練の技術で、様々なご ...",
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社熊倉製作所 事業紹介 熊倉製作所 | イプロスものづくり — 有限会社熊倉製作所は、建設機械、医療機器などの部品の金属切削加工を行っています。 試作から量産まで、金属切削加工のことならお任せください。 横型マシニングセンター6台から、CNC旋盤まで多数の設備と熟練の技術で、様々なご要望にお応えします。 特に、短納期で金属切削加工部品 ...",
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 熊倉製作所 - 会社概要 — 金属プレス・精密板金 ＠engineer ＠engineerトップ ＠engineerとは メンバーについて サポーターについて 製造業関連ニュース一覧 製造業・ものづくりコラム一覧 メールマガジンバックナンバー ＠engineerより 文字サイズの変更 新規登録 ログイン ソーシャルコミュニティ 製造業向け営業支援 ...",
+    "url": "https://www.atengineer.com/pr/kumasei/company",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県の熊倉製作所 お問合わせ — 超短納期で高品質の量産化！ 切削加工のエキスパート 熊倉製作所 0256-52-1673 会社案内のダウンロードはこちら Home 事業紹介 会社概要 採用情報 お問い合わせ ブログ",
+    "url": "https://www.kumakura-s.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MJ on X: \"@z88j8888 @korosuke2862496 熊倉製作所かな？ 今はやって... @z88j8888 @korosuke2862496 熊倉製作所かな？ 今はやってないかもしれないから売ってるのが最後かもしれないので。",
+    "url": "https://x.com/honest35136449/status/2127049985015615899",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 熊倉製作所 | Sumida-ku Tokyo - Facebook Apr 14, 2019 · 株式会社 熊倉製作所, Sumida-ku. 1 like. Local business",
+    "url": "https://www.facebook.com/p/株式会社-熊倉製作所-100070122078017/",
+    "pass": 3
+   },
+   {
+    "quote": "熊倉製作所 熊倉製作所 ... 熊倉製作所",
+    "url": "https://www.facebook.com/熊倉製作所-342315879248169/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 熊倉製作所 | Sumida-ku Tokyo - Facebook 株式会社 熊倉製作所, Sumida, Tokyo. 1 like. Local business",
+    "url": "https://www.facebook.com/people/株式会社-熊倉製作所/100070122078017/",
+    "pass": 3
+   },
+   {
+    "quote": "Masahiro Kumakura - Facebook Masahiro Kumakura Shibata-shi, Niigata · 株式会社 熊倉製作所 · Keio University Lives in Shibata, Niigata",
+    "url": "https://www.facebook.com/masahiro.kumakura.77/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "熊倉製作所 株式会社 - 株式会社熊倉製作所 - 代表取締役社長 | Linke... 株式会社熊倉製作所 - 代表取締役社長 · 職歴: 株式会社熊倉製作所 · 場所: 千葉県。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで熊倉製作所 株式会社さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/株式会社-熊倉製作所-2834725b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kumakura-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/stainless.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kumakura-s.co.jp/kumakatsu/archives/101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/kumakatsu/archives/category/stainless",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kumakura-s.co.jp/kumakatsu/archives/101",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kumakura-s.co.jp/kumakura.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kubo-co.net/column/3572.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2044312/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2044312/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2044312/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000183339/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumakuranukigata.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamakura-ss.co.jp/lp/trouble_rank/form.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/honest35136449/status/2127049985015615899",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-熊倉製作所-100070122078017/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/熊倉製作所-342315879248169/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-熊倉製作所/100070122078017/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/masahiro.kumakura.77/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/株式会社-熊倉製作所-2834725b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "熊倉製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kubo-co.net/column/3572.html",
+    "https://mono.ipros.com/company/detail/2044312/catalog/",
+    "https://mono.ipros.com/company/detail/2044312/category/",
+    "https://www.kumakura-s.co.jp/speed.html",
+    "https://www.kumakura-s.co.jp/",
+    "https://kumakuranukigata.com/products/",
+    "https://kumakuranukigata.com/services/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊倉製作所 会社概要 事業内容",
+   "results": [
+    "https://www.kumakura-s.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2044312/",
+    "https://mono.ipros.com/product/detail/2000183339/",
+    "https://www.atengineer.com/pr/kumasei/company",
+    "https://www.kamakura-ss.co.jp/company/outline/",
+    "https://www.kumakura-s.co.jp/",
+    "https://www.kumakura-net.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊倉製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kumakura-s.co.jp/contact.html",
+    "https://kumakuranukigata.com/contact/",
+    "https://www.kamakura-ss.co.jp/lp/trouble_rank/form.html",
+    "https://www.caty-yonekura.co.jp/contact/",
+    "https://www.kumakura-net.jp/contact",
+    "https://www.kumakura-s.co.jp/",
+    "https://kumakuranukigata.com/sitemap/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 熊倉製作所",
+   "results": [
+    "https://note.com/messup",
+    "https://note.com/jirokumakura/n/n615aaf5847b8",
+    "https://note.com/jiro_kumakura",
+    "https://note.com/mihaidazo2001",
+    "https://tales.note.com/",
+    "https://note.com/pbjp/n/n768c00022e76",
+    "https://note.com/dear_orca9630/n/ndf687a421fd1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 熊倉製作所",
+   "results": [
+    "https://x.com/honest35136449/status/2127049985015615899",
+    "https://x.com/kumakura0603",
+    "https://x.com/iNjG5JKaCQbG8SE",
+    "https://x.com/kumakuraQK",
+    "https://x.com/okamoto168",
+    "https://x.com/_kuma20",
+    "https://x.com/kumakurakon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 熊倉製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 熊倉製作所",
+   "results": [
+    "https://www.facebook.com/p/株式会社-熊倉製作所-100070122078017/",
+    "https://www.facebook.com/熊倉製作所-342315879248169/",
+    "https://www.facebook.com/people/株式会社-熊倉製作所/100070122078017/",
+    "https://www.facebook.com/masahiro.kumakura.77/",
+    "https://www.facebook.com/takashi.kumakura.9/",
+    "https://www.facebook.com/masato.kuma/",
+    "https://www.facebook.com/isao.kumakura/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊倉製作所 note 社長",
+   "results": [
+    "https://www.kumakura-s.co.jp/kumakatsu/page/2",
+    "https://jp.linkedin.com/in/株式会社-熊倉製作所-2834725b",
+    "https://www.kumakura-s.co.jp/kumakatsu/",
+    "https://note.com/tkskmkr/all",
+    "https://blogmura.com/profiles/10642999",
+    "https://blogmura.com/profiles/10642999/themes",
+    "https://note.com/adways/n/n57c8863c0ab4"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊倉製作所 X 投稿",
+   "results": [
+    "https://x.com/kumakurakon/status/2109131458808017299",
+    "https://x.com/kumakurakon/status/2115826689494442489",
+    "https://x.com/kumakurakon/status/2106700497268904201",
+    "https://x.com/kumakura_himeko/status/2076938318554821042",
+    "https://search.yahoo.co.jp/realtime/search/熊倉/",
+    "https://x.com/hamukatsu_niku/status/2116679595491811349",
+    "https://x.com/joh_mtng_ss/status/2127366191820030237"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部13頁・検索9回）"
+ }
+}

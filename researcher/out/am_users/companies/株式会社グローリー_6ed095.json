@@ -1,0 +1,1155 @@
+{
+ "name": "株式会社グローリー",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T19:33:19.208316+00:00",
+ "official_url": "http://kk-glory.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "小林　秀典",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-4511　長野県上伊那郡南箕輪村的射場8587 TEL：0265-73-9324 FAX：0265-73-2865",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "28名(2022年1月現在)",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械器具部品加工、組立",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "ニデックインスツルメンツ株式会社、日本エス・ケイ・エフ株式会社、セイコーエプソン株式会社 コマツNTC株式会社、日本トムソン株式会社、その他FA・半導体関連製造メーカー",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "3次元CAD/CAM対応",
+    "url": "https://www.kk-glory.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、材料の調達から、3D-CAD/CAMによる切削シミュレーション、スピーディなNCデータ作成、多能工によるハイスピードな段取りと加工、一貫生産を実現する豊富な設備と技術者のスピード感には定評があります",
+    "url": "https://www.kk-glory.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 3次元CAD/CAMの活用",
+    "url": "https://www.kk-glory.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAMはMastercamを採用しています",
+    "url": "https://www.kk-glory.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CAD/CAM",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAM",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAM",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "2D-CAD/CAM",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CAM",
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工以外のこともやっているよ! 3Dプリンター 治具作製 材料カーボン",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "ipt, iam",
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/themes/glory/assets/pdf/format.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1個から100個程度の多品種少量品が得意です",
+    "url": "https://www.kk-glory.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ロット数は1個で単品の加工に対応しています",
+    "url": "https://www.kk-glory.co.jp/%E9%95%B7%E3%81%84%EF%BC%81%E6%B7%B1%E3%81%84%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AAs45c%E3%83%8F%E3%82%A6%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%AE%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "単品・小ロットのS45C加工や、長尺ワークの深穴加工、",
+    "url": "https://www.kk-glory.co.jp/%E9%95%B7%E3%81%84%EF%BC%81%E6%B7%B1%E3%81%84%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AAs45c%E3%83%8F%E3%82%A6%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%AE%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "21世紀に飛躍をめざす、FA分野のお客様のあらゆるニーズにお応えするため当社では、1個づくりを含めた多品種少量生産、素材から完成工程までの一貫受注生産における技術・管理面での研鑚をさらに重ね、お客様の製造技術機能の一翼を担ってまいります",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの多品種少量品から月間数百程度の量産品でも、各業界の品質基準を守った管理体制で高品質な製品をお約束します",
+    "url": "https://www.kk-glory.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "単品でも、量産でも、一貫生産でも",
+    "url": "https://www.kk-glory.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "「6m近くの大きなものづくり」も、魅力の一つですし、量産ではなく「少量」「多品種」なので、「ものづくり好き」にはたまらなさそうですね！",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤を担当していますが、高精度加工ができた時は嬉しいのはもちろん、何せ「多品種」なので、いつも同じような形状を加工するとは限りません",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "あとは、多品種を扱うので、毎回同じ考え方で作れるわけではないので、楽しみ、悩み、試行錯誤ができるような知恵を絞れる方もいいですね",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "素材は鉄（HPM1）の丸材加工で、単品ロットです",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "サイズはΦ260×15、ロット数は5個の小ロット品です",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "素材は鉄（HPM1）の丸材加工で、単品ロットです",
+    "url": "https://www.kk-glory.co.jp/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E3%80%81%E8%B1%8A%E5%AF%8C%E3%81%AA%E8%A8%AD%E5%82%99%E3%81%A7%E8%89%B2%E3%82%93%E3%81%AA%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%8D%E3%82%8B/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "側面加工部6°傾斜が有る為自社製加工治具にて仕上げ加工",
+    "url": "https://www.kk-glory.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、創業より「お客様の信頼を最優先に、技術と誠意をタイムリーに提供する」ことをモットーに、工作機械・産業用ロボット等、FA分野の個別・高精度部品を提供してまいりました",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "コマツNTC株式会社、日本トムソン株式会社、その他FA・半導体関連製造メーカー",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "中央自動車道「伊那IC」または「小黒川スマートIC」より、約8分",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、半導体、液晶製造装置部品を中心に、複雑で高精度な加工品にチャレンジし続けてまいりました",
+    "url": "https://www.kk-glory.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の工夫による工程集約（5工程→3工程など）や、自動化による短納期化、材料の変更によるコストダウンなど、様々なVAを提案します",
+    "url": "https://www.kk-glory.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具を製作して、多数個取りできるよう変更し、1工程で済むようにしました",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具を製作し、段取りの時間短縮を行いました",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具製作をしたが、サイドクランプのため切削時の切込み量が少ない（加工時間 39時間27分）",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "改善前の治具にクランパーを追加し、クランプ力をアップ",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "これって何?「ビレ止め治具」鋳物加工時のビラ防止工具~便利工具シリーズ~",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク固定用の治具で作業効率UP！~グローリーの便利工具、自社制作の三連ナット~",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク固定用の治具で作業効率UP！~グローリーの便利工具、自社制作の三連ナット~ 仕事をするとき、使...",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工以外のこともやっているよ! 3Dプリンター 治具作製 材料カーボン",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "内径溝付き薄肉カバーを治具で歪みなく高品質化！薄肉旋盤加工事例 t=1.5㎜ 平行度0.01、平面度0.01",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "段取り時間を半分に?!治具でここまで変わる！グローリーのないなら作ってしまえシリーズ",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "ということで今回は治具を作成しました！ 材質はA5052で生産効率向上の目的で治具を作成しました",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "内径溝付き薄肉カバーを治具で歪みなく高品質化！薄肉旋盤加工事例 t=1.5㎜ 平行度0.01、平面度0.01 | 株式会社グローリー",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "内径溝付き薄肉カバーを治具で歪みなく高品質化！薄肉旋盤加工事例 t=1.5㎜ 平行度0.01、平面度0.01",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "グローリーが得意とする自社製作治具や独自のノウハウで難しいを適切な加工方法で形に!!",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、樹脂加工・金型製作をトータルプロデュース",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット システムインテグレーション サービス",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "同じ研削加工でも、製品形状や要求精度に合わせて加工方法をすることで、",
+    "url": "https://www.kk-glory.co.jp/%E5%9F%BA%E6%BA%96%E9%9D%A2%E5%89%B5%E6%88%90%E7%A0%94%E5%89%8A%E7%9B%A4%E3%81%A8%E3%81%AF%EF%BC%9F%E5%B9%B3%E9%9D%A2%E5%BA%A6%E3%83%BB%E5%B9%B3%E8%A1%8C%E5%BA%A60-002%E3%8E%9C%E3%81%AE%E7%A0%94/",
+    "pass": 1
+   },
+   {
+    "quote": "いくつもの加工工程を組み合わせて、一つの製品が完成していくのも",
+    "url": "https://www.kk-glory.co.jp/%E9%95%B7%E3%81%84%EF%BC%81%E6%B7%B1%E3%81%84%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AAs45c%E3%83%8F%E3%82%A6%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%AE%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな製品こそ、私たちの腕の見せどころです！",
+    "url": "https://www.kk-glory.co.jp/%E9%95%B7%E3%81%84%EF%BC%81%E6%B7%B1%E3%81%84%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AAs45c%E3%83%8F%E3%82%A6%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%AE%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品は外径φ115・全長140mm・肉厚わずか3.5mmという薄肉形状",
+    "url": "https://www.kk-glory.co.jp/%F0%9F%8F%AD-%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%A0%94%E7%A3%A8%E3%81%A7%E5%AE%9F%E7%8F%BE%EF%BC%81%E8%82%89%E5%8E%9A3-5mm%E3%81%AE%E8%96%84%E8%82%89%E5%86%86%E7%AD%92%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "見た目はシンプルですが、加工する側からすると、とても気を使う製品です",
+    "url": "https://www.kk-glory.co.jp/%F0%9F%8F%AD-%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%A0%94%E7%A3%A8%E3%81%A7%E5%AE%9F%E7%8F%BE%EF%BC%81%E8%82%89%E5%8E%9A3-5mm%E3%81%AE%E8%96%84%E8%82%89%E5%86%86%E7%AD%92%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、この製品はチャックではなく、マグネットチャックに貼り付けて固定します",
+    "url": "https://www.kk-glory.co.jp/%F0%9F%8F%AD-%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%A0%94%E7%A3%A8%E3%81%A7%E5%AE%9F%E7%8F%BE%EF%BC%81%E8%82%89%E5%8E%9A3-5mm%E3%81%AE%E8%96%84%E8%82%89%E5%86%86%E7%AD%92%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品には、厳しい精度が求められています",
+    "url": "https://www.kk-glory.co.jp/%F0%9F%8F%AD-%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%A0%94%E7%A3%A8%E3%81%A7%E5%AE%9F%E7%8F%BE%EF%BC%81%E8%82%89%E5%8E%9A3-5mm%E3%81%AE%E8%96%84%E8%82%89%E5%86%86%E7%AD%92%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "常に技術力向上に挑み無限の可能性を追求して市場要求に合致した製品の提供が使命であり顧客満足の為に注力しなければならない",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今回の製品は、",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "「簡単そう」に見える製品ほど、実は奥が深い",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、シンプルな形状だからこそ、基準精度や加工工程の良し悪しがそのまま製品精度に表れます",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "今回のΦ350フランジも、一見するとシンプルな製品",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、99.9％以上の良品率に裏付けされた高品質な製品をお約束します",
+    "url": "https://www.kk-glory.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの多品種少量品から月間数百程度の量産品でも、各業界の品質基準を守った管理体制で高品質な製品をお約束します",
+    "url": "https://www.kk-glory.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "嬉しいことは、綺麗に製品が作れた時に、お客様が喜んでくれる顔を想像したり、「ありがとう」と感謝された時ですね",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "大型加工担当ならではですが、大型加工は時間や手間がかかるので、大型製品でもすぐに仕上がるような仕組みを作っていきたいです",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "「グローリーならできる、やってくれる」と頼られる会社にしたい、ということや、自社で設計から製作、販売までできる製品開発をしたいですし、自社で鋳物の製造ができるようになれるとさらにいいな、と思っています",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客から、より高い評価を得るために、顧客要求を良く理解する共に、一貫した方針と体制 の下で、業務を遂行することの重要性を全員が認識し、信頼性・経済性の高い製品を自信をもって顧客に提供する",
+    "url": "https://www.kk-glory.co.jp/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "2工程で製品を1個づつ製作していました",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "丸材から内径をくり抜きリング状の製品を製作していました",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "大型製品をクレーンにて移動を行なっていました",
+    "url": "https://www.kk-glory.co.jp/va/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は筒形状のスリーブという製品の製作です",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はS45Cで、長い形状で公差も難しい製品です",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品は肉厚が薄く、かつ内径の寸法も現合合わせで締りバメ指示で...",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "その溝加工をした全周の肉厚が僅か1.5㎜しかない極薄製品になっています",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "他社では嫌がるような製品でも、果敢に挑んでいきます(^_-)-☆",
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "pass": 1
+   },
+   {
+    "quote": "とっつきにくい製品でも材料取り、段取りなども工夫して取り組んでいるグローリーです",
+    "url": "https://www.kk-glory.co.jp/%E7%A0%94%E7%A3%A8%E6%99%82%E3%81%AE%E5%8F%8D%E3%82%8A%E5%8F%96%E3%82%8A%E3%81%A0%E3%81%A3%E3%81%A6%E6%80%96%E3%81%8F%E3%81%AA%E3%81%84%EF%BC%81%E6%9D%90%E6%96%99%E5%8F%96%E3%82%8A%E3%81%AE%E3%80%8C/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品は肉厚が薄く、かつ内径の寸法も現合合わせで締りバメ指示で",
+    "url": "https://www.kk-glory.co.jp/%E7%8F%BE%E5%90%88%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A7%E7%B7%A0%E3%82%8A%E3%83%90%E3%83%A1%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E8%85%95%E3%82%92%E4%B8%8A%E3%81%92/",
+    "pass": 1
+   },
+   {
+    "quote": "部品加工から板金・塗装・組立そして製品完成までの一貫生産",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様が満足される製品の供給を目指し、ビジネスパートナーとしてのサプライヤーを求めております",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "永い歴史の中で、さまざまな「国産初」の製品を生み出してきたグローリー",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "今後も新しい発想の製品によって、暮らしをもっと便利に快適にしていくことはもちろん、",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "製品やシステムを通じて、たくさんの笑顔が生まれる",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "主要製品には、金融機関の営業店において出納管理を行うオープン出納システムや、窓口でテラーが現金を入出金するのに使用する窓口用紙幣・硬貨入出金機、ロビーに設置されている両替機などがあります",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの主要製品以外にも、金融機関の現金を集中処理する“センター”や、生命保険会社、損害保険会社、証券会社など、さまざまな場所でグローリー製品が使用されています",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "また、大手コンピューターメーカーなどへOEM供給している製品もあります",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "当市場の主要製品には、スーパーマーケットやドラッグストア、専門店などのレジで使用されるつり銭機や、百貨店やショッピングセンターなどで店舗の売上金管理に使用される売上金入金機などがあります",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "当市場の主な販売先はパチンコホールで、店舗で使われる遊技台以外の周辺機器を主要製品としています",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "主要製品としては、金融機関の窓口の紙幣入金・出金を自動化する「紙幣入出金機」、銀行の現金センターや警備輸送会社で紙幣を計数・選別・整理する「紙幣整理機」などがあります",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "病院市場向けには診療費支払機、選挙市場向けには自書式投票用紙分類機、そして外食産業市場向けには券売機など、多岐にわたる製品を各市場に送り出しています",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "「会社の足跡」と「製品の歩み」をご紹介します",
+    "url": "https://www.glory.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "機器・製品でお困りの方は、",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、当社製品および消耗品の仕様や価格、見積りのご依頼、ご購入については、",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・材質：FCD400",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FCD400",
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はS45Cで、長い形状で公差も難しい製品です",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "ということで今回は治具を作成しました！ 材質はA5052で生産効率向上の目的で治具を作成しました",
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、樹脂加工・金型製作をトータルプロデュース",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "なるほど、「ものづくりが好きな方」は、一度お問い合わせいただけると、嬉しいですね！",
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ・サポート｜グローリー株式会社",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際に、電話番号（フリーダイヤル）の掛け間違いが多数発生しております",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※北海道地区でのお問い合わせについては、北海道グローリー株式会社が担当しています",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※土曜日･日曜日･祝日･年末年始等、当社休業日にいただいたお問い合わせについては、翌営業日以降にご連絡いたします",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせの内容によっては、ご回答にお時間をいただく場合や、ご回答できない場合もございます",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "電話によるお問い合わせにつきましては、平日8：30～17：30までとなります",
+    "url": "https://www.glory.co.jp/glory-ist/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせにつきましては、ご返答にお時間を要する場合がございます",
+    "url": "https://www.glory.co.jp/glory-ist/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・メールアドレス、電話番号、住所等連絡先に関する情報",
+    "url": "https://glory-inc.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "(4) 本サービスに関するご案内、お問い合わせ等への対応のため",
+    "url": "https://glory-inc.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "９.お問い合わせ窓口",
+    "url": "https://glory-inc.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "グローリープロダクツ株式会社 — グローリープロダクツ株式会社のWebサイトです。部品加工から板金・塗装・組立そして製品完成までの一貫生産で、目的用途に応じた多くのバリエーションにより高い加工能力を可能としています。",
+    "url": "https://www.glory.co.jp/glory-products/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社グローリー | 大物・鋳物・高精度・複雑形状加工のプロフェッ... — グローリーは大物・鋳物・高精度・複雑形状加工のプロフェッショナルです。FC・FCDなどの鉄鋳物からACなどのアルミ鋳物まで幅広く対応可能。最大6000㎜×1800㎜の大物加工を得意としています。",
+    "url": "https://www.kk-glory.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "受託製造 | グローリープロダクツ株式会社 — OEM受託製造 弊社は板金加工～塗装～組立までの一貫生産体制で、機械加工・樹脂成型・金型製作などの自社製作及び調達機能も充実しています。 また自社製品で培った組立スキルをロボット分野へも応用することで対応幅を拡大しています。品質・納期・コストはもちろん、多品種少量・変量 ...",
+    "url": "https://www.glory.co.jp/glory-products/development/",
+    "pass": 3
+   },
+   {
+    "quote": "グローリー (企業) - Wikipedia — グローリー株式会社 （英: GLORY LTD.）は、 兵庫県 姫路市 下手野に本社を置く、世界最大の貨幣処理機メーカーである。 21カ国100か所以上に拠点がある。 顔認証 を含む 生体認証 も手掛けている。また、 新型コロナウイルス感染症 の流行によりマスクを付けたままでも認証可能にする ...",
+    "url": "https://ja.wikipedia.org/wiki/グローリー_(企業)",
+    "pass": 3
+   },
+   {
+    "quote": "事業概要｜企業情報｜グローリー株式会社 — 当市場はグローリーのメイン市場である国内の金融機関を主な販売先としており、その市場シェアは70%以上です。 主要製品には、金融機関の営業店において出納管理を行うオープン出納システムや、窓口でテラーが現金を入出金するのに使用する窓口用紙幣・硬貨入出金機、ロビーに設置され ...",
+    "url": "https://www.glory.co.jp/company/business/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - グローリー株式会社 — グローリーの企業理念、企業概要、事業紹介、グループ会社情報などを、ご紹介いたします。",
+    "url": "https://www.glory.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | グローリーサービス株式会社会社案内 - 株式会社グローリーグローリー (企業) - Wikipedia会社概要 | グローリーナスカ株式会社 - GLORY NASCA会社概要 | 北海道グローリー株式会社 — 社食決済事業 社員食堂及び外食産業にICカードシステム、プリペイドカードシステム、食券自動販売システム機器の企画・設計・ソフト開発・販売・保守 株主 グローリー株式会社 代表者 代表取締役社長 細岡 昭彦 従業員数 149名 主たる取引先及び、納入先 会社概要 ... カタログダウンロード データベースサイト「EMIDAS」を通じてダウンロードが可能です。 ダウンロードにはEMIDASの会員登録が必要です。 2020年6月に太陽光発電を設置しました。 グローリー株式会社 （英: GLORY LTD.）は、 兵庫県 姫路市 下手野に本社を置く、世界最大の貨幣処理機メーカ",
+    "url": "https://www.glory-service.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社グローリーグローリー (企業) - Wikipedia会社概要 | グローリーナスカ株式会社 - GLORY NASCA会社概要 | 北海道グローリー株式会社 — 会社概要 ... カタログダウンロード データベースサイト「EMIDAS」を通じてダウンロードが可能です。 ダウンロードにはEMIDASの会員登録が必要です。 2020年6月に太陽光発電を設置しました。 グローリー株式会社 （英: GLORY LTD.）は、 兵庫県 姫路市 下手野に本社を置く、世界最大の貨幣処理機メーカーである。 21カ国100か所以上に拠点がある。 顔認証 を含む 生体認証 も手掛けている。また、 新型コロナウイルス感染症 の流行によりマスクを付けたままでも認証可能にする ... グローリーナスカ株式会社の会社概要を掲載。設立、資本金、所在地、事業内容など、企業情報を簡潔に紹介しています",
+    "url": "https://www.kk-glory.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・サポート｜グローリー株式会社 — ※北海道地区でのお問い合わせについては、北海道グローリー株式会社が担当しています。 お手数ですが、北海道グローリーの「サービス拠点一覧」より、最寄の営業拠点へお問い合わせください。 ※携帯電話からもご利用可能です。 ※一部のIP電話では、ご利用できない場合があります ...",
+    "url": "https://www.glory.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | グローリー株式会社 — 所在地：東京都江東区東雲2丁目11番45号 TEL : (03)3527-7297 E-mail: ml-GIST_soumu-000@ml.glory.co.jp 受付時間について 電話によるお問い合わせにつきましては、平日8：30～17：30までとなります。（土曜、日曜、祝祭日を除く） お問い合わせにつきましては、ご返答にお時間を要する場合がございます。",
+    "url": "https://www.glory.co.jp/glory-ist/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - グローリー株式会社 — 【グローリー株式会社】（以下「当社」といいます。）は、当社の提供するサービス（以下「本サービス」といいます。）における、ユーザーについての個人情報を含む利用者情報の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。 1.収集 ...",
+    "url": "https://glory-inc.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜グローリー株式会社 - glory-co.netお問い合わせ | グローリーお問い合わせ | グローリー・インターナショナルお問い合わせ | 株式会社グローリー — なお、お返事をお送りするのに数日かかる場合がご座いますがご了承ください。 後日、担当者よりお返事いたします。 数日経っても返信がない場合は、エラーでメールが届いていない可能性がありますので、お手数ですがお電話にてご連絡ください。 弊社についてのお問い合わせは、電話またはE-mailにて承っております。 電話・E-mail 電話 03-5577-5390（平日 10:00～17:00） E-mail y-katoh@glory-sys.co.jp お問い合わせに際して ※E-mailの場合 以下の内容をお知らせ願います。 お問い合わせ内容 お名前（漢字） お名前（フリガナ） 電話番号 グローリー・インターナショナル",
+    "url": "http://www.glory-co.net/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | グローリー — 弊社についてのお問い合わせは、電話またはE-mailにて承っております。 電話・E-mail 電話 03-5577-5390（平日 10:00～17:00） E-mail y-katoh@glory-sys.co.jp お問い合わせに際して ※E-mailの場合 以下の内容をお知らせ願います。 お問い合わせ内容 お名前（漢字） お名前（フリガナ） 電話番号",
+    "url": "https://glory-sys.co.jp/contact1.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "グローリー株式会社 (@glory_jp_pr) / X グローリー株式会社の公式Xです。 企業活動や製品・サービスに関する情報、採用関連情報など、「通貨処理機だけじゃない」グローリーの”今”をリアルタイムでお届けします。 対応時間：平日午前9時～午後5時／Xの投稿内容以外のお問い合わせは、公式ウェブサイトのお問い合わせフォーム ...",
+    "url": "https://x.com/glory_jp_pr",
+    "pass": 3
+   },
+   {
+    "quote": "カーショップグローリー (@hiro1997glory) / X カーショップグローリー @hiro1997glory Sep 5 スーパーカー購入は自社整備工場完備のグローリーで😀 #スーパーカー#フェラーリ#ランボルギーニ#ポルシェ",
+    "url": "https://x.com/hiro1997glory",
+    "pass": 3
+   },
+   {
+    "quote": "グローリー株式会社 on X: \"／ 公式ウェブサイトに「統合レポート2026... グローリー株式会社の公式Xです。 企業活動や製品・サービスに関する情報、採用関連情報など、「通貨処理機だけじゃない」グローリーの”今”をリアルタイムでお届けします。 対応時間：平日午前9時～午後5時／Xの投稿 ...",
+    "url": "https://x.com/glory_jp_pr/status/2109813396006973928",
+    "pass": 3
+   },
+   {
+    "quote": "グローリー株式会社 on X: \" 新CM公開記念キャンペーン 新CMのテレビ... 📺新CM公開記念キャンペーン 新CMのテレビ放映を記念して 抽選で100名様に Amazonギフトカードをプレゼント🎁 応募方法 1. @glory_jp_pr をフォロー 2. この投稿をリポスト 締切：6/28(日)23:59まで ※ご応募いただいた時点で、リプライ欄に掲載の規約に同意いただいたものとさせていただきます。",
+    "url": "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "pass": 3
+   },
+   {
+    "quote": "グローリー株式会社 on X: \" 新CM公開記念キャンペーン 新CMのテレビ... Jun 28, 2026 · 📺新CM公開記念キャンペーン 新CMのテレビ放映を記念して 抽選で100名様に Amazonギフトカードをプレゼント🎁 応募方法 1. @glory_jp_pr をフォロー 2. この投稿をリポスト 締切：6/28(日)23:59まで ※ご応募いただいた時点で、リプライ欄に掲載の規約に同意いただいたものとさせていただきます。",
+    "url": "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "グローリー（株） - LinkedIn グローリー（株） | 27 followers on LinkedIn. グローリー（株） Machinery Manufacturing 姫路市, 兵庫県 27 followers",
+    "url": "https://www.linkedin.com/company/グローリー（株）",
+    "pass": 3
+   },
+   {
+    "quote": "大野 幸三 - グローリー株式会社 - 代表取締役 | LinkedIn林 哲矢 - グローリー株式会社 - 国内カンパニー ビジネスイノベーシ...Lance Chung - Glory Professional | LinkedInGlory Olamigoke - Technology Leader | Institutional Builder ...Glory Amendeo MBA - Chief Executive Officer | BPO | Global ... グローリー株式会社 - 代表取締役 · 職歴: グローリー株式会社 · 場所: 新宿区 · LinkedInのつながり2人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで大野 幸三さんのプロフィールを閲覧しましょう。 グローリー株式会社 - 国内カンパニー ビジネスイノベーショ",
+    "url": "https://jp.linkedin.com/in/幸三-大野-563b199b",
+    "pass": 3
+   },
+   {
+    "quote": "林 哲矢 - グローリー株式会社 - 国内カンパニー ビジネスイノベーシ...Lance Chung - Glory Professional | LinkedInGlory Olamigoke - Technology Leader | Institutional Builder ...Glory Amendeo MBA - Chief Executive Officer | BPO | Global ... グローリー株式会社 - 国内カンパニー ビジネスイノベーション本部 マーケティング統括部 エキスパート · 10年間営業部門→10年間経営企画業務に就いた後、2021年度からマーケティング部門で業務をしています。 細かな計数計画よりも、全体戦略や仕組みを立案する部門横断プロジェクト ... Experience: Glory Professional · Education: Un",
+    "url": "https://jp.linkedin.com/in/哲矢-林-aaa7271bb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "グローリー株式会社 | Himeji-shi Hyogo - Facebook グローリー株式会社, Himeji-shi. 100 followers · 14 talking about this. グローリー株式会社の公式アカウントです。 企業活動や製品・サービスに関する情報、採用関連情報など、「通貨処理機だけじゃない」グローリーの”今”をリアルタイムでお届けします。...",
+    "url": "https://www.facebook.com/glory.jp.official/",
+    "pass": 3
+   },
+   {
+    "quote": "カーショップグローリー | Ichinomiya-shi AichiFacebookグローリー | Amagasaki-shi Hyogo - FacebookGlory グローリー - Facebook株式会社 グローリー・インターナショナル | Mitaka Tokyo自家焙煎珈琲豆店 グローリー | Ashiya Hyogo カーショップグローリー, Ichinomiya-shi. 221 followers · 10 talking about this · 128 were here. 新車・中古車販売 車検修理 高価買取なら一宮市のカーショップグロー Log into Facebook to connect with friends, family, and people you know. グローリー, Amagasaki-shi. 114 followers. ライオンズク",
+    "url": "https://www.facebook.com/carshop.glory/",
+    "pass": 3
+   },
+   {
+    "quote": "グローリー | Amagasaki-shi Hyogo - FacebookGlory グローリー - Facebook株式会社 グローリー・インターナショナル | Mitaka Tokyo自家焙煎珈琲豆店 グローリー | Ashiya Hyogo グローリー, Amagasaki-shi. 114 followers. ライオンズクラブ国際協会 公認指定業者 Glory グローリー is on Facebook. Join Facebook to connect with Glory グローリー and others you may know. Facebook gives people the power to share and makes the world more open and connected. Oct 18, 2026 · 株式会社 グローリー・インターナショナル, ",
+    "url": "https://www.facebook.com/gloryshibata/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kk-glory.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E5%9F%BA%E6%BA%96%E9%9D%A2%E5%89%B5%E6%88%90%E7%A0%94%E5%89%8A%E7%9B%A4%E3%81%A8%E3%81%AF%EF%BC%9F%E5%B9%B3%E9%9D%A2%E5%BA%A6%E3%83%BB%E5%B9%B3%E8%A1%8C%E5%BA%A60-002%E3%8E%9C%E3%81%AE%E7%A0%94/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E9%95%B7%E3%81%84%EF%BC%81%E6%B7%B1%E3%81%84%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AAs45c%E3%83%8F%E3%82%A6%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%AE%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%BA%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%F0%9F%8F%AD-%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%A0%94%E7%A3%A8%E3%81%A7%E5%AE%9F%E7%8F%BE%EF%BC%81%E8%82%89%E5%8E%9A3-5mm%E3%81%AE%E8%96%84%E8%82%89%E5%86%86%E7%AD%92%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/fcd400%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E5%8A%A0%E5%B7%A5%EF%BD%9C%CF%86350%E3%83%BBd%E3%82%AB%E3%83%83%E3%83%88-%E5%85%AC%E5%B7%AE%C2%B10-02%E3%8E%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/recruit/interview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/skd11-hrc60%E3%81%AB%E7%A9%B4%E3%82%92%E3%81%82%E3%81%91%E3%82%8B%EF%BC%81%E3%80%8C%E9%A0%BC%E3%82%80%E3%81%8B%E3%82%89%E3%80%81%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%96%8B%E3%81%84%E3%81%A6%E3%81%8F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/va/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/category/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/category/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AEdx%E4%BA%8B%E4%BE%8B%E3%80%82%E5%A4%A7%E7%89%A9%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%92%E8%A1%8C%E3%81%86%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%BC%E3%81%AE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B5%E3%83%BC%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%80%E5%88%87%E5%89%8A%E5%8A%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/skd11%E3%81%AE%E5%B7%A6%E3%81%AD%E3%81%98%E5%8A%A0%E5%B7%A5%EF%BD%9Cm45xp4-5%E3%82%92%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%A7%E4%BB%95%E4%B8%8A%E3%81%92%E3%81%9F%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E5%86%85%E5%BE%84%E6%BA%9D%E4%BB%98%E3%81%8D%E8%96%84%E8%82%89%E3%82%AB%E3%83%90%E3%83%BC%E3%82%92%E6%B2%BB%E5%85%B7%E3%81%A7%E6%AD%AA%E3%81%BF%E3%81%AA%E3%81%8F%E9%AB%98%E5%93%81%E8%B3%AA%E5%8C%96/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E7%A0%94%E7%A3%A8%E6%99%82%E3%81%AE%E5%8F%8D%E3%82%8A%E5%8F%96%E3%82%8A%E3%81%A0%E3%81%A3%E3%81%A6%E6%80%96%E3%81%8F%E3%81%AA%E3%81%84%EF%BC%81%E6%9D%90%E6%96%99%E5%8F%96%E3%82%8A%E3%81%AE%E3%80%8C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E7%8F%BE%E5%90%88%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A7%E7%B7%A0%E3%82%8A%E3%83%90%E3%83%A1%EF%BC%81%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E8%85%95%E3%82%92%E4%B8%8A%E3%81%92/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B8%E3%80%81%E8%B1%8A%E5%AF%8C%E3%81%AA%E8%A8%AD%E5%82%99%E3%81%A7%E8%89%B2%E3%82%93%E3%81%AA%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%8D%E3%82%8B/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/themes/glory/assets/pdf/format.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/themes/glory/assets/images/commons/com-header-submenu-production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-1-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-1-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-1-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-2-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-2-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-2-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-3-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-3-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-3-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-4-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/wp-glory-web/wp-content/uploads/2020/08/product-photo-4-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.glory.co.jp/glory-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-glory.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glory.co.jp/company/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glory.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glory.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glory.co.jp/glory-ist/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://glory-inc.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/glory_jp_pr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiro1997glory",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/glory_jp_pr/status/2109813396006973928",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/グローリー（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/幸三-大野-563b199b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/哲矢-林-aaa7271bb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/glory.jp.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carshop.glory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gloryshibata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/glory_jp_pr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "グローリー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.glory.co.jp/glory-products/",
+    "https://www.kk-glory.co.jp/",
+    "https://morpha.co.jp/work/precision/",
+    "https://nagatsu.co.jp/outline/outline02/",
+    "https://www.glory.co.jp/glory-products/development/",
+    "https://www.kk-glory.co.jp/product/",
+    "http://www.glory-techno.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "グローリー 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/グローリー_(企業)",
+    "https://www.glory.co.jp/company/business/",
+    "https://www.glory.co.jp/company/",
+    "https://www.glory-service.co.jp/company/outline/",
+    "https://www.kk-glory.co.jp/company/",
+    "https://www.glory-nasca.co.jp/company/profile/",
+    "https://www.hokkaido-glory.co.jp/outline"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "グローリー お問い合わせ メール",
+   "results": [
+    "https://www.glory.co.jp/contact/",
+    "https://www.glory.co.jp/glory-ist/contact/",
+    "https://glory-inc.jp/contact",
+    "http://www.glory-co.net/inquiry.html",
+    "https://glory-sys.co.jp/contact1.html",
+    "https://www.glory-web.com/script/mailform/inquiry/",
+    "https://glory-bs.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com グローリー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com グローリー",
+   "results": [
+    "https://x.com/glory_jp_pr",
+    "https://x.com/hiro1997glory",
+    "https://x.com/glory_jp_pr/status/2109813396006973928",
+    "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "https://x.com/glory0620",
+    "https://x.com/glory__2020",
+    "https://x.com/GLORYHILL_OFFIC"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com グローリー",
+   "results": [
+    "https://www.linkedin.com/company/グローリー（株）",
+    "https://www.linkedin.com/company/glory-global/",
+    "https://jp.linkedin.com/in/幸三-大野-563b199b",
+    "https://jp.linkedin.com/in/哲矢-林-aaa7271bb",
+    "https://ca.linkedin.com/in/mrlancechung",
+    "https://ng.linkedin.com/in/olamigoke-glory",
+    "https://ke.linkedin.com/in/glory-amendeo-mba-96b0b517a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com グローリー",
+   "results": [
+    "https://www.facebook.com/glory.jp.official/",
+    "https://www.facebook.com/carshop.glory/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/gloryshibata/",
+    "https://www.facebook.com/glorytrade.jp/",
+    "https://www.facebook.com/glory.web/",
+    "https://www.facebook.com/coffeeglory/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "グローリー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/尾上広和",
+    "https://the-shashi.com/tse/6457/executives/",
+    "https://open-keieisha-db.com/executives/harada-akihiro",
+    "https://kigyo-scope.jp/company/6457/ceo/",
+    "https://the-shashi.com/tse/6457/ceo/",
+    "https://www.glory.co.jp/company/information/management/",
+    "https://www.glory.co.jp/company/information/management/career/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "グローリー X 投稿",
+   "results": [
+    "https://x.com/glory_jp_pr",
+    "https://search.yahoo.co.jp/realtime/search/＃グローリー/",
+    "https://search.yahoo.co.jp/realtime/search/グローリークエスト/",
+    "https://x.com/glory_jp_pr/status/2060180282263888152",
+    "https://www.tiktok.com/@glory_x_x",
+    "https://www.youtube.com/@glory_x_x",
+    "https://gloryholeosaka.com/x2000over/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像13件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式24頁／PDF・画像13件／外部21頁・検索9回）"
+ }
+}

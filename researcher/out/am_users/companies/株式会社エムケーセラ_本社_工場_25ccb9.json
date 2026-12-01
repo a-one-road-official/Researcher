@@ -1,0 +1,1006 @@
+{
+ "name": "株式会社エムケーセラ 本社・工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T19:26:26.076609+00:00",
+ "official_url": "http://www.mk-cera.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "5. 海外拠点による海外対応",
+    "value": "ベトナム工場（セラミック加工）・マレーシア・インドネシア代理店をはじめとする海外拠点により海外での対応も可能",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "ベトナム協力工場",
+    "value": "NHUAN TIEN CO.,LTD Factory – CÔNG TY TNHH SẢN XUẤT CƠ KHÍ CHÍNH XÁC NHUẬN TIẾN lo EB18, duong so 19, kcn Hiep Phuoc,xa Hiep Phuoc, huyen Nha Be, tp.HCM,Vietnam Telephone  : +84 28 3636 1129 Email : nmk@nhuantien.com Web  : http://nhuantien.com Ceramic & metal part factory ・セラミック加工設備を保有しております。",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "label": "マレーシア営業所",
+    "value": "CMK CERA TOOLS(M) SDN BHD Trading of precision ceramic tools & jigs, Special cutting tool & others OFFICE No.3-1, Jalan Merbah 1, Bandar Puchong Jaya, 47170 Puchong, Selangor D.E, Malaysia Email : cmkcera@gmail.com ・営業所のみ（加工設備無し）",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-3202 長野県下伊那郡豊丘村大字神稲9088-2",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "松田　学",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "18名",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "セラミック部品・超硬合金部品・新素材部品の製造",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先業種",
+    "value": "半導体、測定分析、医療、産業機械、精密機械、航空機、自動車",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）であるセラミックス製品の需要が様々な分野で高まり開発競争が激化する中、",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまと共に歩む体制でよりよい製品づくりに取り組んでいます",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エムケーセラの考える品質は、「製品」の質、「営業」の質、それを支える基盤として従業員一人ひとりの「仕事」の質、この三つが一体となったものです",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の信頼に応え得る製品･サービスを提供するために、常に改善を図り、PDCAを回し続けることで品質の向上を図れると考えています",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック特性を生かした耐熱、耐摩耗製品の製造",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "極小加工部品、稼動部の精度を伴う製品製造",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "体制でよりよい製品づくりに取り組んでいます",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "エムケーセラの考える品質は、「製品」の質、「営業」の質、それを支える基盤として従業員一人ひとりの「仕事」の質、この三つが一体となったものです",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、素材調達、加工生産、品質保証、などの、すべてのプロセスに関わる従業員一人ひとりの品質の造り込みと、各プロセスが互いに連携し、品質保証のサイクルを回すことによって初めて、お客様の信頼に応え得る製品･サービスになると考えています",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "優れた機械的・熱的特性、化学的安定性、光透過性等を生かした製品に使用されている",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "加工技術者が主となり自主的に責任あるものづくりを行うことにより良い製品は生まれます",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "よい製品づくりをするために技術を磨き上げる事、向上心と問題改善する考えを持ち加工に取り組んでいます",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "信頼される製品はお客様と社員双方の満足度を高め、さまざまな人や物に支えられ仕事ができることに感謝の気持ちを持ち、「ものづくり」を通じて個人・会社が成長できる職場でありたいと考えています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品は半導体製造装置部品、自動車製造装置部品、医療機器系部品などの製造装置部品として世界で活躍します",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "初めは1人1台の機械を担当し加工を行いますが、レベルに応じて1人で複数の機械に携わって多品種の製品を加工します",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "難しい製品の検査方法を考え見つけた時は達成感があります",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "加工現場で完成した製品を検査・洗浄・出荷を行っています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産なので毎日違う製品を検査していますが、様々な形状があり検査方法もその都度考え検査しています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産の体制をとっていますので、毎日まったく新しい製品を加工する楽しさがあるでしょう",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "素材の特性や図面を理解し加工方法や機械条件を設定し、1つ1つオーダーメイドで製品を作るやりがいのある仕事です",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期で柔軟に対応できます",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期で柔軟に対応いたします",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "セラミック加工１個から短納期で加工 | 株式会社エムケーセラ",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多種多様な形状や材質を豊富な経験と実績で、",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工を楽しみ、技術を磨く",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック加工を楽しみ、",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス加工・超硬合金加工・新素材部品加工",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エムケーセラは、セラミックス ・ 超硬合金 ・ 新素材を元とした",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・セラミックエンドミル製造販売 ・研削用レジンボンド砥石 ・切断砥石販売 ・電着工具販売",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "独自セラミック加工方法・独自社内生産体制で１日でも早くほしいに対応",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック試作品１個から製作対応",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミナ・ジルコニア・窒化珪素・炭化珪素をはじめ様々なセラミック材料を取り揃え、加工実績があります",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "独自のセラミック加工方法を入れながら自動機による工程の自動化でコストダウンに対応",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム工場（セラミック加工）・マレーシア・インドネシア代理店をはじめとする海外拠点により海外での対応も可能",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・超硬合金材をはじめとする各種機械要素部品の研削・研磨を行っております",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）であるセラミックス製品の需要が様々な分野で高まり開発競争が激化する中、",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工実績材料材料調達可能材質 緻密質アルミナ92%～99.99% ／ 多孔質アルミナ92%～99.5%◆各種セラミックメーカー様から調達できます",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（例）「ニッカトー製」「日本ファインセラミック製」◆ミスミ製「セラミックスプレート 」追加工可能です（例）CEMN（アル",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック加工を楽しみ、技術を磨き、",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "世界市場で通用するセラミック加工企業を目指し、幅広く会社に貢献していきます",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、セラミック加工を楽しみ、技術を磨き、社員満足と顧客満足を高め社会に貢献します",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック・超硬合金材をはじめとする各種機械要素部品の研削・研磨を行っております",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機器の小型化、多機能化、高速化に伴うセラミック製部品・構造部品の製造",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック特性を生かした耐熱、耐摩耗製品の製造",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "発展するアジア経済に対応・日本国内のコスト低減に向けた加工工場として、樹脂金型の製作、 金属部品の加工を中心とし、ダイカストの仕上げ加工も行っております",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "また、セラミック加工も行っています",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、半導体製造装置メーカーが進出等でセラミック・超硬部品の需要が高まっている中、マレーシアを中心としたASEAN地域に日本製の部品を供給を行っております",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "・セラミックエンドミル製造販売 ・研削用レジンボンド砥石 ・切断砥石販売 ・電着工具販売",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "日本国内だけでなく、世界市場のアジア市場に通用するセラミックス加工会社を目指し、アジア拠点を設立し活動しています",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス部品加工 | 株式会社エムケーセラ",
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "pass": 1
+   },
+   {
+    "quote": "代表的なファインセラミックは以下のようなものがあります",
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "pass": 1
+   },
+   {
+    "quote": "２００４年（平成１６年）の創業以来、当社は「セラミックス」加工技術を基礎とし、ファインセラミックス部品・超硬合金部品・新素材部品をはじめとする産業用製造装置向け部品を製造しています",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、世界市場で通用するセラミックス加工会社を目指し、技術･品質･サービス･コストなど全ての面において改革を実行し､企業体質の強化と継続的な企業価値の向上に取り組み、自社全体として幅広く社会に貢献してまいります",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "・私たちは、セラミック加工を楽しみ、技術を磨き、",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック部品・超硬合金部品・新素材部品の製造",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エムケーセラは、ファインセラミック部品・超硬合金部品・新素材部品の加工を主とする製造業の企業として、地球環境に少なからず負荷を与えている事実を認識し、企業の生産活動を継続していく上で地球環境の保全に努め、環境負荷の軽減と地域社会との協調に不断の努力を行っていきます",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "加工実績材料材料調達可能材質 緻密質アルミナ92%～99.99% ／ 多孔質アルミナ92%～99.5%◆各種セラミックメーカー様から調達できます",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "（例）「ニッカトー製」「日本ファインセラミック製」◆ミスミ製「セラミックスプレート 」追加工可能です（例）CEMN（アル",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "高硬性・耐摩耗性に優れ高温環境で機械的強度を失わず、高い耐熱性を持ち最も熱膨張しにくい安定したセラミック",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工ができるセラミックス、機械加工しやすく、短納期での対応が可能",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックの中で最も熱伝導率が高く、電気絶縁性が高い",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン酸アルミ(Al2O3TiO5)",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "高い純度、耐熱性(高温での使用が可能、熱膨張係数も小さく、急激な温度変化にも対応)、光の透過性、化学的安定性（優れた耐薬品性）、電気絶縁性など、優れた特性を多く併せ持つ材質です",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "高い純度、耐熱性、光の透過性、化学的安定性、電気絶縁性など、優れた特性を多く併せ持つ材質です",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "◆各種セラミックメーカー様から調達できます",
+    "url": "https://mk-cera.co.jp/project/274/",
+    "pass": 1
+   },
+   {
+    "quote": "（例）「ニッカトー製」「日本ファインセラミック製」",
+    "url": "https://mk-cera.co.jp/project/274/",
+    "pass": 1
+   },
+   {
+    "quote": "◆ミスミ製「セラミックスプレート 」追加工可能です",
+    "url": "https://mk-cera.co.jp/project/274/",
+    "pass": 1
+   },
+   {
+    "quote": "CCESV（ステアタイト） CEM（マシナブルセラミックス）",
+    "url": "https://mk-cera.co.jp/project/274/",
+    "pass": 1
+   },
+   {
+    "quote": "◆ミスミ製「セラミックスロッド」追加工可能です",
+    "url": "https://mk-cera.co.jp/project/274/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エムケーセラはファインセラミックスや超硬合金材をはじめとした、",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、精密なセラミックスの研削加工を手掛ける企業です",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは社員一人一人が主役となりセラミック加工を楽しむという事を理念としています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "このような環境で、世界で活躍するファインセラミックス部品を一緒につくる加工技術者を募集しています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "平面研削盤・円筒研削盤・プロファイル・マシニングセンター等の機械を使いセラミックス・超硬合金・新素材の部品加工を行います",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "入社当初はセラミックを平面に研磨する作業から入り、図面を読み方、機械の操作方法など、先輩方から教えてもらいながら、経験を積んでいきます",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "入社当初はセラミックを平面に研磨する作業から入りました",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ファインセラミックス部品・超硬合金などの部品加工を担当",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "最先端装置を支えるエムケーセラのファインセラミックス加工・超硬合金加工・新素材部品加工",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量多品種短納期に特化し、世界から必要とされる企業を目指します",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック試作品１個から製作対応",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社独自加工技術により多品種・小ロットを短納期で柔軟に対応できます",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "現在はスピードを重視した弊社独自加工技術により多品種少量生産で短納期を実現しています",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "初めは1人1台の機械を担当し加工を行いますが、レベルに応じて1人で複数の機械に携わって多品種の製品を加工します",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産なので毎日違う製品を検査していますが、様々な形状があり検査方法もその都度考え検査しています",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産の体制をとっていますので、毎日まったく新しい製品を加工する楽しさがあるでしょう",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "素材の特性や図面を理解し加工方法や機械条件を設定し、1つ1つオーダーメイドで製品を作るやりがいのある仕事です",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種短納期に特化し、世界から必要とされる企業を目指します",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期で柔軟に対応できます",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   },
+   {
+    "quote": "高寿命（耐熱性、耐摩耗性、高強度、耐絶縁性、耐薬品性等）である、セラミック製品の需要が様々な分野で高まり開発競争が激化する中、弊社独自加工技術により多品種・小ロットを短納期で柔軟に対応いたします",
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なタイプの超硬合金材料を加工し、各種製造装置（自動車製造装置部品、成形金型部品、電子部装置部品）などを製造しています",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "硬度が高く高温時の硬度低下が少ない事、耐摩耗性にすぐれている事により、切削工具や金型で多く採用されている",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "発展するアジア経済に対応・日本国内のコスト低減に向けた加工工場として、樹脂金型の製作、 金属部品の加工を中心とし、ダイカストの仕上げ加工も行っております",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、半導体製造装置メーカーが進出等でセラミック・超硬部品の需要が高まっている中、マレーシアを中心としたASEAN地域に日本製の部品を供給を行っております",
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なタイプの超硬合金材料を加工し、各種製造装置（自動車製造装置部品、成形金型部品、電子部装置部品）などを製造しています",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なファインセラミック材料を加工し、半導体製造装置部品や液晶製造装置部品、 真空装置部品、医療機械部品、溶接治具などを製造しています",
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なタイプの超硬合金材料を加工し、各種製造装置（自動車製造装置部品、成形金型部品、電子部装置部品）などを製造しています",
+    "url": "https://mk-cera.co.jp/service/service2-cemented_carbide/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、測定分析、医療、産業機械、精密機械、航空機、自動車",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "硬度が高く高温時の硬度低下が少ない事、耐摩耗性にすぐれている事により、切削工具や金型で多く採用されている",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "主に半導体製造装置や電子部品製造装置系に適している",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機械要素部品（半導体・自動車・医療機器部品）の製造（研削や研磨）を行なっている会社です",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "完成した製品は半導体製造装置部品、自動車製造装置部品、医療機器系部品などの製造装置部品として世界で活躍します",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "特に難しい形状は検査方法も複雑で、色々な検査機器や治具を使いながら自分なりに考え測定方法を見つけ検査できたときはうれしいです",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "硬度が高く高温時の硬度低下が少ない事、耐摩耗性にすぐれている事により、切削工具や金型で多く採用されている",
+    "url": "https://mk-cera.co.jp/project/sample-project3/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/service/service2-cemented_carbide/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/service/service3-new-material/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/kakohirei/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "lo EB18, duong so 19, kcn Hiep Phuoc,xa Hiep Phuoc, huyen Nha Be, tp.HCM,Vietnam",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "Ceramic & metal part factory",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "Trading of precision ceramic tools & jigs,",
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/service/service4-sale/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/project/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine ceramic parts processing",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記エントリーフォームをご利用いただくか、履歴書と職務経歴書を下記メールアドレスまでお送りください",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "【メール送付先】info@mk-cera.co.jp",
+    "url": "https://mk-cera.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mk-cera.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/base-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/service-ceramics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/service2-cemented_carbide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/service3-new-material/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/processing-facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/kakohirei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/service/service4-sale/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/project/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/project/274/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/inspection-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/project/sample-project3/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://bizexpo.jp/companies/mk-cera",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/91523/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijutsu-hyakka.com/companies/mk-cera/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/mk-cera_company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2035994/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-cera.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-corp.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.serachem.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エムケーセラ 本社・工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://bizexpo.jp/companies/mk-cera",
+    "https://ja.nc-net.or.jp/company/91523/product/",
+    "https://gijutsu-hyakka.com/companies/mk-cera/",
+    "http://nesuciida.com/company_details/?cm=99",
+    "https://mk-cera.co.jp/",
+    "https://mk-cera.co.jp/service/base-business/",
+    "https://mono.ipros.com/company/detail/2035994/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケーセラ 本社・工場 会社概要 事業内容",
+   "results": [
+    "https://mk-cera.co.jp/mk-cera_company/",
+    "https://mk-cera.co.jp/",
+    "https://mono.ipros.com/company/detail/2035994/",
+    "http://kk-mk.co.jp/outline.html",
+    "https://gijutsu-hyakka.com/companies/mk-cera/",
+    "https://metoree.com/companies/1000588/",
+    "https://www.mkseiko.co.jp/corporate/profile/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケーセラ 本社・工場 お問い合わせ メール",
+   "results": [
+    "https://mk-cera.co.jp/contact/",
+    "https://mk-corp.co.jp/contact",
+    "http://www.serachem.co.jp/contact/",
+    "https://kk-mk.co.jp/contact",
+    "https://www.mkseiko.co.jp/contact/mailform/",
+    "https://mk-cera.co.jp/mk-cera_company/",
+    "https://mkk-jp.com/お問合せ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エムケーセラ 本社・工場",
+   "results": [
+    "https://money.note.com/companies/5906",
+    "https://note.com/nucera",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/komin0203/n/nbd913d85dff8",
+    "https://note.com/komin0203/n/n80322a9c05ab",
+    "https://note.com/nucera/n/nfdcdbd251366"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エムケーセラ 本社・工場",
+   "results": [
+    "https://x.com/MK_CERA",
+    "https://x.com/MK_CERA/status/2121064316535488680",
+    "https://x.com/MK_CERA/status/1224992759821426688",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/MJ1253780157515",
+    "https://x.com/popbase/status/2115027390334386543",
+    "https://x.com/mk_creation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エムケーセラ 本社・工場",
+   "results": [
+    "https://jp.linkedin.com/in/manabu-matsuda-a4b4313b7",
+    "https://jp.linkedin.com/posts/manabu-matsuda-a4b4313b7_株式会社エムケーセラは長野県岡谷市で開催中の諏訪圏工業メッセ2026に出展しております-activity-7526831765752098816-uyJE",
+    "https://www.linkedin.com/pub/dir/Manabu/Matsuda",
+    "https://www.linkedin.com/company/エムケー精工（株）",
+    "https://za.linkedin.com/in/laurinda-mabunda-90448a1a1",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://au.linkedin.com/in/vsyrakis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エムケーセラ 本社・工場",
+   "results": [
+    "https://www.facebook.com/mk.cera.co.jp/",
+    "https://www.facebook.com/mk.cera.co.jp/videos/会社説明動画２/1527127370725590/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/mk.cera.co.jp/posts/展示会会場での弊社事業内容の説明をおこなっている動画です/2379688428802809/",
+    "https://www.facebook.com/mk.cera.co.jp/photos/2255175514587435/",
+    "https://www.facebook.com/mk.cera.co.jp/posts/1055916963206637/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケーセラ 本社・工場 note 社長",
+   "results": [
+    "https://mk-cera.co.jp/mk-cera_company/",
+    "https://mk-cera.co.jp/",
+    "https://www.nikkan.co.jp/articles/view/796599",
+    "https://compalyze.co.jp/company/8100001023239",
+    "https://jp.linkedin.com/in/manabu-matsuda-a4b4313b7",
+    "https://mkcheese.jp/company/",
+    "http://kk-mk.co.jp/outline.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケーセラ 本社・工場 X 投稿",
+   "results": [
+    "https://x.com/MK_CERA",
+    "https://x.com/MK_CERA/status/2121064316535488680",
+    "https://mk-cera.co.jp/mk-cera_company/",
+    "https://www.facebook.com/mk.cera.co.jp/",
+    "https://www.instagram.com/mkcera.jp/",
+    "https://mk-cera.co.jp/",
+    "https://www.mkseiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

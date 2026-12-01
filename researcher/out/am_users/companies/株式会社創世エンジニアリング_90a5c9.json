@@ -1,0 +1,998 @@
+{
+ "name": "株式会社創世エンジニアリング",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:31:11.755832+00:00",
+ "official_url": "http://www.sousei-japan.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・久留米工場",
+    "value": "〒839-0804 福岡県久留米市宮ノ陣町若松1番地6 TEL:0942-36-3800　FAX:0942-36-3811",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒839-0804 福岡県久留米市宮ノ陣町若松1番地6",
+    "url": "https://www.sousei-japan.com/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒891-1106 鹿児島県鹿児島市西俣町1118-2",
+    "url": "https://www.sousei-japan.com/company/access/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒486-0901　愛知県春日井市牛山町1203番地",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒515-1412　三重県松阪市飯南町大字向粥見159番地の3",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒441-1414　愛知県新城市作手清岳字元十王1番地",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒441-1413　愛知県新城市作手白鳥字猿沢1番地の1",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "(Navanakorn Industrial Estate Zone2) 60/71 Moo 19 Phaholyothin Rd., Klong Nueng, Klong Luang. Pathumthani 12120 Thailand",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "190 Waldron Rd.La Vergne, Tennessee 37086 USA",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "中華人民共和国江蘇省蘇州市高新区金沙江路158路7号廠房 215151",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "鹿児島工場",
+    "value": "〒891-1106 鹿児島県鹿児島市西俣町1118-2 TEL:099-298-4788　FAX:099-298-4778",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　浅野　善正",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業内容",
+    "value": "自動車用（シート、ステアリング、ミッション、デファレンシャル関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "主な事業内容",
+    "value": "自動車用（シート、ウィンドウ、エアバッグ関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "主な事業内容",
+    "value": "自動車用（ウィンドウレギュレーター、バックロック関連）部品の組立、トンネル工事用（シールド工法によるセグメント締結）冷間鍛造部品の組立",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "主な事業内容",
+    "value": "自動車用（ウィンドウレギュレーター、バックロック関連）部品の組立",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "label": "主な事業内容",
+    "value": "自動車用（シート、ウィンドウ関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "産業用製品比較情報サイト「メトリー（Metoree）」に掲載されました",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸制御マシンニングセンタ、プロファイル研削盤、ワイヤ放電加工機、形彫り放電加工機、細穴放電加工機、平面研削盤など超精密金型を製作するのに欠かせない設備を保有し、三次元座標測定機、CNC画像測定機などの測定機で、常に製品を確認し品質保証をしております",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培った超精密加工技術に加え、金型製作のみならず、構造部品や高付加価値製品の開発・提案にも取り組んでいます",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、多種多様な産業および製品に対応できる加工部品の供給を行うことができます",
+    "url": "https://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の超精密切削加工技術で、高精度かつ高品質な製品をお届けします",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "写真のように、上面が丸い形状、同じ製品の下面がギア(歯車)形状のように、一部品の上面と下面が異なる形状を持っている場合、「上下異形状」と呼ばれます",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーカット技術の中でも「上下異形状」の加工は、特に高度な精密加工が求められる分野で、この技術を使えば、一度の加工で作り出すことが可能になり、段取り替えのズレが発生せず、寸法も安定しているため、超精密に加工が可能であり、微細な部品や、精度が要求される製品にも対応できます",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "この技術を活用することで、従来の加工方法では難しかった複雑な部品や製品を高精度に製作することが可能になります",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、５軸加工機も保有しており、傾斜面に対しても適切な角度で工具を当てることができ、アンダーカットも段取り替えなしで行え、複雑な製品でも、柔軟に加工することができます",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "研削盤の精密加工は、製品の品質や性能に直接影響するため、金属加工において重要な役割を果たします",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "＊マシニングセンター工程と加工方法は同じだが、対象となる製品の大きさが異なり、 高速(約40,000回転)、微細加工が可能",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器、家電製品、輸送機部品など、日常生活の中でも使われている様々な製品を製造するために必要な金型を部品加工には欠かせない加工方法です",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門では、お客様から提供された仕様書、製品図面を基に入念に打合せを行いながら金型用の図面を作成、製造部門へ展開しお客様が求める品質の金型を製作します",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい設備も積極的に導入し、お客様に満足いただける金型製品づくりに努めております",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の適用範囲内のすべての活動、製品及びサービスから予測される環境影響に対しては、考えられる管理をもって臨みます",
+    "url": "https://www.sousei-japan.com/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用製品比較情報サイト「メトリー（Metoree）」に掲載されました",
+    "url": "https://www.sousei-japan.com/topics/%E7%94%A3%E6%A5%AD%E7%94%A8%E8%A3%BD%E5%93%81%E6%AF%94%E8%BC%83%E6%83%85%E5%A0%B1%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8C%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC%EF%BC%88metoree%EF%BC%89%E3%80%8D%E3%81%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "この度、産業用製品・メーカーの比較検索サイト「Metoree（メトリー）」に、当社の企業情報が掲載されました",
+    "url": "https://www.sousei-japan.com/topics/%E7%94%A3%E6%A5%AD%E7%94%A8%E8%A3%BD%E5%93%81%E6%AF%94%E8%BC%83%E6%83%85%E5%A0%B1%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8C%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC%EF%BC%88metoree%EF%BC%89%E3%80%8D%E3%81%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、多種多様な産業および製品に対応できる加工部品の供給を行うことができます",
+    "url": "http://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の超精密切削加工技術で、高精度かつ高品質な製品をお届けします",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "写真のように、上面が丸い形状、同じ製品の下面がギア(歯車)形状のように、一部品の上面と下面が異なる形状を持っている場合、「上下異形状」と呼ばれます",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーカット技術の中でも「上下異形状」の加工は、特に高度な精密加工が求められる分野で、この技術を使えば、一度の加工で作り出すことが可能になり、段取り替えのズレが発生せず、寸法も安定しているため、超精密に加工が可能であり、微細な部品や、精度が要求される製品にも対応できます",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "この技術を活用することで、従来の加工方法では難しかった複雑な部品や製品を高精度に製作することが可能になります",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、５軸加工機も保有しており、傾斜面に対しても適切な角度で工具を当てることができ、アンダーカットも段取り替えなしで行え、複雑な製品でも、柔軟に加工することができます",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "研削盤の精密加工は、製品の品質や性能に直接影響するため、金属加工において重要な役割を果たします",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "＊マシニングセンター工程と加工方法は同じだが、対象となる製品の大きさが異なり、 高速(約40,000回転)、微細加工が可能",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器、家電製品、輸送機部品など、日常生活の中でも使われている様々な製品を製造するために必要な金型を部品加工には欠かせない加工方法です",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門では、お客様から提供された仕様書、製品図面を基に入念に打合せを行いながら金型用の図面を作成、製造部門へ展開しお客様が求める品質の金型を製作します",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい設備も積極的に導入し、お客様に満足いただける金型製品づくりに努めております",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/sousei-japan/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社創世エンジニアリングの製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/sousei-japan/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(26)",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (26)",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療、自動車、通信、半導体等さまざまな分野に展開できる",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密切削加工、超精密研削加工、超精密放電加工を得意とし、ミガキレス加工技術や上下異形状加工などの高度な加工技術を用いて自社で開発・設計を行い、高品質な金型製作を行っております",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "成形金型やモーターコア、プレス金型部品まで幅広いジャンルの超精密金型部品をどのような業種でもどのような得意先様のご要望にもお応えすることができます",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸制御マシンニングセンタ、プロファイル研削盤、ワイヤ放電加工機、形彫り放電加工機、細穴放電加工機、平面研削盤など超精密金型を製作するのに欠かせない設備を保有し、三次元座標測定機、CNC画像測定機などの測定機で、常に製品を確認し品質保証をしております",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、細部にわたる品質管理により細かい要求にもお応えできる高品質な金型を提供しております",
+    "url": "http://www.sousei-japan.com/",
+    "pass": 1
+   },
+   {
+    "quote": "創世エンジニアリングは、創業以来培ってきた高度な金型加工技術を基盤に、常に新たな価値創造に挑戦し、日本のものづくりの発展に貢献してまいりました",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培った超精密加工技術に加え、金型製作のみならず、構造部品や高付加価値製品の開発・提案にも取り組んでいます",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "（精密トランスファ成形金型、超精密インジェクション成形金型、精密プレス金型、モーターコア金型部品）",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "精密インジェクション成形金型の設計～製作開始",
+    "url": "https://www.sousei-japan.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来、様々な分野の金型製作に携わって参りました",
+    "url": "https://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初より、未来のものづくりにこだわり、省エネ・多機能・コンパクト、軽量化など、商品の質にこだわる時代（精密金型が求められる時代）へと移り行く中、いつの時代においても、お客様のニーズに応えるべく、常に、最先端の金型開発技術と精密加工技術への創造と挑戦を続け、社会の発展に貢献することを理念としてきました",
+    "url": "https://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "元々、微細加工を得意としている当社ではありますが、高い精度の生産設備を積極的に導入し、長年の実績から得た金型づくりのノウハウをうまく融合させ、独自の加工技術を作り上げております",
+    "url": "https://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "切削、放電加工、研磨加工、金型の仕上げ・組立等を行います",
+    "url": "https://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 創世エンジニアリングは環境に優しい金型づくりを通して、自然や社会と共生できる環境保全に努めています",
+    "url": "https://www.sousei-japan.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 創世エンジニアリングは環境に優しい金型づくりを通して、自然や社会と共生できる環境保全に努めています",
+    "url": "http://www.sousei-japan.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型製作」: 複雑な形状の金型を製作する際に、上下異形状加工が利用されます",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空宇宙」: 軽量でありながら高強度の複雑な部品を作成するために利用されます",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "「医療機器」: 精密な部品が必要とされる医療機器の製作にも適しています",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器、家電製品、輸送機部品など、日常生活の中でも使われている様々な製品を製造するために必要な金型を部品加工には欠かせない加工方法です",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門では、お客様から提供された仕様書、製品図面を基に入念に打合せを行いながら金型用の図面を作成、製造部門へ展開しお客様が求める品質の金型を製作します",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADを使用して射出成形用金型、トランスファーモールドの金型設計を行います",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい設備も積極的に導入し、お客様に満足いただける金型製品づくりに努めております",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、「美しい地球を次世代に！」を実現するため、最先端の金型開発技術と精密加工技術をもって、金型づくりに必要な金属使用(ＩＮＰＵＴ)の効率化(もったいない)と 環境負荷(ＯＵＴＰＵＴ)の低減を図り、自然や社会と共生できる環境保全に努めます",
+    "url": "https://www.sousei-japan.com/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、金属加工における「金型」製作に関して、環境改善活動を推進していますが、更なる環境負荷低減活動を進めていくために以下の「環境方針」を制定します",
+    "url": "https://www.sousei-japan.com/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "・名古屋第二環状自動車道 勝川インターから車で約20分",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用（シート、ステアリング、ミッション、デファレンシャル関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用（シート、ウィンドウ、エアバッグ関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用（ウィンドウレギュレーター、バックロック関連）部品の組立、トンネル工事用（シールド工法によるセグメント締結）冷間鍛造部品の組立",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用（ウィンドウレギュレーター、バックロック関連）部品の組立",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用（シート、ウィンドウ関連）冷間鍛造部品の製造",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、精密金型 および 精密金型用の部品の、設計・製作を手掛ける金型メーカーです",
+    "url": "https://www.sousei-japan.com/topics/%E7%94%A3%E6%A5%AD%E7%94%A8%E8%A3%BD%E5%93%81%E6%AF%94%E8%BC%83%E6%83%85%E5%A0%B1%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8C%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC%EF%BC%88metoree%EF%BC%89%E3%80%8D%E3%81%AB/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来、様々な分野の金型製作に携わって参りました",
+    "url": "http://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初より、未来のものづくりにこだわり、省エネ・多機能・コンパクト、軽量化など、商品の質にこだわる時代（精密金型が求められる時代）へと移り行く中、いつの時代においても、お客様のニーズに応えるべく、常に、最先端の金型開発技術と精密加工技術への創造と挑戦を続け、社会の発展に貢献することを理念としてきました",
+    "url": "http://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "元々、微細加工を得意としている当社ではありますが、高い精度の生産設備を積極的に導入し、長年の実績から得た金型づくりのノウハウをうまく融合させ、独自の加工技術を作り上げております",
+    "url": "http://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "切削、放電加工、研磨加工、金型の仕上げ・組立等を行います",
+    "url": "http://www.sousei-japan.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型製作」: 複雑な形状の金型を製作する際に、上下異形状加工が利用されます",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空宇宙」: 軽量でありながら高強度の複雑な部品を作成するために利用されます",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "「医療機器」: 精密な部品が必要とされる医療機器の製作にも適しています",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器、家電製品、輸送機部品など、日常生活の中でも使われている様々な製品を製造するために必要な金型を部品加工には欠かせない加工方法です",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門では、お客様から提供された仕様書、製品図面を基に入念に打合せを行いながら金型用の図面を作成、製造部門へ展開しお客様が求める品質の金型を製作します",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADを使用して射出成形用金型、トランスファーモールドの金型設計を行います",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい設備も積極的に導入し、お客様に満足いただける金型製品づくりに努めております",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "治具研削盤 NC治具研削盤 和井田製作所 JG-35CPX 1 1 450 280 300 ±0.005 - モーター 1500～2000min-1 砥石 1500～48000min-1",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "①LED.IC.LSIモールド＆Ｔ／Ｆ金型設計製作及び金型部品②チップLEDインサートモールド金型設計製作及び金型部品③3D薄アルミ絞り成形金型④極ピッチコネクター射出成形金型設計製作",
+    "url": "https://www.atengineer.com/pr/sousei-japan/company",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計・製作・試作は当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、創業以来、先端の金型加工技術をコアとして常に新たな技術を",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   },
+   {
+    "quote": "（精密トランスファ成形金型、超精密インジェクション成形金型、プレス金型）",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   },
+   {
+    "quote": "金型加工技術をコアに開発から運用までを一貫対応",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「開発、試作に伴う精密加工技術をお求めのお客様」",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望で出荷前に当社にて試作する事が可能です",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計～製造～組立～試作まで一貫体制の対応が可能です",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "「開発、試作に伴う精密加工技術をお求めのお客様」",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望で出荷前に当社にて試作する事が可能です",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "設計～製造～組立～試作まで一貫体制の対応が可能です",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の設計・製作・試作は当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "材 質：スチール材(粉末ハイス鋼/ステンレスを含む焼入れ焼き戻し鋼)",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "『粉末ハイス鋼』(HRC64～66)での鏡面を出すことに成功し、『ステンレスを含む焼入れ焼き戻し鋼』(HRC59～61)にも挑戦しました",
+    "url": "http://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM部門では、CAMシステムを用いて設計データを基に工作機械での加工に必要なNCプログラムを作成しております",
+    "url": "http://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Mitsuchi Corporation of America",
+    "url": "https://www.sousei-japan.com/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "材 質：スチール材(粉末ハイス鋼/ステンレスを含む焼入れ焼き戻し鋼)",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "『粉末ハイス鋼』(HRC64～66)での鏡面を出すことに成功し、『ステンレスを含む焼入れ焼き戻し鋼』(HRC59～61)にも挑戦しました",
+    "url": "https://www.sousei-japan.com/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM部門では、CAMシステムを用いて設計データを基に工作機械での加工に必要なNCプログラムを作成しております",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ニッコー F-515A-CNC DREAM 1 - 380 150 200 ±0.001",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "牧野フライス FF/CAM 2 -",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "C＆Gシステムズ CAM-TOOL 1 1 ３軸１台・５軸１台",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "CAMTUS Speedy mill/win 1 1 2.5次元対応",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "JAM HYP305S 1 -",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂ブラスト機 厚地鉄工 PROBLAST-3 1 -",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂ブラスト機 厚地鉄工 VMC-X30 - 1",
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "創世エンジニアリング – 超精密切削加工、超精密研削加工、超精密放電... — 5軸制御マシンニングセンタ、プロファイル研削盤、ワイヤ放電加工機、形彫り放電加工機、細穴放電加工機、平面研削盤など超精密金型を製作するのに欠かせない設備を保有し、三次元座標測定機、CNC画像測定機などの測定機で、常に製品を確認し品質保証をしております。",
+    "url": "https://www.sousei-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "設備紹介 – 創世エンジニアリング — 当社では、5軸加工機も保有しており、傾斜面に対しても適切な角度で工具を当てることができ、アンダーカットも段取り替えなしで行え、複雑な製品でも、柔軟に加工することができます。",
+    "url": "https://www.sousei-japan.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 創世エンジニアリング — 加工技術 設備紹介 事業案内 会社概要 トピックス 採用情報 本社・久留米工場 〒839-0804 福岡県久留米市宮ノ陣町若松1番地6 TEL:0942-36-3800 FAX:0942-36-3811 MAPはこちら 鹿児島工場 〒891-1106 鹿児島県鹿児島市西俣町1118-2 TEL:099-298-4788 FAX:099-298-4778",
+    "url": "https://www.sousei-japan.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社創世エンジニアリング - 会社概要 — 株式会社創世エンジニアリング 事業概要 設備紹介 福岡県にある 株式会社創世エンジニアリング の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。",
+    "url": "https://www.atengineer.com/pr/sousei-japan/company",
+    "pass": 3
+   },
+   {
+    "quote": "創世エンジニアリング | 企業情報 | イプロスものづくり — Mar 13, 2023 · 創世エンジニアリングの会社概要 金型の設計・製作・試作は当社にお任せください 当社は、創業以来、先端の金型加工技術をコアとして常に新たな技術を 造りだし、社会の発展に貢献することを理念としてきました。",
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社創世エンジニアリングの会社概要・製品情報 | Metoree株式会社創世エンジニアリングの会社概要株式会社創世エンジニアリング（福岡県）の会社概要・役員 | Compalyz... — 生産拠点として福岡県と鹿児島県に工場を設け、金型設計及び製作並び販売を主要な事業とするほか、治工具の設計及び製造並びに販売も事業内容としており、国際環境規格であるISO14001を取得し、製造過程における環境管理システムの改善を行っています。 株式会社創世エンジニアリングの事業内容・代表者名・本社所在地などの情報を掲載しています 事業概要 株式会社創世エンジニアリングは、精密トランスファ成形金型、超精密インジェクション成形金型、プレス金型の設計・製作・試作、および各種金型部品・治工具の設計・製作を主たる事業とする。",
+    "url": "https://metoree.com/companies/44123/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社創世エンジニアリングの会社概要 — 株式会社創世エンジニアリングの事業内容・代表者名・本社所在地などの情報を掲載しています",
+    "url": "https://prtimes.com/finance/7290001049043",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ一覧 – 創世エンジニアリング — 本社・久留米工場 〒839-0804 福岡県久留米市宮ノ陣町若松1番地6 TEL:0942-36-3800 FAX:0942-36-3811",
+    "url": "https://www.sousei-japan.com/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "官報決算データベース on X: \"株式会社創世エンジニアリング 第37期決... 株式会社創世エンジニアリング 第37期決算公告 福岡県久留米市 三ツ知 (証券コード: 3439) の関連会社 純利益： 2億1672万2000円 利益剰余金：2億2564万4000円 (前期比 48.99%) 総資産：6億9273万7000円 (前期比 25.44%) https://t.co/1SjEfRKYdy 16 Oct 2026 10:21:37",
+    "url": "https://x.com/kessan_db/status/2111039856638054852",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "創世エンジニアリング - Facebook 創世エンジニアリング - Facebook ... 創世エンジニアリング",
+    "url": "https://www.facebook.com/創世エンジニアリング-253102024759641/",
+    "pass": 3
+   },
+   {
+    "quote": "Kspエンジニアリング | Musashimurayama-shi TokyoFacebook - log in or sign up【★☆『高専ナビ』掲載企業 (新着情報)☆★】... - 高専生と高専卒業生の...Genesis 創世 | Kitakami-shi Iwate - Facebook4X4エンジニアリングサービス - Facebookタジマエンジニアリング | Chikugo-shi Fukuoka Nov 8, 2026 · Kspエンジニアリング, Musashimurayama. 13,423 followers · 485 talking about this · 504 were here. オートパーツメーカー チューニングショップ Auto parts Tuning Shop... Connect with friends and the world aro",
+    "url": "https://www.facebook.com/kspeng.co.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sousei-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sousei-japan.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sousei-japan.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sousei-japan.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/environment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/health-promotion/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/company/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sousei-japan.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/topics/%E7%94%A3%E6%A5%AD%E7%94%A8%E8%A3%BD%E5%93%81%E6%AF%94%E8%BC%83%E6%83%85%E5%A0%B1%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8C%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC%EF%BC%88metoree%EF%BC%89%E3%80%8D%E3%81%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sousei-japan.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sousei-japan.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sousei-japan.com/sousei_cms/wp-content/uploads/2026/07/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802026.4.1%E7%8F%BE%E5%9C%A8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/sousei-japan/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094998/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://souken-ee.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmo-eng.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seng.shizenenergy.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2111039856638054852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/創世エンジニアリング-253102024759641/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kspeng.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2111039856638054852",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "創世エンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.sousei-japan.com/",
+    "https://www.sousei-japan.com/equipment/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.acr-ltd.jp/service/test-e/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "創世エンジニアリング 会社概要 事業内容",
+   "results": [
+    "https://www.sousei-japan.com/company/",
+    "https://www.atengineer.com/pr/sousei-japan/company",
+    "https://mono.ipros.com/company/detail/2094998/",
+    "https://metoree.com/companies/44123/",
+    "https://prtimes.com/finance/7290001049043",
+    "https://compalyze.co.jp/company/7290001049043",
+    "https://www.sousei-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "創世エンジニアリング お問い合わせ メール",
+   "results": [
+    "https://souken-ee.co.jp/contact/",
+    "https://www.cosmo-eng.com/inquiry/",
+    "https://seng.shizenenergy.net/contact/",
+    "https://www.cosmoeng.co.jp/inquiry/form01.html",
+    "https://www.sousei-japan.com/inquiry/",
+    "https://www.sousei-japan.com/contact/",
+    "https://asahi-eg.co.jp/support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 創世エンジニアリング",
+   "results": [
+    "https://note.com/fantasy_gear_lab/n/n9c936d23a781",
+    "https://note.com/tetsu_strategist/n/n8d71bdc22683",
+    "https://note.com/kudu6337/n/nd860cc2b6d87",
+    "https://note.com/d5c/n/naecd96a1faaf",
+    "https://note.com/zevion_nakamura/n/n2112af505456",
+    "https://note.com/project_torch/n/n5abaa32a9f1e",
+    "https://note.com/vibe_coding/n/na2f165065a37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 創世エンジニアリング",
+   "results": [
+    "https://x.com/kessan_db/status/2111039856638054852",
+    "https://x.com/",
+    "https://x.com/creationsausage",
+    "https://x.com/castor_sousei",
+    "https://x.com/souseihai",
+    "https://x.com/creationsausage/with_replies",
+    "https://x.com/kessan_db/status/2105109871763026407"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 創世エンジニアリング",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 創世エンジニアリング",
+   "results": [
+    "https://www.facebook.com/創世エンジニアリング-253102024759641/",
+    "https://www.facebook.com/kspeng.co.jp/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Genesis-創世-100057535415564/",
+    "https://www.facebook.com/4x4es/",
+    "https://www.facebook.com/kousennavi/posts/高専ナビ掲載企業新着情報高専ナビに新しく1社の紹介ページをアップしました株式会社創世エンジニアリング-様福岡県久留米市宮ノ陣精密金型及び精密金型部品治工具の設計/1754028464681007/",
+    "https://www.facebook.com/tajimaeng/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "創世エンジニアリング note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.sousei-japan.com/company/",
+    "https://www.sousei-japan.com/company/about/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/7290001049043",
+    "https://note.com/sge_k_com/n/n1b556454d236"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "創世エンジニアリング X 投稿",
+   "results": [
+    "https://www.sousei-japan.com/",
+    "https://x.com/kessan_db/status/2111039856638054852",
+    "https://www.sousei-japan.com/company/",
+    "https://catr.jp/companies/e9874/129578",
+    "https://x.com/rinne_5129/status/2119564753551142941",
+    "https://www.soe-saisoku.com/",
+    "https://www.sousetsu-eng.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部12頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

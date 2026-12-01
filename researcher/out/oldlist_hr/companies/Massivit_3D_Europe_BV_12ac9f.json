@@ -1,0 +1,421 @@
+{
+ "name": "Massivit 3D Europe BV",
+ "aliases": [],
+ "context": "旧営業リスト｜Large-format polymer AM｜未接触",
+ "researched_at": "2026-12-01T19:37:42.730459+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "RUBRIEK OPRICHTING (NIEUWE RECHTSPERSOON, OPENING BIJKANTOOR, ENZ...)",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   },
+   {
+    "quote": "Primaire activiteiten",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   },
+   {
+    "quote": "Vervaardiging van elektronische printplaten",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   },
+   {
+    "quote": "Detailhandel in audio- en videoapparatuur in gespecialiseerde winkels",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "ONTSLAGEN, BENOEMINGEN",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Uw email adres is verplicht",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Massivit 3D Europe BV in Aalst - 0773.415.543 - data.be — Alle officiële info over Massivit 3D Europe 0773.415.543: email, telefoon, akte Staatsblad, balans, zaakvoerders, BTW nummer,...",
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hila Abraham - Brussels Metropolitan Area | Professional ...Fabio L. - Massivit 3D Printing Technologies Ltd. | LinkedInRandy VanBuren - Massivit 3D Printing Technologies Ltd ...Itzik Basson - VP Operations & Engineering | LinkedInIgor Yakubov - Сo-founder and VP R&D at Massivit 3D ...#massivit | Massivit 3D Printing Technologies Ltd. - LinkedIn Experience: Massivit 3D EUROPE BV · Education: Unive",
+    "url": "https://be.linkedin.com/in/hila-abraham-069398136",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.massivit3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://selcam.co.jp/products/?pid=173",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://selcam.co.jp/products/?mid=15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sampe-europe.org/partners/massivit-3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Massivit",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.massivit3d.eu/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.massivit3d.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imagereportsmag.co.uk/case-study-from-massivit-6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://phoseon.com/wp-content/uploads/2019/03/Massivit-3D-Printing.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/massivit-3d/__zV40WOI6NzIi_HNBR9c7IGpUGouc5ZXjVkM54E5WCxY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.massivit3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.massivit3d.com/about-us/investor-data-room/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=MSVT:TLV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://be.linkedin.com/in/hila-abraham-069398136",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Massivit 3D Europe BV 日本 導入",
+   "results": [
+    "https://www.massivit3d.com/",
+    "https://www.massivit3d.com/about-us/",
+    "https://selcam.co.jp/products/?pid=173",
+    "https://selcam.co.jp/products/?mid=15",
+    "https://www.recmbus-3dprint.com/list/massivit.html",
+    "https://www.recmbus-3dprint.com/list/massivit-10000-g.html",
+    "https://okubo-frp.com/大型３dプリンターmassivit-1800を導入しました/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.massivit3d.com/",
+    "https://www.massivit3d.com/about-us/",
+    "https://www.sampe-europe.org/partners/massivit-3d/",
+    "https://data.be/nl/bedrijf/Massivit-3D-Europe-BV-0773415543",
+    "https://www.verif.com/en/company/Massivit-3D-Europe-68d9c66a1299230338cbb683/",
+    "https://www.companyweb.be/nl/0773415543/massivit-3-d-europe",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/massivit-3d-europe-bv.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Massivit",
+    "https://www.massivit3d.com/",
+    "https://www.massivit3d.com/about-us/",
+    "http://www.massivit3d.eu/",
+    "https://www.sampe-europe.org/partners/massivit-3d/",
+    "https://www.companyweb.be/nl/0773415543/massivit-3-d-europe",
+    "https://selcam.co.jp/products/?mid=15"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV manufacturing customer case study",
+   "results": [
+    "https://www.massivit3d.com/case-studies/",
+    "https://www.massivit3d.com/",
+    "https://imagereportsmag.co.uk/case-study-from-massivit-6/",
+    "https://phoseon.com/wp-content/uploads/2019/03/Massivit-3D-Printing.pdf",
+    "https://imagereportsmag.co.uk/case-study-from-massivit-5/",
+    "http://www.massivit3d.eu/",
+    "https://www.youtube.com/watch?v=E8iA5_yuHq0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://partner.vw.com/partner",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/massivit-3d/__zV40WOI6NzIi_HNBR9c7IGpUGouc5ZXjVkM54E5WCxY",
+    "https://www.massivit3d.com/about-us/",
+    "https://www.massivit3d.com/about-us/investor-data-room/",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=MSVT:TLV",
+    "https://www.cbinsights.com/company/massivit/financials",
+    "https://growjo.com/company/Massivit_3D_Printing_Technologies_Ltd.",
+    "https://www.companyweb.be/nl/0773415543/massivit-3-d-europe"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Massivit 3D Europe BV",
+   "results": [
+    "https://note.com/tag/俺たちのアナコンダ",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/hirokimiyano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Massivit 3D Europe BV",
+   "results": [
+    "https://x.com/hashtag/massivit3d",
+    "https://about.x.com/en",
+    "https://x.com/Massivit3d/status/1562133857163411456",
+    "https://x.com/IsraelMilitaryC/status/2079478897008386488",
+    "https://x.com/4AviCohen",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/BernardSun"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Massivit 3D Europe BV",
+   "results": [
+    "https://mx.linkedin.com/company/massivit3d",
+    "https://be.linkedin.com/in/hila-abraham-069398136",
+    "https://be.linkedin.com/in/fabiooo",
+    "https://www.linkedin.com/in/randy-vanburen-3815908",
+    "https://il.linkedin.com/in/ibasson",
+    "https://il.linkedin.com/in/igoryakubov",
+    "https://www.linkedin.com/posts/massivit3d_massivit-activity-7153699951426875392-Ddek"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Massivit 3D Europe BV",
+   "results": [
+    "https://www.facebook.com/massivit3dprinting/",
+    "https://www.facebook.com/Massivit-3D-Europe-111174744808202/",
+    "https://www.facebook.com/massivit3dprinting/videos/massivit-3d-printing/1725903241032360/",
+    "https://www.facebook.com/DigitalDotBVBA/videos/massivit-3d-european-demo-center/1353145561685054/",
+    "https://www.facebook.com/massivit3dprinting/posts/2666524350303573/",
+    "https://www.facebook.com/massivit3dprinting/posts/-experience-the-future-from-prototyping-to-end-use-part-manufacturing-️-unleash-/931840451700253/",
+    "https://www.facebook.com/massivit3dprinting/posts/876803830537249/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV note 社長",
+   "results": [
+    "https://www.massivit3d.com/",
+    "https://www.massivit3d.com/about-us/",
+    "https://www.companyweb.be/nl/0773415543/massivit-3-d-europe",
+    "https://www.crunchbase.com/person/erez-zimerman",
+    "https://www.verif.com/en/company/Massivit-3D-Europe-68d9c66a1299230338cbb683/",
+    "https://www.zoominfo.com/pic/massivit-3d-printing-technologies-ltd/372719231",
+    "https://www.sampe-europe.org/partners/massivit-3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Massivit 3D Europe BV X 投稿",
+   "results": [
+    "https://www.massivit3d.com/",
+    "https://www.massivit3d.com/about-us/",
+    "http://www.massivit3d.eu/",
+    "https://www.instagram.com/massivit3dprinting/",
+    "https://www.sampe-europe.org/partners/massivit-3d/",
+    "https://www.facebook.com/massivit3dprinting/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/massivit-3d-europe-bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

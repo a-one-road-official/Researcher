@@ -1,0 +1,751 @@
+{
+ "name": "有限会社木原製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T19:22:58.137070+00:00",
+ "official_url": "http://www.cuart.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "【機械を使った金属加工】 鹿児島工場（七ツ島）にて、主に自動車部品や電子機器部品などの「工業用精密部品」を製造する業務です。 当社が長年培ってきた金属加工技術を活かし、最先端産業を支えるさまざまなパーツや治具（じぐ）を生産しています。 【主な業務内容】 NC工作機械による加工・オペレーション ・NC旋盤やマシニングセンタといった工作機械を使用し、金属の削り出し加工を行います。 図面を確認しながら、機械への動作指示（数値の設定や入力）および設定作業を担当します。 ・プレス機による部品生産 45トンから400トンまでのプレス機を使用し、自動車用部品や電子部品などの量産を行います。 効率的かつ正確に製品を形にしていく、モノづくりの中心となる工程です。 ・品質管理・仕上げ業務 完成した部品が図面通りの寸法に仕上がっているか、万能投影機やデジタル顕微鏡などの測定器を使ってチェックします。 細かなバリ取りや、必要に応じた表面処理の付随業務も行います。",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "長年の歴史で培われた職人の鋭い感性と経験は、自動車や電子機器の部品製造を支える技術へと拡大しました",
+    "url": "https://cuart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "700年の伝統技法が宿る『職人の感性』を最先端の精密加工に同期させ、お仏壇や社寺院の装飾金具から自動車部品・精密機械部品まで、金属加工のニーズを形にする技術者集団です",
+    "url": "https://cuart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事務所・金型プレス工場・電鋳工場・彫金工房・精密機械部品工場",
+    "url": "https://cuart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは繊細な彫金・鍛金の技を自動車部品や精密機械部品といった高度な精度が要求される工業分野へと展開し、時代の移り変わりと多様化するニーズにお応えしています",
+    "url": "https://cuart.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "事務所・金型プレス工場・電鋳工場・彫金工房・精密機械部品工場",
+    "url": "https://cuart.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "木原製作所の精密機械部品製造は、自動車部品や電子部品など、安定した品質が求められる分野をお手伝いしています",
+    "url": "https://cuart.co.jp/business/precision-mechanical-parts/",
+    "pass": 1
+   },
+   {
+    "quote": "その両方を活かし、モノづくりの土台となる金型から自社で設計・製作を行うことで、安定した品質の製品を真摯にお届けすることを目指しています",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を用いて同一の製品を大量に製作することで、職人による一点物に近い風合いを保ちながら、定型化されたサイズに基づき、均一な品質の金具を安定して供給することが可能です",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や電子機器部品など、高い信頼性が求められる工業製品の分野でも、当社のプレス製品でお手伝いをさせていただいております",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスの心臓部である金型には、当社の伝統技術である彫金の技が活かされています",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "鹿児島工場（七ツ島）にて、主に自動車部品や電子機器部品などの「工業用精密部品」を製造する業務です",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が長年培ってきた金属加工技術を活かし、最先端産業を支えるさまざまなパーツや治具（じぐ）を生産しています",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "45トンから400トンまでのプレス機を使用し、自動車用部品や電子部品などの量産を行います",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた装飾金具の繊細な技は、今、自動車や電子機器の心臓部を支える精密部品製造へと受け継がれています",
+    "url": "https://cuart.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "鹿児島工場（七ツ島）にて、主に自動車部品や電子機器部品などの「工業用精密部品」を製造する業務です",
+    "url": "https://cuart.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が長年培ってきた金属加工技術を活かし、最先端産業を支えるさまざまなパーツや治具（じぐ）を生産しています",
+    "url": "https://cuart.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "45トンから400トンまでのプレス機を使用し、自動車用部品や電子部品などの量産を行います",
+    "url": "https://cuart.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "工場敷地内にある膨大な数の治具は、お客様の要望ひとつひとつと向き合い、より上のレベルに立ち向かった積み重ねでもあるのです",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や建設機械、プラントや船舶など、パイプを必要とするあらゆるものにとって、パイプは生命線となりうるパーツです",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "常時、豊富なパイプサイズを取り揃え、1万を超える治具を保有する木原製作所は、その試作力においても高い評価をいただいています",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "木原製作所がお届けするパイプは、自動車・建設機械・プラントなどに活用され、日本の産業界を支えています",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の技術は、自動車・建設機械・プラントなどに",
+    "url": "https://www.khr.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "三菱ふそう、UDトラックス、そして日野自動車と、",
+    "url": "https://www.khr.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の誇る自動車産業、建設機械産業や産業プラントなどのビッグマーケットを支えている金属パイプ曲げ加工の専門メーカー",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の技術は、自動車・建設機械・プラントなどに使われるエア・オイル・ウォーターパイプ、エキゾーストパイプ、EGRパイプ、油圧パイプなどにいかされ、日本の産業界を支えています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中でもトラック・バスの部品においては高いシェアを誇り、三菱ふそうトラック・バス、UDトラックス、そして日野自動車と、名だたるトラック・バスメーカーを広くカバーしています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、自動車や建設機械がより力強く、安心・安全で環境にやさしい存在であることをビジョンに、技術テーマに挑んでいます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車のエキゾーストパイプ、エンジン周りのパイプ部品、および建設機械の油圧パイプ部品製作",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "第5回ふるさと産業創意工夫製品コンクール",
+    "url": "https://cuart.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "伝統工芸で培われた繊細な感覚を工作機械の操作に活かし、お客様に信頼をいただけるような心を込めたものづくりを心掛け、一つひとつの製品を製造しています",
+    "url": "https://cuart.co.jp/business/precision-mechanical-parts/",
+    "pass": 1
+   },
+   {
+    "quote": "：マイクロスコープを用いた表面形状のチェックや、デジタルマイクロ顕微鏡による寸法測定などを行い、仕様に忠実なの製品製造に努めています",
+    "url": "https://cuart.co.jp/business/precision-mechanical-parts/",
+    "pass": 1
+   },
+   {
+    "quote": "その両方を活かし、モノづくりの土台となる金型から自社で設計・製作を行うことで、安定した品質の製品を真摯にお届けすることを目指しています",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を用いて同一の製品を大量に製作することで、職人による一点物に近い風合いを保ちながら、定型化されたサイズに基づき、均一な品質の金具を安定して供給することが可能です",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や電子機器部品など、高い信頼性が求められる工業製品の分野でも、当社のプレス製品でお手伝いをさせていただいております",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの電鋳製品は、自社の熟練職人が製作した原型を使用しています",
+    "url": "https://cuart.co.jp/business/electroforming/",
+    "pass": 1
+   },
+   {
+    "quote": "伝統工芸の真髄を知り尽くした職人が型を作るからこそ、電気的処理を経てもなお、工芸品としての品格と温かみを失わない製品が完成するのです",
+    "url": "https://cuart.co.jp/business/electroforming/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の用途に合わせて必要な厚さで金属を電着させることができるため、軽量な装飾品から強度の必要な構造部品まで幅広く対応します",
+    "url": "https://cuart.co.jp/business/electroforming/",
+    "pass": 1
+   },
+   {
+    "quote": "効率的かつ正確に製品を形にしていく、モノづくりの中心となる工程です",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "効率的かつ正確に製品を形にしていく、モノづくりの中心となる工程です",
+    "url": "https://cuart.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "日々進化するお客様の要望に応え、確かな技術と製品を通じてよろこんでいただくこと",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "同時に、製品の用途に応じて多品種少量生産が中心となります",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "どのような製品カテゴリーでも、パイプ加工の試作をお考えなら木原製作所へ",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "自分たちのつくり上げた製品が、あの大きなトラックを動かす力となっているという大きなやりがい",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "他にも、断熱性にすぐれた製品開発などの取り組みを通して、環境分野をはじめとする新たな分野へも積極的に挑戦を続けていきます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2093738/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2093738/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型を用いて同一の製品を大量に製作することで、職人による一点物に近い風合いを保ちながら、定型化されたサイズに基づき、均一な品質の金具を安定して供給することが可能です",
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "月に1万種類を超える多品種少量生産に実践するとともに、技術とアイデア、情熱を注いで応え抜く理由がそこにあります",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "同時に、製品の用途に応じて多品種少量生産が中心となります",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "常時、豊富なパイプサイズを取り揃え、1万を超える治具を保有する木原製作所は、その試作力においても高い評価をいただいています",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "どのような製品カテゴリーでも、パイプ加工の試作をお考えなら木原製作所へ",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "多彩なサイズ・型のバリエーションに技術とアイデアに加え、納得のいく試作品を実現するまで伴走します",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産・試作のご注文から、技術・費用・日数などに関するご質問まで、",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産・試作のご注文から、技術・費用・日数などに関するご質問まで、",
+    "url": "https://www.khr.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "製作する部品は、多品種少量生産で高い技術力が求められるものが多く、おもにトラック・バスなどの輸送用機器、ブルドーザー・ショベルカー・フォークリフトなどの大型建設機械に使われています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産・試作のご注文から、技術・費用・日数などに関するご質問まで、",
+    "url": "https://www.khr.co.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "この度は当社にお問い合わせいただき、誠にありがとうございます",
+    "url": "https://cuart.co.jp/ask/",
+    "pass": 1
+   },
+   {
+    "quote": "下記フォームにお名前・連絡先などをご入力の上、ご質問など必要事項をご入力いただき、送信ボタンを押していただくと、お問い合わせは完了です",
+    "url": "https://cuart.co.jp/ask/",
+    "pass": 1
+   },
+   {
+    "quote": "質問・お問い合わせの方はその際にお伝えください",
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "1. お問い合わせ内容（複数回答可）",
+    "url": "https://www.kiharaworks.com/c-form/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を下記フォームにご入力後、「この内容でメールを送信する」ボタンをクリックしてください",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールを送信後、お問い合わせ内容を記載した、自動返信メールが届きます",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "自動返信メールが届かない場合は、迷惑メールボックスをご確認下さい",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールを確認した後、2日～3日以内にこちらからメールにてご連絡をさせていただきます",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "もし1週間経ってもこちらからのメールが届かない場合、メールアドレスが間違っている可能性がありますので、再度こちらのページよりメールを送信して下さい",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトから、お問い合わせいただきました、お客様の個人情報につきましては、第三者に一切提供いたしません",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "銀・銅いぶし・真鍮出し・銅出し・黒メッキ・光塗装・ニス消しなどの加工を加えることで、意匠や材質に合わせた様々な風合いを出すことができます",
+    "url": "https://cuart.co.jp/business/engraving/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "私たちの強み - 木原製作所 — 私たちの強み - 木原製作所 khr.co.jp https://www.khr.co.jp > ourvalue",
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "pass": 3
+   },
+   {
+    "quote": "木原製作所 の 製品 ・サービス一覧 - イプロス ものづくり — 木原製作所 の 製品 ・サービス一覧 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 株式会社木原製作所",
+    "url": "https://mono.ipros.com/company/detail/2006035/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 木原製作所 — 会社概要 - 木原製作所 khr.co.jp https://www.khr.co.jp > company",
+    "url": "https://www.khr.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 木原製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 木原製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp80641 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "木原製作所 | 企業 情報 | イプロスものづくり — 木原製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2093738/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 木原製作所 (山口県)の 会社概要 ・製品情報 | Metoree — 株式会社 木原製作所 (山口県)の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/49658/",
+    "pass": 3
+   },
+   {
+    "quote": "木原製作所 - キハラの乾燥で、感動。 — 木原製作所 - キハラの乾燥で、感動。 木原製作所 https://www.kiharaworks.com",
+    "url": "https://www.kiharaworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ / 資料請求 - 木原製作所 — お問い合わせ / 資料請求 - 木原製作所 木原製作所 https://www.kiharaworks.com > c-form",
+    "url": "https://www.kiharaworks.com/c-form/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 木原製作所 — お問い合わせ - 木原製作所 khr.co.jp https://www.khr.co.jp > contact",
+    "url": "https://www.khr.co.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社形木原製作所 — お問い合わせ - 株式会社形木原製作所 株式会社形木原製作所 https://katagihara.jp > contact",
+    "url": "https://katagihara.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 木原製作所 Kihara works Co., Ltd. - Facebook 株式会社 木原製作所 Kihara works Co., Ltd. - Facebook Facebook https://www.facebook.com > kiharaworks > photos",
+    "url": "https://www.facebook.com/kiharaworks/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 木原製作所 Kihara works Co., Ltd. - Facebook 株式会社 木原製作所 Kihara works Co., Ltd. - Facebook Facebook https://www.facebook.com > ... > 商業・工業 > 製造業",
+    "url": "https://www.facebook.com/kiharaworks/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 木原製作所 Kihara works Co., Ltd. - Facebook 株式会社 木原製作所 Kihara works Co., Ltd. - Facebook Facebook https://www.facebook.com > kiharaworks > mentions",
+    "url": "https://www.facebook.com/kiharaworks/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 木原製作所 Kihara works Co., Ltd. | Yamaguchi-shi ... 株式会社 木原製作所 Kihara works Co., Ltd. | Yamaguchi-shi ... Facebook https://www.facebook.com > media > set",
+    "url": "https://www.facebook.com/media/set/?vanity=kiharaworks&set=a.490031403314388",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cuart.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/business/precision-mechanical-parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/business/press-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/ask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/business/engraving/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/business/electroforming/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/recruit/entry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuart.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khr.co.jp/ourvalue.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkin-connect.jp/search2/?mode=disp&key=7132",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.khr.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2093738/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kiharaworks.com/c-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khr.co.jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katagihara.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kiharaworks/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiharaworks/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiharaworks/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/media/set/?vanity=kiharaworks&set=a.490031403314388",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiharaworks/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "木原製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.khr.co.jp/ourvalue.html",
+    "https://shinkin-connect.jp/search2/?mode=disp&key=7132",
+    "https://mono.ipros.com/company/detail/2006035/category/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.kiharaworks.com/",
+    "https://www.khr.co.jp/",
+    "https://www.ipros.com/product/detail/2000023284/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "木原製作所 会社概要 事業内容",
+   "results": [
+    "https://www.khr.co.jp/company.html",
+    "https://job.mynavi.jp/27/pc/search/corp80641/outline.html",
+    "https://mono.ipros.com/company/detail/2093738/",
+    "https://metoree.com/companies/49658/",
+    "https://www.kiharaworks.com/",
+    "https://www.careermap.jp/corporations/112505",
+    "https://www.big-advance.site/c/193/1396/profile",
+    "https://sales-ikunavi.jp/interview/khr/",
+    "https://chugokukeiren.jp/info/2019/02/mfg/701/",
+    "https://www.kiharaworks.com/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "木原製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kiharaworks.com/c-form/",
+    "https://www.khr.co.jp/contact.php",
+    "https://katagihara.jp/contact",
+    "http://www.kihara-seisakusho.co.jp/cgi-bin/mailform/mailform.cgi",
+    "https://kihara-inc.jp/contact/",
+    "https://www.kiharaworks.com/step-dry-1/",
+    "https://www.kihara-seiki.co.jp/contact/",
+    "https://www.khr.co.jp/company.html",
+    "https://www.kihara-lib.co.jp/contact/",
+    "https://www.kiharaworks.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 木原製作所",
+   "results": [
+    "https://note.com/rep_yamaguchi/n/n9706acb08bbc",
+    "https://note.com/hiroshima_sb/n/n144134d27fd8",
+    "https://note.com/fast_lilac4210/n/nefb28412048e",
+    "https://note.com/smarthr_co/n/nb82eb50366fc?hl=en",
+    "https://note.com/deal_decoded_jp/n/n976e078c3efb",
+    "https://note.com/hiroko_lounge/n/nb6d66ea2f2a2",
+    "https://note.com/cybozudays/n/na1215970803c",
+    "https://note.com/joyzojp/n/nb16a17bb2495",
+    "https://note.com/_kihonushi/n/ne6ec384717f6",
+    "https://note.com/hacosco/n/n20a8393ab263"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 木原製作所",
+   "results": [
+    "https://x.com/03hair",
+    "https://x.com/iroha_mahjong/status/2121416808666435637",
+    "https://x.com/susumususumu",
+    "https://x.com/nankuru_akabeko/status/2119919739430658437?lang=ar-x-fm",
+    "https://x.com/pompadour1013/reposts",
+    "https://x.com/kobahawk",
+    "https://x.com/takarazukana",
+    "https://x.com/BiblioLip",
+    "https://x.com/fp_designing",
+    "https://x.com/kua_pr/reposts"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 木原製作所",
+   "results": [
+    "https://jp.linkedin.com/in/masayoshi-tamura-34a004110",
+    "https://de.linkedin.com/in/naokiogawa1986/en",
+    "https://jp.linkedin.com/in/ysnrkr/ja",
+    "https://jp.linkedin.com/in/takumaru-serikawa-52368914b",
+    "https://jp.linkedin.com/in/shunsuke-okada-6a256045/ja",
+    "https://jp.linkedin.com/in/kiyohiro-saito-578711193",
+    "https://jp.linkedin.com/in/akio-harada-102a359b",
+    "https://jp.linkedin.com/in/%E5%8F%B2%E6%9C%97-%E6%9C%A8%E5%8E%9F-08732a330?upsellOrderOrigin=learning-topics_browsemap_general-link&trk=learning-topics_browsemap_general-link",
+    "https://jp.linkedin.com/in/%E8%81%A1-%E6%9C%A8%E5%8E%9F-0310a9178",
+    "https://jp.linkedin.com/in/keiichi-maeda-76010b188"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 木原製作所",
+   "results": [
+    "https://www.facebook.com/kiharaworks/photos/",
+    "https://www.facebook.com/kiharaworks/?locale=ja_JP",
+    "https://www.facebook.com/kiharaworks/mentions/",
+    "https://www.facebook.com/media/set/?vanity=kiharaworks&set=a.490031403314388",
+    "https://www.facebook.com/kiharaworks/posts/%E5%BD%93%E7%A4%BE%E3%81%8C%E7%8B%AC%E8%87%AA%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9F%E6%B9%BF%E5%BA%A6%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB%E4%B9%BE%E7%87%A5%E6%8A%80%E8%A1%93ddsdual-drying-system%E3%81%8C%E5%9B%BD%E9%80%A3%E3%81%AE%E5%B0%82%E9%96%80%E6%A9%9F%E9%96%A2%E3%81%A7%E3%81%82%E3%82%8B%E4%B8%96%E7%95%8C%E7%9F%A5%E7%9A%84%E6%89%80%E6%9C%89%E6%A8%A9%E6%A9%9F%E9%96%A2wipo%E3%81%8C%E9%81%8B%E5%96%B6%E3%81%99%E3%82%8B%E7%92%B0%E5%A2%83%E6%8A%80%E8%A1%93%E3%81%AE%E6%99%AE%E5%8F%8A%E6%B4%BB/1425832969734222/",
+    "https://www.facebook.com/312829118809083",
+    "https://www.facebook.com/kiharaworks/posts/%E6%97%A5%E6%9C%AC%E9%A3%9F%E5%93%81%E5%B7%A5%E5%AD%A6%E4%BC%9A-%E5%B9%B4%E6%AC%A1%E5%A4%A7%E4%BC%9A%E3%81%AB%E3%81%A6%E7%94%A3%E5%AD%A6%E5%AE%98%E9%80%A3%E6%90%BA%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E8%87%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E5%B1%B1%E5%8F%A3%E5%A4%A7%E5%AD%A6%E5%A4%A7%E5%AD%A6%E9%99%A2%E5%89%B5%E6%88%90%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%A7%91%E6%95%99%E6%8E%88%E7%89%B9%E5%91%BD%E5%B1%B1%E6%9C%AC%E4%BF%AE%E4%B8%80%E5%85%88%E7%94%9F%E5%B1%B1%E5%8F%A3%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E6%8A%80%E8%A1%93%E6%94%AF%E6%8F%B4%E9%83%A8%E9%A3%9F%E5%93%81%E6%8A%80%E8%A1%93%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%BC%E3%83%80/5381005518602059/",
+    "https://www.facebook.com/kiharaworks/posts/%E3%81%AF%E3%81%AA%E3%81%A3%E3%81%93%E3%82%8A%E3%83%BC%E3%81%AE%E8%8A%B1%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%91%E3%81%AE%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E%E3%81%A8%E5%B1%B1%E5%8F%A3%E6%96%B0%E8%81%9E%E3%81%A7%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%82%82%E5%9C%B0%E5%9F%9F%E6%8C%AF%E8%88%88%E3%81%AB%E8%B2%A2%E7%8C%AE%E3%81%A7%E3%81%8D%E3%82%8B%E4%BC%81%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E5%8F%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E7%9A%86%E6%A7%98%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E5%8A%9B/943407065695282/",
+    "https://www.facebook.com/kiharaworks/photos/%E7%86%8A%E6%9C%AC%E7%9C%8C%E3%82%88%E3%82%8Aja%E3%81%8B%E3%81%BF%E3%81%BE%E3%81%97%E3%81%8D%E4%B8%80%E8%B2%A1%E6%97%A5%E6%9C%AC%E3%81%8D%E3%81%AE%E3%81%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%94%E4%B8%80%E8%A1%8C17%E5%90%8D%E6%A7%98%E3%81%AB%E3%81%94%E6%9D%A5%E7%A4%BE%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E5%9C%B0%E5%9F%9F%E6%8C%AF%E8%88%88%E6%94%AF%E6%8F%B4%E3%82%84%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E8%A9%B1%E3%81%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E9%81%A0%E8%B7%AF%E3%81%AE%E3%81%94%E6%9D%A5%E7%A4%BE%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96/1245507195485266/",
+    "https://www.facebook.com/shumatsujyunin/posts/pick-up%E3%81%A1%E3%81%A5%E3%81%AE%E8%BE%B2%E5%AE%B6%E6%97%AC%E8%8F%9C%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AE%E5%B9%B2%E3%81%97%E3%81%B6%E3%81%A9%E3%81%86-%E5%AD%90%E4%BE%9B%E3%81%AE%E9%A0%83%E3%83%AC%E3%83%BC%E3%82%BA%E3%83%B3%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A0%E3%81%A3%E3%81%9F-%E3%81%A1%E3%81%A5%E3%81%AE%E8%BE%B2%E5%AE%B6%E6%97%AC%E8%8F%9C%E5%B1%8B-%E3%81%95%E3%82%93-%E8%87%AA%E5%88%86%E3%81%A7%E8%82%B2%E3%81%A6%E3%81%9F%E3%83%96%E3%83%89%E3%82%A6%E3%81%AA%E3%82%89%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%81%AF%E3%81%9A-%CC%84-%CC%84-%CC%84-%CC%84-%CC%84-%CC%84/580515580773066/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "木原製作所 note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGKKZO36013260S8A001C1LCC000/",
+    "https://kihasei.exblog.jp/",
+    "https://note.com/k_kihara_3nt1a",
+    "https://forbesjapan.com/articles/detail/44542",
+    "https://www.fmy.co.jp/mouvement/15076/",
+    "https://note.com/jun_kihara/n/n1cb3b44e2692",
+    "https://syukatsu-kaigi.jp/companies/65466",
+    "https://note.com/kotaro_kihara/n/n418cad224412",
+    "https://n-simpo.co.jp/maker/5528/",
+    "https://www.khr.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "木原製作所 X 投稿",
+   "results": [
+    "https://www.kiharaworks.com/",
+    "https://www.facebook.com/kiharaworks/photos/",
+    "https://www.khr.co.jp/",
+    "https://kihasei.exblog.jp/",
+    "https://syukatsu-kaigi.jp/companies/65466/word_mouths",
+    "https://www.tenjikai.biz/41591",
+    "https://www.fmy.co.jp/mouvement/15076/",
+    "https://sales-ikunavi.jp/interview/khr/",
+    "https://www.kiharaworks.com/en/",
+    "https://x.com/d_d_kihara/status/2127692613503582582"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

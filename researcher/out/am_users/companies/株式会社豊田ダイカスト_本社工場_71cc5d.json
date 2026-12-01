@@ -1,0 +1,495 @@
+{
+ "name": "株式会社豊田ダイカスト 本社工場",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:30:35.419181+00:00",
+ "official_url": "http://www.toyoda-dc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場　〒392-0015 長野県諏訪市中洲4771 【第一工場】\tアルミ鋳造工場　125T～350T 【第二工場】\tアエン鋳造工場　150T 【新工場】\t　アルミ鋳造工場　85T～135T 第三工場　〒392-0015 長野県諏訪市中洲4750 【アルミ鋳造工場】　125T 有賀型工場　〒392-0016 長野県諏訪市大字豊田2528 【金型工場】",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社工場　〒392-0015 長野県諏訪市中洲4771 【第一工場】アルミ鋳造工場 125T～350T 【第二工場】アエン鋳造工場\t150T 【新工場】アルミ鋳造工場 85T～135T 第三工場　〒392-0015 長野県諏訪市中洲4750 【アルミ鋳造工場】125T 有賀型工場　〒392-0016 長野県諏訪市大字豊田2528 【金型工場】",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場の規模",
+    "value": "【本社工場】\t敷地\t2400㎡ 【第一・二工場】\t建物\t1300㎡ 【新工場】\t建物\t180㎡ 【第三工場】\t敷地\t1500㎡　建物　　500㎡ 【有賀型工場】\t敷地\t330㎡　　建物\t140㎡",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "38名（男18名、女20名）",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "仕入先",
+    "value": "花村産業（株）、ダイコート（株）、（有）電研商事、加藤鋼材（株）、イトウ産業、小山鋼材、他",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "また製品設計においては、コスト低減のためにユーザーの立場に立ち、VEを推進しております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社で作成させていただいた製品を紹介させて頂いています",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また製品設計においては、コスト低減のためにユーザーの立場に立ち、VEを推進しております",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また製品設計においては、コスト低減のためにユーザーの立場に立ち、VEを推進しております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、短納期・多品種・少量生産に応じております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "【コストでお悩みの方必見】金型精密鋳造の小ロット生産",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能設備及び弊社の独自技術による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、 短納期・多品種・少量生産に応じております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、電子部品、事務用機器部品、防災機器部品等を提供しております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、短納期・多品種・少量生産に応じております",
+    "url": "https://toyoda-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、電子部品、事務用機器部品、防災機器部品等を提供しております",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、電子部品、事務用機器部品、防災機器部品等を提供しております",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "徹底した低コスト化を目指し、高性能設備及び金型のユニット化による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "事務用機器部品、自動車部品、ギアケース部品、",
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、電子部品、事務用機器部品、医療機器部品、防災機器部品等を提供しております",
+    "url": "https://toyoda-dc.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ダイカストは小型モーターポンプ部品、光学部品、自動車部品、ギアケース、電子部品、事務用機器部品、防災機器部品等を提供しております",
+    "url": "https://toyoda-dc.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "【コストでお悩みの方必見】金型精密鋳造の小ロット生産",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "独自の技術により低コストで金型を作る事を実現！",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能設備及び弊社の独自技術による段取りの時間の短縮を計り、金型の設計、製作まで内製化を行い、 短納期・多品種・少量生産に応じております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能設備、金型のユニット化による段取り時間の短縮を計っております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   },
+   {
+    "quote": "40数年の地道な努力と弛まぬ技術革新を基盤に、汎用金型による量産は基より、ユニット方式の採用により金型精密鋳造では不利とされてきた小ロット生産に至るまでの管理体制を得意としております",
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内 | 株式会社 豊田ダイカスト — 会社概要 ... 株式会社 豊田ダイカスト 本社工場 〒392-0015 長野県諏訪市中洲4771 【第一工場】アルミ鋳造工場 125T～350T 【第二工場】アエン鋳造工場 150T 【新工場】アルミ鋳造工場 85T～135T 第三工場 〒392-0015 長野県諏訪市中洲4750 【アルミ鋳造工場】125T",
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://toyoda-dc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://toyoda-dc.co.jp/images/business/product_bt.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/productbanner.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/productbanner_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/7.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/8.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/images/product/9.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://toyoda-dc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027318/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taihonet.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://yutaka-dc.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyota-tsusho.com/inquiry/input",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyoda-dc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "豊田ダイカスト 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://toyoda-dc.co.jp/",
+    "https://toyoda-dc.co.jp/product.html",
+    "https://mono.ipros.com/company/detail/2027318/category/",
+    "https://mono.ipros.com/product/detail/2000679220/",
+    "https://www.dynacast.com/ja-jp/ja-jp/additional-capabilities/prototyping",
+    "http://yutaka-dc.co.jp/product",
+    "https://www.toyotsu-tec.net/business/prototype/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊田ダイカスト 本社工場 会社概要 事業内容",
+   "results": [
+    "https://toyoda-dc.co.jp/company.html",
+    "https://www.taihonet.co.jp/company/outline/",
+    "http://yutaka-dc.co.jp/about/",
+    "https://mono.ipros.com/company/detail/2027318/",
+    "https://mono.ipros.com/product/detail/2000081098/",
+    "https://toyoda-dc.co.jp/",
+    "http://yutaka-dc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊田ダイカスト 本社工場 お問い合わせ メール",
+   "results": [
+    "https://toyoda-dc.co.jp/contact.html",
+    "https://www.toyota-tsusho.com/inquiry/input",
+    "https://toyoda-dc.co.jp/",
+    "https://yutaka-dc.co.jp/contact",
+    "https://www.dynacast.com/ja-jp/ja-jp/contact-us",
+    "https://www.tsk.taihonet.co.jp/contact.html",
+    "http://yutaka-dc.co.jp/shiryo.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 豊田ダイカスト 本社工場",
+   "results": [
+    "https://note.com/dapper_fowl3701/n/n4d424a50a198",
+    "https://note.com/citypod_nagoya/n/n6d8f3c77cfe4",
+    "https://note.com/jet__internet/n/nf3eb0f983823",
+    "https://note.com/sankituushin/n/n8ab144f6fdb4",
+    "https://note.com/citypod_nagoya/n/nb53e1652584f",
+    "https://note.com/sankituushin/n/n1a1c2db901cd",
+    "https://note.com/toyobacon/n/n00d2332b645b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 豊田ダイカスト 本社工場",
+   "results": [
+    "https://x.com/had_ksd/status/2019564363133465078",
+    "https://x.com/himitu_naz1800/status/2127303573835010325",
+    "https://x.com/kariya_info/status/1716021929570877525",
+    "https://x.com/akibablog/status/2127605844833636640",
+    "https://x.com/catdeyance80414/status/2127233919062085707",
+    "https://x.com/sakusakutoux3/status/2127279508491514151",
+    "https://x.com/oka01oka01/status/2127246325691621391"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 豊田ダイカスト 本社工場",
+   "results": [
+    "https://www.linkedin.com/company/efset",
+    "https://business.linkedin.com/hire/customer/admin-center",
+    "https://ca.linkedin.com/",
+    "https://www.linkedin.com/pulse/teen-nude-selfie-paul-litherland",
+    "https://jp.linkedin.com/jobs/view/次世代ハイブリッド車の立ち上げに向けたダイカスト工程の生産技術-at-toyota-motor-corporation-4309863368",
+    "https://jp.linkedin.com/jobs/view/次世代ハイブリッド-bev車の立ち上げに向けたダイカスト工程の生産準備-技術開発-at-toyota-motor-corporation-4379362633?position=47&pageNum=0",
+    "https://ca.linkedin.com/posts/tsuyoshi-kobayashi_3dプリンターの活用でアルミ溶着の磨き作業をゼロに-activity-6997136034044002304-lBtr"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 豊田ダイカスト 本社工場",
+   "results": [
+    "https://www.facebook.com/豊田ダイカスト-132642593264324/",
+    "https://www.facebook.com/nc3suwa/posts/諏訪市中洲の豊田ダイカスト様の本社と第3工場に水素水サーバーを導入していただきましたアルミなどの鋳造をしているため工場内が暑く特に夏場は水分補給が欠かせないよう/941688612529309/",
+    "https://www.facebook.com/ToyotaMotorCorporation/photos/85年前の今日-トヨタ-の挙母工場現在の本社工場の竣工式が行われました-創業者-豊田喜一郎-の夢は国産大衆車をつくり国を豊かにすること-人々の幸せを量産するとい/664768335790046/",
+    "https://www.facebook.com/fujiikanagata/posts/2020年10月初にフジイ金型本社工場へ立形マシニングセンタを1台新設しましたダイカスト金型の入子スライドコアなどの焼入れ部品でお困りのお客様のご要望に一段とお/3303884249660190/",
+    "https://www.facebook.com/sankyo.diecast.Corp/",
+    "https://www.facebook.com/ohmurahideaki/posts/2日午前10時から-トヨタ自動車-が2030年代初頭の稼働開始に向けて新たな車両工場を建設予定である-豊田貞宝次世代産業地区-を視察しましたこの地区ではトヨタ自/1418037067004631/",
+    "https://www.facebook.com/ohmurahideaki/posts/10日午前10時から株式会社-豊田自動織機-刈谷工場にて2025年10月に竣工し1月6日から業務を開始する新事務棟を視察しました豊田自動織機では創業100周年に/1324848182990187/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊田ダイカスト 本社工場 note 社長",
+   "results": [
+    "https://toyoda-dc.co.jp/company.html",
+    "https://toyoda-dc.co.jp/",
+    "https://www.taihonet.co.jp/company/outline/",
+    "https://compalyze.co.jp/company/6100001018505",
+    "https://www.taihonet.co.jp/company/greeeing/",
+    "https://www.toyota-tsusho.com/company/officer.html",
+    "https://www.daito-toyota.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊田ダイカスト 本社工場 X 投稿",
+   "results": [
+    "https://map.yahoo.co.jp/v3/place/hRfof07_2Jg",
+    "https://toyoda-dc.co.jp/",
+    "https://toyoda-dc.co.jp/company.html",
+    "https://www.youtube.com/watch?v=GZbNzScnkR8",
+    "https://x.com/akibablog/status/2127605844833636640",
+    "https://hdkk.co.jp/",
+    "https://www.okuda-ind.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

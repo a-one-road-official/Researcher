@@ -1,0 +1,459 @@
+{
+ "name": "MacLean Additive",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal AM｜未接触",
+ "researched_at": "2026-12-01T19:54:28.196275+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MacLean Additive – MacLean-Fogg — Why Choose MacLean Additive? End-to-End Capabilities From application development and design, to 3D printing and validation, leveraging MacLean-Fogg’s 100 years of manufacturing history.",
+    "url": "https://macleanfogg.com/additive/",
+    "pass": 3
+   },
+   {
+    "quote": "MacLean Additive | Maclean-Fogg CS — The advanced materials from MacLean Additive enable the significant advantages of Additive Manufacturing for many segments of the tool, die, mold, and specialty part industries.",
+    "url": "https://www.macleanfoggcs.com/maclean-additive/",
+    "pass": 3
+   },
+   {
+    "quote": "MacLean Additive – MacLean-Fogg — From application development and design, to 3D printing and validation, leveraging MacLean-Fogg’s 100 years of manufacturing history. Hardness of 45 +/- 2 HRC with 60 J Charpy Impact V-notch toughness. Our solutions enable conformal cooling channels, reducing cycle times and extending tool life.",
+    "url": "https://macleanfogg.com/additive/",
+    "pass": 3
+   },
+   {
+    "quote": "MacLean Additive | Maclean-Fogg CS — MacLean Additive is a tooling solutions and advanced materials provider specializing in 3D-printable steel alloys with exceptional hardness and toughness. MacLean Additive's tool steel powders are designed for demanding applications and to be easily printed on a variety of standard laser powder bed fusion printing platforms.",
+    "url": "https://www.macleanfoggcs.com/maclean-additive/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MacLean Additive, a division of MacLean-Fogg, is ... - LinkedIn MacLean Additive, a division of MacLean-Fogg, is revolutionizing the durable steel tooling market with our patented Formetrix L-40 powder.",
+    "url": "https://www.linkedin.com/posts/maclean-fogg-company_maclean-additive-a-division-of-maclean-fogg-activity-7124752411969089536-7bv6",
+    "pass": 3
+   },
+   {
+    "quote": "The MacLean Additive team is here with me at Formnext ready ... The MacLean Additive team is here with me at Formnext ready to show you the latest in 3D printed durable tooling. Stop by booth 11.0 B51D.",
+    "url": "https://mw.linkedin.com/posts/greg-rizzo-5111018_the-maclean-additive-team-is-here-with-me-activity-6998201003271483392-1ccG",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Powder Bed Fusion at MacLean Additive | Brian Fitzpatrick Here’s a quick glimpse of today’s laser powder bed fusion production run at MacLean Additive. #3dprinting #macleanadditive #additivemanufacturing",
+    "url": "https://in.linkedin.com/posts/brian-fitzpatrick-615a9110_laser-powder-bed-fusion-at-maclean-additive-activity-6922922373167898624-7UIi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "MacLean Additive purchases SLM... - 3D Printers Base - Facebook MacLean Additive, a start-up division of MacLean Fogg Component Solutions, has invested in an SLM 280 3.0 Production Series metal 3D printer from SLM Solutions.",
+    "url": "https://www.facebook.com/3DPrintersBase/posts/537715013967119/",
+    "pass": 3
+   },
+   {
+    "quote": "MacLean Underground Mining Equipment | Collingwood ON\"One of North America's top 100... - City of Sterling Heights ...New product Alert Coffee Lover rejoice in these ...Silage additive available... - Hamish Maclean Farm ProductsMetromode - “Sterling Heights has long committed to...PRO tech Lubricants and Fortifier | South Maclean QLD - Facebook Nov 23, 2026 · Some impressive logistics on display a",
+    "url": "https://www.facebook.com/macleanmining/",
+    "pass": 3
+   },
+   {
+    "quote": "Silage additive available... - Hamish Maclean Farm Products Jun 27, 2020 · Silage additive available from stock. Call me 0185687100 /07716780344 Also Liquithrive lamb drench for clipping and weaning doses. Liquithrive cattle and calf care for calves / cows needing a boost and to build immunity against diseases.",
+    "url": "https://www.facebook.com/HamishMacleanFarmProducts/posts/silage-additive-available-from-stock-call-me-0185687100-07716780344also-liquithr/1382232298632770/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://macleanfogg.com/what-we-do/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macleanfoggcs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macleanfoggcs.com/about-us/our-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siluoertech.com/maclean/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mclarens.com/office/tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://macleanfogg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnow.com/maclean",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://macleanfogg.com/what-we-do/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macleanfoggcs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macleanfoggcs.com/about-us/our-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macleanfoggcs.com/about-us/our-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://macleanfogg.com/what-we-do/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/americaneaglecom/case-study/maclean-fogg-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/maclean",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://macleanmarketing.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/macleanfogg/fp4yyy4xkogg739w8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/maclean",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/maclean-fogg-company-profile_b5db7977f42e515c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/maclean-fogg-profile_b6a52c1bc87fc44b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/maclean-fogg-company_maclean-additive-a-division-of-maclean-fogg-activity-7124752411969089536-7bv6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mw.linkedin.com/posts/greg-rizzo-5111018_the-maclean-additive-team-is-here-with-me-activity-6998201003271483392-1ccG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/posts/brian-fitzpatrick-615a9110_laser-powder-bed-fusion-at-maclean-additive-activity-6922922373167898624-7UIi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DPrintersBase/posts/537715013967119/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/macleanmining/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HamishMacleanFarmProducts/posts/silage-additive-available-from-stock-call-me-0185687100-07716780344also-liquithr/1382232298632770/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MacLean Additive 日本 導入",
+   "results": [
+    "https://macleanfogg.com/additive/",
+    "https://jp.macleanfoggcs.com/",
+    "https://www.macleanfoggcs.com/maclean-additive/",
+    "https://www.siluoertech.com/maclean/",
+    "https://macleanfogg.com/what-we-do/",
+    "https://www.tctmagazine.com/application-spotlight-toyota-europe-156kg-hybrid-transmission-housing-tooling-insert/",
+    "https://www.macdermid.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.mclarens.com/office/tokyo/",
+    "https://macleanfogg.com/",
+    "https://www.dnow.com/maclean",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.tokyofine.jp/",
+    "https://www.mcgean.com/",
+    "https://jpmktg.winbond.com/",
+    "https://www.macklin.cn/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "MacLean Additive Japan",
+   "results": [
+    "https://macleanfogg.com/additive/",
+    "https://jp.macleanfoggcs.com/",
+    "https://www.macleanfoggcs.com/maclean-additive/",
+    "https://www.macleanfoggcs.com/about-us/our-locations/",
+    "https://www.siluoertech.com/maclean/",
+    "https://jp.macleanfoggcs.com/about-us/our-locations/",
+    "https://macleanfogg.com/additive/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive manufacturing customer case study",
+   "results": [
+    "https://macleanfogg.com/additive/",
+    "https://www.casestudies.com/company/americaneaglecom/case-study/maclean-fogg-customer-case-study",
+    "https://www.casestudies.com/customer/maclean",
+    "https://macleanmarketing.com/case-studies",
+    "https://macleanfogg.com/",
+    "https://nomuda.com/case-studies/maclean-fogg/",
+    "https://markforged.com/resources/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/macleanfogg/fp4yyy4xkogg739w8",
+    "https://compworth.com/company/maclean",
+    "https://rocketreach.co/maclean-fogg-company-profile_b5db7977f42e515c",
+    "https://rocketreach.co/maclean-fogg-profile_b6a52c1bc87fc44b",
+    "https://www.konaequity.com/company/maclean-fogg-10401320870/",
+    "https://compworth.com/company/maclean-engineering",
+    "https://www.zoominfo.com/c/maclean-fogg-co/73238666"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MacLean Additive",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/kentabright",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/tbola/n/nfb0cb0948651"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MacLean Additive",
+   "results": [
+    "https://x.com/DougMaclean",
+    "https://x.com/HOUSEOFMACLEAN",
+    "https://x.com/MacLeanFuneral",
+    "https://x.com/macleans",
+    "https://x.com/AaronBMacLean",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MacLean Additive",
+   "results": [
+    "https://www.linkedin.com/posts/maclean-fogg-company_maclean-additive-a-division-of-maclean-fogg-activity-7124752411969089536-7bv6",
+    "https://www.linkedin.com/company/maclean-fogg-component-solutions",
+    "https://mw.linkedin.com/posts/greg-rizzo-5111018_the-maclean-additive-team-is-here-with-me-activity-6998201003271483392-1ccG",
+    "https://in.linkedin.com/posts/brian-fitzpatrick-615a9110_laser-powder-bed-fusion-at-maclean-additive-activity-6922922373167898624-7UIi",
+    "https://in.linkedin.com/posts/oziel-hernández-053b8b2a_laser-powder-bed-fusion-at-maclean-additive-activity-6922211734912987136-0cmJ",
+    "https://pe.linkedin.com/posts/maclean-fogg-component-solutions_macleanadditive-activity-6868749282699292672-6kmr",
+    "https://gt.linkedin.com/posts/greg-rizzo-5111018_maclean-fogg-component-solutions-on-linkedin-activity-6886688317027495936-KLTM"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MacLean Additive",
+   "results": [
+    "https://www.facebook.com/3DPrintersBase/posts/537715013967119/",
+    "https://www.facebook.com/macleanmining/",
+    "https://www.facebook.com/HamishMacleanFarmProducts/posts/silage-additive-available-from-stock-call-me-0185687100-07716780344also-liquithr/1382232298632770/",
+    "https://www.facebook.com/METROMODEDTW/posts/5195619800471257/",
+    "https://www.facebook.com/people/PRO-tech-Lubricants-and-Fortifier/100063899261849/",
+    "https://www.facebook.com/CityofSterlingHeights/posts/one-of-north-americas-top-100-automotive-suppliers-is-set-to-open-a-cutting-edge/300532745435496/",
+    "https://www.facebook.com/RitchiesMaclean/videos/-new-product-alert-coffee-lover-rejoice-in-these-great-new-milk-additive-lines-d/1738440726877049/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive note 社長",
+   "results": [
+    "https://macleanfogg.com/additive/",
+    "https://www.macleanfoggcs.com/maclean-additive/",
+    "https://macleanfogg.com/news/maclean-fogg-announces-the-grand-opening-of-maclean-additive/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.linkedin.com/in/bwhiting",
+    "https://www.ampulse.online/company/maclean-additive",
+    "https://www.linkedin.com/in/harald-lemke-5170901"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MacLean Additive X 投稿",
+   "results": [
+    "https://macleanfogg.com/additive/",
+    "https://www.additive-x.com/",
+    "https://www.macleanfoggcs.com/maclean-additive/",
+    "https://www.additive-x.com/shop/",
+    "https://macleanfogg.com/what-we-do/",
+    "https://x.com/AndrewEMaclean",
+    "https://www.macleanfoggcs.com/about-us/our-locations/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,867 @@
+{
+ "name": "Lowpad",
+ "aliases": [],
+ "context": "旧営業リスト｜倉庫／物流最適化｜拒否",
+ "researched_at": "2026-12-01T19:21:11.432799+00:00",
+ "official_url": "https://lowpad.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Let’s take your process to the next level.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase picking throughput and boost productivity by around 40% with Lowpad Case Picking.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "automated intralogistics process",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad provides a reliable cloud-based software solution that empowers businesses to deploy and manage autonomous mobile robots.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated case-picking process at Arla in Denmark.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At TJ Morris (Home Bargains), we implemented 91 Lowpads, which can handle 675 roll cages per hour for 40 docks.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-growth technology provider",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad delivers flexible, scalable AMR solutions for retail distribution warehouses. At the core of every solution is the Lowpad Suite, which orchestrates warehouse processes while Lowpad AMRs move roll cages, pallets and other retail load carriers.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad automation has been proven at scale. Our solutions operate in large retail distribution centres for leading organisations, including GXO, Home Bargains, Arla and DHL, providing automated distribution that keeps pace with demand.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "We build trust in every interaction by conducting ourselves professionally and honestly. We’ve got your back.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize listening over speaking, as we believe great ideas can come from anyone. Sharing new and even unfinished ideas has led to game-changing innovations.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Bij Lowpad ontwikkelen we baanbrekende oplossingen om logistieke processen te automatiseren én te optimaliseren. Onze mobiele robots (AMRs) – gecombineerd met innovatieve software die we volledig in eigen huis ontwikkelen – vormen de nieuwe standaard in logistiek.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Als servicemonteur ga je wereldwijd Lowpads onderhouden en in bedrijfstellen voor ons klanten.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Door je bij ons aan te sluiten krijg je de kans om het verschil te maken, je horizon te verbreden en te groeien in je professionele carrière. We bieden je alle tools om je ambities te kunnen verwezenlijken denk aan cursussen/opleidingen etc.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Wat onze mensen typeert is dat het stuk voor stuk aanpakkers zijn. Recht voor zijn raap en beloofd is beloofd zijn twee waarden die voor ons heel belangrijk zijn. En ja, dat we onze mouwen opstropen als dat nodig is dat lijkt ons niet meer dan vanzelfsprekend.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "Automated case-picking process at Arla in Denmark.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "At TJ Morris (Home Bargains), we implemented 91 Lowpads, which can handle 675 roll cages per hour for 40 docks.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "We provide advanced retail logistics solutions. Our expertise in the industry and robots designed for moving roll containers and pallets make us a reliable choice for your business. Our Dynamic Zone Picking software offers efficient solutions for picking and moving goods.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "Increase your profitability with Lowpad. We offer flexible warehouse automation solutions for picking and moving goods with a typical return on investment (ROI) in three years. Lowpad optimizes your logistics operations, ensuring efficiency and cost-effectiveness. We provide advanced tracking metrics, enabling you to make informed decisions that drive continuous improvement.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "A comprehensive software solution to power your intralogistics automation",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "Euro, CHEP, LPR, IPP, and Stringer pallets",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "High-growth technology provider",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "High customer expectations, rising labour costs, complex multi-product orders and high peaks are challenging the business growth of logistics service providers. At Lowpad, we understand these challenges. We have created a range of solutions for each logistic process to help logistic service providers overcome these challenges and drive their business forward.",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "Point-to-Point transport of heavy printers at Ricoh/DHL configuration center.",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "A comprehensive software solution to power your intralogistics automation",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "Euro, CHEP, LPR, IPP, and Stringer pallets",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "High-growth technology provider",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "Automation solutions to improve performance",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "In the post and parcel industry, the bar for meeting consumer demands is high. Short lead times, smaller orders, greater diversity of all product shapes and sizes and late cut off times must all be balanced against a cost-effective operation.",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://lowpad.com/industries/horticulture",
+    "pass": 1
+   },
+   {
+    "quote": "NTS | Lowpad teams up with NTS to scale-up production",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Frames and Cabinets",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a first-tier contract manufacturer and develop, produce, assemble and tests complex (opto-)mechatronic systems and mechanical modules.",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Students & Young Professionals",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Working at NTS means working in a world of technological possibilities. Since that’s what interests and drives us: solving unique and complex problems.",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad teams up with NTS to scale-up production of their unique AMR solution",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "At scale production of Autonomous Mobile Robots",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Jeroen Sprankenis is New Business Development Manager at NTS and was closely involved in this process:",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "“Because the 1st generation Lowpads were produced in small numbers by Lowpad themselves, we combined their knowledge and our production experience, through our scalable New Product Introduction (NPI) process, in a pragmatic way to ensure a smooth production transfer.",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium wet coat finish of the housings",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "“With the growth trajectory we have planned, predictability becomes increasingly important. We are moving from built-to-order to planned production, which means that we need open, two-way communication about forecasts and expectations to adequately meet market demand for our innovative solution. That’s where the long-term relationship with NTS really helps.”",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Your warehouse,",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "warehouse environment.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let's configure Lowpad for your retail warehouse",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad delivers flexible, scalable AMR solutions for retail distribution warehouses. At the core of every solution is the Lowpad Suite, which orchestrates warehouse processes while Lowpad AMRs move roll cages, pallets and other retail load carriers.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible warehouse automation solutions",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading brands",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Increase your profitability with Lowpad. We offer flexible warehouse automation solutions for picking and moving goods with a typical return on investment (ROI) in three years. Lowpad optimizes your logistics operations, ensuring efficiency and cost-effectiveness. We provide advanced tracking metrics, enabling you to make informed decisions that drive continuous improvement.",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "Let's configure Lowpad for your retail warehouse",
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "pass": 1
+   },
+   {
+    "quote": "Let's configure Lowpad for your retail warehouse",
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "pass": 1
+   },
+   {
+    "quote": "Let's configure Lowpad for your retail warehouse",
+    "url": "https://lowpad.com/industries/post-parcel",
+    "pass": 1
+   },
+   {
+    "quote": "Let's configure Lowpad for your retail warehouse",
+    "url": "https://lowpad.com/industries/horticulture",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "We are the partner of choice for high technological Original Equipment Manufacturers in the semiconductor and analytical market.",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a first-tier contract manufacturer and develop, produce, assemble and tests complex (opto-)mechatronic systems and mechanical modules.",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Frame manufacturing including powder coating",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Your load carriers, our robots",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With floor-to-floor transportation and small turning radius for narrow pathways.",
+    "url": "https://lowpad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad delivers flexible, scalable AMR solutions for retail distribution warehouses. At the core of every solution is the Lowpad Suite, which orchestrates warehouse processes while Lowpad AMRs move roll cages, pallets and other retail load carriers.",
+    "url": "https://lowpad.com/company/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Door je bij ons aan te sluiten krijg je de kans om het verschil te maken, je horizon te verbreden en te groeien in je professionele carrière. We bieden je alle tools om je ambities te kunnen verwezenlijken denk aan cursussen/opleidingen etc.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "Lowpad is uniquely able to automate internal transport while keeping the same logistics facility and load carriers, as explained by Peter de Kiewit, Sales Director at Lowpad:",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Stuur ons een e-mail met je CV en motivatie.",
+    "url": "https://lowpad.com/jobs",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Lowpad | Intralogistics Automation with AMRs & Software — Lowpad | Intralogistics Automation with AMRs & Software Lowpad https://lowpad.com",
+    "url": "https://lowpad.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad - LinkedIn — Lowpad - LinkedIn LinkedIn https://nl.linkedin.com > lowpad",
+    "url": "https://nl.linkedin.com/company/lowpad",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad - YouTube — Lowpad - YouTube YouTube https://www.youtube.com > channel",
+    "url": "https://www.youtube.com/channel/UCiA6zdgvVjOR-iV48zsUBTA",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad S — Lowpad S Lowpad https://lowpad.com > lowpad-s",
+    "url": "https://lowpad.com/lowpads/lowpad-s",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad - Autonomous Mobile Robots For Distribution Centres — Lowpad - Autonomous Mobile Robots For Distribution Centres FAST Technologies https://fasttechnologies.com > lowpad",
+    "url": "https://fasttechnologies.com/product/lowpad/",
+    "pass": 3
+   },
+   {
+    "quote": "Intralogistics Automation Cases - Lowpad — Intralogistics Automation Cases - Lowpad Lowpad https://lowpad.com > cases",
+    "url": "https://lowpad.com/cases",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad teams up with NTS to scale-up production — Lowpad teams up with NTS to scale-up production nts-group.com https://www.nts-group.com > ... > Blog",
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Lowpad - Autonomous Mobile Robots Information — Lowpad - Autonomous Mobile Robots Information RocketReach https://rocketreach.co > lowpad-auton...",
+    "url": "https://rocketreach.co/lowpad-autonomous-mobile-robots-profile_b4075569fc27951e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lowpad - LinkedIn Lowpad - LinkedIn LinkedIn https://nl.linkedin.com > lowpad",
+    "url": "https://nl.linkedin.com/company/lowpad",
+    "pass": 3
+   },
+   {
+    "quote": "casepickingautomation # lowpad #intralogisticsautomation #arla casepickingautomation # lowpad #intralogisticsautomation #arla LinkedIn https://www.linkedin.com > posts > lo...",
+    "url": "https://www.linkedin.com/posts/lowpad_casepickingautomation-lowpad-intralogisticsautomation-activity-7445390742593703936-clat",
+    "pass": 3
+   },
+   {
+    "quote": "Sjoerd Visser - Lowpad Autonomous Mobile Robots | AMR Sjoerd Visser - Lowpad Autonomous Mobile Robots | AMR LinkedIn https://nl.linkedin.com > sjoerdvisser82",
+    "url": "https://nl.linkedin.com/in/sjoerdvisser82",
+    "pass": 3
+   },
+   {
+    "quote": "intralogisticsautomation # lowpad - LinkedIn intralogisticsautomation # lowpad - LinkedIn LinkedIn https://www.linkedin.com > posts > lo...",
+    "url": "https://www.linkedin.com/posts/lowpad_intralogisticsautomation-lowpad-activity-7478352340559925248-IZ5v",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "A smarter way to inbound — with Lowpad Our ... - Facebook A smarter way to inbound — with Lowpad Our ... - Facebook Facebook https://www.facebook.com > ... > GXO > Videos",
+    "url": "https://www.facebook.com/gxologistics/videos/a-smarter-way-to-inbound-with-lowpad-our-gamechangers-in-nieuwegein-the-netherla/1448913716377430/",
+    "pass": 3
+   },
+   {
+    "quote": "watasave RedcliffGP TCH #riders #follower #highlights ... watasave RedcliffGP TCH #riders #follower #highlights ... Facebook https://www.facebook.com > ... > Lowpad > Videos",
+    "url": "https://www.facebook.com/61576008060939/videos/watasave-redcliffgp-tch-ridersfollowerhighlightseveryonehighlightseveryone/1784994139284015/",
+    "pass": 3
+   },
+   {
+    "quote": "Low Pad vs Medium Pad vs High Pad Explained by ... Low Pad vs Medium Pad vs High Pad Explained by ... Facebook https://www.facebook.com > 1320Wheels.com > Videos",
+    "url": "https://www.facebook.com/1320Wheels/videos/what-does-low-lad-medium-pad-and-high-pad-mean-thats-a-commonly-asked-question-t/1142460919253170/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://lowpad.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/company/company-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/industries/retail-distribution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/industries/logistics-3pl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/industries/post-parcel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lowpad.com/industries/horticulture",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://lowpad.com/img/logos/dhl.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://lowpad.com/img/logos/gxo-colored.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://lowpad.com/img/logos/arla-colored.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://lowpad.com/img/logos/home-bargains.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.fa.omron.co.jp/product/robotics/information/mobile_20231120/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EBTeGmqY-nI",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logizard-zero.com/columns/seminar08.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapyuta-robotics.com/ja/2020/05/27/pa-subscription/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fa.omron.co.jp/product/robotics/information/mobile_20231120/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://xelarobotics.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1671",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/lowpad",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCiA6zdgvVjOR-iV48zsUBTA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCiA6zdgvVjOR-iV48zsUBTA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/white-label-business-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/locus-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/lowpad-autonomous-mobile-robots-profile_b4075569fc27951e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/lowpad",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lowpad_casepickingautomation-lowpad-intralogisticsautomation-activity-7445390742593703936-clat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/sjoerdvisser82",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lowpad_intralogisticsautomation-lowpad-activity-7478352340559925248-IZ5v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gxologistics/videos/a-smarter-way-to-inbound-with-lowpad-our-gamechangers-in-nieuwegein-the-netherla/1448913716377430/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61576008060939/videos/watasave-redcliffgp-tch-ridersfollowerhighlightseveryonehighlightseveryone/1784994139284015/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1320Wheels/videos/what-does-low-lad-medium-pad-and-high-pad-mean-thats-a-commonly-asked-question-t/1142460919253170/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/lowpad",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lowpad 日本 導入",
+   "results": [
+    "https://www.fa.omron.co.jp/product/robotics/information/mobile_20231120/",
+    "https://www.youtube.com/watch?v=EBTeGmqY-nI",
+    "https://www.logizard-zero.com/columns/seminar08.html",
+    "https://www.rapyuta-robotics.com/ja/2020/05/27/pa-subscription/",
+    "https://www.glpjp.com/topics/press/427/",
+    "https://rainbow-dynamics.ai/ja/blog/",
+    "https://lomby.jp/",
+    "https://www.sumitomocorp.com/ja/jp/enrich/contents/0062",
+    "https://www.jetro.go.jp/biznews/2023/01/b81bee1f0ebfab1e.html",
+    "https://lowpad.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Lowpad 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://lowpad.com/",
+    "https://www.fa.omron.co.jp/product/robotics/information/mobile_20231120/",
+    "https://xelarobotics.jp/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1671",
+    "https://www.tesollo.com/jp/partners",
+    "https://www.sensata.com/sites/default/files/a/sensata-japan-distributor-list-2025.pdf",
+    "https://www.hakubaphoto.co.jp/news/990",
+    "https://www.nuvoton.co.jp/products/disti/",
+    "https://www.sanki1948.co.jp/news/1350/",
+    "https://ja.wikipedia.org/wiki/Rapidus"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Lowpad Japan",
+   "results": [
+    "https://lowpad.com/",
+    "https://nl.linkedin.com/company/lowpad",
+    "https://www.youtube.com/channel/UCiA6zdgvVjOR-iV48zsUBTA",
+    "https://lowpad.com/lowpads/lowpad-s",
+    "https://fasttechnologies.com/product/lowpad/",
+    "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "https://innovationpeer.com/automation-suppliers/lowpad",
+    "https://www.mobile-robots.com/manufacturer/lowpad/",
+    "https://lowpad.com/lowpads/lowpad-f",
+    "https://www.expo21xx.com/automation21xx/22818_st3_mobile-robots/default.htm"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Lowpad manufacturing customer case study",
+   "results": [
+    "https://lowpad.com/cases",
+    "https://appliedmfg.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.youtube.com/channel/UCiA6zdgvVjOR-iV48zsUBTA",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10191138/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.demystifyingplm.com/case-studies-index",
+    "https://lowpad.com/cases/conway"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Lowpad white label OR reseller OR partner program",
+   "results": [
+    "https://lowpad.com/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://suitedash.com/white-label-business-software/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://www.agentz.ai/partners",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Lowpad founded funding employees revenue",
+   "results": [
+    "https://lowpad.com/",
+    "https://multiples.vc/private-comps/locus-robotics",
+    "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "https://rocketreach.co/lowpad-autonomous-mobile-robots-profile_b4075569fc27951e",
+    "https://www.therobotreport.com/lucid-bots-raises-20m-series-b-operator-network-hits-75m-revenue/",
+    "https://fasttechnologies.com/product/lowpad/",
+    "https://www.mobile-robots.com/manufacturer/lowpad/",
+    "https://getlatka.com/companies/aloware",
+    "https://sacra.com/c/locus-robotics/",
+    "https://www.crunchbase.com/organization/lowpad"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Lowpad",
+   "results": [
+    "https://note.com/taakun07/n/nae549c9a973b?hl=en",
+    "https://note.com/fttb49ers/n/n800498073a6c?hl=en",
+    "https://note.com/pudu_23/n/n56d5e62ca4a2?hl=en",
+    "https://note.com/mliteplz/n/nd1a5b7d3e9cf",
+    "https://note.com/sakutoku/n/n39ab0b20c565",
+    "https://note.com/soundwitches/n/n7949ef4b8c3e?hl=en",
+    "https://note.com/soundwitches/n/ndfbc63653c59",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/mizen5/n/nf29e88479a34?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Lowpad",
+   "results": [
+    "https://x.com/LemmingReport/status/2018412896900805021",
+    "https://x.com/MRittCGS/status/2052772348248371485",
+    "https://x.com/MRittCGS/status/2054326552129671569",
+    "https://x.com/MRittCGS/status/2054624426713325833",
+    "https://x.com/JacobHester18/status/2104667524826902729",
+    "https://x.com/JonSvecX/status/1748691731795562822",
+    "https://x.com/Aur_vicky/status/2123609511701454857",
+    "https://x.com/Coach_Poke",
+    "https://x.com/CoachDiG",
+    "https://x.com/lowpad"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Lowpad",
+   "results": [
+    "https://nl.linkedin.com/company/lowpad",
+    "https://www.linkedin.com/posts/lowpad_casepickingautomation-lowpad-intralogisticsautomation-activity-7445390742593703936-clat",
+    "https://nl.linkedin.com/in/sjoerdvisser82",
+    "https://www.linkedin.com/posts/lowpad_intralogisticsautomation-lowpad-activity-7478352340559925248-IZ5v",
+    "https://www.linkedin.com/posts/zieglerr_crowded-by-mobile-robots-again-here-activity-7442137222885269504-hp6p",
+    "https://www.linkedin.com/posts/lowpad_mobilerobot-robotics-automation-activity-7184488180853702658-WgpE",
+    "https://www.linkedin.com/posts/lowpad_lowpad-lowpadf-amr-activity-7516047866365198336-gn46",
+    "https://www.linkedin.com/posts/lowpad_lowpadx-warehouseautomation-activity-7338901378771107841-5YBA"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com Lowpad",
+   "results": [
+    "https://www.facebook.com/gxologistics/videos/a-smarter-way-to-inbound-with-lowpad-our-gamechangers-in-nieuwegein-the-netherla/1448913716377430/",
+    "https://www.facebook.com/61576008060939/videos/watasave-redcliffgp-tch-ridersfollowerhighlightseveryonehighlightseveryone/1784994139284015/",
+    "https://www.facebook.com/ConwayBelgiumTemse/videos/conway_x_lowpad_-_social-1080pmp4/1075930431073659/",
+    "https://www.facebook.com/1320Wheels/videos/what-does-low-lad-medium-pad-and-high-pad-mean-thats-a-commonly-asked-question-t/1142460919253170/",
+    "https://www.facebook.com/glazierclinics/videos/o-line-blunt-drill-drill-purpose-and-utility-this-drill-is-designed-to-simulate-/1565439135266346/",
+    "https://www.facebook.com/nicholas.dheilly.5/videos/pad-level-changes-everything/1514919033735580/",
+    "https://www.facebook.com/nicholas.dheilly.5/videos/low-pad-level-drill/621635484314258/",
+    "https://www.facebook.com/CuseFootball/videos/back-where-it-at-all-began-10-year-nfl-vet-donovin-darius-was-back-this-weekend-/1635758500652358/",
+    "https://www.facebook.com/groups/subarucrosstrek/posts/3995906380737631/",
+    "https://www.facebook.com/Lowpad-110826408389839/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Lowpad note 社長",
+   "results": [
+    "https://www.nts-group.com/en/lowpad-teams-up-with-nts-to-scale-up-production/",
+    "https://note.com/otl_sr/all",
+    "https://note.com/bunyasu/n/n315cb7131c01",
+    "https://www.youtube.com/watch?v=5ttyS0oGPuU",
+    "https://www.fa.omron.co.jp/product/robotics/information/mobile_20231120/",
+    "https://note.com/logizine/n/n1ad029b06d25",
+    "https://note.com/kmoriyama/n/n3122af556bcb",
+    "https://note.com/vueloo_blog/n/nb02c2b6fb9f1",
+    "https://jp.linkedin.com/in/kenichi-kiriyama-logicollab",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Lowpad X 投稿",
+   "results": [
+    "https://lowpad.com/news",
+    "https://lowpad.com/news/lowpad-f-movie",
+    "https://nl.linkedin.com/company/lowpad",
+    "https://lowpad.com/industries/post-parcel",
+    "https://www.youtube.com/watch?v=NxwALPzIEd0",
+    "https://en.logistik.to/exhibitors/lowpad-b-v/",
+    "https://strategieslogistique.com/Le-neerlandais-Lowpad-lance-un,15051",
+    "https://lowpad.com/software/lowpad-connect",
+    "https://x.com/lowpad",
+    "https://x.com/LOWpad/reposts"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部26頁・検索12回）"
+ }
+}

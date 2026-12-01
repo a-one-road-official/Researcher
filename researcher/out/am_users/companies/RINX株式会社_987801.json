@@ -1,0 +1,942 @@
+{
+ "name": "RINX株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:24:10.676160+00:00",
+ "official_url": "https://www.rinx-co.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "浅賀 紀子",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "量産推進のための試作品製作と小量製品・部品加工 開発支援から製品化までのトータルサポート 量産ライン支援（組立治具・検査治具等の設計製作） 工程管理システムソフト開発",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所 在 地",
+    "value": "本　　　社 〒940-2033 新潟県長岡市上除町甲388番地2 TEL.0258-94-5030　FAX.0258-94-5031 関東営業所 〒330-0852 埼玉県さいたま市大宮区大成町１丁目520番地1 小林ビル101 TEL.048-782-9147　FAX.048-782-9148 福岡事業所 〒812-0863 福岡県福岡市博多区金の隈２丁目17番38号102 TEL.092-707-8723　FAX.092-707-8724",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "会社名 代表取締役社長 設立 事業内容 所在地",
+    "value": "：RINX株式会社 ：浅賀 博幸 ：2015年1月 ：量産推進工程における試作開発品の製作 多種多様な製作方法で最良な“QCD”をご提案 1個～小ロット～量産までトータルサポート ：本社　〒940-2033 新潟県長岡市上除町甲388番地2 TEL.0258-94-5030　FAX.0258-94-5031 ：埼玉営業所　埼玉県川口市 ：福岡事業所　福岡県福岡市博多区 重要研究課題　： 1）入手困難材料入手ルートの確立 (※1) (厚物材、ガラス入、特殊色など) 2）ペレット材によるブロック成形後の製品加工 (※2) 3）注型製品へのメッキ仕上げ (※3) 4）白色不透過材による注型 (※4) 5）簡易転写金型の製作及び成形 (※4) 6）アクリル切削製品への鏡面仕上げレベルアップ 7）アルミ型の鏡面仕上げレベルアップ (光学製品及びレンズ系部品) 8）3Dプリンター・光造形の受注拡大 ※1　各t＝100mm以上の厚物樹脂材(短納期生産)、 ABS(白)厚物、ガラス(40%以上)入りの材質など。 ※2　材質によりピンホールが発生する場合があります。 ※3　耐熱材料であることなど、メッキ",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "お取引先",
+    "value": "自動車計器メーカー、光学メーカー、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "label": "お取引先",
+    "value": "自動車パーツメーカー、デザイン会社、商社、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "label": "お取引先",
+    "value": "家電メーカー、デザイン会社、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "label": "お取引先",
+    "value": "光学関連メーカー、各業種の生産工場、建設機械メーカー、商社、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "RINX | 私たちはお客様の製品開発における研究・試作・生産分野に従事しているモノづくりプロ集団です",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご満足いただける製品・サービスを提供して参ります",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "図面やデータが無く製品のみの場合、3D スキャナーで形状をデータ取りし加工用治具を準備",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "測定、組立、成形品への検査治具や二次加工で治具を必要とする作業に製品を3D スキャンし基準になるベース治具を製作します",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産推進のための試作品製作と小量製品・部品加工",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "6）自社製品の開発と生産・販売",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品についてのご質問がございましたら、お気軽に",
+    "url": "https://www.rinx-co.com/%E3%80%8C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026%E3%80%8D%E5%87%BA%E5%B1%95%E5%A0%B1%E5%91%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "その他LED を用いた工業製品（設計から行う基板・ハーネス・筐体をユニット化）",
+    "url": "https://www.rinx-co.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(15)",
+    "url": "https://mono.ipros.com/company/detail/2102861/category/65990/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちRINXはお客様の製品開発における研究・試作・生産分野に従事しているモノづくりプロ集団です",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチックやアルミをメイン素材とし、多種多様な手法で試作モデルから各種パーツ、小ロット製品など",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2）ペレット材によるブロック成形後の製品加工",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3）注型製品へのメッキ仕上げ",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "6）アクリル切削製品への鏡面仕上げレベルアップ",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "導光に関する製品を極限まで細かく加工し鏡面仕上げを行います",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "職人技が光るハイレベルな仕上がり(ライトガイド・レンズなどのアクリル加工製品他)",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大型デザイン製品の試作品をあらゆる手法で加工し",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "多機能多品種な家電製品の意匠外観や機能部品を忠実に製作し、お客様の企画開発をフォローいたします",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(光学関連製品、医療機器製品、組立治具、検査治具、工場設備、量産ライン他)",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちRINXは御社の製品の試作品を作ることにおいて、十分なスキルと経験があります",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "RINX | 私たちはお客様の製品開発における研究・試作・生産分野に従事しているモノづくりプロ集団です",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "エポキシ透明材による注型及び簡易金型での少量量産形成",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "部品試作に加えて、照明用光学部品の必要機能達成に向けた検討から",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "商品企画⇒市場調査⇒デザイン⇒3D データ作成⇒設計⇒試作⇒量産と一貫したスキームで皆様の開発を支援",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "液晶ケースなど透過厳禁の試作用にパートナー企業と独自開発",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を造らずブロック材の一体加工で成形材料と同じ素材で試作品を切削で提供します",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産推進のための試作品製作と小量製品・部品加工",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3）試作のみならず量産工程管理・生産環境までを考えた営業活動",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の幅広い加工ノウハウと高い造形技術でお客様が求めるクオリティをカタチにします",
+    "url": "https://www.rinx-co.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "RINX株式会社|量産推進工程における試作開発品の製作・多種多様な製作方法で最良な\"QCD\"をご提案",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちRINXはお客様の製品開発における研究・試作・生産分野に従事しているモノづくりプロ集団です",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチックやアルミをメイン素材とし、多種多様な手法で試作モデルから各種パーツ、小ロット製品など",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1個～小ロット～量産までトータルサポート",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大型デザイン製品の試作品をあらゆる手法で加工し",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "多機能多品種な家電製品の意匠外観や機能部品を忠実に製作し、お客様の企画開発をフォローいたします",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちRINXは御社の製品の試作品を作ることにおいて、十分なスキルと経験があります",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "エポキシ透明材による注型及び簡易金型での少量量産形成",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "欧米規格様式にとらわれない独創的でオンリーワン・カスタマイズした医療機器具製造を医療機器販売企業様とともに歩み始めました",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「九州自動車関連技術展示商談会in刈谷」参加報告",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は「国際規格 ISO9001 認証」と「新潟県医療機器製造業登録」を取得しています",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、国際規格 ISO9001 の認証・新潟県医療機器製造業登録を取得しております",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "新潟県医療機器製造業登録 15B2200068",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "設計変更に伴う二次加工は独自に専用受け治具を製作し現品を改造",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイキャスト金型レスにより低コスト・短納期を実現",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "A7075 を使用し最速で簡易金型を製作～成形",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "小量ならではのスピード対応とインサート成形なども本金型と変わらない品質を実現",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "図面やデータが無く製品のみの場合、3D スキャナーで形状をデータ取りし加工用治具を準備",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計変更などによる金型改造が間に合わない場合、先出し用として旧品を最速で二次加工します",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "測定、組立、成形品への検査治具や二次加工で治具を必要とする作業に製品を3D スキャンし基準になるベース治具を製作します",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車用アクリル製導光パーツやレンズカバーなどの鏡面仕上げは匠の技です",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を造らずブロック材の一体加工で成形材料と同じ素材で試作品を切削で提供します",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産ライン支援（組立治具・検査治具等の設計製作）",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1）様々な医療機器製造部品加工へのチャレンジ",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械、装置、工場内設備、クリーンルーム、半導体関連、工事現場",
+    "url": "https://www.rinx-co.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "5）簡易転写金型の製作及び成形",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "※基本ベースを超える場合、測定治具を使用し、",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お取引先：自動車計器メーカー、光学メーカー、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お取引先：自動車パーツメーカー、デザイン会社、商社、パートナー企業",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "カメラ・望遠鏡外装品、治工具・設備の設計製作、医療器や建機などのプラスチック及びアルミパーツ",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(光学関連製品、医療機器製品、組立治具、検査治具、工場設備、量産ライン他)",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.rinx-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形 / 3D プリンター",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "熱熔解積層方式（FDM）・粉末焼結方式・金属プリンター",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の幅広い加工ノウハウと高い造形技術でお客様が求めるクオリティをカタチにします",
+    "url": "https://www.rinx-co.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CAM：バージョン随時更新",
+    "url": "https://www.rinx-co.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "8）3Dプリンター・光造形の受注拡大",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ソフト/Mastercam(5台)",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3D プリンター / 光造形",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター造形・光造形・塗装・印刷・",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "who have the same passion to work with us.",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ（ADC12・HT-1・AC4C）、マグネシウム（AZ31・AZ91）で鋳造し高精度二次加工、最終処理まで対応",
+    "url": "https://www.rinx-co.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ブースでは主に鏡面加工・樹脂加工、３Dスキャナーについてご案内させていただきました",
+    "url": "https://www.rinx-co.com/%E3%80%8C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026%E3%80%8D%E5%87%BA%E5%B1%95%E5%A0%B1%E5%91%8A/",
+    "pass": 1
+   },
+   {
+    "quote": "※1 各t＝100mm以上の厚物樹脂材(短納期生産)、",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ABS(白)厚物、ガラス(40%以上)入りの材質など",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "※2 材質によりピンホールが発生する場合があります",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "A7075・真鍮・チタン・マグネシウム他",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "マシニング・NC旋盤・樹脂型・シリコン注型・",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you have an interest, fill out the form and send us. We will contact you soon.",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "rinx2025.3@gmail.com",
+    "url": "https://www.rx-rinx.com/blank-3",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜メンズ脱毛・ヒゲ脱毛なら男性脱毛専門店RINX（リンクス）",
+    "url": "https://mens-rinx.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールの確認等は必ず知識・技術の豊富な男性スタッフが行なっておりますのでご安心ください",
+    "url": "https://mens-rinx.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "​Email info@rx-rinx.com",
+    "url": "https://www.rx-rinx.com/blank-4",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ご案内 | RINX — Aug 17, 2023 · ご案内 について RINX 私たちはお客様の製品開発における研究・試作・生産分野に従事しているモノづくりプロ集団です。",
+    "url": "https://www.rinx-co.com/category/information/",
+    "pass": 3
+   },
+   {
+    "quote": "RINXのモノづくり の製品一覧｜RINX｜イプロスものづくり — Oct 20, 2023 · RINX の RINXのモノづくり の一覧情報。 量産推進のための試作、お客様の問題解決をご提案いたします！ 当社は、お客様ニーズを第一に考え的確な提案を常に心掛ける モノづくりのプロ集団です。",
+    "url": "https://mono.ipros.com/company/detail/2102861/category/65990/",
+    "pass": 3
+   },
+   {
+    "quote": "RINX株式会社|量産推進工程における試作開発品の製作・多種多様な製作... — プラスチックやアルミをメイン素材とし、多種多様な手法で試作モデルから各種パーツ、小ロット製品など お客様のニーズに合わせ一つ一つ大切に製作しています。 デザイン・インから始まるモノづくりの原点がここにあります。",
+    "url": "http://rinx.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "RINXのカタログ一覧 | イプロスものづくり — Oct 20, 2023 · RINXのカタログ一覧です。 無料でダウンロードできます。 RINXは、量産推進のための試作、お客様の問題解決をご提案いたします！ 当社は、お客様ニーズを第一に考え的確な提案を常に心掛けるモノづくりのプロ集団です。",
+    "url": "https://mono.ipros.com/company/detail/2102861/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "RINX株式会社 | 加工会社ナビ — RINX株式会社の 概要 同社は、自動車や医療機器、半導体装置など多岐にわたる業界向けに、試作品製作から少量製品・部品加工を手がけています。 開発支援から製品化までを一貫してサポートし、量産ライン支援も提供しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/6OsHCFlxpFIQ",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | RINX — 会 社 名 RINX 株式会社 代表取締役社長 浅賀 紀子 設 立 2015 年1 月 事業内容 量産推進のための試作品製作と小量製品・部品加工 開発支援から製品化までのトータルサポート 量産ライン支援（組立治具・検査治具等の設計製作） 工程管理システムソフト開発 ...",
+    "url": "https://www.rinx-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | RINX HP — 株式会社 RINX 弊社は、次世代アイドルの発掘・育成・プロデュースを通じて、新たなエンターテインメントの価値を創造する企業です。 個々の才能を最大限に引き出し、ファンと深くつながる活動を展開。",
+    "url": "https://www.rx-rinx.com/blank-3",
+    "pass": 3
+   },
+   {
+    "quote": "RINX Inc. ｜ 多様な事業領域から、新たな価値を創造する。 — 株式会社RINXは、アニメIP関連事業を中心に、流通・販売、マーケティング、コンサルティング、Webサイト制作・ECサイト運営の5領域を展開。 多様な事業領域から新たな価値を創造する戦略パートナーです。",
+    "url": "https://rinx-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "RINX (リンクス)の東京中古マンション投資で健全な資産運用を！ – 東... — Apr 16, 2026 · Company 青山一丁目駅直結の青山ツインにある株式会社RINXでは、主に中古ワンルームマンションを中心とした不動産投資のご提案と賃貸管理事業を行っています。 退職後の人生を素晴らしく楽しく過ごして頂く未来を創るサポートを行っています。 会社概要",
+    "url": "http://rinx-r.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社RINX・DotAndZ — DotAndZ公式ストアに掲載している株式会社RINXの会社概要です。会社名、所在地、代表者、設立、事業内容などの基本情報を ...",
+    "url": "https://dotandz.shop/pages/会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜メンズ脱毛・ヒゲ脱毛なら男性脱毛専門店RINX（リンク... — 内容につきましてご不明な点がございましたら、メール相談窓口までお気軽にお問い合わせ下さい。 ・個人情報に関する相談窓口 support@mens-rinx.co.jp [個人情報取扱事業者] 株式会社リンクスホールディングス 代表取締役 長嶺 拓",
+    "url": "https://mens-rinx.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | RINX HP — 住所 〒160-0022 東京都新宿区新宿6-10-2小池ビル6B Email info@rx-rinx.com",
+    "url": "https://www.rx-rinx.com/blank-4",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | RINX — 世界の一員であるためには、人と人とのつながりが必要です。 私たちRINX は御社の製品の試作品を作ることにおいて、十分なスキルと経験があります。 これまで優秀な人材の採用と育成に力を入れ、また協力企業との信頼関係を築いてきました。",
+    "url": "https://www.rinx-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ│株式会社リンクス - rinx.info — お問い合わせありがとうございます。 ご返信までに3〜4営業日いただいております。 あらかじめご了承ください。 ※ お客さまの入力情報はSSL暗号化通信により安全に送信されます。",
+    "url": "https://rinx.info/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - rinx-123.com — お問い合わせ 弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください。 電話でのお問い合わせ 事務所：044-223-7829 ※営業電話お断り メールでのお問い合わせ 下記メールフォームに必要事項を入力し、送信してください。",
+    "url": "https://rinx-123.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Rinx (@rinxvisuals) / X Rinx 1,712 posts Rinx @rinxvisuals 16 Thumbnail Artist Working/ed with @ SypherPk @ Chicalive @ Letshe00 @ Ken_Beans_ @ onistudiosgg @ fabiojit @ a1alexfn @ nightfv @ HappyPower @ sdwhimself + more rinxvisuals.com Joined May 2023",
+    "url": "https://x.com/rinxvisuals",
+    "pass": 3
+   },
+   {
+    "quote": "The Rinx (@TheRinx) / X STATUS UPDATES THE RINX IN HAUPPAUGE We are open in Hauppauge and all our programs and public sessions are fully operational. At the moment there are no current plans of closing.",
+    "url": "https://x.com/therinx",
+    "pass": 3
+   },
+   {
+    "quote": "RinX (@0xrinx) / X RinX 🪐 8,469 posts RinX 🪐 @0xrinx GSoC’26 @ RocketChat | Engineer collabs: 0xrinx@gmail.com DM for work/collab",
+    "url": "https://x.com/0xrinx",
+    "pass": 3
+   },
+   {
+    "quote": "rinx (@Rinxz) / Posts / X rinx (@Rinxz) - Posts - 22 | X (formerly Twitter) Rinxz 12 likes, 8 comments. \"livin that life (prod. Rxck x kxvi)\" www.youtube.com",
+    "url": "https://x.com/Rinxz",
+    "pass": 3
+   },
+   {
+    "quote": "リンネ。 (@rinne_rinx) / X @rinne_rinx Aug 21 リンネデビューライブありがとうごしいました‼️ これからは7人で再スタートしていきますので応援お願いしますm (_ _)m 明日はアトリエにて無銭ライブです 待ってまーす👋 00:00",
+    "url": "https://x.com/RINNE_rinx",
+    "pass": 3
+   },
+   {
+    "quote": "𝓡 (@rinx_0q) / X 2 155 𝓡 @rinx_0q Nov 25 日本デビューおめでと ️ これからもっともっとハトゥハちゃんと一緒に成長していきたいです♩♩ だいすき♡ #H2H日本デビューイベント ABEMA_K-POP・韓国ドラマ【公式】",
+    "url": "https://x.com/rinx_0q",
+    "pass": 3
+   },
+   {
+    "quote": "RINX【告知用アカウント】 (@RINX_kokuchi) / X 📢 11月度出演順変更のお知らせ 11月より、RINX出演グループの出演順を下記の通り変更いたします。 RV → PS → NO → リンネ → LS → DL → KP → NL → 天狼 → PD → SF ご来場の際は、お目当てのグループの出演時間をご確認のうえお越しください。",
+    "url": "https://x.com/RINX_kokuchi",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by リンネ。 (@rinne_rinx) / X @rinne_rinx hasn’t replied When they reply, their replies will show up here.",
+    "url": "https://x.com/rinne_rinx/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "The Rinx - LinkedIn The Rinx is a corporation dedicated to the recreational enjoyment for all ages. The companies under The Rinx umbrella are located on the beautiful 97 acres of Hidden Pond Park in the Town of...",
+    "url": "https://www.linkedin.com/company/the-rinx",
+    "pass": 3
+   },
+   {
+    "quote": "Rinxo - LinkedIn Rinxo is a multi-asset STP (Straight Through Processing) broker offering traders direct access to global financial markets. Founded with a vision to simplify trading for all, Rinxo provides access ...",
+    "url": "https://www.linkedin.com/company/rinxo",
+    "pass": 3
+   },
+   {
+    "quote": "Rinx Entertainment Centre - LinkedIn Rinx Entertainment Centre | 366 followers on LinkedIn. Rinx Entertainment Centre is a 150,000 square foot ice arena complex located in central Toronto. Rinx is equipped with 4 NHL quality ice...",
+    "url": "https://ca.linkedin.com/company/rinx-entertainment-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Rinx Neclous Encarnacion - Intuitive Solutions | LinkedInDavid Rinx - LinkedInRinx Neon - Indian DJ & Music Producer | LinkedInRinx Cro - IT Technician at Department of the Premier and ... · Karanasan: Intuitive Solutions · Edukasyon: University of the Philippines Los Baños · Lokasyon: 4030 · 85 koneksyon sa LinkedIn. Tingnan ang profile ni Rinx Neclous Encarnacion sa LinkedIn,... ….. · Expérience",
+    "url": "https://ph.linkedin.com/in/rinx28",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Rinx Total Skating Program | Hauppauge NY - FacebookThe Rinx | Hauppauge NY - FacebookRinx - FacebookThe Rinx at Harborfront Park | Port Jefferson NY - FacebookRinxo - FacebookRINX - FacebookThe Rinx - New Fall Season is here! ... - Facebook Unlock your full potential on the ice at The Rinx! From Stanley Cup champions to World Medalists, countless skating legends have started their journey rig",
+    "url": "https://www.facebook.com/TheRinxTSP/",
+    "pass": 3
+   },
+   {
+    "quote": "The Rinx | Hauppauge NY - FacebookRinx - FacebookThe Rinx at Harborfront Park | Port Jefferson NY - FacebookRinxo - FacebookRINX - FacebookThe Rinx - New Fall Season is here! ... - Facebook Sep 3, 2026 · 💐 Happy Mother’s Day to all of our amazing Rinx moms! 💐 From early morning practices to late-night games, you’re always there—tying skates, cheering from the stands, and supporting every glide, fa",
+    "url": "https://www.facebook.com/TheRinx/",
+    "pass": 3
+   },
+   {
+    "quote": "Rinx - Facebook Rinx. 1 follower. Fortnite/ New to Facebook so come say hey!!!!",
+    "url": "https://www.facebook.com/RinxOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "The Rinx at Harborfront Park | Port Jefferson NY - FacebookRinxo - FacebookRINX - FacebookThe Rinx - New Fall Season is here! ... - Facebook Nov 22, 2026 · ️⛸️ THE RINX IS OPENING FOR THE SEASON! ⛸️ ️ It’s almost time to hit the ice at Skating on the Harbor in Port Jefferson Village Center! ️💙 Join us for an exciting opening weekend, November 27th–29th! Oct 16, 2026 · Rinxo. 5,489 followers · 423 ",
+    "url": "https://www.facebook.com/pjrinx/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rinx-co.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/%E3%80%8C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026%E3%80%8D%E5%87%BA%E5%B1%95%E5%A0%B1%E5%91%8A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/%E3%80%8C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026%E3%80%8D%E5%87%BA%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rinx-co.com/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.rinx-co.com/wp-content/uploads/2022/06/recruit-image-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2102861/category/65990/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://rinx.sakura.ne.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rx-rinx.com/blank-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rinx-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mens-rinx.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rx-rinx.com/blank-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/rinxvisuals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/therinx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0xrinx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rinxz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/the-rinx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rinxo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/rinx-entertainment-centre",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/rinx28",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheRinxTSP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheRinx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RinxOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pjrinx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RINNE_rinx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rinx_0q",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RINX_kokuchi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rinne_rinx/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RINX 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.rinx-co.com/category/information/",
+    "https://mono.ipros.com/company/detail/2102861/category/65990/",
+    "http://rinx.sakura.ne.jp/",
+    "https://mono.ipros.com/company/detail/2102861/catalog/",
+    "https://eigyo-mfg.com/service/navi/company/6OsHCFlxpFIQ",
+    "https://www.rinx-co.com/",
+    "https://www.rix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINX 会社概要 事業内容",
+   "results": [
+    "https://www.rinx-co.com/company/",
+    "https://www.rx-rinx.com/blank-3",
+    "https://rinx-inc.jp/",
+    "http://rinx-r.com/",
+    "https://dotandz.shop/pages/会社概要",
+    "https://www.rinx-co.com/",
+    "https://www.rix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINX お問い合わせ メール",
+   "results": [
+    "https://mens-rinx.jp/contact",
+    "https://www.rx-rinx.com/blank-4",
+    "https://www.rinx-co.com/contact/",
+    "https://rinx.info/contact.html",
+    "https://rinx-123.com/contact",
+    "https://linx.jp/support/",
+    "https://lynx-inc.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RINX",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com RINX",
+   "results": [
+    "https://x.com/rinxvisuals",
+    "https://x.com/therinx",
+    "https://x.com/0xrinx",
+    "https://x.com/Rinxz",
+    "https://x.com/Rinxwwysss",
+    "https://x.com/rinurinxchka",
+    "https://x.com/0xrinx/status/2119842372121145517"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RINX",
+   "results": [
+    "https://www.linkedin.com/company/the-rinx",
+    "https://www.linkedin.com/company/rinxo",
+    "https://ca.linkedin.com/company/rinx-entertainment-centre",
+    "https://ph.linkedin.com/in/rinx28",
+    "https://fr.linkedin.com/in/david-rinx-385245232",
+    "https://in.linkedin.com/in/rinx-neon-8970b9266",
+    "https://au.linkedin.com/in/rinx-cro-2a2a98373"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com RINX",
+   "results": [
+    "https://www.facebook.com/TheRinxTSP/",
+    "https://www.facebook.com/TheRinx/",
+    "https://www.facebook.com/RinxOfficial/",
+    "https://www.facebook.com/pjrinx/",
+    "https://www.facebook.com/RinxoOfficial/",
+    "https://www.facebook.com/RINXbyIL/",
+    "https://www.facebook.com/TheRinx/posts/-new-fall-season-is-here-beginner-or-novice-and-over-21-join-our-adult-intramura/1419640396221756/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINX note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "RINX X 投稿",
+   "results": [
+    "https://x.com/RINNE_rinx",
+    "https://x.com/rinx_0q",
+    "https://x.com/RINX_kokuchi",
+    "https://x.com/rinne_rinx/with_replies",
+    "https://space.bilibili.com/12327152/video",
+    "https://www.instagram.com/rinx2waste/",
+    "https://x.com/_rinx_oi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）"
+ }
+}

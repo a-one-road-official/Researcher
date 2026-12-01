@@ -1,0 +1,564 @@
+{
+ "name": "株式会社中村プレス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T19:30:03.307007+00:00",
+ "official_url": "http://www.nakamura-press.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　中村　修",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒832-0054 福岡県柳川市有明町1037-2",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "40名",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "主に自動車関連部品のプレス・溶接・組立 プレス加工 SPOT溶接 アーク溶接 Tig溶接 スタッド溶接 切断 機械加工 組立Assy",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "ダイハツ九州（株） （株）フタバ九州 （株）ユニテクノ タキゲン製造（株） 不二ライトメタル（株） （株）戸上メタリックス",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "今日では、多品種少量生産はもちろん、試作から量産まで一貫して手掛けられる体制を整え、",
+    "url": "https://www.nakamura-press.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品も量産品も同じデータで製作しますので、同一の品質に仕上げます",
+    "url": "https://www.nakamura-press.co.jp/about/qa.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品はもちろん、量産品のご依頼も当社におまかせください",
+    "url": "https://www.nakamura-press.co.jp/about/qa.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "昭和63年（1988）の創業以来、自動車部品を中心に溶接加工やプレス加工で豊富な経験と実績を積み重ねてきた",
+    "url": "https://www.nakamura-press.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造加工（スポット溶接・プレス加工）を行っており、",
+    "url": "https://www.nakamura-press.co.jp/about/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡で溶接・プレス加工を手がけ、自動車関連部品をはじめとする各種部品製造を承っている株式会社中村プレス",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "また部品製造に必要な治具もこの段階で製作します",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "なお、これら金型や治具については弊社にて管理させていただきます",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "Step5で製作した金型を用いて、部品の量産製造を実施します",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、福岡で自動車部品を中心に溶接・プレス加工で豊富な経験と実績を積み重ねてきた株式会社中村プレス",
+    "url": "https://www.nakamura-press.co.jp/process/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、汎用ガンロボットSPOT溶接ライン、汎用治具持ちロボットSPOT溶接ラインが、さまざまな自動車部品の加工に威力を発揮します",
+    "url": "https://www.nakamura-press.co.jp/process/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、足まわりやボディ構成部品など自動車部品のなかでも安全走行を左右する重要パーツの溶接加工にも対応しています",
+    "url": "https://www.nakamura-press.co.jp/process/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品を中心に溶接加工やプレス加工で豊富な経験と実績を積み重ねてきた株式会社中村プレスのオフィシャルサイトです",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "一般にいうプレス加工とはプレス機械を用いて行う板金加工のことで、鉄板を金型で挟み大きな圧力を加えることで変形加工する手法を指しています",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり、プレス加工とは、押し付ける力で材料を曲げたり伸ばしたりして金型通りの形やサイズに材料を変形することをいいます",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、このプレス加工は、短時間で同じものを連続して製造できるため大量生産に向いており、自動車関連産業などさまざまなモノづくりに応用されています",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "ほかにもICチップの配線に欠かせないリードフレーム、HDD（ハードディスクドライブ）などのコンピュータ用部品、カテーテルなど医療用器具にも高精度なプレス加工技術が応用されています",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "燃費向上やCO2削減のために、より軽くて丈夫な車体づくりが求められているのが自動車製造の世界",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "また、自動車部品だけでなく、従来ではプレス成形が困難だった素材の中には、プレス加工技術の向上で容易に製造できるようになったものも",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで自動車業界を中心に培ってきた技術を、今後は医療・電力・工業金物・農業など幅広い分野に展開していきたいと考えています",
+    "url": "https://www.nakamura-press.co.jp/about/staff.html",
+    "pass": 1
+   },
+   {
+    "quote": "基幹事業の自動車部品製造を柱に今では医療・電気・産業用金物等、多くの分野でお役立ちしております",
+    "url": "https://www.nakamura-press.co.jp/about/staff.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では多種多様なプレス加工・溶接加工を得意としていますが、とりわけ自動車部品の製造について長年の経験と実績があります",
+    "url": "https://www.nakamura-press.co.jp/about/qa.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡で、プレス成形・溶接など自動車部品をはじめとするさまざまな製品の加工を得意とする株式会社中村プレス",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "とくに自動車部品を中心に数多くの実績があり、優れた検査システムの導入により不良が許されない重要保安部品などの製造にも万全を期しています",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "np@nakamura-press.co.jp",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは電話・FAX・メール、または",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせから納品までの流れ｜福岡の溶接・プレス加工は中村プレス",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社中村プレスがお問い合わせから納品までの流れをご紹介します",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "こちらでは、弊社へのお問い合わせから納品までの流れについてご紹介しています",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品の仕様や数量を確認の上、ご契約いただきます",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、いただいた製品仕様を重視しながらも、歩留りや工程改善のために形状に変更を加えたり、新工法のご提案で工程削減をご提案したりといったことが可能です",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "なお、弊社では製品のサイズに合わせ35～300トン級のプレス機を用います",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご指定のお届け先に、迅速かつ確実に製品をお届けします",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "3DCADを駆使して独自の冶具を開発し、アーク溶接加工プロセスの効率化と製品の高品質化に取り組んでいる中村プレス",
+    "url": "https://www.nakamura-press.co.jp/process/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "多種多様な製品づくりに生かされているプレス加工技術",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの身の回りにも、実はプレス加工による製品が少なくありません",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "また、身近なところでは大型家電製品や鍋、フライパンのような調理器具や硬貨も同様です",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "このように製品の高性能化とプレス加工技術の進化は切っても切れない関係にあるといえます",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "製品にもよりますが、月産で約50万個まで可能です",
+    "url": "https://www.nakamura-press.co.jp/about/qa.html",
+    "pass": 1
+   },
+   {
+    "quote": "福岡で、プレス成形・溶接など自動車部品をはじめとするさまざまな製品の加工を得意とする株式会社中村プレス",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、創業以来培ってきた技術を生かして、自動組立ラインによる製品加工も手掛けています",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "主眼とするのはあくまで「均一で優れた品質を全製品で達成する」こと",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのために、組み立てのフローや検査測定の手法をその都度見直し、最適化を図ることで製品に合ったプロセスを構成しています",
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "必要に応じて、溶接やカチオン電着塗装、メッキ切削加工、組み立て、樹脂成形などの二次加工を弊社にて承ります",
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "携帯電話やパソコンをはじめ、小型精密機器類に多く用いられているマグネシウム合金やチタン合金などの難加工材がその良い例です",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "とくに樹脂のように石油資源からつくられる素材と違い、金属はリサイクルが容易なため、省資源の点では非常に有利",
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要｜福岡の溶接・プレス加工は中村プレス — 企業情報・アクセスマップ プレス・溶接の加工会社として約30年の実績を持つ中村プレス。こちらのページでは、当社の企業情報及びアクセスマップをご紹介します。お問い合わせは電話・FAX・メール、または お問い合わせページ からご連絡いただけます。 企業情報",
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡の溶接・プレス加工の事なら中村プレス — 昭和63年（1988）の創業以来、自動車部品を中心に溶接加工やプレス加工で豊富な経験と実績を積み重ねてきた 株式会社中村プレスは、トヨタ生産方式（TPS）に準拠した生産体制を早くから導入し、",
+    "url": "https://www.nakamura-press.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社中村プレス（福岡県）の会社概要・役員 | Compalyze — 〒832-0054 福岡県柳川市に本社を置く株式会社中村プレスの企業情報。株式会社中村プレスは、同社の事業内容に掲げる機械組立、溶接加工、プレス加工を中核とし。製造業 (自動車・輸送機器)、1988年設立、社会保険被保険者数35名。代表者 中村修。役員1名。",
+    "url": "https://compalyze.co.jp/company/6290001054531",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社中村プレス | 加工会社ナビ — 株式会社中村プレスの 概要 同社はプレス加工、溶接加工、組立加工を主力事業としています。自動車部品製造で培った技術を基盤に、医療、電力、工業金物、農業など幅広い分野にサービスを提供しています。試作から量産まで一貫した生産体制を構築し、多品種少量生産にも対応しています ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/gNpLfeCnrgFF",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜福岡の溶接・プレス加工は中村プレスお問合せ – 中村製作所お問い合わせ | 中村印刷株式会社 | 富山の総合印刷会社お問い合わせ | 中村製作所お問い合わせ ・ 有限会社 中村プレス製作所 ・ ものつくりどっとこむ...お問い合わせ内容確認 ・ 有限会社 中村プレス製作所 ・ ものつくりど...お問い合わせ | 機械精密加工 有限会社 中村製作所 — 株式会社中村プレスのお問い合わせページです 機械組立 溶接加工 プレス加工 営業時間 8:00～16:50 〒832−0054 福岡県柳川市有明町1037-2 お問合せ / メールフォーム / 弊社に関するお問い合わせ等は、下記のメールフォームよりご連絡ください。 お急ぎの場合は、お電話（077-562-3588）にてご連絡ください。 中村印刷株式会社へのご意見・ご質問は、お問い合わせフォームよりお送りください。 HOMEお問い",
+    "url": "https://www.nakamura-press.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ・ 有限会社 中村プレス製作所 ・ ものつくりどっとこむ...お問い合わせ内容確認 ・ 有限会社 中村プレス製作所 ・ ものつくりど...お問い合わせ | 機械精密加工 有限会社 中村製作所 — このたびは有限会社 中村プレス製作所のホームページにアクセスしていただき、誠にありがとうございます。 当ホームページへのお問い合わせは、以下のお問い合わせフォーム、または お電話（055-276-3338） にてお気軽にいただければ幸いです。 住所を入力してください 電話番号の入力に誤りがあります メールアドレス2の入力に誤りがあります 回答納期を入力してください お問い合わせ内容を入力してください 「戻る」ボタンを押下して再度入力をおこなってください。 お気軽に 042-560-8272 までご送信ください｡ お問い合わせから1～3営業日以内に、ご回答またはご連絡を差し上げます。 ",
+    "url": "https://altstyle2.creative-japan.org/monotsukuri.com/nakamurapress/inquiry.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容確認 ・ 有限会社 中村プレス製作所 ・ ものつくりど... — 住所を入力してください 電話番号の入力に誤りがあります メールアドレス2の入力に誤りがあります 回答納期を入力してください お問い合わせ内容を入力してください 「戻る」ボタンを押下して再度入力をおこなってください。",
+    "url": "https://altstyle2.creative-japan.org/monotsukuri.com/nakamurapress/inquiry_check.php",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nakamura-press.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/about/equip.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/about/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/work/flow.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/process/welding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/process/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/about/staff.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/about/qa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/process/accembly.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nakamura-press.co.jp/assets/images/sub/about_title.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/assets/images/sub/bnr_about.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nakamura-press.co.jp/assets/images/top/about_company.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://fukuda-kk.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukuda-kk.com/service/914/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6290001054531",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakapress.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamura-mfg.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中村プレス 取扱製品 試作 小ロット",
+   "results": [
+    "https://fukuda-kk.com/service/",
+    "https://fukuda-kk.com/service/914/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://mono.ipros.com/product/detail/2000493134/",
+    "https://www.n-k-corp.co.jp/",
+    "https://www.n-k-corp.co.jp/services-2",
+    "https://www.nakamurass.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村プレス 会社概要 事業内容",
+   "results": [
+    "https://www.nakamura-press.co.jp/about/",
+    "https://www.nakamura-press.co.jp/",
+    "https://compalyze.co.jp/company/6290001054531",
+    "https://eigyo-mfg.com/service/navi/company/gNpLfeCnrgFF",
+    "http://www.nakamura-net21.co.jp/gaiyo.htm",
+    "https://ja.nc-net.or.jp/company/81546/",
+    "https://www.nkss.work/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村プレス お問い合わせ メール",
+   "results": [
+    "https://www.nakamura-press.co.jp/contact/",
+    "https://www.nakapress.com/contact/",
+    "https://www.nakamura-mfg.com/contact/",
+    "https://altstyle2.creative-japan.org/monotsukuri.com/nakamurapress/inquiry.php",
+    "https://altstyle2.creative-japan.org/monotsukuri.com/nakamurapress/inquiry_check.php",
+    "https://nakamura-s.net/contact.html",
+    "https://hvppnakamura.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中村プレス",
+   "results": [
+    "https://note.com/nakamura_gakuen",
+    "https://note.com/akira207",
+    "https://note.com/akira207/n/n00ab5fbfd9e1",
+    "https://tales.note.com/long_roses130/wovgtg6ae6fy8/episodes/eg0ogbgkyuepw",
+    "https://note.com/akira207/n/n8f669252f5f2",
+    "https://note.com/jikofried/n/n017e968d7666",
+    "https://note.com/shashinmagazine/n/n99fb9faeec06"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中村プレス",
+   "results": [
+    "https://x.com/modelpress/status/2127719356746371187",
+    "https://x.com/modelpress/status/2100415151417819371",
+    "https://x.com/modelpress/status/2105656684031189405",
+    "https://x.com/1d6SbvVL3E2vBO1/status/2120472352962252927",
+    "https://x.com/modelpress",
+    "https://x.com/modelpress/status/2099491812574687266",
+    "https://x.com/modelpress/status/2099812180896223549"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中村プレス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 中村プレス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中村プレス note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/6290001054531",
+    "https://www.nakamura-press.co.jp/about/",
+    "https://www.nakamura-press.co.jp/about/staff.html",
+    "https://www.kyudengroup-voice.jp/nishiyama-note/1c0fc10d-5d7f-43e6-b6c5-2d3f79bed754/",
+    "https://note.com/adval/n/nf90c1763890b",
+    "https://ashitane.edutown.jp/job/workers/中村輝雄/",
+    "https://www.nakapress.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中村プレス X 投稿",
+   "results": [
+    "https://x.com/ayutaro_728/status/2127820476382921122",
+    "https://x.com/1d6SbvVL3E2vBO1/status/2120472352962252927",
+    "https://www.kaguyapress.com/article/20260821-01-fake-woman-politician-x-account-ai-tochigi",
+    "https://president.jp/articles/-/117985",
+    "https://www.jprime.jp/articles/-/43119?display=b",
+    "https://search.yahoo.co.jp/realtime/search/中村敬斗/",
+    "https://www.sankei.com/article/20260819-H5N5Y6FDMVMCXGEIUQL7AZZ2UQ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像3件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像3件／外部6頁・検索9回）"
+ }
+}

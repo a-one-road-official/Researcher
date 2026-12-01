@@ -1,0 +1,1204 @@
+{
+ "name": "株式会社エンプラ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T19:37:05.533442+00:00",
+ "official_url": "http://www.enpura.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒385-0012　長野県佐久市根々井15番地5 地図 ※別ウインドウが開きます。 自動車、新幹線、在来線でご来社の方へ",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒385-0012　長野県佐久市根々井15番地5 地図 ※別ウインドウが開きます。 自動車、新幹線、在来線でご来社の方へ",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　遠藤孝則",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　遠藤孝則",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "49名",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "49名",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック射出成形 射出成形用金型の設計・開発、及び製造 ウォータージェット部品加工、並びにその組立加工品の製造販売",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プラスチック射出成形 射出成形用金型の設計・開発、及び製造 ウォータージェット部品加工、並びにその組立加工品の製造販売",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・マックス株式会社　様 ・ＴＨK株式会社　様 ・ニデックインスツルメンツ株式会社　様 ・東海エレクトロニクス株式会社　様 ・日本プリンタエンジニアリング株式会社　様 ・シナノケンシ株式会社　様 ・ミマキエンジニアリング株式会社　様 他25社",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "・マックス株式会社　様 ・ＴＨK株式会社　様 ・ニデックインスツルメンツ株式会社　様 ・東海エレクトロニクス株式会社　様 ・日本プリンタエンジニアリング株式会社　様 ・シナノケンシ株式会社　様 ・ミマキエンジニアリング株式会社　様 他25社",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "http://www.enpura.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客が抱える「こんなテストがしたいが、対応できるソケットがない」といった難題に対し、オーダーメイドに近い形でソリューションを提供できる開発力が、他社に対する決定的な差別化要因となっている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "http://www.enpura.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご発注いただいた後、製品や金型の設計に取りかかります",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作し、お客様との確認の上、改良点やご要望などの修正を加え、より精度の高い金型にしていきます",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、新幹線、在来線でご来社の方へ",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型の設計・開発、及び製造",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道「佐久IC」より、約15分",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中部横断自動車道「佐久中佐都IC」より、約10分",
+    "url": "http://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形・金型・組立各部門による自社一貫生産システムにより、小ロット対応やカスタマイズ設計、アッセンブリー、最終形態での納品など、お客様のニーズにフレキシブルに対応します",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご発注いただいた後、製品や金型の設計に取りかかります",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作し、お客様との確認の上、改良点やご要望などの修正を加え、より精度の高い金型にしていきます",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、新幹線、在来線でご来社の方へ",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型の設計・開発、及び製造",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道「佐久IC」より、約15分",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中部横断自動車道「佐久中佐都IC」より、約10分",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "みなさん、このプラスチックを自らの手でつくり出してみませんか！弊社ではプラスチックの成形に始まり、金型設計・金型製作、組立など一貫した製造を行っています",
+    "url": "http://www.enpura.co.jp/recruiting.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型工場増設（鉄骨２階建）",
+    "url": "https://www.enpura.co.jp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "みなさん、このプラスチックを自らの手でつくり出してみませんか！弊社ではプラスチックの成形に始まり、金型設計・金型製作、組立など一貫した製造を行っています",
+    "url": "https://www.enpura.co.jp/recruiting.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型工場増設（鉄骨２階建）",
+    "url": "http://www.enpura.co.jp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "6月9日、金型課にマシニングセンタを導入しました",
+    "url": "https://www.enpura.co.jp/news/cat18/",
+    "pass": 1
+   },
+   {
+    "quote": "この度、産業用ロボットを導入しました",
+    "url": "https://www.enpura.co.jp/news/cat18/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット2台を組み合わせることにより、成形品の後加工を完全自動化しました",
+    "url": "https://www.enpura.co.jp/news/cat18/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の修理が迅速にできるようになりました！",
+    "url": "https://www.enpura.co.jp/news/cat18/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK 熱に強い（250℃前後）・強い とても高い 加熱する部分の受け・高温の治具",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "▼ 治具の材料選びで「なんでもいい」と言われたときの選定根拠【ステンレス・アルミ・鉄・焼き入れ鋼の比較】",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "半導体から生命科学まで支配する「超精密加工」の深淵｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "半導体から生命科学まで支配する「超精密加工」の深淵",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの生活は、スマートフォン、自動車、LED照明といった無数の電子機器や工業製品に支えられている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、エンジニアリングプラスチック（エンプラ）と呼ばれる高機能樹脂の超精密加工技術を核に、半導体、自動車、光通信、ライフサイエンスといった最先端分野で、代替の効かないキーパーツを供給し続ける孤高の存在である",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "軽量でありながら高い強度や耐熱性を持つエンプラは、精密機器や自動車部品への応用が期待される夢の素材",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、このエンプラの加工、特に精密な金型の設計・製作から成形までを一貫して手掛ける体制をいち早く構築した",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の性能をテストする工程で不可欠な「ICソケット」を主力製品とする",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の微細化・高性能化に伴い、ソケットに求められる精度も極限まで高まっているが、エンプラスは長年培った超精密金型技術と成形技術で、ナノレベルの要求に応え続けている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "自動車分野や産業機器向けの精密プラスチック部品を供給",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "EV（電気自動車）化や自動運転技術の進展に伴い、新たな需要が生まれている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "細胞培養プレートや分析チップといった、再生医療や創薬研究、遺伝子解析などに用いられる製品を開発・製造している",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その根底には「超精密な金型を作り、それを元に高機能なプラスチック製品を創り出す」という共通のコア技術が存在する",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、半導体テスト用のICソケット",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "これは単なる部品ではなく、数千万円、時には億を超える高価な半導体テスターの性能を左右する、極めて重要な「装置」の一部である",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "顧客である半導体メーカーは、多少価格が高くても、信頼性が高く、最新の半導体に対応できるエンプラスのソケットを選ばざるを得ない",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ご発注いただいた後、製品や金型の設計に取りかかります",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形品に、塗装・印刷または組立等を行い、1つの完成した製品を作り上げていきます",
+    "url": "http://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご発注いただいた後、製品や金型の設計に取りかかります",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形品に、塗装・印刷または組立等を行い、1つの完成した製品を作り上げていきます",
+    "url": "https://www.enpura.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の成形加工、塗装",
+    "url": "https://www.tprenpla.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの生活は、スマートフォン、自動車、LED照明といった無数の電子機器や工業製品に支えられている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "読み終える頃には、あなたのエンプラスに対する見方は一変し、日常に溢れる製品の裏側に隠された、驚くべき技術の世界とその担い手の凄みを実感できるはずだ",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "1980年代には、VTR用カセットやフロッピーディスクのシャッターなど、時代を象徴する製品のキーパーツを開発",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "その後も、CDプレーヤーの光ピックアップ用レンズや液晶バックライト用導光板など、常に時代の最先端を行く製品に、その超精密加工技術を応用し続けてきた",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の性能をテストする工程で不可欠な「ICソケット」を主力製品とする",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "特に、モーターやアクチュエーターに使われる精密ギアは、静音性や耐久性が厳しく問われる製品であり、同社の技術力が光る領域だ",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "細胞培養プレートや分析チップといった、再生医療や創薬研究、遺伝子解析などに用いられる製品を開発・製造している",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その根底には「超精密な金型を作り、それを元に高機能なプラスチック製品を創り出す」という共通のコア技術が存在する",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラスのビジネスモデルの核心は、**「模倣困難な超精密加工技術を武器に、顧客の課題を解決する高付加価値製品を供給すること」**にある",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "いずれも、製品が故障すればシステム全体に甚大な影響を及ぼすクリティカルな部品であり、顧客は品質と信頼性を最優先する",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "この顧客心理を的確に捉えた製品開発とポジショニングが、エンプラスの強固な収益基盤を築き上げている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "新製品の開発段階から深く関与し、顧客が抱える技術的な課題に対し、プラスチック加工のプロフェッショナルとしてソリューションを提案する",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "この「すり合わせ開発」を通じて、顧客の細かなニーズを製品に落とし込み、強固な信頼関係を築いている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "こうした異分野技術の掛け合わせが、他社にはないユニークな製品を生み出す原動力となっている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、目先の製品開発だけでなく、数年先、十年先を見据えた基礎研究や先行開発が行われている",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "採用に関するお問い合わせはこちらにお願いいたします",
+    "url": "https://www.enplas.co.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "当社へのお問い合わせは、お問い合わせ内容により以下のメールアドレスにてお受けしております",
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によっては、回答に時間がかかる場合がございますので、ご了承ください",
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "海外へのお問い合わせは、",
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂製品の成形加工、塗装",
+    "url": "https://www.tprenpla.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "「ワークに傷がつくから、当たるところを樹脂にして」——設備の設計で、よく頼まれることです",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "材質を聞くと、返ってくるのはたいてい「ジュラコンで」か「MCナイロンで」",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂は種類が多く、名前もまぎらわしいものが多い材料です",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、樹脂の3つの区分（汎用プラ・エンプラ・スーパーエンプラ）、設備部品でよく使う6つの樹脂の違い、選ぶ順番、図面と加工の注意を書きます",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂は、3つに分けて考える",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "スーパーエンプラ PEEK・PPS・PTFE・PI 150℃を超えても使える",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "「エンプラ」は、熱と力に強く、機械の部品として使える樹脂のことです",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "さらに熱に強いものを「スーパーエンプラ」と呼びます",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "設備の部品で使うのは、ほとんどがエンプラと、一部のスーパーエンプラ、それに滑りのよい汎用プラ（UHMW-PE）です",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "設備部品でよく使う6つの樹脂",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂（よく聞く名前） 得意なこと 苦手なこと よく使う場所",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "そんなときは、まず樹脂の吸水を疑います",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "はめあいの部分に樹脂を使うときの注意は、こちらにも書いています",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂は、温度でも大きく伸び縮みします",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "長いガイドやレールを丸ごと樹脂で作ると、夏と冬で寸法が大きく変わります",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、エンジニアリングプラスチック（エンプラ）と呼ばれる高機能樹脂の超精密加工技術を核に、半導体、自動車、光通信、ライフサイエンスといった最先端分野で、代替の効かないキーパーツを供給し続ける孤高の存在である",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック製品は、溶かした樹脂を金型に流し込み、冷やし固めて作られる",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "このレベルの金型を製作するには、まず設計段階で、樹脂が冷える際の収縮率や流動特性など、複雑な物理現象を完全に予測し、計算し尽くした設計を行わなければならない",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "使用するエンジニアリングプラスチックの種類、金型内の温度と圧力、樹脂を射出する速度など、無数のパラメータを最適にコントロールする必要がある",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "TPR Vietnam Co.,Ltd.",
+    "url": "https://www.tprenpla.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "例）sample@enpla-kyoto.co.jp （半角）",
+    "url": "https://www.enpla-kyoto.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラスは、派手さはないかもしれないが、**「世界中の最先端産業にとって、なくてはならない存在」**という、極めて強固な地位を築き上げた、まさに「隠れたチャンピオン（Hidden Champion）」と呼ぶにふさわしい企業である",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ対応3Dプリンタの作り方｜mkbtm",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ対応3Dプリンタの作り方",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "しかしそれを出力するための3Dプリンタは業務用になり高価です",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "市販の業務用3DプリンタでもPOMを出力可能となているものは数が少ないです",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "造形エリアを囲ってチャンバーにしてそのエリアを100℃付近まで加熱します",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "Voronはパーツを3Dプリンタで出力して作りますが、それでは熱で壊れてしまうので全てのパーツを金属製に入れ替えました",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "ノーマルの3Dプリンタにナットを埋め込んだものでは熱で緩んでリニアレールがずれてきます",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタでケースを作ってボックスを作りました",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "このヒータを放熱器で挟んで3Dプリンタの底に配置します",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "https://amzn.asia/d/5uHebts",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタで作ったポンプのマウント",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "とりあえず3Dプリンタ本体の改造はこんな感じです",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 株式会社エンプラス事業概要 | 株式会社エンプラス会社案内｜株式会社エンプラ｜長野県佐久市会社概要 | TPRエンプラ株式会社株式会社エンプラ｜長野県佐久市会社案内 | TPRエンプラ株式会社会社概要（概要／沿革／役員一覧）|会社紹介｜三菱エンジニアリングプ... — エンプラスのサステナビリティ ニュース 事業関連ニュース 投資家向けニュース 採用関連ニュース お問い合わせ プライバシーポリシー サイトマップ 株式会社エンプラス 〒330-0835 埼玉県さいたま市大宮区北袋町1丁目602番地2 TEL：048-633-3131（代表） FAX：048 ... Life Science ライフサイエンスの未来と発展に貢献 アクセス 〒385-0012 長野県佐久市根々井15番地5 富山県砺波市に本社を置くTPRエンプラ株式会社の会社概要です。 株式会社エンプラは、 創業70",
+    "url": "https://www.enplas.co.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社エンプラ｜長野県佐久市会社概要 | TPRエンプラ株式会社株式会社エンプラ｜長野県佐久市会社案内 | TPRエンプラ株式会社会社概要（概要／沿革／役員一覧）|会社紹介｜三菱エンジニアリングプ... — アクセス 〒385-0012 長野県佐久市根々井15番地5 富山県砺波市に本社を置くTPRエンプラ株式会社の会社概要です。 株式会社エンプラは、 創業70周年を迎えました。 株式会社エンプラは創業70周年という大きな節目を迎えることができました。 これもひとえに、携わったすべての皆様がご支援くださったおかげと心より感謝申し上げます。 私たちは、樹脂成形の高度化を原点として、無限の可能性に挑戦し、 優れた技術と価値ある商品の提供を通じて、 クリーンで、豊かな社会づくりの実現に貢献します 経営理念 会社概要 社長メッセージ TPRグループ会社 アクセス 2023年 4月 事業再",
+    "url": "https://www.enpura.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | TPRエンプラ株式会社株式会社エンプラ｜長野県佐久市会社案内 | TPRエンプラ株式会社会社概要（概要／沿革／役員一覧）|会社紹介｜三菱エンジニアリングプ... — 富山県砺波市に本社を置くTPRエンプラ株式会社の会社概要です。 株式会社エンプラは、 創業70周年を迎えました。 株式会社エンプラは創業70周年という大きな節目を迎えることができました。 これもひとえに、携わったすべての皆様がご支援くださったおかげと心より感謝申し上げます。 私たちは、樹脂成形の高度化を原点として、無限の可能性に挑戦し、 優れた技術と価値ある商品の提供を通じて、 クリーンで、豊かな社会づくりの実現に貢献します 経営理念 会社概要 社長メッセージ TPRグループ会社 アクセス 2023年 4月 事業再編により、ポリブチレンテレフタレート樹脂および一部ポリカーボネート事業を三菱ケミカル株式会社に、 ポ",
+    "url": "https://www.tprenpla.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エンプラ｜長野県佐久市 — 株式会社エンプラは、 創業70周年を迎えました。 株式会社エンプラは創業70周年という大きな節目を迎えることができました。 これもひとえに、携わったすべての皆様がご支援くださったおかげと心より感謝申し上げます。",
+    "url": "https://www.enpura.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | TPRエンプラ株式会社 — 私たちは、樹脂成形の高度化を原点として、無限の可能性に挑戦し、 優れた技術と価値ある商品の提供を通じて、 クリーンで、豊かな社会づくりの実現に貢献します 経営理念 会社概要 社長メッセージ TPRグループ会社 アクセス",
+    "url": "https://www.tprenpla.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社エンプラス — お問い合わせ先一覧 当社へのお問い合わせは、お問い合わせ内容により以下のメールアドレスにてお受けしております。 お問い合わせの内容によっては、回答に時間がかかる場合がございますので、ご了承ください。",
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社エンプラ｜長野県佐久市 — メールでのお問い合わせの場合、5営業日（休日・祝日を除く）を過ぎても、当社から返信が届かない場合は、何らかのエラーやトラブルの可能性がございます。 お手数ですが、 お電話にてご連絡頂きますようお願いします。",
+    "url": "https://www.enpura.co.jp/form/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エンプラ株式会社 — 必須 会社名 例）エンプラ株式会社 （全角） 任意 部署名・役職名 例）営業部長 （全角） 必須 担当者名 例）山田 太郎 （全角） 必須 メールアドレス 例）sample@enpla-kyoto.co.jp （半角） 必須 メールアドレス確認 例）sample@enpla-kyoto.co.jp （半角） 必須 電話番号 例）0774-44-0749 （半角） 必須 お ...",
+    "url": "https://www.enpla-kyoto.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜エンプラ技術連合会 - enpla.jp — エンプラ技術連合会では書籍を発行しております。 詳しくはこちら Contact お問い合わせ 詳しくはこちら エンプラ技術連合会 Japan Engineering Plastics Technical Committee 〒105-0003 東京都港区西新橋1丁目6-13 柏屋ビル3階 TEL: 03-3592-1668 FAX:03-3592-1677",
+    "url": "https://www.enpla.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜東京エンプラ商事株式会社（公式ホームページ）お問い合わせ | 株式会社ハヤトエンプラお問い合わせ | 旭化成 エンプラ総合情報サイト — 東京エンプラ商事株式会社 〒230-0071 神奈川県横浜市鶴見区駒岡5丁目5番39号 TEL.045-575-1055 FAX.045-575-1123 お名前 必須 フリガナ 必須 メールアドレス 必須 メールアドレス (確認用) 必須 電話番号 必須 備考 お役立ち情報をお届けするメールマガジンを定期的に配信しています。 当該情報配信は 当社海外グループ会社? ・Asahi Kasei Plastics (Shanghai) Co., Ltd. ・Asahi Kasei Plastics (Guangzhou) Co., Ltd. ・Asahi Kasei Plastics (Hong Kong) Co., Ltd. ・Asahi K",
+    "url": "https://www.tep.gr.jp/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "エンプラの種類と選び方——POM・MCナイロン・PEEKの違いと、設備部品で... 樹脂は種類が多く、名前もまぎらわしいものが多い材料です。この記事では、樹脂の3つの区分（汎用プラ・エンプラ・スーパーエンプラ）、設備部品でよく使う6つの樹脂の違い、選ぶ順番、図面と加工の注意を書きます。",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロン単位の覇者、エンプラス (6961)の正体。半導体から生命科学ま... Jul 29, 2025 · 1980年代には、VTR用カセットやフロッピーディスクのシャッターなど、時代を象徴する製品のキーパーツを開発。 そして1990年、社名を現在の「株式会社エンプラス」に変更し、名実ともにエンプラ加工のスペシャリストとしての道を歩み始める。",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ対応3Dプリンタの作り方｜mkbtm Mar 6, 2023 · エンプラ（エンジニアプラスチック）は耐熱性、強度などPLAやABSよりも優れた材料です。それらのフィラメントも購入可能です。しかしそれを出力するための3Dプリンタは業務用になり高価です。そこでDIYで改造してエンプラを出力できるプリンタを作る紹介です。 POM 今回は特にPOM出力を目的 ...",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの記事一覧｜note（ノート） 新卒でメーカー就職した後、異業界の会社へ転職。キャリアや資格等の話題について書きます。 フォロー マガジン 転職noteまとめ 2 本 ¥ 980",
+    "url": "https://note.com/fcuprealjk/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "エンプラの種類と選び方——POM・MCナイロン・PEEKの違いと、設備部品で失敗しない選び方｜MKM_tech",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの種類と選び方——POM・MCナイロン・PEEKの違いと、設備部品で失敗しない選び方",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "「ワークに傷がつくから、当たるところを樹脂にして」——設備の設計で、よく頼まれることです。材質を聞くと、返ってくるのはたいてい「ジュラコンで」か「MCナイロンで」。どちらも正解になり得ますが、片方を選ぶと、季節が変わったころに寸法が合わなくなる場面があります。",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂は種類が多く、名前もまぎらわしいものが多い材料です。この記事では、樹脂の3つの区分（汎用プラ・エンプラ・スーパーエンプラ）、設備部品でよく使う6つの樹脂の違い、選ぶ順番、図面と加工の注意を書きます。",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "汎用プラスチック PE・PP・PVC・ABS 安い。熱や力にはあまり強くない",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "エンジニアリングプラスチック POM・PA（ナイロン）・PC・PBT 100℃前後まで使え、機械部品になる強さがある",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "スーパーエンプラ PEEK・PPS・PTFE・PI 150℃を超えても使える。高い",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "「エンプラ」は、熱と力に強く、機械の部品として使える樹脂のことです。さらに熱に強いものを「スーパーエンプラ」と呼びます。区分の境目は、会社や資料によって少し違うので、目安として見てください。",
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロン単位の覇者、エンプラス(6961)の正体。半導体から生命科学まで支配する「超精密加工」の深淵｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロン単位の覇者、エンプラス(6961)の正体。半導体から生命科学まで支配する「超精密加工」の深淵",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：日常に溶け込む「見えざる巨人」の技術力",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの生活は、スマートフォン、自動車、LED照明といった無数の電子機器や工業製品に支えられている。しかし、その心臓部で活躍する極小かつ高性能な部品の存在を、私たちは普段意識することはない。今回、光を当てるのは、まさにその「見えざる巨人」とも言える企業、株式会社エンプラス（証券コード：6961）だ。",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、エンジニアリングプラスチック（エンプラ）と呼ばれる高機能樹脂の超精密加工技術を核に、半導体、自動車、光通信、ライフサイエンスといった最先端分野で、代替の効かないキーパーツを供給し続ける孤高の存在である。その技術力は、時にミクロン（1000分の1ミリ）単位の精度を要求される世界。まさに、神の領域とも言える微細加工技術で、世界の産業を根底から支えている。",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、単なる企業分析に留まらない。エンプラスがなぜこれほどまでに高い競争力を維持し続けられるのか、その強さの本質はどこにあるのかを、事業内容からビジネスモデル、技術の深淵、そして未来の成長戦略に至るまで、徹底的に解剖していく。読み終える頃には、あなたのエンプラスに対する見方は一変し、日常に溢れる製品の裏側に隠された、驚くべき技術の世界とその担い手の凄みを実感できるはずだ。この詳細なデュー・デリジェンスが、あなたの知的好奇心を満たし、投資判断の一助となれば幸いである。",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "【企業概要】創業からグローバル・ニッチトップへの道のり",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "設立と沿革：プラスチックネジから始まった挑戦",
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ対応3Dプリンタの作り方｜mkbtm",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ（エンジニアプラスチック）は耐熱性、強度などPLAやABSよりも優れた材料です。それらのフィラメントも購入可能です。しかしそれを出力するための3Dプリンタは業務用になり高価です。そこでDIYで改造してエンプラを出力できるプリンタを作る紹介です。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "今回は特にPOM出力を目的にします。POM（ポム）はジュラコン、デュラコン、ポリアセタールと様々な呼び方がある材料です。自己潤滑性があり歯車やカム、軸受などに使われます。すべすべしてるので摩擦が生じる場所に適しています。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、この材料は熱収縮が大きく出力中に反ってベッドから剥がれます。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "市販の業務用3DプリンタでもPOMを出力可能となているものは数が少ないです。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "造形エリアを囲ってチャンバーにしてそのエリアを100℃付近まで加熱します。そのために内部部品を耐熱性の部品に交換、ヒータの設置、チャンバー内の空気を循環させるファンの設置、チャンバー壁の設置、といった内容になります。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "本体下部のヒータ温度を120℃にセットすると庫内の温度はベッド付近で90〜100℃。トップハット上部で80℃まで加熱が可能になっています。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "この条件でエンプラのPOM、工業用フィラメントのPolyMaker ポリカーボネイト PC-FRの出力を確認しています。",
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "pass": 3
+   },
+   {
+    "quote": "子どもいない人って何を楽しみに生きてるの？",
+    "url": "https://note.com/fcuprealjk/all",
+    "pass": 3
+   },
+   {
+    "quote": "Twitter(X)マネタイズ 3つの方法",
+    "url": "https://note.com/fcuprealjk/all",
+    "pass": 3
+   },
+   {
+    "quote": "転職活動のリアルな体験と年収アップに必要なノウハウ等をまとめたnoteです。転職直後だけでなく、1年経過して実際に感じたことも書きました。",
+    "url": "https://note.com/fcuprealjk/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "エンプラ (@fcuprealjk) / X エンプラと申します。 新卒で大手メーカーに就職し、主に技術系の職種に従事しておりました。2022年、異業界に転職し、現在2社目で働いております。 今回、どういう考え方でどのような方法で転職し、それにより待遇がどう変わったか等をnoteにまとめました。 本記事を書いた経緯 転職に ...",
+    "url": "https://x.com/fcuprealjk",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ @令和8年 (@65cvn1) / X 18 エンプラ🍸🏖@令和8年🇺🇦 @65cvn1 Aug 26 まだこんなことやってんのか…だから疲れたんだよ艦これには アズールレーンはこんなにイライラさせること無いから楽だ RP",
+    "url": "https://x.com/65cvn1",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】IT学生支援SNSエンプラ (@engi_plus) / X 学生のプログラミングスキル向上と就活をサポートするSNS・エンプラの公式アカウント。目に止まった学生には企業からスカウトも・・！オンラインプログラミングコンテストや IT企業各社とのコラボイベントも企画開催しています！",
+    "url": "https://x.com/engi_plus",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】エンプラフェス2022 (@EnpraFes) / Posts / X 【公式】エンプラフェス2022 EnpraFes Sep 28 今回のエンプラフェスで 「社会人に聞きたいこと」 「就活を終えた学生に聞きたいこと」 を募集しています！ ！ まだ参加出来るか未定の人でもドシドシ送ってください🙏 ↓こちらのGoogleフォームからお願いします！",
+    "url": "https://x.com/EnpraFes",
+    "pass": 3
+   },
+   {
+    "quote": "\"#エンプラ\" - Results on X | Live Posts & Updates Results for \"#エンプラ\" on X (Twitter). Find the latest posts, discussions, and updates about #エンプラ. 19 results found.",
+    "url": "https://x.com/hashtag/エンプラ",
+    "pass": 3
+   },
+   {
+    "quote": "Xの自動投稿は非公式のAPIとかスクレイピング、あとClaude in Chrome... Xの自動投稿は非公式のAPIとかスクレイピング、あとClaude in Chrome使えばいけそうやけど個人的にはお勧めしない。理由は「垢バンリスク」エンプラのAPI&正式な手続き踏んでるXTEPですら、利用してたらシャドウバン等が発生してしまうってことは、リスクは高めなのかなと。データを引き出す ...",
+    "url": "https://x.com/keeeeigo5/status/2028162546151391289",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "宮本 裕俊 - エンプラCS | LinkedIn受託か常駐か、ではない。エンプラDXは「順番」で決まる（導線設計の...Dan Vykhopen - Massive | LinkedIn株式会社ele&company | LinkedInShun Ishikawa - Startale Group | LinkedInPhilipp Smole – Chief Innovation Officer at Voith Group ...MIBFA - LinkedIn エンプラCS · 職歴: 株式会社アルダグラム · 学歴: 東京大学大学院 · 場所: 豊島区 · LinkedInのつながり38人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで宮本 裕俊さんのプロフィールを閲覧しましょう。 Feb 10, 2026 · 【はじめに】 「受託で作るべきか」",
+    "url": "https://jp.linkedin.com/in/裕俊-宮本-22b107226",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "エンプラ ～ ITキャリア支援SNS - Facebook Nov 24, 2017 · エンプラ ～ ITキャリア支援SNS. 1,238 likes. プログラミングを勉強中の方、これから勉強しようとしている方を応援し",
+    "url": "https://www.facebook.com/engiplus/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エンプラ - Facebook 株式会社エンプラ, Adachi. 23 likes. 東京都足立区で自動車の各種コーティング・ルームクリーニング・ラッピ",
+    "url": "https://www.facebook.com/enpr.co.jp/about/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.enpura.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enpura.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enpura.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enpura.co.jp/list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enpura.co.jp/recruiting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/2026/08/post-52.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/2026/08/post-51.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/recruiting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enpura.co.jp/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/cat20/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/cat18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/2025/11/post-46.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/2019/09/post-13.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpura.co.jp/news/2025/04/post-42.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.enpura.co.jp/news/docs/enpura_sakudanjyokyodosanga.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.enplas.co.jp/company/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tprenpla.com/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enpla-kyoto.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mkbtm/n/n6a672b3ae352",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fcuprealjk/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fcuprealjk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/65cvn1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/engi_plus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EnpraFes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/裕俊-宮本-22b107226",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/engiplus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enpr.co.jp/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/エンプラ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/keeeeigo5/status/2028162546151391289",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エンプラ 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "エンプラ 会社概要 事業内容",
+   "results": [
+    "https://www.enplas.co.jp/company/info/",
+    "https://www.enpura.co.jp/company.html",
+    "https://www.tprenpla.com/company/outline/",
+    "https://www.enpura.co.jp/",
+    "https://www.tprenpla.com/company/",
+    "https://www.enplas.co.jp/business/",
+    "https://www.m-ep.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンプラ お問い合わせ メール",
+   "results": [
+    "https://www.enplas.co.jp/inquiry/",
+    "https://www.enpura.co.jp/form/contact.html",
+    "https://www.enpla-kyoto.co.jp/contact",
+    "https://www.enpla.jp/contact.html",
+    "https://www.tep.gr.jp/publics/index/5/",
+    "https://www.h-enpla.co.jp/contact/",
+    "https://www.asahi-kasei-plastics.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エンプラ",
+   "results": [
+    "https://note.com/alert_hyssop1862/n/nec468c3bfd67",
+    "https://note.com/tatsuya_sabato/n/n9c9ddf7db6ba",
+    "https://note.com/mkbtm/n/n6a672b3ae352",
+    "https://note.com/fcuprealjk/all",
+    "https://note.com/delchemia_japan/n/n22e6cfa55bb9",
+    "https://note.com/bizandtech/n/nfdf54b7b3ce4",
+    "https://note.com/dev_wavelock_at/n/nee11ff0e86e1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エンプラ",
+   "results": [
+    "https://x.com/fcuprealjk",
+    "https://x.com/65cvn1",
+    "https://x.com/engi_plus",
+    "https://x.com/EnpraFes",
+    "https://x.com/USSEN1966",
+    "https://x.com/USSEN1966/status/2118370069147418968",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エンプラ",
+   "results": [
+    "https://jp.linkedin.com/in/裕俊-宮本-22b107226",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://www.linkedin.com/company/eleandcompany",
+    "https://za.linkedin.com/company/mibfa",
+    "https://jp.linkedin.com/pulse/受託か常駐かではないエンプラdxは順番で決まる導線設計の考え方-智明-長田-bijfc",
+    "https://sg.linkedin.com/in/shun-ishikawa",
+    "https://at.linkedin.com/in/philipp-smole-a3932b18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エンプラ",
+   "results": [
+    "https://www.facebook.com/engiplus/",
+    "https://www.facebook.com/enpr.co.jp/about/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/株式会社エンプライズ-100068965099651/",
+    "https://www.facebook.com/p/株式会社ハヤトエンプラ-100063989465819/",
+    "https://www.facebook.com/emtopia.df/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンプラ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.enpla-note.com/profile/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/aldol_202506",
+    "https://www.enpura.co.jp/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンプラ X 投稿",
+   "results": [
+    "https://x.com/hashtag/エンプラ",
+    "https://x.com/keeeeigo5/status/2028162546151391289",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/aoashi_xlab/n/n4eba2bcad559",
+    "https://fitly.pics/blog/x-twitter-post-tips"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像1件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式18頁／PDF・画像1件／外部17頁・検索9回）"
+ }
+}
