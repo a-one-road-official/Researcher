@@ -1,0 +1,1382 @@
+{
+ "name": "株式会社イングスシナノ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T22:18:31.666972+00:00",
+ "official_url": "http://www.ings-s.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役社長　小林秀年",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "事務所・営業所",
+    "value": "本社・四王事務所／〒393-0042 長野県諏訪郡下諏訪町北四王5415 TEL 0266-27-8851　FAX 0266-28-0112 久保事業所／〒393-0026 長野県諏訪郡下諏訪町久保5745 TEL 0266-27-6205　FAX 0266-28-9064 東京営業所／〒101-0032 東京都千代田区岩本町3-11-8 岩本町ビル2階 TEL 03-5809-3574",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "国内拠点",
+    "value": "【本社・工場】諏訪郡下諏訪町（長野県）",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   },
+   {
+    "label": "海外拠点",
+    "value": "-",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "約70名(正規社員)",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "登録事業者",
+    "value": "株式会社イングスシナノ",
+    "url": "https://www.ings-s.co.jp/wp-content/themes/main/assets/images/company/sdgs.pdf",
+    "pass": 2
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "393-0042　長野県諏訪郡下諏訪町北四王5415",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "実装試作・貼合・光学組立の受託製造 | イングスシナノ",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個から量産まで",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産工程まで、全て当社にお任せいただけます",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意としています",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレクトボンディングや真空自動貼合装置を駆使し、試作1枚・多品種小ロットの対応を得意としています",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な技術でお客様の持つ構想に幅広く対応でき、試作から量産工程まで全て当社にお任せいただけます",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会などで展示する弊社の技術サンプル、お客様からご依頼いただいた試作について、作業の様子も含めてご紹介します",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします",
+    "url": "https://www.ings-s.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレクトボンディングや真空自動貼合装置を駆使し、試作1枚・多品種小ロットの対応を得意としています",
+    "url": "https://www.ings-s.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ベアチップ・混載・試作実装の受託が可能な実装事業 | イングスシナノ",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・多品種小ロットでの対応や、ダイボンディング実装精度±25µm/3σ、フリップチップボンディング実装精度±3µm/3σの高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "1点からの小ロット",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "大手メーカーが敬遠しがちな、試作や小ロット案件のご相談にも柔軟に対応しています",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "自社独自の設備や治具を駆使してあらゆる案件にトライできるので、多品種・小ロットの案件を得意としています",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な実装技術と多くの試作をこなしてきた経験を持っているため、仕様が確定していない状態でもご相談いただけます",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の場合は当社にて品質評価として強度測定や信頼性試験などを行うことが可能です",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "※開発試作、技術試作、量産試作",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "実際にワイヤーボンディング1本だけという試作案件もございました",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレクトボンディングや真空自動貼合装置を駆使し、試作1枚・多品種小ロットの対応を得意としています",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは1枚から試作と評価を行い、スピード感を持って新製品開発を進めたい",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の試作から多品種少量生産に対応できる",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1枚から少量多品種の対応が可能です",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "真空貼合と大気貼合の両工法に対応可能な設備を完備し、年間1,000件に及ぶ多様な試作実績を積み重ねてきました",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "また、クラス10000以下のクリーンルーム内での施工に加え、評価・検査体制も一貫して整えておりますので、高難度の試作から量産まで安心してお任せいただける環境を提供します",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "パネル1枚からの試作対応いたします",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "実際にワイヤーボンディング1本だけという試作案件もございました",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "・15枚構成のレンズ群（単品・接合）を特殊枠入れ",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "組立工程だけでなく、前工程からイングスシナノが対応することで、短納期対応、試作から量産までの一貫対応、及び技術難易度の高い試作や量産などが可能です",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット化、多種並行・混合流動に取り組み、段取りの効率化や多様な工程に対応できる技能者を、光学機器組立技能士や電子機器組立技能士等への挑戦を通じて育成することに力を入れております",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "実際にワイヤーボンディング1本だけという試作案件もございました",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "その間、お陰様で多くのお取引様、地域の皆様に支えられながら、電子部品の実装試作・量産、電子機器、光学機器、情報機器等のアセンブリ分野で事業を拡大することができました",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ベアチップ・混載実装等試作実装分野で「対応力日本一の実現」を大きな目標に、基板１枚、ワイヤー１本からでもお客様のご要望にスピード感を持って、お応えする体制を作ってまいります",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーボンディング、ACF、COB、COF等のベアチップ実装・試作・量産受託・実装評価",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロット対応が可能なEMS先を探している",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "大手EMSが敬遠する「試作・多品種小ロット」への柔軟な対応",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "数十台レベル（10〜100台）の初期ロットや試作案件でも柔軟に対応します",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用機を製品に応じて柔軟に組み替えてセットアップする体制を持っており、試作や小ロットであっても大手と遜色ない品質で対応できることが特徴です",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "イングスシナノでは、試作1枚から小ロット量産まで、高度な技術で御社の製造部門を支えます",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "IC多数個実装品、少量産対応",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "セミオートゆえに小回りを利かせて試作少量産対応させていただきます",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会出展やWeb商談、試作の立ち合いなど、全国を舞台に活動します",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "FD（ファインデバイス）グループで、量産品の工程管理と試作品の製造を担当しています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は、お客様から設計図や仕様書が届いたら、必要な材料を揃えて装置の条件を設定し、完成品を仕上げて納品するまでをほぼ一人で担います",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "計画が遅延なく完了した時や、試作品でお客様の要求を満たすものを作り上げた時には、達成感があります",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "大手企業からの試作依頼が来ることも多く、後からニュースで技術発表があって「あれ、うちで関わったやつだ」と気づく瞬間があります",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作案件の準備・生産開始 / 量産ラインのスタートチェック・データ確認",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "営業部で、主に試作担当の営業事務全般を担っています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には、試作品の出荷手配から納品書の作成、請求書処理、売上管理・データ集計まで一通り対応しています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作というのは何十社もお取引があり、出荷方法も請求の仕方もお客様ごとにすべて異なるので、各社の対応を把握するのが大切な仕事のひとつです",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "出荷手配（試作品の梱包確認・納品書作成・ヤマト配送手配）／メールチェック",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "高校・大学を卒業して入社した3人の新入社員が、先輩に教わりながら試作や技能検定に挑む物語です",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "イングスシナノでは本事例のような少量のご依頼にも対応していますので、研究開発段階での評価用サンプル製作をご希望の場合もお気軽に",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   },
+   {
+    "quote": "【株式会社イングスシナノ】基板実装_試作1個から対応します (株式会社イングスシナノ) のカタログ無料ダウンロード | Metoree",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "【株式会社イングスシナノ】基板実装_試作1個から対応します",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "イングスシナノでは、ベアチップ・LED・ＭＥＭＳ等実装、フラットディスプレイ関連の実装から各種貼合など試作・小ロット量産を承けたわまります",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "シーム溶接機を保有し、MEMSなど気密封止が必要な試作・小ロット量産にも対応いたします",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "【株式会社イングスシナノ】貼合事業①_試作1個から量産まで対応",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、大手メーカーが新製品を開発する際の「試作（プロトタイプ）」の相談を数多く受けます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作・評価サービス： 新製品が世に出る前の「開発段階」から携わり、お客様のアイデアを形にするサポートを行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、10フロア合計で約3800㎡のクリーンルーム(※1)を有し、顧客対応力No.1をめざし、以下の得意分野を軸に試作及び量産受託事業を展開しております",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造の後工程で必要なプロセスを、豊富に保有しています",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は「超小型原子炉」とパワー半導体についてです",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は、「なぜ宇宙用デバイスの半田付けは『鉛入り共晶はんだ』でなければならないのか？」につ…",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今回は医療機器の品質マネジメントシステム（ＩＳＯ１３４８５）への取り組みについてです",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社独自の設備や治具を駆使してあらゆる案件にトライできるので、多品種・小ロットの案件を得意としています",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "カバーガラス、タッチパネル、液晶・有機ELパネルはもちろん、光学レンズ、ミラー、各種機能性フィルム（ヒーターやARフィルム等）、プラスチック基板、薄い金属板、車載機器、医療機器、産業機器から光学素子など、幅広い分野におけるご要望を柔軟な対応力でサポートします",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で治具を製作して対応していますので、異形状の製品でも均一に加圧し、剥がれや気泡を排除した貼合を可能としています",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のアセンブル事業は、光学機器組立技術と精密機器の組立技術が融合しているので、デジタルマイクロスコープ、半導体・FPD検査顕微鏡、LCDモジュール組立、およびユニット化などに豊富な実績があります",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業用/医療用顕微鏡、露光装置の光学鏡筒ユニット、シネマレンズ用光学ユニット、スポーツ/レジャー用ライフル照準器の光学ユニット等のレンズ拭きや調心・調整作業をともなう光学機器組立を得意としております",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "また、フラットパネルディスプレイや医療機器等、ホコリの挟み込みを嫌う 積層構造品の組立も、長年の受託経験により対応が出来ます",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "CNC／ロボット用のディスプレイ付き入力ユニット組立",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造特級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造2級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造3級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造技能士 特級 1名在籍",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "クリーンルームや準クリーンルーム、静電対策（ESD対策）設備を常設しており、異物混入が許されない医療機器、光学機器、車載機器などに求められる高い環境基準に対応しています",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "DUV-LED 歯科用減菌装置（自社開発製品）",
+    "url": "https://www.ings-s.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "中央自動車道 岡谷ICより車で10分",
+    "url": "https://www.ings-s.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはその名の通り、長い歴史の中で培った実装・貼合・光学組立技術を応用しながら、AI・IoT・医療・航空宇宙など社会を動かす新たな領域へ果敢にチャレンジし続ける会社です",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・プラモデル好きが半導体製造工程のプロになった",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界の最先端技術の一端を担っているという実感は、この仕事を続けるモチベーションになっています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "主な製品分野としては、デジタルカメラや交換レンズ、プロジェクターなどの映像機器、内視鏡や顕微鏡、分析装置といった医療・バイオ分野、さらには半導体露光装置（ステッパー）、測定器、レーザー加工機、光通信用デバイス、車載センサー（LiDAR）等まで多岐にわたります",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "【株式会社イングスシナノ】発電キット、照明器具、歯科用減菌装置のご紹介",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "世界の電子機器の進化を担う半導体部品実装工場",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そう思われるかもしれませんが、実は私たちの技術は、皆さんの身近なスマートフォンや最先端の医療機器など、世界中で必要とされているものばかりです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界の電子機器の進化を担う半導体部品実装工場です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)イングスシナノは、スマホ、医療機器、車載用ディスプレイといった、現代社会に欠かせない精密機器の「心臓部」を組み立てる技術集団です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "スマホ、医療機器、車載カメラなど、世界中のハイテク機器を支えています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・さらに医療品質マネジメントシステムISO13485の2026年度取得に向けて取り組み、医療機器分野においても業容拡大を進めております",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールマガジン 12月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン 11月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン 10月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン 9月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン 8月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン 7月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン ６月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン ５月",
+    "url": "https://www.ings-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせいただいた企業様にはより詳細な情報を開示します",
+    "url": "https://www.ings-s.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "来客管理や契約書の処理、毎朝の全社メール配信なども担当しています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "最近ではメールマガジンの配信担当も任されるようになり、展示会のパネルやチラシなどのデザイン制作まで手がけています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジンやデザイン制作は、まだ試行錯誤しながら取り組んでいる部分もありますが、自分なりに工夫しながら進めることができているので、これからもっと良くしていきたいという気持ちがあります",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "出荷手配（試作品の梱包確認・納品書作成・ヤマト配送手配）／メールチェック",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン ６月 | 新着情報 | イングスシナノ",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "メールマガジン ６月",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせいただいた企業様にはより詳細な情報を開示します",
+    "url": "https://www.ings-s.co.jp/assembly/precision_disassembly/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせいただいた企業様にはより詳細な情報を開示します",
+    "url": "https://www.ings-s.co.jp/bonding/optical_film/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせいただいた企業様にはより詳細な情報を開示します",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   },
+   {
+    "quote": "※お問い合わせいただいた企業様にはより詳細な情報を開示します",
+    "url": "https://www.ings-s.co.jp/mounting/lcd_module_assembly/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします",
+    "url": "https://www.ings-s.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・多品種小ロットでの対応や、ダイボンディング実装精度±25µm/3σ、フリップチップボンディング実装精度±3µm/3σの高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "細線から太線まで対応できる設備ラインナップ",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気(ESD)保護区域の設定やイオナイザー、リストストラップ、帯電防止作業着の着用など、製品の保護を徹底しています",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階の製品評価になりますが、守秘義務はどのように対応していますか",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "まずは1枚から試作と評価を行い、スピード感を持って新製品開発を進めたい",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で治具を製作して対応していますので、異形状の製品でも均一に加圧し、剥がれや気泡を排除した貼合を可能としています",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階の製品評価になりますが、守秘義務はどのように対応していますか",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "異物や静電気に対して厳しい基準がある製品を任せられるクリーン環境を持った委託先がない",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "光学製品や精密部品のアセンブリにおける部品調達から、クリーン環境下での組立までの工程を請負います",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "わずかな塵が致命傷となる光学製品や、静電気が懸念される精密デバイス（ユニット・モジュール）の組立もお任せください",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "また、光学製品や精密部品の組立前工程を熟知しているからこそ、組立時に課題となりそうな箇所について技術提案することも可能です",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "静電気(ESD)保護区域の設定やイオナイザー、リストストラップ、帯電防止作業着の着用など、製品の保護を徹底しています",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造特級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造2級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造3級 1名",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階の製品評価になりますが、守秘義務はどのように対応していますか",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "原料化されたリサイクル素材から生まれる製品例",
+    "url": "https://www.ings-s.co.jp/business/recycle/",
+    "pass": 1
+   },
+   {
+    "quote": "シーム溶接による気密封止パッケージの製造とリークテスト、評価、製品評価、試験サービス、恒温・恒湿室評価 他",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品製造技能士 特級 1名在籍",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品「ペルチェ発電キット」を諏訪圏工業メッセにて発表",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・光学機器の製品化に対応するEMS・OEM受託製造 | イングスシナノ",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "材料調達〜基板実装〜筐体組⽴〜製品検査まで⼀貫対応してほしい",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用機を製品に応じて柔軟に組み替えてセットアップする体制を持っており、試作や小ロットであっても大手と遜色ない品質で対応できることが特徴です",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "優れた技術者と、実装やディスプレイモジュール、光学機器はじめ電子デバイスなどの精密機器アセンブルで培ったノウハウの総合力で、お客様の「製品企画構想」を実現します",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で工場を持たない、あるいは開発にリソースを集中させたい企業が、製造工程のプロであるEMS企業を活用することで、設備投資の抑制や製品投入までのスピードアップを図ります",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "小型のIoT製品や電子機器、パワーデバイスなどの基板実装から、",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "光学・精密機器分野におけるモジュール製品の組み立てまで、",
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "pass": 1
+   },
+   {
+    "quote": "DUV-LED 歯科用減菌装置（自社開発製品）",
+    "url": "https://www.ings-s.co.jp/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "大型の製品も入る加圧脱泡装置（オートクレーブ）です",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "最大500x1,000mmのワークサイズに対応しており、大型製品も洗浄することが可能です",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質基準を定め、検査・管理・改善までを一貫して担う部門です",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に安心して製品をお届けするため、品質の番人として製造プロセス全体を支えます",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "担当している製品の組立が、できるようになった時の達成感",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "今は入社3年を過ぎ、担当している製品であれば一人で全工程こなせるようになりました",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "もうひとつは、担当製品を丸々一人でできるようになったこと",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "組み立ては工程ごとに担当が分かれていることも多いのですが、今は私がやっている製品については全部自分でこなせます",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "「この製品を一人で完結させられる」というのは、この仕事を続けてきた実感になっています",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "まだ世に出ていない製品の 開発に関われる面白さ",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "もうひとつ、この仕事ならではの面白さだと思っているのが、まだ世に出ていない製品の開発に関わる機会があることです",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "作業場へ移動・当日スケジュール確認・前日進捗と製品チェック",
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "光学・精密アセンブルは、光の性質（屈折、反射、干渉など）を利用する光学部品と、ミクロン単位の精度が求められる精密機械技術を融合させ、高度な製品を組み立てるものです",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "主な製品分野としては、デジタルカメラや交換レンズ、プロジェクターなどの映像機器、内視鏡や顕微鏡、分析装置といった医療・バイオ分野、さらには半導体露光装置（ステッパー）、測定器、レーザー加工機、光通信用デバイス、車載センサー（LiDAR）等まで多岐にわたります",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "これらは日本が最も得意とする製品分野で、他国では対応が難しい領域です",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "光学製品のアセンブルは単なるマニュアル作業ではなく、ミクロン単位の調整や「光の軸を合わせる」といった熟練工の勘と経験に頼る部分が非常に大きいのが特徴です",
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：12.3インチ、15インチなど",
+    "url": "https://www.ings-s.co.jp/assembly/precision_disassembly/",
+    "pass": 1
+   },
+   {
+    "quote": "また、特定の部品交換と再組立てまで実現したことで、不具合の原因特定と製品改善に向けた確実なエビデンスの確保に貢献しました",
+    "url": "https://www.ings-s.co.jp/assembly/precision_disassembly/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：□50mm",
+    "url": "https://www.ings-s.co.jp/bonding/optical_film/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品：材料評価用チップ（研究開発用途）",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品：モバイルPC向け液晶パネル（民生品）",
+    "url": "https://www.ings-s.co.jp/mounting/lcd_module_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：14インチ",
+    "url": "https://www.ings-s.co.jp/mounting/lcd_module_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "今回はその既存設備と実装技術を応用し、製品仕様に合わせた治工具を自社で設計・製作することで、対応範囲を拡張してご提案しました",
+    "url": "https://www.ings-s.co.jp/mounting/lcd_module_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、大手メーカーが新製品を開発する際の「試作（プロトタイプ）」の相談を数多く受けます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "精密機器のアセンブリ（組み立て）： 「東洋のスイス」と呼ばれた諏訪の伝統を受け継ぎ、プリンタ部品や光学機器など、高度な技能が必要な製品を一貫して製造しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作・評価サービス： 新製品が世に出る前の「開発段階」から携わり、お客様のアイデアを形にするサポートを行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "⑤ 面積約20㎡の大型恒温恒湿室を2基保有しており、大型製品の環境耐久試験を行っております",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ACFによる、Dr−ICのセラミック基板への実装",
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "pass": 1
+   },
+   {
+    "quote": "この豊富な経験値をもとに、部材の材質や形状に合わせた最適な貼合条件を選定し、気泡やズレを極限まで抑えた高品質な仕上がりを実現します",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "ハンドリングが困難な数μm厚の極薄樹脂フィルムや金属箔の貼合に対応",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度や多様な材質、曲面など難易度の高い貼り合わせについて、最適な貼り合わせプロセス構築し実現します",
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス鋼板（SUS304）",
+    "url": "https://www.ings-s.co.jp/business/testing/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤ材質：Cu、Au、Ag",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、ディスペンサーによるポッティング対応のみでしたが、これにより樹脂封止の量産対応能力が向上いたしました",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂封止用印刷機とセットでCOBの樹脂封止工程の能力向上となります",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイボンダー・ワイヤーボンダーの設備増強にあわせ、樹脂封止能力もあがりましたので、これまで以上の量産対応力で、お客様の御要望にお応えいたします",
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "使用した材料：石英ガラスチップ、セラミックパッケージ、LID、Au線",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   },
+   {
+    "quote": "評価用チップをセラミックパッケージに実装し、LIDで気密封止する方法をご提案しました",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   },
+   {
+    "quote": "・セラミックパッケージへのガラスチップの搭載",
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【株式会社 イングスシナノ 】基板実装_ 試作 1個から対応します — 【株式会社 イングスシナノ 】基板実装_ 試作 1個から対応します Metoree https://metoree.com > catalogs",
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "pass": 3
+   },
+   {
+    "quote": "組立事業 - イングスシナノ — 組立事業 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > business > assembly",
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・ご挨拶 - イングスシナノ — 会社概要 ・ご挨拶 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > company",
+    "url": "https://www.ings-s.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) イングスシナノ の新卒採用・ 会社概要 | マイナビ2027 — (株) イングスシナノ の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp89266 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社イングスシナノ - 中小企業投資育成 — 株式 会社イングスシナノ - 中小企業投資育成 中小企業投資育成 https://www.sbic.co.jp > investeecompany > detail",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社イングスシナノ の 事業 者情報 - くぐると下諏訪 — 株式 会社イングスシナノ の 事業 者情報 - くぐると下諏訪 くぐると下諏訪 https://kuguruto-shimosuwa.com > 事業者情報",
+    "url": "https://kuguruto-shimosuwa.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 イングスシナノ の求人・採用情報 - ジョブズゴー — 株式 会社 イングスシナノ の求人・採用情報 - ジョブズゴー ジョブズゴー https://www.jobs-go.jp > jobs > company",
+    "url": "https://www.jobs-go.jp/jobs/company/226714",
+    "pass": 3
+   },
+   {
+    "quote": "メール マガジン 10月 | 新着情報 - イングスシナノ — メール マガジン 10月 | 新着情報 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > news",
+    "url": "https://www.ings-s.co.jp/news/710/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イングスシナノ - 中小企業投資育成 — 株式会社 イングスシナノ - 中小企業投資育成 中小企業投資育成 https://www.sbic.co.jp > investeecompany > detail",
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | イングスシナノ — プライバシーポリシー | イングスシナノ イングスシナノ https://www.ings-s.co.jp > privacy-policy",
+    "url": "https://www.ings-s.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "【医療向け】株式会社 イングスシナノ - イプロス — 【医療向け】株式会社 イングスシナノ - イプロス 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > ... > 「電気・電子製造・組立」",
+    "url": "https://pr.mono.ipros.com/suwamo/product/detail/2001605606/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "戸田 茂生 - 株式会社 イングスシナノ - 取締役 事業責任者 品質 ... 戸田 茂生 - 株式会社 イングスシナノ - 取締役 事業責任者 品質 ... LinkedIn https://jp.linkedin.com > 茂生-戸田-36027a1b9",
+    "url": "https://jp.linkedin.com/in/%E8%8C%82%E7%94%9F-%E6%88%B8%E7%94%B0-36027a1b9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 イングスシナノ | Shimosuwa-machi Suwa-gun Nagano 株式会社 イングスシナノ | Shimosuwa-machi Suwa-gun Nagano Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/ings.shinano/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イングスシナノ | Shimosuwa-machi Suwa-gun Nagano 株式会社 イングスシナノ | Shimosuwa-machi Suwa-gun Nagano Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/ings.shinano/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ings-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/mounting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/recycle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/testing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/ems-oem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/news/737/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/assembly/precision_disassembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/bonding/optical_film/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/mounting/lcd_module_assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/business/bonding/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ings-s.co.jp/wp-content/themes/main/assets/images/company/sdgs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ings-s.co.jp/wp-content/uploads/2026/06/%E5%9B%9B%E7%8E%8B%E4%BA%8B%E6%A5%AD%E6%89%80%E5%9B%B3202207.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tritek.co.jp/service_category/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinano.co.jp/contact/toiawase.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E8%8C%82%E7%94%9F-%E6%88%B8%E7%94%B0-36027a1b9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ings.shinano/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ings.shinano/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イングスシナノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://metoree.com/catalogs/S0iAa7bYC3/",
+    "https://www.ings-s.co.jp/business/assembly/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://bfw.co.jp/%E7%8B%AC%E8%87%AA%E9%96%8B%E7%99%BA%E3%80%8C%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E9%9D%A9%E5%91%BD%E3%80%8D%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB-%E8%A9%A6%E4%BD%9C/",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%8F%E7%94%A3/",
+    "https://ja.nc-net.or.jp/company/77539/product/detail/47538/",
+    "https://sinano.co.jp/sinanolab/infomation.html",
+    "https://www.nice-o.or.jp/wp-content/uploads/2022/05/2021%E7%89%B9%E8%89%B2%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E4%BF%9D%E6%9C%89%E4%BC%81%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF.pdf",
+    "https://www.yellowpages.com/upper-black-eddy-pa/electricians",
+    "https://thomasedisonelectric.com/areas-we-serve/pennsylvania/upper-black-eddy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "イングスシナノ 会社概要 事業内容",
+   "results": [
+    "https://www.ings-s.co.jp/company/",
+    "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "https://kuguruto-shimosuwa.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E/",
+    "https://www.jobs-go.jp/jobs/company/226714",
+    "https://www.atengineer.com/pr/ings-s/company",
+    "https://www.nepconjapan.jp/tokyo/ja-jp/search/2026/directory/directory-details.%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%2B%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E.org-f273d25a-5e10-4317-abd0-0ba54c85f3fb.html",
+    "https://guide.kabu-shimosuwa.jp/company/%E2%97%8B-9/",
+    "https://www.facebook.com/ings.shinano/?locale=ja_JP",
+    "https://en.wikipedia.org/wiki/Cloudflare"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "イングスシナノ お問い合わせ メール",
+   "results": [
+    "https://www.ings-s.co.jp/news/710/",
+    "https://sinano.co.jp/contact/toiawase.php",
+    "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643",
+    "https://www.ings-s.co.jp/privacy-policy/",
+    "https://pr.mono.ipros.com/suwamo/product/detail/2001605606/",
+    "https://www.aily-lab.co.jp/works/ings-shinano/",
+    "https://www.ings-net.com/inquiry.html",
+    "https://www.nepconjapan.jp/tokyo/ja-jp/search/2026/directory/directory-details.%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%2B%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E.org-f273d25a-5e10-4317-abd0-0ba54c85f3fb.html",
+    "https://guide.kabu-shimosuwa.jp/company/%E2%97%8B-9/",
+    "https://www.tascafordri.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "site:note.com イングスシナノ",
+   "results": [
+    "https://note.com/tsubasa_____14/n/n9b529eb92ad5",
+    "https://note.com/gyogyogyomucho/n/nb6a8f2ad7206?hl=en",
+    "https://note.com/haya6210/n/nda37d2bd1f25",
+    "https://note.com/ultrasmatsumoto/n/n5ee0315a1a59",
+    "https://note.com/shinpoem/n/nb953dda0205b",
+    "https://note.com/shioinc/n/na1f90b4d5adc",
+    "https://note.com/shioinc/n/ndbb120d49829",
+    "https://note.com/yutaarai1983/n/n7b6488d2cfa2",
+    "https://note.com/wishes11_10tkm/n/na569e52548a9",
+    "https://en.wikipedia.org/wiki/Archive_of_Our_Own"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 26
+  },
+  {
+   "query": "site:x.com イングスシナノ",
+   "results": [
+    "https://x.com/yamagafc/status/2064591925198626968",
+    "https://x.com/matsumotoyamag9/status/2063478117172477968",
+    "https://x.com/matsumotoyamag9",
+    "https://x.com/yamagafc/status/2114246187109003355",
+    "https://x.com/NAGANO_PARCEIRO/status/1982447717860426181",
+    "https://x.com/yamagafc/status/1982428877776674921",
+    "https://x.com/9Takumi23/status/2030975577591849449",
+    "https://x.com/soka_koho",
+    "https://x.com/shioinc/status/2124132101763313732",
+    "https://forums.mrplc.com/index.php?/topic/14175-panelview-component/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "site:linkedin.com イングスシナノ",
+   "results": [
+    "https://jp.linkedin.com/in/%E8%8C%82%E7%94%9F-%E6%88%B8%E7%94%B0-36027a1b9",
+    "https://www.linkedin.com/pub/dir/Satoshi/Shiratori",
+    "https://jp.linkedin.com/pulse/acf%E3%83%9C%E3%83%B3%E3%83%80%E3%83%BC%E6%A5%AD%E7%95%8C%E3%81%AE%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD10%E7%A4%BE-kettle-kinetics-8r3he",
+    "https://jp.linkedin.com/pub/dir/Satoshi/Shiratori",
+    "https://www.linkedin.com/pub/dir/%E8%8C%82%E7%94%9F/+",
+    "https://jp.linkedin.com/in/nakajima-ryohei-b1b0a7132",
+    "https://jp.linkedin.com/in/%E5%81%A5-%E5%80%89%E5%B3%B6-b3a8ba167",
+    "https://jp.linkedin.com/in/%E5%92%8C%E8%BC%9D-%E6%89%8D%E7%94%B0-b86976202",
+    "https://jp.linkedin.com/in/takumi-iizuka-a982601ba",
+    "https://www.squishies.fr/squishy-en-papier/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 25
+  },
+  {
+   "query": "site:facebook.com イングスシナノ",
+   "results": [
+    "https://www.facebook.com/ings.shinano/",
+    "https://www.facebook.com/fujimorisyunsuke/",
+    "https://www.facebook.com/shinapex/",
+    "https://www.facebook.com/100057348614852/posts/%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%82%82%E5%BC%8A%E7%A4%BE%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E5%85%A8%E5%9B%BD%E3%82%92%E9%A3%9B%E3%81%B3%E5%9B%9E%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%99/989731381071442/",
+    "https://www.facebook.com/MarvelCareerConsulting/posts/%E3%83%9E%E3%83%BC%E3%83%99%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%81%8C%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%99%E3%82%8B%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E6%8A%80%E8%A1%93%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A%E3%81%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%99%E3%82%8B%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E6%9C%A8%E6%9D%91%E7%BE%A9%E4%B8%80-%E5%90%89%E7%94%B0%E6%A1%83%E5%AD%90-%E4%B8%B8%E5%B1%B1%E7%BF%94%E5%B9%B3-%E3%83%8F%E3%83%AB%E3%83%91%E3%83%B3%E8%A5%BF%E6%9D%91-%E9%B9%BF%E5%B3%B6%E6%A7%8D%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%9C/2559140657436482/",
+    "https://www.facebook.com/minart.exhibition/posts/%E4%BB%8A%E6%97%A5%E3%81%AE%E4%BD%9C%E5%93%81-%E7%AC%AC%EF%BC%96%E5%9B%9E%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E7%BE%8E%E8%A1%93%E5%B1%95-%E5%BF%9C%E5%8B%9F%E4%BD%9C%E5%93%81%E3%81%AE%E7%B4%B9%E4%BB%8B-%E5%85%AC%E5%8B%9F%E6%9C%9F%E9%96%93%E4%B8%AD%E5%BF%9C%E5%8B%9F%E4%BD%9C%E5%93%81%E3%82%92%E9%A0%86%E6%AC%A1%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%BE%E3%81%99-%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%A7-/2573619869599344/",
+    "https://www.facebook.com/kodomodoctorcar/photos/%E7%9A%86%E3%81%95%E3%82%93%E3%81%AB%E5%AC%89%E3%81%97%E3%81%84%E3%81%94%E5%A0%B1%E5%91%8A%E3%81%A7%E3%81%99%E5%8B%9F%E9%9B%86%E4%B8%AD%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E6%9C%AC%E6%97%A52000%E4%B8%87%E5%86%86%E3%82%92%E8%B6%85%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8A%E4%B8%80%E4%BA%BA%E3%81%8A%E4%B8%80%E4%BA%BA%E3%81%AE%E3%81%8A%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%AB%E6%B7%B1%E3%81%8F%E6%84%9F%E8%AC%9D%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99httpsreadyforjppro/1262719797145277/",
+    "https://www.facebook.com/DroneSuwa/videos/10%E6%9C%88%E3%81%AE%E4%B8%8B%E8%AB%8F%E8%A8%AA%E7%94%BA%E4%BD%93%E8%82%B2%E9%A4%A8%E3%81%A7%E3%81%AE%E7%B7%B4%E7%BF%92%E4%BC%9A%E3%81%AE%E6%A7%98%E5%AD%90%E3%81%A7%E3%81%99%E6%AC%A1%E5%9B%9E%E3%81%AF11%E6%9C%8811%E6%97%A5%E6%B0%B419%E6%99%82%E3%81%8B%E3%82%8921%E6%99%82-%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A%E8%B2%B8%E5%88%87-%E8%A6%8B%E5%AD%A6%E3%82%82%E6%AD%93%E8%BF%8E%E3%81%A7%E3%81%99/4174898412803996/",
+    "https://www.facebook.com/senchoukansetu/videos/%E3%81%8A%E7%9B%86%E4%BC%91%E3%81%BF%E5%89%8D%E3%81%AE%E5%96%B6%E6%A5%AD%E6%97%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E9%95%B7%E9%87%8E%E7%9C%8C%E8%AB%8F%E8%A8%AA%E5%B8%82%E4%BB%99%E8%85%B8%E9%96%A2%E7%AF%80%E8%AA%BF%E6%95%B4%E5%B0%82%E9%96%80%E6%B2%BB%E7%99%82-%E6%B2%BB%E7%99%82%E9%99%A2%E8%97%A4%E6%A3%AE%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95-%E6%8C%89%E6%91%A9%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E6%8C%87%E5%9C%A7%E5%B8%AB%E3%81%AE%E9%87%91%E5%AD%90%E3%81%A7%E3%81%998%E6%9C%8813%E6%97%A5%E6%B0%B4%E3%81%BE%E3%81%A7%E5%96%B6%E6%A5%AD%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99814%E6%9C%A817%E6%97%A5%E3%81%8A%E7%9B%86/1947420682703379/",
+    "https://www.subito.it/?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "イングスシナノ note 社長",
+   "results": [
+    "https://www.ings-s.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/25482/post_items/6/word_mouths",
+    "https://www.nikkei.com/article/DGXNZO7181361026052014L31000/",
+    "https://www.yamaga-fc.com/archives/548409",
+    "https://note.com/im_nakayama",
+    "https://biz.note.com/n/n2a6ec3a5ff25",
+    "https://cnavi.g-search.or.jp/detail/4012301002802.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10012344227/",
+    "https://www.yarkauto.com/",
+    "https://www.yarkauto.com/shop/used"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "イングスシナノ X 投稿",
+   "results": [
+    "https://www.ings-s.co.jp/",
+    "https://www.facebook.com/ings.shinano/?locale=ja_JP",
+    "https://syukatsu-kaigi.jp/companies/25482/word_mouths/employee/ages/20",
+    "https://kuguruto-shimosuwa.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E/",
+    "https://job.mynavi.jp/27/pc/search/corp89266/outline.html",
+    "https://en-hyouban.com/company/10012344227/kuchikomi/",
+    "https://suwa.monozukuri.or.jp/detail/00142/",
+    "https://sinano.co.jp/skipole/freeXal.php",
+    "https://mail.google.com/mail",
+    "https://support.google.com/mail/answer/7036382?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）"
+ }
+}

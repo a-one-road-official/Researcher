@@ -3214,6 +3214,9 @@
 ## 生産性の分解（内部効果・構成効果・参入退出効果）（productivity decomposition within between entry exit effect）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
+  - 「完成工事高から、外部から買ってきた分を差し引く方法です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
+  - 「利益や人件費など、社内に残った価値を積み上げる方法です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
+  - 「建設業は労働集約型と言われますが、実は」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
   - 「literature. Section 3 presents the empirical framework that will be used to compose aggregate productivity」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「3. Empirical Framework」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「digit industry level with the Wooldridge (2009) one-step estimator.4 Firm level TFP measures are indicated」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3226,9 +3229,6 @@
   - 「(1) 計測のフレームワーク」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
   - 「(効果) へ分解するための標準的なフレームワーク (Foster et al. 2001) を示す?」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
   - 「なお、上記のフレームワークでは明示的に表現されていない構成要素が存在する点にも」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「based economy. The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「In this paper, we propose an extension of the productivity decomposition method developed by Olley」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
 - 突き合わせ・推定：
   - 「the Great Recession (see supra), we take the estimates based on hours worked as a proxy for the behavior」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「TFP as rising output with constant capital and labor inputs. 3 The TFP estimates in this paper follow from」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3262,6 +3262,8 @@
   - 「なお、 法人企業統計ベースの労働生」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
   - 「法人企業統計における臨時従業員数は、 臨時従業員の総労働時間」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
 - 失敗・落とし穴：
+  - 「ここで注意したいのが、」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
+  - 「労働装備率と設備投資効率は、分母の作りに注意が必要です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
   - 「of their model are biased by construction. Therefore, Griliches and Regev (1995) and Foster et al. (2001,」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「from the measurement bias which is present in decomposition models that rely on the firm level evolution」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「could cause a composition bias. Tables A-7 - A-14 in appendix A-4 show that productivity enhancing job」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3275,9 +3277,8 @@
   - 「over time. Empirically, we show that these biases are substantial for the case of Slovenia’s transi-」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
   - 「ity growth is much more substantial, once the biases regarding entry and exit measurement are」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
   - 「suﬀer from some biases that stem from their construction method. In general, the theoretical」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「direction of those biases (as well as their magnitudes) is ambiguous. For the case of a fast growing」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「economy (such as Slovenia from 1995-2000), we show theoretically that this bias involves an over-」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
 - 実例：
+  - 「結果が出るのは11月13日なので、それまではこうしてノートを整理し直しています」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
   - 「This makes Belgium an interesting case study to investigate how labor hoarding relates to job reallocation」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「for example, they set lower prices than incumbents to gain market share, which will result in lower」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「these theoretical predictions, for example Foster et al. (2001) find this to be true for U.S manufacturing. In」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3292,7 +3293,6 @@
   - 「exit. See for example the business cycle theories of Veracierto (2002), Khan and Thomas」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
   - 「コロナ福前後の日本におけるマクロレベルの生産性変動を分解した結果、第一に、」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
   - 「以上の結果は、マクロレベルの生産性改善を展望するに当たり、個々の企業レベル」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「例えば、退出の態様」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
 
 ## 調査の判断台帳と再調査条件（見直し期限・取り直しの基準）（research decision log revisit conditions stale data refresh criteria）
 - 文脈：手順・やり方
@@ -5359,85 +5359,85 @@
 ## 市場規模の資料が食い違うときの照合（商品の範囲・地域・売上か出荷額か・実績か予測か）（reconciling conflicting market size estimates scope geography revenue shipments forecast）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「市場規模の調べ方ー情報源・算出方法・活用法を解説｜インティメート・マージャーのData Driven NOTE」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「市場規模の調べ方ー情報源・算出方法・活用法を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「市場規模を調べるときは、定義、情報源の選び方、公開データを調べる5ステップ、データがない場合のトップダウン・ボトムアップ・フェルミ推定、TAM・SAM・SOMへの落とし込み方を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「数値を引用するときは、発表主体、調査時点、対象範囲、集計方法を記録してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「ただし、各社が独自の市場定義や推計方法を使っているため、数字だけを比較しないでください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「購入前に、対象カテゴリー、地域、期間、推計方法、更新頻度、利用・転載条件を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「公表された市場規模を調べる5ステップ」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step1：市場の定義と調査目的を1文にする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step2：キーワードと類義語を洗い出す」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step3：公的統計・業界資料・民間レポートを調べる」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step4：数字の定義と調査範囲をそろえる」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step5：複数ソースをクロスチェックする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「トップダウンは、上位概念の市場規模に、対象地域、顧客属性、利用率などの条件を掛け合わせる方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「ボトムアップは、現場に近いデータを積み上げる方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「フェルミ推定は、直接の統計がない数字を、入手できる情報と仮定に分解して概算する方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
+  - 「4ステップで、調査の目的から結果を使う判断までつなげる」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「市場が伸びていても、目の前の顧客が今の方法を変えたいとは限りません」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「記録探しに困っているのか、別の方法で十分なのか、導入後の作業が増えないかを確かめて初めて、提案する相手と内容を絞れます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「実在の支援事例ではなく、調査前の仮説から結果の使い方までをつなぐための記入例です」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「ステップ1｜調査で決めることを、相手・選択肢・期限まで書く」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「対象の条件：業種、地域、工場の規模、現在の記録方法、確認する担当者」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「利用者へ、最近探した記録と、そのときの手順・時間を聞く」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「今の方法で十分なら、機能追加より対象の見直しを考える」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「ステップ2｜公開情報で対象市場と競合を絞る」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「自社で記録を整理する、既存ソフトを使う、担当者の経験で対応する、当面は何も変えないといった方法も比較対象になります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「点検記録サービスなら、似たクラウドサービスの機能だけでなく、現在のExcel管理にかかる作業、紙の記録を探す手間、今の方法を続ける理由を調べます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「「競合より機能が多い」より、「顧客が今の方法から変える理由があるか」の方が、初期の判断に直結する場合があります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「AIリサーチのやり方｜5ツールの使い分けと調査手順・プロンプト ｜ドヤマーケ」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「AIリサーチは、生成AIを使って情報の候補を集め、整理し、人が出典と結論を確かめる調査方法です」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「市場調査や競合調査では、「問いを決める→項目をそろえる→AIで収集する→原資料を検証する→判断と次の行動にまとめる」の5ステップで進めます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
 - 突き合わせ・推定：
-  - 「市場規模を調べるときは、定義、情報源の選び方、公開データを調べる5ステップ、データがない場合のトップダウン・ボトムアップ・フェルミ推定、TAM・SAM・SOMへの落とし込み方を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「ただし、各社が独自の市場定義や推計方法を使っているため、数字だけを比較しないでください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「購入前に、対象カテゴリー、地域、期間、推計方法、更新頻度、利用・転載条件を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「一次調査は、市場規模そのものを直接測るだけでなく、ボトムアップ推計に使う「対象者の割合」「利用頻度」「1回あたりの支出」などの前提を得るためにも使えます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「AIリサーチは、公開情報の探索、仮説の整理、対象者の関心の把握を効率化する選択肢です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「どのデータを参照しているか、推定値と実測値が区別されているか、結果を検証できるかを確認してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「Step5：複数ソースをクロスチェックする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「その場合は、計算式と仮定を明示して推計します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「上位概念の市場規模 × 対象地域比率 × 対象顧客比率 × 利用率 ＝ 対象市場の推計規模」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「対象顧客数 × 利用率 × 1回あたりの単価 × 年間利用回数 ＝ 年間市場規模の推計」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「実際の調査では、顧客数、利用率、単価、頻度それぞれの根拠と、値が変わった場合の推計レンジを示します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「出典・対象年・単位・実測値／推定値／仮定の区分」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「特定企業の売上高と市場シェアが確認できる場合は、次の考え方で市場全体を推計できます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「企業の対象事業売上高 ÷ 市場シェア ＝ 市場規模の推計」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「フェルミ推定は、直接の統計がない数字を、入手できる情報と仮定に分解して概算する方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
+  - 「イノベーション総研の新規事業立ち上げ支援では、顧客の課題の確認から、検証の設計・実行までを支援します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「公開情報から置いた仮説を確かめますが、提案への賛否を集めるだけでは、困りごとの実態や購入条件は分かりません」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「この例なら「検索を楽にする価値はあるが、記録を登録する負担が大きい」という仮説に更新できます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「矛盾する回答は、顧客や提供範囲を絞る手掛かりになります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「残った疑問は、担当者・上限・判断日を付けて次の検証へ渡す」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「市場規模の調べ方｜公開統計とフェルミ推定の6ステップ」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「フェルミ推定で市場規模を計算する方法｜具体例と仮定の確かめ方」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「イノベーション総研の支援事例｜市場の反応から検証する用途を選んだ例」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「市場調査を次の判断へつなげるには、調べた件数に加え、どの仮説を選び、次に何を試したかを残します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「市場調査や競合調査では、「問いを決める→項目をそろえる→AIで収集する→原資料を検証する→判断と次の行動にまとめる」の5ステップで進めます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「市場の定義、対象期間、推計方法、異なる調査同士を比較できるか」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「実際のインタビュー記録や自由回答の分類、仮説の整理」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「AIが作ったペルソナは仮説であり、実際の顧客の回答やインタビューの代わりにはなりません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「新しい数字・企業名・主張を追加せず、推測は「仮説」と明示してください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「裏取り：5つの」（https://doyamarke.surisuta.jp/notes/ai-research-method）
 - 一次情報の探し方：
-  - 「しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「一次情報に近いデータから順にアプローチし、整理済みのレポートで補完する」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「具体的には、官公庁の公的統計や業界団体のデータで市場の「全体像（総量）」を把握します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「各府省等が公表する統計データ、公表予定、新着情報、調査票項目情報などの各種統計情報を閲覧することが可能です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「総務省統計局、統計研究研修所の共同運営」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「対象とする市場がBtoB分野なのか、モノ（製造業）中心なのか、あるいはサービス産業なのかによって最適な統計は異なります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「自社の調査目的に合致した統計を選択すること」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「たとえ統計データそのものが正確であっても、解釈や読み替えを誤ると、全く別の市場を測定してしまうことになりかねません」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「これらは官公庁の統計とは異なる独自の製品カテゴリや用途区分で集計されていることが多いため、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「代表的な業界団体・協会の調査データを下表にまとめました」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「生産統計（数字でわかる！見て学ぶ！2026」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「既存の統計データや業界レポートが存在しない新しい市場やニッチなカテゴリ、あるいは自社独自のターゲット定義で市場規模を把握したい場合は、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「※現地ヒアリングの数値は企業側の説明であり、公的な確定統計とは区別して記載しています」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「以下、この数字が何を意味するのかを、日中双方の公開統計、産業計画、価格データと突き合わせながら読み解いていく」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「日本では、完成品としての「抹茶粉」だけを切り出した公的生産統計は十分に整備されていない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「農林水産省の作物統計によると、2024年産の主産県における荒茶生産量は6万6,900トンだった」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「日本の茶統計を引用する際は、主産県ベースか全国ベースか、荒茶かてん茶か、暦年か年産かを必ず確認しなければならない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「これは茶作経営全体の統計であり、抹茶専業農家だけを示すものではないが、増産の基盤となる人材構造の厳しさを示している」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「日本国内の抹茶市場についても、統一された公的統計は存在しない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「日本茶輸出促進協議会が財務省貿易統計を整理した2025年通年資料では、緑茶輸出額は約721億円となり、2024年の364億円からほぼ倍増した」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「なお、2025年値は貿易統計上の緑茶全体であり、厳密な抹茶だけの数字ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「ただし、税関統計の「粉末状の緑茶」には、厳密なてん茶由来の抹茶だけでなく、粉末緑茶などが含まれる可能性がある」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「中国の抹茶市場も、統計の定義に大きなばらつきがある」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「ただし、この数字は中国茶葉流通協会の業界報告に基づくもので、各国の税関統計や日本の「てん茶」統計と同じ定義で集計された国際公的統計ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「これは業界団体による発表ベースの数字であり、第三者が検証した統計ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「ただし、中国の全国業界団体が公式に「輸出で日本を抜いた」と宣言した事実そのものが、産業の段階が変わったことを示している」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「これらは中国政府による単一の確定統計ではなく、民間調査や業界資料に基づく推計である」（https://note.com/kagawatomo/n/ndf2b3052b863）
 - 失敗・落とし穴：
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=0cfefd49fcd64c589f01a097eefb79dc）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=0cfefd49fcd64c589f01a097eefb79dc）
-  - 「概要だけでなく、調査方法・利用上の注意・訂正情報にも目を通します」（https://teikoku-no1.jp/industry-research）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=e8cdec13c432a732f999dd49d402769a）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=e8cdec13c432a732f999dd49d402769a）
-  - 「ブランド担当者は自社ブランドに思い入れが強い分、テスト品に対して、知らず知らずのうちにバイアスがかかった評価をしてしまいがちです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=701edc1e4d6b024210357b7546120e1b）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=701edc1e4d6b024210357b7546120e1b）
-  - 「本編では、補助金と助成金の違いを踏まえた制度の選び方から、公募要領で読み落としやすい応募資格や事前着手の注意点、審査する側が読む順序に沿った事業計画の作り方へ進みます」（https://note.com/sansan2/n/n038e934f7207）
-  - 「続いて、根拠を示せる売上予測と自己負担を乗り切る資金計画、認められない費目を外した経費と見積りの設計、様式の誤りやファイルの不備を防ぐ電子申請、提出前の最終確認と審査への対応、採択後の交付申請から受給と事後の管理までを扱います」（https://note.com/sansan2/n/n038e934f7207）
-  - 「2. 第2章 公募要領の精読と逆算スケジュール――応募資格・期限・事前着手の落とし穴」（https://note.com/sansan2/n/n038e934f7207）
-  - 「・締切直前に準備不足に気づく → 第2章 公募要領の精読と逆算スケジュール――応募資格・期限・事前着手の落とし穴」（https://note.com/sansan2/n/n038e934f7207）
-  - 「申込前に潰す、ありがちな失敗2件」（https://note.com/sansan2/n/n038e934f7207）
+  - 「指示を書いたこと自体は、誤りがなくなる保証にはなりません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「株式会社スリスタが全国の会社員400名に実施した調査では、業務でのAI利用に関する事故・ヒヤリハットの経験者51名のうち、「AIが生成した誤情報をそのまま納品・公開した(ハルシネーション事故)」が33.3%(17名)、「AIの回答を鵜呑みにして誤った意思決定をした」が17.6%(9名)でした」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「候補を試す場合は、同じ調査依頼と同じ資料を使い、根拠の対応、不足項目、誤り、追加確認のしやすさを比較します」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「以下では4種類について、向いている工程、出典の出し方、注意点を整理します」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「注意点：実行に時間がかかり、回数上限がプランで決まっています」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「注意点：出典が付いていても、要約が原文の意味を変えていることがあります」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「注意点：最新情報や具体的な数字の取得には使わず、「検索なしで答えている」ことを前提に扱います」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「注意点：対象範囲がツールの設計に固定されるため、範囲外の問いには汎用ツールを併用します」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「数字のない説明にも誤りや偏りはあり得るため、定性的な主張も検証してください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「絶対に失敗しないためのタクシー広告しくじり発表会」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「この3つを混同すると、実際よりも市場を大きく、あるいは小さく誤認するリスクがあるため、注意が必要です」（https://www.prizma-link.com/press/blog/RI6bTgZm）
+  - 「市場調査とは？役割や効果について｜やり方と注意点も徹底解説」（https://www.prizma-link.com/press/blog/RI6bTgZm）
+  - 「TAMは市場全体のポテンシャルを把握するための指標ですが、そのまま事業計画に使うと過大な見積もりになりやすいため注意しましょう」（https://www.prizma-link.com/press/blog/RI6bTgZm）
+  - 「新規サービスや消費者向けビジネスで使いやすい方法ですが、前提の置き方によって数値が大きく変わるため注意が必要です」（https://www.prizma-link.com/press/blog/RI6bTgZm）
+  - 「大企業と中小企業で売上差が大きい場合は平均値の設定に注意が必要です」（https://www.prizma-link.com/press/blog/RI6bTgZm）
 - 実例：
-  - 「これらの前提を事前に整理しておくことで、調査結果の説得力は格段に向上します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「人材紹介大手3社転職実績集計結果」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「また、人材紹介大手3社転職実績集計結果では、転職紹介実績の推移や転職紹介人数推移などが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「たとえば、新規参入の判断においては、市場全体の把握よりも、価格帯別・顧客業種別の構成や、勝ち筋に直結する「顧客の購買プロセス」といった具体的なデータの方が、価値が高いケースも多々あります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「既存のレポートが存在していても、地域や用途、販売チャネルなどの切り口が自社の想定と異なれば、そのまま実務に活用できないケースが多いためです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「前提条件の置き方によって結果が大きく変動します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「でチャット感覚で市場調査を効率化した事例を見てみてください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「どのデータを参照しているか、推定値と実測値が区別されているか、結果を検証できるかを確認してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「この作業をすると、検索結果だけでなく、官公庁統計や業界団体の資料も探しやすくなります」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「フェルミ推定では、結果の数字だけでなく、「なぜこの変数を置いたのか」「仮定を変えると結果がどう変わるのか」を示します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
-  - 「「企業売上高÷市場シェア」で市場規模を求める方法とは別に、ここでは別の方法で算出した結果を検算します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=1c44220bacded9b32ec9ace673278db1）
+  - 「その結果、抹茶特有の鮮やかで深い緑色が生まれる」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「日本茶輸出促進協議会の月次報告には、価格改定と日本産原料の不足によって他国産へ切り替える動きが出ていること、圃場視察を口実に生葉生産者へ直接買い付けを模索する事例が続いていることが記されている」（https://note.com/kagawatomo/n/ndf2b3052b863）
+  - 「新規事業の市場調査は、今回決めることを明確にし、公開情報で市場の範囲をつかみ、顧客の行動を確かめ、結果を次の判断につなぐ4ステップで進めます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「本記事では、888名の独自調査と、工場向けサービスの架空例を使い、公開情報の探し方、顧客への質問、結果のまとめ方を説明します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「4ステップで、調査の目的から結果を使う判断までつなげる」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「次に会う相手と、その人に確かめる条件を一組で決めることが、調査結果を判断に使う出発点です」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「ステップ1：調査結果で」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「競合調査：対象顧客、対応業務、導入条件、料金体系、提供範囲、公式事例、確認できない点」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「検索結果の要約や、他サイトが引用した数字だけで確定しないでください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「競合の公式ページは機能や料金の確認には役立ちますが、「業界最高」などの宣伝表現をそのまま比較結果にしないようにします」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「最初から調査結果を書かせず、対象範囲に不明点があれば先に確認してもらいます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「対象顧客、対応業務、料金の条件、導入条件、公式事例を比較してください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「【確認状態】そのページを開いて確認した／検索結果の要約のみ／記憶に基づく」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「AIリサーチの結果が社外資料や意思決定に直結する以上、出典の確認は調査の付随作業ではなく、工程の一部として時間を確保しておく必要があります（出典：株式会社スリスタ『企業の生成AI活用実態調査2026』（n=400）、」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「実際の市場調査結果や導入実績ではありません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
 
 ## データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説（common data journalism mistakes averages totals denominators）
 - 文脈：失敗
@@ -8004,11 +8004,11 @@
 
 ## 同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き（document version deduplication preprint published version citation independence library guide）
 - 文脈：突き合わせ・推定
-- 手順・やり方：記載なし（読んだ22頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ22頁・検索12回）
-- 実例：記載なし（読んだ22頁・検索12回）
+- 手順・やり方：記載なし（読んだ18頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 実例：記載なし（読んだ18頁・検索12回）
 
 ## トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）（Denzin triangulation types between-method within-method divergent findings interpretation）
 - 文脈：突き合わせ
@@ -8167,42 +8167,44 @@
 ## 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先（which companies publish income statement in kessan koukoku large company EDINET alternative sources）
 - 文脈：企業
 - 手順・やり方：
-  - 「決算公告を電子公告に変更する登記手続き｜費用3万円・5ステップ」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「決算公告を電子公告に変更する登記手続きを5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「対象会社・公告内容・期限・方法・罰則（976条）と2026年会社法改正の動向まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「法律によってその方法や義務が定められており、企...」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「2つの方法を比べると、電子公告は「すべての公告をウェブに寄せる」選択、第440条第3項の措置は「決算公告だけをウェブに移す」選択といえます」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「公告方法の選び方や、会計監査報告の内容に応じた追記の要否は、会社ごとの状況で変わります」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「減資公告と決算公告の同時掲載とは？費用・手順を5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「債権者保護手続きの要件や電子公告との比較まで、実務担当者が迷わず進められる5ステップで解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「株式会社の決算公告｜義務・方法・費用を会社形態別に徹底比較【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「医療法人の決算公告はホームページでできる？義務の基準と閲覧方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「ホームページ（電子公告）で公告できる規模基準や株式会社との違い、事業報告書の具体的な閲覧方法まで比較表で整理して紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「決算公告で売上高を確認する方法｜大会社と中小企業の違いを徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「決算公告のやり方｜3つの方法の選び方と手続きの流れ」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「決算公告のやり方は官報・電子公告・日刊新聞の3通り」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「定款の確認方法から申し込み・掲載後の確認・費用目安まで、会社法440条に基づく手順を実務担当者向けに一連の流れで整理しました」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
+  - 「やり方は、定款で決めた公告方法で変わります」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「まず定款を開いて、公告方法を確認するところから始めましょう」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「会社が使える公告方法は、会社法939条1項で次の3つと定められています」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「1. 官報に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「2. 時事に関する事項を掲載する日刊新聞紙に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「定款に定めがない会社の公告方法は、官報になります（939条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「自社の定款を開いて、「公告の方法」の条文を探してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「公告方法で、何を出すか変わる」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「電子公告を公告方法にしている会社は、貸借対照表の全文を、ウェブ上に載せることになります」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「公告の期間や手順は法務省令で細かく決まっているので、顧問の税理士・司法書士に確認してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「公告方法が官報・日刊紙でも、ネットで開示する方法がある」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「内容である情報を、定時株主総会の終結の日後5年を経過する日までの間、継続して電磁的方法で、不特定多数の者が見られる状態に置く措置」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「会社計算規則147条では、この措置は、インターネットに接続された自動公衆送信装置を使う方法などで行うとされています」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「誰が、いつまでに、どの方法で公告するかのメモ」（https://note.com/saborikeiri/n/n2c24f09b1125）
 - 突き合わせ・推定：
   - 「重要な意思決定に用いる場合は、複数のデータベースで照合することをおすすめします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「退職代行業者の行政データ検証やゲーム企業決算シーズン入りも」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
 - 一次情報の探し方：
-  - 「大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 - Prime Partners」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「大会社の決算公告では損益計算書も必要ですか」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「決算公告を電子公告で行う場合、電子公告調査は必要ですか」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「大会社の決算公告では、貸借対照表に加えて」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「有価証券報告書を提出している会社には、決算公告の規定そのものが適用されません（会社法 第440条第4項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「この記事では、大会社が公告する要旨の作り方を自社作例の記載例で示し、電子公告に切り替える場合の手順と、決算公告だけをウェブで行う方法を条文に沿って整理します」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「公告方法は官報、時事に関する事項を掲載する日刊新聞紙、電子公告の3つから定款で選び、定めがなければ官報になります（会社法 第939条第1項・第4項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「全文をウェブに5年間掲載すれば、官報・新聞での公告は不要です（会社法 第440条第3項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「決算公告の規定は適用されません（会社法 第440条第4項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「電子公告で要旨が使えないのは、要旨の公告を認める会社法第440条第2項が、公告方法を官報または日刊新聞紙とする会社だけを対象にしているためです（会社法 第440条第2項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「官報で要旨を載せていた会社が電子公告へ切り替えると、公告する分量が大きく増える点に注意が必要です」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「次の記載例は、資本金10億円の大会社（3月決算・繰延資産なし）を想定した自社作例です」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「第25期決算公告」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「官報の掲載手配が要らなくなる一方、全文の掲載と5年間の管理が必要になります」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
-  - 「：事故その他やむを得ない事由で電子公告ができない場合に備え、官報か日刊新聞紙を予備の公告方法として定款に定めることができます（会社法 第939条第3項）」（https://prime-partners.co.jp/large-company-public-notice-financial-statements/）
+  - 「決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）｜さぼり経理のあい｜AIで経理・総務を時短」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「決算公告は、定時株主総会が終わったあと「遅滞なく」、貸借対照表（大会社は損益計算書も）を世の中に知らせる、会社法440条の決まりです」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「わたしは1年目、決算が終わって総会も終わると、ほっとして「決算公告」のことをすっかり忘れていました」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「公告するのは、決算書一式ではなく、」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「有価証券報告書を出す会社は、この条の対象外（440条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「1. 官報に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「定款に定めがない会社の公告方法は、官報になります（939条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「公告方法が官報・日刊紙でも、ネットで開示する方法がある」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「この措置をとる場合は、官報などへの公告（1項・2項）は不要になります」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「官報に載せる場合の申込みの方法や料金は、官報の案内で最新を確認してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「会社の決算数値や個人の情報をそのまま入れるのは避けて、数字は人が確かめてください」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「Q. 赤字の会社も、決算公告は必要？」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「株式会社であれば、原則として対象です（有価証券報告書を出す会社は除く）」（https://note.com/saborikeiri/n/n2c24f09b1125）
 - 失敗・落とし穴：
+  - 「ページを作り直すときに消さないよう、注意しましょう」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「Q5: 決算公告データベースを無料で使う際の注意点はありますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
@@ -8216,9 +8218,9 @@
   - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「定款変更・株主総会決議は不要な手続きの流れと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
 - 実例：
+  - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
+  - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -8232,64 +8234,65 @@
   - 「個別の明細（例えば売上原価の内訳である期首棚卸高・当期仕入高・期末棚卸高など）は、要旨では省略可能です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「P/L要旨だけで10〜15行程度が追加されるため、合計30〜40行前後になるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「変則決算でも公告が必要な理由と、変更年に公告が増えるケースを整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「株式会社は基本的に決算公告を行う義務がありますが、一部不要のケースもあります」（https://www.keihi.com/column/45390/）
 - 検索結果の抜粋：
   - 「会社法での決算公告の義務・公告制度について弁護士が詳しく解説 | 経...会社法で義務付けられている決算公告とは？期限や方法、罰則を解説 | ...多くの中小企業において、官報で行う決算公告には何を記載するか | RS...大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 ...決算公告義務——知らないと過料も？中小企業が知っておくべきルール - ... — 「公告」とは、官報その他の方法により、特定の利害関係者に限らず広く会社の情報を公開することをいいます。会社法では、株式会社は定時株主総会の終結後遅滞なく、決算の公告を行わなければならないと定められています（会社法４４０条１項）。 これは、株主や債権者等に対し会社の計算書類を公告することにより、その内容を周知させ、不測の事態の回避や取引の安全を確保することを目的としています。残念なことに、現在、決算公告を行っていない中小」（https://www.kigyou-houmu.com/secret-4/）
 
 ## 分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書）（building synonym lists across domains patent vs paper terminology search strategy）
 - 文脈：手順
 - 手順・やり方：
-  - 「検索技術者検定2級は、準2級に合格した人が受験する記述式の試験で、全国のテストセンターのコンピュータで解答する会場型CBTです」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「2023年度の筆記の試験問題では、5つの分野の題から1題を選ぶ大問と、調査の進め方や用語の説明の2題から1題を選ぶ大問を、60分で解く形でした」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「会場型CBTになってからの大問の数と選び方は、公式サイトでは示されていません」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「申込方法と受験日は、協会の「検索技術者検定 1級・2級・準2級」のページで確かめてください」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「ライフサイエンス：2型糖尿病の薬の臨床試験を探す」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「開発部門から「2型糖尿病の患者に SGLT2 阻害薬を使ったランダム化比較試験の論文を、海外と国内の両方から集めてほしい」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「各回の問題5・6は分野共通の2題で、検索インタビュー、再現率と適合率の計算、検索式の組み立て、シソーラス、文献の複写と著作権、生成AIの使い方、オープンアクセスとプレプリント、DOI・ORCID などの用語の説明を答案に書いて確認できます」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「初心者のための特許・論文検索ツールまとめ ―― USPTO Patent Public Search、Google Patents、Espacenet、PATENTSCOPE、Google Scholar、CiNii Research、PubMed の使い方 | HighTechPatent」（https://itpat-info.com/search-site-list/）
-  - 「初心者のための特許・論文検索ツールまとめ ―― USPTO Patent Public Search、Google Patents、Espacenet、PATENTSCOPE、Google Scholar、CiNii Research、PubMed の使い方」（https://itpat-info.com/search-site-list/）
-  - 「この記事では、USPTO Patent Public Search とは何か、Basic Search と Advanced Search の違い、Google Patents で世界の特許を検索する方法、Espacenet や PATENTSCOPE を使う場面、Google Scholar などで論文を探す方法、そしてIPC、CPC、FI、Fタームといった特許分類の基本が分かります」（https://itpat-info.com/search-site-list/）
-  - 「USPTO Patent Public Search の使い方 (1) ―― 簡易検索 ベーシックサーチ（Basic Search）で米国特許を検索する方法」（https://itpat-info.com/search-site-list/）
-  - 「USPTO（米国特許商標庁）Patent Public Searchのベーシックサーチ（簡易検索機能）の使い方についての解説です」（https://itpat-info.com/search-site-list/）
-  - 「Basic Search の記事では、特許番号や公開番号から素早く文献を探す方法、キーワードを使った基本検索、検索結果からPDFやテキストを確認する流れを解説しています」（https://itpat-info.com/search-site-list/）
-  - 「USPTO Patent Public Search の使い方 (2) ―― 詳細検索 アドバンスサーチ（Advanced Search）で米国特許を検索する方法」（https://itpat-info.com/search-site-list/）
-  - 「USPTO（米国特許商標庁）のPatent Public Searchのアドバンスサーチ（詳細検索機能）の使い方についての解説です」（https://itpat-info.com/search-site-list/）
+  - 「4. 特許調査のステップ .................................................................................................. 21」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「i. ステップ 1：調査対象技術の明確化...................................................................... 22」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「ii. ステップ 2：調査方法（国・期間・データベース）の検討 ................................. 22」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iii. ステップ 3：キーワード・特許分類の選定 ........................................................... 22」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iv. ステップ 4：検索式の組み立て ............................................................................. 24」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「v. ステップ 5：データベース検索および公報の読み込み ........................................ 25」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「vi. ステップ 6：調査結果の整理・保存...................................................................... 25」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「自社・自組織の研究開発活動へ役立てる活用方法がある」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「うな方法で解決を図ってきたのか、が分かる」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「（43） 未審査の特許文献が、 印刷または同様の方法により公衆の利用に」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「グループ 3 特殊な類型の特許文献 M : 薬剤特許文献(フランスなど)」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「B25 メインクラス 手工具;可搬型動力工具;手工具用の柄;作業場設備;マニプレ－タ」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「4. 特許調査のステップ」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「調査を実施するにあたっては図 10 に示すステップを踏む」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「図 10 特許調査のステップ」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+- 突き合わせ・推定：
+  - 「または FI 同士の掛け算を選択すると良い」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
 - 一次情報の探し方：
-  - 「【検索技術者検定】2級の出るとこだけ記述予想30題（ライフサイエンス・特許・ビジネス・図書館情報の4分野＋分野共通）！2026年度版｜直前ノート」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「【検索技術者検定】2級の出るとこだけ記述予想30題（ライフサイエンス・特許・ビジネス・図書館情報の4分野＋分野共通）！2026年度版」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「検索技術者検定2級の勉強を一通り終えても、PubMed と Embase の使い分け、FI・Fタームを使った特許の検索式、法人番号公表サイトと EDINET で分かる情報の違いなど、情報源の正式な名前と調べ方を答案に書く段階で手が止まることはありませんか？」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「ライフサイエンス・特許・ビジネス・図書館情報の4分野と分野共通の記述予想30題」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「※最下部のボタンからPDFを購入後、1分で解き始められます」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「分野はライフサイエンス・特許・ビジネス・図書館情報の4つで、受験の手引きでは、自分の得意とする分野での検索能力を問う問題が出題され、公式推奨参考書に書かれていないシステムやデータベースの知識も求められるとされています」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「第1回は、ライフサイエンス・特許・ビジネス・図書館情報の4分野から1題ずつと、分野共通から2題の、合わせて6題です」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「各回の問題1〜4は、ライフサイエンス・特許・ビジネス・図書館情報の4分野から1題ずつで、臨床試験の論文探し、特許の先行技術調査と無効資料調査、取引先や市場の規模の調べ方、作家の作品や地域の古い出来事の調べ方などを扱います」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「※問題集PDFはこの下のボタンから購入・ダウンロードできます」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「検索技術者検定の準2級と2級の対策PDFを2点まとめたマガジンです」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「『2級の出るとこだけ記述予想30題（ライフサイエンス・特許・ビジネス・図書館情報の4分野＋分野共通）』」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「※このマガジンの問題集は、各記事からPDFでダウンロードしてお使いください」（https://note.com/chokuzen_note/n/n19c06bc6faba）
-  - 「初心者のための特許・論文検索ツールまとめ ―― USPTO Patent Public Search、Google Patents、Espacenet、PATENTSCOPE、Google Scholar、CiNii Research、PubMed の使い方 | HighTechPatent」（https://itpat-info.com/search-site-list/）
-  - 「初心者のための特許・論文検索ツールまとめ ―― USPTO Patent Public Search、Google Patents、Espacenet、PATENTSCOPE、Google Scholar、CiNii Research、PubMed の使い方」（https://itpat-info.com/search-site-list/）
-  - 「この記事では、当サイトに掲載している特許・論文検索ツールに関する記事を、初心者にも分かりやすい順番でまとめます」（https://itpat-info.com/search-site-list/）
+  - 「2. 特許情報の基礎知識 .................................................................................................... 4」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「i. 特許情報の定義 ........................................................................................................ 4」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「ii. 特許情報の特徴 ........................................................................................................ 5」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iii. 特許公報の構成と種類 ............................................................................................. 7」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iv. 特許分類（IPC、FI、F ターム、CPC、USPC） ................................................ 10」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「3. 特許調査の種類 ......................................................................................................... 18」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「4. 特許調査のステップ .................................................................................................. 21」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iii. ステップ 3：キーワード・特許分類の選定 ........................................................... 22」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「5. 特許検索マトリックスを利用した特許検索事例 ...................................................... 26」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「i. 特許検索マトリックスの利用 ................................................................................ 26」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「6. 各国特許情報データベース ....................................................................................... 35」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「i. 特許情報プラットフォーム J-PlatPat .................................................................. 35」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「ii. 欧州特許庁 EPO Espacenet ............................................................................... 52」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「iii. 米国特許商標庁 USPTO PatFT / AppFT ........................................................... 59」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「世界知的所有権機構の統計1によれば、 全世界特許出願件数は年々増加の一途」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
 - 失敗・落とし穴：
+  - 「効率的・効果的な特許検索・特許情報調査を行う上でその動向には注意」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「用することは出来ないことに注意する必要がある」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
   - 「索・特許情報調査を行う上でその動向には注意を払っ」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
 - 実例：
-  - 「スマートウォッチの転倒検出技術を例に、キーワード入力から検索結果、公報の確認までをステップごとに紹介します」（https://itpat-info.com/search-site-list/）
-  - 「Basic Search の記事では、特許番号や公開番号から素早く文献を探す方法、キーワードを使った基本検索、検索結果からPDFやテキストを確認する流れを解説しています」（https://itpat-info.com/search-site-list/）
-  - 「Patent Public Searchでは、検索するだけでなく、検索結果を整理したり、文献を表示したり、タグを付けたりする機能も用意されています」（https://itpat-info.com/search-site-list/）
-  - 「この記事では、検索結果の並べ替え、CSV出力、PDF表示、テキスト表示、引用・被引用文献の確認、Global Dossierによる特許ファミリー確認などを解説しています」（https://itpat-info.com/search-site-list/）
-  - 「簡易サーチの記事では、検索窓にキーワードや番号を入力して検索する基本操作、検索結果画面の見方、特許表示画面の読み方を解説しています」（https://itpat-info.com/search-site-list/）
-  - 「キーワード検索、詳細検索、論理演算、検索結果の見方、本文PDF、参考文献・被引用文献、CSV出力による文献管理まで、操作画面を交えて説明します」（https://itpat-info.com/search-site-list/）
-  - 「この記事では、キーワード検索、詳細検索、論理演算、検索結果の見方、本文PDFへのアクセス、参考文献・被引用文献、CSV出力による文献管理などを解説しています」（https://itpat-info.com/search-site-list/）
-  - 「この記事では、PubMed の Basic Search について、キーワードを入力して、論文を検索し、検索結果を絞り込み、論文を読み、保存し、CSV出力するところまでを解説します」（https://itpat-info.com/search-site-list/）
-  - 「例題で解説する J-PlatPat の使い方 (5) ―― 検索結果をもっと絞る」（https://itpat-info.com/search-site-list/）
-  - 「J-PlatPatで検索結果を効率よく絞り込む方法を解説」（https://itpat-info.com/search-site-list/）
-  - 「（６） 調査結果の整理・保存」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
-  - 「４．特許検索マトリックスを用いた検索の実例」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
-  - 「を用いた特許情報調査の実例について紹介した」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
-  - 「6.1年前に既に公開されているという驚くべき結果が」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
-  - 「しかし，審査の結果，特許が付与されたの」（https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+  - 「vi. ステップ 6：調査結果の整理・保存...................................................................... 25」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「5. 特許検索マトリックスを利用した特許検索事例 ...................................................... 26」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「に既に公開されているという驚くべき結果が示されている」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「しかし、審査の結果、特許が付与されたのは約 10 万」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「例えば米国や中国で特許権利化を図りたい場合は各国特許庁へ」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「キーワードのみで検索する場合は、所望の結果が得られ」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「仮に調査の結果、自社の事」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「例えばプリンタの調査を行いたい場合、必ずしも出」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「ら CPC の対応関係を参照するツールやテーマ別に設けた検索実例や検」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「例えば下記のキーワード群を AND と OR を用いて、検」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「vi. ステップ 6：調査結果の整理・保存」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「調査結果は文書作成ソフトや表計算ソフト等にてレポートとして取り」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「・調査結果（結論、抽出特許番号）」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「5. 特許検索マトリックスを利用した特許検索事例」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
+  - 「PlatPat 特許・実用新案テキスト検索での検索結果を示す」（https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf）
 
 ## 調べる仕様と実行の記録の照合（PRISMA-S・検索の記録・採否の基準を設定ファイルに固定する実務）（PRISMA-S search reporting log reproducible search protocol）
 - 文脈：手法・突き合わせ
@@ -8799,6 +8802,8 @@
 ## 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）（Berkeley Protocol digital open source investigations search bias verification steps）
 - 文脈：検証
 - 手順・やり方：
+  - 「Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
+  - 「The Protocol is the third framework of its kind, having been preceded by the Minnesota (1991; updated in 2016) and Istanbul (1999; updated in 2004) Protocols, which respectively addressed standards for investigating suspicious deaths, and for recognising and documenting torture.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
   - 「このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
@@ -8812,8 +8817,6 @@
   - 「This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「Censorship resistance: Methods and measures to mitigate Internet censorship.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「検閲抵抗：インターネット検閲を緩和する方法と対策」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
 - 突き合わせ・推定：
   - 「真正性：本物であり、検証および信頼できる特性」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「DNSSECによる認証では、レコードの検証パスが作成されます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
@@ -8838,6 +8841,7 @@
   - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman, "Internet Censorship in Iran: A First Look", 2013, <https://jhalderm.com/pub/papers/iran-foci13.pdf>.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman、「イランのインターネット検閲：初見」、2013、<https://jhalderm.com/pub/papers/iran-foci13.pdf>」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
 - 失敗・落とし穴：
+  - 「Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
   - 「これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
@@ -8852,8 +8856,11 @@
   - 「（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「and structural biases to affect their work and」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
 - 実例：
+  - 「However, whilst international best practice guidelines have been absent until now, various OSINT initiatives pre-date the Protocol, and will continue to evolve under its tutelage. For example, news platform」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
+  - 「(often referred to as the ‘Rohingya genocide case’), where ‘satellite imagery’ has been used ‘」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
+  - 「’. The case is currently being tried before the International Court of Justice.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
+  - 「Social media footage was pivotal too in the the case of Mahmoud al-Werfalli, a Libyan warlord whose case is pending before the ICC. His arrest warrant was issued shortly after videos ‘」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
   - 「IRTFは、インターネット関連の研究開発活動の結果を公開しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「これらの結果は、展開に適さない可能性があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「5.2.3. Mapping Cases of Protocols, Implementations, and」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
@@ -8865,10 +8872,6 @@
   - 「信頼性：プロトコルがその機能を一貫して実行し、予期しない結果なしに機能することを保証します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「透明性：このコンテキストでは、ユーザー、プロトコル開発者、および実装者が行う選択、およびその結果に関するプロトコルの包括性に関連しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「結果の透明性は、ユーザー、プロトコル開発者、および実装者がプロトコルの選択によって発生する可能性のある意図しない結果の理解可能性など、プロトコルの影響の理解可能性に関連しています（たとえば、信頼性の欠如は、誠実さと負の外部性）」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「[Clark-etal]は、「結果のバリエーションについて設計する必要があると主張します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「その結果、結果は場所によって異なる可能性があり、乱闘は設計内で発生します（...）」[as]「剛体設計は破壊され、変動を許容する設計は圧力下で屈曲し、存続します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「質的インタビューの結果は、新しい概念を定量的談話分析にフィードバックするために再び使用されました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「データの収集と処理の民族誌的手法により、研究グループは、進行中の問題とプロトコルが人権に影響を与える事例研究を強調した「研究参加者の見解と行動の全体的な理解を提供する」ために必要なデータを取得することができました[Denzin]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
 
 ## リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）（real-time data vintage analysis first release versus latest vintage practice）
 - 文脈：改訂
@@ -15426,11 +15429,11 @@
 
 ## 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）（firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ23頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 実例：記載なし（読んだ23頁・検索12回）
 
 ## 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）（independent study accuracy of company industry classification and employee counts databases small firms coverage）
 - 文脈：探し先
@@ -16815,6 +16818,12 @@
 - 突き合わせ・推定：
   - 「, plus the New Year’s Day suicide bombing incident in Las Vegas, and also underestimated the number of controversial vehicles sold.)」（https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/）
 - 失敗・落とし穴：
+  - 「NICAR15: 10 tips to avoid data mistakes in the newsroom | Knight Lab」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
+  - 「A big mistake when dealing with data can ruin your day. Luckily there are simple ways to avoid big mistakes and maintain credibility with your colleagues and your audience.」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
+  - 「, a Wall Street Journal reporter, said he has a friend who randomizes the order of all the sentences in a story when he reviews them. This way, the friend doesn't fall into the trap of missing mistakes because they sound so familiar in the text. Errors are therefore more noticeable.」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
+  - 「This way they won't be biased towards the data. Before publishing, see if they can produce the same results.」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
+  - 「This could mean you'll need to share the files through Dropbox, or a similar platform. Inevitably, your colleagues will save the data to their computer. Avoid mistakes by avoiding multiple versions of the data, and make sure there's always an original file you can go back to.」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
+  - 「One of the biggest enemies to data reporting is speed. "The biggest mistakes I’ve made in my career have always been because of a short deadline, trying to do something quickly," Perry said. You simply have to slow it down to get it right.」（https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/）
   - 「Notorious mistakes that investigative reporters make with numbers include trying to calculate percentages by adding or subtracting from other percentage values. (A drop in successful prosecutions from 12% to 7%, for example, is」（https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/）
   - 「10 Common Mistakes in Data Journalism」（https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/）
   - 「Cohen compares this common newsroom mistake to “overcooking a vegetable medley,” and writes: “Sometimes, reporters take a bunch of percent changes, say, in a budget, and compute an average for the “average percent change.” This treats the 140% increase in a new, small department the same as the 2% increase for education.”」（https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/）

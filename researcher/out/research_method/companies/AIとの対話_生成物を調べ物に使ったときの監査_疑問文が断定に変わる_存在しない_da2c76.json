@@ -8,131 +8,137 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-10T23:06:50.336602+00:00",
+ "researched_at": "2026-12-01T22:15:10.568224+00:00",
  "evidence": {
-  "一次情報の探し方": [
+  "実例": [
    {
-    "quote": "For each claim, identify the most appropriate source for verification, such as an official record, original study, government database, company filing, or primary document.",
+    "quote": "For example, a study might report an",
     "url": "https://aofirs.org/articles/fact-checking-ai/",
     "pass": 3,
     "first_seen": "2026-11-10"
    },
    {
-    "quote": "単なる「分かりません」という回答ではなく、存在しない統計データや架空の文献、間違った固有名詞を、違和感のない自然な文章で提示してくる点が厄介なポイントです",
+    "quote": "海外では、AIが生成した架空の判例をそのまま裁判所に提出してしまった弁護士が懲戒処分を受けた事例や、航空会社のチャットボットが誤った割引案内をして企業側が責任を問われた事例も実際に起きています",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "たとえば「存在しない統計データ（事実型）」を、もっともらしい論理展開（構造型）で説明してくる、というように",
+    "quote": "と、実際に起きた国内外の事例",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "引用元のない統計データを、公的な数値であるかのように提示してしまう",
+    "quote": "3-1. 架空の判例を法廷に提出してしまった弁護士の事例",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIの回答を鵜呑みにせず、数値や事実については可能な限り一次情報（公式発表・契約書・元データ）に立ち返って確認することが、経営リスクを避けるうえで重要です",
+    "quote": "3-2. 航空会社のチャットボットが誤った案内をした事例",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この仕組みは「RAG（検索拡張生成）」と呼ばれ、NotebookLMのように渡した資料の中だけで回答するツールは、この考え方を採用しています",
+    "quote": "3-3. 業務でよくある「地味だが危険」なケース",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "日報生成・採用選考・問い合わせ対応など、実際の企業で動いている自動化の中身を紹介",
+    "quote": "6-0. 「モデルの優劣」より「渡す情報の質」が結果を左右する",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "日報・採用・問い合わせ対応・経費精算・議事録・データ集計・営業リスト等の定型業務を、AIに代行させる体制を経営者と一緒に作り込む",
+    "quote": "生成AIのハルシネーション（誤回答）とは何か、4つのパターンと実際の事例、経営リスク、現場でできる5つの対策、ツール別の傾向までをGENAIの実運用データとともに解説します",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "【2026年11月最新】試用期間の延長はできる？能力不足のときの要件・手続き・本採用拒否の注意点と、社労士事務所が顧問先の試用期間管理をAIで自動化する方法",
+    "quote": "海外の訴訟事例から、業務でありがちなケースまで",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "社会保険料・採用費・教育コストもかかりません",
+    "quote": "ことが発覚し、懲戒処分を受けるという事例が報じられました",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "e-Gov法令検索、発行元のPDF",
+    "quote": "大きな訴訟に発展するケースだけでなく、日常業務でも次のようなハルシネーションは頻繁に起こり得ます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "システム障害のように明確に止まるわけではなく、間違った情報が自然な形で業務プロセスに紛れ込んでいくため、発覚するのはずっと後になってから、というケースが少なくありません",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に、複数人が関わる業務フローでは「誰かが確認しているだろう」という思い込みが生まれやすく、結果として誰も原典を確認しないまま誤情報が社内の「常識」として定着してしまうことがあります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ハルシネーションに気づいた事例を、個人の中で終わらせず",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「こういう聞き方をしたら誤情報が出た」という事例が蓄積されていくほど、組織全体のAIリテラシーが高まっていきます",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "チャットツールに専用のチャンネルを作り、「AIの回答がおかしかった事例」を気軽に投稿できる文化を作るだけでも効果があります",
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索結果の上に出るAIの回答でも、提供する側が誤りを前提にしています",
     "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Webの記事、プレスリリース、採用ページ",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "御社の公開情報と業界の一次統計をもとに、本当の課題、選んだテーマの解決策、効果の試算の式、最初の30日までを",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDF・15ページ",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "質問文と、社内の資料や原典のPDF",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "段階2でAIに社内の資料や原典のPDFを渡して答えさせておくと、段階3で突き合わせる先が最初から手元にそろいます",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "社内の資料や原典のPDFを渡し、「この資料に書かれている範囲で答える」「書かれていなければ、書かれていないと答える」と範囲を決めると、作り話の入る余地は小さくなります",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "COMPANY PROFILE ／ PDF 全46ページ",
-    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その外側——最新の出来事、社内だけの情報、ニッチな統計——を聞かれると、近そうな情報から推測で埋めてしまいます",
+    "quote": "今回は、なぜこれが起きるのか（実はこれまでの記事が、全部その伏線でした）、なぜ消せないのか、そしてどう付き合えばいいのかを、国内外の事故事例と、確認時にそのまま使えるチェックリストもまじえて整理します",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "判例・法令・統計数値の引用、契約条件、顧客への公式回答——正解が1つで、間違いが外に出る／法的な力を持つ",
+    "quote": "上の図は、後で紹介する研修現場の実例をもとにしています",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "判例・統計・引用・金額は「原典と突き合わせるまでが完了」と決める",
+    "quote": "：検索やRAGを使っても、AIが検索結果を誤読してハルシネーションが残ることはあります",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "業務別ハルシネーション事例6選——「うちは関係ない」と思う前に",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "法務、カスタマーサポート、報道、調査報告、地域PR、出版と、すでにさまざまな業務で実害の出た事例があります",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -150,7 +156,49 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "採用・人材育成の実務経験を活かし、企業向け「AI活用研修」の講師を担当",
+    "quote": "事例から逆算した、AIを使った成果物を社外に出す前の確認項目です",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIに「このデータベースで探して」と頼んだ結果も、データベース側で検索し直す",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生成AI研修の会社が、AIに架空のパン屋にされる——笑い話のようですが、「本物と同じ自信度で、いくらでもそれらしい話を作れる」という、この記事の主張を体現した実例です",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そして、原典を1回開くだけで防げるという点も、事例6選と同じです",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以前は簡単に嘘を引き出せていたのが、最新モデルでは「その情報は確認できません」「実在するか分かりません」と、AIの側が先に音を上げるケースが増えています",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただしこれは、ユーザーが誤りを報告した会話など、誤りが起きやすい場面を集めて測った結果で、実際の利用時の誤り率そのものではありません（",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし測り方で結果は大きく変わり、文書の要約に限った第三者の比較（Vectara、2026年9月22日更新版）では、OpenAI・Anthropic・Googleの最新モデルでも6〜13%程度のハルシネーションが残り、新しいモデルが必ずしも低いわけではありません（いずれも2026年9月27日確認）",
+    "url": "https://panhouse.jp/insight/what-is-hallucination/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確認日は事例1〜5が2026年9月27日、事例6が10月15日です",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -708,135 +756,129 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "実例": [
+  "一次情報の探し方": [
    {
-    "quote": "For example, a study might report an",
+    "quote": "For each claim, identify the most appropriate source for verification, such as an official record, original study, government database, company filing, or primary document.",
     "url": "https://aofirs.org/articles/fact-checking-ai/",
     "pass": 3,
     "first_seen": "2026-11-10"
    },
    {
-    "quote": "海外では、AIが生成した架空の判例をそのまま裁判所に提出してしまった弁護士が懲戒処分を受けた事例や、航空会社のチャットボットが誤った割引案内をして企業側が責任を問われた事例も実際に起きています",
+    "quote": "単なる「分かりません」という回答ではなく、存在しない統計データや架空の文献、間違った固有名詞を、違和感のない自然な文章で提示してくる点が厄介なポイントです",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "と、実際に起きた国内外の事例",
+    "quote": "たとえば「存在しない統計データ（事実型）」を、もっともらしい論理展開（構造型）で説明してくる、というように",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "3-1. 架空の判例を法廷に提出してしまった弁護士の事例",
+    "quote": "引用元のない統計データを、公的な数値であるかのように提示してしまう",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "3-2. 航空会社のチャットボットが誤った案内をした事例",
+    "quote": "AIの回答を鵜呑みにせず、数値や事実については可能な限り一次情報（公式発表・契約書・元データ）に立ち返って確認することが、経営リスクを避けるうえで重要です",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "3-3. 業務でよくある「地味だが危険」なケース",
+    "quote": "この仕組みは「RAG（検索拡張生成）」と呼ばれ、NotebookLMのように渡した資料の中だけで回答するツールは、この考え方を採用しています",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "6-0. 「モデルの優劣」より「渡す情報の質」が結果を左右する",
+    "quote": "日報生成・採用選考・問い合わせ対応など、実際の企業で動いている自動化の中身を紹介",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "生成AIのハルシネーション（誤回答）とは何か、4つのパターンと実際の事例、経営リスク、現場でできる5つの対策、ツール別の傾向までをGENAIの実運用データとともに解説します",
+    "quote": "日報・採用・問い合わせ対応・経費精算・議事録・データ集計・営業リスト等の定型業務を、AIに代行させる体制を経営者と一緒に作り込む",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "海外の訴訟事例から、業務でありがちなケースまで",
+    "quote": "【2026年11月最新】試用期間の延長はできる？能力不足のときの要件・手続き・本採用拒否の注意点と、社労士事務所が顧問先の試用期間管理をAIで自動化する方法",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ことが発覚し、懲戒処分を受けるという事例が報じられました",
+    "quote": "社会保険料・採用費・教育コストもかかりません",
     "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "大きな訴訟に発展するケースだけでなく、日常業務でも次のようなハルシネーションは頻繁に起こり得ます",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "システム障害のように明確に止まるわけではなく、間違った情報が自然な形で業務プロセスに紛れ込んでいくため、発覚するのはずっと後になってから、というケースが少なくありません",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に、複数人が関わる業務フローでは「誰かが確認しているだろう」という思い込みが生まれやすく、結果として誰も原典を確認しないまま誤情報が社内の「常識」として定着してしまうことがあります",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ハルシネーションに気づいた事例を、個人の中で終わらせず",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「こういう聞き方をしたら誤情報が出た」という事例が蓄積されていくほど、組織全体のAIリテラシーが高まっていきます",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "チャットツールに専用のチャンネルを作り、「AIの回答がおかしかった事例」を気軽に投稿できる文化を作るだけでも効果があります",
-    "url": "https://genai-ai.co.jp/ai-kanri/blog/ai-hallucination-risk/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索結果の上に出るAIの回答でも、提供する側が誤りを前提にしています",
+    "quote": "e-Gov法令検索、発行元のPDF",
     "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "今回は、なぜこれが起きるのか（実はこれまでの記事が、全部その伏線でした）、なぜ消せないのか、そしてどう付き合えばいいのかを、国内外の事故事例と、確認時にそのまま使えるチェックリストもまじえて整理します",
+    "quote": "Webの記事、プレスリリース、採用ページ",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "御社の公開情報と業界の一次統計をもとに、本当の課題、選んだテーマの解決策、効果の試算の式、最初の30日までを",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDF・15ページ",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "質問文と、社内の資料や原典のPDF",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "段階2でAIに社内の資料や原典のPDFを渡して答えさせておくと、段階3で突き合わせる先が最初から手元にそろいます",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "社内の資料や原典のPDFを渡し、「この資料に書かれている範囲で答える」「書かれていなければ、書かれていないと答える」と範囲を決めると、作り話の入る余地は小さくなります",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "COMPANY PROFILE ／ PDF 全46ページ",
+    "url": "https://boostx-inc.com/blog/ai-hallucination-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その外側——最新の出来事、社内だけの情報、ニッチな統計——を聞かれると、近そうな情報から推測で埋めてしまいます",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "上の図は、後で紹介する研修現場の実例をもとにしています",
+    "quote": "判例・法令・統計数値の引用、契約条件、顧客への公式回答——正解が1つで、間違いが外に出る／法的な力を持つ",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "：検索やRAGを使っても、AIが検索結果を誤読してハルシネーションが残ることはあります",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "業務別ハルシネーション事例6選——「うちは関係ない」と思う前に",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "法務、カスタマーサポート、報道、調査報告、地域PR、出版と、すでにさまざまな業務で実害の出た事例があります",
+    "quote": "判例・統計・引用・金額は「原典と突き合わせるまでが完了」と決める",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -854,49 +896,7 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "事例から逆算した、AIを使った成果物を社外に出す前の確認項目です",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIに「このデータベースで探して」と頼んだ結果も、データベース側で検索し直す",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成AI研修の会社が、AIに架空のパン屋にされる——笑い話のようですが、「本物と同じ自信度で、いくらでもそれらしい話を作れる」という、この記事の主張を体現した実例です",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そして、原典を1回開くだけで防げるという点も、事例6選と同じです",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以前は簡単に嘘を引き出せていたのが、最新モデルでは「その情報は確認できません」「実在するか分かりません」と、AIの側が先に音を上げるケースが増えています",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただしこれは、ユーザーが誤りを報告した会話など、誤りが起きやすい場面を集めて測った結果で、実際の利用時の誤り率そのものではありません（",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし測り方で結果は大きく変わり、文書の要約に限った第三者の比較（Vectara、2026年9月22日更新版）では、OpenAI・Anthropic・Googleの最新モデルでも6〜13%程度のハルシネーションが残り、新しいモデルが必ずしも低いわけではありません（いずれも2026年9月27日確認）",
-    "url": "https://panhouse.jp/insight/what-is-hallucination/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "確認日は事例1〜5が2026年9月27日、事例6が10月15日です",
+    "quote": "採用・人材育成の実務経験を活かし、企業向け「AI活用研修」の講師を担当",
     "url": "https://panhouse.jp/insight/what-is-hallucination/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -907,49 +907,119 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/astarte_cpa/n/ned1f17cd7352",
+    "url": "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/domonjo01/n/nf217e248a6a6",
+    "url": "https://note.com/ishizakahiroshi/n/n2ff8db8a79e4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/aiyoroz/n/n34090547400b",
+    "url": "https://note.com/nayuhi_jp/n/nf43b32a02dc9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/domonjo01/n/n3c8623b7456d",
+    "url": "https://note.com/tshiraiwa/n/nc9aeb5d7914e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/audit_ai/n/n93bf08e1ea1d",
+    "url": "https://note.com/domonjo01/n/n4af5e6094d1c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/teritamadozo/n/n0388bdbad599",
+    "url": "https://note.com/tsunobuchi/n/n9bb2512ea810",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202609/64-07.html",
+    "url": "https://note.com/kazushinakamura/n/n0415c71f886c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hirotsuchida/n/n3146409747ff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masuda441/n/n2cbb9c2d8626",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coplus-one.jp/ai-joho-shushu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ushikun_desu/n/n1f1267060ce6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/use_the_internet_wisely/special/generativeai/data/file01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://zeimee.com/column/10003",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/seisaku/r06_02/pdf/94089701_05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ntt.com/bizon/fact-check.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/ai-usecase/genai-usage-log-review/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://iaudit.jp/column/ai-governance-audit/",
+    "url": "https://www.tlsc.osaka-u.ac.jp/project/generative_ai/important_point.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.itscom.co.jp/forbiz/column/office-environment/19156/",
+    "url": "https://boostx-inc.com/blog/generative-ai-input-ng-checklist/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.marubeni-idigio.com/insight-hub/information-leakage-caused-by-generative-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsa.go.jp/frtc/seika/discussion/2025/DP2025-3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.city.nanyo.yamagata.jp/dxchosei/5793",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/002_260331_shiryou2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pages.awscloud.com/rs/112-TZM-766/images/AWS%20%E2%BD%A3%E6%88%90AI%20%E4%BA%8B%E4%BE%8B%E9%9B%86.pdf?version=7",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
@@ -957,67 +1027,32 @@
     "method": "http"
    },
    {
-    "url": "https://iaudit.jp/themes/ai/",
+    "url": "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-months-nobody-noticed-this-is-what-happens-wh/3894907220810161/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/seeing-real-value-ai-depends-being-able-to-verify-its-outputs",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ai-feed.jp/guide/ai-audit-checklist",
+    "url": "https://internalauditor.theiia.org/en/voices/2026/august/ai-output-responsible-use/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jcc-ltd.com/column/column_2465/",
+    "url": "https://medium.com/@deolesopan/how-to-audit-gen-ai-output-a-5-minute-accuracy-bias-safety-checklist-4de36bab4473",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://openmined.org/blog/ai-audit-part-1/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.lrm.jp/security_magazine/ai-audit-and-governance/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://business.ntt-east.co.jp/column/bizdrive/prompt-audit-ai-risk.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ey.com/ja_jp/services/forensic-integrity-services/gen-ai-audit-log-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kpmg.com/jp/ja/services/audit/digital-audit/aiassurance/auditresponsestoai.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pertamapartners.com/insights/chatgpt-output-evaluation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://chata.ai/resources/blog/how-to-audit-ai-generated-reports-for-accuracy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.alphabold.com/ai-output-validation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://libguides.lib.umt.edu/ai/evaluation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://discoverai.tools/articles/how-to-verify-ai-generated-work-errors-misinformation-2026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
+    "url": "https://manuelgarcia.info/guides/research/guide/ai-fabricated-research-data-detection",
     "status": "ok",
     "method": "http"
    }
@@ -1027,287 +1062,243 @@
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） site:note.com",
    "results": [
-    "https://note.com/astarte_cpa/n/ned1f17cd7352",
-    "https://note.com/domonjo01/n/nf217e248a6a6",
-    "https://note.com/aiyoroz/n/n34090547400b",
-    "https://note.com/domonjo01/n/n3c8623b7456d",
-    "https://note.com/audit_ai/n/n93bf08e1ea1d",
-    "https://note.com/teritamadozo/n/n0388bdbad599",
-    "https://note.com/audit_ai/n/ne28e6e85b3d9"
+    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "https://note.com/ishizakahiroshi/n/n2ff8db8a79e4",
+    "https://note.com/nayuhi_jp/n/nf43b32a02dc9",
+    "https://note.com/tshiraiwa/n/nc9aeb5d7914e",
+    "https://note.com/domonjo01/n/n4af5e6094d1c",
+    "https://note.com/tsunobuchi/n/n9bb2512ea810",
+    "https://note.com/hirotsuchida/n/n7b59eff1fa97",
+    "https://note.com/hirotsuchida/n/n2d58413173f0",
+    "https://note.com/lisalisaann/n/n7eb79c05c8e4",
+    "https://note.com/ai_sns_katsuyo/n/n7faa5900c032"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） note",
    "results": [
-    "https://note.com/astarte_cpa/n/ned1f17cd7352",
-    "https://note.com/aiyoroz/n/n34090547400b",
-    "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202609/64-07.html",
-    "https://iaudit.jp/column/ai-governance-audit/",
-    "https://www.itscom.co.jp/forbiz/column/office-environment/19156/",
-    "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
-    "https://iaudit.jp/themes/ai/"
+    "https://note.com/kazushinakamura/n/n0415c71f886c",
+    "https://note.com/hirotsuchida/n/n3146409747ff",
+    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "https://note.com/ishizakahiroshi/n/n2ff8db8a79e4",
+    "https://www.youtube.com/watch?v=dkEHf9M2mMk",
+    "https://note.com/masuda441/n/n2cbb9c2d8626",
+    "https://coplus-one.jp/ai-joho-shushu/",
+    "https://note.com/ushikun_desu/n/n1f1267060ce6",
+    "https://www.soumu.go.jp/use_the_internet_wisely/special/generativeai/data/file01.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） やり方",
    "results": [
-    "https://ai-feed.jp/guide/ai-audit-checklist",
-    "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202609/64-07.html",
-    "https://www.jcc-ltd.com/column/column_2465/",
-    "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
+    "https://zeimee.com/column/10003",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/seisaku/r06_02/pdf/94089701_05.pdf",
+    "https://www.ntt.com/bizon/fact-check.html",
+    "https://coplus-one.jp/ai-joho-shushu/",
+    "https://debono.co.jp/media/ai-usecase/genai-usage-log-review/",
+    "https://www.tlsc.osaka-u.ac.jp/project/generative_ai/important_point.html",
+    "https://boostx-inc.com/blog/generative-ai-input-ng-checklist/",
     "https://www.itscom.co.jp/forbiz/column/office-environment/19156/",
     "https://www.lrm.jp/security_magazine/ai-audit-and-governance/",
     "https://business.ntt-east.co.jp/column/bizdrive/prompt-audit-ai-risk.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） 事例",
    "results": [
+    "https://www.marubeni-idigio.com/insight-hub/information-leakage-caused-by-generative-ai/",
+    "https://zeimee.com/column/10003",
+    "https://www.fsa.go.jp/frtc/seika/discussion/2025/DP2025-3.pdf",
+    "http://www.city.nanyo.yamagata.jp/dxchosei/5793",
+    "https://www.ntt.com/bizon/fact-check.html",
+    "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/002_260331_shiryou2.pdf",
+    "https://pages.awscloud.com/rs/112-TZM-766/images/AWS%20%E2%BD%A3%E6%88%90AI%20%E4%BA%8B%E4%BE%8B%E9%9B%86.pdf?version=7",
     "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
-    "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202609/64-07.html",
-    "https://www.ey.com/ja_jp/services/forensic-integrity-services/gen-ai-audit-log-analysis",
-    "https://www.lrm.jp/security_magazine/ai-audit-and-governance/",
-    "https://kpmg.com/jp/ja/services/audit/digital-audit/aiassurance/auditresponsestoai.html",
-    "https://iaudit.jp/themes/ai/",
-    "https://business.ntt-east.co.jp/column/bizdrive/prompt-audit-ai-risk.html"
+    "https://www.city.toda.saitama.jp/uploaded/attachment/62856.pdf",
+    "https://www.lrm.jp/security_magazine/ai-audit-and-governance/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "auditing AI chat output fabricated statistics verification",
    "results": [
-    "https://www.pertamapartners.com/insights/chatgpt-output-evaluation",
-    "https://chata.ai/resources/blog/how-to-audit-ai-generated-reports-for-accuracy",
-    "https://www.alphabold.com/ai-output-validation/",
-    "https://libguides.lib.umt.edu/ai/evaluation",
-    "https://discoverai.tools/articles/how-to-verify-ai-generated-work-errors-misinformation-2026",
-    "https://aofirs.org/articles/fact-checking-ai/",
-    "https://aisally.substack.com/p/fact-check-ai-generated-content"
+    "https://www.facebook.com/jhunter101/posts/an-ai-made-up-analytics-data-for-3-months-nobody-noticed-this-is-what-happens-wh/3894907220810161/",
+    "https://mitsloan.mit.edu/ideas-made-to-matter/seeing-real-value-ai-depends-being-able-to-verify-its-outputs",
+    "https://internalauditor.theiia.org/en/voices/2026/august/ai-output-responsible-use/",
+    "https://medium.com/@deolesopan/how-to-audit-gen-ai-output-a-5-minute-accuracy-bias-safety-checklist-4de36bab4473",
+    "https://openmined.org/blog/ai-audit-part-1/",
+    "https://manuelgarcia.info/guides/research/guide/ai-fabricated-research-data-detection",
+    "https://internalaudit360.com/ai-hallucinations-when-your-models-starts-making-things-up/",
+    "https://arxiv.org/html/2611.13042v1",
+    "https://www.articulate.com/blog/how-to-fact-check-ai-content-like-a-pro/",
+    "https://chata.ai/resources/blog/how-to-audit-ai-generated-reports-for-accuracy"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）",
    "results": [
-    "https://note.com/astarte_cpa/n/ned1f17cd7352",
-    "https://note.com/domonjo01/n/nf217e248a6a6",
-    "https://note.com/aiyoroz/n/n34090547400b",
-    "https://note.com/domonjo01/n/n3c8623b7456d",
-    "https://note.com/audit_ai/n/n93bf08e1ea1d",
-    "https://note.com/teritamadozo/n/n0388bdbad599",
-    "https://note.com/audit_ai/n/ne28e6e85b3d9"
+    "https://note.com/tshiraiwa/n/nc9aeb5d7914e",
+    "https://note.com/hirotsuchida/n/n2d58413173f0",
+    "https://note.com/tsunobuchi/n/n9bb2512ea810",
+    "https://note.com/lisalisaann/n/n7eb79c05c8e4",
+    "https://note.com/tasty_yak6599/n/n306f301e514c",
+    "https://note.com/tasty_yak6599/n/nc1d4f580ba77",
+    "https://note.com/tasty_dunlin998/n/n55ad1429793c",
+    "https://note.com/s14hattyann/n/n311e967b1d28",
+    "https://note.com/hirotsuchida/n/n364531e10884",
+    "https://note.com/hirotsuchida/n/n7b59eff1fa97"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）",
    "results": [
-    "https://x.com/jasba0517/status/2107333265241817206",
-    "https://x.com/TakashiSasaki95/status/2107474142824181837",
-    "https://x.com/jasba0517/status/2107375169631408483",
-    "https://x.com/keirijouhou/status/2117046743724679251",
-    "https://x.com/jasba0517/status/2109818665910849725",
-    "https://x.com/ai_joshisu",
-    "https://x.com/deloitte_jp/status/1892405313053069381"
+    "https://x.com/AI_RESKILL/article/2099493255289463047",
+    "https://x.com/ai_ai_ailover/status/2076515159581794584",
+    "https://x.com/MakeAI_CEO/article/2087343694538264720",
+    "https://x.com/jasba0517",
+    "https://x.com/MakeAI_CEO/article/2080166594915742012",
+    "https://x.com/fujikawa/status/2121367499321332044",
+    "https://x.com/KagawaTomo/status/2125764019227423137",
+    "https://x.com/KagawaTomo/status/2122830324489142716",
+    "https://x.com/sato_shi/status/2020917332235976831",
+    "https://x.com/ymurakamieng"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）",
    "results": [
-    "https://www.linkedin.com/pulse/aiを内部監査対象とする方法-千尋-柴田-dk4zc/",
-    "https://jp.linkedin.com/pulse/practical-guide-auditing-generative-ai-systems-public-troy-macfarlane-wsnje?tl=ja",
-    "https://jp.linkedin.com/pulse/overview-auditing-generative-ai-methodology-risk-best-srivastava-bj3rc?tl=ja",
-    "https://www.linkedin.com/posts/pwc-japan-グループ_pwc内部監査における生成aiの活用事例未来像2023年10月開催セミナー-activity-7255050396904169472-Ctmc",
-    "https://jp.linkedin.com/pulse/generative-ai-internal-audit-key-use-cases-stronger-compliance-5wdpc?tl=ja",
-    "https://jp.linkedin.com/pulse/my-take-auditing-generative-ai-tools-organizations-jai-sisodia-ndelc?tl=ja",
-    "https://jp.linkedin.com/posts/akira-mizusaki-317b3613_過去数か月生成aiを徹底活用してどこまで生成aiを監査に活用できるかやってみた-activity-7450711486827728896-mGu_"
+    "https://jp.linkedin.com/pulse/routine-ai-use-weakening-crisis-communicators-philippe-borremans-zjdte?tl=ja",
+    "https://jp.linkedin.com/pulse/ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AEkpi%E5%8F%96%E7%B7%A0%E5%BD%B9%E4%BC%9A%E3%81%AB%E3%81%AF%E4%BD%95%E3%82%92%E5%87%BA%E3%81%9B%E3%81%B0%E3%81%84%E3%81%84%E3%81%AE%E3%81%8B-%E5%8D%83%E5%B0%8B-%E6%9F%B4%E7%94%B0-bodbc",
+    "https://jp.linkedin.com/pulse/why-generative-ai-features-dont-fit-traditional-sdlc-stephen-higgins-grkye?tl=ja",
+    "https://jp.linkedin.com/in/ryota-takeya",
+    "https://jp.linkedin.com/pulse/microsoft-google-prepare-dueling-generative-ai-debuts-venturebeat?tl=ja",
+    "https://www.linkedin.com/posts/shusaku-harada-aa183a279_aix%E6%8E%A8%E9%80%B2%E3%82%92%E6%8B%85%E3%81%86%E5%86%85%E8%A3%BD%E5%8C%96%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%B5%84%E7%B9%94global-tech-center%E3%81%AE-activity-7512704391439912962-uxl2",
+    "https://jp.linkedin.com/pulse/leading-through-ai-shift-asqs-ceo-sid-bhatnagar-the-fda-group-gwjqc?tl=ja",
+    "https://jp.linkedin.com/pulse/ai-media-works-best-you-think-flywheel-debra-aho-williamson-vzaac?tl=ja",
+    "https://jp.linkedin.com/posts/masaya-mori-26661178_ai%E3%82%92%E4%BD%BF%E3%81%86%E3%81%93%E3%81%A8%E3%81%A7%E4%BA%BA%E9%96%93%E5%81%B4%E3%81%AE%E8%AA%8D%E7%9F%A5%E7%9A%84%E5%8A%AA%E5%8A%9B%E3%81%8C%E4%BD%8E%E4%B8%8B%E3%81%99%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E3%81%8C%E6%98%A8%E5%B9%B4%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-activity-7415318068597301248-Mdgl",
+    "https://jp.linkedin.com/in/jinkk"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）",
    "results": [
-    "https://www.facebook.com/EYJapanOfficial/posts/cfo内部監査が押さえるべきaiガバナンスhttpsowlyk3ls50ymf8vai活用が企業価値に直結する時代においてaiガバナンスは経営全体で取り組むべき/1457173659753950/",
-    "https://www.facebook.com/EYJapanOfficial/posts/新着記事監査業務におけるaiへの対応と活用事例情報センサー2025年2月-デジタルイノベーションhttpsgoeycom4igu3ngaiを活用した監査保証業務/1151982433606409/",
-    "https://www.facebook.com/Deloitte.Japan/posts/有限責任監査法人トーマツは監査プラットフォームomniaにaiエージェントによる監査調書レビュー機能を搭載し会計士ら約5000人が利用予定ですaiエージェントが/1244982537649305/",
-    "https://www.facebook.com/Deloitte.Japan/posts/東京大学未来ビジョン研究センター技術ガバナンス研究ユニット-ai監査研究会にデロイト-トーマツ-グループのプロフェッショナルが参画していますこの度人工知能aiを/756163606531203/",
-    "https://www.facebook.com/PwCJapan/posts/動画公開内部監査における生成aiの活用事例未来像2023年10月に開催したセミナーのアーカイブ動画をyoutubeで公開しました本動画では生成aiの活用事例プロ/956226983200312/",
-    "https://www.facebook.com/PwCJapan/posts/内部監査におけるai活用のポイントai技術を導入することで内部監査のルーティン業務を自動化高度化することが可能です本稿では特定業務におけるai活用の事例や部門全/1291945372961803/",
-    "https://www.facebook.com/KPMG.JP/posts/ニュースリリース有限責任-あずさ監査法人はsakana-ai-株式会社と監査に関する共同研究契約を締結しました本契約に基づく研究の第一弾の成果としてcoffee/1441526584661201/"
+    "https://www.facebook.com/photo.php?fbid=10162971790761114&set=a.77910486113&type=3",
+    "https://www.facebook.com/groups/903670287751336/posts/1573935034058188/",
+    "https://www.facebook.com/KPMG.JP/videos/%E8%96%AC%E5%B1%80ai%E6%B4%BB%E7%94%A8%E3%81%AE%E4%B8%BB%E5%BD%B9%E3%81%AFai%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93-ai%E3%81%AB%E3%82%88%E3%82%8B%E6%94%AF%E6%8F%B4%E3%82%92%E6%82%A3%E8%80%85%E3%81%B8%E3%81%AE%E4%BE%A1%E5%80%A4%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8B%E3%81%AE%E3%81%AF%E8%96%AC%E5%89%A4%E5%B8%AB%E3%81%AE%E7%A2%BA%E8%AA%8D%E8%A3%9C%E6%AD%A3%E5%88%A4%E6%96%AD%E3%81%A7%E3%81%99%E3%81%9D%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AFai%E3%81%AB%E4%BB%BB%E3%81%9B%E3%82%8B%E6%A5%AD%E5%8B%99%E3%82%84%E6%83%85%E5%A0%B1%E3%81%AE%E5%8F%96%E6%89%B1%E3%81%84%E7%8F%BE%E5%A0%B4%E8%96%AC%E5%89%A4%E5%B8%AB%E7%AE%A1%E7%90%86/1010393812137910/",
+    "https://www.facebook.com/groups/246871105516097/posts/3191892837680561/",
+    "https://www.facebook.com/kidera.yoshi/",
+    "https://www.facebook.com/knnkanda/posts/%E5%AD%90%E4%BE%9B%E3%81%A8%E4%B8%80%E7%B7%92%E3%81%AB-%E3%83%A9%E3%83%86%E3%82%A2%E3%83%BC%E3%83%88-%E6%8F%8F%E3%81%84%E3%81%9F%E5%BE%8C%E3%81%AB%E9%A3%B2%E3%81%BF%E3%81%9F%E3%81%8C%E3%82%8B%E3%81%AE%E3%81%A7%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%83%9F%E3%83%AB%E3%82%AF%E9%A3%B2%E3%81%BE%E3%81%9B%E3%81%A6%E3%81%BE%E3%81%99-_/10160410988566114/",
+    "https://www.facebook.com/groups/713390697225371/",
+    "https://www.facebook.com/pages/It%E3%83%97%E3%83%AD%E3%83%9E%E3%83%83%E3%83%81%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0/987854894580882/",
+    "https://www.facebook.com/groups/276362369397854/posts/2649130072121060/",
+    "https://www.facebook.com/masayuki.horii/posts/%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AE%E3%82%A2%E3%83%97%E3%83%AA%EF%B8%8Fmuse%E5%87%84%E3%81%84%E7%A7%81%E3%81%AE%E4%BD%93%E9%A8%93%E3%81%AE%E7%99%BA%E4%BF%A1%E3%81%A7%E3%81%99%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%B3%E3%83%B3%E4%BB%B2%E9%96%93h%E3%81%95%E3%82%93%E3%81%8B%E3%82%89%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%9F%E6%96%99%E7%90%86%E3%82%AC%E3%82%B8%E3%83%83%E3%83%88%E6%9C%AC%E5%BD%93%E3%81%AB%E8%B6%85%E6%9C%89%E9%9B%A3%E3%81%84%E7%B0%A1%E6%98%93%E8%AA%BF%E7%90%86%E5%99%A8%E5%85%B7%E3%83%AC%E3%82%B3%E3%83%AB%E3%83%88%E3%81%9D%E3%82%8C%E3%82%89%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%AE%E3%83%AC%E3%82%B7%E3%83%94%E3%82%92%E9%81%B8%E6%8A%9E%E3%81%A7%E3%81%8D%E3%82%8Bh/29617832621182419/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） note 社長",
    "results": [
-    "https://note.com/astarte_cpa/n/ned1f17cd7352",
-    "https://note.com/aiyoroz/n/n34090547400b",
-    "https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202609/64-07.html",
-    "https://iaudit.jp/themes/ai/",
-    "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
-    "https://jicpa.or.jp/cpainfo/journal_202512.pdf",
-    "https://alion.jp/posts/generative-ai-audit-governance-guide/"
+    "https://note.com/hirotsuchida/n/nef81553817ee",
+    "https://note.com/ushikun_desu/n/n1f1267060ce6",
+    "https://note.com/hirotsuchida/n/n3146409747ff",
+    "https://note.com/ishizakahiroshi/n/n2ff8db8a79e4",
+    "https://note.com/audit_ai/n/nc1cc99f0c6a1",
+    "https://note.com/hirotsuchida/n/n7b59eff1fa97",
+    "https://note.jp/n/n124518ae1ed9",
+    "https://www.yoshidumi.co.jp/collaboration-lab/gemini-notebook-audit-log",
+    "https://note.com/aatoku/n/nad6a278e329a",
+    "https://note.com/astarte_cpa/n/ned1f17cd7352"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ） X 投稿",
    "results": [
-    "https://www.ey.com/ja_jp/insights/digital/info-sensor-2025-02-07-digital-and-innovation",
+    "https://biz.moneyforward.com/ai/basic/2595/",
+    "https://www.chem-station.com/blog/2026/07/review.html",
+    "https://www.youtube.com/watch?v=C1GqClKoCqY",
+    "https://x.com/ctgptlb",
+    "https://ledge.ai/articles/arxiv_genai_author_responsibility",
+    "https://plagly.ai/ja/social-media-ai-detector",
+    "https://tofu.misosil.com/articles/x-ai-transparency-labels-test-2026/",
+    "https://note.com/yo4shi80/n/nbd9c06dc4775",
     "https://business.ntt-east.co.jp/column/bizdrive/prompt-audit-ai-risk.html",
-    "https://www.itscom.co.jp/forbiz/column/office-environment/19156/",
-    "https://qiita.com/YushiYamamoto/items/1fb0c70803574f60fc5e",
-    "https://kpmg.com/jp/ja/insights/2026/09/genai-internal-audit.html",
-    "https://www.jcc-ltd.com/column/column_2465/",
-    "https://jicpa.or.jp/specialized_field/20240813dfu.html"
+    "https://www.itscom.co.jp/forbiz/column/office-environment/19156/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "auditing AI chat output fabricated statistics verification site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/how-verify-ai-outputs-simple-auditable-process-guy-alvarez-ljaif",
-    "https://www.linkedin.com/pulse/combating-ai-hallucinations-verification-strategies-consider-donovan-ovpse",
-    "https://www.linkedin.com/pulse/how-do-you-audit-any-ai-output-60-seconds-dc-fawcett-spgwe",
     "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-fact-check-ai-outputs/",
-    "https://www.linkedin.com/pulse/your-ai-cite-statistics-dont-exist-heres-how-check-evidence-johnmar-0bbqc",
-    "https://www.linkedin.com/pulse/understanding-addressing-inaccurate-misleading-outputs-death-zyure",
-    "https://www.linkedin.com/pulse/fabrication-problem-why-ai-invents-facts-how-catch-part-preksha-shah-thohc"
+    "https://www.linkedin.com/posts/deepak-lalit_ai-mistakes-that-will-make-every-accountant-activity-7485038946146570240-HNla",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-chatbot-usage-insights/chatgpt-accuracy-for-business-research/",
+    "https://www.linkedin.com/news/story/ey-pulls-report-that-contained-ai-hallucinations-7275132/",
+    "https://www.linkedin.com/posts/saidot_heres-what-happened-in-troms%C3%B8-in-2025-activity-7394298694302343168-Z6vT",
+    "https://uk.linkedin.com/company/obiracompliance",
+    "https://lu.linkedin.com/company/enidia-ai",
+    "https://www.linkedin.com/pulse/systems-chatbots-11-prompt-stack-we-use-turn-ai-chat-nick-vasilikaris-z8jqf",
+    "https://www.linkedin.com/news/story/deloitte-admits-to-ai-errors-6670268/",
+    "https://uk.linkedin.com/in/jennycwchim"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   }
  ],
  "missing": {},
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "For each claim, identify the most appropriate source for verification, such as an official record, original study, government database, company filing, or primary document.",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "AI can miscalculate percentages or confuse estimates with observed figures.",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Locate the original data, identify the values and period being measured, independently check the calculation, and determine whether the figure is an actual measurement, estimate, forecast, or projection.",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Common AI Fact-Checking Mistakes",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "How to Fact-Check AI-Generated Answers in 2026",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to Fact-Check an AI Answer",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to Document an AI Fact-Check",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to Classify AI Claims After Fact-Checking",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The first step is to stop treating the AI response as one piece of information.",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The existing AOFIRS article identifies lateral reading as a core method for checking AI-generated claims.",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Generative AI SEO in 2026: How to Optimize for AI Search, AEO and GEO",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to Find Work as an Independent Online Research Specialist in 2026",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "For example, a study might report an",
-    "url": "https://aofirs.org/articles/fact-checking-ai/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ]
- },
- "runs": 12,
+ "new_this_run": {},
+ "runs": 13,
  "first_researched_at": "2026-11-06T17:13:37.218618+00:00"
 }

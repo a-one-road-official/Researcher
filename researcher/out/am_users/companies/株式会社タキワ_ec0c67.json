@@ -1,0 +1,430 @@
+{
+ "name": "株式会社タキワ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T22:25:28.242831+00:00",
+ "official_url": "http://k-takiwa.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒390-1401 長野県松本市波田1291-7 TEL：0263-92-3177 FAX：0263-92-5019",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "務台　秀明",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "22名",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "トピーファスナー工業株式会社 本多通信工業株式会社 タイコエレクトロ二クスジャパン合同会社 上松電子株式会社 株式会社デンソーエアクール 株式会社デンソーエアシステムズ",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "プレス製品加工、金型など過去に製造した製品をご覧いただけます",
+    "url": "https://k-takiwa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1．当社は顧客第一と考え、ものづくりを通じて環境に配慮し顧客に信頼される「品質」及び「要求を満足する」製品の提供に、全員で取り組む",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品から、家電部品・パソコン等のコネクターまで幅広い製品を手掛けております",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の一番力を入れている加工は、絞り製品加工です",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   },
+   {
+    "quote": "サーボプレスを３台所有、サーボモーション+ダイクッションの組み合わせにより、難易度の高い深絞り製品など新たな技術の開発に日々取り組んでおります",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   },
+   {
+    "quote": "業界４５年で培った確かな技術と、国際規格ISO9001:2015およびISO14001:2015認証取得により確かで環境にも配慮した高品質の製品をタイムリーにお客様へお届けし、ご要望に即時対応いたします",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   },
+   {
+    "quote": "画像をクリックすると詳しい製品情報をご覧いただけます",
+    "url": "https://k-takiwa.com/lightbox/seihin.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "緻密な設計に基づき、最適な金型を製作しております",
+    "url": "https://k-takiwa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス製品加工、金型など過去に製造した製品をご覧いただけます",
+    "url": "https://k-takiwa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社タキワはプレス加工・金型製作にあたり、環境問題が全人類の最重要課題であるとの認識を持ち、環境負荷への継続的低減に努め、社会貢献できる企業活動を推進する",
+    "url": "https://k-takiwa.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品から、家電部品・パソコン等のコネクターまで幅広い製品を手掛けております",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   },
+   {
+    "quote": "長野自動車道松本IC出口から国道158号線を上高地方面へ",
+    "url": "https://k-takiwa.com/access.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ、ステンレス、銅、鉄など材質問わず対応します",
+    "url": "https://k-takiwa.com/ples.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://k-takiwa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/ples.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/lightbox/seihin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/setubi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-takiwa.com/lightbox/company.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://k-takiwa.com/lightbox/access.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://k-takiwa.com/images/cp_title.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/ples_title.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/ples_h3_01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/ples_h3_02.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/seihin.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/h3_01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-takiwa.com/images/h3_04.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.jw.org/en/library/music-songs/sing-out-joyfully/13-christ-our-model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jw.org/en/library/magazines/w20150615/jesus-christ-power-of-god/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bibleinfo.com/en/questions/who-changed-the-sabbath",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://courtesytucson.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://courtesytucson.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://courtesytucson.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タキワ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.jw.org/en/library/music-songs/sing-out-joyfully/13-christ-our-model/",
+    "https://www.jw.org/en/library/magazines/w20150615/jesus-christ-power-of-god/",
+    "https://www.bibleinfo.com/en/questions/who-changed-the-sabbath",
+    "https://www.bibleinfo.com/en/topics/true-israel-god",
+    "https://www.jw.org/en/library/magazines/watchtower-no1-2020-jan-feb/truth-about-god-and-christ/",
+    "https://www.jw.org/en/library/magazines/wp20120401/Is-Jesus-God/",
+    "https://www.jw.org/en/library/magazines/wp20090201/Is-Jesus-Almighty-God/",
+    "https://www.jw.org/en/library/videos/jesus-lord-christ/movie-part-1/",
+    "https://www.jw.org/en/library/magazines/wp20131201/about-the-return-of-christ/",
+    "https://www.jw.org/en/bible-teachings/questions/earth-destroyed/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "タキワ 会社概要 事業内容",
+   "results": [
+    "https://www.watsonchevrolet.com/",
+    "https://www.watsonchevrolet.com/siteMap",
+    "https://www.watsonchevrolet.com/service-parts-specials.html?promo=2010springevent_form",
+    "https://www.watsonchevrolet.com/2025-chevrolet-silverado-hd",
+    "https://www.watsonchevrolet.com/2025-chevrolet-equinox",
+    "https://www.watsonchevrolet.com/used-Tucson-2010-Chevrolet-Camaro-2SS-2G1FK1EJ5A9221749",
+    "https://www.watsonchevrolet.com/2024-chevrolet-trailblazer",
+    "https://www.watsonchevrolet.com/new-Tucson-2026-Chevrolet-Trailblazer-LS-KL79MMSL8TB271436",
+    "https://www.watsonchevrolet.com/new-Tucson-2026-Chevrolet-Equinox-LT-3GNAXHEG0TL527636",
+    "https://watsonchevrolet.com/used-Tucson-2017-Chevrolet-Volt-LT-1G1RC6S53HU123329"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "タキワ お問い合わせ メール",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/ ->",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com タキワ",
+   "results": [
+    "https://mathcracker.com/linear-equation-slope-intercept-form-calculator",
+    "https://www.mathwarehouse.com/algebra/linear_equation/standard-form-to-slope-intercept-form.php",
+    "https://brainly.com/question/26582566",
+    "https://www.symbolab.com/solver/slope-intercept-form-calculator",
+    "https://www.gauthmath.com/solution/1987987207629572/Put-the-following-equation-of-a-line-into-siope-intercept-form-simplifying-all-f",
+    "https://www.pearson.com/channels/calculators/slope-slope-intercept-calculator",
+    "https://www.omnicalculator.com/math/slope-intercept-form",
+    "https://www.mathwarehouse.com/algebra/linear_equation/slope-intercept-form.php",
+    "https://brainly.com/question/60242494",
+    "https://www.mathway.com/examples/pre-algebra/linear-equations-and-inequalities/rewriting-in-slope-intercept-form?id=33"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com タキワ",
+   "results": [
+    "https://www.reddit.com/r/army/comments/11a614k/command_sponsorship_and_ippsa/",
+    "https://www.reddit.com/r/army/comments/1254apt/resolving_domain_name_system_dns_issues_for_ippsa/",
+    "https://www.reddit.com/r/army/comments/13xk091/ippsa_pay_inquiry/",
+    "https://www.reddit.com/r/army/comments/11rcjhj/how_is_ippsa_so_trash/",
+    "https://www.reddit.com/r/army/comments/136ytq2/dd93_wont_generate_on_ippsa/",
+    "https://www.reddit.com/r/army/comments/16dhjfr/promotion_status_on_ippsa/",
+    "https://www.reddit.com/r/army/comments/1ctibbp/automatic_promotion_through_ippsa/",
+    "https://www.reddit.com/r/army/comments/127jfkv/ippsa_soldier_talent_profile_is_not_showing/",
+    "https://www.reddit.com/r/army/comments/112ygds/ippsa_and_orders/",
+    "https://www.reddit.com/r/army/comments/12xoxde/ippsa_question_tdy_en_route_absence/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com タキワ",
+   "results": [
+    "https://www.tangomangonewton.com/single-project",
+    "https://www.tangomangonewton.com/about-3",
+    "https://www.tangomangonewton.com/entertainment",
+    "https://www.tangomangonewton.com/catering",
+    "https://www.tangomangonewton.com/",
+    "https://www.tangomangonewton.com/menu?menu=menu",
+    "https://www.tangomangonewton.com/hours",
+    "https://www.tangomangonewton.com/menu/tango-mango-menu-cash-prices.pdf",
+    "https://www.tangomangonewton.com/gallery",
+    "https://www.tangomangonewton.com/menu"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com タキワ",
+   "results": [
+    "https://snuggymom.com/what-does-the-placenta-taste-like/",
+    "https://lifesuccessjournal.com/what-does-a-placenta-taste-like/",
+    "https://lifesuccessjournal.com/what-does-placenta-taste-like/",
+    "https://www.chefsresource.com/what-does-placenta-taste-like/",
+    "https://www.cosmopolitan.com/lifestyle/a8465402/american-afterbirth-placenta-movie-eddie-lin/",
+    "https://www.chefsresource.com/faq/what-does-placenta-taste-like/",
+    "https://en.wikibooks.org/wiki/Cookbook:Placenta",
+    "https://blogchef.net/what-does-placenta-taste-like/",
+    "https://www.coalitionbrewing.com/what-meat-does-placenta-taste-like/",
+    "https://snuggymom.com/what-does-a-placenta-look-like/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "タキワ note 社長",
+   "results": [
+    "https://www.drugs.com/drug-interactions/alli-with-bupropion-1756-2541-440-0.html",
+    "https://www.drugs.com/drug-interactions/bupropion.html",
+    "https://www.ehealthme.com/drug-interaction/tongkat-ali/wellbutrin-sr/",
+    "https://hellopharmacist.com/drug-supplement-interactions/drug-herbal/eurycoma-longifolia-with-bupropion-naltrexone",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12281246/",
+    "https://www.reddit.com/r/NootropicsDepot/comments/11h8uf9/tongkat_ali_and_buproprion_xl_150mg_interaction/",
+    "https://www.doctronic.ai/blog/what-to-avoid-when-taking-bupropion/",
+    "https://www.goodrx.com/bupropion/interactions",
+    "https://www.ehealthme.com/drug-interaction/tongkat-ali/wellbutrin/",
+    "https://pubmed.ncbi.nlm.nih.gov/33878992/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "タキワ X 投稿",
+   "results": [
+    "https://www.druryhotels.com/",
+    "https://www.druryhotels.com/locations/columbus-oh",
+    "https://www.druryhotels.com/locations",
+    "https://www.druryhotels.com/locations/joplin-mo/drury-inn-and-suites-joplin",
+    "https://www.druryhotels.com/locations/phoenix-az/drury-inn-and-suites-phoenix-happy-valley",
+    "https://www.druryhotels.com/locations/houston-tx/drury-inn-and-suites-houston-near-the-galleria",
+    "https://www.druryhotels.com/locations/cleveland-oh/drury-inn-and-suites-cleveland-beachwood",
+    "https://www.druryhotels.com/locations/springfield-mo/drury-inn-and-suites-springfield-mo",
+    "https://www.druryhotels.com/locations/colorado-springs-co/drury-plaza-hotel-colorado-springs-near-the-air-force-academy",
+    "https://www.druryhotels.com/locations/iowa-city-ia/drury-inn-and-suites-iowa-city-coralville"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,695 @@
+{
+ "name": "株式会社弘進精密",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T22:16:46.212447+00:00",
+ "official_url": "http://www.koshin-ss.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒402-0228 山梨県南都留郡道志村12434-1",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "池谷 昭彦",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "精密プラスチック金型設計・製作／プラスチック射出成形加工",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "プラスチック製品の金型設計、製作から成形試作、量産まで",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本の製造業は、高い技術力と少ロットに対応できる機動性・製品完成までのスピードがますます要求されてきます",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品やインフラ部品など、幅広いプラスチック製品のインジェクション金型の設計・制作から成形加工までを一貫して行なっています",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "100t以下の小～中サイズの製品に対応した機械設備を揃えております",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工機、CAD / CAM、測定機器を導入し、金型設計から製品出荷まで一貫して対応しています",
+    "url": "https://koshin-ss.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プラスチック製品の金型設計、製作から成形試作、量産まで",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作～量産まで一貫しての成形に対応可能です",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産までをトータルで担い、納期短縮とコスト低減、品質の安定化を実現します",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型、量産金型、インサート金型、モーターネジ抜き金型、コストを抑えたカセット金型等、お客様のニーズに応じた内容で幅広く対応しております",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "OA部品、オーディオ部品、家電部品、インフラ部品、医療機器部品、測定機器部品などを扱っており、試作から量産までを小ロットから対応しています",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の簡易金型～射出成型まで！簡易金型（試作金型）なら当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型製作から、射出成形まで",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の金型設計、製作から成形試作、量産まで",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "100t以下の成形機に対応出来るプラスチック精密金型の設計、製作をしております",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構想・設計から金型製作、精密な射出成形、検査・組立まで",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プラスチック金型設計・製作／プラスチック射出成形加工",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "道志村に金型部門、成型部門を統合しました",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作から、射出成形まで一貫対応",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品やインフラ部品など、幅広いプラスチック製品のインジェクション金型の設計・制作から成形加工までを一貫して行なっています",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が保有している金型を移管しての修理、生産、メンテナンスにも対応しております",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "100t以下の成形機に対応できるサイズのインジェクション金型の設計、製作をしております",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型、量産金型、インサート金型、モーターネジ抜き金型、コストを抑えたカセット金型等、お客様のニーズに応じた内容で幅広く対応しております",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "OA部品、オーディオ部品、家電部品、インフラ部品、医療機器部品、測定機器部品などを扱っており、試作から量産までを小ロットから対応しています",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工機、CAD / CAM、測定機器を導入し、金型設計から製品出荷まで一貫して対応しています",
+    "url": "https://koshin-ss.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の簡易金型～射出成型まで！簡易金型（試作金型）なら当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、電子部品を中心に金型製作から成形加工までを一貫で行う会社です",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD, CAMを導入",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工機、CAD / CAM、測定機器を導入し、金型設計から製品出荷まで一貫して対応しています",
+    "url": "https://koshin-ss.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "細穴放電加工機 CDH-2AM",
+    "url": "https://koshin-ss.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PAM ri ooo ONO aT TA Fin dry",
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-07.jpg",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "☏ 電話でお問い合わせ 0554-52-2341",
+    "url": "https://koshin-ss.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "☏ 電話でお問い合わせ 0554-52-2341",
+    "url": "https://koshin-ss.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "☏ 電話でお問い合わせ 0554-52-2341",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "☏ 電話でお問い合わせ 0554-52-2341",
+    "url": "https://koshin-ss.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "☏ 電話でお問い合わせ 0554-52-2341",
+    "url": "https://koshin-ss.jp/news/134/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業紹介 - 株式会社 弘進精密 — 事業紹介 - 株式会社 弘進精密 株式会社弘進精密 https://koshin-ss.jp > business",
+    "url": "https://koshin-ss.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "弘進精密 のプラスチック金型事例・特徴 — 弘進精密 のプラスチック金型事例・特徴 pla-gata.net https://www.pla-gata.net > list > koshin",
+    "url": "https://www.pla-gata.net/list/koshin.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜簡易金型から射出成形まで 弘進精密 — 会社概要 ｜簡易金型から射出成形まで 弘進精密 株式会社弘進精密 https://www.koshin-ss.jp > company",
+    "url": "https://www.koshin-ss.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社弘進精密 - イプロス — 株式 会社弘進精密 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社弘進精密 : トップ — 株式 会社弘進精密 : トップ 株式会社弘進精密 https://koshin-ss.jp",
+    "url": "https://koshin-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 弘進精密 （山梨県）の 会社概要 ・役員 | Compalyze — 株式会社 弘進精密 （山梨県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/3090001008741",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社弘進精密 | 加工 会社 ナビ - 営業製作所 — 株式 会社弘進精密 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 山梨県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/SBhKt2HvbUev",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜簡易金型から射出成形まで 弘進精密 — お問い合わせ ｜簡易金型から射出成形まで 弘進精密 株式会社弘進精密 https://www.koshin-ss.jp > contact",
+    "url": "https://www.koshin-ss.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 弘進精密 - イプロス — 株式会社 弘進精密 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂の簡易金型～射出成型まで！簡易金型（試作金型）なら当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 弘進精密 - Facebook 株式会社 弘進精密 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://koshin-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/news/134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://koshin-ss.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daytech.co.jp/reason/prototype-mold",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koshin-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohshin-grp.co.jp/FormMail/shoes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2090372/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "弘進精密 取扱製品 試作 小ロット",
+   "results": [
+    "https://koshin-ss.jp/business/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.pla-gata.net/list/koshin.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://ja.nc-net.or.jp/company/78309/product/detail/27630/",
+    "https://www.koshin-ss.jp/company.html",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.fm.bank/personal/bank/online-banking"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "弘進精密 会社概要 事業内容",
+   "results": [
+    "https://www.koshin-ss.jp/company.html",
+    "https://mono.ipros.com/company/detail/2090372/",
+    "https://koshin-ss.jp/",
+    "https://compalyze.co.jp/company/3090001008741",
+    "https://eigyo-mfg.com/service/navi/company/SBhKt2HvbUev",
+    "https://ja.nc-net.or.jp/company/78309/",
+    "https://kohshin-ss.co.jp/company/",
+    "https://www.kohshin-grp.co.jp/company/",
+    "https://koshin-co.jp/company.html",
+    "https://support.mozilla.org/en-US/kb/message-list-columns"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "弘進精密 お問い合わせ メール",
+   "results": [
+    "https://www.koshin-ss.jp/contact.html",
+    "https://www.kohshin-grp.co.jp/FormMail/shoes/",
+    "https://mono.ipros.com/company/detail/2090372/",
+    "https://kohshin-ss.co.jp/contact/",
+    "https://www.koushin47.com/contact",
+    "https://www.koshin-co.jp/contact.html",
+    "https://kohshin-online.com/pages/contact?srsltid=AY6E96071Gn2T2BcTk8MMEFxTs1NVpZurIeyz_pCGzH3CtO4G27PRDK8",
+    "https://ja.nc-net.or.jp/company/78309/",
+    "https://compalyze.co.jp/company/3090001008741",
+    "https://answers.microsoft.com/en-us/skype/forum/all/billing-issue/4d3320f4-4886-4a4c-a2c0-ac8aedac4ae7"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com 弘進精密",
+   "results": [
+    "https://note.com/like_pony3823/n/n69f4db724b6b",
+    "https://note.com/arcmasters/n/n28528955baca",
+    "https://note.com/salesbox_inc/n/n9c92ee9a0bbd",
+    "https://note.com/inunosenakaza/n/n6ab1920bce91",
+    "https://note.com/mhrk/n/nb1ffdcd7d8c7",
+    "https://note.com/cute_hebe442/n/n71ee566ee5e8",
+    "https://note.com/gokaku_inshi0320/n/ncf4c2f5af7d2",
+    "https://note.com/monokaki_jp/magazines",
+    "https://note.com/tag/%E5%85%89%E5%85%8D%E7%96%AB%E7%99%82%E6%B3%95",
+    "https://note.com/curious_id/n/n4e657b7b74a0"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:x.com 弘進精密",
+   "results": [
+    "https://x.com/_sakurai_momo_/status/1595023534350569472",
+    "https://x.com/kasseiken_kira",
+    "https://x.com/sist_formula",
+    "https://x.com/HobbyLobbyTokyo",
+    "https://x.com/sudayoshihiro",
+    "https://x.com/arnaudmercier/status/2126221310191632769",
+    "https://x.com/kozinsyugi/with_replies",
+    "https://x.com/yuji14681",
+    "https://x.com/_rena_h",
+    "https://x.com/dengeki_mahouka/status/1640314500573466625"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:linkedin.com 弘進精密",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E6%B1%A0%E8%B0%B7",
+    "https://jp.linkedin.com/in/shinji-koh-b13b90a",
+    "https://tw.linkedin.com/in/jr-hau-he-56002335",
+    "https://jp.linkedin.com/pulse/%E3%83%95%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B2%E3%83%BC%E3%83%88%E9%9B%BB%E6%B5%81%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E3%82%B7%E3%82%A7%E3%82%A2%E4%B8%8A%E4%BD%8D%E4%BC%81%E6%A5%AD%E3%81%A8%E5%B8%82%E5%A0%B4%E6%A7%8B%E9%80%A0-naphtha-nexus-insights-tnbfe",
+    "https://tw.linkedin.com/in/jack-ho-aa008134?trk=public_profile_browsemap",
+    "https://jp.linkedin.com/in/manabu-ito-3b6993155",
+    "https://jp.linkedin.com/in/fujioka-shinsuke-7a5469a1",
+    "https://tw.linkedin.com/in/johnny-chen-8078a515",
+    "https://tw.linkedin.com/company/urvision-tw",
+    "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1966564-economy-vs-comfort-long-haul-a330.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "site:facebook.com 弘進精密",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "https://www.facebook.com/NTUS.NET/posts/%E8%B5%A4%E5%9D%82%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E5%A2%97%E5%BC%B7%E3%81%AB%E3%81%A8%E3%82%82%E3%81%AA%E3%81%84%E9%80%A3%E7%B5%A1%E5%85%88%E3%81%8C%E5%A4%89%E6%9B%B4%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-tel03-5860-9683-fax050-3488-9387-voicemail%E5%85%BC/513372722053684/",
+    "https://www.facebook.com/100063455561237/posts/%E9%81%85%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E5%85%88%E6%9C%88%E6%9C%AB%E9%A0%83%E3%81%AB-%E7%A5%9E%E5%BA%A7%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97%E6%A7%98%E3%81%A8%E7%A5%9E%E5%BA%A7%E6%9F%8F%E6%9C%A8%E5%BA%97%E6%A7%98%E3%81%AE%E7%9C%8B%E6%9D%BF%E6%96%BD%E5%B7%A5%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%95%E6%A7%98%E3%81%AF-sl110-led%E3%81%AF%E8%BC%9D%E7%83%88%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-%E7%9C%8B%E6%9D%BF%E5%9B%9E%E3%82%8A%E3%81%AB%E3%83%80%E3%82%AF%E3%83%88%E3%82%82%E4%BB%98%E3%81%91%E3%81%A6%E5%8F%96%E3%82%8A/1335597913125932/",
+    "https://www.facebook.com/kohshin.zactas/videos/%E3%82%B6%E3%82%AF%E3%82%BF%E3%82%B9-%E5%BC%98%E9%80%B2%E3%82%B4%E3%83%A0-%E5%8D%B8%E7%94%BA%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E5%B8%82/858195589817463/",
+    "https://www.facebook.com/ruentexrtc/?locale=ja_JP",
+    "https://www.facebook.com/kasseiken.kira/",
+    "https://www.facebook.com/100063455561237/?locale=bs_BA",
+    "https://www.facebook.com/ruentexrtc/posts/%E8%AC%9D%E8%AC%9D%E5%90%84%E4%BD%8D%E4%B8%80%E7%9B%B4%E4%BB%A5%E4%BE%86%E5%B0%8D%E6%BD%A4%E5%BC%98%E7%9A%84%E6%94%AF%E6%8C%81%E5%92%8C%E4%BF%A1%E4%BB%BB%E9%9A%A8%E8%91%97%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%9A%84%E5%88%B0%E4%BE%86%E5%9C%A8%E6%AD%A4%E8%A1%A8%E9%81%94%E6%88%91%E5%80%91%E6%9C%80%E8%AA%A0%E6%91%AF%E7%9A%84%E6%84%9F%E8%AC%9D%E8%88%87%E7%A5%9D%E7%A6%8F%E9%BE%8D%E5%B9%B4%E7%A6%8F%E6%B0%A3%E5%88%B0%E7%A5%9D%E9%A1%98%E6%82%A8%E5%92%8C%E6%82%A8%E7%9A%84%E5%AE%B6%E4%BA%BA%E5%81%A5%E5%BA%B7%E5%BF%AB%E6%A8%82%E4%BA%8B%E6%A5%AD%E6%9C%89%E6%88%90%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E8%B1%A1%E5%BE%B5%E8%91%97%E6%96%B0%E7%9A%84%E9%96%8B%E5%A7%8B%E6%96%B0%E7%9A%84%E6%A9%9F%E6%9C%83%E5%92%8C%E6%96%B0%E7%9A%84/409106564991095/",
+    "https://www.facebook.com/ruentexrtc/posts/%E6%88%90%E5%A4%A7%E5%BB%BA%E7%AF%89%E7%B3%BB%E8%B5%B0%E9%80%B2%E6%BD%A4%E5%BC%98%E6%A5%8A%E6%A2%85%E9%A0%90%E9%91%84%E5%BB%A0%E4%B8%80%E6%97%A5%E5%AF%A6%E5%A2%83%E5%AD%B8%E7%BF%92-%E5%BE%88%E9%96%8B%E5%BF%83%E8%BF%8E%E6%8E%A5%E6%88%90%E5%A4%A7%E5%BB%BA%E7%AF%89%E7%B3%BB%E5%90%8C%E5%AD%B8%E5%88%B0%E8%A8%AA%E5%BE%9E%E5%B7%A5%E5%AE%89%E7%B0%A1%E5%A0%B1%E9%96%8B%E5%A7%8B%E6%88%91%E5%80%91%E5%B8%B6%E5%A4%A7%E5%AE%B6%E8%B5%B0%E9%80%B2%E9%A0%90%E9%91%84%E6%A7%8B%E4%BB%B6%E7%9A%84%E5%AE%8C%E6%95%B4%E6%97%85%E7%A8%8B%E6%A8%A1%E5%85%B7%E8%A8%AD%E8%A8%88%E8%88%87%E6%A8%99%E6%BA%96%E5%8C%96%E6%B5%81%E7%A8%8B%E9%8B%BC%E7%AD%8B%E7%B6%81%E7%B4%AE%E9%A0%90%E6%87%89%E5%8A%9B%E5%BC%B5%E6%8B%89%E6%B7%B7%E5%87%9D%E5%9C%9F/892300006671746/",
+    "https://login.lytx.com/api/locale"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 33
+  },
+  {
+   "query": "弘進精密 note 社長",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "https://www.pla-gata.net/list/koshin.html",
+    "https://note.com/like_pony3823/n/n69f4db724b6b",
+    "https://kohshin-ss.co.jp/",
+    "https://note.com/sansanjapan/n/n8350338e9108",
+    "https://s-style.machico.mu/pickup/4380",
+    "https://note.com/khanh_heya/n/n4d7b6b45fe6b",
+    "https://note.com/smartcamp_tent/n/n87537775e570",
+    "https://www.ogale-ace.jp/article/profile/49-kohshin-grp/",
+    "https://www.shutterfly.com/t/holiday-cards/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "弘進精密 X 投稿",
+   "results": [
+    "https://koshin-ss.jp/",
+    "https://ja.nc-net.or.jp/company/78309/",
+    "https://x.com/kohshin_rubber",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BC%98%E9%80%B2%E7%B2%BE%E5%AF%86-100063578167141/",
+    "https://www.koshin-ss.jp/company.html",
+    "https://www.kohshin-grp.co.jp/news/2021/12/twitter.html",
+    "https://www.youtube.com/@kohshin_rubber",
+    "https://www.instagram.com/kohshin_rubber/",
+    "https://ja.nc-net.or.jp/company/78309/product/detail/27634/",
+    "https://en.wikipedia.org/wiki/Wyndham_Hotels_&_Resorts"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）"
+ }
+}

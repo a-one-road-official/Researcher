@@ -1,0 +1,438 @@
+{
+ "name": "Wayland Additive Limited",
+ "aliases": [],
+ "context": "旧営業リスト｜Electron beam AM｜未接触",
+ "researched_at": "2026-12-01T22:38:26.576055+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Wayland Additive Limited — Wayland Additive exists to make eBeam additive manufacturing more effective and accessible to industry for a broader range of applications. The company is defined by its open approach to the precise alignment of technological solutions with customer expectations.",
+    "url": "https://www.waylandadditive.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive — Sales enquiries@waylandadditive.com Our address Wayland Additive Limited Unit 7 Park Valley Court, Meltham Road, Huddersfield, England, HD4 7BH",
+    "url": "https://www.waylandadditive.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive Limited | Exhibitor Formnext 2026 — Explore the AM Directory – your comprehensive resource for Additive Manufacturing and 3D Printing. Find suppliers, providers, products, and solutions year-round.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/wayland-additive-limited.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive - LinkedIn — Wayland Additive Limited is a West-Yorkshire based company pushing the boundaries of electron beam 3D printing. Wayland’s goal is to develop, manufacture and sell metal Additive Manufacturing ...",
+    "url": "https://www.linkedin.com/company/wayland-additive",
+    "pass": 3
+   },
+   {
+    "quote": "WAYLAND ADDITIVE LIMITED overview - Find and update company ... — WAYLAND ADDITIVE LIMITED - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges, business activity",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/11978407",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive Information - RocketReachWayland Additive 2026 Company Profile: Valuation, Funding ...Wayland Additive: Revenue, Competitors, Alternatives - GrowjoWayland Additive Limited — Funding, Investors & Profile — CapbaseWayland Additive Stock Price, Funding, Valuation, Revenue ... — Wayland Additive is a Machinery Manufacturing, 3D Printing, and Machinery (B2B) company located in UK with ",
+    "url": "https://rocketreach.co/wayland-additive-profile_b45cfe83fc6c363d",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive 2026 Company Profile: Valuation, Funding ...Wayland Additive: Revenue, Competitors, Alternatives - GrowjoWayland Additive Limited — Funding, Investors & Profile — CapbaseWayland Additive Stock Price, Funding, Valuation, Revenue ... — Information on valuation, funding, cap tables, investors, and executives for Wayland Additive. Use the PitchBook Platform to explore the full profile",
+    "url": "https://pitchbook.com/profiles/company/287537-95",
+    "pass": 3
+   },
+   {
+    "quote": "Wayland Additive: Revenue, Competitors, Alternatives - Growjo — What Is Wayland Additive? Wayland Additive Limited is a West-Yorkshire based company pushing the boundaries of electron beam 3D printing.",
+    "url": "https://growjo.com/company/Wayland_Additive",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Will Richardson - CEO @ Wayland Additive | Rethinking how we ...Allied on LinkedIn: Home - Wayland Additive LimitedWAYLAND ADDITIVE AT TCT 3SIXTY - Wayland Additive LimitedWayland Additive su LinkedIn: WAYLAND ADDITIVE RAMPS UP ...Christopher J Smith - CTO at Wayland Additive | LinkedInAndrew Dowse - Head of Production at Wayland Additive | LinkedIn Wayland Additive is developing NeuBeam, our elec",
+    "url": "https://uk.linkedin.com/in/will-richardson-4a1716128",
+    "pass": 3
+   },
+   {
+    "quote": "Allied on LinkedIn: Home - Wayland Additive Limited In pioneering a fundamentally new way of creating physical objects, Wayland are connecting the world of bits more closely with that of atoms, and in so doing, disrupting traditional manufacturing...",
+    "url": "https://www.linkedin.com/posts/allied-vc_home-wayland-additive-limited-activity-7057681103720968193-lDe8",
+    "pass": 3
+   },
+   {
+    "quote": "WAYLAND ADDITIVE AT TCT 3SIXTY - Wayland Additive Limited WAYLAND ADDITIVE AT TCT 3SIXTY - Wayland Additive Limited https://www.waylandadditive.com 12",
+    "url": "https://www.linkedin.com/posts/wayland-additive_wayland-additive-at-tct-3sixty-wayland-activity-6934782878933291008-khOo",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.waylandadditive.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waylandadditive.com/resources/news/wayland-additive-announces-htl-co-japan-as-new-distribution-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.htlco.co.jp/wayland.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/wayland-additive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.waylandadditive.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waylandadditive.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/wayland-additive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.waylandadditive.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.htlco.co.jp/wayland.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.htlco.co.jp/english/wayland.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waylandadditive.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amcanu/case-study/wayland-additive-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/wayland-additive",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://probado.co.uk/case-studies/wayland-additive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waylandadditive.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namesilo.com/reseller",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/wayland-additive",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/wayland-additive-ltd/526936969",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/wayland-additive-profile_b45cfe83fc6c363d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/287537-95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/in/will-richardson-4a1716128",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/allied-vc_home-wayland-additive-limited-activity-7057681103720968193-lDe8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/wayland-additive_wayland-additive-at-tct-3sixty-wayland-activity-6934782878933291008-khOo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wayland Additive Limited 日本 導入",
+   "results": [
+    "https://www.waylandadditive.com/",
+    "https://www.waylandadditive.com/resources/news/wayland-additive-announces-htl-co-japan-as-new-distribution-partner",
+    "https://www.htlco.co.jp/wayland.html",
+    "https://jp.linkedin.com/company/wayland-additive",
+    "https://ex-press.jp/ilsj/ilsj-news/ilsj-products-app/66169/",
+    "https://www.htlco.co.jp/english/wayland.html",
+    "https://jampt.jp/column/column_489/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.waylandadditive.com/company",
+    "https://www.waylandadditive.com/contact",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/wayland-additive-limited.html",
+    "https://www.linkedin.com/company/wayland-additive",
+    "https://find-and-update.company-information.service.gov.uk/company/11978407",
+    "https://waylandadditive.teamtailor.com/en-GB/connect",
+    "https://www.weylan-d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited Japan",
+   "results": [
+    "https://www.waylandadditive.com/",
+    "https://www.htlco.co.jp/wayland.html",
+    "https://www.htlco.co.jp/english/wayland.html",
+    "https://www.waylandadditive.com/company",
+    "https://www.bloomberg.com/profile/company/1854679D:LN",
+    "https://jp.linkedin.com/company/wayland-additive",
+    "https://industrialmachinerydigest.com/directory/company/wayland-additive-limited"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/amcanu/case-study/wayland-additive-customer-case-study",
+    "https://www.casestudies.com/customer/wayland-additive",
+    "https://probado.co.uk/case-studies/wayland-additive/",
+    "https://www.waylandadditive.com/",
+    "https://amcanu.co.uk/case-studies/wayland-additive-3d-printer-cabinet/",
+    "https://ampiuk.org/resources/ampi-smoothed-path-for-wayland-additive/",
+    "https://www.mtt.uk.com/wp-content/uploads/2024/07/Case-study-Wayland-Additive-Design-Collaboration-MTT.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.namesilo.com/reseller",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.godaddy.com/en/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/wayland-additive",
+    "https://www.zoominfo.com/c/wayland-additive-ltd/526936969",
+    "https://rocketreach.co/wayland-additive-profile_b45cfe83fc6c363d",
+    "https://pitchbook.com/profiles/company/287537-95",
+    "https://growjo.com/company/Wayland_Additive",
+    "https://capbase.fyi/companies/wayland-additive-limited",
+    "https://www.cbinsights.com/company/wayland-additive/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Wayland Additive Limited",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/suesama/n/n21cd4a578bce"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wayland Additive Limited",
+   "results": [
+    "https://x.com:8443/AdditiveWayland",
+    "https://x.com/waylandadditive",
+    "https://x.com/develop3d/status/1453023623267115008",
+    "https://x.com/Engupdate/status/2033491090611827157",
+    "https://x.com/3dprintindustry/status/1372251318404927489",
+    "https://x.com/Additive_Xltd",
+    "https://x.com/PAPI_project/status/1529804625032925185"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Wayland Additive Limited",
+   "results": [
+    "https://uk.linkedin.com/company/wayland-additive",
+    "https://uk.linkedin.com/in/will-richardson-4a1716128",
+    "https://www.linkedin.com/posts/allied-vc_home-wayland-additive-limited-activity-7057681103720968193-lDe8",
+    "https://www.linkedin.com/posts/wayland-additive_wayland-additive-at-tct-3sixty-wayland-activity-6934782878933291008-khOo",
+    "https://it.linkedin.com/posts/wayland-additive_wayland-additive-ramps-up-production-and-activity-7039539202752958464-tSfi",
+    "https://uk.linkedin.com/in/christopher-j-smith-83b4a488",
+    "https://uk.linkedin.com/in/andrew-dowse-5b66227b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Wayland Additive Limited",
+   "results": [
+    "https://www.facebook.com/Wayland-Additive-Ltd-115797279819282/",
+    "https://www.facebook.com/Wayland-Additive-100122909140549/",
+    "https://www.facebook.com/startuprise.eu/posts/waylandadditive-secures-42million-in-funding-to-support-its-ongoing-expansion-in/122119767578154780/",
+    "https://www.facebook.com/metalAMmag/posts/wayland-additive-has-successfully-secured-42m-in-funding-to-expand-operations-fo/885838706883309/",
+    "https://www.facebook.com/metalAMmag/posts/wayland-additive-has-made-the-first-sale-of-its-calibur3-metal-am-machine-to-exe/5832814423410552/",
+    "https://www.facebook.com/3dprintcom/posts/metal-3dprinter-oem-wayland-additive-announced-that-its-been-successfully-scalin/2094769804027879/",
+    "https://www.facebook.com/USCRacing/posts/usc-racings-winning-formula-for-partnership-with-wayland-additive-check-out-our-/1291001913030910/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited note 社長",
+   "results": [
+    "https://www.waylandadditive.com/",
+    "https://www.waylandadditive.com/company",
+    "https://find-and-update.company-information.service.gov.uk/company/11978407",
+    "https://www.bloomberg.com/profile/person/25707369",
+    "https://uk.linkedin.com/in/will-richardson-4a1716128",
+    "https://www.bloomberg.com/profile/person/25707370",
+    "https://www.cbinsights.com/company/wayland-additive/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wayland Additive Limited X 投稿",
+   "results": [
+    "https://x.com:8443/AdditiveWayland",
+    "https://x.com/waylandadditive",
+    "https://www.waylandadditive.com/",
+    "https://www.waylandadditive.com/contact",
+    "https://jp.linkedin.com/company/wayland-additive",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/wayland-additive-limited.html",
+    "https://find-and-update.company-information.service.gov.uk/company/11978407"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

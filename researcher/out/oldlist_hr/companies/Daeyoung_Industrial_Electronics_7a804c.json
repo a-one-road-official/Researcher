@@ -1,0 +1,487 @@
+{
+ "name": "Daeyoung Industrial Electronics",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T22:33:30.683344+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Daeyoung Electronics System | Tijuana - Facebook Aug 3, 2026 · Daeyoung Electronics System, Tijuana. 322 followers. Empresa maquiladora que produce componentes electrónicos Está ubicado en 📍 PARQUE INDUSTRIAL...",
+    "url": "https://www.facebook.com/p/Daeyoung-Electronics-System-61569566054508/",
+    "pass": 3
+   },
+   {
+    "quote": "Daeyoung Electronics System Tijuana - Facebook Daeyoung Electronics System Tijuana, Tijuana. 57 likes. Empresa maquiladora que produce componentes electrónicos Está ubicado en 📍 PARQUE INDUSTRIAL...",
+    "url": "https://www.facebook.com/61569566054508/about/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookRH Daeyeong - FacebookDaeyoung Industrial Co., Ltd. - FacebookBolsa de Trabajo FCA | Daeyoung Electronics System | FacebookINICIA EL AÑO CON EMPLEO Y... - Daeyoung Electronics System ... Facebook ... Facebook Oct 16, 2026 · Daeyeong, dedicada a la fabricación de partes para lavadoras, secadoras y refrigeradores. 🏭 Solicita personal para laborar como \"Operadores de Producción\" para el Parqu",
+    "url": "https://www.facebook.com/dyesmexico/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://craft.co/daeyoung-electronics/competitors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://manufacturing.com.vn/ja/verified-brands/daeyoung-electronics-vina",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dyelc93.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hypertherm.com/ja/resources/more-resources/customer-stories/xpr-daeyoung/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dy-international.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.youngartron.co.kr/artron/en/src/page.php?s=business2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://youngartron.co.kr/artron/en/src/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dywelder.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dyelc93.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hypertherm/case-study/daeyoung-sus-tech-finds-improved-work-speed-and-product-quality",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/daeyoung-sus-tech",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/consulting/ey-consulting-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://craft.co/daeyoung-electronics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/daeyoung-electronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/daeyoung-electronics/growth_outlook",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/daedongusa-wendell-nc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/Daeyoung-Electronics-System-61569566054508/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61569566054508/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dyesmexico/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Daeyoung Industrial Electronics",
+   "results": [
+    "https://craft.co/daeyoung-electronics",
+    "https://www.daeyoungone.com/en/index.php",
+    "http://www.youngartron.co.kr/artron/en/src/page.php?s=business2",
+    "http://youngartron.co.kr/artron/en/src/main.php",
+    "https://www.dyelc93.com/eng/",
+    "http://www.delc.co.kr/eng/",
+    "http://daeyong.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Daeyoung Industrial Electronics",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Daeyoung Industrial Electronics 株式会社",
+   "results": [
+    "http://youngartron.co.kr/artron/en/src/main.php",
+    "https://www.dyelc93.com/eng/",
+    "http://daeyong.com/en/html/history.php",
+    "https://www.dyelc93.com/eng/sub/about/history.asp",
+    "http://www.delc.co.kr/eng/sub/about/history.asp",
+    "http://daeyong.com/en/",
+    "http://www.delc.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄａｅｙｏｕｎｇ　Ｉｎｄｕｓｔｒｉａｌ　Ｅｌｅｃｔｒｏｎｉｃｓ",
+   "results": [
+    "https://www.dyelc93.com/eng/",
+    "https://craft.co/daeyoung-electronics",
+    "http://daeyong.com/en/",
+    "http://www.delc.co.kr/eng/",
+    "https://en.buzzer.co.kr/",
+    "https://dyelc93.com/eng/sub/product/product01.asp",
+    "https://daeyang.co.kr:16603/sites/dec_e/Page/Default.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DaeyoungIndustrialElectronics",
+   "results": [
+    "https://www.dyelc93.com/eng/",
+    "http://www.daeyoungcorp.com/",
+    "http://daeyong.com/en/",
+    "https://dyelc.gobizkorea.com/",
+    "https://kr.kompass.com/c/dae-young-industry-electric-co-ltd/kr122053/",
+    "https://en.buzzer.co.kr/",
+    "http://desdaeyoung.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics Japan",
+   "results": [
+    "http://www.youngartron.co.kr/artron/en/src/page.php?s=business2",
+    "http://youngartron.co.kr/artron/en/src/main.php",
+    "https://www.dywelder.com/en/",
+    "https://www.dyelc93.com/eng/",
+    "https://www.dyelc93.com/eng/sub/about/history.asp",
+    "http://daeyong.com/en/html/history.php",
+    "http://daeyong.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Denso",
+    "https://craft.co/daeyoung-electronics",
+    "https://www.daeyoungone.com/en/index.php",
+    "http://www.youngartron.co.kr/artron/en/src/page.php?s=business2",
+    "https://www.dyelc93.com/eng/",
+    "https://www.dyelc93.com/eng/sub/about/history.asp",
+    "http://daeyong.com/en/",
+    "http://daeyong.com/en/product/product_list.php?part_idx=24"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Daeyoung Industrial Electronics K.K.",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Daeyoung_Industrial_Co_en_23275209.html",
+    "https://www.emis.com/php/company-profile/KR/Daeyoung_Industrial_en_23255644.html",
+    "http://youngartron.co.kr/artron/en/src/main.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=W70646",
+    "https://wholekorea.com/daeyoung-electronic-ltd/",
+    "https://www.dyelc93.com/eng/",
+    "http://www.delc.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics 日本 導入",
+   "results": [
+    "https://craft.co/daeyoung-electronics/competitors",
+    "https://manufacturing.com.vn/ja/verified-brands/daeyoung-electronics-vina",
+    "https://www.dyelc93.com/eng/",
+    "https://www.hypertherm.com/ja/resources/more-resources/customer-stories/xpr-daeyoung/",
+    "https://www.linkedin.com/company/dae-yong",
+    "http://dyhitech.net/jap/main/",
+    "http://daeyong.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://dy-international.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "http://daeyong.com/en/html/history.php",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics Japan",
+   "results": [
+    "http://www.youngartron.co.kr/artron/en/src/page.php?s=business2",
+    "http://youngartron.co.kr/artron/en/src/main.php",
+    "https://www.dywelder.com/en/",
+    "https://www.dyelc93.com/eng/",
+    "https://www.dyelc93.com/eng/sub/about/history.asp",
+    "http://daeyong.com/en/html/history.php",
+    "http://daeyong.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/hypertherm/case-study/daeyoung-sus-tech-finds-improved-work-speed-and-product-quality",
+    "https://www.casestudies.com/customer/daeyoung-sus-tech",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.ey.com/en_us/insights/consulting/ey-consulting-case-studies",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.hypertherm.com/resources/more-resources/customer-stories/xpr-daeyoung/",
+    "http://daeyong.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics founded funding employees revenue",
+   "results": [
+    "https://craft.co/daeyoung-electronics",
+    "https://www.crunchbase.com/organization/daeyoung-electronics",
+    "https://www.crunchbase.com/organization/daeyoung-electronics/growth_outlook",
+    "https://incfact.com/company/daedongusa-wendell-nc/",
+    "https://stockanalysis.com/quote/krx/002880/revenue/",
+    "https://www.emis.com/php/company-profile/KR/Daeyoung_Industrial_Co_Ltd_en_13790204.html",
+    "https://craft.co/daeyoung-electronics/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Daeyoung Industrial Electronics",
+   "results": [
+    "https://note.com/company_scope/n/n482e34dae152?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/torikarafever/n/na1a38be675e6",
+    "https://note.com/kansou_blog/n/n6baa05eb4d7d",
+    "https://note.com/46kyouko/n/n429c31a15ead"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Daeyoung Industrial Electronics",
+   "results": [
+    "https://x.com/daeyoungvt",
+    "https://x.com/DaeYoung_Bae",
+    "https://jf.x.com/images/media-preview/2097107031547314286",
+    "https://about.x.com/en",
+    "https://x.com/daeyoung_____",
+    "https://x.com/ForgiveDaee",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Daeyoung Industrial Electronics",
+   "results": [
+    "https://www.linkedin.com/company/daeyoung-electronics-vina-ltd-co",
+    "https://www.linkedin.com/company/dae-young-electronics-system-s-a-de-c-v",
+    "https://kr.linkedin.com/company/daeyang-electric-co-ltd",
+    "https://mx.linkedin.com/in/roberto-crispin-crispin-9061b5202",
+    "https://mx.linkedin.com/in/simon-alberto-herrera-aceves-58018861",
+    "https://vn.linkedin.com/in/nguyen-dung-dyelc",
+    "https://ph.linkedin.com/in/myeonghyeon-kim-esther"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Daeyoung Industrial Electronics",
+   "results": [
+    "https://www.facebook.com/p/Daeyoung-Electronics-System-61569566054508/",
+    "https://www.facebook.com/61569566054508/about/",
+    "https://www.facebook.com/dyesmexico/",
+    "https://www.facebook.com/DaeyeongRh/",
+    "https://www.facebook.com/Daeyoung-Industrial-Co-Ltd-469315622936476/",
+    "https://www.facebook.com/groups/948932919301081/posts/1653116602216039/",
+    "https://www.facebook.com/61569566054508/posts/inicia-el-año-con-empleo-y-nuevo-salario️unete-a-nuestro-equipo-de-trabajo️daeyo/122150141024652201/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Daeyoung Industrial Electronics note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Daeyoung Industrial Electronics X 投稿",
+   "results": [
+    "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=41",
+    "https://www.researchgate.net/profile/Daeyoung-Jang-2",
+    "https://www.instagram.com/p/CyaqgoiLBp7/",
+    "https://www.federalreserve.gov/Releases//G17/Revisions/20261124/g17rev.pdf",
+    "https://www.instagram.com/dayoungism/",
+    "https://www.youtube.com/@DAYOUNG_official",
+    "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/ieee-publishing-portal/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

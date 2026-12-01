@@ -1,0 +1,549 @@
+{
+ "name": "ナビオ株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T22:16:18.465212+00:00",
+ "official_url": "http://navio.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "荻原 雄次（Yuji Ogihara） 代表挨拶　→",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社事業所",
+    "value": "〒385-0061　長野県佐久市伴野636-4 アクセス　→",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "１：電源機器 ・バックアップ電源（小型、小容量特注品） ・特殊制御盤および電源（リフティングマグネット制御盤、航空障害灯等） ２：電磁誘導加熱機 ・小型汎用電磁誘導加熱機　家庭用１００Ｖ電源使用 実験用その他 ・小型特殊用途電磁誘導加熱機 ・中型汎用電磁誘導加熱機（焼きバメ用、鍛造用、溶解用等） ３：組み込み形制御機器",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "こうした技術を商品開発に生かし誘導加熱機、金属溶解炉、Ｘｅガス放電管を利用したストロボフラッシュや信号灯、バックアッ プ電源等の製品を商品化し様々なお客様にご使用いただいております",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これら培ってきた保有技術を活かし、お客様のご希望に特化した製品の開発や設計を行っております",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、特殊な技術と豊富な経験を活かし、お客様のご要望に応じた特注生産を中心に製品を提供しております",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、標準品としてご紹介できる製品には限りがございますが、多種多様なニーズに柔軟に対応できる体制を整えております",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様ごとのニーズに応じた特注製品を多く手がけており、日々新しい挑戦に取り組んでいます",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちと一緒に、製品を生み出してみませんか",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜ナビオ株式会社｜長野県佐久市｜誘導加熱、溶解炉、Xeガス放電管発光技術、リチウムイオン電池利用技術",
+    "url": "https://navio.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "※特注生産の製品が多いため詳しくご紹介できない部分もあります",
+    "url": "https://navio.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの技術を活かし、誘導加熱機、金属溶解炉、Xeガス放電管を用いたストロボフラッシュや信号灯、バックアップ電源など、幅広い製品を開発・商品化し、多くのお客様にご利用いただいております",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、これまでに培った技術力を基盤として、お客様のご要望に特化した製品の開発・設計にも取り組んでおります",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は、特殊な技術と豊富な経験を活かし、お客様のご要望に応じた特注生産を中心に製品を提供しております",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様ごとのニーズに応じた特注製品を多く手がけており、日々新しい挑戦に取り組んでいます",
+    "url": "https://navio.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※特注生産の製品が多いため詳しくご紹介できない部分もあります",
+    "url": "https://navio.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "・バックアップ電源（小型、小容量特注品）",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "・特殊制御盤および電源（リフティングマグネット制御盤、航空障害灯等）",
+    "url": "https://navio.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中部横断自動車道 佐久南ＩＣよりお車で約3分",
+    "url": "https://navio.jp/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "上信越自動車道 佐久ＩＣよりお車で約20分",
+    "url": "https://navio.jp/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社のお客様は金融・流通・通信・製造・医療・官公庁など多岐にわたり、幅広い業界のシステム開発に携わることが可能です",
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "問い合わせ先への連絡、もしくは問い合わせフォームよりご連絡ください",
+    "url": "https://navio.jp/recruiting/",
+    "pass": 1
+   },
+   {
+    "quote": "出社/朝礼、メールチェック",
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "pass": 3
+   },
+   {
+    "quote": "【書類選考】応募書類をメールもしくは郵送で送付してください",
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレス:carrier-tky@navio.co.jp",
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "pass": 3
+   },
+   {
+    "quote": "ヘルプデスク、ICTサポート、導入支援に関するお問い合わせ",
+    "url": "https://www.navio.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Microsoft Certified Azure Fundamentals、AWS Certified CloudPractitioner）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・資格取得研修（Oracle Certified Java Programmer）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・資格取得研修（Microsoft Certified Azure Fundamentals、Microsoft365 Fundamentals、",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 - ナビオコンピュータ株式会社 — 会社 案内 - ナビオコンピュータ株式会社 ナビオコンピュータ株式会社 https://www.navio.co.jp > company > outline",
+    "url": "https://www.navio.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "ナビオ コンピュータ(株)の 会社概要 | マイナビ2028 — ナビオ コンピュータ(株)の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp91061 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ナビオ コンピュータ株式 会社 東京本社の求人 情報 ／IT — ナビオ コンピュータ株式 会社 東京本社の求人 情報 ／IT 東京しごとセンターヤングコーナースペシャルサイト https://tokyoshigoto-young.jp > company_data > detail",
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "pass": 3
+   },
+   {
+    "quote": "ナビオ 株式会社の 会社概要 - マイナビ転職 — ナビオ 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/374122/",
+    "pass": 3
+   },
+   {
+    "quote": "ナビオ 株式 会社 の中途採用・転職・求人 情報 — ナビオ 株式 会社 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/f6753/",
+    "pass": 3
+   },
+   {
+    "quote": "大学受験対策・高校生の塾なら【大学受験 ナビオ 】 — 大学受験対策・高校生の塾なら【大学受験 ナビオ 】 栄光ゼミナール公式サイト https://www.eikoh.co.jp > daigakujuken",
+    "url": "https://www.eikoh.co.jp/daigakujuken/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - ナビオコンピュータ株式会社 — お問合せ - ナビオコンピュータ株式会社 ナビオコンピュータ株式会社 https://www.navio.co.jp > contact",
+    "url": "https://www.navio.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ナビオ 株式会社｜ お問い合わせ — ナビオ 株式会社｜ お問い合わせ e-navio.com https://www.e-navio.com > contact",
+    "url": "https://www.e-navio.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "THEキャラCAFE@HEP ナビオ 店 (@thechara_c_OSA) on X THEキャラCAFE@HEP ナビオ 店 (@thechara_c_OSA) on X X https://x.com > thechara_c_OSA > highlights",
+    "url": "https://x.com/thechara_c_OSA/highlights",
+    "pass": 3
+   },
+   {
+    "quote": "笹木さき  11/29西1キ17a on X : \" ナビオ でサークルチェックし ... 笹木さき  11/29西1キ17a on X : \" ナビオ でサークルチェックし ... X https://x.com > @sk816",
+    "url": "https://x.com/sk816/status/2126793754560631291",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ナビオ コンピュータ（株） - LinkedIn ナビオ コンピュータ（株） - LinkedIn LinkedIn https://jp.linkedin.com > ナビオコンピュータ（株）",
+    "url": "https://jp.linkedin.com/company/%E3%83%8A%E3%83%93%E3%82%AA%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【インタビュー記事公開】 税理士法人 ナビオ 様の ... - Facebook 【インタビュー記事公開】 税理士法人 ナビオ 様の ... - Facebook Facebook https://www.facebook.com > posts > インタビュー記事公...",
+    "url": "https://www.facebook.com/100076345177985/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E5%85%AC%E9%96%8B%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E6%A7%98%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%89%B5%E4%BD%9C%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%8D%E3%82%8B%E7%92%B0%E5%A2%83%E3%82%92%E6%94%AF%E3%81%88%E3%81%9F%E3%81%84-%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E6%94%AF%E6%8F%B4%E3%81%A8%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3%E7%A8%8E%E5%8B%99%E3%82%B2%E3%83%BC%E3%83%A0%E4%BC%9A%E7%A4%BE/1163796692841826/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://navio.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navio.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navio.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navio.jp/recruiting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navio.jp/map.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://navio.jp/download/navio-ScienceBasedTargets.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://navio.jp/product/assets_c/2025/11/IH-1Mmainphoto-thumb-450xauto-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://navio.jp/product/assets_c/2025/11/IH-2M-Precisionmainphoto-thumb-450xauto-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://navio.jp/product/assets_c/2025/12/hrt-5k2-thumb-450xauto-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navio.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://navio.mobi/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eikoh.co.jp/daigakujuken/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navio.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/thechara_c_OSA/highlights",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E3%83%8A%E3%83%93%E3%82%AA%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100076345177985/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E5%85%AC%E9%96%8B%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E6%A7%98%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%89%B5%E4%BD%9C%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%8D%E3%82%8B%E7%92%B0%E5%A2%83%E3%82%92%E6%94%AF%E3%81%88%E3%81%9F%E3%81%84-%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E6%94%AF%E6%8F%B4%E3%81%A8%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3%E7%A8%8E%E5%8B%99%E3%82%B2%E3%83%BC%E3%83%A0%E4%BC%9A%E7%A4%BE/1163796692841826/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sk816/status/2126793754560631291",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナビオ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mono.ipros.com/cg2/%E7%9C%9F%E7%A9%BA%E6%B3%A8%E5%9E%8B/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.ariel-inc.jp/3d-printer-3d-molding/dictionary/manufacturing/vacuum-casting/",
+    "https://www.xeffect.com/small/",
+    "https://ja.nc-net.or.jp/company/119526/product/detail/272555/",
+    "https://go-melos.jp/products/resin-technique/",
+    "https://navio.jp/custom-manufacturing.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ナビオ 会社概要 事業内容",
+   "results": [
+    "https://www.navio.co.jp/company/outline/",
+    "https://job.mynavi.jp/28/pc/search/corp91061/outline.html",
+    "https://tokyoshigoto-young.jp/company_data/detail/43403",
+    "https://tenshoku.mynavi.jp/company/374122/",
+    "https://www.r-agent.com/company/f6753/",
+    "https://navio2.jp/%E4%BC%9A%E7%A4%BE%E6%83%85%E5%A0%B1/",
+    "https://www.navio.co.jp/business/",
+    "https://compalyze.co.jp/company/1120001086265",
+    "https://www.daijob.com/jobs/company/1713",
+    "http://www.navio.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ナビオ お問い合わせ メール",
+   "results": [
+    "https://navio.mobi/contact/",
+    "https://www.eikoh.co.jp/daigakujuken/",
+    "https://www.navio.co.jp/contact/",
+    "https://www.e-navio.com/contact.html",
+    "https://iwakulab.jp/navio/contact/",
+    "https://www.navioc.com/contact/",
+    "https://navio2.jp/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://navision.iwakiseiyaku.co.jp/contact",
+    "https://corporate.navitime.co.jp/contact/",
+    "https://www.e-navio.com/mail.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com ナビオ",
+   "results": [
+    "https://note.com/anmitun_note/n/n3cb4361d111c",
+    "https://note.com/mizuki__ryo/n/n35e685416332",
+    "https://note.com/masuda_avogadro/n/nc36f5bfbbfdb",
+    "https://note.com/masuda_avogadro/n/n61cae74c5832",
+    "https://note.com/525marimo/n/n02c5262a66ad",
+    "https://note.com/uowou_uowou/n/nf856cc5ad6a6",
+    "https://note.com/lithe_briony4551/n/naeed2a3f2a64",
+    "https://note.com/creatorsbank/n/nddf690276d4f",
+    "https://note.com/puyonpoco/n/n9cd09df19f86",
+    "https://note.com/creatorsbank/n/nefc8a7dd7623"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com ナビオ",
+   "results": [
+    "https://x.com/AKABOO_OFFICIAL/status/2051210220265783343",
+    "https://x.com/AKABOO_OFFICIAL/status/1899753441712611507",
+    "https://x.com/AKABOO_OFFICIAL/status/1687254056807661573",
+    "https://x.com/thechara_c_OSA/highlights",
+    "https://x.com/AKABOO_OFFICIAL/status/1877553663360880814",
+    "https://x.com/AKABOO_OFFICIAL/status/433926872288620544",
+    "https://x.com/thechara_c_OSA/status/2126499422372876444",
+    "https://x.com/thechara_c_OSA/status/2126603920676114452",
+    "https://x.com/AOBOOJP/status/2094969604259058025",
+    "https://x.com/naviodining"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ナビオ",
+   "results": [
+    "https://jp.linkedin.com/company/%E3%83%8A%E3%83%93%E3%82%AA%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/in/pedro-navio-2a975a3",
+    "https://www.linkedin.com/company/the-navio-group",
+    "https://www.linkedin.com/company/navio-tv",
+    "https://www.linkedin.com/company/navio-auto/",
+    "https://www.linkedin.com/in/carie-charm-navio",
+    "https://ca.linkedin.com/in/naviokwok",
+    "https://www.linkedin.com/in/john-patric-navio-84b11b260",
+    "https://ca.linkedin.com/company/navio-law",
+    "https://jp.linkedin.com/company/ナビオコンピュータ（株）"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ナビオ",
+   "results": [
+    "https://www.facebook.com/navio256/",
+    "https://www.facebook.com/groups/1076803476400880/posts/2003707973710421/",
+    "https://www.facebook.com/100076345177985/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E5%85%AC%E9%96%8B%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E6%A7%98%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%89%B5%E4%BD%9C%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%8D%E3%82%8B%E7%92%B0%E5%A2%83%E3%82%92%E6%94%AF%E3%81%88%E3%81%9F%E3%81%84-%E7%A8%8E%E7%90%86%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%83%8A%E3%83%93%E3%82%AA%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E6%94%AF%E6%8F%B4%E3%81%A8%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3%E7%A8%8E%E5%8B%99%E3%82%B2%E3%83%BC%E3%83%A0%E4%BC%9A%E7%A4%BE/1163796692841826/",
+    "https://www.facebook.com/navioimmigration/",
+    "https://www.facebook.com/p/%E4%B8%B2%E3%81%8B%E3%81%A4%E6%96%99%E7%90%86-%E6%B4%BB-%E3%83%8A%E3%83%93%E3%82%AA%E9%98%AA%E6%80%A5%E5%BA%97-100064168862600/",
+    "https://www.facebook.com/navioshipping/photos/",
+    "https://www.facebook.com/naviohalfmoonbay/",
+    "https://www.facebook.com/kabenoana.official/posts/kabenoana_official-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%A3%81%E3%81%AE%E7%A9%B4hep%E3%83%8A%E3%83%93%E3%82%AA%E5%BA%97%E3%81%A7%E3%81%99%EF%B8%8F%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BA%E3%82%AB%E3%83%BC%E3%83%89%E9%85%8D%E5%B8%83%E4%B8%AD%EF%B8%8F%E5%A3%81%E3%81%AE%E7%A9%B4hep%E3%83%8A%E3%83%93%E3%82%AA%E5%BA%97%E3%81%A7%E3%81%AF%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BA%E3%82%AB%E3%83%BC%E3%83%89%E3%82%92%E9%85%8D%E5%B8%83%E4%B8%AD%E3%81%A7%E3%81%99%EF%B8%8E/1626184326202257/",
+    "https://www.facebook.com/silvia.navio/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ナビオ note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.navio.co.jp/president/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ナビオ X 投稿",
+   "results": [
+    "https://www.naviomusic.com/navioxproject-1",
+    "https://www.b2-online.jp/navio/",
+    "https://x.com/sk816/status/2126793754560631291",
+    "https://navio-x.github.io/",
+    "https://note.com/anmitun_note/n/n3cb4361d111c",
+    "https://nav.io/",
+    "https://marufukucoffeeten.com/marufuku-news/2026%E5%B9%B410%E6%9C%8815%E6%97%A5%EF%BC%88%E6%9C%A8%EF%BC%89hep%E3%83%8A%E3%83%93%E3%82%AA%E5%BA%97-%E8%87%A8%E6%99%82%E4%BC%91%E6%A5%AD%E6%97%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "https://x.com/yome_ntr/status/1463451806814457862",
+    "https://x.com/hagimix14/status/2120836749169734024",
+    "https://search.yahoo.co.jp/realtime/search/ナビオ/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）"
+ }
+}

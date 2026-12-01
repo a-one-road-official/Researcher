@@ -9,123 +9,43 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-10T23:06:32.836974+00:00",
+ "researched_at": "2026-12-01T22:27:14.861410+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tatsuya_sabato/n/n18b97f873c54",
+    "url": "https://note.com/imuret_/n/n4518c3cf3339",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/huge_kamaitachi/n/nb162815e1151",
+    "url": "https://note.com/keiophonetics/n/n0b66e1eeac94",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://note.com/honepoo/n/n71b80ce3ced4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/karadade_yomu/n/n58b443b0e2bd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yotten1021/n/n4d25bec3d38b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/beep21/n/n32adc0e6fbdd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/koyoko/n/nd5e1dc457e2e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/driving/comments/1gxdob2/i_ran_a_red_light_i_dont_even_know_how_that/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://note.com/frederick_mouse/n/n827f1ed1ee1a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.transport.iis.u-tokyo.ac.jp/poster/031-060/46.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/07?gs=b619f93fb20720421d33d71940c98d32",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "http://library.jsce.or.jp/jsce/open/00039/200511_no32/pdf/229.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/%E4%BF%A1%E5%8F%B7%E7%84%A1%E8%A6%96%E3%81%AE%E4%BA%8B%E6%95%85%E3%81%AE%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%E3%81%8B/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mcm-www.jwu.ac.jp/~mathphys/mejirosai/m/2023/4.natsui/images/isogaba.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.sbisonpo.co.jp/car/column/column87.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.itarda.or.jp/contents/274/jirei-100.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://atomfirm.com/media/39014",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jafmate.jp/car/surveyteam_20240205.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kotsujiko.law/kasituwariai/dousi/780-784.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.moj.go.jp/content/001417818.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://bengo-line.com/post-12059/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www-hs.yamagata-u.ac.jp/wp-content/uploads/2017/11/kiyou14_07.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://note.com/jinzai_saiyo/n/n971e917c3c35",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alert_hyssop1862/n/nfc3f8b223a0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alert_hyssop1862/n/nafff45c1001e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rmondo/n/n40bb5989c0f4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nikkeisakimono/n/n6bc2cd279948",
     "status": "ok",
     "method": "http"
    },
@@ -135,32 +55,77 @@
     "method": "http"
    },
    {
-    "url": "https://improvado.io/blog/minimizing-data-discrepancies",
+    "url": "https://yukiyanai.github.io/stat2/mean-comparison.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.acceldata.io/blog/how-to-fix-conflicting-metrics-across-teams-a-practical-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.open-contracting.org/wp-content/uploads/2016/11/OCP2016-Red-flags-for-integrityshared.pdf",
+    "url": "https://tsigeto.info/2020/statu/u200619.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.commonroom.io/blog/firmographic-and-technographic-data/",
+    "url": "https://safaritech.jp/column/daihyo-nchi-kimekata",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hginsights.com/blog/firmographic-technographic-data-b2b-gtm/",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00286/020600250/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://stape.io/blog/data-discrepancies-troubleshooting",
+    "url": "https://tools.equaglobal.com/blog/excel-hazurechi-quartile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cantik.co.jp/syukyaku/a-marketing-058.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dprofessions.co.jp/%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88/10%E5%AF%BE0%E3%81%AE%E4%BA%8B%E6%95%85/%E8%B5%A4%E4%BF%A1%E5%8F%B7%E3%81%A7%E5%81%9C%E8%BB%8A%E4%B8%AD%E3%81%AB%E8%BF%BD%E7%AA%81%E3%81%95%E3%82%8C%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/modern_plover406/n/n3019eb1e7c7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wakara.co.jp/mathlog/20260801",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koutsujiko-ehime.jp/jirei/%E8%BB%8A%E4%B8%A1%E4%BF%AE%E7%90%86%E8%B2%BB%E7%94%A8%E8%AB%8B%E6%B1%82%E9%A1%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E6%89%8B%E6%96%B9%E3%81%AE%E4%BF%9D%E9%99%BA%E4%BC%9A%E7%A4%BE%E3%81%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamanaka-bengoshi.jp/2026/11/13/aka-ki-shingou-kashitsu-wariai/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://yuhigaoka-law.com/lp/kotsujiko/knowledge/whiplash/616-article/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexpert-law.com/column/koutsujiko/column-22108/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daylight-law.jp/accident/qa/shingoumushi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/%E4%BF%A1%E5%8F%B7%E7%84%A1%E8%A6%96%E3%81%AE%E4%BA%8B%E6%95%85%E3%81%AE%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%E3%81%8B/",
     "status": "ok",
     "method": "http"
    }
@@ -170,153 +135,115 @@
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） site:note.com",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n18b97f873c54",
-    "https://note.com/huge_kamaitachi/n/nb162815e1151",
-    "https://note.com/honepoo/n/n71b80ce3ced4",
-    "https://note.com/karadade_yomu/n/n58b443b0e2bd",
-    "https://note.com/yotten1021/n/n4d25bec3d38b",
-    "https://note.com/beep21/n/n32adc0e6fbdd",
-    "https://note.com/tender_garlic620/n/ne3a02baab600",
-    "https://note.com/live_with_/n/n93c2e1deeefe",
-    "https://note.com/ocaml/n/nb4b3368f1c7a",
-    "https://note.com/yomidokoro/n/n06334e795bed"
+    "https://note.com/imuret_/n/n4518c3cf3339",
+    "https://note.com/keiophonetics/n/n0b66e1eeac94",
+    "https://note.com/jinzai_saiyo/n/n971e917c3c35",
+    "https://note.com/alert_hyssop1862/n/nfc3f8b223a0e",
+    "https://note.com/alert_hyssop1862/n/nafff45c1001e",
+    "https://note.com/rmondo/n/n40bb5989c0f4",
+    "https://note.com/firm_swift5456/n/n0a308219923a"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） note",
    "results": [
-    "https://note.com/koyoko/n/nd5e1dc457e2e",
-    "https://www.reddit.com/r/driving/comments/1gxdob2/i_ran_a_red_light_i_dont_even_know_how_that/?tl=ja",
-    "https://note.com/frederick_mouse/n/n827f1ed1ee1a",
-    "https://www.transport.iis.u-tokyo.ac.jp/poster/031-060/46.pdf",
-    "https://note.shiftinc.jp/07/",
-    "http://library.jsce.or.jp/jsce/open/00039/200511_no32/pdf/229.pdf",
-    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4553",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14806",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/8.pdf",
-    "https://note.com/jinzai_saiyo/n/n971e917c3c35"
+    "https://note.com/imuret_/n/n4518c3cf3339",
+    "https://note.com/nikkeisakimono/n/n6bc2cd279948",
+    "https://biz.flora-tech.jp/ja/column/engagement-hrdev/jinji-data-dedokoro-setsumei",
+    "https://yukiyanai.github.io/stat2/mean-comparison.html",
+    "https://www.youtube.com/watch?v=9K9vHqwCGmE",
+    "https://tsigeto.info/2020/statu/u200619.pdf",
+    "https://safaritech.jp/column/daihyo-nchi-kimekata"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） やり方",
    "results": [
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/%E4%BF%A1%E5%8F%B7%E7%84%A1%E8%A6%96%E3%81%AE%E4%BA%8B%E6%95%85%E3%81%AE%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%E3%81%8B/",
-    "https://mcm-www.jwu.ac.jp/~mathphys/mejirosai/m/2023/4.natsui/images/isogaba.pdf",
-    "https://www.sbisonpo.co.jp/car/column/column87.html",
-    "https://www.itarda.or.jp/contents/274/jirei-100.pdf",
-    "https://www.reddit.com/r/driving/comments/1gxdob2/i_ran_a_red_light_i_dont_even_know_how_that/?tl=ja",
-    "https://atomfirm.com/media/39014",
-    "https://jafmate.jp/car/surveyteam_20240205.html",
-    "https://www.jikosos.net/basic-knowledge/violationpoints",
-    "https://www-hs.yamagata-u.ac.jp/wp-content/uploads/2017/11/kiyou14_07.pdf",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/00286/020600250/"
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00286/020600250/",
+    "https://tools.equaglobal.com/blog/excel-hazurechi-quartile/",
+    "https://cantik.co.jp/syukyaku/a-marketing-058.html",
+    "https://yukiyanai.github.io/stat2/mean-comparison.html",
+    "https://dprofessions.co.jp/交通事故/過失割合/10対0の事故/赤信号で停車中に追突された場合の過失割合/",
+    "https://note.com/modern_plover406/n/n3019eb1e7c7a",
+    "https://wakara.co.jp/mathlog/20260801"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） 事例",
    "results": [
-    "https://kotsujiko.law/kasituwariai/dousi/780-784.php",
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/%E4%BF%A1%E5%8F%B7%E7%84%A1%E8%A6%96%E3%81%AE%E4%BA%8B%E6%95%85%E3%81%AE%E9%81%8E%E5%A4%B1%E5%89%B2%E5%90%88%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%E3%81%8B/",
-    "https://www.moj.go.jp/content/001417818.pdf",
-    "https://www.sbisonpo.co.jp/car/column/column87.html",
-    "https://mcm-www.jwu.ac.jp/~mathphys/mejirosai/m/2023/4.natsui/images/isogaba.pdf",
-    "https://www.itarda.or.jp/contents/274/jirei-100.pdf",
-    "https://www.reddit.com/r/driving/comments/1gxdob2/i_ran_a_red_light_i_dont_even_know_how_that/?tl=ja",
-    "https://bengo-line.com/post-12059/",
-    "https://www-hs.yamagata-u.ac.jp/wp-content/uploads/2017/11/kiyou14_07.pdf",
-    "https://note.com/jinzai_saiyo/n/n971e917c3c35"
+    "https://koutsujiko-ehime.jp/jirei/車両修理費用請求額について相手方の保険会社と/",
+    "https://yamanaka-bengoshi.jp/2026/11/13/aka-ki-shingou-kashitsu-wariai/",
+    "https://yuhigaoka-law.com/lp/kotsujiko/knowledge/whiplash/616-article/",
+    "https://nexpert-law.com/column/koutsujiko/column-22108/",
+    "https://www.daylight-law.jp/accident/qa/shingoumushi/",
+    "https://dprofessions.co.jp/弁護士/よくある質問/交通事故/信号無視の事故の過失割合はどうなるか/",
+    "https://kotsujiko.asahi.com/article/1454"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data",
-   "results": [
-    "https://improvado.io/blog/minimizing-data-discrepancies",
-    "https://www.acceldata.io/blog/how-to-fix-conflicting-metrics-across-teams-a-practical-guide",
-    "https://www.open-contracting.org/wp-content/uploads/2016/11/OCP2016-Red-flags-for-integrityshared.pdf",
-    "https://www.commonroom.io/blog/firmographic-and-technographic-data/",
-    "https://hginsights.com/blog/firmographic-technographic-data-b2b-gtm/",
-    "https://stape.io/blog/data-discrepancies-troubleshooting",
-    "https://www.varsitytutors.com/practice/subjects/business-statistics/lessons/data-quality-issues",
-    "https://streamkap.com/resources-and-guides/how-to-improve-data-quality",
-    "https://www.ovaledge.com/blog/data-quality-problems",
-    "https://demandscience.com/resources/blog/firmographic-data-attributes-quality/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:note.com 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n18b97f873c54",
-    "https://note.com/huge_kamaitachi/n/nb162815e1151",
-    "https://note.com/honepoo/n/n71b80ce3ced4",
-    "https://note.com/karadade_yomu/n/n58b443b0e2bd",
-    "https://note.com/yotten1021/n/n4d25bec3d38b",
-    "https://note.com/beep21/n/n32adc0e6fbdd",
-    "https://note.com/tender_garlic620/n/ne3a02baab600",
-    "https://note.com/live_with_/n/n93c2e1deeefe",
-    "https://note.com/ocaml/n/nb4b3368f1c7a",
-    "https://note.com/ocaml/n/n27b7431b0b5e"
+    "https://note.com/jinzai_saiyo/n/n971e917c3c35",
+    "https://note.com/imuret_/n/n4518c3cf3339",
+    "https://note.com/alert_hyssop1862/n/nfc3f8b223a0e",
+    "https://note.com/rakuchi/n/n16fde60677e8",
+    "https://note.com/keiophonetics/n/n0b66e1eeac94",
+    "https://note.com/oyakusho/n/n781d38b4d3e9",
+    "https://note.com/rmondo/n/n40bb5989c0f4"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）",
    "results": [
-    "https://x.com/ysk_motoyama/article/2098917046822289495",
-    "https://x.com/engineer_num1/status/2118366541905580527",
-    "https://x.com/ai_jitan/article/2036641626198851644",
-    "https://x.com/kyookine/status/2116286857323680034",
-    "https://x.com/ninjalgogo",
-    "https://x.com/anrisan2020",
-    "https://x.com/posconchan",
-    "https://x.com/DariosSawm",
-    "https://x.com/24yoshifumi",
-    "https://x.com/propagate_life"
+    "https://x.com/kamui_fx/status/2115755520812605675",
+    "https://x.com/a_z_n3141592653/status/2121230520394961380",
+    "https://x.com/y__fixer/status/2109260260624175612",
+    "https://x.com/AKASAI_777_FURE/status/2057585625403171317",
+    "https://x.com/keimasarucool/status/2122716574645940733",
+    "https://x.com/hanimaru_draix/article/2111749732062421119",
+    "https://x.com/Hank_agli/status/2114578778777375096"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）",
    "results": [
     "https://jp.linkedin.com/pulse/corporate-red-flag-waruna-solanga-arachchi?tl=ja",
-    "https://jp.linkedin.com/pulse/stop-reacting-red-light-metrics-why-two-reds-row-rule-mark-graban-7aakc?tl=ja",
-    "https://www.linkedin.com/posts/yoichirotakehora_これは知らんかった-平均meanという用語は一般に母数を指すときに用-activity-6990495788690796544-Ig0i",
-    "https://jp.linkedin.com/pulse/when-great-opportunity-meets-blazing-red-flags-close-call-burhenne-klnbe?tl=ja",
-    "https://jp.linkedin.com/pulse/when-career-red-flags-fly-guide-handling-uncertain-mel-9jbmf?tl=ja",
-    "https://jp.linkedin.com/pulse/when-red-lights-flash-what-gibeonites-deception-teaches-joyce-ouma-glvjf?tl=ja",
-    "https://jp.linkedin.com/pulse/speak-whats-unspoken-when-adaptive-signal-recognition-lisa-bqlfc?tl=ja"
+    "https://jp.linkedin.com/posts/圭弘-岩田-059b53250_売上目標1億円-内訳がa部門4000万b部門3000万c部門3000-activity-7512829274303840256-mAw1",
+    "https://www.linkedin.com/posts/coloringoffice_グラフの色選びの参考に-新聞を見ていると限られた色数でグラフが分かりやすく表示-activity-7187786174785052672-ft09",
+    "https://www.linkedin.com/posts/nobuyuki-hamada-21bab2236_労働法-労働基準法第12条に平均賃金という規定があるその計算方法は簡単に-activity-6977015878877929472-fNMq",
+    "https://jp.linkedin.com/pulse/how-manufacture-signal-when-disappears-jeff-fagel-cyhjc?tl=ja",
+    "https://jp.linkedin.com/pulse/when-neurodiversity-treated-red-flag-what-latest-figures-tell-9ccxe?tl=ja",
+    "https://jp.linkedin.com/posts/miho-yamamoto-1b9b4a3ba_異年齢間どうしの関わりをとおして利他性が高まる-発達心理学教育心理学の文脈-activity-7451460821945335808-2_Pq"
    ],
    "engines": [
     "ddgs:bing"
@@ -326,87 +253,76 @@
   {
    "query": "site:facebook.com 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）",
    "results": [
-    "https://www.facebook.com/media/set/?set=a.1678547539062613",
-    "https://www.facebook.com/karatsukaigi/videos/火せん発射/1106163956458926/",
     "https://www.facebook.com/groups/710684710438065/posts/1196516008521597/",
-    "https://www.facebook.com/timeslesson/posts/警察官による手信号信号機の故障や災害による停電などの理由で信号機の灯火が消えた場合警察官が手信号による交通整理が行うことがありますまた信号機が点灯していたとして/1902620373119654/",
-    "https://www.facebook.com/groups/142966376175836/permalink/2580124365793346/",
-    "https://www.facebook.com/BeatlesUniv/videos/260830放送のこの場面は謎多し①なぜカメラマンは眼の前の状況を把握しているのにカメラを別の方向に向けずそのまま撮り続けているのか②なぜ調整室はワイプ映像のほ/4818245828316121/",
-    "https://www.facebook.com/yilin.yang.9/videos/平均では見えない日本人の金融資産の現実/1736522297545994/"
+    "https://www.facebook.com/un08130203/videos/いい加減にしろ中曽根泉やよい-やよいヒーデー増田裕子平川美香-どうしようもないばーさん-ドケチ極まりないただのばーさん-これ-ゆるされない-血税騙し取ってばかり/1985431119102026/",
+    "https://www.facebook.com/100027781411431/videos/1444326484548567/",
+    "https://www.facebook.com/WhyWhyScience/videos/消波ブロックは波を止めるためではなく通すために置かれています消波ブロックの形がばらばらなのは積んだときにブロックどうしの間に隙間を残すためですすきまのない防波堤/1031818173277794/",
+    "https://www.facebook.com/koichi.hige.murata/videos/お久しぶりに余裕の投稿っていうかチンタどうしとるんってお店でもみんなに聞かれるのでちょっこりご報告です17歳少しずつ目も見えず歯も抜けて寝てばっかですが食欲はあ/1187153409372071/",
+    "https://www.facebook.com/mbjapan/videos/スマホの画面が割れたとき端末ごと買い替えますかほとんどの人は画面だけを交換します建物やインフラの現場でも同じ発想が広がっています全面撤去ではなく選択的撤去へ傷ん/1109067445182528/",
+    "https://www.facebook.com/HP.maplekun/posts/交通指導課車線変更や右左折をする時には合図を出しましょう合図とは方向指示器のことですウインカーとも言いますねちゃんと合図を出せば自分の行動を相手に伝えられ交通事/1794360137534532/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） note 社長",
    "results": [
-    "https://note.com/frederick_mouse/n/n827f1ed1ee1a",
-    "https://techblitz.com/startup-interview/notraffic/",
-    "https://www.youtube.com/watch?v=WkMSPWj5FBk",
-    "https://note.shiftinc.jp/07/",
-    "https://note.com/tkira26/n/na43c16e26407",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/8.pdf",
-    "https://www.transport.iis.u-tokyo.ac.jp/poster/031-060/46.pdf",
-    "http://library.jsce.or.jp/jsce/open/00039/200511_no32/pdf/229.pdf",
-    "https://note.haba.co.jp/article/staff-notes/news/detail/486",
-    "https://note.com/showtime_0409/n/na6204e07dc19"
+    "https://note.com/jinzai_saiyo/n/n971e917c3c35",
+    "https://note.com/tm_2025/n/nf46abd1ca1c7",
+    "https://project.nikkeibp.co.jp/HumanCapital/atcl/column/00037/040900007/",
+    "https://x.com/kamui_fx/status/2115755520812605675",
+    "https://personalnote.tokyo/facilitation-04",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_経営分析の業界平均はaiに聞かずに自分で取ってくる-顧問先との面談を受-activity-7532233063951388672-mWSv",
+    "https://toyokeizai.net/articles/-/605589"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114） X 投稿",
    "results": [
-    "https://x.com/trickcal_jp/article/2117542310758207749/media/2117504721053429760",
-    "https://www.youtube.com/watch?v=edCGGeP-9D4",
-    "https://www.humancentrix.com/columns/x-btob-marketing",
-    "https://comemo.nikkei.com/n/n93c5d9c1f28a",
-    "https://www.asahi.com/articles/ASR955Q1DR95UTIL012.html",
-    "https://sinis-x.tetemarche.co.jp/blog/X-algorithm-explanation",
-    "https://www.soumu.go.jp/main_content/000938666.pdf",
-    "https://camtsuku.com/guide/3811",
-    "https://note.com/good_clover3128/n/n14f55d7214d1",
-    "https://x.com/signalz_jp/status/2115233330841215171"
+    "https://x.com/signalz_jp/status/2115233330841215171",
+    "https://x.com/inuneko_ai1122/status/2126886724181831811",
+    "https://note.com/imuret_/n/n4518c3cf3339",
+    "https://note.com/rikkun_koritutyu/n/nb9af98d416e0",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00286/020600250/",
+    "https://www.instagram.com/taku_itoh/reel/DebU-jwS_lk/",
+    "https://monoto.co.jp/faq-averagedifference-177/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/sales/sales-reporting-systems/building-reliable-sales-data-sources/",
-    "https://www.linkedin.com/top-content/business-strategy/risk-management-in-strategy/using-data-for-risk-segmentation-strategies/",
-    "https://www.linkedin.com/company/grow-with-clay",
-    "https://www.linkedin.com/top-content/business-strategy/the-role-of-data-in-business/how-data-hygiene-affects-business-performance/",
-    "https://www.linkedin.com/in/jered-heinrich",
-    "https://www.linkedin.com/in/majavoje",
-    "https://www.linkedin.com/top-content/marketing/lead-generation-techniques/how-to-use-data-for-lead-generation/",
-    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/data-hygiene-best-practices-for-sustainable-marketing/",
-    "https://www.linkedin.com/posts/james-hanzimanolis_most-people-criticize-zoominfo-for-their-activity-7393698250798706688-PXMn",
-    "https://www.linkedin.com/top-content/sales/b2b-sales-strategies/how-to-build-a-strong-abm-strategy/"
+    "https://www.linkedin.com/advice/3/your-data-sources-conflicting-how-you-reconcile-p4c8c",
+    "https://www.linkedin.com/advice/1/youre-facing-conflicting-data-sources-complex-1pdbf",
+    "https://pe.linkedin.com/advice/1/your-team-facing-conflicting-statistical-findings-how-k8hbc",
+    "https://www.linkedin.com/advice/0/youre-facing-conflicting-data-sources-project-wcjyf",
+    "https://www.linkedin.com/advice/3/youre-faced-conflicting-data-sources-how-do-you-op9dc",
+    "https://www.linkedin.com/advice/3/how-would-you-handle-conflicting-data-sets-from-knlrc",
+    "https://www.linkedin.com/advice/1/youre-facing-conflicting-data-sources-how-can-you-mmdif"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ23頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ23頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ23頁・検索12回）",
+  "実例": "記載なし（読んだ23頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-08T22:42:42.281937+00:00"
 }

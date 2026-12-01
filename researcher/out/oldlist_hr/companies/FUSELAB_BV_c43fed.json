@@ -1,0 +1,369 @@
+{
+ "name": "FUSELAB BV",
+ "aliases": [],
+ "context": "旧営業リスト｜AM service｜未接触",
+ "researched_at": "2026-12-01T22:53:04.279349+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://fuselab.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuselabcreative.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuselab3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/fuselab-rotary-extruder-fl300m/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://fuselab3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.fuselab.dfa80c589ed67a9685db7650f3f8e773.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fuselab3d.com/fl300m",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fuselab.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuselab3d.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fuselab-creative/case-study/bmw-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fuselabcreative.com/our-projects/automatize-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fuselab-creative/case-study/yz-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fuselabcreative.com/our-projects-tags/product-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/fuselab-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/fuselab-creative-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/fuselab-creative",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.companyweb.be/nl/0728835333/fuselab",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FUSELAB BV 日本 導入",
+   "results": [
+    "http://fuselab.net/",
+    "https://fuselabcreative.com/",
+    "https://fuselab3d.com/",
+    "https://idarts.co.jp/3dp/fuselab-rotary-extruder-fl300m/",
+    "https://jp.linkedin.com/company/fuselab",
+    "https://3dprinter.co.jp/product/formlabs/fuse-series/",
+    "https://formlabs.com/jp/3d-printers/fuse-1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://fuselab3d.com/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.fuselab.dfa80c589ed67a9685db7650f3f8e773.html",
+    "https://fuselab3d.com/fl300m",
+    "http://fuselab.net/",
+    "https://fuselab3d.com/about-us",
+    "https://www.linkedin.com/company/fuselab-3d",
+    "https://fuselab3d.com/technology",
+    "https://fuselab3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/fuselab-creative/case-study/bmw-customer-case-study",
+    "https://fuselabcreative.com/our-projects/automatize-platform/",
+    "https://www.casestudies.com/company/fuselab-creative/case-study/yz-customer-case-study",
+    "https://fuselabcreative.com/our-projects-tags/product-design/",
+    "https://www.featuredcustomers.com/vendor/fuselab-creative/case-studies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://fuselab3d.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.teachable.com/partners",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/fuselab-revenue",
+    "https://prospeo.io/c/fuselab-creative-revenue",
+    "https://compworth.com/company/fuselab-creative",
+    "https://www.companyweb.be/nl/0728835333/fuselab",
+    "https://www.dnb.com/business-directory/company-profiles.fuselab.dfa80c589ed67a9685db7650f3f8e773.html",
+    "https://www.privco.com/company/fuselab-creative",
+    "https://growjo.com/company/FuseLab_Creative"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FUSELAB BV",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FUSELAB BV",
+   "results": [
+    "https://x.com:8443/Fuselab0",
+    "https://x.com/fuselabcreative",
+    "https://x.com/the_fuselab",
+    "https://x.com/FuseLabCreative/with_replies",
+    "https://x.com/",
+    "https://x.com/Fuse_Lab",
+    "https://x.com/Raymond_vT/status/2123140118718660614"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FUSELAB BV",
+   "results": [
+    "https://www.linkedin.com/company/fuselab3d/",
+    "https://www.linkedin.com/company/fuselab-digital",
+    "https://cn.linkedin.com/company/fuselab-3d",
+    "https://za.linkedin.com/in/deonheunis",
+    "https://uk.linkedin.com/in/adamturl",
+    "https://lv.linkedin.com/in/chris-vonada-17a8b7186",
+    "https://www.linkedin.com/company/fuselab"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FUSELAB BV",
+   "results": [
+    "https://www.facebook.com/FuseLabCreative/",
+    "https://www.facebook.com/fuselab/",
+    "https://www.facebook.com/Fuselab3D/mentions/",
+    "https://www.facebook.com/fuselabjakarta/",
+    "https://www.facebook.com/fusolab/",
+    "https://www.facebook.com/Fuelab/",
+    "https://www.facebook.com/FuseLabCreative/services/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV note 社長",
+   "results": [
+    "https://www.linkedin.com/pub/dir/jonathan/palmaers",
+    "http://fuselab.net/",
+    "https://fuselabcreative.com/author/marc-caposino/",
+    "https://fuselabcreative.com/",
+    "https://www.dnb.com/business-directory/company-profiles.fuselab.dfa80c589ed67a9685db7650f3f8e773.html",
+    "https://digitalmarketreports.com/news/93804/fuselab-creative-ceo-2027s-real-ai-startups-will-look-like-control-rooms/",
+    "https://www.connectively.us/p/marc-caposino-2387"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FUSELAB BV X 投稿",
+   "results": [
+    "https://x.com:8443/Fuselab0",
+    "https://x.com/fuselabcreative",
+    "https://x.com/fuselabs_",
+    "https://x.com/the_fuselab",
+    "http://fuselab.net/",
+    "https://x.com/FuseLabCreative/with_replies",
+    "https://www.instagram.com/fuse_lab/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

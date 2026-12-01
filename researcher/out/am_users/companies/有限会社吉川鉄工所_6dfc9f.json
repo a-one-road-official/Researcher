@@ -1,0 +1,443 @@
+{
+ "name": "有限会社吉川鉄工所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T22:17:07.922924+00:00",
+ "official_url": "http://yskw-tk.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "吉川　剛",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "4名",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "産業部品加工・真空成形金型や圧空成形金型、抜型の設計から製造まで",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒950-0801 新潟県新潟市東区津島屋6-108-5",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "営業時間 AM8:00〜PM6:00 土・日・祝日定休",
+    "url": "https://yskw-tk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:00〜PM6:00",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間 AM8:00〜PM6:00 土・日・祝日定休",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間 AM8:00〜PM6:00 土・日・祝日定休",
+    "url": "https://yskw-tk.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "サンドブラスト/コンターマシン/エンドシル研削盤/3DCAD・CAM",
+    "url": "https://yskw-tk.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間 AM8:00〜PM6:00 土・日・祝日定休",
+    "url": "https://yskw-tk.com/facility/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "産業部品加工・真空成形金型や圧空成形金型、抜型の設計から製造まで",
+    "url": "https://yskw-tk.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "吉川鉄工所が手掛けるのは、産業機械部品やプラスチック成型金型がほとんどです",
+    "url": "https://yskw-tk.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "■一般機械加工・真空成形金型・圧空成形金型・抜型・樹脂加工・設計・製造",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "一部の加工のみから最終製品まで対応させて頂いておりますが、",
+    "url": "https://yskw-tk.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "完成までに緻密な作業を求められる中で培った、無い道具は作ってしまうアドリブ力、経験と知識に基づくアイデア力、高い技術力だけではない柔軟な職人の技術力でオーダーメイドのものづくりに対応",
+    "url": "https://yskw-tk.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "多様化するニーズに対応するため、単品物でも小回りのきいた",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "業務内容 - 株式会社吉川鉄工所 — 業務内容 - 株式会社吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > content1",
+    "url": "https://www.yoshikawa-tekkousyo.com/content1.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式会社吉川鉄工所 — 会社 案内 - 株式会社吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > content3",
+    "url": "https://www.yoshikawa-tekkousyo.com/content3.html",
+    "pass": 3
+   },
+   {
+    "quote": "吉川鉄工所 | 企業 情報 | イプロスものづくり — 吉川鉄工所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社吉川鉄工所 | 4120001048270 | Gビズインフォ — 株式 会社吉川鉄工所 | 4120001048270 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4120001048270",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社吉川鉄工所 | 加工 会社 ナビ - 営業製作所 — 有限 会社吉川鉄工所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 新潟県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/M5njnh0Ga0nS",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社吉川鉄工所 — お問い合わせ - 有限会社吉川鉄工所 有限会社吉川鉄工所 https://yoshikawairon.co.jp > shop > contact",
+    "url": "https://yoshikawairon.co.jp/shop/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 吉川鉄工所 — お問い合わせ | 株式会社 吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > inquiry",
+    "url": "https://www.yoshikawa-tekkousyo.com/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "耳を傾けられる、街の鉄工所」をモットーに、金属部品の加工・樹脂部品の",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   },
+   {
+    "quote": "■一般機械加工・真空成形金型・圧空成形金型・抜型・樹脂加工・設計・製造",
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "吉川鉄工所オンラインショップ / お問い合わせ(入力ページ)",
+    "url": "https://yoshikawairon.co.jp/shop/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご注文に関するお問い合わせには、必ず「ご注文番号」をご記入くださいますようお願いいたします",
+    "url": "https://yoshikawairon.co.jp/shop/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://www.yoshikawa-tekkousyo.com/inquiry.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yskw-tk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yskw-tk.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yskw-tk.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yskw-tk.com/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://riveting-mcn.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshikawa-tekkousyo.com/content3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2082547/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yoshikawairon.co.jp/shop/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshikawa-tekkousyo.com/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshikawa-kinzoku.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉川鉄工所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.yoshikawa-tekkousyo.com/content1.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://riveting-mcn.co.jp/",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.kiw.co.jp/prod/material/small-lot-products/small-lot"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "吉川鉄工所 会社概要 事業内容",
+   "results": [
+    "https://riveting-mcn.co.jp/company/",
+    "https://www.yoshikawa-tekkousyo.com/content3.html",
+    "https://mono.ipros.com/company/detail/2082547/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4120001048270",
+    "https://eigyo-mfg.com/service/navi/company/M5njnh0Ga0nS",
+    "https://www.yoshikawairon.com/company/greeting.html",
+    "https://ys-vacuum.com/company/profile/",
+    "https://www.buffett-code.com/company/a8oo8atr1a/",
+    "https://job.mynavi.jp/27/pc/search/corp79287/outline.html",
+    "https://yskw-tk.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "吉川鉄工所 お問い合わせ メール",
+   "results": [
+    "https://yoshikawairon.co.jp/shop/contact",
+    "https://www.yoshikawa-tekkousyo.com/inquiry.html",
+    "http://www.yoshikawa-kinzoku.co.jp/contact/",
+    "https://www.yoshiokatekkousyo.co.jp/contact/",
+    "https://riveting-mcn.co.jp/form_top/",
+    "https://mono.ipros.com/company/detail/2082547/",
+    "https://www.yoshizawa-forge.co.jp/contact/",
+    "https://www.yoshikawa-group.co.jp/recruit/entry-contact/",
+    "https://www.ykc.co.jp/inquiry/",
+    "https://yoshikawa-tekkousyo.com/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 吉川鉄工所",
+   "results": [
+    "https://note.com/bluestudio1998/n/n9087d5234d48",
+    "https://note.com/plusardor/n/n57bc4e6e440d",
+    "https://note.com/takamaz/n/nb7674ccf49ce",
+    "https://note.com/honmotoei/n/n1aea46aed427",
+    "https://note.com/ninkuboxx/n/n6677f0e8ac77",
+    "https://note.com/horse_whisperer/n/n4eaebe660683",
+    "https://note.com/uorijemat/n/n3e11838f2a87",
+    "https://note.com/tag/DX%E3%83%84%E3%83%BC%E3%83%AB",
+    "https://note.com/sankituushin/n/nb9b0be0b16ac?hl=en",
+    "https://note.com/plusardor"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 吉川鉄工所",
+   "results": [
+    "https://x.com/higashiku_of/status/1981738416308879677/photo/1",
+    "https://x.com/kutv_tvkochi/status/2126522973972513128",
+    "https://x.com/kenzounoritets1/status/2026879496985387024",
+    "https://x.com/higashiku_of",
+    "https://x.com/kenzounoritets1/status/2053071642344173653",
+    "https://x.com/kenzounoritets1/status/2053040714024620352",
+    "https://x.com/komada14760/all?lang=bg",
+    "https://x.com/manouo/status/2127230826043900382",
+    "https://x.com/funenet?lang=gl",
+    "https://jf.x.com/images/media-preview/2116037421167198388"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 吉川鉄工所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E8%AB%92/%E5%90%89%E5%B7%9D",
+    "https://jp.linkedin.com/pub/dir/+/Yoshikawa/jp-7653-%E9%9D%99%E5%B2%A1",
+    "https://jp.linkedin.com/pub/dir/%E5%BE%B9/+/jp-7685-%E5%90%8D%E5%8F%A4%E5%B1%8B",
+    "https://jp.linkedin.com/in/%E7%A7%80%E7%94%9F-%E5%B2%A9%E7%94%B0-782021144",
+    "https://jp.linkedin.com/in/%E5%A4%AA%E5%B9%B3-%E7%9F%B3%E7%94%B0-98383317a",
+    "https://jp.linkedin.com/directory/people/z-4",
+    "https://jp.linkedin.com/in/%E9%81%94%E5%89%87-%E5%A4%A7%E6%9C%A8-99b016179"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 吉川鉄工所",
+   "results": [
+    "https://www.facebook.com/yoshikawaseisakusyo/",
+    "https://www.facebook.com/100093947163415/posts/%E3%81%B2%E3%81%8C%E3%81%97%E3%81%8F%E3%83%A9%E3%82%B8%E3%82%AA%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1vol7-%E4%BB%8A%E6%97%A5%E3%82%82%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E7%A4%BE%E5%93%A1%E9%A3%9F%E5%A0%82%E3%81%8B%E3%82%89-%E6%96%B0%E6%BD%9F%E5%A4%A7%E5%AD%A6-%E9%AB%98%E6%BE%A4%E5%85%88%E7%94%9F%E7%99%BA%E6%A1%88-%E9%AB%98%E6%BE%A4%E9%99%BD%E4%BA%8C%E9%83%8E-%E6%96%B0%E6%BD%9F%E5%B8%82%E6%9D%B1%E5%8C%BA%E3%81%AE%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E4%BC%81%E6%A5%AD%E3%81%AE%E9%AD%85%E5%8A%9B%E3%82%92-%E7%99%BA%E4%BF%A1%E3%81%99%E3%82%8Bpodcast-%E4%BB%8A%E5%9B%9E/967728109702086/",
+    "https://www.facebook.com/100049313155856/posts/%E5%BB%BA%E7%AF%89%E9%89%84%E9%AA%A8%E6%A5%AD%E7%95%8C%E7%B4%99%E9%8B%BC%E6%A7%8B%E9%80%A0%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AB%E3%81%AB%E3%83%A8%E3%82%B7%E3%82%AB%E3%83%AFcorporation%E4%BB%A3%E8%A1%A8%E3%81%AE%E5%90%89%E5%B7%9D%E6%AD%A6%E3%81%A8%E5%A6%BB-%E3%83%A6%E3%83%9F%E3%81%AE%E7%B5%90%E5%A9%9A%E8%A8%98%E4%BA%8B%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%A6%E8%B2%B0%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F/3001722896599917/",
+    "https://www.facebook.com/yoichi.saida.5/posts/%E4%BB%8A%E6%97%A5%E3%82%82%E3%83%9C%E3%83%81%E3%83%9C%E3%83%81%E3%81%A8%E3%81%AA%E3%82%93%E3%81%A8%E9%89%84%E5%B7%A5%E6%89%80%E7%8A%B6%E6%85%8B%E7%AC%91%E3%81%86%E3%81%97%E3%81%8B%E3%81%AA%E3%81%84%EF%B8%8F%E3%81%BE%E3%81%A0%E3%81%BE%E3%81%A0%E3%81%A7%E3%82%93%E3%81%AA%E3%81%81%E7%AC%91/29257772423917585/",
+    "https://www.facebook.com/groups/667177138363336/posts/1335225591558484/",
+    "https://www.facebook.com/100002550199145/posts/20261023ad-%E6%A0%AA%E5%B2%A9%E7%94%B0%E9%89%84%E5%B7%A5%E6%89%80-%E6%A0%AAitk%E7%94%A3%E7%B5%8C%E6%96%B0%E8%81%9E%E7%B5%B1%E5%90%88%E7%89%88%E6%9D%B1%E6%B5%B7%E5%8C%97%E9%99%B8%E9%96%A2%E8%A5%BF%E4%B8%80%E9%83%A8%E5%9C%B0%E5%9F%9Flive-%E6%9B%B8%E8%B5%A4%E9%96%93-%E7%B4%AB%E5%8B%95-johann%EF%BE%96%EF%BE%8A%EF%BE%9D/28970523602615928/",
+    "https://www.facebook.com/jimin.official/photos/718-%E6%97%A5%E6%9C%AC%E3%82%92%E5%8F%96%E3%82%8A%E6%88%BB%E3%81%99-%E8%87%AA%E6%B0%91%E5%85%9A%E6%BC%94%E8%AA%AC%E4%BC%9A%E6%83%85%E5%A0%B1-%E6%98%8E%E6%97%A518%E6%97%A5%E3%81%AE%E8%87%AA%E6%B0%91%E5%85%9A%E5%8F%82%E9%99%A2%E9%81%B8%E6%BC%94%E8%AA%AC%E4%BC%9A%E6%83%85%E5%A0%B1%E3%82%92%E6%8E%B2%E8%BC%89%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E3%81%8A%E8%BF%91%E3%81%8F%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%AE%E9%9A%9B%E3%81%AF%E3%81%9C%E3%81%B2%E6%97%A5%E6%9C%AC%E3%82%92%E5%8F%96%E3%82%8A%E6%88%BB%E3%81%99%E6%88%A6%E3%81%84%E3%81%AB%E6%8C%91%E3%82%80%E6%94%BF%E6%B2%BB%E5%AE%B6%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%94%E6%B3%A8%E7%9B%AE%E3%81%8F/525867344133456/",
+    "https://www.facebook.com/groups/667177138363336/posts/1370521714695538/",
+    "https://www.facebook.com/teteteconsortium/posts/%E5%87%BA%E5%B1%95%E8%80%85%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B-%E5%BE%8C%E8%97%A4%E9%89%84%E5%B7%A5%E6%89%80-g_goods_gototec-%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%8C%E7%9B%9B%E3%82%93%E3%81%AA%E6%96%B0%E6%BD%9F%E3%81%AF%E7%87%95%E4%B8%89%E6%9D%A1%E3%81%AB%E3%81%A6%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E9%95%B7%E5%B9%B4%E9%87%91%E5%B1%9E%E3%81%A8%E5%90%91%E3%81%8D%E5%90%88%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%9F%B9%E3%81%A3%E3%81%9F%E6%8A%80%E8%A1%93%E3%81%A8%E7%B5%8C%E9%A8%93%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%84%E3%83%AD%E3%83%9C/722059653789808/",
+    "https://www.facebook.com/ayumu.eguchi.9/posts/%E7%8B%A9%E9%87%8E%E6%B3%B0%E3%83%BCworld-peace%E5%92%8C%E6%B4%8B%E8%9E%8D%E5%90%88%E3%81%AE%E9%9F%BF-%E7%AC%9B%E5%92%8C%E5%A4%AA%E9%BC%93%E3%83%94%E3%82%A2%E3%83%8E%E5%B9%B3%E5%92%8C%E3%82%84%E3%81%99%E3%82%89%E3%81%8E%E5%85%B1%E7%94%9F%E3%82%92%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AB%E3%81%97%E3%81%9F%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%97%A5%E6%9C%AC%E3%81%AE%E4%BC%9D%E7%B5%B1%E9%9F%B3%E6%A5%BD%E3%81%A8%E7%8F%BE%E4%BB%A3%E9%9F%B3%E6%A5%BD%E3%81%AE%E8%9E%8D%E5%90%88%E3%81%AB%E3%82%88%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E6%96%87%E5%8C%96%E4%BE%A1%E5%80%A4%E3%81%AE%E5%89%B5%E9%80%A0%E3%82%84%E5%9C%B0%E5%9F%9F/27091415517161180/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "吉川鉄工所 note 社長",
+   "results": [
+    "https://note.com/toruy",
+    "https://note.com/toruy/n/n803600190f0f",
+    "https://note.com/tag/%E9%89%84%E5%B7%A5%E6%89%80",
+    "https://note.com/toruy/n/n161375dc4815",
+    "https://note.com/aoki_sf/n/n998c1ae585d5",
+    "https://note.com/take_yoshikawa",
+    "https://www.instagram.com/reel/DW0GeVfgcNg/",
+    "https://www.san-noji.com/",
+    "https://allsmart.co.jp/news/news-10592/",
+    "https://www.yoshikawairon.com/company/greeting.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "吉川鉄工所 X 投稿",
+   "results": [
+    "https://higashi-of.niigata.jp/company/yoshikawa/",
+    "https://x.com/higashiku_of/status/1981738416308879677/photo/1",
+    "https://riveting-mcn.co.jp/",
+    "https://www.yoshikawa-tekkousyo.com/",
+    "https://www.instagram.com/p/DME9wkzvh1W/",
+    "https://yoshikawairon.co.jp/",
+    "https://yskw-tk.com/",
+    "https://www.city.yoshikawa.saitama.jp/index.cfm/27,77907,180,1198,html",
+    "https://r.goope.jp/sr-03-0352410014/about",
+    "https://www.instagram.com/p/Cmdu5TOv7Lf/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

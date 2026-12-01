@@ -1,0 +1,1491 @@
+{
+ "name": "化成工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T22:18:01.111948+00:00",
+ "official_url": "http://www.kasei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　中島　秀明 代表取締役社長　小池　裕治",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　落合　孝洋",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　三輪　浩樹",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社　〒395-0301 長野県下伊那郡阿智村春日1533-1 Tel:0265-43-2531（代表）　Fax:0265-43-3379 Google Mapで見る つくば営業所　〒305-0033　茨城県つくば市東新井2-1 Tel:029-860-1606（代表）　Fax:029-852-1053 Google Mapで見る",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "LIMA Technology Center,Special Economic Zone,Lipa City,Batangas,Philippines （フィリピン、リマ・テクノロジーセンター、輸出加工区内） Tel:63-43-981-1000 Fax:63-43-981-0914 Google Mapで見る",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "517/3 Moo 9, Kabinburi-Korat Rd.,T.Nongki,A. Kabinburi Prachinburi 25110 THAILAND （タイ国、プラチンブリ県、カビンブリ工業団地内） Tel:63-37-455-196〜8 Fax:66-37-455-199 Google Mapで見る",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "label": "本社郵便番号",
+    "value": "395-0301",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "長野県下伊那郡阿智村春日1533-1",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社電話番号",
+    "value": "0265-43-2531",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "長野県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "福岡県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "埼玉県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "群馬県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "佐賀県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "愛知県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "石川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "200名",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "400名",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "250名",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "150名（パート含めて200名）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "事業内容 当社は、プラスチック製品および金型の製造・販売を主軸としたものづくり企業です。金型の設計・製作から、射出成形、加工、塗装、レーザー刻印、組立までを自社内で一貫して対応しています。 この一貫生産体制により、開発段階から量産までスムーズに対応できるため、高品質・短納期・コスト最適化を実現しています。主に自動車部品やOA機器部品といった高い精度が求められる分野を中心に、多様なニーズに応える製品づくりを行っています。 検索ワード #化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日1",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "58億円（2025年3月） 63億円（2026年3月）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "58億円（2025年3月）\n63億円（2026年3月）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "住友電装株式会社、オートリブ株式会社、矢崎総業株式会社、セイコーエプソン株式会社",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "【材質】PA66",
+    "url": "https://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "日産自動車向け繊維機械の樹脂化開発業務開始",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【材質】PA66",
+    "url": "http://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "近年はPPSなどのスーパーエンプラ材の成形にも注力しています",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "#化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日120日以上 #有給取りやすい #ワークライフバランス＃TOYOTA＃EPSON＃住友電装＃autoliv#矢崎総業＃マツダ＃日産＃HONDA",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "希少性の高いフッ素樹脂加工を強みに、半導体向けを中心に堅調な需要を獲得している同社ですが、",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "（※フッ素樹脂部品を消耗品として調達するメーカーやフッ素樹脂部品を販売する商社など）",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "・マシニングや旋盤等の樹脂切削可能な機械を保有する企業、など",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "新興国の安価品との価格競争で差別化が難しくなった高吸水性樹脂(紙おむつなどの吸水材)事業から撤退し、中国の生産事業も手放した",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "高吸水性樹脂から撤退したトイレタリー・ヘルスケア分野も売上が大きく減っている",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "最近撤退した高吸水性樹脂は、まさに差別化が難しくなった汎用品の典型だった",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "かつては高吸水性樹脂（SAP）など事業の重なりが大きく、2019年には経営統合を決定",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成は2024年度までに高吸水性樹脂（SAP）事業から撤退し、中国の生産事業も整理しました",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー分野（新型Liイオン2次電池/全樹脂電池、2021年量産化）、エレクトロニクス分野（電気電子・半導体・光学部材）、バイオメディカル分野（非吸収性局所止血材、検査薬）での製品開発を推進",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "2019年折り曲げ可能な全樹脂型リチウムイオン電池をベンチャーのAPBと共同開発",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "2024年高吸水性樹脂事業から撤退",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "紙おむつの吸水材である高吸水性樹脂（SAP）と、中国での生産事業から撤退した",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "化成工業では、金型設計から成形・組立まで、すべての工程を自社内で一貫対応",
+    "url": "https://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な小型部品から大型部品まで、豊富な実績と技術力で、自動車メーカー様のニーズをカタチにします",
+    "url": "https://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "化成工業は創業以来、プラスチック金型の設計・製作から成形加工まで、一貫したモノづくりを礎に発展してまいりました",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の精密部品から自動車内装品といった大型製品に至るまで、さまざまなニーズに応える成形技術を磨き続けるとともに、OA機器の進化とともに当社内での製品組立までを担う体制を確立し、総合的な生産力を培ってまいりました",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日産自動車向け繊維機械の樹脂化開発業務開始",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "K&K MOLDING, INC.に金型工場設立、操業開始",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "化成工業では、金型設計から成形・組立まで、すべての工程を自社内で一貫対応",
+    "url": "http://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な小型部品から大型部品まで、豊富な実績と技術力で、自動車メーカー様のニーズをカタチにします",
+    "url": "http://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・部品製造・組立・供給までの一貫したシステムを構築",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "グループで唯一、金型工場を保有し、金型メンテナンス・修理・現地向け金型製作を実施しています",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機／レーザー加工機／スピンドル方式塗装設備／金型メンテナンス設備／CAD システム／精密測定器類／二次加工設備 他",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "精密成形～組立工程までの一貫生産を築き上げ、カ―メーカーのタイにおける生産拡大を背景に自動車向け製品を中心にアジアの生産・供給の集積基地としての役割を果たす",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "満点の星が見える場所阿智で私たちと共に働きませんか？自動車部品用のプラスチック製品を扱う「化成工業(株)」",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社はこの地でプラスチックを成形し、自動車部品・OA部品などの製造を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの身の回りにある自動車や通信機器などの製品は、多くの精密部品によって支えられています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社の大きな特徴は、金型の設計・製作から成形、加工、塗装、組立までを自社で一貫して対応できる生産体制にあります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品やOA機器部品といった高精度が求められる分野において、多くの企業から信頼を獲得しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内工場（長野県）では、セイコーエプソン様のOA機器部品や主にトヨタ自動車様向けの自動車部品を中心に、精密かつ高品質なプラスチック製品の製造を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、プラスチック製品および金型の製造・販売を主軸としたものづくり企業です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計・製作から、射出成形、加工、塗装、レーザー刻印、組立までを自社内で一貫して対応しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "主に自動車部品やOA機器部品といった高い精度が求められる分野を中心に、多様なニーズに応える製品づくりを行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "#化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日120日以上 #有給取りやすい #ワークライフバランス＃TOYOTA＃EPSON＃住友電装＃autoliv#矢崎総業＃マツダ＃日産＃HONDA",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "飯田短期大学、飯田女子短期大学、飯田コアカレッジ、大原簿記情報ビジネス医療専門学校松本校",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "希少性の高いフッ素樹脂加工を強みに、半導体向けを中心に堅調な需要を獲得している同社ですが、",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "これは少量多品種を扱い、日々の受注状況に応じて、柔軟に生産計画を調整する同社の強みでもありますが、半導体市場の拡大による受注増により、従来のやり方では対応が難しくなってきています",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "紙おむつの吸水材から自動車のシート、化粧品、半導体材料まで、最終製品の名前は表に出ないが、その内側で効いている",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "手がけるのは機能性化学品で、自動車のシートに使うウレタン原料、紙おむつなどの衛生材料、化粧品や洗剤に入る界面活性剤、半導体やコンデンサ向けの電子材料まで幅広い",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "最大の稼ぎ頭は石油・自動車分野で、売上は約483億円",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "潤滑油の添加剤や、自動車シートに使うポリウレタンフォーム原料が柱だ",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "半導体市場が堅調で情報・電気電子分野は売上も営業利益も伸びた一方、自動車シート向けの国内ウレタン原料は海外安価品の攻勢で苦戦し、石油・自動車分野は売上を落とした",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそ会社は、半導体材料のように独自の価値で勝負できる",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "半導体分野の材料拡販に向けたマーケティングや、小型反応槽の導入による小規模高付加価値テーマの推進も具体策として動いている",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "新たな成長の柱としては、人工タンパク質シルクエラスチンを使った創傷治癒材の独占販売権を製薬会社へ供与したほか、匂いセンサー、農業資材向けペプチド、陸上養殖、電池部材といった食と医療を軸にした新規事業にも布石を打っている",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品向け高付加価値製品の需要増",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "半導体市場向け材料や、アルミ電解コンデンサ用電解液など高付加価値品が伸びています",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・AI銘柄2社比較記事【有料記事まとめ】",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "注力製品は特殊繊維用薬剤、特殊電子部品用薬剤、潤滑油添加剤、永久帯電防止剤、医療・医薬関連",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー分野（新型Liイオン2次電池/全樹脂電池、2021年量産化）、エレクトロニクス分野（電気電子・半導体・光学部材）、バイオメディカル分野（非吸収性局所止血材、検査薬）での製品開発を推進",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "洗剤原料から自動車シート原料、半導体関連材料まで扱う",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "有報は理由を、半導体分野の好調、事業撤退による収益性の改善、サプライチェーンの効率化と説明する",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "【工程】成形⇒加工（アニール）⇒加工（カラーカシメ・STUD CLAMP挿入)",
+    "url": "https://www.kasei.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【工程】成形⇒加工（アニール）⇒加工（カラーカシメ・STUD CLAMP挿入)",
+    "url": "http://www.kasei.co.jp/product/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "情報をリアルタイムに処理し、製品の供給と",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の精密部品から自動車内装品といった大型製品に至るまで、さまざまなニーズに応える成形技術を磨き続けるとともに、OA機器の進化とともに当社内での製品組立までを担う体制を確立し、総合的な生産力を培ってまいりました",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密成形～組立工程までの一貫生産を築き上げ、カ―メーカーのタイにおける生産拡大を背景に自動車向け製品を中心にアジアの生産・供給の集積基地としての役割を果たす",
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "pass": 1
+   },
+   {
+    "quote": "満点の星が見える場所阿智で私たちと共に働きませんか？自動車部品用のプラスチック製品を扱う「化成工業(株)」",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの身の回りにある自動車や通信機器などの製品は、多くの精密部品によって支えられています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "一つの製品が完成するまでのすべての工程を社内で完結できることで、品質の安定化とスピード対応を実現",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、精密な小型部品から大型製品まで対応できる技術力も強みの一つです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "チームで協力しながら製品を完成させていくプロセスは、大きなやりがいにつながります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "目に見えない部分で製品を支えるプラスチック部品ですが、その品質が製品全体の価値を左右します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内工場（長野県）では、セイコーエプソン様のOA機器部品や主にトヨタ自動車様向けの自動車部品を中心に、精密かつ高品質なプラスチック製品の製造を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、プリウスのエアバックカバーや、シートベルトのバックルなど、皆様の身近なところにある製品を製造しているのが当社の特徴です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、海外拠点（フィリピン・タイなど）にも生産体制を構築しており、グローバルにお取引のあるお客様のニーズに応じた製品供給が可能です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、プラスチック製品および金型の製造・販売を主軸としたものづくり企業です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "主に自動車部品やOA機器部品といった高い精度が求められる分野を中心に、多様なニーズに応える製品づくりを行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "#化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日120日以上 #有給取りやすい #ワークライフバランス＃TOYOTA＃EPSON＃住友電装＃autoliv#矢崎総業＃マツダ＃日産＃HONDA",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "の場合は、右の「製品について」を選んでからフォームへの記入をお願いします",
+    "url": "https://tksc.com/ja/contact/company",
+    "pass": 3
+   },
+   {
+    "quote": "紙おむつの吸水材から自動車のシート、化粧品、半導体材料まで、最終製品の名前は表に出ないが、その内側で効いている",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "最終製品の表側に社名が出ることはまずないが、暮らしの細部に素材として入り込んでいる",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "どれも最終製品の素材であり、特定の市況や産業の浮き沈みを受けやすい",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "最終製品の名前は出ないが、車・衛生用品・電子機器・建材と、生活の広い範囲に素材として入り込んでいるのが分かる",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "狙いは、カーボンニュートラルと生活の質の向上に貢献する注力5製品群に研究開発と設備投資を集中させ、価格競争に晒される汎用品から独自価値を出せる製品へポートフォリオを組み替えることだ",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・電子部品向け高付加価値製品の需要増",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "注力製品は特殊繊維用薬剤、特殊電子部品用薬剤、潤滑油添加剤、永久帯電防止剤、医療・医薬関連",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー分野（新型Liイオン2次電池/全樹脂電池、2021年量産化）、エレクトロニクス分野（電気電子・半導体・光学部材）、バイオメディカル分野（非吸収性局所止血材、検査薬）での製品開発を推進",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "収益性の高い製品があるのだが、そんなことより記述がおかしい",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "”高付加価値製品群”：スケール（縦の目盛り）がおかしなことに",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "面接での使い方：志望動機では「汎用品で戦わず、独自の価値を出せる製品へ移る会社だから」と語れる",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業 案内 - 化成工業株式会社 — 事業 案内 - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > business",
+    "url": "https://www.kasei.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - 化成工業株式会社 — 企業 情報 - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > company",
+    "url": "https://www.kasei.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "化成工業 (株)の新卒採用・ 会社概要 | マイナビ2027 — 化成工業 (株)の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp91802 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "化成工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze — 化成工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/2100001022881",
+    "pass": 3
+   },
+   {
+    "quote": "化成工業 | 企業 情報 - イプロス — 化成工業 | 企業 情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/1391958/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 三洋化成工業 — お問い合わせ - 三洋化成工業 三洋化成工業株式会社 https://www.sanyo-chemical.co.jp > contact",
+    "url": "https://www.sanyo-chemical.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 化成工業株式会社 — お問い合わせ - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > contact",
+    "url": "https://www.kasei.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 会社について - 司化成工業株式会社 — お問い合わせ - 会社について - 司化成工業株式会社 司化成工業株式会社 https://tksc.com > contact > company",
+    "url": "https://tksc.com/ja/contact/company",
+    "pass": 3
+   },
+   {
+    "quote": "東京 化成工業 お問い合わせ フォーム — 東京 化成工業 お問い合わせ フォーム tokyokaseikogyo-co-jp.prm-ssl.jp https://tokyokaseikogyo-co-jp.prm-ssl.jp > form",
+    "url": "https://tokyokaseikogyo-co-jp.prm-ssl.jp/form.htm",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 昭和 化成工業 株式会社 kvc 塩化ビニール コンパウンド — お問合せ | 昭和 化成工業 株式会社 kvc 塩化ビニール コンパウンド showakvc.co.jp https://www.showakvc.co.jp > inquiry",
+    "url": "https://www.showakvc.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 会社について | 司化成工業株式会社",
+    "url": "https://tksc.com/ja/contact/company",
+    "pass": 3
+   },
+   {
+    "quote": "弊社に関するお問い合わせは、下記フォームよりお願いいたします",
+    "url": "https://tksc.com/ja/contact/company",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせの内容により返信にお時間を要する場合もありますことご了承ください",
+    "url": "https://tksc.com/ja/contact/company",
+    "pass": 3
+   },
+   {
+    "quote": "メールサーバーやファイルサーバーのクラウド化により、外出先でもスムーズに業務ができるように",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "投資先企業のご紹介（河本 化成工業 株式会社②） - note 投資先企業のご紹介（河本 化成工業 株式会社②） - note note https://note.com > ビジネス > キャリア・働き方",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "三洋 化成工業 の年収｜30歳で578万は妥当か【2027年最新】 三洋 化成工業 の年収｜30歳で578万は妥当か【2027年最新】 note https://note.com > キャリア > 企業分析",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "日本触媒（4114）vs 三洋 化成工業 （4471）— 事業成長力を ... 日本触媒（4114）vs 三洋 化成工業 （4471）— 事業成長力を ... note https://note.com > ビジネス > 会計・財務・経理",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介 / 馬居 化成工業 株式会社 / 「イノベーションで世界を ... 自己紹介 / 馬居 化成工業 株式会社 / 「イノベーションで世界を ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "資本コスト 4471 三洋 化成工業 資料の作り方に問題あり ... - note 資本コスト 4471 三洋 化成工業 資料の作り方に問題あり ... - note note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "三洋 化成工業 ｜28卒就活×IR資料分析——売上を346億 ... - note 三洋 化成工業 ｜28卒就活×IR資料分析——売上を346億 ... - note note https://note.com > キャリア > 就職活動",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "これは少量多品種を扱い、日々の受注状況に応じて、柔軟に生産計画を調整する同社の強みでもありますが、半導体市場の拡大による受注増により、従来のやり方では対応が難しくなってきています",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "逆質問は「少量多品種のなかで、稼働率はどう高めますか」が使える",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "投資先企業のご紹介（河本化成工業株式会社②）｜中小革新基盤株式会社",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "投資先企業のご紹介（河本化成工業株式会社②）",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "前回の記事では、河本化成工業の事業内容や取り巻く事業環境について触れました。希少性の高いフッ素樹脂加工を強みに、半導体向けを中心に堅調な需要を獲得している同社ですが、",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月の遠野工場の立ち上げを控え、組織として今まさに大きな転換点を迎えています。",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、同社が抱えている課題と、それに対して現在進めている取り組みについて紹介します。",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "課題①：新工場の立ち上げを予定しているものの、新規営業を進められていない",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "新工場の稼働により、生産キャパシティはこれまでより大きく拡大します。一方で、",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "その増加分に見合う受注が十分に確保できておらず、大きな懸念となっていました。",
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業の年収｜30歳で578万は妥当か【2027年最新】｜企業スコープ_ハイクラス向け企業分析",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業の年収｜30歳で578万は妥当か【2027年最新】",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "界面活性剤や機能性化学品を、暮らしのあらゆる場面に静かに供給している会社がある。紙おむつの吸水材から自動車のシート、化粧品、半導体材料まで、最終製品の名前は表に出ないが、その内側で効いている。三洋化成工業だ。連結売上は約1,279億円。化学メーカーとしては中堅の規模に収まる。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "その三洋化成で働く社員の30歳時点の年収相場は、調査ベースで約578万円。単体の平均年収822万円という数字だけを見ると高給に映るが、これは平均年齢42.9歳・平均勤続18.6年という、中堅以上が厚い母集団の平均だ。30歳の総合職が実際に手にする水準は、もう少し地に足のついた数字になる。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "暮らしを支える機能化学品メーカーで、30歳578万円という年収は妥当なのか。直近5期では一度純損失を計上した後に黒字へ戻している局面もある。本記事では、最新の有価証券報告書、IR資料、社員クチコミといった一次データから、知名度だけでは見えてこない三洋化成工業の本質を読み解いていく。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "「界面活性剤の会社」と言われても、ピンと来る人は少ない。だが決算書を開くと、この会社が生活のどれだけ広い範囲に関わっているかが見えてくる。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "連結売上は約1,279億円。手がけるのは機能性化学品で、自動車のシートに使うウレタン原料、紙おむつなどの衛生材料、化粧品や洗剤に入る界面活性剤、半導体やコンデンサ向けの電子材料まで幅広い。最終製品の表側に社名が出ることはまずないが、暮らしの細部に素材として入り込んでいる。三井系の化学メーカーで、京都に本社を置く。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "平均年収は単体で822万円。ただしこれは平均年齢42.9歳・平均勤続18.6年という、勤続の長い社員が厚い母集団の数字だ。単体の従業員1,267人には、名古屋工場や衣浦工場で交替勤務に就く技能職も多く含まれる。つまり822万円は、工場の現業を含めた全体の平均であり、30歳の総合職(技術・研究・営業)が受け取る額とは体感が違う。後で詳しく見るが、調査ベースの30歳時点の年収相場は約578万円。",
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "pass": 3
+   },
+   {
+    "quote": "日本触媒（4114）vs 三洋化成工業（4471）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "日本触媒（4114）vs 三洋化成工業（4471）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "【SAP世界首位を磨く日本触媒 vs SAP撤退で高付加価値化する三洋化成 — “統合を目指した2社”の現在地】",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "日本触媒：東証プライム、3月期、IFRS・連結",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業：東証プライム、3月期、日本基準・連結",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "会計基準が異なるため、営業利益などの単純比較は参考値です",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "両社とも今回の調査範囲では、上場廃止予定・TOB・MBO・新たな経営統合など記事生成を止める公表は確認していません",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "株価は、Web上で両社を同一条件で安定して確認できた2026年7月28日終値を参考値として使用",
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介 / 馬居化成工業株式会社 / 「イノベーションで世界をやわらかく」｜馬居化成工業株式会社",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介 / 馬居化成工業株式会社 / 「イノベーションで世界をやわらかく」",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "1599年、馬居化成工業株式会社の物語は始まりました。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "時代ごとに人々の暮らしは変わり、求められるものも変わってきました。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "その度に私たちは、化学の力を工夫し、進化させ、社会に応えてきました。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "新しい技術や素材が生まれる度、世界は少し“やわらかく”なっていきます。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "固く閉じていた課題がほぐれ、人と社会の動きがしなやかに繋がっていく。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "その積み重ねが、寛容な社会の実現に貢献することを、信じています。",
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "pass": 3
+   },
+   {
+    "quote": "資本コスト 4471 三洋化成工業 資料の作り方に問題あり？ まじめに取り組んでいる印象ですが・・・残念｜小野和彦",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "資本コスト 4471 三洋化成工業 資料の作り方に問題あり？ まじめに取り組んでいる印象ですが・・・残念",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "”資本コストや株価を意識した経営の実現に向けた対応”",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "を要請。対応をした企業を対象に、内容をチェックしています。",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "特に、PBR1倍割れでディスカウントしてしまっている企業に変化があるかを見ています。",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "注力製品は特殊繊維用薬剤、特殊電子部品用薬剤、潤滑油添加剤、永久帯電防止剤、医療・医薬関連。",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー分野（新型Liイオン2次電池/全樹脂電池、2021年量産化）、エレクトロニクス分野（電気電子・半導体・光学部材）、バイオメディカル分野（非吸収性局所止血材、検査薬）での製品開発を推進。",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商<8015>、東レ<3402>の持分法適用会社。",
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業｜28卒就活×IR資料分析——売上を346億円減らして利益率を上げた（4471）｜有価証券報告書で読む企業研究・面接対策｜やましゃん@IR就活",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業｜28卒就活×IR資料分析——売上を346億円減らして利益率を上げた（4471）｜有価証券報告書で読む企業研究・面接対策",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "三洋化成工業を受ける就活生は必ず読んでほしい。また、三洋化成工業に勤める若手社員、中間管理職の方にも読んでほしい。自社の有価証券報告書を通しで読んだことがある社員は、ほとんどいない。この記事を最後まで理解できれば、あなたは三洋化成工業の面接官より、この会社の論点を整理して語れるようになる。",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事の数値は、三洋化成工業株式会社 有価証券報告書 第102期（2025年4月1日－2026年3月31日）、および2027年3月期第1四半期決算短信・業績予想の修正及び配当予想の修正（増配）に関するお知らせ・自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定に関するお知らせ（いずれも2026年8月5日公表）に基づきます。",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "です。この会社が5期で売上を346億円減らした理由、それでも営業利益率が5.9％から7.8％へ上がった仕組み、",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "当期純利益156億円のうち何が一過性なのか",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "、新しい「中期経営計画2030」が掲げる2030年度営業利益200億円・ROE8％以上との距離、そして報告セグメントを5つから3つへ組み替えた意味まで読めます。",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   },
+   {
+    "quote": "です。業界の構造的課題と追い風、面接前に押さえる最新ニュース10本、内定者の選考と面接攻略、職種別キャリアと年収、働く環境の現実、IRで差をつける面接回答例と逆質問集、総合評価を収めています。",
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "東京 化成工業 株式会社 (@TCI_J) / X 東京 化成工業 株式会社 (@TCI_J) / X X https://x.com > TCI_J",
+    "url": "https://x.com/TCI_J",
+    "pass": 3
+   },
+   {
+    "quote": "中興 化成工業 株式会社 (@chukoh_chemical) / X 中興 化成工業 株式会社 (@chukoh_chemical) / X X https://x.com > chukoh_chemical",
+    "url": "https://x.com/chukoh_chemical",
+    "pass": 3
+   },
+   {
+    "quote": "司 化成工業 株式会社 | Creating the Future Together - X 司 化成工業 株式会社 | Creating the Future Together - X X https://x.com > tsukasachemical",
+    "url": "https://x.com/tsukasachemical",
+    "pass": 3
+   },
+   {
+    "quote": "中京 化成工業 株式会社 (@chukyokasei) / X 中京 化成工業 株式会社 (@chukyokasei) / X X https://x.com > chukyokasei",
+    "url": "https://x.com/chukyokasei",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "三洋 化成工業 （株） - LinkedIn 三洋 化成工業 （株） - LinkedIn LinkedIn https://www.linkedin.com > 三洋化成工業（株）",
+    "url": "https://www.linkedin.com/company/%E4%B8%89%E6%B4%8B%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "四国 化成工業 （株） - LinkedIn 四国 化成工業 （株） - LinkedIn LinkedIn Ireland https://ie.linkedin.com > company > 四国化成工業（株）",
+    "url": "https://ie.linkedin.com/company/%E5%9B%9B%E5%9B%BD%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89?trk=similar-pages_result-card_full-click",
+    "pass": 3
+   },
+   {
+    "quote": "前澤 化成工業 （株） - LinkedIn 前澤 化成工業 （株） - LinkedIn LinkedIn https://www.linkedin.com > 前澤化成工業（株）",
+    "url": "https://www.linkedin.com/company/%E5%89%8D%E6%BE%A4%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "中興 化成工業 株式会社 - LinkedIn 中興 化成工業 株式会社 - LinkedIn LinkedIn https://jp.linkedin.com > chukoh-chemical-industries",
+    "url": "https://jp.linkedin.com/company/chukoh-chemical-industries",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "中京 化成工業 株式会社 - Facebook 中京 化成工業 株式会社 - Facebook Facebook https://www.facebook.com > chukyokaseikogyo",
+    "url": "https://www.facebook.com/chukyokaseikogyo/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "東京 化成工業 株式会社 | Chuo-ku Tokyo - Facebook 東京 化成工業 株式会社 | Chuo-ku Tokyo - Facebook Facebook https://www.facebook.com > ... > Chemical Company",
+    "url": "https://www.facebook.com/tci.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "関東 化成工業 株式会社 (@kantokaseikogyo) - Facebook 関東 化成工業 株式会社 (@kantokaseikogyo) - Facebook Facebook https://www.facebook.com > kantokaseikogyo",
+    "url": "https://www.facebook.com/kantokaseikogyo/",
+    "pass": 3
+   },
+   {
+    "quote": "中部 化成工業 株式会社 | Tsu-shi Mie - Facebook 中部 化成工業 株式会社 | Tsu-shi Mie - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/Chubukasei/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kasei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/product/housing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kasei.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/product/oa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kasei.co.jp/product/oa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kasei.co.jp/product/housing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kasei.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/company/overseas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/recruit/new/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasei.co.jp/recruit/career/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kasei.co.jp/images/product/car-mv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal-btn.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/modal08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/housing-mv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kasei.co.jp/images/product/oa-mv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanyo-chemical.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tksc.com/ja/contact/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/nd37bf503c235",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TCI_J",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chukoh_chemical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tsukasachemical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chukyokasei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/%E4%B8%89%E6%B4%8B%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ie.linkedin.com/company/%E5%9B%9B%E5%9B%BD%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89?trk=similar-pages_result-card_full-click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/%E5%89%8D%E6%BE%A4%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/chukoh-chemical-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chukyokaseikogyo/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tci.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kantokaseikogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Chubukasei/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/umaichem/n/n325003081c02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TCI_J",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "化成工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://shinko56.com/plastic.html",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.mino-chemical-ind.co.jp/faq.php",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.ipros.com/cg1/成形/小ロット/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "化成工業 会社概要 事業内容",
+   "results": [
+    "https://www.kasei.co.jp/business/",
+    "https://www.kasei.co.jp/company/",
+    "https://job.mynavi.jp/27/pc/search/corp91802/outline.html",
+    "https://compalyze.co.jp/company/2100001022881",
+    "https://www.ipros.com/company/detail/1391958/",
+    "https://minamishinshu.jp/enterprise_navi/020/",
+    "https://www.buffett-code.com/company/0azbr83l75/",
+    "https://baseconnect.in/companies/dfa85884-8c79-4459-a5df-282c8e7cb0c1",
+    "https://www.kasei.co.jp/value/",
+    "http://www.kasei.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "化成工業 お問い合わせ メール",
+   "results": [
+    "https://www.sanyo-chemical.co.jp/contact",
+    "https://www.kasei.co.jp/contact/",
+    "https://tksc.com/ja/contact/company",
+    "https://tokyokaseikogyo-co-jp.prm-ssl.jp/form.htm",
+    "https://www.showakvc.co.jp/inquiry/",
+    "https://nittokaseikogyo.co.jp/contact.html",
+    "https://www.daido-kasei.co.jp/contact.php",
+    "https://www.tcichemicals.com/JP/ja/contact-us",
+    "https://reg34.smp.ne.jp/regist/is?SMPFORM=ohtc-lerfrb-8524f69549295da0fb9be650444cfbe1&parameter=5",
+    "https://www.tci.tokai.co.jp/information/index.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 化成工業",
+   "results": [
+    "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "https://note.com/company_scope/n/nd37bf503c235",
+    "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "https://note.com/umaichem/n/n325003081c02",
+    "https://note.com/jsgp_999/n/n01d86ae1a2cc",
+    "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "https://note.com/buffekk/n/n7697b311a15e",
+    "https://note.com/umaichem",
+    "https://note.com/umaichem/n/ncfc1325cc66f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com 化成工業",
+   "results": [
+    "https://x.com/TCI_J",
+    "https://x.com/chukoh_chemical",
+    "https://x.com/tsukasachemical",
+    "https://x.com/chukyokasei",
+    "https://x.com/sanyochemical",
+    "https://x.com/hokurikukasei_k",
+    "https://x.com/TCI_J/status/2125877579873710221",
+    "https://x.com/kHPsEhGWF9cGSP0",
+    "https://x.com/TCI_J/status/2119988790219460801",
+    "https://x.com/B8kQnQYFry2qIc4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com 化成工業",
+   "results": [
+    "https://www.linkedin.com/company/%E4%B8%89%E6%B4%8B%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://ie.linkedin.com/company/%E5%9B%9B%E5%9B%BD%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89?trk=similar-pages_result-card_full-click",
+    "https://www.linkedin.com/company/%E5%89%8D%E6%BE%A4%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/chukoh-chemical-industries",
+    "https://www.linkedin.com/company/%E5%A4%A7%E6%9D%B1%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/company/%E3%83%9D%E3%83%BC%E3%83%A9%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/%E4%B8%89%E6%B4%8B%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/%E5%9B%9B%E5%9B%BD%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/yoko-hara-163408297",
+    "https://jp.linkedin.com/company/化成工業（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 化成工業",
+   "results": [
+    "https://www.facebook.com/chukyokaseikogyo/?locale=ja_JP",
+    "https://www.facebook.com/tci.jp/",
+    "https://www.facebook.com/kantokaseikogyo/",
+    "https://www.facebook.com/Chubukasei/",
+    "https://www.facebook.com/tsukasa.chemical/",
+    "https://www.facebook.com/p/%E3%82%A2%E3%82%B8%E3%82%A2%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%E6%89%80-100064129689116/",
+    "https://www.facebook.com/Seiwa.kasei.dipping.king/",
+    "https://www.facebook.com/people/%E4%B8%89%E6%B5%A6%E5%8C%96%E6%88%90%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/100049489046284/?locale=ja_JP",
+    "https://www.facebook.com/chukoh.jp/",
+    "https://www.facebook.com/tanisasakasei/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "化成工業 note 社長",
+   "results": [
+    "https://note.com/umaichem/n/n325003081c02",
+    "https://note.com/kabutabi2000/n/nab87a14c8731",
+    "https://note.com/oh_no/n/nbe2d87b0dc71",
+    "https://note.com/irshukatsu/n/n0d27422d13e5",
+    "https://note.com/sanyo_industry",
+    "https://note.com/jsgp_999/n/n343f5c9e4c24",
+    "https://ls.ctc-g.co.jp/casestudy/tcichemicals/index.html",
+    "https://www.sc-sanyo.co.jp/news/detail.php?seq=77",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "化成工業 X 投稿",
+   "results": [
+    "https://x.com/TCI_J",
+    "https://x.com/sanyochemical?lang=ja",
+    "https://kagaku.shikoku.co.jp/sds_cat/%E6%B0%B4%E5%87%A6%E7%90%86%E5%89%A4-%E3%80%8Cx%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%8D/",
+    "https://www.kasei.co.jp/",
+    "https://www.youtube.com/channel/UCf02KBBDWZNw-eCq0aRGdJg",
+    "https://www.chemicaldaily.co.jp/",
+    "https://www.youtube.com/watch?v=oR7grZJMUGs",
+    "http://www.kasei.co.jp/",
+    "https://www.kaseikogyo.com/",
+    "https://x.com/tsukasachemical"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部27頁・検索9回）"
+ }
+}

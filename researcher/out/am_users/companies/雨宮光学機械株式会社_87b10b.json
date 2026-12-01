@@ -1,0 +1,635 @@
+{
+ "name": "雨宮光学機械株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T22:20:09.951506+00:00",
+ "official_url": "https://amemiyak.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "雨宮　正享",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　雨宮 秀樹",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒405-0025 山梨県山梨市一町田中999 Google Maps",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒405-0025 山梨県山梨市一町田中999",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "山梨県山梨市一町田中999-2",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "山梨県山梨市一町田中999",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "男41人　女13人　計54人",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密プレス金型設計製作 精密部品加工、ユニット製造/組付 短納期試作部品製造/組付 業務用カメラユニット製造/組付 チップマウンター用高精度ユニット製造/組付",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "今回ご入社いただく方には、営業職の管理職候補としての業務をお任せします。具体的には以下業務となります。 ・お客様からの注文受付や折衝対応 ・見積書の作成・提出 ・在庫管理や製造部門との調整による製品の納期設定（※） ・受注後の主材料やその他副資材等の調達業務 ・完成品のチェック（外観検査）・梱包・出荷手配 ・月に１回ほどのお客様訪問や定例の打ち合わせ ★上記の※印の業務について： ・顧客対応の窓口として、受注状況や見込み状況を一番把握しているため、在庫確認、製造部門と生産数の確認調整をし、生産管理と協力して社内の生産計画や優先順位計画を立案していただくようなイメージです。 ■業務詳細： ・担当社数はメインでは3～4社程度で全体で10社程度です。 ・製品としては半導体実装装置の供給部品がメインで、ルート営業中心のため営業をしやすいです。 ・出張は山梨県内のお客様中心で、宿泊を伴う出張はほぼありません。",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・精密プレス金型設計製作 ・精密部品加工、ユニット製造・組付 ・短納期試作部品製造・組付 ・業務用カメラユニット製造・組付 ・チップマウンター用高精度ユニット製造・組付 ★近年はスマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造に力を入れています。 《対応可能処理》 熱処理、表面処理、メッキ加工、バリ取り、塗装など",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "【公式】雨宮光学機械株式会社 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております",
+    "url": "https://amemiyak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "雨宮光学について | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "組立品調整まで対応しており、試作・小ロット生産から量産完成品納品",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【公式】雨宮光学機械株式会社 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス金型における設計・製作は、自動車、電子機器、AI機器などの部品製造において、ミクロン単位の精度と高い生産性が求められる非常に高度な技術領域となります",
+    "url": "https://amemiyak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "雨宮光学について | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は昭和20年創業以来より精密金型加工、プレス加工、フライス加工等の金属部品の製作を得意とし、",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "組立をメインにしておりましたが、現在ではより高精度な技術力と精度が必要である半導体実装装置の",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は精密機器部品の加工・組立、並びにプレス金型の設計・製造の専門企業として",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "雨宮光学機械株式会社は、1946（昭和21）年に創業し、精密金型加工、部品加工、組立までの一貫生産を行うことにより、スマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造をメインに行っております",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス金型における設計・製作は、自動車、電子機器、AI機器などの部品製造において、ミクロン単位の精度と高い生産性が求められる非常に高度な技術領域となります",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "雨宮光学機械株式会社は、1946（昭和21）年に創業し、精密金型加工、部品加工、組立までの一貫生産を行うことにより、スマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造をメインに行っております",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス金型における設計・製作は、自動車、電子機器、AI機器などの部品製造において、ミクロン単位の精度と高い生産性が求められる非常に高度な技術領域となります",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品としては半導体実装装置の供給部品がメインで、ルート営業中心のため営業をしやすいです",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品加工・組立と金型製造、旋盤加工を得意としております",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械株式会社は、精密分野のプレス部品加工・組立と金型製造、",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "旋盤加工を得意としており、製品については金型設計・製作・部品製造・",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "★近年はスマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造に力を入れています",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、",
+    "url": "https://amemiyak.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・在庫管理や製造部門との調整による製品の納期設定（※）",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品としては半導体実装装置の供給部品がメインで、ルート営業中心のため営業をしやすいです",
+    "url": "https://amemiyak.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "旋盤加工を得意としており、製品については金型設計・製作・部品製造・",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "山梨県が世界に誇る「ものづくり」技術や製品を扱う企業、また、「サービス」を提供する企業",
+    "url": "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "受入データ形式(IGES,JAMA-IS,DXF)",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM 2MR・2MX",
+    "url": "https://amemiyak.com/bussiness/",
+    "pass": 1
+   },
+   {
+    "quote": "https://amemiyak.com/",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "営業案内｜ 雨宮光学機械 株式会社 — 営業案内｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > eigyo",
+    "url": "https://amemiyak.com/eigyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 | 企業情報 | イプロスものづくり — 雨宮光学機械 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 株式会社 — 雨宮光学機械 株式会社 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/46202/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 雨宮光学機械 株式会社 — 会社概要 ｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > kaisya",
+    "url": "https://amemiyak.com/kaisya.html",
+    "pass": 3
+   },
+   {
+    "quote": "就職応援企業ナビ／ 雨宮光学機械 株式 会社 - 山梨県 — 就職応援企業ナビ／ 雨宮光学機械 株式 会社 - 山梨県 山梨県公式ホームページ https://www.pref.yamanashi.jp > company > company-122",
+    "url": "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 株式会社の 会社概要 - マイナビ転職 — 雨宮光学機械 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 株式 会社 の転職・企業 概要 - doda — 雨宮光学機械 株式 会社 の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10005401458",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "pass": 3
+   },
+   {
+    "quote": "アクセス｜ 雨宮光学機械 株式会社 — アクセス｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > access",
+    "url": "https://amemiyak.com/access.html",
+    "pass": 3
+   },
+   {
+    "quote": "就職応援企業ナビ／ 雨宮光学機械 株式会社 - 山梨県 — 就職応援企業ナビ／ 雨宮光学機械 株式会社 - 山梨県 山梨県公式ホームページ https://www.pref.yamanashi.jp > company > company-122",
+    "url": "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 株式会社の転職・企業概要 - doda — 雨宮光学機械 株式会社の転職・企業概要 - doda doda https://doda.jp > View > Company > j_id__10005401458",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "pass": 3
+   },
+   {
+    "quote": "雨宮光学機械 株式会社の求人情報 - マイナビ転職 — 雨宮光学機械 株式会社の求人情報 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > ... > 雨宮光学機械株式会社",
+    "url": "https://tenshoku.mynavi.jp/jobinfo-412068-3-1-1/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "雨宮光学機械 株式会社 - Home | Facebook 雨宮光学機械 株式会社 - Home | Facebook Facebook https://www.facebook.com > 雨宮光学機械株式会社",
+    "url": "https://www.facebook.com/pages/%E9%9B%A8%E5%AE%AE%E5%85%89%E5%AD%A6%E6%A9%9F%E6%A2%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/191049564250468",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://amemiyak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amemiyak.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amemiyak.com/bussiness/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amemiyak.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amemiyak.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrL1D8Ah3h3g&q=EgQDKdJ2GKiQvdgGIjBrsrtL2wx0yOKbQGRJeo5rjrtvkw8PieIqzNM7QeMGNErzThwxGiKmbiZzxwk_wbkyAnJSWgFDYLvroI7dg8HVfg",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2074244/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/412068/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E9%9B%A8%E5%AE%AE%E5%85%89%E5%AD%A6%E6%A9%9F%E6%A2%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/191049564250468",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "雨宮光学機械 取扱製品 試作 小ロット",
+   "results": [
+    "https://amemiyak.com/eigyo.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/company/detail/2074244/",
+    "https://ja.nc-net.or.jp/company/46202/",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.osc-japan.com/product/optical-parts/lens-custom/resin/",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://juraron.co.jp/service/prototype/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "雨宮光学機械 会社概要 事業内容",
+   "results": [
+    "https://amemiyak.com/kaisya.html",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "https://tenshoku.mynavi.jp/company/412068/",
+    "https://mono.ipros.com/company/detail/2074244/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "https://www.atengineer.com/pr/user-amemiyac/company",
+    "https://salesnow.jp/db/companies/jcb8j5rc89f7eu19e",
+    "https://amemiyak.com/",
+    "https://compalyze.co.jp/company/9090001008843",
+    "https://www.macys.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "雨宮光学機械 お問い合わせ メール",
+   "results": [
+    "https://amemiyak.com/access.html",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "https://tenshoku.mynavi.jp/jobinfo-412068-3-1-1/",
+    "https://www.ymgt.biz/3973/",
+    "https://www2.sannichi.co.jp/GUIDANCE/2027/kigyo/cd/00125",
+    "https://amemiyak.com/eigyo.html",
+    "https://yamamoto-kogaku.co.jp/contact/",
+    "https://www.atengineer.com/pr/user-amemiyac/company",
+    "https://www.peaksports.com/sports-psychology-blog/improve-concentration-for-basketball/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com 雨宮光学機械",
+   "results": [
+    "https://note.com/interviewz_tv/n/naab3552b6ed0",
+    "https://note.com/yunolv3/n/n684f3bcb4e52",
+    "https://note.com/yanotomoaki/n/nce756e307da2",
+    "https://note.com/eiji_tokusatsu/n/n3f81350aed6c",
+    "https://note.com/iovis_takahasius/n/n428058b7e0d2",
+    "https://note.com/tag/SIGMAfpL",
+    "https://note.com/tag/%E3%83%98%E3%83%AC%E3%83%8A",
+    "https://note.com/tag/%E3%82%B1%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%BB%E3%83%88%E3%82%AD%E3%83%8A%E3%83%BC",
+    "https://note.com/bioshok/n/n02e474df50a0",
+    "https://note.com/k_unknown/n/n26e927187548"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com 雨宮光学機械",
+   "results": [
+    "https://x.com/sannichi_ybs",
+    "https://x.com/AmemiyaKuniaki",
+    "https://x.com/Eng_Kyoto_Univ",
+    "https://x.com/gnaniwa",
+    "https://x.com/egg_hana",
+    "https://x.com/FutureC18",
+    "https://x.com/kenkatap"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 雨宮光学機械",
+   "results": [
+    "https://de.linkedin.com/in/toshie-ushikusa-6a845294",
+    "https://jp.linkedin.com/in/ymurakamisan",
+    "https://jp.linkedin.com/in/smt1ppm",
+    "https://jp.linkedin.com/in/hiroki-tetsukawa-912997b",
+    "https://jp.linkedin.com/in/jun-konno-002116",
+    "https://jp.linkedin.com/in/%E4%BF%8A%E4%B9%9F-%E7%8E%89%E5%9F%8E-19278286",
+    "https://jp.linkedin.com/in/%E5%84%AA%E5%A5%88-%E5%AE%89%E8%97%A4-792b28278",
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/ ->",
+    "https://account.microsoft.com/account-checkup"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 雨宮光学機械",
+   "results": [
+    "https://www.facebook.com/pages/%E9%9B%A8%E5%AE%AE%E5%85%89%E5%AD%A6%E6%A9%9F%E6%A2%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/191049564250468",
+    "https://www.facebook.com/p/%E6%9D%B1%E4%BA%AC%E9%9B%BB%E6%A9%9F%E5%A4%A7%E5%AD%A6-%E4%B8%89%E4%BA%95%E7%A0%94-100067732571506/",
+    "https://www.facebook.com/kyoshinreinetsu/photos/%E5%B1%B1%E6%A2%A8%E7%9C%8C-%E6%9C%80%E5%A4%A7%E7%B4%9A%E3%81%AE-%E7%A5%9E%E6%98%8E%E3%81%AE%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A-87%E3%81%AB%E3%81%8A%E5%AE%A2%E6%A7%98%E3%82%92%E3%81%8A%E6%8B%9B%E3%81%8D%E3%81%97%E3%83%90%E3%83%BC%E3%83%99%E3%82%AD%E3%83%A5%E3%83%BC%E8%8A%B1%E7%81%AB%E8%A6%B3%E8%B3%9E%E5%BD%93%E7%A4%BE%E3%81%AE%E5%80%89%E5%BA%AB%E3%81%8B%E3%82%89%E3%81%AF%E8%8A%B1%E7%81%AB%E3%81%8C%E8%89%AF%E3%81%8F%E8%A6%8B%E3%81%88%E7%A4%BE%E5%93%A1%E4%B8%80%E5%90%8C%E6%A5%BD%E3%81%97%E3%81%84%E5%A4%8F%E3%81%AE%E6%80%9D%E3%81%84%E5%87%BA%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E8%8A%B1%E7%81%AB%E7%B5%82%E4%BA%86%E5%BE%8C%E3%81%AF%E5%A4%A7%E9%9B%A8%E3%81%AB/1004564861678072/",
+    "https://www.facebook.com/kyoshinreinetsu/posts/%E5%85%88%E6%97%A5%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%9F%E4%BC%81%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%80%E3%83%B3%E3%82%B9%E3%81%AE%E6%A7%98%E5%AD%90%E3%81%8C2025%E5%B9%B43%E6%9C%882%E6%97%A5%E3%81%AE%E5%B1%B1%E6%A2%A8%E6%97%A5%E6%97%A5%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E7%A4%BE%E3%81%AE%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E3%81%AF2026%E5%B9%B4%E5%8D%92%E6%A5%AD%E4%BA%88%E5%AE%9A%E3%81%AE%E5%A4%9A%E3%81%8F%E3%81%AE%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A4%A7%E5%AD%A6%E9%99%A2%E7%94%9F%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%8C%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0/1168914698576420/",
+    "https://www.facebook.com/p/%E6%A4%8D%E9%87%8E%E8%88%88%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100057566164401/",
+    "https://www.facebook.com/kyoshinreinetsu/?locale=ja_JP",
+    "https://www.facebook.com/alesta.shinjuku.dent/",
+    "https://www.facebook.com/kyoshinreinetsu/posts/%E8%A5%BF%E6%9D%B1%E4%BA%AC%E6%94%AF%E5%BA%97%E7%A7%BB%E8%BB%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B10%E6%9C%8815%E6%97%A5%E3%82%88%E3%82%8A%E5%BD%93%E7%A4%BE%E3%81%AE%E8%A5%BF%E6%9D%B1%E4%BA%AC%E6%94%AF%E5%BA%97%E3%81%AF%E6%96%B0%E3%81%97%E3%81%84%E5%A0%B4%E6%89%80%E3%81%B8%E7%A7%BB%E8%BB%A2%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%88%E3%82%8A%E5%BA%83%E3%80%85%E3%81%A8%E3%81%97%E3%81%9F%E7%A9%BA%E9%96%93%E3%81%A7%E5%BF%AB%E9%81%A9%E3%81%AB%E6%A5%AD%E5%8B%99%E3%82%92%E8%A1%8C%E3%81%84%E4%BB%8A%E5%BE%8C%E3%81%AE%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E6%88%90%E9%95%B7%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%81%8D%E3%82%8B%E7%92%B0%E5%A2%83%E3%81%8C%E6%95%B4/1059348126199745/",
+    "https://www.facebook.com/groups/267344348442108/posts/1377015634141635/",
+    "https://www.youtube.com/watch?v=GFG2UTaJRLg"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "雨宮光学機械 note 社長",
+   "results": [
+    "https://amemiyak.com/news/234/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10005401458/",
+    "https://www2.sannichi.co.jp/GUIDANCE/2027/kigyo/cd/00125",
+    "https://www.buffett-code.com/company/0cs5dz7zjm/",
+    "https://note.com/payanoshin",
+    "https://note.com/amemomo",
+    "https://www.workport.co.jp/details/711392441/409131648/",
+    "https://note.com/bzlion_legal/n/n3e5e57ba4cb9",
+    "https://genius.com/Tyga-taste-lyrics",
+    "https://genius.com/Qmayb-una-cunumi-remix-lyrics"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "雨宮光学機械 X 投稿",
+   "results": [
+    "https://amemiyak.com/",
+    "https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html",
+    "https://ja.nc-net.or.jp/company/46202/history/",
+    "https://www2.sannichi.co.jp/GUIDANCE/2027/kigyo/cd/00125",
+    "https://amemiyak.com/torikumi.html",
+    "https://x.com/REamemiya_777",
+    "https://amemiyak.com/hinsitsu.html",
+    "https://x.com/KAKERU_0809/status/2106247759896707352",
+    "https://www.reddit.com/r/TemuThings/comments/1cn1zla/is_temu_safe/",
+    "https://www.reddit.com/r/Scams/comments/18pfo66/paypal_on_temu/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

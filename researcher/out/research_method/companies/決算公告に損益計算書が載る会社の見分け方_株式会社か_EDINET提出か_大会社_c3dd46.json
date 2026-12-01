@@ -8,9 +8,227 @@
  ],
  "context": "企業",
  "kind": "market",
- "researched_at": "2026-11-11T00:12:48.721568+00:00",
+ "researched_at": "2026-12-01T22:25:39.073827+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "ページを作り直すときに消さないよう、注意しましょう",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Q5: 決算公告データベースを無料で使う際の注意点はありますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "注意点として、インターネット版官報は発行日から90日間のみ無料で閲覧可能です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "無料サービスを利用する際は、以下の3点に注意してください",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし一点、注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "また、上場廃止になった場合は有報提出義務がなくなる可能性があり、その際は決算公告義務が復活する点に注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "期限がないからと言って決算公告を怠ると、会社の透明性が損なわれるため注意しましょう",
+    "url": "https://www.keihi.com/column/45390/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「多くの中小企業が実施していないから」「面倒だから」などの理由で対応を怠ると、信頼性が低下につながるため注意しましょう",
+    "url": "https://www.keihi.com/column/45390/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "行うべき時期に決算公告をしなかったり不正な方法で行ったりした場合、罰則が生じる可能性があるため注意しましょう",
+    "url": "https://www.keihi.com/column/45390/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "のみを公示している場合は、違法状態となることに注意する必要がある",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では、決算公告における損益計算書の開示義務を会社の規模別・公告方法別に整理し、損益計算書を公告しない場合の対応方法、さらに大会社へ移行する際の実務上の注意点まで解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q4: 非大会社が任意で損益計算書を公告する場合の注意点はありますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "さらに、電子公告の場合は掲載期間にも注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、非大会社でも当期純損益の付記を怠ると形式不備となる可能性があるため注意が必要です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1項）、記載を忘れないよう注意が必要です",
+    "url": "https://shiodome.co.jp/js/blog/13590",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "無料の故か、更新した旨の通知が無いなど少々不親切な面もあるようですが、経団連という威厳のある団体が関係法令の改正に合わせて随時更新しているひな型なので、これを活用すればまず間違いはありません",
+    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "官報で要旨を載せていた会社が電子公告へ切り替えると、公告する分量が大きく増える点に注意が必要です",
+    "url": "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算公告を怠ると罰則が課せられるため、注意が必要です",
+    "url": "https://biz.moneyforward.com/erp/basic/2193/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本書では、はじめてERPを導入する企業向けに、ERPの基本とその失敗しない選び方を解説します",
+    "url": "https://biz.moneyforward.com/erp/basic/2193/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "実例": [
+   {
+    "quote": "15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "主要企業の官報公告事例と実務への影響を解説",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
@@ -217,6 +435,102 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "やり方は、定款で決めた公告方法で変わります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まず定款を開いて、公告方法を確認するところから始めましょう",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社が使える公告方法は、会社法939条1項で次の3つと定められています",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. 官報に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 時事に関する事項を掲載する日刊新聞紙に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款に定めがない会社の公告方法は、官報になります（939条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自社の定款を開いて、「公告の方法」の条文を探してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法で、何を出すか変わる",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "電子公告を公告方法にしている会社は、貸借対照表の全文を、ウェブ上に載せることになります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告の期間や手順は法務省令で細かく決まっているので、顧問の税理士・司法書士に確認してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法が官報・日刊紙でも、ネットで開示する方法がある",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "内容である情報を、定時株主総会の終結の日後5年を経過する日までの間、継続して電磁的方法で、不特定多数の者が見られる状態に置く措置",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社計算規則147条では、この措置は、インターネットに接続された自動公衆送信装置を使う方法などで行うとされています",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誰が、いつまでに、どの方法で公告するかのメモ",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社法940条の根拠条文から期間の計算方法、他の公告方法との比較、実務上の管理ポイントまで網羅的に解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "決算公告を電子公告に変更する登記手続き｜費用3万円・5ステップ",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
@@ -932,7 +1246,125 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "重要な意思決定に用いる場合は、複数のデータベースで照合することをおすすめします",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "退職代行業者の行政データ検証やゲーム企業決算シーズン入りも",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社法での決算公告の義務・公告制度について弁護士が詳しく解説 | 経...会社法で義務付けられている決算公告とは？期限や方法、罰則を解説 | ...多くの中小企業において、官報で行う決算公告には何を記載するか | RS...大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 ...決算公告義務——知らないと過料も？中小企業が知っておくべきルール - ... — 「公告」とは、官報その他の方法により、特定の利害関係者に限らず広く会社の情報を公開することをいいます。会社法では、株式会社は定時株主総会の終結後遅滞なく、決算の公告を行わなければならないと定められています（会社法４４０条１項）。 これは、株主や債権者等に対し会社の計算書類を公告することにより、その内容を周知させ、不測の事態の回避や取引の安全を確保することを目的としています。残念なことに、現在、決算公告を行っていない中小",
+    "url": "https://www.kigyou-houmu.com/secret-4/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）｜さぼり経理のあい｜AIで経理・総務を時短",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告は、定時株主総会が終わったあと「遅滞なく」、貸借対照表（大会社は損益計算書も）を世の中に知らせる、会社法440条の決まりです",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "わたしは1年目、決算が終わって総会も終わると、ほっとして「決算公告」のことをすっかり忘れていました",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告するのは、決算書一式ではなく、",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書を出す会社は、この条の対象外（440条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. 官報に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款に定めがない会社の公告方法は、官報になります（939条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法が官報・日刊紙でも、ネットで開示する方法がある",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この措置をとる場合は、官報などへの公告（1項・2項）は不要になります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "官報に載せる場合の申込みの方法や料金は、官報の案内で最新を確認してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社の決算数値や個人の情報をそのまま入れるのは避けて、数字は人が確かめてください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Q. 赤字の会社も、決算公告は必要？",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株式会社であれば、原則として対象です（有価証券報告書を出す会社は除く）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 - Prime Partners",
     "url": "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
@@ -1605,235 +2037,38 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "会社法での決算公告の義務・公告制度について弁護士が詳しく解説 | 経...会社法で義務付けられている決算公告とは？期限や方法、罰則を解説 | ...多くの中小企業において、官報で行う決算公告には何を記載するか | RS...大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 ...決算公告義務——知らないと過料も？中小企業が知っておくべきルール - ... — 「公告」とは、官報その他の方法により、特定の利害関係者に限らず広く会社の情報を公開することをいいます。会社法では、株式会社は定時株主総会の終結後遅滞なく、決算の公告を行わなければならないと定められています（会社法４４０条１項）。 これは、株主や債権者等に対し会社の計算書類を公告することにより、その内容を周知させ、不測の事態の回避や取引の安全を確保することを目的としています。残念なことに、現在、決算公告を行っていない中小",
-    "url": "https://www.kigyou-houmu.com/secret-4/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Q5: 決算公告データベースを無料で使う際の注意点はありますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "注意点として、インターネット版官報は発行日から90日間のみ無料で閲覧可能です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "無料サービスを利用する際は、以下の3点に注意してください",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "定款変更・株主総会決議は不要な手続きの流れと注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし一点、注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、上場廃止になった場合は有報提出義務がなくなる可能性があり、その際は決算公告義務が復活する点に注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期限がないからと言って決算公告を怠ると、会社の透明性が損なわれるため注意しましょう",
-    "url": "https://www.keihi.com/column/45390/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「多くの中小企業が実施していないから」「面倒だから」などの理由で対応を怠ると、信頼性が低下につながるため注意しましょう",
-    "url": "https://www.keihi.com/column/45390/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "行うべき時期に決算公告をしなかったり不正な方法で行ったりした場合、罰則が生じる可能性があるため注意しましょう",
-    "url": "https://www.keihi.com/column/45390/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "のみを公示している場合は、違法状態となることに注意する必要がある",
-    "url": "https://ja.wikipedia.org/wiki/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事では、決算公告における損益計算書の開示義務を会社の規模別・公告方法別に整理し、損益計算書を公告しない場合の対応方法、さらに大会社へ移行する際の実務上の注意点まで解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q4: 非大会社が任意で損益計算書を公告する場合の注意点はありますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "さらに、電子公告の場合は掲載期間にも注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、非大会社でも当期純損益の付記を怠ると形式不備となる可能性があるため注意が必要です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1項）、記載を忘れないよう注意が必要です",
-    "url": "https://shiodome.co.jp/js/blog/13590",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "無料の故か、更新した旨の通知が無いなど少々不親切な面もあるようですが、経団連という威厳のある団体が関係法令の改正に合わせて随時更新しているひな型なので、これを活用すればまず間違いはありません",
-    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "官報で要旨を載せていた会社が電子公告へ切り替えると、公告する分量が大きく増える点に注意が必要です",
-    "url": "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算公告を怠ると罰則が課せられるため、注意が必要です",
-    "url": "https://biz.moneyforward.com/erp/basic/2193/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本書では、はじめてERPを導入する企業向けに、ERPの基本とその失敗しない選び方を解説します",
-    "url": "https://biz.moneyforward.com/erp/basic/2193/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "重要な意思決定に用いる場合は、複数のデータベースで照合することをおすすめします",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "退職代行業者の行政データ検証やゲーム企業決算シーズン入りも",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.kigyou-houmu.com/secret-4/",
+    "url": "https://note.com/real_ram9758/n/n015e975a7128",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bellmino/n/n836cb0eddb1d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kento_0724/n/nb9ec8d688b66",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nice_cosmos4982/n/n1ef54ae444af",
     "status": "ok",
     "method": "http"
    },
@@ -1843,24 +2078,19 @@
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/erp/basic/2193/",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiodome.co.jp/js/blog/13590",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://atsoho.com/blog/results-notice-income-statement",
     "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
@@ -1873,64 +2103,44 @@
     "method": "http"
    },
    {
-    "url": "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://shiodome.co.jp/js/blog/13590",
+    "url": "https://sw-kaikei.com/archives/1874",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "url": "https://kessan-zukan.jp/en/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://atsoho.com/blog/results-notice-income-statement",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
+    "url": "https://japanfinsight.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jpx.co.jp/english/equities/listed-co/disclosure-gate/availability/",
+    "url": "https://clttrust.com/en/zukan/kessan/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/en/news/2008/20080317.html",
+    "url": "https://hachiquant.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://disclosure2.edinet-fsa.go.jp/week0020.aspx",
+    "url": "https://www.jpx.co.jp/english/equities/listed-co/disclosure-gate/availability/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://waseda-jp.libguides.com/research-navi/find_securities/en",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-muryou-kensaku/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/datasets/comments/1hhb4vs/where_can_i_find_a_companys_financial_data_for/",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -1938,109 +2148,61 @@
   {
    "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 site:note.com",
    "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "https://note.com/real_ram9758/n/n015e975a7128"
+    "https://note.com/real_ram9758/n/n015e975a7128",
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "https://note.com/bellmino/n/n836cb0eddb1d",
+    "https://note.com/kento_0724/n/nb9ec8d688b66",
+    "https://note.com/nice_cosmos4982/n/n1ef54ae444af",
+    "https://note.com/oboreru_tanuki/n/n642c3a338568"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 note",
    "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
     "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://atsoho.com/blog/results-notice-income-statement",
     "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html"
+    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 やり方",
    "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
+    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/",
     "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://atsoho.com/blog/results-notice-income-statement",
     "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/"
+    "https://sw-kaikei.com/archives/1874"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 事例",
    "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
     "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "https://atsoho.com/blog/results-notice-income-statement",
     "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
+    "https://sw-kaikei.com/archives/1874",
     "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "https://ja.wikipedia.org/wiki/決算公告"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "which companies publish income statement in kessan koukoku large company EDINET alternative sources",
-   "results": [
-    "https://www.jpx.co.jp/english/equities/listed-co/disclosure-gate/availability/",
-    "https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets",
-    "https://www.fsa.go.jp/en/news/2008/20080317.html",
-    "https://disclosure2.edinet-fsa.go.jp/week0020.aspx",
-    "https://waseda-jp.libguides.com/research-navi/find_securities/en",
-    "https://www.reddit.com/r/datasets/comments/1hhb4vs/where_can_i_find_a_companys_financial_data_for/",
-    "https://www.botminds.ai/solutions/financial-statement-translation/kessan-tanshin-explained",
-    "https://www.infoproff.com/en/open-data/japan/93/financial-reporting-obligations-for-companies-in-japan",
-    "https://kabunew.jp/en/column/edinet"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:note.com 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先",
-   "results": [
-    "https://note.com/real_ram9758/n/n015e975a7128",
-    "https://note.com/isa99999/n/n7aadf977f2e7",
-    "https://note.com/bellmino/n/n836cb0eddb1d",
-    "https://note.com/nnoo12/n/nc6e185955a93",
-    "https://note.com/kento_0724/n/nb9ec8d688b66",
-    "https://note.com/nice_cosmos4982/n/n1ef54ae444af",
-    "https://note.com/yuki_inform/n/ne2cb275d3239"
+    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/"
    ],
    "engines": [
     "ddgs:google"
@@ -2048,15 +2210,47 @@
    "n_hits": 7
   },
   {
+   "query": "which companies publish income statement in kessan koukoku large company EDINET alternative sources",
+   "results": [
+    "https://kessan-zukan.jp/en/",
+    "https://japanfinsight.com/",
+    "https://clttrust.com/en/zukan/kessan/",
+    "https://hachiquant.com/",
+    "https://www.jpx.co.jp/english/equities/listed-co/disclosure-gate/availability/index.html",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-muryou-kensaku/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先",
+   "results": [
+    "https://note.com/real_ram9758/n/n015e975a7128",
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "https://note.com/bellmino/n/n836cb0eddb1d",
+    "https://note.com/kento_0724/n/nb9ec8d688b66",
+    "https://note.com/nnoo12/n/nc6e185955a93",
+    "https://note.com/nice_cosmos4982/n/n1ef54ae444af"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:x.com 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先",
    "results": [
-    "https://x.com/mister_n7/status/2033083161089806755",
-    "https://x.com/nikkei/status/2041715347372261508",
+    "https://x.com/H_OKADA_S/status/2105554178504585422",
     "https://x.com/kessan_db",
-    "https://x.com/ASU_7002/status/2110485138467643581",
+    "https://x.com/kessansho_soto/status/2118131183360065560",
+    "https://x.com/souzou_office/status/2113298599501344883",
     "https://x.com/kessansho_soto/status/2115232074198364214",
-    "https://x.com/rSu8bySbnrSIDPX/status/2100545426013421745",
-    "https://x.com/hiroaki_kosaki/status/2021791062323605649"
+    "https://x.com/hiroaki_kosaki/status/2021791062323605649",
+    "https://x.com/cpa_yamada/status/2104530307877662877"
    ],
    "engines": [
     "ddgs:google"
@@ -2069,26 +2263,58 @@
     "https://jp.linkedin.com/pulse/how-read-profit-loss-statement-siddeshwar-palange-9nzdf?tl=ja",
     "https://jp.linkedin.com/posts/昌克-室田-7ba84a218_決算書の読み方③-損益計算書と貸借対照表のつながり-activity-7516071302563000321-yjwj",
     "https://jp.linkedin.com/learning/accounting-foundations-4/2283313",
+    "https://jp.linkedin.com/posts/tomokonakao_日本にはある特別損益米国にはないことをご存知ですか-日本の損益計算書における-activity-7483505813332942849-JpRE",
     "https://jp.linkedin.com/learning/corporate-financial-statement-analysis-2/2877293",
     "https://jp.linkedin.com/posts/興-田畑-76a88a3a9_pl損益計算書をどれだけ眺めてもそこには決して載ることのない情緒的価値-activity-7423822930960326657-w9Q4",
-    "https://jp.linkedin.com/posts/rtmeetup_損益計算書とは見方や経営改善に役立てるポイントを解説-airレジ-マガジン-activity-7180435868212453377-CL1U",
-    "https://www.linkedin.com/jobs/senior-education-specialist-jobs"
+    "https://jp.linkedin.com/posts/rtmeetup_損益計算書とは見方や経営改善に役立てるポイントを解説-airレジ-マガジン-activity-7180435868212453377-CL1U"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先",
    "results": [
-    "https://www.facebook.com/infocamiyu/",
+    "https://www.facebook.com/rivertownepublichouse/",
     "https://www.facebook.com/kodatokaikei/posts/中小企業経営者必見決算書の読み方パーフェクトガイドpl損益計算書編決算書を読むスキルは会社の財務状況を理解し将来の戦略を立てる上で非常に重要です特にpl損益計算/1239281907259138/",
     "https://www.facebook.com/toyokeizai/photos/財務諸表の基本を徹底的に解説すると同時に四季報記者視点での企業決算の見方成長企業や危ない会社の見分け方について触れていきますさらに最新の決算を基に業界内比較や今/627706366043109/",
-    "https://www.facebook.com/100050929632349/posts/三井不動産レジデンシャルサービス-決算公告第52期-第52期-決算公告当期純利益12億7328万円利益剰余金124億2461万円/1321584216215887/",
-    "https://www.facebook.com/Deloitte.Japan/photos/新刊書籍会社法計算書類作成ハンドブック第20版2026年3月決算対応として2025年12月末時点の会社法関連規則に基づく計算書類等の作成実務を解説しています制度/1366294515518106/",
-    "https://www.facebook.com/KPMG.JP/videos/解説動画-起業にあたって大事なことをテーマにあずさ監査法人のプロフェッショナルが現場で培った知見をシリーズで解説します-スタートアップは原価計算を実施すると/707244242172614/",
-    "https://www.facebook.com/rougofp/videos/12月決算の社長へ保険営業マン良い人と危ない人の見分け方3つ決算前は法人保険の提案が一番増える時期です保険業界に15年以上いる立場から提案を受けたときに確認して/1481554040594025/"
+    "https://www.facebook.com/keigo.sasa/videos/株取引株の利益を確定申告した方が得それとも源泉徴収ありの特定口座のままが得なのか損益通算や還付だけでは判断できない国民健康保険や扶養なども含めた損する人得する人/2384425995729945/",
+    "https://www.facebook.com/pocketstock/posts/自結旺季搶先開跑-多檔電子股6月獲利同步報喜從銅箔基板被動元件到熱管理與塑化-各家自結數字差異一次看每年進入7月上市櫃公司陸續公告6月及第二季自結損益成為市場提/1038064472406287/",
+    "https://www.facebook.com/rougofp/videos/12月決算の社長へ保険営業マン良い人と危ない人の見分け方3つ決算前は法人保険の提案が一番増える時期です保険業界に15年以上いる立場から提案を受けたときに確認して/1481554040594025/",
+    "https://www.facebook.com/postprime.inc/videos/金利は株の重力と言われます金利が上がるほどハイテク株には不利に働くこの仕組みが分かれば下落が金利のせいか決算のせいか体感で見分けられるようになりますセクターを見/919789487824913/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 note 社長",
+   "results": [
+    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
+    "https://atsoho.com/blog/results-notice-income-statement",
+    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 X 投稿",
+   "results": [
+    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
+    "https://shiodome.co.jp/js/blog/13590",
+    "https://atsoho.com/blog/results-notice-income-statement",
+    "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
+    "https://biz.moneyforward.com/erp/basic/2193/",
+    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/"
    ],
    "engines": [
     "ddgs:google"
@@ -2096,91 +2322,243 @@
    "n_hits": 7
   },
   {
-   "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 note 社長",
-   "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "https://ja.wikipedia.org/wiki/決算公告"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先 X 投稿",
-   "results": [
-    "https://www.kigyou-houmu.com/secret-4/",
-    "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
-    "https://biz.moneyforward.com/erp/basic/2193/",
-    "https://kanpo-ad.com/kaisya-kamoku1.html",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/",
-    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
-    "https://www.densan-kikaku.co.jp/houteikoukoku-manual/archives/240/",
-    "https://prime-partners.co.jp/large-company-public-notice-financial-statements/",
-    "https://www.nomura.co.jp/terms/japan/ke/kessan_k.html",
-    "https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
    "query": "which companies publish income statement in kessan koukoku large company EDINET alternative sources site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/premier-kaikei-llp_premierkaikei-asu202309-asc740-activity-7505757477074915328-NMFO",
-    "https://www.linkedin.com/company/premier-kaikei-llp",
-    "https://jp.linkedin.com/company/floqast",
-    "https://www.linkedin.com/posts/japanmaritimedaily_shipping-maritime-jmd-activity-7511598353592291328-oxD7",
-    "https://www.linkedin.com/posts/japanmaritimedaily_shipping-maritime-jmd-activity-7438033611116720129-REwp",
-    "https://www.linkedin.com/in/emi-f-26682991/ja",
-    "https://www.linkedin.com/in/toshi-hamada/ja",
-    "https://www.linkedin.com/in/tomokonakao",
-    "https://uk.linkedin.com/in/machiko-torii",
-    "https://www.linkedin.com/posts/kaijipress_lauritzenbulkers-jlauritzen-ultramax-activity-7448218934727573504-4FgN"
+    "https://www.linkedin.com/pulse/where-can-you-get-companys-financial-report-f9pwf",
+    "https://pe.linkedin.com/company/horizondataworks",
+    "https://jo.linkedin.com/company/green-sources-investment-company",
+    "https://in.linkedin.com/company/kessan-group",
+    "https://sg.linkedin.com/company/incomeinsurance/life",
+    "https://au.linkedin.com/company/the-informed-sources-group",
+    "https://www.linkedin.com/posts/alphanalyst_alpha-analyst-now-delivers-full-scale-activity-7402060000648413185-doV1"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "ページを作り直すときに消さないよう、注意しましょう",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
   "実例": [
    {
-    "quote": "主要企業の官報公告事例と実務への影響を解説",
+    "quote": "15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-01"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "決算公告を電子公告に変更する登記手続き｜費用3万円・5ステップ",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
+    "quote": "やり方は、定款で決めた公告方法で変わります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "決算公告を電子公告に変更する登記手続きを5ステップで解説",
+    "quote": "まず定款を開いて、公告方法を確認するところから始めましょう",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社が使える公告方法は、会社法939条1項で次の3つと定められています",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. 官報に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 時事に関する事項を掲載する日刊新聞紙に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款に定めがない会社の公告方法は、官報になります（939条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自社の定款を開いて、「公告の方法」の条文を探してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法で、何を出すか変わる",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "電子公告を公告方法にしている会社は、貸借対照表の全文を、ウェブ上に載せることになります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告の期間や手順は法務省令で細かく決まっているので、顧問の税理士・司法書士に確認してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法が官報・日刊紙でも、ネットで開示する方法がある",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "内容である情報を、定時株主総会の終結の日後5年を経過する日までの間、継続して電磁的方法で、不特定多数の者が見られる状態に置く措置",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社計算規則147条では、この措置は、インターネットに接続された自動公衆送信装置を使う方法などで行うとされています",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誰が、いつまでに、どの方法で公告するかのメモ",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社法940条の根拠条文から期間の計算方法、他の公告方法との比較、実務上の管理ポイントまで網羅的に解説します",
     "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）｜さぼり経理のあい｜AIで経理・総務を時短",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算公告は、定時株主総会が終わったあと「遅滞なく」、貸借対照表（大会社は損益計算書も）を世の中に知らせる、会社法440条の決まりです",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "わたしは1年目、決算が終わって総会も終わると、ほっとして「決算公告」のことをすっかり忘れていました",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告するのは、決算書一式ではなく、",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "有価証券報告書を出す会社は、この条の対象外（440条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. 官報に掲載する方法",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款に定めがない会社の公告方法は、官報になります（939条4項）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公告方法が官報・日刊紙でも、ネットで開示する方法がある",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この措置をとる場合は、官報などへの公告（1項・2項）は不要になります",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "官報に載せる場合の申込みの方法や料金は、官報の案内で最新を確認してください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会社の決算数値や個人の情報をそのまま入れるのは避けて、数字は人が確かめてください",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Q. 赤字の会社も、決算公告は必要？",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株式会社であれば、原則として対象です（有価証券報告書を出す会社は除く）",
+    "url": "https://note.com/saborikeiri/n/n2c24f09b1125",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 13,
+ "runs": 14,
  "first_researched_at": "2026-11-06T13:59:11.677426+00:00"
 }

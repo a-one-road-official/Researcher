@@ -1,0 +1,383 @@
+{
+ "name": "BENDEL Werkzeuge GmbH & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T22:15:04.317948+00:00",
+ "official_url": "https://bendel.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Bendel Werkzeuge GmbH & Co . KG Manuals - ManualsLib — Bendel Werkzeuge GmbH & Co . KG Manuals - ManualsLib ManualsLib https://www.manualslib.com > brand",
+    "url": "https://www.manualslib.com/brand/bendel-werkzeuge-gmbh-and-co-kg/",
+    "pass": 3
+   },
+   {
+    "quote": "BENDEL Werkzeuge GmbH & Co . KG : Materials - Tools — BENDEL Werkzeuge GmbH & Co . KG : Materials - Tools DirectIndustry https://www.directindustry.com > prod",
+    "url": "https://www.directindustry.com/prod/bendel-werkzeuge-gmbh-co-kg-221135.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Maschinen & Werkzeuge Benad GmbH & Co. KG | Kölleda - FacebookBendel Automation and Controls Inc. - FacebookLog Into FacebookAutohaus Bendel | Sankt Veit an der Gölsen - FacebookBendel Construction Supply - FacebookBendel Transport GmbH - FacebookBendel Tank & Heat Exchanger | Charlotte NC - Facebook Sep 14, 2026 · Maschinen & Werkzeuge Benad GmbH & Co. KG, Kölleda. 270 followers · 10 were here. A",
+    "url": "https://www.facebook.com/MaschinenBenad/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bendel.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.manualslib.com/brand/bendel-werkzeuge-gmbh-and-co-kg/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redozone.de/en/tools/bendel/?srsltid=AY6E960QeyUZIxGWI9071QjEex1mykkl2vkl3-yPRyrVSf3EcN1i-cZC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zett.co.jp/home.htm",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%8E%83%E9%99%A4%E3%82%A8%E3%82%A2%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E5%BC%B7%E3%81%BF-invorax-twise",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.directindustry.com/prod/bendel-werkzeuge-gmbh-co-kg-221135.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tornador.de/en/service/legal-notice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rotador.de/wir-ueber-uns/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tornador.de/en/service/general-terms-and-conditions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bendel-corp/9767437",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/bender-gmbh-co-kg/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/kgsdiamond",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/MaschinenBenad/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG 日本 導入",
+   "results": [
+    "https://bendel.de/en/gtc/",
+    "https://bendel.de/en/company-details-2/",
+    "https://www.manualslib.com/brand/bendel-werkzeuge-gmbh-and-co-kg/",
+    "https://www.redozone.de/en/tools/bendel/?srsltid=AY6E960QeyUZIxGWI9071QjEex1mykkl2vkl3-yPRyrVSf3EcN1i-cZC",
+    "https://bm-chemie.com/de/regionen/japan/",
+    "https://www.benda.co.jp/en/company/",
+    "https://protrad.jp/about-bender/",
+    "https://www.bendix.com/en/contacts/international-contacts/",
+    "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "https://bendel.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://bendel.de/en/about-us/",
+    "https://bendel.de/en/",
+    "http://www.zett.co.jp/home.htm",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%8E%83%E9%99%A4%E3%82%A8%E3%82%A2%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E5%BC%B7%E3%81%BF-invorax-twise",
+    "https://and-pro.jp/company-info-37733/",
+    "https://www.fudohsan.jp/company/11424",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://member.nichibenren.or.jp/general_search/corporate/770",
+    "https://bendel.de/",
+    "https://ja.wikipedia.org/wiki/カーライル・グループ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG Japan",
+   "results": [
+    "https://bendel.de/en/about-us/",
+    "https://www.directindustry.com/prod/bendel-werkzeuge-gmbh-co-kg-221135.html",
+    "https://www.tornador.de/en/service/legal-notice/",
+    "https://www.rotador.de/wir-ueber-uns/",
+    "https://www.redozone.de/en/tools/bendel/?srsltid=AY6E962pvQI6IkKIm25KcnNbg3MtWnhfDRBzu1TAT6xUELq8PO9MjJd8",
+    "https://bm-chemie.com/regions/japan/",
+    "https://germantech.org/japanese-german-business-development-project-lightweight-technologies/",
+    "https://www.bandogrp.com/eng/corporate/global/japan.html",
+    "https://bendel.de/en/gtc/",
+    "https://bendel.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG manufacturing customer case study",
+   "results": [
+    "https://www.guidewheel.com/case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.zwickroell.com/news-events/case-studies/",
+    "https://www.mcmachinery.com/case-studies/",
+    "https://www.bend-tech.com/customer-success-stories/",
+    "https://www.tdmsystems.com/en/news-and-media/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://bendel.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG white label OR reseller OR partner program",
+   "results": [
+    "https://bendel.de/en/about-us/",
+    "https://www.tornador.de/en/service/general-terms-and-conditions/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.agentz.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://selerix.com/who-we-serve/resellers/",
+    "https://wbstudio.tech/en/partner/",
+    "https://www.cloudoffix.com/white-label-partner"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/bendel-corp/9767437",
+    "https://bullfincher.io/",
+    "https://www.reveliolabs.com/companies/bender-gmbh-co-kg/employees",
+    "https://www.owler.com/company/kgsdiamond",
+    "https://bendel.de/en/about-us/",
+    "https://www.benteler.com/fileadmin/user_upload/07-Meta-Navigation/Downloads/Annual_Reports/BENTELER_Annual_Report_2022_EN.pdf",
+    "https://en.wikipedia.org/wiki/Benteler_International",
+    "https://www.directindustry.com/prod/bendel-werkzeuge-gmbh-co-kg-221135.html",
+    "https://www.trendingtopics.eu/bending-spoons-pays-e770m-for-tractive-then-cuts-50-of-jobs-before-ipo/",
+    "https://implisense.com/en/companies/bendel-werkzeuge-gmbh-co-kg-bad-bevensen-DETRO27HUQ10"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com BENDEL Werkzeuge GmbH & Co. KG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/seigo77",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BENDEL Werkzeuge GmbH & Co. KG",
+   "results": [
+    "https://x.com/bendelmusic",
+    "https://x.com/GROSS_Werkzeuge",
+    "https://jf.x.com/images/media-preview/2120830104284844536",
+    "https://x.com/BENDELE_MAG",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/JonHeyman/status/2126532118532776155",
+    "https://x.com/hiscoraline/status/2117883148188909857"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BENDEL Werkzeuge GmbH & Co. KG",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Frank/Bendel",
+    "https://de.linkedin.com/in/alana-storm-ohm-abab6b371",
+    "https://www.linkedin.com/pub/dir/Christian/Matzen",
+    "https://de.linkedin.com/in/brian-backhaus-b62371314",
+    "https://de.linkedin.com/pub/dir/Frank/Bendel/de-0-Deutschland",
+    "https://de.linkedin.com/in/christian-matzen",
+    "https://www.linkedin.com/pub/dir/+/Matzen",
+    "https://de.linkedin.com/pub/dir/Christian/Matzen",
+    "https://de.linkedin.com/in/andreas-bendel-349153321",
+    "https://de.linkedin.com/in/frank-bendel-26bb8813a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com BENDEL Werkzeuge GmbH & Co. KG",
+   "results": [
+    "https://www.facebook.com/metastofeichtenschlager/?locale=de_DE",
+    "https://www.facebook.com/61576865691398/videos/vw-caddy-stage-1-vom-arbeitstier-zum-kraftpaket-wer-t%C3%A4glich-mit-dem-vw-caddy-unt/2905742409770351/",
+    "https://www.facebook.com/groups/587077631778925/",
+    "https://www.facebook.com/MaschinenBenad/",
+    "https://www.facebook.com/bendelautomation/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/AutohausBendel/",
+    "https://www.facebook.com/profile.php/?id=316342472550492",
+    "https://www.facebook.com/Bendel-Transport-GmbH-772160969599079/",
+    "https://www.facebook.com/bendeltank/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG note 社長",
+   "results": [
+    "https://note.com/fuchifriend/n/n8260ab3d77ef",
+    "https://note.com/japan_benex/n/nd09d8ee5418d",
+    "https://note.com/ntm_murai/n/n3fa9cff648e7",
+    "https://www.rotador.de/fr/cgv/",
+    "https://note.basicinc.jp/",
+    "https://biz.note.com/n/n852c06c597c5",
+    "https://note.com/fuchifriend/n/n78084b60fa47",
+    "https://x.com/junta_suzuki/status/1999267414643769663",
+    "https://note.com/quantum_studio/m/mbf6662278152",
+    "https://bendel.de/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BENDEL Werkzeuge GmbH & Co. KG X 投稿",
+   "results": [
+    "https://bendel.de/en/downloads/",
+    "https://www.directindustry.com/prod/bendel-werkzeuge-gmbh-co-kg-221135.html",
+    "https://bendel.de/en/about-us/",
+    "https://bendel.de/en/",
+    "https://bendel.de/en/gtc/",
+    "https://bendel.de/en/company-details-2/",
+    "https://bendel.de/en/bendel/",
+    "https://mtsnurulhayah.sch.id/shop/95ef5117664306",
+    "https://bendel.de/",
+    "https://www.bendel-werkzeuge.de/?lang=de"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

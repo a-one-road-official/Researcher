@@ -1,0 +1,440 @@
+{
+ "name": "Tesseract Technologies B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM software｜未接触",
+ "researched_at": "2026-12-01T22:23:30.989118+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional information from a third party, information that is stored or retrieved solely for this purpose cannot generally be used to identify you.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "At B’ROBOTICS we believe in the power of collaboration. By working together with businesses and educational institutions, we realise innovative projects and offer students valuable practical experience.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "B’ROBOTICS is a Smart Industry Fieldlab. A Smart Industry Fieldlab is a practical environment in which companies, together with knowledge institutions, purposefully develop, test and implement Smart Industry solutions.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "B’ROBOTICS is made possible in part by the Province of North Brabant and the Municipality of Breda.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that have not been requested by the subscriber or user.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional information from a third party, information that is stored or retrieved solely for this purpose cannot generally be used to identify you.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across websites for similar marketing purposes.",
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://tesseracttechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tesseract-ocr.github.io/tessdoc/Installation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://netweblog.wordpress.com/2017/06/05/r-ocr-japanese-tesseract/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stackoverflow.com/questions/45717363/tesseract-ocr-loading-a-language-japanese",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tesseracttechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tssrct.us/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takatori-g.co.jp/company/overseas_agent/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tesseracttechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/13065206",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/tesseract-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.voxelmatters.com/tesseract-technologies-targeting-lfam-precision-linear-motors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tesseracttechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tesseracttechnologies.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://technologysource.com/resale-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/tesseract-technologies-targeting-lfam-precision-linear-motors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/tesseract-ventures",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Tesseract",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/tesseract-ventures/__mo0zfrj_jL30ccx3EUtvieZw5G6tctbl_VyBywNTHd8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tesseractventures",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tesseract Technologies B.V. 日本 導入",
+   "results": [
+    "https://tesseracttechnologies.com/",
+    "https://tesseract-ocr.github.io/tessdoc/Installation.html",
+    "https://netweblog.wordpress.com/2017/06/05/r-ocr-japanese-tesseract/",
+    "https://stackoverflow.com/questions/45717363/tesseract-ocr-loading-a-language-japanese",
+    "https://rightcode.co.jp/blogs/18381",
+    "https://www.kkaneko.jp/ai/labo/tesseract5.html",
+    "https://fabterrace.site/2022/02/04/python%E3%81%A7tesseract%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/",
+    "https://tech.spark-creative.co.jp/entry/2022/07/29/140203",
+    "https://gammasoft.jp/blog/tesseract-ocr-install-on-windows/",
+    "https://book.st-hakky.com/purpose/tesseract-ocr-windows-setup-japanese"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Tesseract Technologies B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tesseracttechnologies.com/",
+    "https://tssrct.us/ja/",
+    "http://www.takatori-g.co.jp/company/overseas_agent/index.html",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://insights.visiblealpha.com/company/9107_JP",
+    "https://tandigmconnect.com/ja/",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=001i000000zMYWiAAO&viewType=nav",
+    "https://www.edtc.com/ja/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%8A%E3%82%88%E3%81%B3%E5%96%B6%E6%A5%AD%E6%8B%85%E5%BD%93%E8%80%85/",
+    "http://www.tpityo.co.jp/index2.php3",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Tesseract Technologies B.V. Japan",
+   "results": [
+    "https://tesseracttechnologies.com/",
+    "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "https://find-and-update.company-information.service.gov.uk/company/13065206",
+    "https://www.linkedin.com/company/tesseract-tech",
+    "http://tesseract-tech.com/",
+    "https://tsstbox.com/technologies",
+    "https://www.crunchbase.com/organization/tesseract-technologies",
+    "https://tesseract.com.pk/",
+    "https://www.tesseractventures.io/",
+    "https://www.tesseractechnologies.com/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Tesseract Technologies B.V. manufacturing customer case study",
+   "results": [
+    "https://www.voxelmatters.com/tesseract-technologies-targeting-lfam-precision-linear-motors/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://tesseracttechnologies.com/",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.3dnatives.com/en/startup3d-tesseract-technologies-en-17092026/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E961kSwdDym5pdot7Q3gXiZ7Uh5biNCStYklouNnpAyr5ChSr6qWE",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.tth.com/resources/case-studies",
+    "https://www.casestudies.com/company/ematix/case-study/tesseract-bms-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Tesseract Technologies B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://tesseracttechnologies.com/",
+    "https://technologysource.com/resale-white-label/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.voxelmatters.com/tesseract-technologies-targeting-lfam-precision-linear-motors/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.qubesense.com/partner/",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://www.trumpia.com/partner-programs/reseller-resources",
+    "https://tarkenton.com/our-solutions/white-label-partners",
+    "https://www.crn.com/partner-program-guide/ppg2025"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Tesseract Technologies B.V. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/tesseract-ventures",
+    "https://growjo.com/company/Tesseract",
+    "https://tracxn.com/d/companies/tesseract-ventures/__mo0zfrj_jL30ccx3EUtvieZw5G6tctbl_VyBywNTHd8",
+    "https://www.linkedin.com/company/tesseractventures",
+    "https://tesseracttechnologies.com/",
+    "https://www.balderton.com/news/tesseract-raises-78-million-to-fix-the-broken-energy-sector/",
+    "https://tesseract.fi/news/series-a/",
+    "https://pitchbook.com/profiles/company/399082-51",
+    "https://dealroom.co/companies/tesseract/",
+    "https://prospeo.io/c/tesseract-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Tesseract Technologies B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Tesseract Technologies B.V.",
+   "results": [
+    "https://x.com/vxunderground/with_replies",
+    "https://x.com/brittnaynay3",
+    "https://jf.x.com/images/media-preview/2124769676437905778",
+    "https://jf.x.com/images/media-preview/2124375809884618794",
+    "https://about.x.com/en",
+    "https://x.com/tesseractstud/status/1123283061062414337",
+    "https://x.com/TesseractStd",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Tesseract Technologies B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/tesseracttechnologies",
+    "https://nl.linkedin.com/in/timothy-y-kramer",
+    "https://nl.linkedin.com/in/jjgpeeters",
+    "https://www.linkedin.com/posts/thegatetech_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%9F%AD%F0%9D%9F%AC-%F0%9D%97%95%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%AF%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%81-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BD-activity-7417495053100621824-U_XL",
+    "https://nl.linkedin.com/company/livedrop-tech",
+    "https://nl.linkedin.com/in/marijn-van-antwerpen-88028b50",
+    "https://nl.linkedin.com/in/bob-reuser-a907921",
+    "https://nl.linkedin.com/company/z3dlabs-b.v.",
+    "https://be.linkedin.com/in/peter-stulens-3840488",
+    "https://www.linkedin.com/company/tesseracttechnologies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Tesseract Technologies B.V.",
+   "results": [
+    "https://www.facebook.com/formnext/posts/formnext-awards-who-will-win-the-start-up-award-2026five-promising-start-ups-are/1612421357579682/",
+    "https://www.facebook.com/Thought3D/posts/thought3d-wins-the-revolution-award-at-formnext-2026-we-are-incredibly-proud-to/1564666839027192/",
+    "https://www.facebook.com/photo.php?fbid=1792890082843454&set=a.503831598415982&type=3",
+    "https://www.facebook.com/formnext/posts/highlights-industry-application-stage-afternoon-the-industry-application-stage-c/1620566073431877/",
+    "https://www.facebook.com/studer.machines/posts/the-fritz-studer-award-is-backwith-the-fritz-studer-award-2026-we-support-gradua/995589233304915/",
+    "https://www.facebook.com/viitpu/videos/dr-atul-kulkarni-director-of-corporate-relations-at-vishwakarma-institutes-and-u/721212106633745/",
+    "https://www.facebook.com/AmosWilliamsMusician/",
+    "https://www.facebook.com/startupage/posts/ultraviolette-is-building-a-779-crore-ev-manufacturing-powerhouse-the-company-ha/122203651394770719/",
+    "https://www.facebook.com/njscomputers/posts/need-more-speed-ram-it-in-vengeance-ddr4-teamgroup-ddr5-in-stock-now-dm-for-lapt/1165732842263115/",
+    "https://www.facebook.com/p/Tesseract-Technologies-61572728357029/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Tesseract Technologies B.V. note 社長",
+   "results": [
+    "https://tesseract-ocr.github.io/tessdoc/ReleaseNotes.html",
+    "https://note.com/tag/Tesseract",
+    "https://github.com/tesseract-ocr/tesseract/blob/main/AUTHORS",
+    "https://www.tesseractdc.com/team.html",
+    "https://note.com/ron444/n/n9dc90a4b3e0f",
+    "https://arxiv.org/abs/2503.10988",
+    "https://www.linkedin.com/company/tesseract-holdings",
+    "https://tesseractocr.org/ja/about/",
+    "https://www.tessaract.io/about-us"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Tesseract Technologies B.V. X 投稿",
+   "results": [
+    "https://b-robotics.eu/en/partners/tesseract-technologies/",
+    "https://tesseracttechnologies.com/",
+    "https://www.tesseractventures.io/",
+    "https://tesseract.lbl.gov/",
+    "https://x.com/brittnaynay3",
+    "https://www.tesseract-analytics.com/",
+    "https://www.instagram.com/tesseractventures/",
+    "https://tesseractintelligence.com/",
+    "https://www.r-jc.jp/news-blog/7460/tesseract-ocr%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E6%AD%A3%E7%AD%94%E7%8E%87%E3%82%92%E5%89%8D%E5%87%A6%E7%90%86%E3%81%A8psm%E3%81%A7%E4%B8%8A%E3%81%92%E3%82%8B%E5%AE%9F%E6%B8%AC/",
+    "https://www.tesseractechnologies.com/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

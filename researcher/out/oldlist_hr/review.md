@@ -2924,6 +2924,11 @@
 - 「Japan, Hong Kong, Russia, Germany, Peru and Turkey, to export its excellent products to over 120 countries worldwide.」（https://www.lotte.co.kr/global/en/business/compDetail.do?compCd=L308）
 - 「Lotte Group, parent company to LCC, has been listed on the Korean stock exchange since 1991. Lotte Group has multiple business units, LCC being one of them. Lotte Group, South Korea’s fifth largest company, has more than $80 billion in annual revenue and more than 180,000 employees worldwide.」（https://lottechemusa.com/about-us/our-parent-company/）
 
+## Korea Pallet Pool Co., Ltd.（）
+- 「LOGISALL and Japan Pallet Rental Conduct Employee Exchange Program to Develop Global Logistics Talent」（https://kpp.logisall.com/en/index.asp）
+- 「including the United States, Europe, Japan, and Vietnam, to continue our dream of a global unit load system.」（https://kpp.logisall.com/en/sub/company/overseas.asp）
+- 「LOGISALL and Japan Pallet Rental Conduct Employee Exchange Program to Develop Global Logistics Talent」（https://kpp.logisall.com/en/）
+
 ## NANOINTECH CO., LTD.（https://ballmill.com/）
 - 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/node/36849）
 - 「Extensive Domestic and International Export Experience and Market Expansion: Exporting equipment to overseas markets including the US, Japan, China, Taiwan, and Europe, strengthening global competitiveness, and pursuing diversified overseas expansion strategies through the establishment of a local s」（https://www.komachine.com/en/companies/nanointech）
@@ -3040,6 +3045,17 @@
 - 「Swedish VBN Components AB is announcing the cooperation with HTL Co. Japan Ltd. as their distributor for VBN’s Vibenite materials.」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 - 「After more than ten years of product development and sales, the company is now ready to reenforce its presence on the Japanese market, together with」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 - 「“We are proud and honoured to have agreed with HTL, a Japanese enterprise in the field of high technology business, to represent us in the area of additive manufacturing. We are convinced that this strategic agreement will be most important in the business development on the Japanese market,” says」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
+
+## ALIGNED VISION（https://alignedvisiongroup.com/）
+- 「In Japan, where the population is shrinking, finding people to take on these roles is extremely difficult. It is said that it takes years of experience for a maintenance worker to become fully proficient. How to shorten this time is a challenge that every company is currently facing.」（https://note.com/mcmr/n/n02a4715987df?hl=en）
+
+## ANMASI A/S（http://anmasi-am.com/）
+- 「巨大コーヒー工場の裏側！大量の製品を生み出す驚異の製造ラインに密着｜Japanese Coffee Factory」（https://www.youtube.com/watch?v=88yMNHLUI8g）
+- 「In 2014, FILCO became part of the group. With FILCO’s expertise in filtration systems, a natural synergy emerged that allows process fluids to be filtered and reused more efficiently.」（https://anmasi.com/en/）
+
+## ASIA COMPOSITE MATERIALS（http://wbo-acm.com/）
+- 「: 11/24 (Tue) 09:30 JST — Japan's November Purchasing Managers' Index preliminary report (au Jibun Bank)[*3]. 11/25 (Wed) 14:00 JST — Bank of Japan's underlying consumer price index[*4]. 11/25 (Wed) 22:30 JST — US October Personal Consumption Expenditures[*3]. 11/26 (Thu) — US markets closed for Tha」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
+- 「[*4] Bank of Japan (Source)」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 
 ## Fortify（https://www.3dfortify.com）
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）

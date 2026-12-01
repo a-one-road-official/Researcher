@@ -1,0 +1,631 @@
+{
+ "name": "ベテル工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T22:19:58.230242+00:00",
+ "official_url": "https://www.betell.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒399-0213 長野県諏訪郡富士見町乙事5243番地",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "良邊（ややべ）和孝",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント配線基板製造",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "9名",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "小型・小ロットのプリント基板専門 - ベテル工業株式会社（長野県諏訪郡富士見町）",
+    "url": "https://www.betell.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はきれいな水と大気と緑の八ケ岳の麓で小型・小ロットの片画・両面プリント基板製造の事業活動をその自然環境と調和し行ってきました",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - ベテル工業株式会社（長野県諏訪郡富士見町）",
+    "url": "https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "メーカーの対応が遅い場合、メトリーがお客様に代わって催促のメール・電話を実施します",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にメーカーからメールにて回答が届き、お客様とメーカーで直接やり取りを行います",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "国内でも稀な「紙フェノール樹脂基板」製造に特化し、安定供給を実現",
+    "url": "https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のプリント配線基板の材料は、紙またはガラス布に絶縁性樹脂を含ませたシートを重ねて作成した絶縁材料に、その表面に導電性材料として主に１８μｍと３５μｍの厚さの銅箔を載せ、これを加熱積層してできた、いわゆる",
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "FR-1は、紙を基材とし、フェノール樹脂を絶縁材として製造された銅張積層板で、次のような特徴があります",
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス布・ガラス不織布基材エポキシ樹脂銅張積層板",
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "CEM-3は、ガラス複合基材を基材とし、エポキシ樹脂を絶縁材として製造された銅張積層板で、次のような特徴があります",
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "FR-4は、ガラス布を基材とし、エポキシ樹脂を絶縁体として製造された銅張積層板で、次のような特徴があります",
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "紙基材フェノール樹脂積層板等の片側のみに１８μｍあるいは３５μｍの銅箔を導電性材料として積層したいわゆる",
+    "url": "https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス布基材エポキシ樹脂積層板等の両側に１８μｍあるいは３５μｍの銅箔を導電性材料として積層したいわゆる",
+    "url": "https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "（１）紙基材フェノール樹脂積層板（ＦＲ－１）",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "（２）ガラス布・ガラス不織布基材エポキシ樹脂銅張積層板（ＣＥＭ－３）",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "（３）ガラス布基材エポキシ樹脂銅張積層板（ＦＲ－４）",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "紙フェノール樹脂プリント基板の製造に特化 - ベテル工業株式会社（長野県諏訪郡富士見町）",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "「紙フェノール樹脂基板」の製造・営業に特化し、将来にわたり安定的に供給",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で扱う「紙基材フェノール樹脂」では、以下が主力材料です",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "「紙基材フェノール樹脂銅張積層板」は一般に、低温打ち抜き性に優れるため寸法精度の向上が図れ、寸法変化・反り・ねじれが小さく安定しており、耐熱性・耐トラッキング性に優れていますが、さらに以下のようなものまで紙基材フェノール樹脂基板で対応することが可能です",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "いずれも、紙基材フェノール樹脂のプリント基板は、",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "また、国内でも稀な紙基材フェノール樹脂基板を製造し家電製品などに採用されています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "プレス加工工程では、製造サイズのパネルを切断することなく、導体パターン、ソルダーレジストの形成まで済ませたプリント配線基板を、最終製品や電子部品の実装工程に適合するサイズに仕上げ加工します",
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品の外観上の欠陥などもパターン形成工程、金メッキやはんだレベラーなどの仕上げ処理工程と協調してプレス加工工程の修正が必要になります",
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "として製品を仕上げることを得意としています",
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "初品であればなおのこと、アートワークフィルムからお任せいただければ、プリント配線基板パネルに導体パターンを露光印刷（あるいはスクリーン印刷）して、エッチングによりパターン形成を行い、プレス加工により製品サイズの完成品に仕上げるまで、最大の効率性を発揮できるようデザインいたします",
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も引き続き美しい八ケ岳の自然に溶け込んだ事業活動を継続するために、目標を定め改善しながら有害化学物質含有に対する十分な配慮及び省資源・リサイクル推進等の環境保全活動を進め、その自然のように環境にやさしい安全安心の製品を提供し続けることをベテルエ業の環境方針とする",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/",
+    "pass": 1
+   },
+   {
+    "quote": "に、絶縁基板の両側の導体層を接続するための穴あけをＮＣデータで制御される数値制穴明け装置を使用して行い、あわせて製品として必要な穴を形成します",
+    "url": "https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "十分にその作業効率メリットを納期や製品コストに生かしていただいているお客様も多数いらっしゃいます",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "に収まってしまうような製品は、",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "製品１個あたりの大きさが小さいサイズ・小型のプリント基板をプレス加工にて製造できるようであれば、",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "材厚は、「0.8mm」「1.0mm」「1.2mm」「1.6mm」の製品を製造しています",
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "ベテル工業株式会社の会社概要・製品情報 | Metoree",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報は、ベテル工業株式会社によって登録されています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "また、国内でも稀な紙基材フェノール樹脂基板を製造し家電製品などに採用されています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "設立時より環境方針として、有害化学物質含有に対する配慮や省資源・リサイクル推進等の環境保全活動を進めて安全安心の製品を提供しています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業株式会社の製品が4件登録されています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "また、製品はMetoreeに登録されているもののみが表示されています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "メトリーは産業用製品の選定・取引をよりスムーズにするためのサービスです",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "多くの企業にご賛同いただき、10,000社以上のメーカー・代理店がメトリーに製品登録しています",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "寸法不良や形状不良をはじめ、バリの多発や反り、ねじれなどの不良のトラブルの多くが金型製作の段階から発生原因のあるものも多く、この場合、プレス工程と歩調を合わせて改善しなければ良品を製造することが難しくなります",
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "小ロット のプリント基板製造が得意 - ベテル工業 — 小ロット のプリント基板製造が得意 - ベテル工業 ベテル工業株式会社 https://www.betell.co.jp > 小ロットのプリント配線基板",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 3
+   },
+   {
+    "quote": "小型(小サイズ)のプリント基板製造が得意 - ベテル工業 — 小型(小サイズ)のプリント基板製造が得意 - ベテル工業 ベテル工業株式会社 https://www.betell.co.jp > 小物プリント配線基板",
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板製造のサービス紹介 - ベテル工業 株式会社（長野 ... — プリント基板製造のサービス紹介 - ベテル工業 株式会社（長野 ... ベテル工業株式会社 https://www.betell.co.jp > サービス",
+    "url": "https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板製造の ベテル工業 ・5つの特徴 — プリント基板製造の ベテル工業 ・5つの特徴 ベテル工業株式会社 https://www.betell.co.jp > ５つの特徴",
+    "url": "https://www.betell.co.jp/%EF%BC%95%E3%81%A4%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - ベテル工業 株式 会社 （長野県諏訪郡富士見町） — 会社 案内 - ベテル工業 株式 会社 （長野県諏訪郡富士見町） ベテル工業株式会社 https://www.betell.co.jp > 会社案内",
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 株式会社の 会社概要 ・製品情報 - Metoree — ベテル工業 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/8501/",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze — ベテル工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 電気・電子機器",
+    "url": "https://compalyze.co.jp/company/3100001018879",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 株式 会社 | 加工 会社 ナビ - 営業製作所 — ベテル工業 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 | 企業 情報 - イプロスものづくり — ベテル工業 | 企業 情報 - イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/2078262/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ベテル工業 株式会社（長野県諏訪郡富士見町） — お問い合わせ - ベテル工業 株式会社（長野県諏訪郡富士見町） ベテル工業株式会社 https://www.betell.co.jp > お問い合わせ",
+    "url": "https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 株式会社 | 加工会社ナビ - 営業製作所 — ベテル工業 株式会社 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX",
+    "pass": 3
+   },
+   {
+    "quote": "ベテル工業 株式会社 - SEIMITSU FUJIMI — ベテル工業 株式会社 - SEIMITSU FUJIMI SEIMITSU FUJIMI https://seimitsu.site > 精密紀行 > ベテル工業",
+    "url": "https://seimitsu.site/kikou/betell/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.betell.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BD%9C%E6%A5%AD%E5%A0%B4%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bethel.co.jp/technology/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/8501/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3100001018879",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bethel.co.jp/form/bethel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ベテル工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.betell.co.jp/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/",
+    "https://www.bethel.co.jp/technology/mold/",
+    "https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "https://www.betell.co.jp/%EF%BC%95%E3%81%A4%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "https://mono.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.betell.co.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/",
+    "https://www.ariel-inc.jp/manufacturing/mold-lot/silicone-mold/",
+    "https://www.betell.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ベテル工業 会社概要 事業内容",
+   "results": [
+    "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "https://metoree.com/companies/8501/",
+    "https://compalyze.co.jp/company/3100001018879",
+    "https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX",
+    "https://mono.ipros.com/company/detail/2078262/",
+    "https://www.buffett-code.com/company/0k9a0guwo7/",
+    "https://seimitsu.site/kikou/betell/",
+    "https://www.bethel.co.jp/en/",
+    "https://www.betell.co.jp/",
+    "https://www.bethel.co.jp/company/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ベテル工業 お問い合わせ メール",
+   "results": [
+    "https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://www.bethel.co.jp/form/bethel/",
+    "https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX",
+    "https://seimitsu.site/kikou/betell/",
+    "https://mono.ipros.com/company/detail/2090770/",
+    "https://beteruweilai.webnode.jp/form/",
+    "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "https://www.fact-link.com.vn/mem_profile.php?id=00001847&page=00002592&lang=jp",
+    "https://beteru.ed.jp/contact",
+    "https://www.betell.co.jp/お問い合わせ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ベテル工業",
+   "results": [
+    "https://note.com/freemots/n/n1ac017a9caeb",
+    "https://note.com/apbs_japan/n/n78ed84c40ca3",
+    "https://note.com/dortmunder/n/n908c8bdd6677",
+    "https://note.com/otsukishoten/n/n42e8fab718e6",
+    "https://note.com/tag/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E4%BC%81%E6%A5%AD%E5%A4%A7%E8%B3%9E",
+    "https://note.com/tag/%E9%A0%86%E8%AA%BF",
+    "https://note.com/globalrr/n/n59e8687cca5e",
+    "https://note.com/soar_world/n/nff73b0ffbdac",
+    "https://note.com/itsudemookaeri/n/nd39a95db7c3d",
+    "https://note.com/bethelnoie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ベテル工業",
+   "results": [
+    "https://x.com/mextjapan?lang=bn",
+    "https://x.com/CafeHeisei/status/1672055552728334337",
+    "https://x.com/_fukakusa",
+    "https://x.com/sasakitsubasaku",
+    "https://x.com/shiratori_52/all?lang=ar-x-fm",
+    "https://x.com/FDyokohama119_2/reposts?lang=ar",
+    "https://x.com/shiratori_52/status/2124086529350148352",
+    "https://x.com/SensorSympo",
+    "https://x.com/ysnine009",
+    "https://x.com/npohouboku/status/1831985721361760584"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ベテル工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/Nishizumi",
+    "https://www.linkedin.com/company/racointernational",
+    "https://www.linkedin.com/pub/dir/Takeshi/Inoue",
+    "https://www.linkedin.com/company/noria-corporation",
+    "https://jp.linkedin.com/pulse/%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B2%E3%83%B3%E3%83%9A%E3%83%97%E3%83%81%E3%83%89%E5%B8%82%E5%A0%B4%E3%83%91%E3%83%AB%E3%82%B9121%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A52026-2033-vane-vector-tqlve",
+    "https://www.linkedin.com/pub/dir/%E4%BB%81%E4%BA%BA/+",
+    "https://jp.linkedin.com/company/white-knight-fluid-handling",
+    "https://www.linkedin.com/pub/dir/+/Murashima/jp-0-Japan",
+    "https://www.linkedin.com/in/toddrhouse",
+    "https://www.linkedin.com/pub/dir/%E6%9C%AA%E7%B4%80/+"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com ベテル工業",
+   "results": [
+    "https://www.facebook.com/bethel.plastics/posts/-%E9%87%91%E5%9E%8B%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%83%99%E3%83%86%E3%83%AB%E3%81%AE%E9%87%91%E5%9E%8B%E5%8A%A0%E5%B7%A5%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B%E6%9C%80%E6%96%B0%E8%A8%AD%E5%82%99%E3%82%92%E3%81%9C%E3%81%B2%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%81%AA%E5%8A%A0%E5%B7%A5%E3%82%92%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%99%E3%82%8B%E5%85%85%E5%AE%9F%E3%81%97%E3%81%9F%E8%A8%AD%E5%82%99%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%83%E3%83%97%E3%82%92%E5%85%AC%E9%96%8B%E4%B8%AD%E3%81%A7%E3%81%99-%E5%BD%A2%E5%BD%AB%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5/1125983932871140/",
+    "https://www.facebook.com/bethel.plastics/posts/%E7%A4%BE%E5%93%A1%E3%81%AE%E7%A6%8F%E5%88%A9%E5%8E%9A%E7%94%9F%E3%81%A8%E3%81%97%E3%81%A6%E3%83%99%E3%83%86%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7%E3%81%AB%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%8C%E3%82%84%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E8%B1%86%E3%81%8B%E3%82%89%E6%8C%BD%E3%81%8D%E3%81%9F%E3%81%A6%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%81%8C1%E6%9D%AF100%E5%86%86-%E4%BB%95%E4%BA%8B%E3%81%AE%E5%90%88%E9%96%93%E3%81%AE%E3%81%B2%E3%81%A8%E4%BC%91%E3%81%BF%E3%81%AB%E3%81%B4%E3%81%A3%E3%81%9F%E3%82%8A%E3%81%A7%E3%81%99-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%99%E3%83%86%E3%83%AB-%E3%83%99/1768080391994821/",
+    "https://www.facebook.com/bethel.plastics/posts/%E6%9C%AC%E7%A4%BE%E5%8F%97%E4%BB%98%E3%81%AB%E3%81%B2%E3%81%A8%E8%B6%B3%E6%97%A9%E3%81%84%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%84%E3%83%AA%E3%83%BC%E3%81%A8%E3%81%8A%E8%8A%B1%E3%81%8C%E7%99%BB%E5%A0%B4%E7%99%BD%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E8%90%BD%E3%81%A1%E7%9D%80%E3%81%84%E3%81%9F%E9%9B%B0%E5%9B%B2%E6%B0%97%E3%81%AB%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2%E3%81%AE%E8%B5%A4%E3%81%8C%E7%B6%BA%E9%BA%97%E3%81%A7%E3%81%99%E6%9D%A5%E7%A4%BE%E3%81%AE%E9%9A%9B%E3%81%AF%E3%81%9C%E3%81%B2%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%99%E3%83%86%E3%83%AB-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%84%E3%83%AA/1760825896053604/",
+    "https://www.facebook.com/bethel.plastics/posts/%E3%83%99%E3%83%86%E3%83%AB%E3%81%AE%E3%82%B7%E3%83%AA%E3%83%B3%E3%82%B8%E3%81%AF%EF%BC%91%E6%BB%B4%E3%82%92%E7%84%A1%E9%A7%84%E3%81%AB%E3%81%97%E3%81%AA%E3%81%84%E3%82%92%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E3%83%9B%E3%83%83%E3%83%88%E3%81%AA%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%83%AF%E3%82%AF%E3%83%81%E3%83%B3%E7%94%A8%E6%B3%A8%E5%B0%84%E5%99%A8%E3%81%A7%E3%81%AF%E5%85%88%E7%AB%AF%E3%81%AE%E6%B6%B2%E6%AE%8B%E3%82%8A%E3%81%8C%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%83%99%E3%83%86%E3%83%AB%E3%82%B7%E3%83%AA%E3%83%B3%E3%82%B8%E3%81%AF%E6%AD%AF%E7%A7%91%E7%94%A8%E3%82%92%E4%B8%AD%E5%BF%83/3687740751261605/",
+    "https://www.facebook.com/bethel.plastics/posts/-%E6%B0%B4%E7%94%B0%E8%B6%8A%E3%81%97%E3%81%AB%E8%A6%8B%E3%81%88%E3%82%8B%E3%83%99%E3%83%86%E3%83%AB%E3%81%AE%E9%A2%A8%E6%99%AF%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%97%E3%81%BE%E3%81%99-5%E6%9C%88%E3%81%AB%E7%94%B0%E6%A4%8D%E3%81%88%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%9F%E3%81%94%E8%BF%91%E6%89%80%E3%81%AE%E6%B0%B4%E7%94%B0%E3%81%A7%E3%81%AF%E9%9D%92%E3%80%85%E3%81%A8%E3%81%97%E3%81%9F%E7%A8%B2%E3%81%8C%E3%81%99%E3%81%8F%E3%81%99%E3%81%8F%E3%81%A8%E6%88%90%E9%95%B7%E4%B8%AD%E3%81%A9%E3%81%93%E3%81%8B%E3%82%89%E3%81%A8%E3%82%82%E3%81%AA%E3%81%8F%E8%81%9E%E3%81%93%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8B%E3%82%AB%E3%82%A8%E3%83%AB%E3%81%AE%E9%B3%B4%E3%81%8D%E5%A3%B0%E3%81%8C%E3%81%93/1602070398595822/",
+    "https://www.facebook.com/bethel.plastics/posts/%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97%E6%97%A5%E6%9C%ACvs%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3-%E7%A4%BE%E5%86%85%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%E9%96%8B%E5%82%AC%E3%83%99%E3%83%86%E3%83%AB%E3%81%AF%E4%BB%8A%E5%B9%B4stx%E8%81%B7%E5%A0%B4%E3%82%92%E3%81%9F%E3%81%AE%E3%81%97%E3%81%8F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%92%E7%B5%8C%E5%96%B6%E6%96%B9%E9%87%9D%E3%81%AE%E4%B8%80%E3%81%A4%E3%81%AB%E6%8E%B2%E3%81%92%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8A%E4%BA%92%E3%81%84/1604036245065904/",
+    "https://www.facebook.com/bethel.plastics/posts/%E6%9C%AC%E7%A4%BE%E5%8F%97%E4%BB%98%E3%81%AB%E3%83%94%E3%82%A8%E3%83%BC%E3%83%AB%E3%83%89%E3%83%AD%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%AB%E3%81%A8%E3%81%84%E3%81%86%E7%B4%A0%E6%95%B5%E3%81%AA%E3%83%90%E3%83%A9%E3%81%AE%E8%8A%B1%E3%82%92%E9%A3%BE%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%83%94%E3%83%B3%E3%82%AF%E8%89%B2%E3%81%AE%E8%8A%B1%E3%81%B3%E3%82%89%E3%81%8C%E3%81%A8%E3%81%A6%E3%82%82%E8%8F%AF%E3%82%84%E3%81%8B%E3%81%A7%E5%8F%97%E4%BB%98%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%8C%E6%98%8E%E3%82%8B%E3%81%84%E9%9B%B0%E5%9B%B2%E6%B0%97%E3%81%AB%E5%85%A5%E5%8F%A3%E3%81%AB%E3%81%AF%E3%82%A2%E3%82%B8%E3%82%B5%E3%82%A4%E3%82%82%E9%A3%BE%E3%82%8A%E5%AD%A3%E7%AF%80%E6%84%9F%E3%81%AE%E3%81%82/1574583598011169/",
+    "https://www.facebook.com/bethel.plastics/",
+    "https://www.facebook.com/ベテル工業株式会社-318486258185719/",
+    "https://www.facebook.com/bethel.plastics/posts/ベテルの記事が日刊工業新聞に掲載されました記事内容はベテルの３dプリンター活用方法についてです３dプリンター詳細は弊社hpにてご確認できますhttpwwwbet/1287536497948721/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ベテル工業 note 社長",
+   "results": [
+    "https://note.com/takeuchi_kayoko",
+    "https://note.com/tag/%E5%B7%A5%E6%A5%AD%E7%94%A8",
+    "https://note.com/betterplace/m/m0b7db6886be2",
+    "https://note.com/fukumatch/n/nde1b81af3fc0",
+    "https://www.bethel.co.jp/company/profile/mindset/",
+    "https://note.com/mobio_osaka/n/n5f63c9c4a570",
+    "https://note.com/tag/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://www.iis-net.or.jp/page?kind=newpage_bethel01",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.betell.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ベテル工業 X 投稿",
+   "results": [
+    "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/",
+    "https://x.com/futaba6986",
+    "https://www.bethel.co.jp/company/iso/",
+    "https://www.facebook.com/bethel.plastics/?locale=ja_JP",
+    "https://www.facebook.com/bethel.plastics/videos/1106574784178592/",
+    "https://www.youtube.com/watch?v=F9o20jahtBY",
+    "https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E4%BD%9C%E6%A5%AD%E5%A0%B4%E7%B4%B9%E4%BB%8B/",
+    "https://hrd-thermal.jp/",
+    "https://bethel-plastics.jp/projects/",
+    "https://www.betell.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

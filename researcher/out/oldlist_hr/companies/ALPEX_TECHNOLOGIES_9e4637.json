@@ -1,0 +1,822 @@
+{
+ "name": "ALPEX TECHNOLOGIES",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-01T22:30:40.570164+00:00",
+ "official_url": "https://www.alpex-tec.com/",
+ "identified_by": "search:ddgs:google:ALPEX TECHNOLOGIES",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Gewerbepark 38, Mils, Tirol 6068, AT",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2006",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ALPEX Technologies - Wir steigern die Performance Ihrer Bauteilproduktion",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sorry, your browser doesn't support embedded videos.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir steigern die Wirtschaftlichkeit & Leistungsfähigkeit Ihrer Composite Bauteilproduktion.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling Systeme von ALPEX Technologies optimieren Ihre Produktionsprozesse im Faserverbund-Leichtbau und machen diese wirtschaftlicher. Gleichzeitig entstehen mit ALPEX Produktionssystemen Bauteile von höchster Qualität.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir realisieren Gesamtlösungen von der Entwicklung über die Produktion bis hin zur Systemintegration. Gerade bei ALPEX Gesamtlösungen entsteht für Sie der größte Nutzen hinsichtlich der Leistungsfähigkeit Ihrer Bauteilproduktion.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit den neuen ALPEX Process Data Solutions werden prozessrelevante Sensordaten und Werkzeugparameter kundenspezifisch zusammengefasst und aufbereitet. Damit bieten wir unseren Kunden noch mehr Sicherheit und Transparenz in ihren Produktionsprozessen.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduktion von Prozessschritten",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "durch Industrialisierung von Produktionsprozessen",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "durch Prozess Know-How und unseren On-Site Support",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Datenbasierte Prozessoptimierung",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "durch die Erweiterung unserer Werkzeugsysteme mit den ALPEX Process Data Solutions",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ALPEX Technologies - Innovative Tooling Systeme zur Industrialisierung der Composite Produktion",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Sorry, your browser doesn't support embedded videos.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir gestalten die Zukunft der industriellen Produktion von Composite Bauteilen.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessdigitalisierung für maximale Qualität und Effizienz.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "ALPEX Process Data Solutions wurde als Ergänzung zu unseren Tooling-Systemen entwickelt und bietet eine umfassende, maßgeschneiderte technische Plattform zur datenbasierten Prozesssteuerung, die perfekt auf unsere Tooling-Systeme abgestimmt ist.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Durch die im Tooling-System integrierte Prozesssensorik sowie die Sensorik in unseren ALPEX-Komponenten werden alle prozessrelevanten Daten in Echtzeit erfasst und aufbereitet.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Damit liefern wir produktspezifische Echtzeitdaten des Produktionsprozesses, die eine höhere Transparenz, eine verbesserte Produktionssicherheit und eine automatisierte Dokumentation ermöglichen. In enger Zusammenarbeit mit unseren Kunden schaffen wir so eine systematisierte Datenbasis, die für eine konstante Bauteilqualität und optimierte Produktionsprozesse sorgt.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Tooling-Systeme werden durch Equipment erweitert, welches die Sammlung und Kombination der Signale sämtlicher Prozess- und Werkzeugsensorik ermöglicht.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle gesammelten werkzeugspezifischen Parameter und prozessrelevanten Daten werden in Echtzeit visualisiert und auf einem Display dargestellt.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Die visualisierten Echtzeitdaten werden innerhalb von Handlungskorridoren und Normwerten – abgeleitet aus den vergangenen Produktionszyklen – in einem kundenspezifischen Cockpit überwacht. Dies bietet die Möglichkeit, Langzeiteffekte einzelner Prozess- und Werkzeugparameter innerhalb unserer Erfahrungswerte zu verfolgen.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Somit machen wir unsere 25-jährige Erfahrung im Werkzeugbau und Prozessentwicklung systematisiert für unsere Kunden nutzbar.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Sensorik im Tooling-System sowie die Datensammlung, Visualisierung und Interpretation werden individuell nach Kundenanforderungen für das Tooling-System konfiguriert. Dadurch entsteht eine kundenspezifische Vollintegration der datenbasierten Prozesssteuerung und Optimierung, die zahlreiche neue Möglichkeiten hinsichtlich Bauteilqualität und Wirtschaftlichkeit bietet.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Jegliche Hard- und Software von ALPEX Process Data Solutions kann als Ergänzung zum Tooling System und zur gesamten Produktionsanlage implementiert und betrieben werden. Mögliche Schnittstellen zur Peripherie wie Presse, Injektionseinheit, Heizung, Hydraulik oder ähnliches bleiben wie gewohnt erhalten und unverändert.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatisierte Prozessdokumentation durch den digitalen Fingerabdruck jedes Produktionszyklus.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Frühzeitiges Erkennen von Abweichungen im Produktionsprozess durch Prozessdaten-Visualisierung in Echtzeit.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximierte Bauteilqualität und reduzierter Ausschuss bzw. Nacharbeit durch kontinuierliche Überwachung und Visualisierung der Prozessdaten.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Vermeidung unvorhergesehener Produktionsausfälle durch frühzeitiges Erkennen von verschleißbedingten Abweichungen.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Nutzung der eigenen Prozessdaten für tiefergehende Analysen und Optimierungen.",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Processes and services",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Products and applications",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Sources and profile information",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies | Products and manufacturing",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering & design · Toolmaking · Aerospace · Automotive · Layup tools, Invar curing tools and HP-RTM tooling systems. · Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Company identity and location · Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Which company is right for your project?",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "CoDe Matching is in preparation. Help shape the pilot phase.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Verify profile for free",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "We increase the efficiency & productivity of your composite part production.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX’s Tooling systems optimize your production processes in lightweight composites and make them more economical.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "At the same time, ALPEX production systems produce components of the highest quality.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We realize complete solutions from development and production to system integration. Especially with ALPEX tooling solutions you gain the greatest benefits with regards to the performance of your component production.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies has approximately",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "durch die Implementierung unserer ALPEX Composite Industrialization Technology",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "durch Industrialisierung von Produktionsprozessen",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ALPEX Technologies - Innovative Tooling Systeme zur Industrialisierung der Composite Produktion",
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies | Products and manufacturing",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering & design · Toolmaking · Aerospace · Automotive · Layup tools, Invar curing tools and HP-RTM tooling systems. · Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Company identity and location · Manufacturer of tooling and production systems. Component processes describe the application of its equipment and are not classified as in-house series production of composite parts.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Aerospace, Research & Development, Space & Defence, Advanced Forming",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "販売代理店などをわざわざ通さなくても、いつでもダイレクトにTebisに問い合わせることができ、約束のソリューションはこれまで常に100％実現しています",
+    "url": "https://www.tebis.com/ja/references/alpex-technologies-gmbh-hightech-partner-with-direct-surface",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ALPEX - We increase the efficiency of your composite part ... — Tooling systems from ALPEX Technologies optimize your production processes in fiber composite lightweight construction and make them more economical. At the same time, ALPEX production systems produce components of the highest quality. We realize complete solutions from development and production to system integration.",
+    "url": "https://www.alpex-tec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies - Wir steigern die Performance Ihrer ... — Tooling Systeme von ALPEX Technologies optimieren Ihre Produktionsprozesse im Faserverbund-Leichtbau und machen diese wirtschaftlicher. Gleichzeitig entstehen mit ALPEX Produktionssystemen Bauteile von höchster Qualität. Wir realisieren Gesamtlösungen von der Entwicklung über die Produktion bis hin zur Systemintegration.",
+    "url": "https://www.alpex-tec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies GmbH - Tebis — ALPEX Technologies GmbHでは、高性能複合部品製造のための高品質製造機器を専門に取り扱っています。インスブルック近郊のミルス（オーストリア）に拠点を置く同社は、航空機・自動車産業の軽量部品メーカー向け部品加工のスペシャリスト。いずれの業界でも、要件の厳しい依頼は日曜茶飯事 ...",
+    "url": "https://www.tebis.com/ja/references/alpex-technologies-gmbh-hightech-partner-with-direct-surface",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX - We increase the efficiency of your composite part ... — Tooling systems from ALPEX Technologies optimize your production processes in fiber composite lightweight construction and make them more economical. At the same time, ALPEX production systems produce components of the highest quality. We realize complete solutions from development and production to system integration. ALPEX complete ",
+    "url": "https://www.alpex-tec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies | CoDe Explorer — ALPEX develops and manufactures tooling and production systems for industrial composite manufacturing, from layup and curing tools to HP-RTM tooling and complete production systems.",
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX - We increase the efficiency of ... - Alpex Technologies — Tooling systems from ALPEX Technologies optimize your production processes in fiber composite lightweight construction and make them more economical. At the same time, ALPEX production systems produce components of the highest quality. We realize complete solutions from development and production to system integration.",
+    "url": "https://www.alpex-tec.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY｜ALMEX TECHNOLOGIES Inc.ALPEX Technologies - Wir steigern die Performance Ihrer ...Alpex Japan: Importer in Japan · BizDirect AsiaALPEX Technologies GmbH | LinkedIn — Company profile and list of ALMEX TECHNOLOGIES Inc. locations. You can also download a company brochure. Tooling Systeme von ALPEX Technologies optimieren Ihre Produktionsprozesse im Faserverbund-Leichtbau und machen diese wir",
+    "url": "https://www.almextech.com/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Alpex Technologies achieves faster, highly ... — Alpex Technologies GmbH (Manufacturing) partnered with Tebis (Software Development) to solve key challenges. \"Alpex Technologies halves milling time with Tebis and saves 130+ programming hours\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-halves-milling-time-with-tebis-and-saves-130-programming-hours",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ALPEX Technologies GmbH streamlines CAM processes ... — Alpex Technologies cuts CAD/CAM conversion to 3 months with Tebis Alpex Technologies GmbH, an Austrian manufacturer of high-quality composite manufacturing equipment for the aerospace and automotive industries, needed a reliable and flexible CAM software partner to meet the high demands of its clients. The challenge was to replace",
+    "url": "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-cuts-cadcam-conversion-to-3-months-with-tebis",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies Revenue, Funding & Valuation — ALPEX Technologies has revenue of $1,967,765, estimated valuation of $6,300,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Alpex Technologies GmbH Information - RocketReachAlpex Revenue, Funding & ValuationAlpex - Crunchbase Company Profile & FundingApex Technologies 2026 Company Profile: Valuation, Funding ...Apex 2026 Company Profile: Valuation, Funding & Investors ...The Apex Technology Group Revenue 2024: $11M Est. — Alpex Technologies GmbH is a Machinery, Industrial Machinery & Equipment, and Manufacturing compan",
+    "url": "https://rocketreach.co/alpex-technologies-gmbh-profile_b45b985cfc5f19bd",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ALPEX Technologies Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies Revenue",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ALPEX Technologies",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ALPEX Technologies?",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ALPEX Technologies have?",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ALPEX Technologies GmbH - LinkedIn ALPEX Technologies GmbH Aviation & Aerospace Mils, Tirol 1,232 followers Tooling Systems for Composites About us Innovative Tooling Systems - from development to system integration.",
+    "url": "https://www.linkedin.com/company/alpex-tooling",
+    "pass": 3
+   },
+   {
+    "quote": "Apex Technologies - Owner, Apex Technologies | LinkedInApx Technologies - LinkedInAlpex - LinkedInAlpex Solar Ltd. | LinkedInThomas Jäger – CEO bei Alpex Technologies GmbH | LinkedIn Owner, Apex Technologies · Experience: Apex Technologies · Location: Coimbatore · 27 connections on LinkedIn. View Apex Technologies’ profile on LinkedIn, a professional community of 1 billion members. Apx Technologie",
+    "url": "https://in.linkedin.com/in/apextechnologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "APEX Technologies | Baton Rouge LA - FacebookALPEX Technologies | Mils - FacebookApex Technologies - FacebookALPEX TECHNOLOGIES GMBH - FacebookApex Technologies US | Atlanta GA - FacebookALPEX Technologies - INNOVATION- 3D PRINTED CFRP MOLDS for ... Oct 26, 2026 · APEX Technologies, Baton Rouge. 310 followers · 8 talking about this. Technology. Simplified. Helping businesses across the Southeast s",
+    "url": "https://www.facebook.com/apextechla/",
+    "pass": 3
+   },
+   {
+    "quote": "ALPEX Technologies | Mils - Facebook Jun 12, 2023 · ALPEX Technologies, Mils. 32 likes. Tooling Systeme von ALPEX Technologies optimieren Ihre Produktionsprozesse im Faserverbund-Leichtbau und machen diese wirtschaftlicher. Gleichzeitig entstehen mit...",
+    "url": "https://www.facebook.com/alpextechnologies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alpex-tec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpex-tec.com/alpex-process-data-solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.alpexjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tebis.com/ja/references/alpex-technologies-gmbh-hightech-partner-with-direct-surface",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apex-t.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apexb1.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpexjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alpexjapan.com/customcut/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almextech.com/en/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-halves-milling-time-with-tebis-and-saves-130-programming-hours",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-cuts-cadcam-conversion-to-3-months-with-tebis",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/alpex-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/alpex-technologies-gmbh-profile_b45b985cfc5f19bd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/alpex-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alpex-d5f5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/alpex-tooling",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/apextechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/apextechla/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/alpextechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ALPEX TECHNOLOGIES",
+   "results": [
+    "https://www.alpex-tec.com/en/",
+    "https://www.alpex-tec.com/",
+    "https://www.linkedin.com/company/alpex-tooling",
+    "https://www.alpex.com/technology/",
+    "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "https://www.alpex.fr/home/",
+    "https://austria-in-space.at/en/organisations/alpextechnologies.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES 日本 導入",
+   "results": [
+    "https://www.alpex-tec.com/en/",
+    "https://www.alpexjapan.com/",
+    "https://www.alpex-tec.com/",
+    "https://www.tebis.com/ja/references/alpex-technologies-gmbh-hightech-partner-with-direct-surface",
+    "https://www.alpexjapan.com/news/ホームページリニューアルのお知らせ/",
+    "https://alpex.jp/",
+    "https://www.almextech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.alpex-tec.com/en/",
+    "https://apex-t.com/",
+    "https://www.compositedecision.com/en/companies/alpex-technologies",
+    "https://www.apexb1.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://altecs.com/",
+    "https://www.apexgroup.com/locations/japan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES Japan",
+   "results": [
+    "https://www.alpexjapan.com/",
+    "https://www.alpex-tec.com/en/",
+    "https://www.alpexjapan.com/customcut/",
+    "https://www.almextech.com/en/company/",
+    "https://www.alpex-tec.com/",
+    "https://bizdirectasia.com/company/alpex-japan-alpexjapan-com",
+    "https://jp.linkedin.com/company/alpex-tooling"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-halves-milling-time-with-tebis-and-saves-130-programming-hours",
+    "https://www.casestudies.com/company/tebis/case-study/alpex-technologies-cuts-cadcam-conversion-to-3-months-with-tebis",
+    "https://www.alpex-tec.com/en/",
+    "https://www.alpex-tec.com/",
+    "https://www.qualifyze.com/resources/case-studies/case-study-alpex-pharma/",
+    "https://support.fleetcomplete.eu/s/case-study-alpex-improved-facility-man?language=en_US",
+    "https://www.alpex.com/manufacturing/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.autodesk.com/support/partners",
+    "https://www.seoreseller.com/",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/alpex-technologies-revenue",
+    "https://rocketreach.co/alpex-technologies-gmbh-profile_b45b985cfc5f19bd",
+    "https://prospeo.io/c/alpex-revenue",
+    "https://www.crunchbase.com/organization/alpex-d5f5",
+    "https://pitchbook.com/profiles/company/386135-74",
+    "https://pitchbook.com/profiles/company/512120-98",
+    "https://getlatka.com/companies/the-apex-technology-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ALPEX TECHNOLOGIES",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ALPEX TECHNOLOGIES",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ALPEX TECHNOLOGIES",
+   "results": [
+    "https://www.linkedin.com/company/alpex-tooling",
+    "https://www.linkedin.com/company/apextechnologies",
+    "https://in.linkedin.com/in/apextechnologies",
+    "https://za.linkedin.com/company/apxtechnologies",
+    "https://au.linkedin.com/company/alpex-industries",
+    "https://in.linkedin.com/company/alpex-solar",
+    "https://at.linkedin.com/in/thomas-jäger-b97872a4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ALPEX TECHNOLOGIES",
+   "results": [
+    "https://www.facebook.com/alpextechnologies/videos/high-pressure-rtm-for-aerospace-composite-parts-reduction-of-cycle-time-less-man/434497838405086/",
+    "https://www.facebook.com/apextechla/",
+    "https://www.facebook.com/alpextechnologies/",
+    "https://www.facebook.com/Apextechco/",
+    "https://www.facebook.com/ALPEX-TECHNOLOGIES-GMBH-1412649952286378/",
+    "https://www.facebook.com/apextechnologiesUS/",
+    "https://www.facebook.com/alpextechnologies/photos/innovation-3d-printed-cfrp-molds-for-rtm-multispar-flaperon-manufacturingmore-ab/108110008451932/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.alpex-tec.com/en/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.alpex-tec.com/",
+    "https://www.alpex.com/technology/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://at.linkedin.com/in/thomas-jäger-b97872a4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALPEX TECHNOLOGIES X 投稿",
+   "results": [
+    "https://www.alpex-tec.com/en/",
+    "https://www.alpex-tec.com/",
+    "https://x.com/chinapex",
+    "https://www.alpex.com/technology/",
+    "https://x.com/ALPEX_Global",
+    "https://onlinelibrary.wiley.com/page/journal/28353153/homepage/author-guidelines",
+    "https://www.google.com/maps/search/ALPEX+Technologies+GmbH,+Mils,+Austria"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

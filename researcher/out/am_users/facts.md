@@ -1,4 +1,4 @@
-# AM営業リスト am_users（取扱製品ベース選定）（事実のみ・1133社）
+# AM営業リスト am_users（取扱製品ベース選定）（事実のみ・1145社）
 
 ## AEMtec GmbH株式会社 日本事務所
 - 公式URL：https://www.aemtec.com（given）
@@ -5874,6 +5874,57 @@ Panasonic | Cannon | RYOBI | 協和発酵 | 安川情報システム | 安川コ
 - 取引先：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）
 - 拠点：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）
 
+## ナビオ株式会社
+- 公式URL：http://navio.jp（given）
+- 所在地：〒385-0061　長野県佐久市伴野636-4 アクセス　→（https://navio.jp/company.html・1回目）
+- 事業内容：１：電源機器 ・バックアップ電源（小型、小容量特注品） ・特殊制御盤および電源（リフティングマグネット制御盤、航空障害灯等） ２：電磁誘導加熱機 ・小型汎用電磁誘導加熱機　家庭用１００Ｖ電源使用 実験用その他 ・小型特殊用途電磁誘導加熱機 ・中型汎用電磁誘導加熱機（焼きバメ用、鍛造用、溶解用等） ３：組み込み形制御機器（https://navio.jp/company.html・1回目）
+- 代表者：荻原 雄次（Yuji Ogihara） 代表挨拶　→（https://navio.jp/company.html・1回目）
+- 取扱製品：
+  - 「こうした技術を商品開発に生かし誘導加熱機、金属溶解炉、Ｘｅガス放電管を利用したストロボフラッシュや信号灯、バックアッ プ電源等の製品を商品化し様々なお客様にご使用いただいております」（https://navio.jp/・1回目）
+  - 「これら培ってきた保有技術を活かし、お客様のご希望に特化した製品の開発や設計を行っております」（https://navio.jp/・1回目）
+  - 「当社は、特殊な技術と豊富な経験を活かし、お客様のご要望に応じた特注生産を中心に製品を提供しております」（https://navio.jp/・1回目）
+  - 「そのため、標準品としてご紹介できる製品には限りがございますが、多種多様なニーズに柔軟に対応できる体制を整えております」（https://navio.jp/・1回目）
+  - 「お客様ごとのニーズに応じた特注製品を多く手がけており、日々新しい挑戦に取り組んでいます」（https://navio.jp/・1回目）
+  - 「私たちと一緒に、製品を生み出してみませんか」（https://navio.jp/・1回目）
+  - 「製品情報｜ナビオ株式会社｜長野県佐久市｜誘導加熱、溶解炉、Xeガス放電管発光技術、リチウムイオン電池利用技術」（https://navio.jp/product/・1回目）
+  - 「※特注生産の製品が多いため詳しくご紹介できない部分もあります」（https://navio.jp/product/・1回目）
+  - 「これらの技術を活かし、誘導加熱機、金属溶解炉、Xeガス放電管を用いたストロボフラッシュや信号灯、バックアップ電源など、幅広い製品を開発・商品化し、多くのお客様にご利用いただいております」（https://navio.jp/company.html・1回目）
+  - 「さらに、これまでに培った技術力を基盤として、お客様のご要望に特化した製品の開発・設計にも取り組んでおります」（https://navio.jp/company.html・1回目）
+- 一点物・少量多品種：
+  - 「当社は、特殊な技術と豊富な経験を活かし、お客様のご要望に応じた特注生産を中心に製品を提供しております」（https://navio.jp/・1回目）
+  - 「お客様ごとのニーズに応じた特注製品を多く手がけており、日々新しい挑戦に取り組んでいます」（https://navio.jp/・1回目）
+  - 「※特注生産の製品が多いため詳しくご紹介できない部分もあります」（https://navio.jp/product/・1回目）
+  - 「・バックアップ電源（小型、小容量特注品）」（https://navio.jp/company.html・1回目）
+- 製品分野：
+  - 「・特殊制御盤および電源（リフティングマグネット制御盤、航空障害灯等）」（https://navio.jp/company.html・1回目）
+  - 「中部横断自動車道 佐久南ＩＣよりお車で約3分」（https://navio.jp/map.html・1回目）
+  - 「上信越自動車道 佐久ＩＣよりお車で約20分」（https://navio.jp/map.html・1回目）
+  - 「当社のお客様は金融・流通・通信・製造・医療・官公庁など多岐にわたり、幅広い業界のシステム開発に携わることが可能です」（https://tokyoshigoto-young.jp/company_data/detail/43403・3回目）
+- AM関連：
+  - 「Microsoft Certified Azure Fundamentals、AWS Certified CloudPractitioner）」（https://job.mynavi.jp/28/pc/search/corp91061/outline.html・3回目）
+  - 「・資格取得研修（Oracle Certified Java Programmer）」（https://job.mynavi.jp/28/pc/search/corp91061/outline.html・3回目）
+  - 「・資格取得研修（Microsoft Certified Azure Fundamentals、Microsoft365 Fundamentals、」（https://job.mynavi.jp/28/pc/search/corp91061/outline.html・3回目）
+- 連絡先：
+  - 「問い合わせ先への連絡、もしくは問い合わせフォームよりご連絡ください」（https://navio.jp/recruiting/・1回目）
+  - 「出社/朝礼、メールチェック」（https://tokyoshigoto-young.jp/company_data/detail/43403・3回目）
+  - 「【書類選考】応募書類をメールもしくは郵送で送付してください」（https://tokyoshigoto-young.jp/company_data/detail/43403・3回目）
+  - 「メールアドレス:carrier-tky@navio.co.jp」（https://tokyoshigoto-young.jp/company_data/detail/43403・3回目）
+  - 「ヘルプデスク、ICTサポート、導入支援に関するお問い合わせ」（https://www.navio.co.jp/contact/・3回目）
+- 検索結果の抜粋：
+  - 「会社 案内 - ナビオコンピュータ株式会社 — 会社 案内 - ナビオコンピュータ株式会社 ナビオコンピュータ株式会社 https://www.navio.co.jp > company > outline」（https://www.navio.co.jp/company/outline/・3回目）
+  - 「ナビオ コンピュータ(株)の 会社概要 | マイナビ2028 — ナビオ コンピュータ(株)の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp91061 > outline」（https://job.mynavi.jp/28/pc/search/corp91061/outline.html・3回目）
+  - 「ナビオ コンピュータ株式 会社 東京本社の求人 情報 ／IT — ナビオ コンピュータ株式 会社 東京本社の求人 情報 ／IT 東京しごとセンターヤングコーナースペシャルサイト https://tokyoshigoto-young.jp > company_data > detail」（https://tokyoshigoto-young.jp/company_data/detail/43403・3回目）
+  - 「ナビオ 株式会社の 会社概要 - マイナビ転職 — ナビオ 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company」（https://tenshoku.mynavi.jp/company/374122/・3回目）
+  - 「ナビオ 株式 会社 の中途採用・転職・求人 情報 — ナビオ 株式 会社 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company」（https://www.r-agent.com/company/f6753/・3回目）
+  - 「大学受験対策・高校生の塾なら【大学受験 ナビオ 】 — 大学受験対策・高校生の塾なら【大学受験 ナビオ 】 栄光ゼミナール公式サイト https://www.eikoh.co.jp > daigakujuken」（https://www.eikoh.co.jp/daigakujuken/・3回目）
+  - 「お問合せ - ナビオコンピュータ株式会社 — お問合せ - ナビオコンピュータ株式会社 ナビオコンピュータ株式会社 https://www.navio.co.jp > contact」（https://www.navio.co.jp/contact/・3回目）
+  - 「ナビオ 株式会社｜ お問い合わせ — ナビオ 株式会社｜ お問い合わせ e-navio.com https://www.e-navio.com > contact」（https://www.e-navio.com/contact.html・3回目）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）
+- 取扱材料：記載なし（3回確認済み：公式5頁／PDF・画像4件／外部13頁・検索9回）
+
 ## ナラサキ産業株式会社 メカトロソリューション部　機能材料課
 - 公式URL：http://www.narasaki.co.jp（given）
 - 所在地：東京都中央区日本橋箱崎町19番21号（MSH日本橋箱崎ビル） 北海道札幌市中央区大通西7丁目3番地1（エムズ大通ビル）（https://www.narasaki.co.jp/company/company.html・1回目）
@@ -7045,6 +7096,71 @@ Panasonic | Cannon | RYOBI | 協和発酵 | 安川情報システム | 安川コ
 - 拠点：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索9回）
 - 製品分野：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索9回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索9回）
+
+## ベテル工業株式会社
+- 公式URL：https://www.betell.co.jp（given）
+- 所在地：〒399-0213 長野県諏訪郡富士見町乙事5243番地（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/・1回目）
+- 事業内容：プリント配線基板製造（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/・1回目）
+- 代表者：良邊（ややべ）和孝（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/・1回目）
+- 従業員数：9名（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/・1回目）
+- 取扱製品：
+  - 「プレス加工工程では、製造サイズのパネルを切断することなく、導体パターン、ソルダーレジストの形成まで済ませたプリント配線基板を、最終製品や電子部品の実装工程に適合するサイズに仕上げ加工します」（https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/・1回目）
+  - 「また、製品の外観上の欠陥などもパターン形成工程、金メッキやはんだレベラーなどの仕上げ処理工程と協調してプレス加工工程の修正が必要になります」（https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/・1回目）
+  - 「として製品を仕上げることを得意としています」（https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/・1回目）
+  - 「初品であればなおのこと、アートワークフィルムからお任せいただければ、プリント配線基板パネルに導体パターンを露光印刷（あるいはスクリーン印刷）して、エッチングによりパターン形成を行い、プレス加工により製品サイズの完成品に仕上げるまで、最大の効率性を発揮できるようデザインいたします」（https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/・1回目）
+  - 「今後も引き続き美しい八ケ岳の自然に溶け込んだ事業活動を継続するために、目標を定め改善しながら有害化学物質含有に対する十分な配慮及び省資源・リサイクル推進等の環境保全活動を進め、その自然のように環境にやさしい安全安心の製品を提供し続けることをベテルエ業の環境方針とする」（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/・1回目）
+  - 「に、絶縁基板の両側の導体層を接続するための穴あけをＮＣデータで制御される数値制穴明け装置を使用して行い、あわせて製品として必要な穴を形成します」（https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「十分にその作業効率メリットを納期や製品コストに生かしていただいているお客様も多数いらっしゃいます」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「に収まってしまうような製品は、」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「製品１個あたりの大きさが小さいサイズ・小型のプリント基板をプレス加工にて製造できるようであれば、」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「材厚は、「0.8mm」「1.0mm」「1.2mm」「1.6mm」の製品を製造しています」（https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「ベテル工業株式会社の会社概要・製品情報 | Metoree」（https://metoree.com/companies/8501/・3回目）
+  - 「製品情報は、ベテル工業株式会社によって登録されています」（https://metoree.com/companies/8501/・3回目）
+- 取扱材料：
+  - 「国内でも稀な「紙フェノール樹脂基板」製造に特化し、安定供給を実現」（https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/・1回目）
+  - 「当社のプリント配線基板の材料は、紙またはガラス布に絶縁性樹脂を含ませたシートを重ねて作成した絶縁材料に、その表面に導電性材料として主に１８μｍと３５μｍの厚さの銅箔を載せ、これを加熱積層してできた、いわゆる」（https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「FR-1は、紙を基材とし、フェノール樹脂を絶縁材として製造された銅張積層板で、次のような特徴があります」（https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「ガラス布・ガラス不織布基材エポキシ樹脂銅張積層板」（https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「CEM-3は、ガラス複合基材を基材とし、エポキシ樹脂を絶縁材として製造された銅張積層板で、次のような特徴があります」（https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「FR-4は、ガラス布を基材とし、エポキシ樹脂を絶縁体として製造された銅張積層板で、次のような特徴があります」（https://www.betell.co.jp/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「紙基材フェノール樹脂積層板等の片側のみに１８μｍあるいは３５μｍの銅箔を導電性材料として積層したいわゆる」（https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「ガラス布基材エポキシ樹脂積層板等の両側に１８μｍあるいは３５μｍの銅箔を導電性材料として積層したいわゆる」（https://www.betell.co.jp/%E7%89%87%E9%9D%A2-%E4%B8%A1%E9%9D%A2%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「（１）紙基材フェノール樹脂積層板（ＦＲ－１）」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「（２）ガラス布・ガラス不織布基材エポキシ樹脂銅張積層板（ＣＥＭ－３）」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「（３）ガラス布基材エポキシ樹脂銅張積層板（ＦＲ－４）」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・1回目）
+  - 「紙フェノール樹脂プリント基板の製造に特化 - ベテル工業株式会社（長野県諏訪郡富士見町）」（https://www.betell.co.jp/%E7%B4%99%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E6%A8%B9%E8%84%82%E5%9F%BA%E6%9D%BF/・1回目）
+- 一点物・少量多品種：
+  - 「小型・小ロットのプリント基板専門 - ベテル工業株式会社（長野県諏訪郡富士見町）」（https://www.betell.co.jp/・1回目）
+  - 「当社はきれいな水と大気と緑の八ケ岳の麓で小型・小ロットの片画・両面プリント基板製造の事業活動をその自然環境と調和し行ってきました」（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/%E5%93%81%E8%B3%AA%E6%96%B9%E9%87%9D-%E7%92%B0%E5%A2%83%E6%96%B9%E9%87%9D/・1回目）
+- 製品分野：
+  - 「寸法不良や形状不良をはじめ、バリの多発や反り、ねじれなどの不良のトラブルの多くが金型製作の段階から発生原因のあるものも多く、この場合、プレス工程と歩調を合わせて改善しなければ良品を製造することが難しくなります」（https://www.betell.co.jp/%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%82%92%E4%BC%B4%E3%81%86%E4%B8%80%E8%B2%AB%E8%A3%BD%E9%80%A0/・1回目）
+- AM関連：
+  - 「How does Cloudflare protect email addresses on website from spammers?」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+- 連絡先：
+  - 「お問い合わせ - ベテル工業株式会社（長野県諏訪郡富士見町）」（https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/・1回目）
+  - 「Email Protection | Cloudflare」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+  - 「You are unable to access this email address」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+  - 「The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+  - 「You must enable Javascript in your browser in order to decode the e-mail address」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+  - 「How does Cloudflare protect email addresses on website from spammers?」（https://www.betell.co.jp/cdn-cgi/l/email-protection・1回目）
+  - 「メーカーの対応が遅い場合、メトリーがお客様に代わって催促のメール・電話を実施します」（https://metoree.com/companies/8501/・3回目）
+  - 「お客様にメーカーからメールにて回答が届き、お客様とメーカーで直接やり取りを行います」（https://metoree.com/companies/8501/・3回目）
+- 検索結果の抜粋：
+  - 「小ロット のプリント基板製造が得意 - ベテル工業 — 小ロット のプリント基板製造が得意 - ベテル工業 ベテル工業株式会社 https://www.betell.co.jp > 小ロットのプリント配線基板」（https://www.betell.co.jp/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・3回目）
+  - 「小型(小サイズ)のプリント基板製造が得意 - ベテル工業 — 小型(小サイズ)のプリント基板製造が得意 - ベテル工業 ベテル工業株式会社 https://www.betell.co.jp > 小物プリント配線基板」（https://www.betell.co.jp/%E5%B0%8F%E7%89%A9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%85%8D%E7%B7%9A%E5%9F%BA%E6%9D%BF/・3回目）
+  - 「プリント基板製造のサービス紹介 - ベテル工業 株式会社（長野 ... — プリント基板製造のサービス紹介 - ベテル工業 株式会社（長野 ... ベテル工業株式会社 https://www.betell.co.jp > サービス」（https://www.betell.co.jp/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/・3回目）
+  - 「プリント基板製造の ベテル工業 ・5つの特徴 — プリント基板製造の ベテル工業 ・5つの特徴 ベテル工業株式会社 https://www.betell.co.jp > ５つの特徴」（https://www.betell.co.jp/%EF%BC%95%E3%81%A4%E3%81%AE%E7%89%B9%E5%BE%B4/・3回目）
+  - 「会社 案内 - ベテル工業 株式 会社 （長野県諏訪郡富士見町） — 会社 案内 - ベテル工業 株式 会社 （長野県諏訪郡富士見町） ベテル工業株式会社 https://www.betell.co.jp > 会社案内」（https://www.betell.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/・3回目）
+  - 「ベテル工業 株式会社の 会社概要 ・製品情報 - Metoree — ベテル工業 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧」（https://metoree.com/companies/8501/・3回目）
+  - 「ベテル工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze — ベテル工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 電気・電子機器」（https://compalyze.co.jp/company/3100001018879・3回目）
+  - 「ベテル工業 株式 会社 | 加工 会社 ナビ - 営業製作所 — ベテル工業 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社」（https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX・3回目）
+  - 「ベテル工業 | 企業 情報 - イプロスものづくり — ベテル工業 | 企業 情報 - イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体」（https://mono.ipros.com/company/detail/2078262/・3回目）
+  - 「お問い合わせ - ベテル工業 株式会社（長野県諏訪郡富士見町） — お問い合わせ - ベテル工業 株式会社（長野県諏訪郡富士見町） ベテル工業株式会社 https://www.betell.co.jp > お問い合わせ」（https://www.betell.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/・3回目）
+  - 「ベテル工業 株式会社 | 加工会社ナビ - 営業製作所 — ベテル工業 株式会社 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 長野県の加工会社」（https://eigyo-mfg.com/service/navi/company/qtlWfetbQLxX・3回目）
+  - 「ベテル工業 株式会社 - SEIMITSU FUJIMI — ベテル工業 株式会社 - SEIMITSU FUJIMI SEIMITSU FUJIMI https://seimitsu.site > 精密紀行 > ベテル工業」（https://seimitsu.site/kikou/betell/・3回目）
+- 売上高：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）
 
 ## マシンビジョン・検査装置.com
 - 公式URL：http://www.machine-vision-inspection.com（given）
@@ -11038,6 +11154,85 @@ FAX：0256-46-8685（https://sanaitech.co.jp/company/・1回目）
 - AM関連：記載なし（3回確認済み：公式9頁／PDF・画像15件／外部7頁・検索9回）
 - 連絡先：記載なし（3回確認済み：公式9頁／PDF・画像15件／外部7頁・検索9回）
 
+## 化成工業株式会社
+- 公式URL：http://www.kasei.co.jp（given）
+- 所在地：本社　〒395-0301 長野県下伊那郡阿智村春日1533-1 Tel:0265-43-2531（代表）　Fax:0265-43-3379 Google Mapで見る つくば営業所　〒305-0033　茨城県つくば市東新井2-1 Tel:029-860-1606（代表）　Fax:029-852-1053 Google Mapで見る（https://www.kasei.co.jp/company/・1回目）
+- 所在地：LIMA Technology Center,Special Economic Zone,Lipa City,Batangas,Philippines （フィリピン、リマ・テクノロジーセンター、輸出加工区内） Tel:63-43-981-1000 Fax:63-43-981-0914 Google Mapで見る（https://www.kasei.co.jp/company/overseas/・1回目）
+- 所在地：517/3 Moo 9, Kabinburi-Korat Rd.,T.Nongki,A. Kabinburi Prachinburi 25110 THAILAND （タイ国、プラチンブリ県、カビンブリ工業団地内） Tel:63-37-455-196〜8 Fax:66-37-455-199 Google Mapで見る（https://www.kasei.co.jp/company/overseas/・1回目）
+- 事業内容：事業内容 当社は、プラスチック製品および金型の製造・販売を主軸としたものづくり企業です。金型の設計・製作から、射出成形、加工、塗装、レーザー刻印、組立までを自社内で一貫して対応しています。 この一貫生産体制により、開発段階から量産までスムーズに対応できるため、高品質・短納期・コスト最適化を実現しています。主に自動車部品やOA機器部品といった高い精度が求められる分野を中心に、多様なニーズに応える製品づくりを行っています。 検索ワード #化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日1（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+- 代表者：代表取締役会長　中島　秀明 代表取締役社長　小池　裕治（https://www.kasei.co.jp/company/・1回目）
+- 代表者：代表取締役　落合　孝洋（https://www.kasei.co.jp/company/overseas/・1回目）
+- 代表者：代表取締役　三輪　浩樹（https://www.kasei.co.jp/company/overseas/・1回目）
+- 従業員数：200名（https://www.kasei.co.jp/company/・1回目）
+- 従業員数：400名（https://www.kasei.co.jp/company/overseas/・1回目）
+- 従業員数：250名（https://www.kasei.co.jp/company/overseas/・1回目）
+- 売上高：58億円（2025年3月） 63億円（2026年3月）（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+- 売上高：58億円（2025年3月）
+63億円（2026年3月）（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+- 取引先：住友電装株式会社、オートリブ株式会社、矢崎総業株式会社、セイコーエプソン株式会社（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+- 取扱製品：
+  - 「情報をリアルタイムに処理し、製品の供給と」（https://www.kasei.co.jp/company/・1回目）
+  - 「小型の精密部品から自動車内装品といった大型製品に至るまで、さまざまなニーズに応える成形技術を磨き続けるとともに、OA機器の進化とともに当社内での製品組立までを担う体制を確立し、総合的な生産力を培ってまいりました」（https://www.kasei.co.jp/company/・1回目）
+  - 「精密成形～組立工程までの一貫生産を築き上げ、カ―メーカーのタイにおける生産拡大を背景に自動車向け製品を中心にアジアの生産・供給の集積基地としての役割を果たす」（https://www.kasei.co.jp/company/overseas/・1回目）
+  - 「満点の星が見える場所阿智で私たちと共に働きませんか？自動車部品用のプラスチック製品を扱う「化成工業(株)」」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「私たちの身の回りにある自動車や通信機器などの製品は、多くの精密部品によって支えられています」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「一つの製品が完成するまでのすべての工程を社内で完結できることで、品質の安定化とスピード対応を実現」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「また、精密な小型部品から大型製品まで対応できる技術力も強みの一つです」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「チームで協力しながら製品を完成させていくプロセスは、大きなやりがいにつながります」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「目に見えない部分で製品を支えるプラスチック部品ですが、その品質が製品全体の価値を左右します」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「国内工場（長野県）では、セイコーエプソン様のOA機器部品や主にトヨタ自動車様向けの自動車部品を中心に、精密かつ高品質なプラスチック製品の製造を行っています」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「具体的には、プリウスのエアバックカバーや、シートベルトのバックルなど、皆様の身近なところにある製品を製造しているのが当社の特徴です」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「また、海外拠点（フィリピン・タイなど）にも生産体制を構築しており、グローバルにお取引のあるお客様のニーズに応じた製品供給が可能です」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+- 取扱材料：
+  - 「【材質】PA66」（https://www.kasei.co.jp/product/・1回目）
+  - 「日産自動車向け繊維機械の樹脂化開発業務開始」（https://www.kasei.co.jp/company/・1回目）
+  - 「【材質】PA66」（http://www.kasei.co.jp/product/・1回目）
+  - 「近年はPPSなどのスーパーエンプラ材の成形にも注力しています」（https://www.kasei.co.jp/company/overseas/・1回目）
+  - 「#化成工業株式会社#阿智村就職 #製造業 #新卒採用 #南信州就職 #地元で働く #転勤なし企業 #安定メーカー #隠れ優良企業 #プラスチックメーカー #樹脂製品 #射出成形 #ものづくり企業 #製造業志望 #工場勤務 #技術職採用 #製造オペレーター #生産技術 #モノづくり好き #未経験OK企業 #手に職つける #スキルが身につく #自動車部品メーカー #車載部品 #OA機器部品 #精密部品 #一貫生産 #金型設計 #加工技術 #塗装技術 #レーザー加工 #品質に強い会社 #大手取引あり #海外展開あり #グローバル企業 #長く働ける会社 #年間休日120日以上 #有給取りやすい #ワークライフバランス＃TOYOTA＃EPSON＃住友電装＃autoliv#矢崎総業＃マツダ＃日産＃HONDA」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「希少性の高いフッ素樹脂加工を強みに、半導体向けを中心に堅調な需要を獲得している同社ですが、」（https://note.com/jsgp_999/n/n343f5c9e4c24・3回目）
+  - 「（※フッ素樹脂部品を消耗品として調達するメーカーやフッ素樹脂部品を販売する商社など）」（https://note.com/jsgp_999/n/n343f5c9e4c24・3回目）
+  - 「・マシニングや旋盤等の樹脂切削可能な機械を保有する企業、など」（https://note.com/jsgp_999/n/n343f5c9e4c24・3回目）
+  - 「新興国の安価品との価格競争で差別化が難しくなった高吸水性樹脂(紙おむつなどの吸水材)事業から撤退し、中国の生産事業も手放した」（https://note.com/company_scope/n/nd37bf503c235・3回目）
+  - 「高吸水性樹脂から撤退したトイレタリー・ヘルスケア分野も売上が大きく減っている」（https://note.com/company_scope/n/nd37bf503c235・3回目）
+  - 「最近撤退した高吸水性樹脂は、まさに差別化が難しくなった汎用品の典型だった」（https://note.com/company_scope/n/nd37bf503c235・3回目）
+  - 「かつては高吸水性樹脂（SAP）など事業の重なりが大きく、2019年には経営統合を決定」（https://note.com/kabutabi2000/n/nab87a14c8731・3回目）
+- 一点物・少量多品種：
+  - 「これは少量多品種を扱い、日々の受注状況に応じて、柔軟に生産計画を調整する同社の強みでもありますが、半導体市場の拡大による受注増により、従来のやり方では対応が難しくなってきています」（https://note.com/jsgp_999/n/n343f5c9e4c24・3回目）
+  - 「逆質問は「少量多品種のなかで、稼働率はどう高めますか」が使える」（https://note.com/irshukatsu/n/n0d27422d13e5・3回目）
+- 製品分野：
+  - 「化成工業では、金型設計から成形・組立まで、すべての工程を自社内で一貫対応」（https://www.kasei.co.jp/product/・1回目）
+  - 「精密な小型部品から大型部品まで、豊富な実績と技術力で、自動車メーカー様のニーズをカタチにします」（https://www.kasei.co.jp/product/・1回目）
+  - 「化成工業は創業以来、プラスチック金型の設計・製作から成形加工まで、一貫したモノづくりを礎に発展してまいりました」（https://www.kasei.co.jp/company/・1回目）
+  - 「小型の精密部品から自動車内装品といった大型製品に至るまで、さまざまなニーズに応える成形技術を磨き続けるとともに、OA機器の進化とともに当社内での製品組立までを担う体制を確立し、総合的な生産力を培ってまいりました」（https://www.kasei.co.jp/company/・1回目）
+  - 「日産自動車向け繊維機械の樹脂化開発業務開始」（https://www.kasei.co.jp/company/・1回目）
+  - 「K&K MOLDING, INC.に金型工場設立、操業開始」（https://www.kasei.co.jp/company/・1回目）
+  - 「化成工業では、金型設計から成形・組立まで、すべての工程を自社内で一貫対応」（http://www.kasei.co.jp/product/・1回目）
+  - 「精密な小型部品から大型部品まで、豊富な実績と技術力で、自動車メーカー様のニーズをカタチにします」（http://www.kasei.co.jp/product/・1回目）
+  - 「金型・部品製造・組立・供給までの一貫したシステムを構築」（https://www.kasei.co.jp/company/overseas/・1回目）
+  - 「グループで唯一、金型工場を保有し、金型メンテナンス・修理・現地向け金型製作を実施しています」（https://www.kasei.co.jp/company/overseas/・1回目）
+  - 「射出成形機／レーザー加工機／スピンドル方式塗装設備／金型メンテナンス設備／CAD システム／精密測定器類／二次加工設備 他」（https://www.kasei.co.jp/company/overseas/・1回目）
+  - 「精密成形～組立工程までの一貫生産を築き上げ、カ―メーカーのタイにおける生産拡大を背景に自動車向け製品を中心にアジアの生産・供給の集積基地としての役割を果たす」（https://www.kasei.co.jp/company/overseas/・1回目）
+- AM関連：
+  - 「【工程】成形⇒加工（アニール）⇒加工（カラーカシメ・STUD CLAMP挿入)」（https://www.kasei.co.jp/product/・1回目）
+  - 「【工程】成形⇒加工（アニール）⇒加工（カラーカシメ・STUD CLAMP挿入)」（http://www.kasei.co.jp/product/・1回目）
+- 連絡先：
+  - 「お問い合わせ - 会社について | 司化成工業株式会社」（https://tksc.com/ja/contact/company・3回目）
+  - 「弊社に関するお問い合わせは、下記フォームよりお願いいたします」（https://tksc.com/ja/contact/company・3回目）
+  - 「なお、お問い合わせの内容により返信にお時間を要する場合もありますことご了承ください」（https://tksc.com/ja/contact/company・3回目）
+  - 「メールサーバーやファイルサーバーのクラウド化により、外出先でもスムーズに業務ができるように」（https://note.com/jsgp_999/n/n343f5c9e4c24・3回目）
+- 検索結果の抜粋：
+  - 「事業 案内 - 化成工業株式会社 — 事業 案内 - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > business」（https://www.kasei.co.jp/business/・3回目）
+  - 「企業 情報 - 化成工業株式会社 — 企業 情報 - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > company」（https://www.kasei.co.jp/company/・3回目）
+  - 「化成工業 (株)の新卒採用・ 会社概要 | マイナビ2027 — 化成工業 (株)の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp91802 > outline」（https://job.mynavi.jp/27/pc/search/corp91802/outline.html・3回目）
+  - 「化成工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze — 化成工業 株式会社（長野県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材」（https://compalyze.co.jp/company/2100001022881・3回目）
+  - 「化成工業 | 企業 情報 - イプロス — 化成工業 | 企業 情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他」（https://www.ipros.com/company/detail/1391958/・3回目）
+  - 「お問い合わせ - 三洋化成工業 — お問い合わせ - 三洋化成工業 三洋化成工業株式会社 https://www.sanyo-chemical.co.jp > contact」（https://www.sanyo-chemical.co.jp/contact・3回目）
+  - 「お問い合わせ - 化成工業株式会社 — お問い合わせ - 化成工業株式会社 kasei.co.jp https://www.kasei.co.jp > contact」（https://www.kasei.co.jp/contact/・3回目）
+  - 「お問い合わせ - 会社について - 司化成工業株式会社 — お問い合わせ - 会社について - 司化成工業株式会社 司化成工業株式会社 https://tksc.com > contact > company」（https://tksc.com/ja/contact/company・3回目）
+  - 「東京 化成工業 お問い合わせ フォーム — 東京 化成工業 お問い合わせ フォーム tokyokaseikogyo-co-jp.prm-ssl.jp https://tokyokaseikogyo-co-jp.prm-ssl.jp > form」（https://tokyokaseikogyo-co-jp.prm-ssl.jp/form.htm・3回目）
+  - 「お問合せ | 昭和 化成工業 株式会社 kvc 塩化ビニール コンパウンド — お問合せ | 昭和 化成工業 株式会社 kvc 塩化ビニール コンパウンド showakvc.co.jp https://www.showakvc.co.jp > inquiry」（https://www.showakvc.co.jp/inquiry/・3回目）
+- 拠点：記載なし（3回確認済み：公式13頁／PDF・画像12件／外部27頁・検索9回）
+
 ## 北川精機株式会社
 - 公式URL：http://www.kitagawaseiki.co.jp（given）
 - 所在地：〒726-0002　広島県府中市鵜飼町800-8（https://kitagawaseiki.co.jp/about/・1回目）
@@ -12670,6 +12865,34 @@ FAX：0256-46-8685（https://sanaitech.co.jp/company/・1回目）
 - 一点物・少量多品種：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）
 - 製品分野：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）
 - AM関連：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）
+
+## 大型鋳物.com
+- 公式URL：https://www.oogataimono.com（given）
+- 取扱製品：
+  - 「鋳造後は、高性能焼鈍で安定温度で徐冷することにより、内部応力（ひずみ）を限りなくゼロにし、高精度機械を追求するお客様に最適な鋳物製品を提供します」（https://www.oogataimono.com/・1回目）
+  - 「製品・サービス(2)」（https://mono.ipros.com/company/detail/2092320/・3回目）
+  - 「製品・サービス (2)」（https://mono.ipros.com/company/detail/2092320/・3回目）
+- 一点物・少量多品種：
+  - 「に初期回答をご連絡させて頂いており、小ロットの鋳物製造はもちろん、単品製作、短納期、特急対応などお客様のご要望に合わせてご対応致します」（https://www.oogataimono.com/・1回目）
+  - 「大型鋳物.comは1品からの小ロットでのお見積りが可能です」（https://www.oogataimono.com/about/・1回目）
+  - 「大型鋳物コムは1品からの小ロットのお見積りが可能です」（https://mono.ipros.com/company/detail/2092320/・3回目）
+  - 「お見積りは、無料で60分以内に初期回答をご連絡させて頂いており、小ロットの鋳物製造はもちろん、単品製作、短納期、特急対応などお客様のご要望に合わせてご対応致します」（https://mono.ipros.com/company/detail/2092320/・3回目）
+- 連絡先：
+  - 「資料請求やお問い合わせ・お見積書のダウンロード」（https://www.oogataimono.com/・1回目）
+- 検索結果の抜粋：
+  - 「大型鋳物.com | 企業情報 | イプロスものづくり — 大型鋳物.com | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属」（https://mono.ipros.com/company/detail/2092320/・3回目）
+  - 「大型鋳物.com | 企業 情報 | イプロスものづくり — 大型鋳物.com | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属」（https://mono.ipros.com/company/detail/2092320/・3回目）
+  - 「大型鋳物.com は高品質・短納期・低価格を徹底追及 大型鋳物 ... — 大型鋳物.com は高品質・短納期・低価格を徹底追及 大型鋳物 ... oogataimono.com https://www.oogataimono.com」（https://www.oogataimono.com/・3回目）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 事業内容：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 代表者：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 取扱材料：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- 製品分野：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
+- AM関連：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部7頁・検索9回）
 
 ## 大塚セラミックス株式会社 営業所
 - 公式URL：https://www.ohtsuka-ceramics.co.jp（given）
@@ -16691,6 +16914,30 @@ FAX：0256-46-8685（https://sanaitech.co.jp/company/・1回目）
 - 取扱材料：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）
 - AM関連：記載なし（3回確認済み：公式2頁／PDF・画像1件／外部9頁・検索9回）
 
+## 有限会社アサハラ
+- 公式URL：http://www.asa1981.co.jp（given）
+- 取扱製品：
+  - 「製品・サービス(1)」（https://mono.ipros.com/company/detail/2007574/・3回目）
+  - 「製品・サービス (1)」（https://mono.ipros.com/company/detail/2007574/・3回目）
+- 一点物・少量多品種：
+  - 「金型部品製作、各種部品加工を得意とし、単品から数百個まで、プレート物、丸物、重切削、2.5次元加工、鉄、ステンレス、アルミ等のマシニング加工、フライス加工を行います」（https://mono.ipros.com/company/detail/2007574/・3回目）
+- 製品分野：
+  - 「長野県,北安曇郡でマシニング加工、金型部品加工、フライス加工、ダイセット加工などの部品加工を行う、有限会社アサハラ」（https://mono.ipros.com/company/detail/2007574/・3回目）
+  - 「マシニングセンター 4台と汎用フライス等の設備を駆使し、マシニング加工、フライス加工による金型部品製造、各種部品製作を受注しています」（https://mono.ipros.com/company/detail/2007574/・3回目）
+  - 「金型部品製作、各種部品加工を得意とし、単品から数百個まで、プレート物、丸物、重切削、2.5次元加工、鉄、ステンレス、アルミ等のマシニング加工、フライス加工を行います」（https://mono.ipros.com/company/detail/2007574/・3回目）
+- 検索結果の抜粋：
+  - 「アサハラ | 企業 情報 | イプロスものづくり — アサハラ | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属」（https://mono.ipros.com/company/detail/2007574/・3回目）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 取扱材料：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- AM関連：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
+
 ## 有限会社アドバンテック
 - 公式URL：http://www.kezuru-advantec.co.jp（given）
 - 所在地：〒940-2115 新潟県長岡市下山2-1983（https://www.kezuru-advantec.co.jp/company/・1回目）
@@ -16857,6 +17104,53 @@ FAX：0256-46-8685（https://sanaitech.co.jp/company/・1回目）
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）
 - 取引先：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）
 - AM関連：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）
+
+## 有限会社エス・アイ工機
+- 公式URL：http://www.si-kouki.jp（given）
+- 所在地：[本社工場] 〒399-0703 長野県塩尻市広丘高出1563-1 TEL 0263-53-6340  /  FAX 0263-53-6350（http://www.si-kouki.jp/company.html・1回目）
+- 所在地：中華人民共和国広東省東莞市（http://www.si-kouki.jp/company.html・1回目）
+- 事業内容：非鉄、金属、プラスチック切削精密部品加工 治工具、ユニット組立、電子部品加工、通信機器部品、 工作機械部品（http://www.si-kouki.jp/company.html・1回目）
+- 代表者：代表取締役　塩原 佳（http://www.si-kouki.jp/company.html・1回目）
+- 従業員数：16名（http://www.si-kouki.jp/company.html・1回目）
+- 取引先：八十二銀行 長野銀行 松本信用金庫（http://www.si-kouki.jp/company.html・1回目）
+- 取引先：京セラ様 日本電産二ッシン様 ブリヂストン長野販売㈱様 マコメ研究所様 光和商事㈱様 本多通信㈱様　他（http://www.si-kouki.jp/company.html・1回目）
+- 取扱製品：
+  - 「治具製作ノウハウや知識や経験の有無で出来上がる製品の精度が変わります」（http://www.si-kouki.jp/・1回目）
+  - 「実際に納品された製品も注文通りで、後から加工方法を伺うと、なるほどな〜と...」（http://www.si-kouki.jp/・1回目）
+  - 「難加工の精度出し | 有限会社エスアイ工機 | 製品紹介」（http://www.si-kouki.jp/product.html・1回目）
+  - 「下記に紹介の製品のほか、協力会社の助力により大物の研磨、溶接、表面処理までのご依頼も」（http://www.si-kouki.jp/product.html・1回目）
+  - 「ワークごとに専用治具を職人が設計・製作いたしますので、複雑形状や薄物といった段取りの難しい製品や、生産効率を求められる中ロット品への対応もスムーズです」（http://www.si-kouki.jp/technology.html・1回目）
+- 取扱材料：
+  - 「ステンレス・アルミなどの金属をメインに、難削材、樹脂の加工まで幅広く対応します」（http://www.si-kouki.jp/company.html・1回目）
+  - 「ステンレス・アルミなどの金属をメインに、難削材、樹脂の加工まで幅広く対応します」（http://www.si-kouki.jp/product.html・1回目）
+  - 「ステンレス・アルミなどの金属をメインに、難削材、樹脂の加工まで幅広く対応します」（http://www.si-kouki.jp/equipment.html・1回目）
+  - 「ステンレス・アルミなどの金属をメインに、難削材、樹脂の加工まで幅広く対応します」（http://www.si-kouki.jp/secret.html・1回目）
+  - 「金属・樹脂・難削材と多彩な素材の加工が可能」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「また金属だけでなく、エンプラやアクリルなどの樹脂素材の加工も対応しております」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「ステンレス・アルミなどの金属をメインに、難削材、樹脂の加工まで幅広く対応します」（http://www.si-kouki.jp/technology.html・1回目）
+- 一点物・少量多品種：
+  - 「加工のノウハウがわかってるからこそ多品種小ロット分野において驚く程の短納期を実現」（http://www.si-kouki.jp/company.html・1回目）
+  - 「加工のノウハウがわかってるからこそ多品種小ロット分野において驚く程の短納期を実現」（http://www.si-kouki.jp/product.html・1回目）
+  - 「加工のノウハウがわかってるからこそ多品種小ロット分野において驚く程の短納期を実現」（http://www.si-kouki.jp/equipment.html・1回目）
+  - 「加工のノウハウがわかってるからこそ多品種小ロット分野において驚く程の短納期を実現」（http://www.si-kouki.jp/secret.html・1回目）
+  - 「当社では多品種・量産（数物）までを主としております」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「試作段階から量産を視野に入れた試作を行うことにより、加工後の２次加工、表面処理などの工程を見据えた最適な精度、品質を追求することで効率の良い量産体制を築いております」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「加工のノウハウがわかってるからこそ多品種小ロット分野において驚く程の短納期を実現」（http://www.si-kouki.jp/technology.html・1回目）
+- 製品分野：
+  - 「難物切削加工・治具製作 | 有限会社エスアイ工機 | 長野県塩尻市」（http://www.si-kouki.jp/・1回目）
+  - 「治具製作ノウハウや知識や経験の有無で出来上がる製品の精度が変わります」（http://www.si-kouki.jp/・1回目）
+  - 「治具を製作することにより治具が無いとどのように加工するか、想像も出来なかった加工方法が可能になります」（http://www.si-kouki.jp/company.html・1回目）
+  - 「治具を製作することにより治具が無いとどのように加工するか、想像も出来なかった加工方法が可能になります」（http://www.si-kouki.jp/product.html・1回目）
+  - 「治具を製作することにより治具が無いとどのように加工するか、想像も出来なかった加工方法が可能になります」（http://www.si-kouki.jp/equipment.html・1回目）
+  - 「治具を製作することにより治具が無いとどのように加工するか、想像も出来なかった加工方法が可能になります」（http://www.si-kouki.jp/secret.html・1回目）
+  - 「まずは図面を確認し、どの部分に治具が必要かを発案します」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「ワークごとに専用治具を職人が設計・製作いたしますので、複雑形状や薄物といった段取りの難しい製品や、生産効率を求められる中ロット品への対応もスムーズです」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「当社で製作する治具は、本格的治具だけではなく、低コスト・短納期の新規案件に対応するための簡易治具など要件に合わせて柔軟に対応します」（http://www.si-kouki.jp/technology.html・1回目）
+  - 「治具を製作することにより治具が無いとどのように加工するか、想像も出来なかった加工方法が可能になります」（http://www.si-kouki.jp/technology.html・1回目）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部3頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部3頁・検索9回）
+- AM関連：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部3頁・検索9回）
+- 連絡先：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部3頁・検索9回）
 
 ## 有限会社エスアイティー
 - 公式URL：https://sit-akita.com（given）
@@ -20510,6 +20804,49 @@ FAX. 06-6992-0850（https://promade-big.co.jp/company/・1回目）
 - 従業員数：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）
 - 拠点：記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）
+
+## 有限会社吉川鉄工所
+- 公式URL：http://yskw-tk.com（given）
+- 所在地：〒950-0801 新潟県新潟市東区津島屋6-108-5（https://yskw-tk.com/company/・1回目）
+- 事業内容：産業部品加工・真空成形金型や圧空成形金型、抜型の設計から製造まで（https://yskw-tk.com/company/・1回目）
+- 代表者：吉川　剛（https://yskw-tk.com/company/・1回目）
+- 従業員数：4名（https://yskw-tk.com/company/・1回目）
+- 取扱製品：
+  - 「一部の加工のみから最終製品まで対応させて頂いておりますが、」（https://yskw-tk.com/about/・1回目）
+  - 「製品・サービス(1)」（https://mono.ipros.com/company/detail/2082547/・3回目）
+  - 「製品・サービス (1)」（https://mono.ipros.com/company/detail/2082547/・3回目）
+- 取扱材料：
+  - 「耳を傾けられる、街の鉄工所」をモットーに、金属部品の加工・樹脂部品の」（https://mono.ipros.com/company/detail/2082547/・3回目）
+  - 「■一般機械加工・真空成形金型・圧空成形金型・抜型・樹脂加工・設計・製造」（https://mono.ipros.com/company/detail/2082547/・3回目）
+- 一点物・少量多品種：
+  - 「完成までに緻密な作業を求められる中で培った、無い道具は作ってしまうアドリブ力、経験と知識に基づくアイデア力、高い技術力だけではない柔軟な職人の技術力でオーダーメイドのものづくりに対応」（https://yskw-tk.com/about/・1回目）
+  - 「多様化するニーズに対応するため、単品物でも小回りのきいた」（https://mono.ipros.com/company/detail/2082547/・3回目）
+- 製品分野：
+  - 「産業部品加工・真空成形金型や圧空成形金型、抜型の設計から製造まで」（https://yskw-tk.com/company/・1回目）
+  - 「吉川鉄工所が手掛けるのは、産業機械部品やプラスチック成型金型がほとんどです」（https://yskw-tk.com/about/・1回目）
+  - 「■一般機械加工・真空成形金型・圧空成形金型・抜型・樹脂加工・設計・製造」（https://mono.ipros.com/company/detail/2082547/・3回目）
+- AM関連：
+  - 「営業時間 AM8:00〜PM6:00 土・日・祝日定休」（https://yskw-tk.com/・1回目）
+  - 「AM8:00〜PM6:00」（https://yskw-tk.com/company/・1回目）
+  - 「営業時間 AM8:00〜PM6:00 土・日・祝日定休」（https://yskw-tk.com/company/・1回目）
+  - 「営業時間 AM8:00〜PM6:00 土・日・祝日定休」（https://yskw-tk.com/about/・1回目）
+  - 「サンドブラスト/コンターマシン/エンドシル研削盤/3DCAD・CAM」（https://yskw-tk.com/facility/・1回目）
+  - 「営業時間 AM8:00〜PM6:00 土・日・祝日定休」（https://yskw-tk.com/facility/・1回目）
+- 連絡先：
+  - 「吉川鉄工所オンラインショップ / お問い合わせ(入力ページ)」（https://yoshikawairon.co.jp/shop/contact・3回目）
+  - 「ご注文に関するお問い合わせには、必ず「ご注文番号」をご記入くださいますようお願いいたします」（https://yoshikawairon.co.jp/shop/contact・3回目）
+  - 「お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします」（https://www.yoshikawa-tekkousyo.com/inquiry.html・3回目）
+- 検索結果の抜粋：
+  - 「業務内容 - 株式会社吉川鉄工所 — 業務内容 - 株式会社吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > content1」（https://www.yoshikawa-tekkousyo.com/content1.html・3回目）
+  - 「会社 案内 - 株式会社吉川鉄工所 — 会社 案内 - 株式会社吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > content3」（https://www.yoshikawa-tekkousyo.com/content3.html・3回目）
+  - 「吉川鉄工所 | 企業 情報 | イプロスものづくり — 吉川鉄工所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託」（https://mono.ipros.com/company/detail/2082547/・3回目）
+  - 「株式 会社吉川鉄工所 | 4120001048270 | Gビズインフォ — 株式 会社吉川鉄工所 | 4120001048270 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran」（https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4120001048270・3回目）
+  - 「有限 会社吉川鉄工所 | 加工 会社 ナビ - 営業製作所 — 有限 会社吉川鉄工所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 新潟県の加工会社」（https://eigyo-mfg.com/service/navi/company/M5njnh0Ga0nS・3回目）
+  - 「お問い合わせ - 有限会社吉川鉄工所 — お問い合わせ - 有限会社吉川鉄工所 有限会社吉川鉄工所 https://yoshikawairon.co.jp > shop > contact」（https://yoshikawairon.co.jp/shop/contact・3回目）
+  - 「お問い合わせ | 株式会社 吉川鉄工所 — お問い合わせ | 株式会社 吉川鉄工所 株式会社吉川鉄工所 https://www.yoshikawa-tekkousyo.com > inquiry」（https://www.yoshikawa-tekkousyo.com/inquiry.html・3回目）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）
 
 ## 有限会社名南機械製作所
 - 公式URL：http://www.meinan-kikai.co.jp（given）
@@ -29298,6 +29635,96 @@ ALPS電気株式会社
 - 売上高：記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）
 - 拠点：記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）
 
+## 株式会社イングスシナノ
+- 公式URL：http://www.ings-s.co.jp（given）
+- 所在地：393-0042　長野県諏訪郡下諏訪町北四王5415（https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643・3回目）
+- 事業内容：株式会社イングスシナノ（https://www.ings-s.co.jp/wp-content/themes/main/assets/images/company/sdgs.pdf・2回目）
+- 代表者：代表取締役社長　小林秀年（https://www.ings-s.co.jp/company/・1回目）
+- 従業員数：約70名(正規社員)（https://www.ings-s.co.jp/company/・1回目）
+- 拠点：本社・四王事務所／〒393-0042 長野県諏訪郡下諏訪町北四王5415 TEL 0266-27-8851　FAX 0266-28-0112 久保事業所／〒393-0026 長野県諏訪郡下諏訪町久保5745 TEL 0266-27-6205　FAX 0266-28-9064 東京営業所／〒101-0032 東京都千代田区岩本町3-11-8 岩本町ビル2階 TEL 03-5809-3574（https://www.ings-s.co.jp/company/・1回目）
+- 拠点：【本社・工場】諏訪郡下諏訪町（長野県）（https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643・3回目）
+- 拠点：-（https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643・3回目）
+- 取扱製品：
+  - 「試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします」（https://www.ings-s.co.jp/business/・1回目）
+  - 「試作1個・多品種小ロットでの対応や、ダイボンディング実装精度±25µm/3σ、フリップチップボンディング実装精度±3µm/3σの高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「細線から太線まで対応できる設備ラインナップ」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「静電気(ESD)保護区域の設定やイオナイザー、リストストラップ、帯電防止作業着の着用など、製品の保護を徹底しています」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「開発段階の製品評価になりますが、守秘義務はどのように対応していますか」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「まずは1枚から試作と評価を行い、スピード感を持って新製品開発を進めたい」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「自社で治具を製作して対応していますので、異形状の製品でも均一に加圧し、剥がれや気泡を排除した貼合を可能としています」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「開発段階の製品評価になりますが、守秘義務はどのように対応していますか」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「異物や静電気に対して厳しい基準がある製品を任せられるクリーン環境を持った委託先がない」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「光学製品や精密部品のアセンブリにおける部品調達から、クリーン環境下での組立までの工程を請負います」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「わずかな塵が致命傷となる光学製品や、静電気が懸念される精密デバイス（ユニット・モジュール）の組立もお任せください」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「また、光学製品や精密部品の組立前工程を熟知しているからこそ、組立時に課題となりそうな箇所について技術提案することも可能です」（https://www.ings-s.co.jp/business/assembly/・1回目）
+- 取扱材料：
+  - 「ACFによる、Dr−ICのセラミック基板への実装」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「この豊富な経験値をもとに、部材の材質や形状に合わせた最適な貼合条件を選定し、気泡やズレを極限まで抑えた高品質な仕上がりを実現します」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「ハンドリングが困難な数μm厚の極薄樹脂フィルムや金属箔の貼合に対応」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「高精度や多様な材質、曲面など難易度の高い貼り合わせについて、最適な貼り合わせプロセス構築し実現します」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「材質：ステンレス鋼板（SUS304）」（https://www.ings-s.co.jp/business/testing/・1回目）
+  - 「ワイヤ材質：Cu、Au、Ag」（https://www.ings-s.co.jp/equipment/・1回目）
+  - 「これまで、ディスペンサーによるポッティング対応のみでしたが、これにより樹脂封止の量産対応能力が向上いたしました」（https://www.ings-s.co.jp/equipment/・1回目）
+  - 「樹脂封止用印刷機とセットでCOBの樹脂封止工程の能力向上となります」（https://www.ings-s.co.jp/equipment/・1回目）
+  - 「ダイボンダー・ワイヤーボンダーの設備増強にあわせ、樹脂封止能力もあがりましたので、これまで以上の量産対応力で、お客様の御要望にお応えいたします」（https://www.ings-s.co.jp/equipment/・1回目）
+  - 「使用した材料：石英ガラスチップ、セラミックパッケージ、LID、Au線」（https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/・1回目）
+  - 「評価用チップをセラミックパッケージに実装し、LIDで気密封止する方法をご提案しました」（https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/・1回目）
+  - 「・セラミックパッケージへのガラスチップの搭載」（https://www.ings-s.co.jp/mounting/hermetic_sealing_chip/・1回目）
+- 一点物・少量多品種：
+  - 「実装試作・貼合・光学組立の受託製造 | イングスシナノ」（https://www.ings-s.co.jp/・1回目）
+  - 「試作1個から量産まで」（https://www.ings-s.co.jp/・1回目）
+  - 「試作から量産工程まで、全て当社にお任せいただけます」（https://www.ings-s.co.jp/・1回目）
+  - 「試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意としています」（https://www.ings-s.co.jp/・1回目）
+  - 「ダイレクトボンディングや真空自動貼合装置を駆使し、試作1枚・多品種小ロットの対応を得意としています」（https://www.ings-s.co.jp/・1回目）
+  - 「豊富な技術でお客様の持つ構想に幅広く対応でき、試作から量産工程まで全て当社にお任せいただけます」（https://www.ings-s.co.jp/・1回目）
+  - 「展示会などで展示する弊社の技術サンプル、お客様からご依頼いただいた試作について、作業の様子も含めてご紹介します」（https://www.ings-s.co.jp/・1回目）
+  - 「試作1個・多品種小ロットでの対応や、ダイボンディング精度25μm以下、フリップチップ精度3μm以下の高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします」（https://www.ings-s.co.jp/business/・1回目）
+  - 「ダイレクトボンディングや真空自動貼合装置を駆使し、試作1枚・多品種小ロットの対応を得意としています」（https://www.ings-s.co.jp/business/・1回目）
+  - 「ベアチップ・混載・試作実装の受託が可能な実装事業 | イングスシナノ」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「試作1個・多品種小ロットでの対応や、ダイボンディング実装精度±25µm/3σ、フリップチップボンディング実装精度±3µm/3σの高精度実装を得意とし、柔軟な対応力でお客様の製品化をサポートします」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「1点からの小ロット」（https://www.ings-s.co.jp/business/mounting/・1回目）
+- 製品分野：
+  - 「半導体製造の後工程で必要なプロセスを、豊富に保有しています」（https://www.ings-s.co.jp/・1回目）
+  - 「今回は「超小型原子炉」とパワー半導体についてです」（https://www.ings-s.co.jp/・1回目）
+  - 「今回は、「なぜ宇宙用デバイスの半田付けは『鉛入り共晶はんだ』でなければならないのか？」につ…」（https://www.ings-s.co.jp/・1回目）
+  - 「今回は医療機器の品質マネジメントシステム（ＩＳＯ１３４８５）への取り組みについてです」（https://www.ings-s.co.jp/・1回目）
+  - 「自社独自の設備や治具を駆使してあらゆる案件にトライできるので、多品種・小ロットの案件を得意としています」（https://www.ings-s.co.jp/business/mounting/・1回目）
+  - 「カバーガラス、タッチパネル、液晶・有機ELパネルはもちろん、光学レンズ、ミラー、各種機能性フィルム（ヒーターやARフィルム等）、プラスチック基板、薄い金属板、車載機器、医療機器、産業機器から光学素子など、幅広い分野におけるご要望を柔軟な対応力でサポートします」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「自社で治具を製作して対応していますので、異形状の製品でも均一に加圧し、剥がれや気泡を排除した貼合を可能としています」（https://www.ings-s.co.jp/business/bonding/・1回目）
+  - 「当社のアセンブル事業は、光学機器組立技術と精密機器の組立技術が融合しているので、デジタルマイクロスコープ、半導体・FPD検査顕微鏡、LCDモジュール組立、およびユニット化などに豊富な実績があります」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「当社では、工業用/医療用顕微鏡、露光装置の光学鏡筒ユニット、シネマレンズ用光学ユニット、スポーツ/レジャー用ライフル照準器の光学ユニット等のレンズ拭きや調心・調整作業をともなう光学機器組立を得意としております」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「また、フラットパネルディスプレイや医療機器等、ホコリの挟み込みを嫌う 積層構造品の組立も、長年の受託経験により対応が出来ます」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「CNC／ロボット用のディスプレイ付き入力ユニット組立」（https://www.ings-s.co.jp/business/assembly/・1回目）
+  - 「半導体製品製造特級 1名」（https://www.ings-s.co.jp/business/assembly/・1回目）
+- 連絡先：
+  - 「メールマガジン 12月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン 11月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン 10月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン 9月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン 8月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン 7月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン ６月」（https://www.ings-s.co.jp/・1回目）
+  - 「メールマガジン ５月」（https://www.ings-s.co.jp/・1回目）
+  - 「※お問い合わせいただいた企業様にはより詳細な情報を開示します」（https://www.ings-s.co.jp/cases/・1回目）
+  - 「来客管理や契約書の処理、毎朝の全社メール配信なども担当しています」（https://www.ings-s.co.jp/recruit/・1回目）
+  - 「最近ではメールマガジンの配信担当も任されるようになり、展示会のパネルやチラシなどのデザイン制作まで手がけています」（https://www.ings-s.co.jp/recruit/・1回目）
+  - 「メールマガジンやデザイン制作は、まだ試行錯誤しながら取り組んでいる部分もありますが、自分なりに工夫しながら進めることができているので、これからもっと良くしていきたいという気持ちがあります」（https://www.ings-s.co.jp/recruit/・1回目）
+- 検索結果の抜粋：
+  - 「【株式会社 イングスシナノ 】基板実装_ 試作 1個から対応します — 【株式会社 イングスシナノ 】基板実装_ 試作 1個から対応します Metoree https://metoree.com > catalogs」（https://metoree.com/catalogs/S0iAa7bYC3/・3回目）
+  - 「組立事業 - イングスシナノ — 組立事業 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > business > assembly」（https://www.ings-s.co.jp/business/assembly/・3回目）
+  - 「会社概要 ・ご挨拶 - イングスシナノ — 会社概要 ・ご挨拶 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > company」（https://www.ings-s.co.jp/company/・3回目）
+  - 「(株) イングスシナノ の新卒採用・ 会社概要 | マイナビ2027 — (株) イングスシナノ の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp89266 > outline」（https://job.mynavi.jp/27/pc/search/corp89266/outline.html・3回目）
+  - 「株式 会社イングスシナノ - 中小企業投資育成 — 株式 会社イングスシナノ - 中小企業投資育成 中小企業投資育成 https://www.sbic.co.jp > investeecompany > detail」（https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643・3回目）
+  - 「株式 会社イングスシナノ の 事業 者情報 - くぐると下諏訪 — 株式 会社イングスシナノ の 事業 者情報 - くぐると下諏訪 くぐると下諏訪 https://kuguruto-shimosuwa.com > 事業者情報」（https://kuguruto-shimosuwa.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B7%E3%83%8A%E3%83%8E/・3回目）
+  - 「株式 会社 イングスシナノ の求人・採用情報 - ジョブズゴー — 株式 会社 イングスシナノ の求人・採用情報 - ジョブズゴー ジョブズゴー https://www.jobs-go.jp > jobs > company」（https://www.jobs-go.jp/jobs/company/226714・3回目）
+  - 「メール マガジン 10月 | 新着情報 - イングスシナノ — メール マガジン 10月 | 新着情報 - イングスシナノ イングスシナノ https://www.ings-s.co.jp > news」（https://www.ings-s.co.jp/news/710/・3回目）
+  - 「株式会社 イングスシナノ - 中小企業投資育成 — 株式会社 イングスシナノ - 中小企業投資育成 中小企業投資育成 https://www.sbic.co.jp > investeecompany > detail」（https://www.sbic.co.jp/investeecompany/detail/index.php?id=1643・3回目）
+  - 「プライバシーポリシー | イングスシナノ — プライバシーポリシー | イングスシナノ イングスシナノ https://www.ings-s.co.jp > privacy-policy」（https://www.ings-s.co.jp/privacy-policy/・3回目）
+  - 「【医療向け】株式会社 イングスシナノ - イプロス — 【医療向け】株式会社 イングスシナノ - イプロス 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > ... > 「電気・電子製造・組立」」（https://pr.mono.ipros.com/suwamo/product/detail/2001605606/・3回目）
+- 売上高：記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）
+- AM関連：記載なし（3回確認済み：公式19頁／PDF・画像2件／外部9頁・検索9回）
+
 ## 株式会社インデックス
 - 公式URL：http://www.index-j.co.jp（given）
 - 所在地：〒332-0001　埼玉県川口市朝日2-27-3 TEL：048-226-6551 FAX：048-226-6553（http://www.index-j.co.jp/about.php・1回目）
@@ -36980,6 +37407,35 @@ ALPS電気株式会社
   - 「各種 お問い合わせ - 株式会社NGNタカモリ — 各種 お問い合わせ - 株式会社NGNタカモリ takamori.d2.r-cms.jp http://takamori.d2.r-cms.jp > inquiry_list」（http://takamori.d2.r-cms.jp/inquiry_list/・3回目）
 - 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部17頁・検索9回）
 - 取引先：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部17頁・検索9回）
+
+## 株式会社タキワ
+- 公式URL：http://k-takiwa.com（given）
+- 所在地：〒390-1401 長野県松本市波田1291-7 TEL：0263-92-3177 FAX：0263-92-5019（https://k-takiwa.com/company.html・1回目）
+- 代表者：務台　秀明（https://k-takiwa.com/company.html・1回目）
+- 従業員数：22名（https://k-takiwa.com/company.html・1回目）
+- 取引先：トピーファスナー工業株式会社 本多通信工業株式会社 タイコエレクトロ二クスジャパン合同会社 上松電子株式会社 株式会社デンソーエアクール 株式会社デンソーエアシステムズ（https://k-takiwa.com/company.html・1回目）
+- 取扱製品：
+  - 「プレス製品加工、金型など過去に製造した製品をご覧いただけます」（https://k-takiwa.com/・1回目）
+  - 「1．当社は顧客第一と考え、ものづくりを通じて環境に配慮し顧客に信頼される「品質」及び「要求を満足する」製品の提供に、全員で取り組む」（https://k-takiwa.com/company.html・1回目）
+  - 「自動車部品から、家電部品・パソコン等のコネクターまで幅広い製品を手掛けております」（https://k-takiwa.com/ples.html・1回目）
+  - 「弊社の一番力を入れている加工は、絞り製品加工です」（https://k-takiwa.com/ples.html・1回目）
+  - 「サーボプレスを３台所有、サーボモーション+ダイクッションの組み合わせにより、難易度の高い深絞り製品など新たな技術の開発に日々取り組んでおります」（https://k-takiwa.com/ples.html・1回目）
+  - 「業界４５年で培った確かな技術と、国際規格ISO9001:2015およびISO14001:2015認証取得により確かで環境にも配慮した高品質の製品をタイムリーにお客様へお届けし、ご要望に即時対応いたします」（https://k-takiwa.com/ples.html・1回目）
+  - 「画像をクリックすると詳しい製品情報をご覧いただけます」（https://k-takiwa.com/lightbox/seihin.html・1回目）
+- 取扱材料：
+  - 「アルミ、ステンレス、銅、鉄など材質問わず対応します」（https://k-takiwa.com/ples.html・1回目）
+- 製品分野：
+  - 「緻密な設計に基づき、最適な金型を製作しております」（https://k-takiwa.com/・1回目）
+  - 「プレス製品加工、金型など過去に製造した製品をご覧いただけます」（https://k-takiwa.com/・1回目）
+  - 「株式会社タキワはプレス加工・金型製作にあたり、環境問題が全人類の最重要課題であるとの認識を持ち、環境負荷への継続的低減に努め、社会貢献できる企業活動を推進する」（https://k-takiwa.com/company.html・1回目）
+  - 「自動車部品から、家電部品・パソコン等のコネクターまで幅広い製品を手掛けております」（https://k-takiwa.com/ples.html・1回目）
+  - 「長野自動車道松本IC出口から国道158号線を上高地方面へ」（https://k-takiwa.com/access.html・1回目）
+- 事業内容：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
+- 一点物・少量多品種：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
+- AM関連：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
+- 連絡先：記載なし（3回確認済み：公式8頁／PDF・画像7件／外部9頁・検索9回）
 
 ## 株式会社タダシ製作所
 - 公式URL：http://www.tadashi-s.co.jp（given）
@@ -54004,6 +54460,71 @@ Washion 共立継器株式会社
 - AM関連：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索9回）
 
+## 株式会社弘進精密
+- 公式URL：http://www.koshin-ss.jp（given）
+- 所在地：〒402-0228 山梨県南都留郡道志村12434-1（https://koshin-ss.jp/company/・1回目）
+- 事業内容：精密プラスチック金型設計・製作／プラスチック射出成形加工（https://koshin-ss.jp/company/・1回目）
+- 代表者：池谷 昭彦（https://koshin-ss.jp/company/・1回目）
+- 取扱製品：
+  - 「プラスチック製品の金型設計、製作から成形試作、量産まで」（https://koshin-ss.jp/・1回目）
+  - 「日本の製造業は、高い技術力と少ロットに対応できる機動性・製品完成までのスピードがますます要求されてきます」（https://koshin-ss.jp/company/・1回目）
+  - 「弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています」（https://koshin-ss.jp/company/・1回目）
+  - 「電子部品やインフラ部品など、幅広いプラスチック製品のインジェクション金型の設計・制作から成形加工までを一貫して行なっています」（https://koshin-ss.jp/business/・1回目）
+  - 「100t以下の小～中サイズの製品に対応した機械設備を揃えております」（https://koshin-ss.jp/business/・1回目）
+  - 「精密加工機、CAD / CAM、測定機器を導入し、金型設計から製品出荷まで一貫して対応しています」（https://koshin-ss.jp/facility/・1回目）
+  - 「製品・サービス(1)」（https://mono.ipros.com/company/detail/2090372/・3回目）
+  - 「試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを」（https://mono.ipros.com/company/detail/2090372/・3回目）
+  - 「製品・サービス (1)」（https://mono.ipros.com/company/detail/2090372/・3回目）
+- 取扱材料：
+  - 「樹脂の簡易金型～射出成型まで！簡易金型（試作金型）なら当社へお任せください」（https://mono.ipros.com/company/detail/2090372/・3回目）
+- 一点物・少量多品種：
+  - 「プラスチック製品の金型設計、製作から成形試作、量産まで」（https://koshin-ss.jp/・1回目）
+  - 「試作～量産まで一貫しての成形に対応可能です」（https://koshin-ss.jp/・1回目）
+  - 「弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています」（https://koshin-ss.jp/company/・1回目）
+  - 「試作から量産までをトータルで担い、納期短縮とコスト低減、品質の安定化を実現します」（https://koshin-ss.jp/business/・1回目）
+  - 「試作金型、量産金型、インサート金型、モーターネジ抜き金型、コストを抑えたカセット金型等、お客様のニーズに応じた内容で幅広く対応しております」（https://koshin-ss.jp/business/・1回目）
+  - 「OA部品、オーディオ部品、家電部品、インフラ部品、医療機器部品、測定機器部品などを扱っており、試作から量産までを小ロットから対応しています」（https://koshin-ss.jp/business/・1回目）
+  - 「樹脂の簡易金型～射出成型まで！簡易金型（試作金型）なら当社へお任せください」（https://mono.ipros.com/company/detail/2090372/・3回目）
+  - 「試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを」（https://mono.ipros.com/company/detail/2090372/・3回目）
+- 製品分野：
+  - 「金型製作から、射出成形まで」（https://koshin-ss.jp/・1回目）
+  - 「プラスチック製品の金型設計、製作から成形試作、量産まで」（https://koshin-ss.jp/・1回目）
+  - 「100t以下の成形機に対応出来るプラスチック精密金型の設計、製作をしております」（https://koshin-ss.jp/・1回目）
+  - 「構想・設計から金型製作、精密な射出成形、検査・組立まで」（https://koshin-ss.jp/company/・1回目）
+  - 「弊社は、電子部品を中心に金型製作から成形加工までを一貫で行い、試作から製品完成までの速度ロス・修正ロスを極力抑えたシステム造りを目指し、得意先様に満足して頂ける様、日々精進しています」（https://koshin-ss.jp/company/・1回目）
+  - 「精密プラスチック金型設計・製作／プラスチック射出成形加工」（https://koshin-ss.jp/company/・1回目）
+  - 「道志村に金型部門、成型部門を統合しました」（https://koshin-ss.jp/company/・1回目）
+  - 「金型製作から、射出成形まで一貫対応」（https://koshin-ss.jp/business/・1回目）
+  - 「電子部品やインフラ部品など、幅広いプラスチック製品のインジェクション金型の設計・制作から成形加工までを一貫して行なっています」（https://koshin-ss.jp/business/・1回目）
+  - 「お客様が保有している金型を移管しての修理、生産、メンテナンスにも対応しております」（https://koshin-ss.jp/business/・1回目）
+  - 「100t以下の成形機に対応できるサイズのインジェクション金型の設計、製作をしております」（https://koshin-ss.jp/business/・1回目）
+  - 「試作金型、量産金型、インサート金型、モーターネジ抜き金型、コストを抑えたカセット金型等、お客様のニーズに応じた内容で幅広く対応しております」（https://koshin-ss.jp/business/・1回目）
+- AM関連：
+  - 「CAD, CAMを導入」（https://koshin-ss.jp/・1回目）
+  - 「精密加工機、CAD / CAM、測定機器を導入し、金型設計から製品出荷まで一貫して対応しています」（https://koshin-ss.jp/facility/・1回目）
+  - 「細穴放電加工機 CDH-2AM」（https://koshin-ss.jp/facility/・1回目）
+  - 「PAM ri ooo ONO aT TA Fin dry」（https://koshin-ss.jp/cms2026/wp-content/uploads/2026/11/p-product-07.jpg・1回目）
+- 連絡先：
+  - 「☏ 電話でお問い合わせ 0554-52-2341」（https://koshin-ss.jp/・1回目）
+  - 「☏ 電話でお問い合わせ 0554-52-2341」（https://koshin-ss.jp/company/・1回目）
+  - 「☏ 電話でお問い合わせ 0554-52-2341」（https://koshin-ss.jp/business/・1回目）
+  - 「☏ 電話でお問い合わせ 0554-52-2341」（https://koshin-ss.jp/facility/・1回目）
+  - 「☏ 電話でお問い合わせ 0554-52-2341」（https://koshin-ss.jp/news/134/・1回目）
+- 検索結果の抜粋：
+  - 「事業紹介 - 株式会社 弘進精密 — 事業紹介 - 株式会社 弘進精密 株式会社弘進精密 https://koshin-ss.jp > business」（https://koshin-ss.jp/business/・3回目）
+  - 「弘進精密 のプラスチック金型事例・特徴 — 弘進精密 のプラスチック金型事例・特徴 pla-gata.net https://www.pla-gata.net > list > koshin」（https://www.pla-gata.net/list/koshin.html・3回目）
+  - 「会社概要 ｜簡易金型から射出成形まで 弘進精密 — 会社概要 ｜簡易金型から射出成形まで 弘進精密 株式会社弘進精密 https://www.koshin-ss.jp > company」（https://www.koshin-ss.jp/company.html・3回目）
+  - 「株式 会社弘進精密 - イプロス — 株式 会社弘進精密 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託」（https://mono.ipros.com/company/detail/2090372/・3回目）
+  - 「株式 会社弘進精密 : トップ — 株式 会社弘進精密 : トップ 株式会社弘進精密 https://koshin-ss.jp」（https://koshin-ss.jp/・3回目）
+  - 「株式会社 弘進精密 （山梨県）の 会社概要 ・役員 | Compalyze — 株式会社 弘進精密 （山梨県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材」（https://compalyze.co.jp/company/3090001008741・3回目）
+  - 「株式 会社弘進精密 | 加工 会社 ナビ - 営業製作所 — 株式 会社弘進精密 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 山梨県の加工会社」（https://eigyo-mfg.com/service/navi/company/SBhKt2HvbUev・3回目）
+  - 「お問い合わせ ｜簡易金型から射出成形まで 弘進精密 — お問い合わせ ｜簡易金型から射出成形まで 弘進精密 株式会社弘進精密 https://www.koshin-ss.jp > contact」（https://www.koshin-ss.jp/contact.html・3回目）
+  - 「株式会社 弘進精密 - イプロス — 株式会社 弘進精密 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託」（https://mono.ipros.com/company/detail/2090372/・3回目）
+- 従業員数：記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式14頁／PDF・画像11件／外部10頁・検索9回）
+
 ## 株式会社後島精工
 - 公式URL：http://www.gotoseiko.jp（given）
 - 所在地：〒382-0901　長野県須坂市小河原2171-5　旭ケ丘工業団地内 TEL：026-245-7217　FAX：026-248-3828　FAX(直通)：026-248-3836 mail：info@gotoseiko.jp URL：http://www.gotoseiko.jp（https://gotoseiko.jp/about/・1回目）
@@ -58639,6 +59160,82 @@ Washion 共立継器株式会社
   - 「特発三協製作所 | 企業情報 | イプロスものづくり — 特発三協製作所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品」（https://mono.ipros.com/company/detail/319820/・3回目）
 - 事業内容：記載なし（3回確認済み：公式11頁／PDF・画像12件／外部8頁・検索9回）
 - 拠点：記載なし（3回確認済み：公式11頁／PDF・画像12件／外部8頁・検索9回）
+
+## 株式会社特電
+- 公式URL：http://k-tokuden.co.jp（given）
+- 所在地：本社 〒386-0407　長野県上田市長瀬3183番地 TEL：0268-42-3134(代)　FAX：0268-42-6504(代) 光工場 〒743-0105　山口県光市束荷2408番地 TEL：0820-48-3441　FAX：0820-48-5029 望月工場 〒384-2202　長野県佐久市望月916番地 TEL：0267-53-3170　FAX：0267-53-3170（https://www.k-tokuden.co.jp/profile/・1回目）
+- 所在地：8：10～17：00（実働7時間50分）（https://www.k-tokuden.co.jp/recruit/・1回目）
+- 所在地：8：10～17：00（実働7時間50分）※職種により３交代制あり（https://www.k-tokuden.co.jp/recruit2/・1回目）
+- 事業内容：プラスチックボビン及び電線の製造販売（https://www.k-tokuden.co.jp/profile/・1回目）
+- 代表者：代表取締役社長　西澤　武史（https://www.k-tokuden.co.jp/profile/・1回目）
+- 取扱製品：
+  - 「弊社はプラスチックのリサイクル(ペレット化)に着手するとともに、積極的に製品化(ボビン)し資源(材料)の効率化に努めて参りました」（https://www.k-tokuden.co.jp/・1回目）
+  - 「現在は環境問題を考慮し､お客様にてご不要になってお困りの弊社製品も回収し､リサイクルしております」（https://www.k-tokuden.co.jp/・1回目）
+  - 「中東情勢緊迫化に伴う製品供給への影響について」（https://www.k-tokuden.co.jp/・1回目）
+  - 「２．信頼される製品・サービスの提供を通じて、お客様の満足度を高めるとともに社会的有用な企業を目指します」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「『安全第一を基本に、品質を向上させ お客様に信頼される製品を提供し続ける』」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「ボビンは梱包材の部類に入り比較的安価な製品ですが高温の場所で使用されたり､反対に極寒の中で使用されたりと過酷な条件の下で使用されているボビンもあり用途に合せた設計､材料の選択が可能です」（https://www.k-tokuden.co.jp/product/・1回目）
+  - 「弊社はプラスチックのリサイクル(ペレット化)に着手するとともに、積極的に製品化(ボビン)し資源(材料)の効率化に努めて参りました」（https://www.k-tokuden.co.jp・1回目）
+  - 「現在は環境問題を考慮し､お客様にてご不要になってお困りの弊社製品も回収し､リサイクルしております」（https://www.k-tokuden.co.jp・1回目）
+  - 「中東情勢緊迫化に伴う製品供給への影響について」（https://www.k-tokuden.co.jp・1回目）
+  - 「･製品・サービスの品質や接客対応の改善のため」（https://www.k-tokuden.co.jp/recruit/・1回目）
+  - 「3) 環境負荷物質の削減等、製品固有の環境対策を推進します」（https://www.k-tokuden.co.jp/environment/・1回目）
+  - 「近年当たり前になってるリサイクル事業を逸早く手掛けると共に積極的に製品化(ボビン)し資源(材料)の効率化に努めて参りました」（https://www.k-tokuden.co.jp/environment/・1回目）
+- 取扱材料：
+  - 「新たに合成樹脂成形品､電線用絹糸の販売開始」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「日本電線工業会規格(JCS)ボビンを始め､独自の開発で高機能複合樹脂を使用した高強度ボビン･低発泡製の軽量化ボビン､その他､お得意先様からの様々なニーズに併せた特注品を金型製造から一貫して生産しております」（https://www.k-tokuden.co.jp/product/・1回目）
+  - 「また､使用済みのボビンの回収を行い再生樹脂として再利用する等環境問題にも取り組んでおります」（https://www.k-tokuden.co.jp/product/・1回目）
+  - 「お客様や特電より回収し､材質･色ごとに分別」（https://www.k-tokuden.co.jp/environment/・1回目）
+  - 「樹脂メーカと弊社が共同で開発したボビン用複合樹脂です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「ガラス繊維、セラミックス等が含まれ、鉄ボビンに匹敵する強度を持ちます」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「汎用樹脂である、PP、PS、ABSを主に使用していますが、お客様の使用目的、ご要望に応じて、PA、PE、PC等の樹脂も使用可能です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「ナイロン複合材･ABS材のTSB型とポリプロピレン材の低発泡成形品のTSF型の接着に使用」（https://www.k-tokuden.co.jp/technology/・1回目）
+- 一点物・少量多品種：
+  - 「日本電線工業会規格(JCS)ボビンを始め､独自の開発で高機能複合樹脂を使用した高強度ボビン･低発泡製の軽量化ボビン､その他､お得意先様からの様々なニーズに併せた特注品を金型製造から一貫して生産しております」（https://www.k-tokuden.co.jp/product/・1回目）
+  - 「一貫生産しているため､試作時の連携や金型のメンテナンス等も容易です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「それぞれのメーカーと代理店契約を結び、商品技術を習得した技術営業が幅広いラインアップからお客様に最適な商品を単品販売や、ソリューションシステムにしてお届けいたします」（https://www.kk-tokuden.co.jp/business/・3回目）
+- 製品分野：
+  - 「金型工場にワイヤーカット放電加工機１台を増設する」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「光工場増築工事完成に伴い、成形機1台増設と金型冷却システム及び材料集中供給システムを導入し、自動化、省力化を図る」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「金型工場のワイヤーカット放電加工機を1台更新する」（https://www.k-tokuden.co.jp/profile/・1回目）
+  - 「日本電線工業会規格(JCS)ボビンを始め､独自の開発で高機能複合樹脂を使用した高強度ボビン･低発泡製の軽量化ボビン､その他､お得意先様からの様々なニーズに併せた特注品を金型製造から一貫して生産しております」（https://www.k-tokuden.co.jp/product/・1回目）
+  - 「・技術系（金型設計、製造技術、生産技術）：若干名」（https://www.k-tokuden.co.jp/recruit/・1回目）
+  - 「大型ボビンを成形する為には、大きな金型と型締力の大きな射出成型機が必要です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「弊社には､設計部門･金型部門･成形部門･販売部門等が有り､ボビン設計から販売まで一貫した提案をする事ができます」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「一貫生産しているため､試作時の連携や金型のメンテナンス等も容易です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「製品設計、金型設計・製作、量産成形後の金型メンテナンスは基本的に全て社内で行っています」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「成形工場と金型工場が隣接している為、タイムリーな金型メンテナンスが可能です」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「(5) 金型：射出成形機金型設計・製作」（https://www.k-tokuden.co.jp/recruit2/・1回目）
+  - 「(5) 金型：高卒以上」（https://www.k-tokuden.co.jp/recruit2/・1回目）
+- AM関連：
+  - 「2015年から2020年まで『EnterJam』で映画評論家の町山智浩さんが映画にまつわるお話を聞かせてくれたポッドキャスト」（https://note.com/jerrywatanabe/n/n4d066f9c4013・3回目）
+- 連絡先：
+  - 「お問い合わせ内容(プルダウンメニュー)で［求人採用に関するお問い合わせ］をご選択のうえご連絡ください｡」（https://www.k-tokuden.co.jp/recruit/・1回目）
+  - 「･ご本人からのお問い合わせ・ご依頼に対応するため」（https://www.k-tokuden.co.jp/recruit/・1回目）
+  - 「･お問い合わせ・ご依頼内容を記録することで、再度お問い合わせ窓口をご利用いただく場合に、正確かつ迅速なサービスを提供するため」（https://www.k-tokuden.co.jp/recruit/・1回目）
+  - 「電線加工に関するお問い合わせはこちらまで：電線課 青木 t.aoki@k-tokuden.co.jp」（https://www.k-tokuden.co.jp/technology/・1回目）
+  - 「お問い合わせ内容(プルダウンメニュー)で［求人採用に関するお問い合わせ］をご選択のうえご連絡ください｡」（https://www.k-tokuden.co.jp/recruit2/・1回目）
+  - 「ご本人からのお問い合わせ・ご依頼に対応するため」（https://www.k-tokuden.co.jp/recruit2/・1回目）
+  - 「お問い合わせ・ご依頼内容を記録することで、再度お問い合わせ窓口をご利用いただく場合に、正確かつ迅速なサービスを提供するため」（https://www.k-tokuden.co.jp/recruit2/・1回目）
+  - 「お問い合わせ | 株式会社特電コーポレートサイト」（https://www.kk-tokuden.co.jp/contact/・3回目）
+  - 「株式会社特電へのお問い合わせありがとうございます」（https://www.kk-tokuden.co.jp/contact/・3回目）
+  - 「お問い合わせ内容に該当する下記のメニューをお選びください」（https://www.kk-tokuden.co.jp/contact/・3回目）
+  - 「メールアドレス：promotion@kk-tokuden.co.jp」（https://www.kk-tokuden.co.jp/contact/・3回目）
+  - 「お問い合わせいただきますと、当社担当者より、メールまたは電話でご連絡差し上げます」（https://www.k-tokuden.co.jp/contact/・3回目）
+- 検索結果の抜粋：
+  - 「会社概要 | 株式会社 特電 コーポレートサイト — 会社概要 | 株式会社 特電 コーポレートサイト 株式会社特電 https://www.kk-tokuden.co.jp > 会社情報」（https://www.kk-tokuden.co.jp/company/profile/・3回目）
+  - 「(株) 特電 の 会社概要 | マイナビ2028 — (株) 特電 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp232777 > outline」（https://job.mynavi.jp/28/pc/search/corp232777/outline.html・3回目）
+  - 「事業内容 | 株式 会社特電 コーポレートサイト — 事業内容 | 株式 会社特電 コーポレートサイト 株式会社特電 https://www.kk-tokuden.co.jp > business」（https://www.kk-tokuden.co.jp/business/・3回目）
+  - 「Company 会社概要 - 株式会社沖縄特電 — Company 会社概要 - 株式会社沖縄特電 株式会社沖縄特電 https://www.okinawatokuden.com > company」（https://www.okinawatokuden.com/company.php・3回目）
+  - 「会社概要 - 株式会社 特電 — 会社概要 - 株式会社 特電 k-tokuden.co.jp https://www.k-tokuden.co.jp > profile」（https://www.k-tokuden.co.jp/profile/・3回目）
+  - 「お問い合わせ - 株式会社特電コーポレートサイト — お問い合わせ - 株式会社特電コーポレートサイト 株式会社特電 https://www.kk-tokuden.co.jp > contact」（https://www.kk-tokuden.co.jp/contact/・3回目）
+  - 「お問い合わせ - 株式会社 特電 — お問い合わせ - 株式会社 特電 k-tokuden.co.jp https://www.k-tokuden.co.jp > contact」（https://www.k-tokuden.co.jp/contact/・3回目）
+  - 「お問い合わせ 株式会社 特電 大泉製作所 — お問い合わせ 株式会社 特電 大泉製作所 株式会社 特電大泉製作所 http://tokuden-ohizumi.com > contact」（http://tokuden-ohizumi.com/contact/・3回目）
+  - 「お問い合わせ - 株式会社特電コーポレートサイト — お問い合わせ - 株式会社特電コーポレートサイト 株式会社特電 https://www.kk-tokuden.co.jp > contact_thanks」（https://www.kk-tokuden.co.jp/contact_thanks/・3回目）
+- 従業員数：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部17頁・検索9回）
+- 売上高：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部17頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部17頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式10頁／PDF・画像4件／外部17頁・検索9回）
 
 ## 株式会社猿渡電機製作所 本社工場
 - 公式URL：https://saruwatari-denki.jp（given）
@@ -66933,6 +67530,76 @@ TOTO(株)　
 - 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）
 - 取扱材料：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索9回）
+
+## 雨宮光学機械株式会社
+- 公式URL：https://amemiyak.com（given）
+- 所在地：〒405-0025 山梨県山梨市一町田中999 Google Maps（https://amemiyak.com/company/・1回目）
+- 所在地：〒405-0025 山梨県山梨市一町田中999（https://amemiyak.com/company/・1回目）
+- 所在地：山梨県山梨市一町田中999-2（https://amemiyak.com/recruit/・1回目）
+- 事業内容：精密プレス金型設計製作 精密部品加工、ユニット製造/組付 短納期試作部品製造/組付 業務用カメラユニット製造/組付 チップマウンター用高精度ユニット製造/組付（https://amemiyak.com/company/・1回目）
+- 事業内容：今回ご入社いただく方には、営業職の管理職候補としての業務をお任せします。具体的には以下業務となります。 ・お客様からの注文受付や折衝対応 ・見積書の作成・提出 ・在庫管理や製造部門との調整による製品の納期設定（※） ・受注後の主材料やその他副資材等の調達業務 ・完成品のチェック（外観検査）・梱包・出荷手配 ・月に１回ほどのお客様訪問や定例の打ち合わせ ★上記の※印の業務について： ・顧客対応の窓口として、受注状況や見込み状況を一番把握しているため、在庫確認、製造部門と生産数の確認調整をし、生産管理と協力して社内の生産計画や優先順位計画を立案していただくようなイメージです。 ■業務詳細： ・担当社数はメインでは3～4社程度で全体で10社程度です。 ・製品としては半導体実装装置の供給部品がメインで、ルート営業中心のため営業をしやすいです。 ・出張は山梨県内のお客様中心で、宿泊を伴う出張はほぼありません。（https://amemiyak.com/recruit/・1回目）
+- 事業内容：・精密プレス金型設計製作 ・精密部品加工、ユニット製造・組付 ・短納期試作部品製造・組付 ・業務用カメラユニット製造・組付 ・チップマウンター用高精度ユニット製造・組付 ★近年はスマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造に力を入れています。 《対応可能処理》 熱処理、表面処理、メッキ加工、バリ取り、塗装など（https://tenshoku.mynavi.jp/company/412068/・3回目）
+- 代表者：雨宮　正享（https://amemiyak.com/company/・1回目）
+- 代表者：代表取締役社長　雨宮 秀樹（https://tenshoku.mynavi.jp/company/412068/・3回目）
+- 従業員数：男41人　女13人　計54人（https://amemiyak.com/company/・1回目）
+- 従業員数：50名（https://mono.ipros.com/company/detail/2074244/・3回目）
+- 従業員数：50名（https://tenshoku.mynavi.jp/company/412068/・3回目）
+- 取扱製品：
+  - 「試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、」（https://amemiyak.com/company/・1回目）
+  - 「そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします」（https://amemiyak.com/bussiness/・1回目）
+  - 「そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします」（https://amemiyak.com/recruit/・1回目）
+  - 「・在庫管理や製造部門との調整による製品の納期設定（※）」（https://amemiyak.com/recruit/・1回目）
+  - 「・製品としては半導体実装装置の供給部品がメインで、ルート営業中心のため営業をしやすいです」（https://amemiyak.com/recruit/・1回目）
+  - 「製品・サービス(1)」（https://mono.ipros.com/company/detail/2074244/・3回目）
+  - 「旋盤加工を得意としており、製品については金型設計・製作・部品製造・」（https://mono.ipros.com/company/detail/2074244/・3回目）
+  - 「製品・サービス (1)」（https://mono.ipros.com/company/detail/2074244/・3回目）
+  - 「山梨県が世界に誇る「ものづくり」技術や製品を扱う企業、また、「サービス」を提供する企業」（https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html・3回目）
+- 一点物・少量多品種：
+  - 「【公式】雨宮光学機械株式会社 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/・1回目）
+  - 「各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております」（https://amemiyak.com/・1回目）
+  - 「雨宮光学について | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/company/・1回目）
+  - 「試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、」（https://amemiyak.com/company/・1回目）
+  - 「事業内容 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/bussiness/・1回目）
+  - 「各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております」（https://amemiyak.com/bussiness/・1回目）
+  - 「採用情報 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/recruit/・1回目）
+  - 「各パーツの試作部品製作からアッセンブリ製作まで、価格は安く・納期は短く高精度の試作をご提供させて頂いております」（https://amemiyak.com/recruit/・1回目）
+  - 「組立品調整まで対応しており、試作・小ロット生産から量産完成品納品」（https://mono.ipros.com/company/detail/2074244/・3回目）
+- 製品分野：
+  - 「【公式】雨宮光学機械株式会社 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/・1回目）
+  - 「精密プレス金型における設計・製作は、自動車、電子機器、AI機器などの部品製造において、ミクロン単位の精度と高い生産性が求められる非常に高度な技術領域となります」（https://amemiyak.com/・1回目）
+  - 「雨宮光学について | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/company/・1回目）
+  - 「弊社は昭和20年創業以来より精密金型加工、プレス加工、フライス加工等の金属部品の製作を得意とし、」（https://amemiyak.com/company/・1回目）
+  - 「組立をメインにしておりましたが、現在ではより高精度な技術力と精度が必要である半導体実装装置の」（https://amemiyak.com/company/・1回目）
+  - 「試作から量産金型加工、部品加工、組立までの一貫生産をおこない、製品構造、素材変更、」（https://amemiyak.com/company/・1回目）
+  - 「当社は精密機器部品の加工・組立、並びにプレス金型の設計・製造の専門企業として」（https://amemiyak.com/company/・1回目）
+  - 「事業内容 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/bussiness/・1回目）
+  - 「雨宮光学機械株式会社は、1946（昭和21）年に創業し、精密金型加工、部品加工、組立までの一貫生産を行うことにより、スマートフォン等に使用する半導体を基板に乗せる実装装置の部品製造をメインに行っております」（https://amemiyak.com/bussiness/・1回目）
+  - 「精密プレス金型における設計・製作は、自動車、電子機器、AI機器などの部品製造において、ミクロン単位の精度と高い生産性が求められる非常に高度な技術領域となります」（https://amemiyak.com/bussiness/・1回目）
+  - 「そのため精密プレス製品の良し悪しは金型の精度と長年の経験とノウハウを必要とします」（https://amemiyak.com/bussiness/・1回目）
+  - 「採用情報 | 精密プレス金型・精密部品加工・試作 | 山梨県山梨市」（https://amemiyak.com/recruit/・1回目）
+- AM関連：
+  - 「受入データ形式(IGES,JAMA-IS,DXF)」（https://amemiyak.com/bussiness/・1回目）
+  - 「CAD/CAM 2MR・2MX」（https://amemiyak.com/bussiness/・1回目）
+  - 「https://amemiyak.com/」（https://tenshoku.mynavi.jp/company/412068/・3回目）
+- 連絡先：
+  - 「「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします」（https://tenshoku.mynavi.jp/company/412068/・3回目）
+  - 「この企業の「掲載お知らせ」メールを受けとる」（https://tenshoku.mynavi.jp/company/412068/・3回目）
+- 検索結果の抜粋：
+  - 「営業案内｜ 雨宮光学機械 株式会社 — 営業案内｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > eigyo」（https://amemiyak.com/eigyo.html・3回目）
+  - 「雨宮光学機械 | 企業情報 | イプロスものづくり — 雨宮光学機械 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託」（https://mono.ipros.com/company/detail/2074244/・3回目）
+  - 「雨宮光学機械 株式会社 — 雨宮光学機械 株式会社 エミダス https://ja.nc-net.or.jp > company」（https://ja.nc-net.or.jp/company/46202/・3回目）
+  - 「会社概要 ｜ 雨宮光学機械 株式会社 — 会社概要 ｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > kaisya」（https://amemiyak.com/kaisya.html・3回目）
+  - 「就職応援企業ナビ／ 雨宮光学機械 株式 会社 - 山梨県 — 就職応援企業ナビ／ 雨宮光学機械 株式 会社 - 山梨県 山梨県公式ホームページ https://www.pref.yamanashi.jp > company > company-122」（https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html・3回目）
+  - 「雨宮光学機械 株式会社の 会社概要 - マイナビ転職 — 雨宮光学機械 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company」（https://tenshoku.mynavi.jp/company/412068/・3回目）
+  - 「雨宮光学機械 株式 会社 の転職・企業 概要 - doda — 雨宮光学機械 株式 会社 の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10005401458」（https://doda.jp/DodaFront/View/Company/j_id__10005401458/・3回目）
+  - 「アクセス｜ 雨宮光学機械 株式会社 — アクセス｜ 雨宮光学機械 株式会社 雨宮光学機械株式会社 https://amemiyak.com > access」（https://amemiyak.com/access.html・3回目）
+  - 「就職応援企業ナビ／ 雨宮光学機械 株式会社 - 山梨県 — 就職応援企業ナビ／ 雨宮光学機械 株式会社 - 山梨県 山梨県公式ホームページ https://www.pref.yamanashi.jp > company > company-122」（https://www.pref.yamanashi.jp/smartphone/rosei-koy/kigyo-navi/company/company-122.html・3回目）
+  - 「雨宮光学機械 株式会社の転職・企業概要 - doda — 雨宮光学機械 株式会社の転職・企業概要 - doda doda https://doda.jp > View > Company > j_id__10005401458」（https://doda.jp/DodaFront/View/Company/j_id__10005401458/・3回目）
+  - 「雨宮光学機械 株式会社の求人情報 - マイナビ転職 — 雨宮光学機械 株式会社の求人情報 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > ... > 雨宮光学機械株式会社」（https://tenshoku.mynavi.jp/jobinfo-412068-3-1-1/・3回目）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）
+- 取引先：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）
+- 拠点：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）
+- 取扱材料：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部7頁・検索9回）
 
 ## 高木工業株式会社
 - 公式URL：http://www.takagikk.co.jp（given）

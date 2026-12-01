@@ -1,0 +1,474 @@
+{
+ "name": "DONGYANG P&C.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T22:40:42.571764+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Leader of Engineering Plastics & Polyurethane products!",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   },
+   {
+    "quote": "Here are the representative products by of DONGYANG P&C.",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   },
+   {
+    "quote": "Spring Protection Hose",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   },
+   {
+    "quote": "Assembled at the upper and lower part of the suspension coil spring, it helps improve the durability of a vehicle by preventing incoming foreign matters, wear and tear by abrasion and noise. Its excellence is widely recognized thanks to continual improvement, resulting in enhanced completeness.",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   },
+   {
+    "quote": "Installed on the rod of the shock absorber, the jounce bumper is a functional part that prevents interference between chassis and body and absorbs impact load from the wheels to the body.",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   },
+   {
+    "quote": "It is our flagship product of which physical properties are two- to threefold superior to the standard urethane. This elastomer of special functionality boasts of low compression set, excellent abrasion resistance, constant shear modulus in a wide temperature range, and remarkable oil resistance and durability, thus making it suitable for equipment that demands wear resistance.",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Assembled at the upper and lower part of the suspension coil spring, it helps improve the durability of a vehicle by preventing incoming foreign matters, wear and tear by abrasion and noise. Its excellence is widely recognized thanks to continual improvement, resulting in enhanced completeness.",
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.dongyangpc.co.kr/en/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.marklines.com/ja/members/sign_up?unloginurl=%2Fja%2Fsearch%2F1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dysmart.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dongyangpc.co.kr/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://govtribe.com/vendors/dongyang-co-dot-ltd-dot-211af",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.dongyangpc.co.kr/en/main",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/dongyang-ep-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/dong-yang-ep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/dassault-systemes_dongyang-ep_None.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.dongyangpc.co.kr/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dataimpulse.com/blog/best-proxy-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.cloud.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/kosdaq/079960/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsj.com/market-data/quotes/KR/079960/company-people",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/quote/kosdaq/079960/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DONGYANG P&C.",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://dypcnt.tradekorea.com/company.do",
+    "http://www.dongyangpc.co.kr/en/main",
+    "http://lcclean.co.kr/en/company/about",
+    "https://en.dypnf.co.kr/47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社DONGYANG P&C.",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/company/history",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://kor.bizdirlib.com/node/367076",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HQ0952",
+    "http://www.dysmart.com/",
+    "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. 株式会社",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/company/introduce",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HQ0952",
+    "https://kor.bizdirlib.com/node/367076",
+    "https://databasesets.com/national-company/id/89080318"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＤＯＮＧＹＡＮＧ　Ｐ＆Ｃ．",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/main",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://en.dypnf.co.kr/47",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HQ0952",
+    "http://www.dysmart.com/",
+    "https://www.company-listing.org/dong_yang_physical_chemical_co_ltd.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANGP&C.",
+   "results": [
+    "https://www.instagram.com/dongyangpc/",
+    "https://salescom.world/home/suppliers/dongyang-pf/",
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/main",
+    "http://www.dysmart.com/",
+    "https://dypcnt.tradekorea.com/company.do",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. Japan",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://govtribe.com/vendors/dongyang-co-dot-ltd-dot-211af",
+    "http://www.dongyangpc.co.kr/en/main",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://kor.bizdirlib.com/ja/node/66053",
+    "http://www.dypiston.co.kr/eng/page/?pid=global",
+    "http://www.dysmart.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DONGYANG P&C. K.K.",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/company/introduce",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HQ0952",
+    "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html",
+    "http://www.dysmart.com/",
+    "https://en.dypnf.co.kr/47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. 日本 導入",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://www.marklines.com/ja/search/1?q=DongYang",
+    "http://www.dongyangpc.co.kr/en/main",
+    "http://www.dysmart.com/",
+    "https://nsl-japan.co.jp/company_cat/02_dongyoung/",
+    "https://www.p-andc.com/",
+    "https://en.dypnf.co.kr/47"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DONGYANG P&C. Japan",
+   "results": [
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://govtribe.com/vendors/dongyang-co-dot-ltd-dot-211af",
+    "http://www.dongyangpc.co.kr/en/main",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://kor.bizdirlib.com/ja/node/66053",
+    "http://www.dypiston.co.kr/eng/page/?pid=global",
+    "http://www.dysmart.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/dongyang-ep-customer-case-study",
+    "https://www.3ds.com/insights/customer-stories/dong-yang-ep",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/dassault-systemes_dongyang-ep_None.pdf",
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://asiagrowthpartners.com/case-study/dassault-systems-high-tech-case-study-dongyang-e-amp;p/c118",
+    "https://www.casestudies.com/customer/dongyang-ep",
+    "http://www.dongyangpc.co.kr/en/main"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. white label OR reseller OR partner program",
+   "results": [
+    "https://dataimpulse.com/blog/best-proxy-reseller-programs/",
+    "https://partners.cloud.google.com/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://fitsmallbusiness.com/best-white-label-crm/",
+    "https://www.authorize.net/sign-up/become-a-partner/become-a-reseller.html",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "DONGYANG P&C. founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/kosdaq/079960/revenue/",
+    "https://www.emis.com/php/company-profile/KR/Dongyang_P_F_CoLtd_en_3107165.html",
+    "https://www.wsj.com/market-data/quotes/KR/079960/company-people",
+    "https://stockanalysis.com/quote/kosdaq/079960/",
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://seoulmarkets.com/company/dongyang-e-and-p",
+    "https://www.zoominfo.com/c/dong-yang-pf-co-ltd/372143708"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DONGYANG P&C.",
+   "results": [
+    "https://note.com/",
+    "https://note.com/login",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/kuromitsutou7/n/nafb90b6c51e7",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DONGYANG P&C.",
+   "results": [
+    "https://x.com/Tanmay_31_/status/2085569387332026828",
+    "https://x.com/sachprat07/status/2084713040906522683",
+    "https://x.com/DongyangChina",
+    "https://x.com/IAmTigerBack",
+    "https://x.com/PULSEOFPROFIT10/status/2084859938971816259",
+    "https://x.com/PULSEOFPROFIT10/status/2084859960211722666",
+    "https://x.com/akshat_sarawgi/status/2121822695931416625"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DONGYANG P&C.",
+   "results": [
+    "https://kr.linkedin.com/in/taejung-yoo-6462792ba",
+    "https://www.linkedin.com/company/dongyang-e-c",
+    "https://kr.linkedin.com/in/kiyeon-chung-429b9a228",
+    "https://in.linkedin.com/company/dongyang-electric-and-power-india-pvt-ltd",
+    "https://jp.linkedin.com/company/dongyang-park-automated-car-parking-system-co.-ltd",
+    "https://www.linkedin.com/company/dypnf",
+    "https://tw.linkedin.com/in/dongyang-lin-079b57105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DONGYANG P&C.",
+   "results": [
+    "https://www.facebook.com/p/Dongyang-City-Plastics-Co-Ltd-61576692125983/",
+    "https://www.facebook.com/Dongyang-PF-CO-LTD-668763513263933/",
+    "https://www.facebook.com/DongYang-PF-Co-Ltd-Overseas-Business-Group-114399990688721/",
+    "https://www.facebook.com/DongyangChina/",
+    "https://www.facebook.com/ep.dongyang/",
+    "https://www.facebook.com/61552320278283/",
+    "https://www.facebook.com/p/Dong-Yang-EP-Hcm-Vina-100076954645812/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.dongyangpc.co.kr/en/company",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JJ9102",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HQ0952",
+    "https://kr.linkedin.com/in/taejung-yoo-6462792ba",
+    "http://www.dongyangpc.co.kr/en/company/history",
+    "https://en.dypnf.co.kr/47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONGYANG P&C. X 投稿",
+   "results": [
+    "https://x.com/DongyangChina",
+    "http://www.dongyangpc.co.kr/en/company",
+    "http://www.dongyangpc.co.kr/en/company/history",
+    "https://www.instagram.com/dongyangpc/",
+    "http://www.dongyangpc.co.kr/en/main",
+    "https://x.com/dongyang287",
+    "http://www.dongyangpc.co.kr/zh/main"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

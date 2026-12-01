@@ -1,0 +1,606 @@
+{
+ "name": "BYK-CHEMIE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-01T23:01:59.450552+00:00",
+ "official_url": "https://www.tetsutani.co.jp/",
+ "identified_by": "search:ddgs:google:株式会社BYK-CHEMIE",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒540-0025 大阪市中央区徳井町2丁目2番2号 大阪メトロ谷町線「谷町四丁目駅」より徒歩7分、堺筋線「堺筋本町駅」より徒歩8分",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "東京営業所 所在地",
+    "value": "〒101-0052 東京都千代田区神田小川町2丁目5番1号 オーク神田小川町ビル6階 電話03-3295-0838（代） FAX 03-3293-4788 都営新宿線「小川町駅」より徒歩3分",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1926年（大正15年）1月",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1941年（昭和16年）10月",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "55名（2025年12月現在）",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "株式会社テツタニ | 株式会社テツタニは、顔料、添加剤、樹脂、測定機器のサプライヤーです",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニは、顔料、添加剤、樹脂、測定機器のサプライヤーです",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「第１５回高機能プラスチック開発・製造展」（東京）に出展いたします",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「第８回塗料・塗装設備展」（東京）に出展いたします",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニのビジョンは、『好感度NO.1企業』を目指すことであり、常に変革を続けて参ります",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニの取扱商品に関する資料請求・お問い合わせは、こちらのフォームよりお願い致します",
+    "url": "https://www.tetsutani.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニは、環境保全活動が社会、企業の存続にかかわる重要課題であることを認識し、環境問題に対して真摯に向き合い、未来ある子どもたちに持続可能な社会を引き継ぐためにも、全ての活動から環境保全に取り組みます",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニは、企業活動を行うに当たり、環境理念のもとに下記指針を定め、全従業員による以下の実践と継続的な改善を推進します",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒101-0052 東京都千代田区神田小川町2丁目5番1号 オーク神田小川町ビル6階",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "バーントアンバー、シエナ―等の販売ならびに日本や西独より顔料の輸入を開始",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中央化学工業株式会社を設立し黄鉛、銀朱、封ロウ等を製造（昭和33年解散）",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社鉃谷商店を設立し、鉃谷長治郎が取締役社長に就任",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "東洋顔料工業株式会社を設立し、鉃谷長治郎が取締役社長に就任",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "英国 レキットカラーズ社（現・ベネター社）と総代理店契約を締結",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベルギー カペル社（現・バイブランツ社）と総代理店契約を締結",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "フランス エリオケム社（現・シンソマー社）とコーティング樹脂の総代理店契約",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "エボニック社より分離したドイツ オリオンエンジニアドカーボンズ社のカーボンブラックの販売代理店として、同商品の販売促進",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドイツ ビック・ガードナー社と総代理店契約",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "DSM社のUV樹脂部門であるDSM-AGI社（現・Covestro Resins）と総代理店契約を締結しUV樹脂の販売を開始",
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テツタニは、顔料、添加剤、樹脂、測定機器のサプライヤーです",
+    "url": "https://www.tetsutani.co.jp/company-profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "BYK Japan KK / ビックケミー・ジャパン株式会社",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "pass": 3
+   },
+   {
+    "quote": "〒162-0845 東京都新宿区市谷本村町 3-29 FORECAST市ヶ谷 6F",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "pass": 3
+   },
+   {
+    "quote": "ビックケミー・ジャパンは、ドイツ・ヴェーゼル市のBYKChemie 社の日本法人として1984年に設立",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "pass": 3
+   },
+   {
+    "quote": "FORECAST Ichigaya 6F, 3-29 Ichigaya honmura-cho, Shinjuku-ku, Tokyo 162-0845",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "BYK Japan KK was established in 1984 as a subsidiary of BYK-Chemie GmbH in Wesel, Germany.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "■ Branch office: Osaka",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BYK-Chemie - 株式会社テツタニ — BYK-Chemie社は本社をドイツとする、世界有数の添加剤サプライヤーです。長年に渡り世界中の塗料やインキ業界へ販売しており、近年では接着剤や電子材料などをはじめ、様々な分野の製品に使用されています。日本では1966年より添加剤ビジネスをスタートし、1984年に日本法人を設立致しました ...",
+    "url": "https://www.tetsutani.co.jp/tenkazai.html",
+    "pass": 3
+   },
+   {
+    "quote": "BYK Japan K.K. - japan.ahk.de — BYK Japan KK was established in 1984 as a subsidiary of BYK-Chemie GmbH in Wesel, Germany. BYK is a leading global supplier of specialty chemicals. Product Groups are Wetting and Dispersing Additives, Surface Additives, Rheology Additives, Defoamers and Air Release Additives, Adhesion Promoters and Coupling Agents, Processing Additives, Viscosity Reducers and Wax Ad",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "アルタナ - Wikipedia — 戦後、コンスタンツを拠点にBYK-Guldenと社名を変更した。 1977年 ファルタからスピンアウトし、ALTANA AG に改名 1980年 BYK-Chemie Japan（ビックケミー・ジャパン）を開設 2006年 製薬会社 ナイコメッド へ医薬部門を売却",
+    "url": "https://ja.wikipedia.org/wiki/アルタナ",
+    "pass": 3
+   },
+   {
+    "quote": "BYK Japan K.K. — BYK Japan KK was established in 1984 as a subsidiary of BYK-Chemie GmbH in Wesel, Germany. BYK is a leading global supplier of specialty chemicals. Product Groups are Wetting and Dispersing Additives, Surface Additives, Rheology Additives, Defoamers and Air Release Additives, Adhesion Promoters and Coupling Agents, Processing Additives, Viscosity Reducers and Wax Additives. *** Br",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring BYK-Chemie GmbH as the Customer — Explore case studies featuring BYK-Chemie GmbH as the customer — learn how vendors and partners helped BYK-Chemie GmbH solve real business challenges. An international manufacturer of specialty additives and measuring instruments.",
+    "url": "https://www.casestudies.com/customer/byk-chemie-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: BYK-Chemie GmbH achieves a scalable MACH-based ... — BYK-Chemie GmbH (Chemical Manufacturing) partnered with dotSource (IT Services and IT Consulting) to solve key challenges. \"BYK-Chemie GmbH launches MACH-based product portal with dotSource and 600–700 monthly active users\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dotsource/case-study/byk-chemie-gmbh-launches-mach-based-product-portal-with-dotsource-and-600700-monthly-active-users",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Product Groups are Wetting and Dispersing Additives, Surface Additives, Rheology Additives, Defoamers and Air Release Additives, Adhesion Promoters and Coupling Agents, Processing Additives, Viscosity Reducers and Wax Additives.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "BYK Japan KK was established in 1984 as a subsidiary of BYK-Chemie GmbH in Wesel, Germany.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BYK Additives | Wesel - FacebookByk -Chemie USA - FacebookBYK - Mr. Wolfgang Zinnert, BYK-Chemie USA’s first CEO ...BYK-Instruments | Geretsried - FacebookBYK - ⭐ Step into a world where time-honored beauty meets ...BYK - FacebookBYK - 𝗦𝗮𝘆 𝗴𝗼𝗼𝗱𝗯𝘆𝗲 𝘁𝗼 𝗳𝗹𝘂𝗼𝗿𝗶𝗻𝗲 – 𝗮 𝗣𝗙𝗔𝗦-... BYK Additives, Wesel. 2,742 likes · 40 talking about this · 2,451 were here. (To the imprint) || BYK is a globally operative, b",
+    "url": "https://www.facebook.com/BYKAdditives/",
+    "pass": 3
+   },
+   {
+    "quote": "Byk -Chemie USA - Facebook Posts about Byk -Chemie USA Marvin Lee is at Byk -Chemie USA. November 12, 2025 · Wallingford, CT · Waiting to unload",
+    "url": "https://www.facebook.com/pages/Byk-Chemie-USA/159651604058189/",
+    "pass": 3
+   },
+   {
+    "quote": "BYK - Mr. Wolfgang Zinnert, BYK-Chemie USA’s first CEO ... Sep 24, 2020 · Mr. Wolfgang Zinnert, BYK-Chemie USA’s first CEO, died on August 8, 2020 at the age of 87. We would like to take a moment to honor his legacy and impact on BYK. Born in Germany, Wolfgang faced hardship early on, fleeing from Russian troops during WWII. After the war, he finished school and worked as a druggist apprentice.",
+    "url": "https://www.facebook.com/story.php/?story_fbid=3410949898963687&id=100063634147689",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tetsutani.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tetsutani.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tetsutani.co.jp/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tetsutani.co.jp/wp-content/uploads/2026/07/VENATOR_Logos.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.byk.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.byk.com/ja/company-news/company-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%BF%E3%83%8A",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.byk.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.byk.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/byk-chemie-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dotsource/case-study/byk-chemie-gmbh-launches-mach-based-product-portal-with-dotsource-and-600700-monthly-active-users",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hallam-ics.com/case-study-byk-usa-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.byk.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yourpeptidebrand.com/peptide-reseller-programs-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/BYK_Additives_&_Instruments",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Altana",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/byk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/bykusa-wallingford-ct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/BYKAdditives/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Byk-Chemie-USA/159651604058189/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/story.php/?story_fbid=3410949898963687&id=100063634147689",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BYK-CHEMIE",
+   "results": [
+    "https://en.wikipedia.org/wiki/BYK_Additives_&_Instruments",
+    "https://de.wikipedia.org/wiki/BYK-Chemie",
+    "https://grokipedia.com/page/byk_additives_instruments",
+    "https://www.byk.com/en",
+    "https://local.byk.com/about-us",
+    "https://local.byk.com/locations/usa",
+    "https://www.altana.com/divisions/byk.html",
+    "https://www.byk.com/en/product"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社BYK-CHEMIE",
+   "results": [
+    "https://en.wikipedia.org/wiki/BYK_Additives_&_Instruments",
+    "https://www.tetsutani.co.jp/tenkazai.html",
+    "https://www.tetsutani.co.jp/tenkazai/tenkazai_ink.html",
+    "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "https://www.byk.com/ja",
+    "https://www.byk.com/en",
+    "https://local.byk.com/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE 日本 導入",
+   "results": [
+    "https://www.byk.com/ja",
+    "https://www.byk.com/ja/company-news/company-information",
+    "https://www.tetsutani.co.jp/tenkazai.html",
+    "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "https://www.tetsutani.co.jp/tenkazai/tenkazai_gijyutsu01.html",
+    "https://kenja.jp/11566_20210303/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BYK-CHEMIE Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アルタナ",
+    "https://www.byk.com/ja",
+    "https://www.byk.com/en",
+    "https://japan.ahk.de/en/membership/member-directory/byk-japan-k.k",
+    "https://japan.ahk.de/ja/membership/member-directory/byk-japan-kk",
+    "https://www.tetsutani.co.jp/tenkazai.html",
+    "https://local.byk.com/about-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/byk-chemie-gmbh",
+    "https://www.casestudies.com/company/dotsource/case-study/byk-chemie-gmbh-launches-mach-based-product-portal-with-dotsource-and-600700-monthly-active-users",
+    "https://www.hallam-ics.com/case-study-byk-usa-inc",
+    "https://www.byk.com/",
+    "https://byktechnologies.com/works",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_byk-cera_922867.pdf",
+    "https://www.dotsource.com/references/success-stories/byk-product-portal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://yourpeptidebrand.com/peptide-reseller-programs-guide/",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.logitech.com/en-us/business/partner-program.html",
+    "https://support.microsoft.com/en-us/office/partners-request-a-reseller-relationship"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/BYK_Additives_&_Instruments",
+    "https://en.wikipedia.org/wiki/Altana",
+    "https://compworth.com/company/byk",
+    "https://incfact.com/company/bykusa-wallingford-ct/",
+    "https://www.zoominfo.com/c/byk-co-ltd/18795852",
+    "https://www.crunchbase.com/organization/byk",
+    "https://www.crunchbase.com/organization/byk/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BYK-CHEMIE",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/minam_oto/n/n6e436359bf96"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BYK-CHEMIE",
+   "results": [
+    "https://x.com/pressbyk",
+    "https://x.com/Steve_Byk",
+    "https://x.com/bigmonkeong/status/2125283574727282817",
+    "https://x.com/Symphony_res/status/2114252901744771204",
+    "https://x.com/wol/status/2112799642455072849",
+    "https://x.com/Merivartiosto/status/2126209342299062368",
+    "https://x.com/geenstijl/status/2110010535815102609"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BYK-CHEMIE",
+   "results": [
+    "https://www.linkedin.com/company/bykadditives/",
+    "https://in.linkedin.com/company/bykadditives",
+    "https://www.linkedin.com/company/byk-usa",
+    "https://br.linkedin.com/company/bykadditives",
+    "https://de.linkedin.com/company/bykadditives",
+    "https://jp.linkedin.com/company/bykadditives",
+    "https://kr.linkedin.com/company/bykadditives"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BYK-CHEMIE",
+   "results": [
+    "https://www.facebook.com/BYKAdditives/",
+    "https://www.facebook.com/pages/Byk-Chemie-USA/159651604058189/",
+    "https://www.facebook.com/story.php/?story_fbid=3410949898963687&id=100063634147689",
+    "https://www.facebook.com/bykinstruments.de/",
+    "https://www.facebook.com/BYKAdditives/posts/904622608335536/",
+    "https://www.facebook.com/BYKAdditives/posts/507603428037458/",
+    "https://www.facebook.com/BYKAdditives/photos/𝗦𝗮𝘆-𝗴𝗼𝗼𝗱𝗯𝘆𝗲-𝘁𝗼-𝗳𝗹𝘂𝗼𝗿𝗶𝗻𝗲-𝗮-𝗣𝗙𝗔𝗦-𝗳𝗿𝗲𝗲-𝗳𝘂𝘁𝘂𝗿𝗲-𝗶𝘀-𝗮𝗹𝗿𝗲𝗮𝗱𝘆-𝗵𝗲𝗿𝗲byks-range-of-sustaina/1300918902039236/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.byk.com/en/company-news/management-team",
+    "https://jp.linkedin.com/in/masaru-fukuda-b4809332",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.byk.com/ja/company-news/news/detail/bykjapan-new-president-message-022022",
+    "https://kenja.jp/11566_20210303/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BYK-CHEMIE X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Gurgaon_district",
+    "https://www.byk.com/ja",
+    "https://local.byk.com/locations/china",
+    "https://www.byk.com/ja/product/additive-guide",
+    "https://www.coatingmedia.com/special/additive/additive06/part1.html",
+    "https://x.com/Marulablab/status/2127659493727309871",
+    "https://www.ipros.com/company/detail/2074951/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部22頁・検索14回）"
+ }
+}

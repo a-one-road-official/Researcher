@@ -1,0 +1,396 @@
+{
+ "name": "Autodesk GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜DfAM/CAD software｜未接触",
+ "researched_at": "2026-12-01T22:25:06.426776+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Autodesk Gmbh Jobs in United States (3,000+ Open Roles ... Today’s top 3,000+ Autodesk Gmbh jobs in United States. Leverage your professional network, and get hired. New Autodesk Gmbh jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/autodesk-gmbh-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Autodesk GmbH - Facebook Autodesk GmbH - Facebook ... Autodesk GmbH",
+    "url": "https://www.facebook.com/pages/Autodesk-GmbH/221164957899708/",
+    "pass": 3
+   },
+   {
+    "quote": "Autodesk University - FacebookLog Into FacebookFacebook - log in or sign upKevin Wilson - FacebookAls Autodesk... - Mensch und Maschine Deutschland GmbH | FacebookFacebook Oct 9, 2026 · Autodesk University. 158,126 followers · 26 talking about this. The Design & Make Conference Log into Facebook to start sharing and connecting with your friends, family, and people you know. Connect with friends an",
+    "url": "https://www.facebook.com/AutodeskUniversity/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://boards.autodesk.com/ccsjp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/jp/about",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/jp/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensetsunews.com/web-kan/987081",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Autodesk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/jp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/jp/careers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/company/contact-us/office-locations",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://boards.autodesk.com/fe176d/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://boards.autodesk.com/healthcare/customer-stories",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Autodesk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/autodesk/__Kxu4Vt6UZ7eVfgRkhMvgWtudb5ZVezJ52v763sVyeK4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.thecodew.com/p/autodesk-company-profile-2026-products.html&q=EgQUUbdGGLuTvdgGIi3LHPOgYRrREDnDqJ5SGgeBDcOxoFfBPIfyRe1mRoKTvL8WzsK1L5DgsGcI80syAnJSWgFDYMa83ZCRg_z-XA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/autodesk/gz8dbygjxmsqdyr3y",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/autodesk-gmbh-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Autodesk-GmbH/221164957899708/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AutodeskUniversity/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Autodesk GmbH 日本 導入",
+   "results": [
+    "https://boards.autodesk.com/ccsjp",
+    "https://www.autodesk.com/jp/about",
+    "https://www.autodesk.com/jp/customer-stories/case-studies",
+    "https://www.kensetsunews.com/web-kan/987081",
+    "https://www.kensetsunews.com/web-kan/962508",
+    "https://adsknews.autodesk.com/ja/news/ai-pulse-report-2026/",
+    "https://prtimes.jp/main/html/rd/p/000000046.000052438.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autodesk GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Autodesk",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://news.mynavi.jp/techplus/article/20261008-5094951/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.autodesk.com/jp/products",
+    "https://area.autodesk.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Autodesk GmbH Japan",
+   "results": [
+    "https://www.autodesk.com/jp",
+    "https://www.autodesk.com/",
+    "https://www.autodesk.com/jp/careers",
+    "https://www.autodesk.com/company/contact-us/office-locations",
+    "https://jobs.autodesk.com/careers?location=Japan&domain=autodesk.com",
+    "https://www.autodesk.com/jp/about",
+    "https://www.autodesk.com/jp/company"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autodesk GmbH manufacturing customer case study",
+   "results": [
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.autodesk.com/customer-stories",
+    "https://boards.autodesk.com/fe176d/case-studies",
+    "https://boards.autodesk.com/healthcare/customer-stories",
+    "https://www.casestudies.com/company/autodesk-fusion-lifecycle/case-study/dental-manufacturing-unit-gmbh-customer-case-study",
+    "https://construction.autodesk.com/resources/customer-success-stories/",
+    "https://valuerepo.onrender.com/solutions/autodesk/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autodesk GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.autodesk.com/support/partners",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.imaginit.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autodesk GmbH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Autodesk",
+    "https://tracxn.com/d/companies/autodesk/__Kxu4Vt6UZ7eVfgRkhMvgWtudb5ZVezJ52v763sVyeK4",
+    "https://www.thecodew.com/p/autodesk-company-profile-2026-products.html",
+    "https://www.thecompanycheck.com/company/b/autodesk/gz8dbygjxmsqdyr3y",
+    "https://corpdigest.com/company/autodesk",
+    "https://stockanalysis.com/stocks/adsk/revenue/",
+    "https://investors.autodesk.com/financials/annual-reports"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Autodesk GmbH",
+   "results": [
+    "https://note.com/lithe_allium4803",
+    "https://note.com/naru797574",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/royal_vole835",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Autodesk GmbH",
+   "results": [
+    "https://x.com/autodesk",
+    "https://x.com/Autodesk_DE",
+    "https://x.com/",
+    "https://x.com/humilliatedTina",
+    "https://x.com/AbdulElSayed/status/2119810003364385227",
+    "https://x.com/PunishedLuddite/status/2118301636518977878",
+    "https://x.com/Prefet34/status/2124183525092139519"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Autodesk GmbH",
+   "results": [
+    "https://de.linkedin.com/company/autodesk",
+    "https://www.linkedin.com/company/autodesk/jobs",
+    "https://www.linkedin.com/jobs/autodesk-gmbh-jobs",
+    "https://sg.linkedin.com/products/autodesk-navisworks/",
+    "https://de.linkedin.com/company/https-www.autodesk.com-products-navpack-overview",
+    "https://mh.linkedin.com/products/tech-soft-3d-autodesk-realdwg/",
+    "https://eg.linkedin.com/products/autodesk-civil-3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Autodesk GmbH",
+   "results": [
+    "https://www.facebook.com/pages/Autodesk-GmbH/221164957899708/",
+    "https://www.facebook.com/AutodeskUniversity/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Kevin-Wilson-100082541050887/",
+    "https://www.facebook.com/mum.deutschland/posts/als-autodesk-platinum-partner-und-führendes-systemhaus-in-europa-vertreiben-und-/819082838747983/",
+    "https://www.facebook.com/mickeystopsirloin/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autodesk GmbH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Autodesk GmbH X 投稿",
+   "results": [
+    "https://x.com/autodesk",
+    "https://x.com/autodesk/with_replies",
+    "https://x.com/Autodesk_DE",
+    "https://x.com/ADSKResearch",
+    "https://www.autodesk.com/",
+    "https://www.autodesk.com/de",
+    "https://x.com/autodeskjapan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

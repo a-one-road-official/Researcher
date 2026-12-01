@@ -1,0 +1,383 @@
+{
+ "name": "C-Ask",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T23:28:03.368063+00:00",
+ "official_url": "https://c-ask.io/",
+ "identified_by": "search:ddgs:google:C-Ask",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Accurate Customer Experience Software For Companies | C-ASK — Become a hero to your customers by leveraging C-ASK’s online survey and quiz platform to capture feedback surveys across every customer interaction. With C-ASK, there’s no limit to the number of questions you can use to create the perfect survey or a quiz.",
+    "url": "https://c-ask.io/create-surveys/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "C-ASK | LinkedIn About C-ASK is a cloud-based surveys and forms tool that allows you to build beautiful, conversational surveys that will get you a higher completion rate.",
+    "url": "https://www.linkedin.com/products/continusys-cask/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://c-ask.io/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://cs-ask.co.jp/flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lp.scala-com.jp/i-ask/interview/scsk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cs-ask.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lp.scala-com.jp/i-ask/interview/kentaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ask-chemicals.com/ja/ask%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E3%82%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/ask%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E3%82%BA%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3020001028069",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/3020001028069",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ask-chemicals.com/ja/%E3%83%9B%E3%83%BC%E3%83%A0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/CAFE_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://thejapancaskcompany.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askltd.co.jp/eng/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ask-co.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.personizely.net/blog/white-label-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emailvendorselection.com/best-white-label-saas-software-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ongraph.com/white-label-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cursor_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cask",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/cask/kkbdbtj9kp0albeo3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/products/continusys-cask/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "C-Ask",
+   "results": [
+    "https://grokipedia.com/page/o_n_c_e_ask_me_anything_not_love_(book)",
+    "https://c-ask.io/",
+    "https://c-ask.io/share-surveys/",
+    "https://app.c-ask.continusys.app/",
+    "https://www.linkedin.com/products/continusys-cask/",
+    "https://www.acask.com/",
+    "https://caskstore.com/",
+    "https://ask-chat.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "C-Ask 日本 導入",
+   "results": [
+    "https://cs-ask.co.jp/flow/",
+    "https://lp.scala-com.jp/i-ask/interview/scsk/",
+    "https://cs-ask.co.jp/",
+    "https://lp.scala-com.jp/i-ask/interview/kentaku/",
+    "https://scala-com.jp/i-ask/example/",
+    "https://carview.yahoo.co.jp/article/detail/e4992ad51bc67991c6f700cc8772149446b80dc2/?page=3",
+    "https://www.webcg.net/articles/-/52400"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ask-chemicals.com/ja/askケミカルズについて/askケミカルズジャパン株式会社",
+    "https://compalyze.co.jp/company/3020001028069",
+    "https://data-link-plus.com/jp/corporation/3020001028069",
+    "https://www.ask-chemicals.com/ja/ホーム",
+    "https://houjin.jp/c/3020001028069",
+    "https://kaisharesearch.com/company/detail/3020001028069/",
+    "https://houjin.goo.to/corporations/3020001028069"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CAFE_JAPAN",
+    "https://thejapancaskcompany.com/",
+    "http://www.askltd.co.jp/eng/product",
+    "https://www.ask-co.com/",
+    "https://answer.askjp.net/",
+    "http://www.askltd.co.jp/eng",
+    "https://www.ask-corp.jp/company/english.html",
+    "https://www.ask-system.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "C-Ask manufacturing customer case study",
+   "results": [
+    "https://c-ask.io/create-surveys/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://c3.ai/customers",
+    "https://c-ask.io/",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask white label OR reseller OR partner program",
+   "results": [
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://www.emailvendorselection.com/best-white-label-saas-software-services/",
+    "https://www.ongraph.com/white-label-software/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.emailvendorselection.com/best-software-reseller-programs/",
+    "https://www.cloudeagle.ai/blogs/software-reseller-programs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Cursor_(company)",
+    "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "https://compworth.com/company/cask",
+    "https://www.thecompanycheck.com/company/b/cask/kkbdbtj9kp0albeo3",
+    "https://compworth.com/company/ask",
+    "https://startupintros.com/orgs/cask",
+    "https://growjo.com/company/Cask_"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com C-Ask",
+   "results": [
+    "https://note.com/sasa0829/n/n1eada94c1ae6?hl=en",
+    "https://note.com/tatsukota_/n/nb92c2c5ddb4f",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/aoki722/n/n1942c9e38c45?hl=en",
+    "https://note.com/simplearchitect/n/n312c0e0e1a37",
+    "https://note.com/sherry_cask/n/n2e787de20393",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com C-Ask",
+   "results": [
+    "https://x.com/cask147830",
+    "https://x.com/ancoatscask",
+    "https://x.com/ChelfcAbby/status/2127812908713140447",
+    "https://x.com/AskforMenut9c/status/2114143037454504318",
+    "https://help.x.com/en/rules-and-policies/x-law-enforcement-support",
+    "https://help.x.com/",
+    "https://blog.x.com/en/company/introducing-responsible-machine-learning-initiative"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com C-Ask",
+   "results": [
+    "https://www.linkedin.com/products/continusys-cask/",
+    "https://ca.linkedin.com/in/johnhoweycask",
+    "https://www.linkedin.com/company/caskx/",
+    "https://ca.linkedin.com/company/cask-global-canning-solutions",
+    "https://uk.linkedin.com/company/cask-liquid-marketing-limited",
+    "https://www.linkedin.com/company/cask-gov-services",
+    "https://www.linkedin.com/company/cask88"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com C-Ask",
+   "results": [
+    "https://www.facebook.com/AskMidwifeCee/videos/1153658163826595/",
+    "https://www.facebook.com/projectcask/",
+    "https://l.facebook.com/",
+    "https://business.facebook.com/groups/1259392601267488/",
+    "https://www.facebook.com/cask502/",
+    "https://www.facebook.com/AskMidwifeCee/videos/29064881873206310/",
+    "https://business.facebook.com/groups/britishrockofgibraltar/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C-Ask X 投稿",
+   "results": [
+    "https://caskx.com/",
+    "https://www.instagram.com/caskxofficial/",
+    "https://caskxglobal.com/home/",
+    "https://app.caskx.com/",
+    "https://aiuomisns.moo.jp/2026/08/08/codex-x-post-workflow/",
+    "https://x.com/SonnyDickson/status/2127602646500724744",
+    "https://x.com/driedcask/status/2113591100388897163"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}
